@@ -47,6 +47,10 @@ export function readEdit({ mode, prompt, answer }: Pick<StudyCard, 'mode' | 'pro
   if (accept.length > ACCEPTED_LINES) return refuse(`Accepted typed answers: at most ${ACCEPTED_LINES} lines, counting the answer itself.`)
 
   const note = read('note')
+  // The pair under the rule has no field of its own. One that shows the old answer goes with it.
+  const old = normalize(answer.display)
+  const pair = answer.note?.contrast ?? null
+  const stale = changed && pair !== null && [pair.a, pair.b].some((side) => normalize(side).includes(old))
   // In a choice card the answer is one of the choices, so a new wording replaces the old one there too.
   const options = prompt.options?.map((o) => (o === answer.display ? display : o))
   if (options && (!options.includes(display) || new Set(options).size < options.length))
@@ -61,7 +65,7 @@ export function readEdit({ mode, prompt, answer }: Pick<StudyCard, 'mode' | 'pro
     display,
     accept,
     form: read('form') || null,
-    note: note ? { contrast: answer.note?.contrast ?? null, text: note } : null,
+    note: note ? { contrast: stale ? null : pair, text: note } : null,
   })
   if (!nextPrompt.success || !nextAnswer.success) return refuse('The card could not be read from the form, so it was not saved.')
   return { ok: true, prompt: nextPrompt.data, answer: nextAnswer.data }

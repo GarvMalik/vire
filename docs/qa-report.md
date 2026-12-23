@@ -2,6 +2,114 @@
 
 The newest is first. The older ones are as they were.
 
+**After the recheck below, by the builder:** QA5-40 (the two files under Import) and QA5-41 (the password field in the dialog) are fixed, with tests in `tests/e2e/access.spec.ts`. The auditor has not looked at these two again.
+
+# Phase 5, closing check: QA5-35 to 39 and signing in on the page (T5.3, T5.7)
+
+2026-12-24, 00:55. By the auditor of the earlier rechecks. I began on the build `fix7`. While I tested, three source files changed (`call.ts`, `access.ts`, `access-gate.server.ts`), so the dialog was checked again on `fix8`, whose `src` equalled the working tree. Temporary data, headless Chromium.
+
+## Verdict
+
+- **T5.3 can close.** No P0, P1 or P2 is open.
+- **T5.7 can close for what can be checked here.** Nobody has tried it on a real phone or through Tailscale.
+
+## Open
+
+| # | Where | What I did and saw | What should happen |
+|---|---|---|---|
+| QA5-40, P3 | `src/components/settings/Import.tsx:235` | What is left of QA5-39. Pressed "Template to fill in" after the session had ended: a failed download, and nothing on the page about it. "Instructions for an AI" is the same kind of link in the same line of code; I did not press it | Ask the server first, as the exports now do |
+| QA5-41, P3 | `src/components/SignInDialog.tsx:33` | After a wrong password the field has no `aria-invalid` and is not tied to the message. The sign-in page has both. The message is an alert and focus is in the field, so it is still announced | The same as on the sign-in page |
+
+QA5-06 stays as a known P3.
+
+## Confirmed
+
+| What | Result |
+|---|---|
+| QA5-35 | Fixed. The message wraps. No sideways scrolling at 320, 390, 720 and 1440 px |
+| QA5-36 | Fixed. "Sign in again" opens over the page, and what was refused goes on afterwards |
+| QA5-37 | Fixed, by its unit test and by reading the code |
+| QA5-38 | Fixed. `lang="fi"` seen on Bring back and on its message. The doubtful list was read in the code only |
+| QA5-39 | Fixed for the four exports (one was pressed). Without a session: the question, then the file, or the reason if the question is closed. With the server stopped: the reason |
+
+The dialog:
+
+| What | Result |
+|---|---|
+| Focus and keyboard | Starts in the password. After a wrong one it is back there with the text selected. Escape closes only the question, not the form or drawer below, and focus goes back to where it was. Shortcuts do nothing behind it. A password with digits, spaces and shortcut letters is typed as text |
+| Looks | 320, 390 and 1440 px in both themes: plain, wrong, too many, over a form, over the drawer. axe is clean |
+| Several refused at once | Two refused requests open one dialog. After signing in each goes out once |
+| Nothing twice | One log, one drawer step, one undo, one deck, one capture and one added word, each refused first and then saved once |
+| An answer lost as the session ends | **On `fix7` this made two decks.** On `fix8` it makes one, and says that Vire could not be reached. New test: fails on `fix7`, passes on `fix8` |
+| Signed in from another tab meanwhile | Closing the question and "Try again" saves the grade once (`fix7`) |
+| A phone-sized touch window through an HTTPS proxy | Wrong password, right password, grade saved once (`fix7`) |
+
+## What was run
+
+- `fix8`: `recheck` and `access`, 22 of 22 passed.
+- `fix7`: the same two with `accessible-studied`, 34 of 34 passed, before the last test was added.
+- `fix7`: `say`, `edit` and `access` unit tests, 27 of 27 passed. `tests/ui/call.test.ts`, which is newer, was not run by me.
+- `tsc` and `eslint` on `recheck.spec.ts`: clean.
+- Two tests were added to `recheck.spec.ts`: signing in over the drawer and over a form, and the lost answer.
+- **A mistake of mine:** my first run on `fix7` overlapped with the coordinator's unit run. In that run `tests/audio/say.test.ts` timed out after 30 s. Alone it passes, so load is the likely cause.
+
+## Not checked
+
+- A real phone, Safari, the home-screen app, real Tailscale, a password manager, a screen reader.
+- The whole suite, the unit tests and `pnpm check` on `fix8`.
+
+# Phase 5, final recheck: the last fixes, suspended cards, and signing in (T5.3, T5.7)
+
+2026-12-24, 00:35. By the auditor of the earlier rechecks. Production build in the scratch folder `fix4`, with `src` equal to the working tree. Temporary data, headless Chromium.
+
+## Verdict
+
+- **T5.3 stays open for two P2, QA5-35 and QA5-36.** It can close when each is fixed or listed as known. No P0 and no P1. QA5-27, QA5-30 to 34, B1 and B2 are fixed.
+- **T5.7: the check by the auditor is done, and signing in works.** No P0 and no P1. QA5-36 belongs to it. Nobody has tried it on a real phone or through Tailscale.
+
+## Open
+
+| # | Where | What I did and saw | What should happen |
+|---|---|---|---|
+| QA5-35, P2 | `src/components/memory/MemoryScreen.tsx:258`, `src/components/BringBack.tsx:24` | Memory, "Suspended cards", Bring back while the server does not answer. The message is one line that cannot wrap: the page becomes 469 px wide at 390 and at 320 px, and the end of the message is off the screen. The message about being signed out is longer. The test for it in `tests/e2e/recheck.spec.ts` fails, 2 of 2 | The message wraps (REQ-025) |
+| QA5-36, P2 | `src/components/call.ts:10` | Ended the session while a page was open. Every page then says "Sign in again in another tab, then try again here", with only "Try again". The README has the user add Vire to the home screen, and `public/manifest.webmanifest` opens it as `standalone`, which has no tabs. There the advice cannot be followed: the way out is to close the app and open it again, and a grade that was not saved yet is lost. Seen in Chromium; what it means on an iPhone is a conclusion, not a test | A way to sign in from the message itself, or words that fit the phone |
+| QA5-37, P3 | `src/components/review/edit.ts:64` | Changed the answer `pöydällä` to `lattialla`. The pair under the rule still shows `pöydällä` and `pöytää`. The form has no field for it; only emptying the rule note removes it. "Form" and "Rule note" also stay, but those can be edited | The pair goes with the old answer, or can be edited |
+| QA5-38, P3 | `src/components/BringBack.tsx:22`, `MemoryScreen.tsx:232`, and older hidden names such as `DoubtfulScreen.tsx:54` | Read in the code: the hidden name of "Bring back" and the message after it hold Finnish without `lang="fi"`, so a screen reader says it with an English voice | `lang` on the Finnish part |
+| QA5-39, P3 | `src/components/settings/Exports.tsx:18` | Pressed "Everything (JSON)" after the session had ended. The browser reports a failed download, `json.txt`, and the page says nothing | The page says that the user is signed out |
+
+QA5-06 stays as a known P3.
+
+## Confirmed
+
+| What | Result |
+|---|---|
+| QA5-27 | Fixed. `?pack=` with nonsense, an unknown id or nothing gives the whole list, on English and Words |
+| QA5-30 | Fixed. With the columns swapped the examples stay out, and level and note are kept |
+| QA5-31 | Fixed. The template as a tab-separated `.txt` adds 1 item and leaves out 3 example rows |
+| QA5-32 | Fixed. The preview counts the rows it leaves out. A numbered `#` column no longer hides rows |
+| QA5-33 | Fixed. Rule 9 now asks for the whole sentence and its English meaning |
+| QA5-34 | Fixed. Damaged letters in a note or example, and a spoken example in an English file, are named by line and not saved |
+| B1, REQ-010 | Fixed. After the change `pöydällä`, `pöydälläni` and `pöydillä` are all wrong. A list written in by the user is taken as written, with the new answer first |
+| B2, REQ-008 | Fixed. Memory lists suspended cards, 50 at most, and says how many more there are. Bringing one back works there and on the item, by keyboard, and the schedule is the same to the last field. Focus goes to the heading or the card. A card that left the course has no button and is not listed |
+| Sign-in page | Focus starts in the password, then the button. An empty, wrong or sixth password each get their own message, and focus is back in the field. The sixth is refused even when right, and a device that was signed in still works. The saved theme is kept. axe is clean and nothing scrolls sideways, in both themes. Also readable with doubled text at 390 px |
+| Settings, "Other devices" | Off, one device, two devices, and a failed sign-out all say what is so. The link at the top leads to it, and the two buttons follow. Signing out everywhere ends both |
+| A session that ends during a review | The grade is kept on the page, and saved once after signing in again. New test in `recheck.spec.ts` |
+
+## What was run
+
+- `playwright test access transfer filters remediation`: 38 of 38 passed.
+- `playwright test recheck`: 17 passed, 1 failed. That failure was a mistake in my new test. Corrected, it fails on QA5-35 alone, 2 of 2; the other new test passed 2 of 2.
+- `vitest run` on `edit`, `transfer`, `leech` and `access`: 49 of 49 passed.
+- `tsc` and `eslint` on the changed test file: clean.
+- Probes and screenshots at 320, 390 and 1440 px in both themes, of the sign-in page (plain, wrong, too many), "Other devices", suspended cards and the item page. All were opened, on contact sheets.
+
+## Not checked
+
+- A real phone, Safari, the home-screen app, real Tailscale, a password manager.
+- A screen reader. Names, roles and focus were read from the page only.
+- That the 15 minutes end, in the browser. The unit tests cover the counting.
+- The whole suite and `pnpm check`: not run by me on this build. The security of the sign-in: reviewed separately.
+
 # Phase 5, last check: import files, QA5-26 to 29 and the menu icons (T5.3)
 
 2026-12-23, 23:40. By the auditor of the second and third rechecks. Production build in the scratch folder `final5`, with `src` equal to the working tree. Temporary data, headless Chromium.

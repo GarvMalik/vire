@@ -20,11 +20,39 @@ pnpm build
 pnpm start
 ```
 
-Then open <http://127.0.0.1:4310>. Only this Mac can reach that address. Stop the app with Control and C in the same window.
+Then open <http://127.0.0.1:4310>. Only this Mac can reach that address; see below for your phone. Stop the app with Control and C in the same window.
 
 To look around without touching your real data, use `pnpm demo` instead of `pnpm start`. It opens on <http://127.0.0.1:4311> and keeps its data in `.data-dev`.
 
 **To update:** stop the app, get the new version, then run `pnpm install`, `pnpm build` and `pnpm start` again. A copy of your data is saved before the database changes.
+
+## On your phone
+
+Vire stays on your Mac, and your phone opens it through [Tailscale](https://tailscale.com), a private network between your own devices. It is free for personal use. Your reviews stay in one place, so the phone and the Mac always show the same thing. The Mac must be on, awake and running Vire.
+
+1. Stop Vire and run `pnpm build`, so that no version without the password check is running. Install Tailscale on the Mac and on the phone, and sign in to the same account on both.
+2. In Tailscale's admin page, under DNS, turn on MagicDNS and HTTPS certificates. This publishes the name of your Mac and of your private network in a public list, so give the Mac a name that says nothing about you.
+3. Find the Mac's address, which looks like `mac.example.ts.net`, in the Tailscale app. Then choose a password for Vire. Use your own address in this command:
+
+```bash
+pnpm phone on mac.example.ts.net
+```
+
+4. Pass the address on to Vire. Only devices in your Tailscale network can reach it, so do not share the Mac there or invite others:
+
+```bash
+tailscale serve --bg 4310
+```
+
+   If the terminal does not know `tailscale`, the Mac app has a setting that installs the command.
+
+5. Start Vire with `pnpm start`, and open `https://` and your address on the phone. In Safari, Share and then Add to Home Screen gives it an icon.
+
+From then on Vire asks for the password on every device, the Mac too, and again after 30 days. After five wrong passwords it accepts none for 15 minutes. Settings, Other devices, signs a device out, or all of them. If you forget the password, set a new one with the same command.
+
+To stop: `pnpm phone off`, then `tailscale serve --https=443 4310 off`. `pnpm phone` alone says whether it is on. A browser that has opened the address remembers for a year to use HTTPS there.
+
+Do not use `tailscale funnel`: that would put the address on the public internet.
 
 ## Keys
 

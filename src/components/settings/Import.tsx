@@ -1,4 +1,3 @@
-import { Download } from 'lucide-react'
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import type { Track } from '~/lib/shared/card'
 import { IMPORT_LIMIT, type Columns, type ImportPreview } from '~/lib/shared/transfer'
@@ -6,8 +5,9 @@ import { call } from '../call'
 import { DataTable } from '../memory/DataTable'
 import { count, plural } from '../memory/figures'
 import { transferApi } from '../transfer-client'
-import { BUTTON, Button } from '../ui/Button'
+import { Button } from '../ui/Button'
 import { Check, Select, TextField } from '../ui/Field'
+import { Download } from './Download'
 import { addedWords, addsNothing } from './words'
 
 type File = { name: string; text: string }
@@ -232,10 +232,7 @@ export function Import({ onImported }: { onImported: () => void }) {
         {HELP.map(({ name, label, about }) => (
           <li key={name} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <span className="type-data text-ink-muted">{about}</span>
-            <a href={`/import-help/${name}`} download className={`${BUTTON.secondary} sm:shrink-0 sm:whitespace-nowrap`}>
-              <Download size={18} strokeWidth={1.5} aria-hidden="true" />
-              {label}
-            </a>
+            <Download href={`/import-help/${name}`} label={label} />
           </li>
         ))}
       </ul>

@@ -209,7 +209,7 @@ function LeechList({ leeches }: { leeches: LeechView[] }) {
 /** Where a card that was put away is found again (REQ-008). */
 function Suspended() {
   const { state, retry, reload } = useLoad('suspended', () => memoryApi.listSuspended())
-  const [notice, setNotice] = useState('')
+  const [back, setBack] = useState<SuspendedList['cards'][number] | null>(null)
   const head = useRef<HTMLHeadingElement>(null)
   return (
     <section aria-labelledby="suspended">
@@ -217,7 +217,11 @@ function Suspended() {
         Suspended cards
       </h2>
       <p role="status" className="type-data text-ink-muted">
-        {notice}
+        {back && (
+          <>
+            A card of <span lang={back.track}>{back.lemma}</span> is back in your reviews.
+          </>
+        )}
       </p>
       {state.status === 'loading' && <Skeleton />}
       {state.status === 'error' && (
@@ -228,8 +232,8 @@ function Suspended() {
       {state.status === 'ready' && (
         <SuspendedCards
           list={state.data}
-          onBack={(lemma) => {
-            setNotice(`A card of ${lemma} is back in your reviews.`)
+          onBack={(card) => {
+            setBack(card)
             // The row goes away, and focus must not go with it.
             head.current?.focus()
             reload()
@@ -240,13 +244,13 @@ function Suspended() {
   )
 }
 
-function SuspendedCards({ list, onBack }: { list: SuspendedList; onBack: (lemma: string) => void }) {
+function SuspendedCards({ list, onBack }: { list: SuspendedList; onBack: (card: SuspendedList['cards'][number]) => void }) {
   if (list.total === 0) return <p className="mt-3 type-body text-ink-muted">No card is suspended.</p>
   return (
     <>
       <ul>
         {list.cards.map((card) => (
-          <li key={card.cardId} className="flex flex-wrap items-center justify-between gap-x-4 border-b border-border py-2">
+          <li key={card.cardId} className="flex flex-col gap-x-4 gap-y-3 border-b border-border py-2 sm:flex-row sm:items-center sm:justify-between">
             <div className="min-w-0 flex-1 wrap-break-word">
               <NoteLink note={{ id: card.noteId, track: card.track }} className="inline-flex min-h-target items-center type-reading underline underline-offset-4">
                 <span lang={card.track}>{card.lemma}</span>
@@ -255,8 +259,8 @@ function SuspendedCards({ list, onBack }: { list: SuspendedList; onBack: (lemma:
                 <Forms text={card.prompt.text} lang={card.track} />
               </p>
             </div>
-            <div className="flex-none">
-              <BringBack cardId={card.cardId} name={`${card.lemma}: ${card.prompt.text}`} onDone={() => onBack(card.lemma)} />
+            <div className="sm:max-w-drawer sm:flex-none">
+              <BringBack cardId={card.cardId} name={`${card.lemma}: ${card.prompt.text}`} lang={card.track} onDone={() => onBack(card)} />
             </div>
           </li>
         ))}

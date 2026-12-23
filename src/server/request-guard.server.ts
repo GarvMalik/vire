@@ -20,15 +20,24 @@ export function serverPort(env: Record<string, string | undefined>, dev: boolean
 
 const ownHosts = (port: number) => [`127.0.0.1:${port}`, `localhost:${port}`]
 
-export function checkRequest(method: string, headers: Headers, port: number): Verdict {
+/** What a proxy adds. Someone who comes through one can still claim the local address as the Host. */
+const FROM_A_PROXY = ['forwarded', 'via', 'x-forwarded-for', 'x-forwarded-host', 'x-forwarded-proto', 'x-real-ip', 'tailscale-user-login']
+
+/** `outside`: the one address besides its own at which this process may be asked, over HTTPS (REQ-028). */
+export function checkRequest(method: string, headers: Headers, port: number, outside: string | null = null): Verdict {
   const refuse = (status: 403 | 405 | 413 = 403): Verdict => ({ allowed: false, status })
 
   // A rebound DNS name arrives with its own Host, however well its Origin matches.
   const host = headers.get('host')?.toLowerCase()
-  if (!host || !ownHosts(port).includes(host)) return refuse()
+  if (!host) return refuse()
+  // Funnel would open the address to the whole internet. Tailscale is said to mark such requests like this; its
+  // documentation does not say so, which makes this a second line and not a promise.
+  if (headers.has('tailscale-funnel-request')) return refuse()
+  const isOutside = outside !== null && host === outside
+  if (!isOutside && (!ownHosts(port).includes(host) || FROM_A_PROXY.some((name) => headers.has(name)))) return refuse()
 
   const origin = headers.get('origin')
-  if (origin !== null && origin !== `http://${host}`) return refuse()
+  if (origin !== null && origin !== `${isOutside ? 'https' : 'http'}://${host}`) return refuse()
 
   // `same-site` is another port on this machine. Following a link from another site is refused too.
   const site = headers.get('sec-fetch-site')
@@ -66,8 +75,10 @@ export function contentSecurityPolicy({ nonce, dev, port }: { nonce: string; dev
   ].join('; ')
 }
 
-export function securityHeaders(options: { nonce: string; dev: boolean; port: number }): [string, string][] {
+export function securityHeaders(options: { nonce: string; dev: boolean; port: number; guarded?: boolean }): [string, string][] {
   return [
+    // A browser that has seen the outside address once never tries it without HTTPS. Over HTTP it ignores this.
+    ...(options.guarded ? ([['strict-transport-security', 'max-age=31536000']] as [string, string][]) : []),
     ['content-security-policy', contentSecurityPolicy(options)],
     ['x-content-type-options', 'nosniff'],
     ['referrer-policy', 'no-referrer'],

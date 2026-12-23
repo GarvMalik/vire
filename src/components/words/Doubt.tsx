@@ -14,7 +14,7 @@ import { useLoad } from '../useLoad'
  * given where the item is already read, and `onSaved` then hears what was saved.
  */
 export function Doubt({ noteId, note, onSaved }: { noteId: string; note?: NoteView; onSaved?: (note: NoteView) => void }) {
-  const { state, set } = useLoad(noteId, () => (note ? Promise.resolve({ ok: true as const, data: note }) : libraryApi.getNote({ data: { id: noteId } })))
+  const { state, set } = useLoad(noteId, () => (note ? Promise.resolve({ ok: true as const, data: note }) : call(() => libraryApi.getNote({ data: { id: noteId } }), { quiet: true })))
   const current = note ?? (state.status === 'ready' ? state.data : null)
   const [said, setSaid] = useState('')
   const [asking, setAsking] = useState(false)

@@ -1,6 +1,5 @@
-import { Download } from 'lucide-react'
 import type { ExportFormat } from '~/lib/shared/transfer'
-import { BUTTON } from '../ui/Button'
+import { Download } from './Download'
 
 const EXPORTS: { format: ExportFormat; label: string; about: string }[] = [
   { format: 'json', label: 'Everything (JSON)', about: 'All you have made and done, with your history. Vire can import it.' },
@@ -15,10 +14,7 @@ export function Exports() {
       {EXPORTS.map(({ format, label, about }) => (
         <li key={format} className="flex flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4 border-b border-border py-3">
           <span className="type-data text-ink-muted">{about}</span>
-          <a href={`/export/${format}`} download className={`${BUTTON.secondary} sm:shrink-0 sm:whitespace-nowrap`}>
-            <Download size={18} strokeWidth={1.5} aria-hidden="true" />
-            {label}
-          </a>
+          <Download href={`/export/${format}`} label={label} />
         </li>
       ))}
     </ul>

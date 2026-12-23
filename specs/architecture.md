@@ -23,7 +23,7 @@ Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `backups/`, `aud
 
 "Offline" therefore means that the Mac has no internet. Study is unaffected, because the server is local.
 
-**Using it on a phone.** The layout works at 390px, but a server that listens only on the Mac cannot be reached from a phone. See decision D9.
+**Using it on a phone.** The layout works at 390px, but a server that listens only on the Mac cannot be reached from a phone by itself. Tailscale on both devices passes requests on to it. See decisions D9 and D17.
 
 ## 2. Directories and owners
 
@@ -203,9 +203,11 @@ TanStack Start 1.x with Nitro. *Measured* on a throwaway production build:
 | Server code or key in the client files | None found | `*.server.ts` works; the build test looks for it every time |
 | Voikko after bundling | **Fails: WASM file not found** | Fixed with `nitro({ traceDeps: ['@yongsk0066/voikko*'] })`, which copies the whole package |
 
-So one request guard in `src/start.ts` runs before everything else, for functions and routes. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST, except that reading a session closes one whose day is over. A POST that announces more than 450 MB is refused. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
+So one request guard in `src/start.ts` runs before every page, function and route. Only static files and the framework's own redirect of an address with `//` come before it, and neither holds data. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST, except that reading a session closes one whose day is over. A POST that announces more than 450 MB is refused. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
 
 The guard does not cover Vite's own endpoints, so `pnpm dev` sets `server.host` to `127.0.0.1` with `strictPort`, and leaves `allowedHosts` and `cors` at their strict defaults.
+
+**From another device (REQ-028).** A proxy on the same machine, meant to be Tailscale Serve, ends the HTTPS connection and passes requests to loopback. `src/server/access.server.ts` keeps `access.json` in the data folder: the outside address, the hash of the password and the hashes of the sessions. It is looked at again whenever the file changes, so the command works while the app runs. The gate runs in `src/start.ts` right after the request guard and before anything reads a body. The sign-in page is plain HTML with no script but the theme's, and works without the app's code. The cookie is `HttpOnly`, `SameSite=Strict` and, over HTTPS, `Secure` with the `__Host-` prefix. Tailscale's own identity headers are not used: the password holds for any proxy. A token begins with the kind of address it was made for. Wrong passwords are counted by a clock read when the guess is looked at, not when the request arrived, since a sender can hold a request back.
 
 **Content security policy:** `default-src 'self'`, scripts only with a nonce made for each request (Start's own scripts and the theme script), `connect-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`. Never `unsafe-inline` for scripts.
 
@@ -257,7 +259,7 @@ Exact versions, checked against npm on 2026-12-23.
 | D6 | `@libsql/client` on a local file | Same speed here, and keeps a hosted copy possible later. Hosted sync itself is not built | No |
 | D7 | TypeScript 6.0.3 and Node 24 | Section 11 | No |
 | D8 | Installable through a web manifest, with no service worker | The server is on the same machine, so there is nothing to be offline from. The usual plugin also fails with Start's production build | Yes, the brief says PWA |
-| D9 | Version 1 is used on the Mac only | A phone needs the server opened to the network, with a login and encryption. That is a feature of its own, not a setting | Clarifies |
+| D9 | Replaced by D17 on 2026-12-24. Was: version 1 is used on the Mac only | A phone needs the server opened to the network, with a login and encryption. That is a feature of its own, not a setting | Clarifies |
 | D10 | CEFR levels on words are our estimates, helped by word frequency (Leipzig corpora, CC BY 4.0) | The Kotus list has headword, homonym, word class and inflection type only. No open Finnish CEFR list was found | Yes |
 | D11 | English glosses are written by us, not taken from Wiktionary | Avoids share-alike terms on the content | No |
 | D12 | Enrichment uses a low-cost model, and grammar packs a mid-tier one. Defaults: `claude-haiku-5-5` and `claude-sonnet-5-6`, both changeable in `.env` | Grammar explanations are where a weak model does most harm | No |
@@ -274,6 +276,7 @@ Exact versions, checked against npm on 2026-12-23.
 - The bare total object goes with the first and second person imperative. The third person keeps `-n` (`syököön omenan`).
 - Chapters use the names of the reference grammar (VISK): A, E and MA infinitives. "First to fifth infinitive" appear as older names.
 - `nuari`, `rotvalli` and `nysse` had no reliable source, so they stay `needs-review` until one is found.
+| D17 | A phone reaches the app on the Mac through Tailscale Serve, with a password on top (REQ-028). The app is not put on a hosting service | The user wants it free. *Read on the providers' own pages on 2026-12-24:* Render and Koyeb keep no disk on their free plans, Railway's free credit does not cover a server that is always on, Google needs a billing account, and Oracle may take back idle machines. The data stays in one place, and the server goes on listening on loopback only. Cost: the Mac must be on and awake | Adds |
 
 ## 13. Known risks
 

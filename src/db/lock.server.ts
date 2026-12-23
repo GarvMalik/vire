@@ -2,7 +2,7 @@
  * One running instance per data folder. The lock is an open transaction on an empty SQLite file: the
  * system lets go of it when the process ends, however it ends, so there is never a stale one to judge.
  */
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { chmodSync, mkdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { DataError, explain, UntouchedError } from './errors.server'
@@ -38,6 +38,16 @@ const isUnwritable = (error: unknown): boolean => {
   return code === 'EACCES' || code === 'EPERM' || code === 'EROFS' || errcode === 8 || errcode === 14
 }
 
+/** Other users of this Mac have no business in the folder, also not in one from before this rule. What the user may do there stays as it is. */
+function closeToOthers(dir: string) {
+  try {
+    const mode = statSync(dir).mode & 0o777
+    if (mode & 0o077) chmodSync(dir, mode & 0o700)
+  } catch {
+    // A folder that belongs to somebody else. Whether it can be used shows below.
+  }
+}
+
 export function acquireLock(dir: string): () => void {
   // Names the owner for the message, and keeps out versions of Vire from before lock.db.
   const file = join(resolve(dir), 'vire.lock')
@@ -47,7 +57,8 @@ export function acquireLock(dir: string): () => void {
 
   let lock: DatabaseSync | undefined
   try {
-    mkdirSync(dir, { recursive: true })
+    mkdirSync(dir, { recursive: true, mode: 0o700 })
+    closeToOthers(dir)
     // Newcomers that start together get in each other's way for a moment. Without a wait, all of them could give up.
     lock = new DatabaseSync(join(resolve(dir), 'lock.db'), { timeout: 250 })
     lock.exec('BEGIN EXCLUSIVE')

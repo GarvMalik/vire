@@ -1,6 +1,9 @@
-/** The fixes to QA5-01 to 15, and what they might have broken. The tests for QA5-16 and 17 failed when they were written. */
+/** The fixes to QA5-01 to 15, and what they might have broken. The tests for QA5-16, 17 and 35 failed when they were written. */
+import { execFileSync } from 'node:child_process'
+import { DatabaseSync } from 'node:sqlite'
+import { join } from 'node:path'
 import type { Page } from '@playwright/test'
-import { answerWith, asked, choices, drawer, expect, gotoReady, logs, openReview, PICKED, query, start, test, type App, type Card } from './helpers'
+import { answerWith, asked, choices, drawer, drawerField, expect, gotoReady, logs, openReview, PICKED, query, reveal, start, test, undoButton, type App, type Card } from './helpers'
 
 const only = (mode: Card['mode']) => ({ find: (note: { cards: Card[] }) => note.cards.some((c) => c.mode === mode), cards: (c: Card) => c.mode === mode })
 const panel = (page: Page) => page.getByRole('dialog', { name: 'Capture' })
@@ -224,4 +227,119 @@ test('REQ-024 QA5-14 a review before anything is started says so', async ({ page
   await page.goto(`${course.url}/review`)
   await expect(page.getByText('Nothing is started yet.')).toBeVisible()
   await expect(page.getByText(/reviews? done/)).toHaveCount(0)
+})
+
+test('REQ-008 REQ-025 QA5-35 why a card could not be brought back can be read on a phone', async ({ page, app }) => {
+  await openReview(page, app.url)
+  const db = new DatabaseSync(join(app.dir, 'vire.db'))
+  db.prepare('UPDATE cards SET suspended_at = ? WHERE id = (SELECT id FROM cards LIMIT 1)').run(app.now())
+  db.close()
+  await gotoReady(page, `${app.url}/memory`)
+  const list = page.getByRole('region', { name: 'Suspended cards' })
+  const back = list.getByRole('button', { name: /^Bring back/ })
+  await expect(back).toBeVisible()
+  await page.route(/_serverFn/, (route) => route.abort())
+  await back.press('Enter')
+  await expect(list.getByRole('alert')).toContainText("Couldn't reach Vire.")
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 700 })
+    expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `${width}px scrolls sideways`).toBeLessThanOrEqual(width)
+  }
+})
+
+test('REQ-028 REQ-002 QA5-36 a grade given after the session ended is kept, and saved once after signing in on the page', async ({ page, app }) => {
+  const password = 'correct horse battery'
+  const phone = (args: string[], input = '') =>
+    execFileSync(process.execPath, ['node_modules/tsx/dist/cli.mjs', 'src/server/access-cli.ts', ...args], { env: { ...process.env, VIRE_MODE: 'test', VIRE_DATA_DIR: app.dir }, input })
+  const signIn = async (tab: Page) => {
+    await tab.goto(app.url)
+    await tab.getByLabel('Password').fill(password)
+    await tab.keyboard.press('Enter')
+    await expect(tab.getByRole('heading', { level: 1, name: 'Today' })).toBeVisible()
+  }
+  await gotoReady(page, app.url)
+  phone(['on', 'mac.example.ts.net'], `${password}\n${password}\n`)
+  await signIn(page)
+  await openReview(page, app.url)
+  await reveal(page)
+  phone(['sign-out'])
+  await page.keyboard.press('3')
+  const again = page.getByRole('dialog', { name: 'Sign in again' })
+  await expect(again).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(page.getByText(/You are signed out.* Good is not saved yet\./)).toBeVisible()
+  expect(logs(app.dir)).toEqual([])
+  await page.getByRole('button', { name: 'Try again' }).click()
+  await again.getByLabel('Password').fill(password)
+  await page.keyboard.press('Enter')
+  await expect(again).toHaveCount(0)
+  await expect(undoButton(page)).toBeVisible()
+  expect(logs(app.dir).map((l) => [l.rating, l.undone])).toEqual([[3, 0]])
+})
+
+test('REQ-028 REQ-007 signing in over the drawer and over a form: Escape closes only the question, and each write is done once', async ({ page, app }) => {
+  // Digits, a space and letters that are shortcuts outside a field.
+  const password = '1234 undo [z] keen'
+  const phone = (args: string[], input = '') =>
+    execFileSync(process.execPath, ['node_modules/tsx/dist/cli.mjs', 'src/server/access-cli.ts', ...args], { env: { ...process.env, VIRE_MODE: 'test', VIRE_DATA_DIR: app.dir }, input })
+  const again = page.getByRole('dialog', { name: 'Sign in again' })
+  const signIn = async () => {
+    await expect(again.getByLabel('Password')).toBeFocused()
+    await page.keyboard.type(password)
+    await page.keyboard.press('Enter')
+    await expect(again).toHaveCount(0)
+  }
+  await gotoReady(page, app.url)
+  phone(['on', 'mac.example.ts.net'], `${password}\n${password}\n`)
+  await page.goto(`${app.url}/review`)
+  await page.getByLabel('Password').fill(password)
+  await page.keyboard.press('Enter')
+
+  await answerWith(page, 'pöytä')
+  await expect(drawer(page)).toBeVisible()
+  phone(['sign-out'])
+  await drawer(page).getByRole('button', { name: /unsure of the rule/ }).press('Enter')
+  await expect(again).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(again).toHaveCount(0)
+  await expect(drawer(page)).toContainText('You are signed out. Try again to sign in. Your choice is not saved yet.')
+  await drawer(page).getByRole('button', { name: 'Try again' }).press('Enter')
+  await signIn()
+  await expect(drawerField(page)).toBeFocused()
+  expect(query(app.dir, 'SELECT cause, skipped FROM remediations')).toEqual([{ cause: 'gap', skipped: 0 }])
+  expect(logs(app.dir).map((l) => [l.rating, l.undone])).toEqual([[1, 0]])
+
+  await page.goto(`${app.url}/words`)
+  await page.getByRole('button', { name: 'Make a deck' }).click()
+  const form = page.getByRole('dialog', { name: 'Make a deck' })
+  await form.getByRole('textbox', { name: 'Name' }).fill('Only once')
+  phone(['sign-out'])
+  await page.keyboard.press('Enter')
+  await signIn()
+  await expect(form).toHaveCount(0)
+  expect(query(app.dir, "SELECT count(*) AS n FROM collections WHERE title = 'Only once'")).toEqual([{ n: 1 }])
+})
+
+test('REQ-028 a write whose answer is lost as the session ends is not done a second time', async ({ page, app }) => {
+  const password = 'correct horse battery'
+  const phone = (args: string[], input = '') =>
+    execFileSync(process.execPath, ['node_modules/tsx/dist/cli.mjs', 'src/server/access-cli.ts', ...args], { env: { ...process.env, VIRE_MODE: 'test', VIRE_DATA_DIR: app.dir }, input })
+  await gotoReady(page, app.url)
+  phone(['on', 'mac.example.ts.net'], `${password}\n${password}\n`)
+  await page.goto(`${app.url}/words`)
+  await page.getByLabel('Password').fill(password)
+  await page.keyboard.press('Enter')
+  await page.getByRole('button', { name: 'Make a deck' }).click()
+  const form = page.getByRole('dialog', { name: 'Make a deck' })
+  await form.getByRole('textbox', { name: 'Name' }).fill('Only once')
+  await page.route(/_serverFn/, async (route) => {
+    if (!(route.request().postData() ?? '').includes('Only once')) return route.continue()
+    await route.fetch()
+    phone(['sign-out'])
+    await route.abort()
+  })
+  await page.keyboard.press('Enter')
+  await expect(form.getByRole('alert')).toContainText("Couldn't reach Vire.")
+  await expect(page.getByRole('dialog', { name: 'Sign in again' })).toHaveCount(0)
+  expect(query(app.dir, "SELECT count(*) AS n FROM collections WHERE title = 'Only once'")).toEqual([{ n: 1 }])
 })

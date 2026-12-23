@@ -161,6 +161,16 @@ Below the figures stand two lists: the cards that keep slipping, with the way to
 
 Chart rules: direct labels instead of legends, at most three gridlines in `border`, axes start at zero for lengths, and every chart has a table view and a text summary for screen readers. With too little data, the chart is replaced by a sentence saying how many reviews are still needed.
 
+### 4.7 Sign-in and other devices
+
+The sign-in page exists only while access from other devices is on (REQ-028). It is one plain page without the rail: the name in the title size, one line saying what it opens, the password field with the focus in it, any error under the field, and one primary button. The column is as wide as a drawer and starts high on the page, not in a card and not in the middle. It says nothing about the course or about the person. It works without scripts.
+
+When a session ends while a page is open, a dialog "Sign in again" asks for the password over that page. After signing in, what was refused is sent again by itself, so nothing typed or graded is lost. Closing the dialog leaves the page as it was, with the reason beside what was not saved.
+
+Settings has a section "Other devices": whether access is on, the address, how many devices are signed in, and two plain buttons to sign out here or everywhere. While access is off, it says so in one sentence and points to the README.
+
+The app icon is a cream serif V on fjord blue, the primary colour of the light theme. It is the only place where the name becomes a mark.
+
 ## 5. Components
 
 - **Buttons.** Primary: `fjord` fill, `on-accent` text. Secondary: `control` edge, `ink` text. Quiet: text with an underline on hover. Press scale 0.98.

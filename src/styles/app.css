@@ -11,6 +11,7 @@
 
 @source '../components';
 @source '../routes';
+@source '../server/sign-in-page.server.ts';
 
 /* The rail is narrow when the user collapsed it, and always during review. */
 @custom-variant slim (&:where([data-rail='slim'] *, [data-review] *));

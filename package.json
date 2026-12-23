@@ -30,6 +30,7 @@
     "db": "tsx --env-file-if-exists=.env src/db/cli.ts",
     "backups": "VIRE_MODE=live tsx --env-file-if-exists=.env src/db/cli.ts list",
     "restore": "VIRE_MODE=live tsx --env-file-if-exists=.env src/db/cli.ts restore",
+    "phone": "VIRE_MODE=live tsx --env-file-if-exists=.env src/server/access-cli.ts",
     "check": "node scripts/check.mjs"
   },
   "dependencies": {

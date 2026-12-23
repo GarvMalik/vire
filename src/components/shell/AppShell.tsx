@@ -7,6 +7,8 @@ import { CapturePanel } from '../capture/CapturePanel'
 import { Dialog } from '../ui/Dialog'
 import { KeyboardProvider, useShortcuts } from '../keys/KeyboardProvider'
 import { ShortcutsDialog } from '../ShortcutsDialog'
+import { onSignInAsked } from '../sign-in'
+import { SignInDialog } from '../SignInDialog'
 import { studyApi } from '../study-client'
 import { applyTheme, followSystemTheme, toggleRail } from '../theme'
 import { BUTTON, Button } from '../ui/Button'
@@ -35,6 +37,8 @@ const RAIL_ITEM =
 export function AppShell({ children }: { children: ReactNode }) {
   const [settings, setSettings] = useState(DEFAULT_SETTINGS)
   const [help, setHelp] = useState(false)
+  const [signIn, setSignIn] = useState(false)
+  useEffect(() => onSignInAsked(setSignIn), [])
 
   useEffect(() => {
     void call(() => studyApi.getSettings()).then((result) => {
@@ -61,6 +65,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         <KeyboardProvider singleKeys={settings.singleKeyShortcuts}>
           <Frame onHelp={() => setHelp(true)}>{children}</Frame>
           {help && <ShortcutsDialog singleKeys={settings.singleKeyShortcuts} onClose={() => setHelp(false)} />}
+          {signIn && <SignInDialog />}
         </KeyboardProvider>
       </HelpContext.Provider>
      </ApplySettings.Provider>

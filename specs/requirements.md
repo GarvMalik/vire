@@ -206,11 +206,22 @@ IF there is no API key, or no network, THEN the app SHALL keep study, manual edi
 - Playback tries the saved recording, then the local voice, then the browser's voice, and says when it is using the last.
 
 ### REQ-019 Private by default (ubiquitous) — added
-The server SHALL listen on `127.0.0.1` only, SHALL refuse requests whose `Host` or `Origin` is not its own or that come from another site or local app, and SHALL never send an API key to the browser.
+The server SHALL listen on `127.0.0.1` only, SHALL refuse requests whose `Host` or `Origin` is not its own or that come from another site or local app, and SHALL never send an API key to the browser. The one address it can be told to accept as its own is that of REQ-028.
 
-- Exception: the app's own scripts, styles and fonts under `/assets/` are served without the check. They hold no data and no keys.
+- Exception: the app's own scripts, styles and fonts under `/assets/`, its icons and its manifest are served without the check. They hold no data and no keys.
 - Keys appear in no log and no export. Captured text appears in no log; the JSON export holds it, as REQ-014 asks. Tests look for a dummy key in client files, logs and exports.
-- Only `pnpm start` and the restore command open the real data folder. Development and tests use their own, and fail if pointed at it.
+- Only `pnpm start`, the restore command and `pnpm phone` (which touches `access.json` alone) open the real data folder. Development and tests use their own, and fail if pointed at it.
+
+### REQ-028 Use from another device (state) — added on 2026-12-24
+WHILE access from other devices is on, the server SHALL answer nothing but its sign-in page, on every address, until the password has been given; and it SHALL accept one outside address, over HTTPS, passed on by a proxy on the same machine.
+
+- Off by default. `pnpm phone on <address>` turns it on and asks for a password of at least 12 characters, typed by the user on the machine itself. It cannot be turned on from the interface.
+- The machine itself signs in too. A request passed on by a proxy can claim to be local, so being local proves nothing.
+- With access off, a request for the local address that carries a proxy's headers is refused.
+- Of the password only a salted scrypt hash is kept, and of a session only a SHA-256 hash, in `access.json`, readable by the user alone. Neither is in the database, a backup, an export or a log.
+- A session lasts 30 days. Settings can end this one or all of them, and a new password ends all.
+- After 5 wrong passwords in 15 minutes, no password is looked at until the time is over. Devices that are signed in are not affected.
+- IF `access.json` exists but cannot be read, THEN every request is refused.
 
 ### REQ-020 Backups (event) — added
 WHEN the app starts or first writes on a new study day, and before any migration, import, change of weights or restore, it SHALL save a verified copy of the database, keeping the last 14 daily copies and every pre-change copy from the last 90 days.
@@ -258,6 +269,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-015 | T3.8 | e2e (f) with the network blocked |
 | REQ-017, 018 | T2.6 | e2e key sequences |
 | REQ-019 | T2.2 | integration test with foreign `Host` and `Origin` |
+| REQ-028 | T5.7 | unit, e2e `access.spec.ts` with a proxy in front |
 | REQ-020 | T2.3, T4.8 | integration test: back up, damage, restore |
 | REQ-021 | T3.6 | unit with private addresses and redirects |
 | REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |

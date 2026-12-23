@@ -25,6 +25,7 @@ const GETS = [
   'getToday', 'getSession', 'getSettings',
   'listCollections', 'getChapter', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
   'getMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups',
+  'getAccess',
 ]
 const DUMMY_KEY = 'sk-dummy-0123456789-KEY'
 

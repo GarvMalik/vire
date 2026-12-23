@@ -73,7 +73,7 @@ export function usePlayer() {
         setNote(found.length > 0 && none ? `The browser has no ${lang === 'fi' ? 'Finnish' : 'English'} voice, so this may sound wrong.` : 'Using the browser’s voice.')
         return heard
       }
-      const result = await call(() => audioApi.speak({ data: { text, lang, rate } }))
+      const result = await call(() => audioApi.speak({ data: { text, lang, rate } }), { quiet: true })
       if (mine !== turn.current) return 'replaced'
       if (!result.ok) {
         const own = await browser()

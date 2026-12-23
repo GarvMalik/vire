@@ -51,7 +51,10 @@ export function DoubtfulScreen() {
               {marked.map((note) => (
                 <Row key={note.id} note={note}>
                   <Button className="-ml-2" onClick={() => void unmark(note.id, note.lemma)}>
-                    Take the mark off<span className="sr-only">: {note.lemma}</span>
+                    Take the mark off
+                    <span className="sr-only">
+                      : <span lang={note.track}>{note.lemma}</span>
+                    </span>
                   </Button>
                 </Row>
               ))}

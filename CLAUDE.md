@@ -18,7 +18,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 
 ## Current state
 
-Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-23. Phase 3 (content, capture, audio): the user read the sample and approved the rest on 2026-12-23, the whole course is written and second-read, and the findings of the closing audit (T3.9) are fixed. Phase 4 (card types, remediation, leeches, statistics, optimiser, export and import) is built, audited and its findings are fixed on 2026-12-23. The user approved it on 2026-12-23. Phase 5 (security review, final audit, handover) started the same day. See `specs/tasks.md`.
+Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-23. Phase 3 (content, capture, audio): the user read the sample and approved the rest on 2026-12-23, the whole course is written and second-read, and the findings of the closing audit (T3.9) are fixed. Phase 4 (card types, remediation, leeches, statistics, optimiser, export and import) is built, audited and its findings are fixed on 2026-12-23. The user approved it on 2026-12-23. Phase 5 (security review, final audit, handover) started the same day and was closed by the auditor on 2026-12-24, with the sign-in for other devices (REQ-028). See `specs/tasks.md`.
 
 ## Rules that always hold
 
@@ -27,7 +27,7 @@ Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-
 3. **Scheduling code is pure.** The time is passed in. No clock, database or random source inside `src/lib/srs`.
 4. **Everything works without a network or API keys,** except features that are by nature remote. Those say so plainly.
 5. **Pasted and fetched text is untrusted.** It goes to a model only as delimited data, with no tools available, and nothing is saved until the user accepts it.
-6. **API keys stay on the server.** The app listens on `127.0.0.1` only.
+6. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device reaches it through a private HTTPS proxy on the same machine, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.
 7. **Written Finnish is checked by the analyser** before it ships. The analyser proves that a form exists, not that a sentence is natural, so uncertain sentences are marked `needs-review`.
 8. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only.
 9. **No streaks, points or praise.** Nothing may reward pressing Good.
@@ -35,7 +35,7 @@ Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-
 
 ## Commands
 
-`pnpm dev`, `pnpm build`, `pnpm demo` (built app on development data), `pnpm start` (built app on the real data), `pnpm typecheck`, `pnpm lint`, `pnpm test:unit`, `pnpm test:build`, `pnpm test:e2e`, `pnpm audit:ui`, `pnpm db <command>` (development data), `pnpm backups` and `pnpm restore <file>` (real data), `pnpm content:compose` (makes `src/content` from `curriculum/`) and `pnpm content:check`
+`pnpm dev`, `pnpm build`, `pnpm demo` (built app on development data), `pnpm start` (built app on the real data), `pnpm typecheck`, `pnpm lint`, `pnpm test:unit`, `pnpm test:build`, `pnpm test:e2e`, `pnpm audit:ui`, `pnpm db <command>` (development data), `pnpm backups` and `pnpm restore <file>` (real data), `pnpm phone` (access from other devices, real data), `pnpm content:compose` (makes `src/content` from `curriculum/`) and `pnpm content:check`
 
 `pnpm check` runs typecheck, lint, unit tests, the UI audit and the content check at the same time.
 

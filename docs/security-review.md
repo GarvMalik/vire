@@ -1,5 +1,31 @@
 # Security and data-loss review (T5.2)
 
+## Access from other devices (T5.7), 2026-12-24
+
+The same kind of reviewer, read-only and not the builder, looked at the sign-in of REQ-028: a stranger who can send any request through a proxy, a hostile web page, and the address opened to the internet by mistake. Tried on a real build and on the functions themselves.
+
+**Found before any use: no P0, one P1, two P2, five P3.** No way past the sign-in to data.
+
+| # | Finding | What was done |
+|---|---|---|
+| A1, P1 | The limit of five wrong passwords could be passed: requests held back and finished newest first carried an older time, which wiped the count | The clock is read when the guess is looked at. The attack is a test |
+| A2, P2 | A new password did not end the wait after five wrong ones, though the README gives it as the way out | The count belongs to one password |
+| A3, P2 | `pnpm phone` did not read `.env` and could act on another data folder than the app | It reads it, and says when access is off |
+| A4, P3 | A session from the local address, which has no HTTPS, was also good from outside | What a session was made for is part of what is hashed |
+| A5, P3 | The way back after signing in took addresses with `//` and `..` | Refused. The framework itself answers `//` addresses with a redirect before the guard; no data is in it |
+| A6, P3 | Recordings stayed in the browser after signing out | The browser is told to drop them. Unsaved capture text stays, and Settings says so |
+| A7, P3 | The command and the app could overwrite each other's change in the same instant | The command looks again and repeats. `sign-out`, left out at first, does so too |
+| A8, P3 | The README did not say to stop an older build first, and its way to turn Tailscale off was too broad | Corrected |
+
+The reviewer checked the fixes: all hold. The repeat of `sign-out` in A7 came after that check, and was read again.
+
+**Added after the review:** a dialog in the app that asks for the password again when a session ends (QA5-36). It sends the same form to the same address, so the same checks hold, and a refused request is sent again only after a right password. The reviewer read it and found one P3: a write whose answer was lost could be sent twice if the session ended at that moment. Now only what the gate itself refused is sent again.
+
+**Known and accepted:** a stranger in the private network can keep the sign-in waiting with five wrong passwords every 15 minutes; devices that are signed in are not affected. A plain TCP forwarder that adds no proxy headers looks like the Mac itself; while access is on the password still holds. The data folder is closed to other users of the Mac, but nothing in it is encrypted.
+
+**Not checked:** real Tailscale (which `Host` it passes on; if it changes it, Vire refuses the request), and Safari on a phone.
+
+
 2026-12-23. A read-only reviewer that had not built the app looked at all of it: requests, imports, fetched links, model calls, backups, migrations, secrets and dependencies. The setting is one person on their own Mac, with the server on `127.0.0.1`. The attackers are another web page, pasted or fetched text, an imported file, a badly behaved model, and accidents.
 
 **Found: no P0, no P1, six P2, nine P3.** No path that was tried loses a saved review, leaks a key, or lets a web page read or change anything.

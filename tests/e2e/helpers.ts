@@ -70,7 +70,7 @@ export async function createApp(content?: string, fill?: (dir: string) => void, 
         child.kill(signal)
         await exited
       }
-      await expect.poll(() => fetch(`${url}/health`).then((r) => r.ok, () => false), { intervals: [50], timeout: 10_000 }).toBe(true)
+      await expect.poll(() => fetch(`${url}/health`).then((r) => r.ok || r.status === 401, () => false), { intervals: [50], timeout: 10_000 }).toBe(true)
     },
     async stop(signal: 'SIGTERM' | 'SIGKILL') {
       await stop?.(signal)

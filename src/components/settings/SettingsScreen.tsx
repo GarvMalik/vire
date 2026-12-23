@@ -13,6 +13,7 @@ import { Check, Select, TextField } from '../ui/Field'
 import { Skeleton } from '../ui/Loading'
 import { useLoad } from '../useLoad'
 import { Backups } from './Backups'
+import { Devices } from './Devices'
 import { Exports } from './Exports'
 import { fieldsOf, readSettings } from './form'
 import { Import } from './Import'
@@ -39,6 +40,7 @@ const SECTIONS = [
   ['export', 'Export'],
   ['import', 'Import'],
   ['backups', 'Backups'],
+  ['devices', 'Other devices'],
 ] as const
 
 function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
@@ -96,6 +98,9 @@ function Sections({ initial }: { initial: Settings }) {
       </Section>
       <Section id="backups" title="Backups">
         <Backups version={imports} />
+      </Section>
+      <Section id="devices" title="Other devices">
+        <Devices />
       </Section>
     </>
   )

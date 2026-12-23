@@ -35,6 +35,17 @@ describe('card edit', () => {
     expect(change({ display: 'pöydälle' })).toMatchObject({ accept: ['pöydälle'], lemma: null, features: null, reject: [] })
   })
 
+  it('REQ-010 QA5-37 the pair under the rule goes when it shows the old answer, and stays when it does not', () => {
+    const pair = (b: string) => ({ a: 'pöytää', aGloss: null, b, bGloss: null })
+    const after = (b: string, display: string) => {
+      const next = readEdit({ ...taught, answer: { ...taught.answer, note: { text: 'On a surface: -lla.', contrast: pair(b) } } }, (name) => ({ ...filled, note: 'On a surface: -lla.', display })[name])
+      return next.ok && next.answer.note
+    }
+    expect(after('Kirja on pöydällä.', 'lattialla')).toEqual({ text: 'On a surface: -lla.', contrast: null })
+    expect(after('Kirja on tuolilla.', 'lattialla')).toEqual({ text: 'On a surface: -lla.', contrast: pair('Kirja on tuolilla.') })
+    expect(after('Kirja on pöydällä.', 'pöydällä')).toEqual({ text: 'On a surface: -lla.', contrast: pair('Kirja on pöydällä.') })
+  })
+
   it('REQ-010 a list the user has written in is taken as it stands', () => {
     expect(change({ display: 'pöydälle', accept: 'pöydällä\npöydälleni' }).accept).toEqual(['pöydälle', 'pöydällä', 'pöydälleni'])
   })

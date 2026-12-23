@@ -88,6 +88,7 @@ Order: (T5.1, T5.2) → T5.3, repeated until clean → T5.4
 | T5.3 | owners | Fix, then the same auditor checks again | No P0 or P1 open; every P2 fixed or listed |
 | T5.5 | orch | Filters by level, progress and order on Finnish, Words and English (REQ-027), asked for by the user during this phase | Unit and e2e tests; seen at 320, 390 and 1440px; the auditor has checked it |
 | T5.6 | orch | Asked for by the user during this phase: two files under Import that help to make one that fits, with level, note and examples (REQ-014), and icons in the bottom bar and on a few buttons | Unit and e2e tests; the auditor has checked it |
+| T5.7 | orch | Use from a phone, asked for by the user on 2026-12-24: sign-in, sessions, one outside address, the command `pnpm phone`, icons and manifest (REQ-028, D8, D17) | Unit and e2e tests; security review and auditor have checked it |
 | T5.4 | orch | README with setup, backup and keys; final requirement-by-requirement check | Every REQ has a passing test or is listed as not met |
 
 ## Content manifest
