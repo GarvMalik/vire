@@ -1,6 +1,6 @@
 /** Chapters, words, search and doubtful items: shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
-import { Cefr, Track } from './card'
+import { CardAnswer, CardPrompt, Cefr, Example, Track } from './card'
 import type { ChapterBody, Domain, NoteCard, NoteDetail, NoteKind, ReviewStatus } from './content'
 import type { Result } from './result'
 
@@ -99,6 +99,33 @@ export const StartCollectionInput = z.object({ id, started: z.boolean() })
 export const MarkDoubtInput = z.object({ id, note: z.string().trim().max(600).nullable() })
 export const ChooseVersionInput = z.object({ id, keep: z.enum(['mine', 'supplied']) })
 
+/** B4: inline editing of an item's fields and adding a card to an existing item. */
+export const EditNoteInput = z.object({
+  id,
+  lemma: z.string().trim().min(1).max(300),
+  pos: z.string().trim().max(100).nullable(),
+  cefr: Cefr.nullable(),
+  gloss: z.string().trim().max(600).nullable(),
+  nuance: z.string().trim().max(1200).nullable(),
+  spoken: z.string().trim().max(300).nullable(),
+  examples: z.array(Example).max(8),
+})
+export type EditNoteInput = z.input<typeof EditNoteInput>
+
+export const AddCardInput = z.object({
+  noteId: id,
+  mode: z.enum(['flip', 'typed']),
+  prompt: CardPrompt,
+  answer: CardAnswer,
+})
+export type AddCardInput = z.input<typeof AddCardInput>
+
+/** B3: soft-delete and undo for notes, cards, and user collections. */
+export const DeleteNoteResult = z.object({ id, cardsDeleted: z.number().int().min(0) })
+export type DeleteNoteResult = z.infer<typeof DeleteNoteResult>
+export const DeleteCollectionResult = z.object({ id, orphanedNotesDeleted: z.number().int().min(0) })
+export type DeleteCollectionResult = z.infer<typeof DeleteCollectionResult>
+
 /** The user's own chapters and decks (REQ-012). `text` becomes the idea of a chapter. */
 const own = { title: z.string().trim().min(1).max(200), cefr: Cefr.nullable(), text: z.string().trim().max(1200).nullable() }
 export const CreateCollectionInput = z.object({ kind: z.enum(['chapter', 'deck']), track: Track, ...own })
@@ -127,4 +154,18 @@ export interface LibraryApi {
   listDoubtful(): Promise<Result<DoubtfulHit[]>>
   /** Settles an item that has both an edit and a newer supplied version. Schedules are kept either way. */
   chooseVersion(args: { data: z.input<typeof ChooseVersionInput> }): Promise<Result<NoteView>>
+  /** B4: edits an item's lemma, gloss, level, nuance, spoken form, and examples, updating FTS5 atomically. */
+  editNote(args: { data: EditNoteInput }): Promise<Result<NoteView>>
+  /** B4: attaches a new card to an existing item. */
+  addCard(args: { data: AddCardInput }): Promise<Result<NoteView>>
+  /** B3: soft-deletes an item and its cards while keeping review_logs intact. */
+  deleteNote(args: { data: { id: string } }): Promise<Result<DeleteNoteResult>>
+  /** B3: restores a soft-deleted item and its cards. */
+  restoreNote(args: { data: { id: string } }): Promise<Result<NoteView>>
+  /** B3: soft-deletes a single card while keeping review_logs intact. */
+  deleteCard(args: { data: { id: string } }): Promise<Result<NoteView>>
+  /** B3: restores a soft-deleted card. */
+  restoreCard(args: { data: { id: string } }): Promise<Result<NoteView>>
+  /** B3: deletes a user-owned chapter or deck, soft-deleting any notes left with no collection. */
+  deleteCollection(args: { data: { id: string } }): Promise<Result<DeleteCollectionResult>>
 }

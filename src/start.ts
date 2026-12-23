@@ -2,7 +2,7 @@ import { createCsrfMiddleware, createMiddleware, createStart } from '@tanstack/r
 import { modeFromEnv, resolveDataDir } from '~/db/datadir.server'
 import { passGate } from '~/server/access-gate.server'
 import { readAccess, type Access } from '~/server/access.server'
-import { checkRequest, newNonce, securityHeaders, serverPort } from '~/server/request-guard.server'
+import { bodyExceedsLimit, checkRequest, newNonce, securityHeaders, serverPort } from '~/server/request-guard.server'
 
 /** Runs before everything: refuses foreign requests, asks for the password where one is set, then adds the headers and the CSP nonce. */
 const requestGuard = createMiddleware().server(async ({ next, request }) => {
@@ -31,6 +31,7 @@ const requestGuard = createMiddleware().server(async ({ next, request }) => {
 
   const verdict = checkRequest(request.method, request.headers, port, access?.host ?? null)
   if (!verdict.allowed) return protect(new Response('Forbidden', { status: verdict.status }))
+  if (await bodyExceedsLimit(request)) return protect(new Response('Payload Too Large', { status: 413 }))
 
   try {
     const answer = await passGate(request, { dir, access, nonce, clock: Date.now })

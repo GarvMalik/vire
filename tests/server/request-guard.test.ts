@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { checkRequest, contentSecurityPolicy, newNonce, serverPort } from '~/server/request-guard.server'
+import { bodyExceedsLimit, checkRequest, contentSecurityPolicy, newNonce, serverPort } from '~/server/request-guard.server'
 
 const port = 4310
 const own = `127.0.0.1:${port}`
@@ -41,6 +41,19 @@ describe('REQ-019 request guard', () => {
     const post = (length: number) => checkRequest('POST', new Headers({ host: own, 'sec-fetch-site': 'same-origin', 'content-length': String(length) }), port)
     expect(post(400_000_000)).toEqual({ allowed: true })
     expect(post(5_000_000_000)).toEqual({ allowed: false, status: 413 })
+  })
+  it('REQ-6101 rejects a chunked POST body without content-length when bytes exceed the limit', async () => {
+    const stream = new ReadableStream<Uint8Array>({
+      start(controller) {
+        controller.enqueue(new Uint8Array(64))
+        controller.enqueue(new Uint8Array(64))
+        controller.close()
+      },
+    })
+    const req = new Request(`http://${own}/_serverFn/test`, { method: 'POST', body: stream, duplex: 'half' } as RequestInit)
+    expect(await bodyExceedsLimit(req, 100)).toBe(true)
+    const small = new Request(`http://${own}/_serverFn/test`, { method: 'POST', body: new ReadableStream({ start(c) { c.enqueue(new Uint8Array(20)); c.close() } }), duplex: 'half' } as RequestInit)
+    expect(await bodyExceedsLimit(small, 100)).toBe(false)
   })
   it('allows no other method', () => {
     for (const method of ['PUT', 'PATCH', 'DELETE', 'OPTIONS']) {

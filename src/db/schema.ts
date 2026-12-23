@@ -287,3 +287,24 @@ export const settings = sqliteTable(
   { key: text('key').primaryKey(), value: text('value').notNull() },
   (t) => [check('settings_value_json', json(t.value))],
 )
+
+/** Local undo history for imports (B3). Not exported in JSON v1 snapshots. */
+export const importBatches = sqliteTable(
+  'import_batches',
+  {
+    id: text('id').primaryKey(),
+    name: text('name').notNull(),
+    kind: text('kind', { enum: ['vire', 'csv', 'anki'] }).notNull(),
+    noteIds: text('note_ids').notNull(),
+    cardIds: text('card_ids').notNull(),
+    collectionIds: text('collection_ids').notNull(),
+    createdAt: integer('created_at').notNull(),
+    undoneAt: integer('undone_at'),
+  },
+  (t) => [
+    check('import_batches_kind', sql`${t.kind} IN ('vire', 'csv', 'anki')`),
+    check('import_batches_notes_json', json(t.noteIds)),
+    check('import_batches_cards_json', json(t.cardIds)),
+    check('import_batches_collections_json', json(t.collectionIds)),
+  ],
+)

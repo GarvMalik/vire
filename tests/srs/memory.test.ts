@@ -15,7 +15,7 @@ import { simulateLoad, typicalInterval, type SimulatedCard, type SimulationInput
 import { calibration, forecast, S90_EDGES } from '~/lib/srs/stats'
 import { DAY_MS, studyDayOf } from '~/lib/shared/day'
 import { DEFAULT_SETTINGS, type Grade } from '~/lib/shared/scheduling'
-import { at, cardRow, cleanUp, grade, MINUTE, rows, seeded, start, undo, unwrap } from './helpers'
+import { at, cardRow, cleanUp, grade, MINUTE, openTest, rows, seeded, start, undo, unwrap } from './helpers'
 
 // Whole histories are written and fitted here, which is slow beside other test files on a busy machine.
 vi.setConfig({ testTimeout: 60_000 })
@@ -336,4 +336,18 @@ describe('personal weights', () => {
     expect(result.fitted?.logLoss).toBeGreaterThan(0)
     expect(ticks).toBeGreaterThan(0)
   }, 60_000)
+
+  it('REQ-6106 B9 persists an unaccepted personal weights fit across database restarts', async () => {
+    const db = await seeded()
+    await history(db, 30)
+    const report = unwrap(await memory.fitWeights(db, null, LATER))
+    expect(await count(db, "SELECT count(*) AS n FROM settings WHERE key = 'pending_weight_fit'")).toBe(1)
+    const dir = db.dir
+    await db.close(LATER + MINUTE)
+    const reopened = await openTest(dir, LATER + 2 * MINUTE)
+    const view = unwrap(await memory.acceptFit(reopened, { fitId: report.fitId, moveDueDates: false }, LATER + 2 * MINUTE))
+    expect(view.sets).toHaveLength(1)
+    expect(view.sets[0]?.active).toBe(true)
+    expect(await count(reopened, "SELECT count(*) AS n FROM settings WHERE key = 'pending_weight_fit'")).toBe(0)
+  })
 })

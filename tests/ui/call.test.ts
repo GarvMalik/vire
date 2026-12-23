@@ -51,4 +51,10 @@ describe('REQ-028 a request that fails', () => {
     expect(await all).toEqual([ok(2), ok(2)])
     expect(asked()).toBe(1)
   })
+
+  it('REQ-6106 B8 times out a hung request and reports an unavailable error instead of hanging forever', async () => {
+    const hung = () => new Promise<ReturnType<typeof ok<number>>>(() => {})
+    const result = await call(hung, { timeoutMs: 30 })
+    expect(result).toMatchObject({ ok: false, error: { code: 'unavailable' } })
+  })
 })

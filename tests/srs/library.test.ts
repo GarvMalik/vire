@@ -109,3 +109,86 @@ describe('doubtful items', () => {
     expect(await library.getNote(db, { id: 'x' }, at(1))).toMatchObject({ ok: false, error: { code: 'invalid' } })
   })
 })
+
+describe('REQ-6107 CRUD and B3/B4 regressions', () => {
+  it('REQ-6106 REQ-6107 B4 edits a note inline (lemma, gloss, level, nuance, examples) and updates FTS5', async () => {
+    const db = await loaded()
+    const [hit] = (await list(db, 'kirja')).hits
+    const before = unwrap(await library.getNote(db, { id: hit!.id }, at(1)))
+    const edited = unwrap(
+      await library.editNote(
+        db,
+        {
+          id: before.id,
+          lemma: 'lukusali',
+          pos: 'noun',
+          cefr: 'A2.1',
+          gloss: 'reading room',
+          nuance: 'Updated nuance note.',
+          spoken: 'lukusali',
+          examples: [{ standard: 'Menen lukusaliin.', spoken: 'Mä meen lukusaliin.', regional: null, gloss: 'I am going to the reading room.' }],
+        },
+        at(2),
+      ),
+    )
+    expect(edited).toMatchObject({ lemma: 'lukusali', gloss: 'reading room', cefr: 'A2.1', edited: true })
+    expect(edited.detail.nuance).toBe('Updated nuance note.')
+    expect(edited.detail.examples[0]?.standard).toBe('Menen lukusaliin.')
+    // FTS5 index reflects the new lemma and gloss immediately, and no longer matches the old lemma.
+    expect((await list(db, 'lukusali')).hits.map((h) => h.id)).toContain(before.id)
+    expect((await list(db, 'reading room')).hits.map((h) => h.id)).toContain(before.id)
+    expect((await list(db, 'kirja')).hits.map((h) => h.id)).not.toContain(before.id)
+  })
+
+  it('REQ-6106 REQ-6107 B4 adds a new card to an existing note', async () => {
+    const db = await loaded()
+    const [hit] = (await list(db, 'kirja')).hits
+    const before = unwrap(await library.getNote(db, { id: hit!.id }, at(1)))
+    const added = unwrap(
+      await library.addCard(
+        db,
+        {
+          noteId: before.id,
+          mode: 'flip',
+          prompt: { lang: 'fi', instruction: 'What does this mean?', text: 'Luen kirjaa.', cue: null, gloss: null },
+          answer: { lang: 'en', display: 'I am reading a book.', accept: ['I am reading a book.'], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
+        },
+        at(2),
+      ),
+    )
+    expect(added.cards.length).toBe(before.cards.length + 1)
+    expect(added.edited).toBe(true)
+    expect(added.cards.at(-1)?.prompt.text).toBe('Luen kirjaa.')
+  })
+
+  it('REQ-6106 REQ-6107 B3 soft-deletes and restores a card and a note while syncing FTS5 and preserving review_logs', async () => {
+    const db = await loaded()
+    const [hit] = (await list(db, 'kirja')).hits
+    const note = unwrap(await library.getNote(db, { id: hit!.id }, at(1)))
+    const cardId = note.cards[0]!.id
+    // Delete card and restore card.
+    const afterCardDel = unwrap(await library.deleteCard(db, { id: cardId }, at(2)))
+    expect(afterCardDel.cards.some((c) => c.id === cardId)).toBe(false)
+    const afterCardRest = unwrap(await library.restoreCard(db, { id: cardId }, at(2)))
+    expect(afterCardRest.cards.some((c) => c.id === cardId)).toBe(true)
+
+    // Delete note: hidden from getNote and FTS5, then restored cleanly.
+    const del = unwrap(await library.deleteNote(db, { id: note.id }, at(3)))
+    expect(del.cardsDeleted).toBe(note.cards.length)
+    expect((await library.getNote(db, { id: note.id }, at(3))).ok).toBe(false)
+    expect((await list(db, 'kirja')).hits.map((h) => h.id)).not.toContain(note.id)
+    const restored = unwrap(await library.restoreNote(db, { id: note.id }, at(4)))
+    expect(restored.cards.length).toBe(note.cards.length)
+    expect((await list(db, 'kirja')).hits.map((h) => h.id)).toContain(note.id)
+  })
+
+  it('REQ-6106 REQ-6107 B3 deletes a user collection and refuses deleting supplied collections', async () => {
+    const db = await loaded()
+    const supplied = unwrap(await library.listCollections(db, null, at(1)))[0]!
+    expect((await library.deleteCollection(db, { id: supplied.id }, at(2))).ok).toBe(false)
+    const own = unwrap(await library.createCollection(db, { kind: 'deck', track: 'fi', title: 'Temp deck', cefr: null, text: null }, at(2)))
+    const res = unwrap(await library.deleteCollection(db, { id: own.id }, at(3)))
+    expect(res.id).toBe(own.id)
+    expect(unwrap(await library.listCollections(db, null, at(3))).some((c) => c.id === own.id)).toBe(false)
+  })
+})

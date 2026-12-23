@@ -9,8 +9,10 @@ import { z } from 'zod'
 import { CardAnswer, CardPrompt, type Cefr, type Track } from '../lib/shared/card'
 import { ChapterBody, type Domain, type NoteKind, type ReviewStatus } from '../lib/shared/content'
 import {
+  AddCardInput,
   ChooseVersionInput,
   CreateCollectionInput,
+  EditNoteInput,
   IdInput,
   ListNotesInput,
   MarkDoubtInput,
@@ -21,6 +23,8 @@ import {
   StartCollectionInput,
   type ChapterView,
   type CollectionSummary,
+  type DeleteCollectionResult,
+  type DeleteNoteResult,
   type Filters,
   type ConfusionSetView,
   type DoubtfulHit,
@@ -33,7 +37,7 @@ import type { SchedulerState } from '../lib/shared/scheduling'
 import type { Scheduler } from '../lib/srs/scheduler'
 import { stageOf } from '../lib/srs/stage'
 import { applyPending } from './content.server'
-import { NoteData, PackBody, PendingUpdate, readJson, writeJson } from './json.server'
+import { NoteData, noteData, PackBody, PendingUpdate, readJson, writeJson } from './json.server'
 import type { Db } from './open.server'
 import * as repo from './repo.server'
 import { badInput, guard as guardFor, schedulerFor } from './service.server'
@@ -336,7 +340,7 @@ function filtered(conn: repo.Conn, ids: readonly string[], only: SQL): Promise<H
 }
 
 const matching = async (conn: repo.Conn, table: 'search_words' | 'search_parts', match: string): Promise<string[]> => {
-  const index = sql.raw(table)
+  const index = sql.identifier(table)
   const rows = await conn.all<{ id: string }>(
     sql`SELECT note_id AS id FROM ${index} WHERE ${index} MATCH ${match} ORDER BY bm25(${index}, 0.0, 10.0, 1.0)`,
   )
@@ -517,6 +521,7 @@ export function markDoubt(db: Db, input: z.input<typeof MarkDoubtInput>, now: nu
   })
 }
 
+
 export function listDoubtful(db: Db, _input: unknown, _now: number): Promise<Result<DoubtfulHit[]>> {
   return guard(async () => {
     const rows = await hits(db.orm, sql`FROM notes n WHERE (n.doubt_note IS NOT NULL OR (n.author_doubt IS NOT NULL AND n.origin = 'supplied')) AND n.deleted_at IS NULL ORDER BY n.lemma COLLATE NOCASE, n.id`)
@@ -541,5 +546,190 @@ export function chooseVersion(db: Db, input: z.input<typeof ChooseVersionInput>,
       }),
     )
     return viewOf(db.orm, id)
+  })
+}
+
+// ---- B3 & B4: inline note edit, add card, soft delete & undo (REQ-6107) ----
+
+export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = EditNoteInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id, lemma, pos, cefr, gloss, nuance, spoken, examples } = parsed.data
+    const updated = await db.write(now, async () => {
+      const existing = await db.orm
+        .select()
+        .from(t.notes)
+        .where(and(eq(t.notes.id, id), isNull(t.notes.deletedAt)))
+        .get()
+      if (!existing) return false
+      const prev = readJson(NoteData, existing.data)
+      const lemmaChanged = lemma.trim().toLowerCase() !== existing.lemma.trim().toLowerCase()
+      const detail = {
+        ...prev.detail,
+        ...(lemmaChanged ? { forms: [] } : {}),
+        nuance: nuance || null,
+        spoken: spoken || null,
+        examples,
+      }
+      const nextData = noteData(gloss || null, detail)
+      await db.orm
+        .update(t.notes)
+        .set({
+          lemma,
+          pos: pos || null,
+          cefr,
+          data: writeJson(NoteData, nextData),
+          editedAt: now,
+        })
+        .where(and(eq(t.notes.id, id), isNull(t.notes.deletedAt)))
+      return true
+    })
+    return updated ? viewOf(db.orm, id) : noNote()
+  })
+}
+
+export function addCard(db: Db, input: z.input<typeof AddCardInput>, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = AddCardInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { noteId, mode, prompt, answer } = parsed.data
+    const { scheduler } = await schedulerFor(db.orm)
+    const state = scheduler.newState(now)
+    const added = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const note = await tx
+          .select({ id: t.notes.id })
+          .from(t.notes)
+          .where(and(eq(t.notes.id, noteId), isNull(t.notes.deletedAt)))
+          .get()
+        if (!note) return false
+        const last = await tx.get<{ n: number }>(sql`SELECT coalesce(max(place), -1) AS n FROM cards WHERE note_id = ${noteId}`)
+        await tx.insert(t.cards).values({
+          ...state,
+          id: uuidv7(),
+          noteId,
+          mode,
+          prompt: writeJson(CardPrompt, prompt),
+          answer: writeJson(CardAnswer, answer),
+          place: (last?.n ?? -1) + 1,
+        })
+        await tx.update(t.notes).set({ editedAt: now }).where(eq(t.notes.id, noteId))
+        return true
+      }),
+    )
+    return added ? viewOf(db.orm, noteId) : noNote()
+  })
+}
+
+export function deleteNote(db: Db, input: { id: string }, now: number): Promise<Result<DeleteNoteResult>> {
+  return guard(async () => {
+    const parsed = IdInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id } = parsed.data
+    const res = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const note = await tx
+          .select({ id: t.notes.id })
+          .from(t.notes)
+          .where(and(eq(t.notes.id, id), isNull(t.notes.deletedAt)))
+          .get()
+        if (!note) return null
+        await tx.update(t.notes).set({ deletedAt: now }).where(eq(t.notes.id, id))
+        const cards = await tx.update(t.cards).set({ deletedAt: now }).where(and(eq(t.cards.noteId, id), isNull(t.cards.deletedAt)))
+        return { id, cardsDeleted: cards.rowsAffected }
+      }),
+    )
+    return res ? ok(res) : noNote()
+  })
+}
+
+export function restoreNote(db: Db, input: { id: string }, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = IdInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id } = parsed.data
+    const restored = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const note = await tx.select({ id: t.notes.id, deletedAt: t.notes.deletedAt }).from(t.notes).where(eq(t.notes.id, id)).get()
+        if (!note) return false
+        if (note.deletedAt === null) return true
+        await tx.update(t.notes).set({ deletedAt: null }).where(eq(t.notes.id, id))
+        await tx
+          .update(t.cards)
+          .set({ deletedAt: null })
+          .where(and(eq(t.cards.noteId, id), sql`${t.cards.deletedAt} >= ${note.deletedAt}`))
+        return true
+      }),
+    )
+    return restored ? viewOf(db.orm, id) : noNote()
+  })
+}
+
+export function deleteCard(db: Db, input: { id: string }, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = IdInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id } = parsed.data
+    const noteId = await db.write(now, async () => {
+      const card = await db.orm
+        .select({ id: t.cards.id, noteId: t.cards.noteId })
+        .from(t.cards)
+        .where(and(eq(t.cards.id, id), isNull(t.cards.deletedAt)))
+        .get()
+      if (!card) return null
+      await db.orm.update(t.cards).set({ deletedAt: now }).where(eq(t.cards.id, id))
+      return card.noteId
+    })
+    return noteId ? viewOf(db.orm, noteId) : fail('not_found', 'That card is no longer there.')
+  })
+}
+
+export function restoreCard(db: Db, input: { id: string }, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = IdInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id } = parsed.data
+    const noteId = await db.write(now, async () => {
+      const card = await db.orm.select({ id: t.cards.id, noteId: t.cards.noteId }).from(t.cards).where(eq(t.cards.id, id)).get()
+      if (!card) return null
+      await db.orm.update(t.cards).set({ deletedAt: null }).where(eq(t.cards.id, id))
+      return card.noteId
+    })
+    return noteId ? viewOf(db.orm, noteId) : fail('not_found', 'That card is no longer there.')
+  })
+}
+
+export function deleteCollection(db: Db, input: { id: string }, now: number): Promise<Result<DeleteCollectionResult>> {
+  return guard(async () => {
+    const parsed = IdInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id } = parsed.data
+    return db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const col = await tx.select().from(t.collections).where(eq(t.collections.id, id)).get()
+        if (!col) return noCollection()
+        if (col.origin !== 'user') return fail('invalid', 'Supplied chapters and decks cannot be deleted.')
+        const members = await tx.select({ noteId: t.collectionNotes.noteId }).from(t.collectionNotes).where(eq(t.collectionNotes.collectionId, id))
+        await tx.delete(t.confusionMembers).where(eq(t.confusionMembers.collectionId, id))
+        await tx.delete(t.collectionNotes).where(eq(t.collectionNotes.collectionId, id))
+        let orphanedNotesDeleted = 0
+        for (const { noteId } of members) {
+          const other = await tx
+            .select({ collectionId: t.collectionNotes.collectionId })
+            .from(t.collectionNotes)
+            .where(eq(t.collectionNotes.noteId, noteId))
+            .limit(1)
+            .get()
+          if (!other) {
+            const removed = await tx.update(t.notes).set({ deletedAt: now }).where(and(eq(t.notes.id, noteId), isNull(t.notes.deletedAt)))
+            if (removed.rowsAffected > 0) orphanedNotesDeleted++
+            await tx.update(t.cards).set({ deletedAt: now }).where(and(eq(t.cards.noteId, noteId), isNull(t.cards.deletedAt)))
+          }
+        }
+        await tx.delete(t.collections).where(eq(t.collections.id, id))
+        return ok({ id, orphanedNotesDeleted })
+      }),
+    )
   })
 }

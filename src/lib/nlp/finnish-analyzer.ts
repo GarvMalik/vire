@@ -44,6 +44,7 @@ function unreported(raw: string): Record<string, string> {
 }
 
 async function load(): Promise<FinnishAnalyzer> {
+  if (typeof window !== 'undefined') throw new Error('Voikko analyzer is strictly server-only (REQ-6103).')
   const { Voikko } = await import('@yongsk0066/voikko')
   const voikko = await Voikko.init()
   return {

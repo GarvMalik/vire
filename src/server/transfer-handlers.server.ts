@@ -3,7 +3,7 @@ import { reviewsNewerThan } from '~/db/backup.server'
 import { syncContent } from '~/db/content.server'
 import * as transfer from '~/db/transfer-service.server'
 import { fail, ok } from '~/lib/shared/result'
-import { BackupInput, PreviewImportInput, RestoreInput, RunImportInput } from '~/lib/shared/transfer'
+import { BackupInput, PreviewImportInput, RestoreInput, RunImportInput, UndoImportInput } from '~/lib/shared/transfer'
 import { withDb, withDbAlone } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
@@ -12,6 +12,8 @@ export const makeBackup = handleNoInput('makeBackup', () => withDb((db, now) => 
 export const previewImport = handle('previewImport', PreviewImportInput, (input) => withDb((db, now) => transfer.previewImport(db, input, now)))
 export const runImport = handle('runImport', RunImportInput, (input) => withDb((db, now) => transfer.runImport(db, input, now)))
 export const previewRestore = handle('previewRestore', BackupInput, (input) => withDb((db, now) => transfer.previewRestore(db, input, now)))
+export const listImportBatches = handleNoInput('listImportBatches', () => withDb((db, now) => transfer.listImportBatches(db, null, now)))
+export const undoImport = handle('undoImport', UndoImportInput, (input) => withDb((db, now) => transfer.undoImport(db, input, now)))
 
 const logFailure = (fn: string, error: unknown) => console.error(JSON.stringify({ fn, name: error instanceof Error ? error.name : 'unknown', code: 'internal' }))
 

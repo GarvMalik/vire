@@ -58,6 +58,8 @@ export type TodayView = {
   contrast: ContrastOffer[]
   /** Cards flagged as leeches and not yet dealt with. */
   leeches: number
+  /** Non-null if supplied course content failed to sync at startup (B7). */
+  contentSyncWarning?: string | null
 }
 
 export type ContrastOffer = { setId: string; title: string; track: Track; cards: number }

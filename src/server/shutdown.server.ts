@@ -2,15 +2,44 @@
  * Leaving cleanly. This module imports nothing, so that it can be loaded when the server starts, and
  * it finds the database through globalThis because it may be bundled more than once.
  */
+type GateLike = { users: number; closed: Promise<void> | undefined; drained: (() => void) | undefined }
 const store = globalThis as typeof globalThis & {
   vireDb?: Promise<{ close(): Promise<void> }> | undefined
+  vireGate?: GateLike
   vireWatchingOutput?: boolean
 }
 
-export async function closeDb(): Promise<void> {
+/** Drains in-flight DB requests (bounded by `drainMs`), then checkpoints WAL and closes the client (REQ-6105). */
+export async function closeDb(drainMs = 1500): Promise<void> {
   const held = store.vireDb
+  if (!held) return
+  const gate = store.vireGate
+  if (gate && !gate.closed) {
+    let release = () => {}
+    gate.closed = new Promise<void>((resolve) => (release = resolve))
+    if (gate.users > 0) {
+      await new Promise<void>((resolve) => {
+        const timer = setTimeout(resolve, drainMs)
+        const prev = gate.drained
+        gate.drained = () => {
+          clearTimeout(timer)
+          prev?.()
+          resolve()
+        }
+      })
+    }
+    store.vireDb = undefined
+    try {
+      await (await held.catch(() => undefined))?.close()
+    } finally {
+      gate.drained = undefined
+      gate.closed = undefined
+      release()
+    }
+    return
+  }
   store.vireDb = undefined
-  await (await held?.catch(() => undefined))?.close()
+  await (await held.catch(() => undefined))?.close()
 }
 
 /**
@@ -27,7 +56,7 @@ export function exitWhenOutputIsLost(): void {
     leaving = true
     // A write that never finishes must not keep the process. The lock is removed on any exit.
     setTimeout(() => process.exit(1), 2000).unref()
-    void closeDb().finally(() => process.exit(1))
+    void closeDb(500).finally(() => process.exit(1))
   }
   // `on`, not `once`: every later failed write needs a listener too.
   process.stdout.on('error', leave)

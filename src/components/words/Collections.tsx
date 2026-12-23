@@ -93,8 +93,28 @@ const noun = (view: Pick<ChapterView, 'kind'>) => (view.kind === 'chapter' ? 'ch
 
 /** The controls on a chapter or deck of the learner's own. */
 export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged: () => void }) {
-  const [open, setOpen] = useState<'change' | 'items' | 'sets' | null>(null)
-  const close = () => setOpen(null)
+  const navigate = useNavigate()
+  const [open, setOpen] = useState<'change' | 'items' | 'sets' | 'delete' | null>(null)
+  const [deleteError, setDeleteError] = useState('')
+  const [deleting, setDeleting] = useState(false)
+  const close = () => {
+    setDeleteError('')
+    setOpen(null)
+  }
+  const remove = async () => {
+    if (deleting) return
+    setDeleting(true)
+    setDeleteError('')
+    const result = await call(() => libraryApi.deleteCollection({ data: { id: view.id } }))
+    setDeleting(false)
+    if (!result.ok) return setDeleteError(result.error.message)
+    close()
+    if (view.kind === 'chapter') void navigate({ to: '/finnish' })
+    else {
+      onChanged()
+      void navigate({ to: view.track === 'fi' ? '/words' : '/decks' })
+    }
+  }
   return (
     <div className="mb-4 flex flex-wrap gap-x-4 gap-y-3">
       <Button variant="secondary" onClick={() => setOpen('items')}>
@@ -106,6 +126,7 @@ export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged:
       <Button variant="secondary" onClick={() => setOpen('sets')}>
         Contrast sets
       </Button>
+      <Button onClick={() => setOpen('delete')}>Delete {noun(view)}</Button>
       {open === 'change' && (
         <Dialog title={`Change the ${noun(view)}`} onClose={close}>
           <CollectionForm
@@ -130,6 +151,26 @@ export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged:
       {open === 'sets' && (
         <Dialog title="Contrast sets" onClose={close}>
           <Sets collection={view} />
+        </Dialog>
+      )}
+      {open === 'delete' && (
+        <Dialog title={`Delete ${noun(view)}`} onClose={() => !deleting && close()}>
+          <p className="type-body">
+            Delete “{view.title}”? Items that belong only to this {noun(view)} will also be deleted. Your review history is kept.
+          </p>
+          {deleteError && (
+            <p role="alert" className="mt-2 type-body text-terracotta">
+              {deleteError}
+            </p>
+          )}
+          <div className="mt-4 flex flex-wrap gap-4">
+            <Button variant="secondary" data-first-focus aria-disabled={deleting} onClick={() => !deleting && close()}>
+              Cancel
+            </Button>
+            <Button variant="secondary" aria-disabled={deleting} onClick={() => void remove()}>
+              Confirm delete
+            </Button>
+          </div>
         </Dialog>
       )}
     </div>

@@ -4,7 +4,7 @@
  * Previews are reads, but POST, so that a file never travels in a URL.
  */
 import { createServerFn } from '@tanstack/react-start'
-import type { BackupInput, PreviewImportInput, RestoreInput, RunImportInput } from '~/lib/shared/transfer'
+import type { BackupInput, PreviewImportInput, RestoreInput, RunImportInput, UndoImportInput } from '~/lib/shared/transfer'
 import * as handlers from './transfer-handlers.server'
 import { unchecked } from './server-fn.server'
 
@@ -29,3 +29,10 @@ export const previewRestore = createServerFn({ method: 'POST' })
 export const restoreBackup = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof RestoreInput>)
   .handler(handlers.restoreBackup)
+
+export const listImportBatches = createServerFn({ method: 'GET' })
+  .handler(handlers.listImportBatches)
+
+export const undoImport = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof UndoImportInput>)
+  .handler(handlers.undoImport)

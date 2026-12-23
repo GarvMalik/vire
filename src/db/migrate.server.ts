@@ -19,6 +19,14 @@ export const EXPECTED_TRIGGERS = [
 
 export const connect = (file: string): Client => createClient({ url: pathToFileURL(file).href, timeout: 5000 })
 
+/** Mandatory SQLite connection PRAGMAs for every opened live database (REQ-6104). */
+export async function configureConnection(client: Client): Promise<void> {
+  await client.execute('PRAGMA journal_mode = WAL')
+  await client.execute('PRAGMA synchronous = NORMAL')
+  await client.execute('PRAGMA foreign_keys = ON')
+  await client.execute('PRAGMA busy_timeout = 5000')
+}
+
 /**
  * From source the folder is next to this file. In the production build it is found beside the
  * server bundle (.output/server/migrations) or in the repository that the build sits in.

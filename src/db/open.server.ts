@@ -1,5 +1,5 @@
 /** Opening the database: one folder, one instance, one write queue, checked before use. */
-import { existsSync, statSync } from 'node:fs'
+import { existsSync, rmSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Client } from '@libsql/client'
 import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
@@ -8,7 +8,7 @@ import { syncContent } from './content.server'
 import { modeFromEnv, resolveDataDir, type Mode } from './datadir.server'
 import { DataError, explain, restoreCommands, UntouchedError } from './errors.server'
 import { acquireLock } from './lock.server'
-import { connect, migrateAndCheck, migrationsFolder, pendingMigrations, rehearseMigration } from './migrate.server'
+import { configureConnection, connect, migrateAndCheck, migrationsFolder, pendingMigrations, rehearseMigration } from './migrate.server'
 
 export { DataError }
 
@@ -33,12 +33,18 @@ export type Db = {
   readonly dir: string
   readonly client: Client
   readonly orm: LibSQLDatabase
+  /** Set if supplied content sync failed at startup so the interface can warn the learner (B7). */
+  readonly contentSyncWarning: string | null
   /** Runs writes one at a time. Makes the study day's backup before the first one. */
   write<T>(now: number, work: () => Promise<T>): Promise<T>
   backup(what: BackupKind, now: number): Promise<string>
   restore(file: string, now: number): Promise<void>
-  /** Refreshes the start copy if anything was written since the last copy, then closes. */
+  /** Refreshes the start copy if anything was written since the last copy, checkpoints WAL, and closes. */
   close(now?: number): Promise<void>
+}
+
+export function cleanScratch(dir: string): void {
+  rmSync(join(dir, '.scratch'), { recursive: true, force: true })
 }
 
 export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
@@ -50,6 +56,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
 
   const start = async (): Promise<Client> => {
     recoverRestore(dir)
+    cleanScratch(dir)
     const file = join(dir, DB_FILE)
     const existed = existsSync(file) && statSync(file).size > 0
     const missing = `There is no database in ${dir}, but there are copies of one. Vire will not start empty.`
@@ -65,7 +72,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
       }
       const { pending, hasData } = await pendingMigrations(client, folder)
       if (!hasData && hasCopies(dir)) throw new DataError(missing)
-      await client.execute('PRAGMA journal_mode = WAL')
+      await configureConnection(client)
       if (pending > 0 && hasData) {
         await rehearseMigration(client, dir, folder)
         await makeBackup(dir, { kind: 'change', reason: 'migration' }, now)
@@ -115,6 +122,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   }
 
   let closing: Promise<void> | undefined
+  let contentSyncWarning: string | null = null
 
   const db: Db = {
     mode,
@@ -124,6 +132,9 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
     },
     get orm() {
       return orm
+    },
+    get contentSyncWarning() {
+      return contentSyncWarning
     },
     write: (at, work) =>
       queued(async () => {
@@ -149,6 +160,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
           await restoreFiles(dir, source, folder, at)
         } finally {
           client = connect(join(dir, DB_FILE))
+          await configureConnection(client)
           orm = drizzle(client)
           unsaved = true
         }
@@ -157,10 +169,14 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   }
 
   try {
-    await syncContent(db, now, options.contentDir)
+    const report = await syncContent(db, now, options.contentDir)
+    if (report.status === 'failed' || report.broken.length > 0) {
+      contentSyncWarning = 'Some supplied course content could not be loaded at startup. Your existing study data is safe.'
+    }
   } catch (error) {
     // The sync is one transaction, so nothing is half done. Studying what is there beats not starting.
     console.error('content: the supplied content could not be loaded:', error instanceof Error ? error.name : 'unknown error')
+    contentSyncWarning = 'Supplied course updates could not be loaded at startup. Your existing study data is safe.'
   }
   return db
 
@@ -172,9 +188,15 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
         // The data is safe in the database itself, so closing goes on.
         console.error('copy at close failed:', error instanceof Error ? error.name : 'unknown error')
       }
+      try {
+        await client.execute('PRAGMA wal_checkpoint(TRUNCATE)')
+      } catch {
+        // Best-effort checkpoint during shutdown; WAL recovery handles any remaining frames.
+      }
     })
     closed = true
     client.close()
+    cleanScratch(dir)
     release()
   }
 }

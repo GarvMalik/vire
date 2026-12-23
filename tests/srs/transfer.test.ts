@@ -109,7 +109,7 @@ describe('export and import', () => {
       expect(columnNames(table).sort(), name).toEqual(real)
     }
     const every = await rows<{ name: string }>(db, "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'search%' AND name NOT LIKE 'sqlite%' AND name NOT LIKE '\\_\\_%' ESCAPE '\\'")
-    expect(every.map((r) => r.name).sort()).toEqual([...EXPORTED_TABLES.map(tableName), 'audio_assets'].sort())
+    expect(every.map((r) => r.name).sort()).toEqual([...EXPORTED_TABLES.map(tableName), 'audio_assets', 'import_batches'].sort())
   })
 
   it('REQ-014 gives back identical rows in an empty database, whatever the text', async () => {
@@ -403,5 +403,31 @@ describe('backups', () => {
     expect(unwrap(await transfer.previewRestore(db, { name: manual!.name }, at(2))).newer).toBe(1)
     expect((await transfer.previewRestore(db, { name: `../${randomUUID()}` }, at(2))).ok).toBe(false)
     expect((await transfer.previewRestore(db, { name: join(db.dir, 'vire.db') }, at(2))).ok).toBe(false)
+  })
+
+  it('REQ-6106 B6 marks CSV/Anki imported notes as needs-review rather than reviewed', async () => {
+    const db = await openTest()
+    await importFile(db, 'front,back\ntalo,house\n', 'words.csv', 'Imported deck')
+    const [note] = await rows<{ review_status: string }>(db, "SELECT review_status FROM notes WHERE lemma = 'talo'")
+    expect(note?.review_status).toBe('needs-review')
+  })
+
+  it('REQ-6106 B3 undoes an import batch without losing reviews made afterwards on other cards', async () => {
+    const db = await seeded()
+    const imported = await importFile(db, 'front,back\nkissa,cat\nkoira,dog\n', 'animals.csv', 'Animals')
+    expect(imported.done.batchId).toBeTruthy()
+    // Review an existing seeded card AFTER the import.
+    await grade(db, await start(db, at(2)), 3, at(2))
+    const batches = unwrap(await transfer.listImportBatches(db, null, at(2)))
+    expect(batches).toHaveLength(1)
+    expect(batches[0]?.id).toBe(imported.done.batchId)
+    const undone = unwrap(await transfer.undoImport(db, { id: imported.done.batchId! }, at(3)))
+    expect(undone).toEqual({ notesRemoved: 2, cardsRemoved: 2 })
+    // Imported notes are soft-deleted and hidden from FTS5, while the later review is 100% preserved.
+    const active = await rows<{ n: number }>(db, "SELECT count(*) AS n FROM notes WHERE lemma IN ('kissa', 'koira') AND deleted_at IS NULL")
+    expect(active[0]?.n).toBe(0)
+    const reviews = await rows<{ n: number }>(db, 'SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL')
+    expect(reviews[0]?.n).toBe(1)
+    expect(unwrap(await transfer.listImportBatches(db, null, at(3)))).toHaveLength(0)
   })
 })

@@ -1,0 +1,31 @@
+# Vire: Agent Engineering Guide
+
+Vire is a local-first, keyboard-first spaced-repetition study application for Finnish (A1-C2, standard kirjakieli and spoken puhekieli) and precise English (C1-C2). It runs locally on Node with TanStack Start, Nitro 3, Drizzle ORM, `@libsql/client`, `ts-fsrs` (FSRS-7), `@yongsk0066/voikko`, AI SDK 7, and Tailwind CSS v4.
+
+`CLAUDE.md` and `.claude/` remain intact as historical project references. For Antigravity sessions, modular domain rules live in `.agents/rules/*.md` and repeatable verification workflows live in `.agents/skills/*/SKILL.md`.
+
+## Authoritative Project Docs
+
+- Upgrade plan & delta reconciliation: `docs/PHASE_6_IMPLEMENTATION_PLAN.md`
+- Requirements: `specs/requirements.md`
+- Architecture & decision records: `specs/architecture.md`
+- Design system: `DESIGN.md`
+- Content authoring rules: `docs/content-guide.md` (edit `curriculum/`, never generated JSON in `src/content/` directly)
+- Third-party licensing: `THIRD_PARTY_LICENSES.md`
+
+## Core Commands
+
+- `pnpm check`: runs `typecheck`, `lint`, `test:unit`, `audit:ui`, and `content:check` together.
+- `pnpm build` and `pnpm test:build`: production Nitro build plus smoke, loopback, CVE, and client-bundle leak checks.
+- `pnpm test:e2e`: Playwright end-to-end and `@axe-core/playwright` WCAG 2.2 AA suite.
+- `pnpm content:compose` and `pnpm content:check`: regenerate `src/content/` from `curriculum/` and validate written Finnish with Voikko.
+
+## Non-Negotiable Invariants
+
+1. **Append-only review history:** `review_logs` rows are never deleted or overwritten; undo marks `rolled_back_at`, and Memory-Only Reset increments `study_epochs` without dropping triggers.
+2. **One SQLite driver on live databases:** Every live database read, write, migration, and `VACUUM INTO` snapshot uses `@libsql/client` exclusively. Never open live or profile DB files with `node:sqlite` or `better-sqlite3`, and never copy an open WAL database with `fs.copyFile`.
+3. **S90 memory threshold:** Always measure memory strength using `scheduler.s90(state)` (`model.nextInterval(state, 0.9)`), never raw FSRS-7 `stability`.
+4. **Voikko server-only boundary:** `@yongsk0066/voikko` (`voikko-fi`, GPL-2.0+) must never enter client bundles.
+5. **Loopback and remote auth:** Bind `127.0.0.1` by default. Preserve the REQ-028 `pnpm phone` access gate in `src/start.ts`.
+6. **Nordic editorial UI craft:** Only semantic OKLCH tokens from `src/styles/tokens.css`, integer 4px spacing, hairline row layout, `>= 28x28px` desktop / `>= 44x44px` mobile pointer targets, 0ms review hotkeys, no streaks/praise, and zero em dashes (`U+2014`).
+7. **Live repo wins for user intent:** Preserve all existing working routes (`/finnish`, `/words`, `/decks`, `/memory`, `/leeches`, `/capture`, `/settings`), all 16 packs, and `Back.tsx` navigation.

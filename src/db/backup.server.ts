@@ -4,7 +4,7 @@ import { basename, isAbsolute, join, resolve } from 'node:path'
 import type { Client } from '@libsql/client'
 import { DAY_MS, studyDayOf } from '../lib/shared/day'
 import { DataError, explain } from './errors.server'
-import { connect, logStats, migrateAndCheck, pendingMigrations } from './migrate.server'
+import { configureConnection, connect, logStats, migrateAndCheck, pendingMigrations } from './migrate.server'
 
 export const DAILY_KEPT = 14
 export const CHANGE_KEPT_DAYS = 90
@@ -185,6 +185,8 @@ const hasDatabase = (dir: string): boolean => existsSync(join(dir, DB_FILE)) && 
 
 /** Undoes a restore that did not finish. Call with the lock held, before the database is opened. */
 export function recoverRestore(dir: string): void {
+  // B11: clean up any leftover temporary marker file from a killed restore step.
+  rmSync(join(dir, `${MARKER}.tmp`), { force: true })
   const file = join(dir, MARKER)
   if (!existsSync(file)) {
     if (hasDatabase(dir)) rmSync(join(dir, INCOMING), { force: true })
@@ -245,7 +247,7 @@ export async function restoreSteps(dir: string, file: string, folder: string, no
     async () => {
       const restored = connect(liveFile)
       try {
-        await restored.execute('PRAGMA journal_mode = WAL')
+        await configureConnection(restored)
         await migrateAndCheck(restored, folder)
         if ((await logStats(restored)).count !== expected.count) throw new DataError('The restored database has lost review log rows.')
       } finally {

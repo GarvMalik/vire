@@ -47,7 +47,20 @@ export type ImportPreview = {
   columns: string[]
   chosen: Columns | null
   token: string
+  /** Set on `runImport` when rows were added, allowing non-destructive undo (B3). */
+  batchId?: string | null
 }
+
+export type ImportBatchView = {
+  id: string
+  name: string
+  kind: 'vire' | 'csv' | 'anki'
+  notes: number
+  cards: number
+  createdAt: number
+}
+
+export const UndoImportInput = z.object({ id: z.uuid() })
 
 export type BackupView = { name: string; createdAt: number; kind: 'daily' | 'start' | 'change'; reviews: number; newestReview: number | null }
 export const BackupInput = z.object({ name: z.string().max(200) })
@@ -62,4 +75,8 @@ export interface TransferApi {
   /** How many reviews are newer than the copy and would no longer be in use. */
   previewRestore(args: { data: z.input<typeof BackupInput> }): Promise<Result<{ newer: number }>>
   restoreBackup(args: { data: z.input<typeof RestoreInput> }): Promise<Result<null>>
+  /** B3: lists recent imports that can still be undone without losing later reviews. */
+  listImportBatches(): Promise<Result<ImportBatchView[]>>
+  /** B3: soft-deletes notes/cards added by an import batch while keeping later reviews on other cards intact. */
+  undoImport(args: { data: z.input<typeof UndoImportInput> }): Promise<Result<{ notesRemoved: number; cardsRemoved: number }>>
 }

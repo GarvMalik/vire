@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { FitReport, Optimiser } from '~/lib/shared/memory'
-import { call } from '../call'
+import { call, LONG_TIMEOUT_MS } from '../call'
 import { DataTable } from '../memory/DataTable'
 import { count } from '../memory/figures'
 import { memoryApi } from '../memory-client'
@@ -47,7 +47,7 @@ function Fitting({ optimiser, onChange }: { optimiser: Optimiser; onChange: (opt
     setSaid({ error: '', done: '' })
     setReport(null)
     setWorking('Fitting the weights. With a long history this takes a while. Keep this window open.')
-    const answer = await call(() => memoryApi.fitWeights())
+    const answer = await call(() => memoryApi.fitWeights(), { timeoutMs: LONG_TIMEOUT_MS })
     setWorking('')
     if (!answer.ok) return setSaid({ error: answer.error.message, done: '' })
     setReport(answer.data)
@@ -57,7 +57,7 @@ function Fitting({ optimiser, onChange }: { optimiser: Optimiser; onChange: (opt
     if (working) return
     setSaid({ error: '', done: '' })
     setWorking('Saving the weights and working out every card again from its history. Keep this window open.')
-    const answer = await call(request)
+    const answer = await call(request, { timeoutMs: LONG_TIMEOUT_MS })
     setWorking('')
     if (!answer.ok) return setSaid({ error: `${answer.error.message} The weights were not changed.`, done: '' })
     onChange(answer.data)

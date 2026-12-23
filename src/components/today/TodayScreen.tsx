@@ -79,6 +79,11 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
   ]
   return (
     <>
+      {today.contentSyncWarning && (
+        <p role="status" className="mb-4 border-l-2 border-ochre pl-3 type-body text-ink-muted">
+          {today.contentSyncWarning}
+        </p>
+      )}
       {count > 0 ? (
         <p className="type-reading">
           {count} to review, about {today.estimatedMinutes === 1 ? '1 minute' : `${today.estimatedMinutes} minutes`}

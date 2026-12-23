@@ -1,3 +1,4 @@
+import { Link } from '@tanstack/react-router'
 import { useRef, useState, type ReactNode } from 'react'
 import { STUDY_MODES, type Track } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
@@ -18,19 +19,54 @@ import { useLoad, useTitle } from '../useLoad'
 import { Membership } from './Collections'
 import { Doubt } from './Doubt'
 import { MODE_LABELS, statusWords } from './format'
+import { AddCardDialog, EditNoteDialog } from './NoteDialogs'
 
 export function NoteScreen({ id, under }: { id: string; under: '/words' | '/decks' }) {
   const { state, retry, reload, set } = useLoad(id, () => libraryApi.getNote({ data: { id } }))
+  const [deleted, setDeleted] = useState<{ id: string; lemma: string } | null>(null)
+  const [undoError, setUndoError] = useState('')
   const note = state.status === 'ready' ? state.data : null
   useTitle(note?.lemma ?? null)
+
+  async function undoDelete() {
+    if (!deleted) return
+    setUndoError('')
+    const result = await call(() => libraryApi.restoreNote({ data: { id: deleted.id } }))
+    if (!result.ok) return setUndoError(result.error.message)
+    setDeleted(null)
+    set(result.data)
+  }
 
   return (
     <PlayerProvider>
       {/* The word itself is the page's heading. */}
-      <Page title={note ? <span lang={note.track}>{note.lemma}</span> : 'Item'} under={under}>
-        {state.status === 'loading' && <Skeleton />}
-        {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
-        {note && <Note note={note} onChange={set} onEdited={reload} />}
+      <Page title={deleted ? 'Item deleted' : note ? <span lang={note.track}>{note.lemma}</span> : 'Item'} under={under}>
+        {deleted ? (
+          <div className="max-w-measure">
+            <p role="status" className="type-body">
+              Deleted <span lang={note?.track}>{deleted.lemma}</span>. Review history is kept.
+            </p>
+            {undoError && (
+              <p role="alert" className="mt-2 type-body text-terracotta">
+                {undoError}
+              </p>
+            )}
+            <div className="mt-4 flex flex-wrap gap-4">
+              <Button variant="secondary" onClick={() => void undoDelete()}>
+                Undo delete
+              </Button>
+              <Link to={under} className="inline-flex min-h-target items-center type-ui underline underline-offset-4">
+                Back to list
+              </Link>
+            </div>
+          </div>
+        ) : (
+          <>
+            {state.status === 'loading' && <Skeleton />}
+            {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
+            {note && <Note note={note} onChange={set} onEdited={reload} onDeleted={() => setDeleted({ id: note.id, lemma: note.lemma })} />}
+          </>
+        )}
       </Page>
     </PlayerProvider>
   )
@@ -161,11 +197,43 @@ function CardText({ card, lang }: { card: NoteCard; lang: Track }) {
   )
 }
 
-function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: NoteView) => void; onEdited: () => void }) {
+function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChange: (note: NoteView) => void; onEdited: () => void; onDeleted: () => void }) {
   const [editing, setEditing] = useState<NoteView['cards'][number] | null>(null)
+  const [editingNote, setEditingNote] = useState(false)
+  const [addingCard, setAddingCard] = useState(false)
+  const [confirmDeleteNote, setConfirmDeleteNote] = useState(false)
+  const [deletedCardId, setDeletedCardId] = useState<string | null>(null)
+  const [actionError, setActionError] = useState('')
   const [notice, setNotice] = useState('')
   const cards = useRef<HTMLUListElement>(null)
   const concept = note.kind === 'concept'
+
+  async function removeNote() {
+    setActionError('')
+    const result = await call(() => libraryApi.deleteNote({ data: { id: note.id } }))
+    if (!result.ok) return setActionError(result.error.message)
+    onDeleted()
+  }
+
+  async function removeCard(cardId: string, index: number) {
+    setActionError('')
+    const result = await call(() => libraryApi.deleteCard({ data: { id: cardId } }))
+    if (!result.ok) return setActionError(result.error.message)
+    setDeletedCardId(cardId)
+    setNotice(`Card ${index + 1} deleted. Review history is kept.`)
+    onChange(result.data)
+  }
+
+  async function undoCardDelete() {
+    if (!deletedCardId) return
+    setActionError('')
+    const result = await call(() => libraryApi.restoreCard({ data: { id: deletedCardId } }))
+    if (!result.ok) return setActionError(result.error.message)
+    setDeletedCardId(null)
+    setNotice('Card restored.')
+    onChange(result.data)
+  }
+
   return (
     <>
       <p className="flex flex-wrap gap-x-4 type-data text-ink-muted">
@@ -182,9 +250,28 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
       <p className="mt-3 max-w-measure type-body">{statusWords(note)}</p>
       {note.authorDoubt && <p className="mt-1 max-w-measure type-body">The author was not sure: <Forms text={note.authorDoubt} lang={note.track} /></p>}
       {note.doubtNote && <p className="mt-1 max-w-measure type-body">Your reason for doubting it: {note.doubtNote}</p>}
-      <div className="mt-2">
+      <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
         <Doubt noteId={note.id} note={note} onSaved={onChange} />
+        <Button variant="secondary" onClick={() => setEditingNote(true)}>
+          Edit item
+        </Button>
+        {!confirmDeleteNote ? (
+          <Button onClick={() => setConfirmDeleteNote(true)}>Delete item</Button>
+        ) : (
+          <span className="inline-flex flex-wrap items-center gap-3">
+            <span className="type-data text-ink-muted">Delete this item and its cards?</span>
+            <Button variant="secondary" onClick={() => void removeNote()}>
+              Confirm delete
+            </Button>
+            <Button onClick={() => setConfirmDeleteNote(false)}>Cancel</Button>
+          </span>
+        )}
       </div>
+      {actionError && (
+        <p role="alert" className="mt-2 type-body text-terracotta">
+          {actionError}
+        </p>
+      )}
 
       {note.update && <Update note={note} onChange={onChange} />}
 
@@ -192,10 +279,18 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
       {!note.update && <Detail detail={note.detail} lang={note.track} lemma={note.lemma} play />}
 
       <Section title="Cards">
+        <div className="mb-3 flex flex-wrap items-center gap-4">
+          <Button variant="secondary" onClick={() => setAddingCard(true)}>
+            Add card
+          </Button>
+          {notice && (
+            <p role="status" className="type-data text-ink-muted">
+              {notice}
+            </p>
+          )}
+          {deletedCardId && <Button onClick={() => void undoCardDelete()}>Undo card delete</Button>}
+        </div>
         {note.cards.length === 0 && <p className="type-body text-ink-muted">No cards.</p>}
-        <p role="status" className="type-data text-ink-muted">
-          {notice}
-        </p>
         <ul ref={cards}>
           {note.cards.map((card, i) => (
             <li key={card.id} tabIndex={-1} data-quiet-focus data-card={card.id} className="border-b border-border py-3">
@@ -216,9 +311,14 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
                   />
                 </div>
               )}
-              <Button className="-ml-2" onClick={() => setEditing(card)}>
-                Edit<span className="sr-only"> card {i + 1}</span>
-              </Button>
+              <div className="flex flex-wrap gap-4">
+                <Button className="-ml-2" onClick={() => setEditing(card)}>
+                  Edit<span className="sr-only"> card {i + 1}</span>
+                </Button>
+                <Button onClick={() => void removeCard(card.id, i)}>
+                  Delete<span className="sr-only"> card {i + 1}</span>
+                </Button>
+              </div>
             </li>
           ))}
         </ul>
@@ -244,6 +344,8 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
       </Section>
 
       {editing && <EditDialog card={editing} onClose={() => setEditing(null)} onSaved={onEdited} />}
+      {editingNote && <EditNoteDialog note={note} onClose={() => setEditingNote(false)} onSaved={onChange} />}
+      {addingCard && <AddCardDialog note={note} onClose={() => setAddingCard(false)} onSaved={onChange} />}
     </>
   )
 }

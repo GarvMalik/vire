@@ -1,8 +1,10 @@
 /** What each library server function does, apart from the transport, so that it can be tested directly. */
 import * as service from '~/db/library-service.server'
 import {
+  AddCardInput,
   ChooseVersionInput,
   CreateCollectionInput,
+  EditNoteInput,
   IdInput,
   ListNotesInput,
   MarkDoubtInput,
@@ -38,3 +40,10 @@ export const setMembership = handle('setMembership', MembershipInput, (input) =>
 export const saveConfusionSet = handle('saveConfusionSet', SaveSetInput, (input) =>
   withDb((db, now) => service.saveConfusionSet(db, input, now)),
 )
+export const editNote = handle('editNote', EditNoteInput, (input) => withDb((db, now) => service.editNote(db, input, now)))
+export const addCard = handle('addCard', AddCardInput, (input) => withDb((db, now) => service.addCard(db, input, now)))
+export const deleteNote = handle('deleteNote', IdInput, (input) => withDb((db, now) => service.deleteNote(db, input, now)))
+export const restoreNote = handle('restoreNote', IdInput, (input) => withDb((db, now) => service.restoreNote(db, input, now)))
+export const deleteCard = handle('deleteCard', IdInput, (input) => withDb((db, now) => service.deleteCard(db, input, now)))
+export const restoreCard = handle('restoreCard', IdInput, (input) => withDb((db, now) => service.restoreCard(db, input, now)))
+export const deleteCollection = handle('deleteCollection', IdInput, (input) => withDb((db, now) => service.deleteCollection(db, input, now)))

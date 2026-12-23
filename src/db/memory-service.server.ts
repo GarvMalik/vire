@@ -269,10 +269,35 @@ async function fitted(job: FitJob): Promise<FitResult | null> {
   }
 }
 
-/** The last fit of each data folder, until it is accepted. Nothing of it is saved before that. */
-const pending = new Map<string, FitReport>()
+/** Persisted in `settings` so an unaccepted fit survives a server restart (B9). */
+const PENDING_FIT_KEY = 'pending_weight_fit'
+const FitSchema = z.object({ logLoss: z.number(), rmse: z.number() })
+const PendingFit = z.object({
+  fitId: z.string(),
+  trainedOn: z.number().int().min(0),
+  measuredOn: z.number().int().min(0),
+  current: FitSchema,
+  fitted: FitSchema,
+  recommended: z.boolean(),
+})
 
-export function fitWeights(db: Db, _input: unknown, _now: number): Promise<Result<FitReport>> {
+async function readPendingFit(conn: repo.Conn): Promise<FitReport | null> {
+  const row = await conn.select().from(t.settings).where(eq(t.settings.key, PENDING_FIT_KEY)).get()
+  if (!row) return null
+  const parsed = PendingFit.safeParse(JSON.parse(row.value))
+  return parsed.success ? parsed.data : null
+}
+
+async function savePendingFit(conn: repo.Conn, report: FitReport): Promise<void> {
+  const value = writeJson(PendingFit, report)
+  await conn.insert(t.settings).values({ key: PENDING_FIT_KEY, value }).onConflictDoUpdate({ target: t.settings.key, set: { value } })
+}
+
+async function clearPendingFit(conn: repo.Conn): Promise<void> {
+  await conn.delete(t.settings).where(eq(t.settings.key, PENDING_FIT_KEY))
+}
+
+export function fitWeights(db: Db, _input: unknown, now: number): Promise<Result<FitReport>> {
   return guard(async () => {
     const conn = db.orm
     const set = trainingSet(await trainingReviews(conn))
@@ -290,7 +315,7 @@ export function fitWeights(db: Db, _input: unknown, _now: number): Promise<Resul
       fitted: result.fitted,
       recommended: isBetter(result.fitted, result.current),
     }
-    pending.set(db.dir, report)
+    await db.write(now, () => savePendingFit(db.orm, report))
     return ok(report)
   })
 }
@@ -306,7 +331,7 @@ export function acceptFit(db: Db, input: z.input<typeof AcceptFitInput>, now: nu
     const parsed = AcceptFitInput.safeParse(input)
     if (!parsed.success) return badInput()
     const { fitId, moveDueDates: move } = parsed.data
-    const report = pending.get(db.dir)
+    const report = await readPendingFit(db.orm)
     if (!report || report.fitId !== fitId) return fail('not_found', 'That fit is no longer there. Fit again.')
     // Once more on everything. This takes a while, so it is done before anything is locked.
     const set = trainingSet(await trainingReviews(db.orm), 0)
@@ -316,7 +341,7 @@ export function acceptFit(db: Db, input: z.input<typeof AcceptFitInput>, now: nu
     await db.backup({ kind: 'change', reason: 'weights' }, now)
     const saved = await db.write(now, () =>
       db.orm.transaction(async (tx) => {
-        if (pending.get(db.dir)?.fitId !== fitId) return false
+        if ((await readPendingFit(tx))?.fitId !== fitId) return false
         const id = uuidv7()
         await tx.insert(t.weightSets).values({
           id,
@@ -329,11 +354,11 @@ export function acceptFit(db: Db, input: z.input<typeof AcceptFitInput>, now: nu
         })
         await activate(tx, id)
         await replayCards(tx, move)
+        await clearPendingFit(tx)
         return true
       }),
     )
     if (!saved) return fail('not_found', 'That fit is no longer there. Fit again.')
-    pending.delete(db.dir)
     return ok(await optimiserView(db.orm))
   })
 }

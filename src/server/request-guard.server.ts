@@ -7,7 +7,31 @@
 export type Verdict = { allowed: true } | { allowed: false; status: 403 | 405 | 413 }
 
 /** Room for the longest import (IMPORT_LIMIT) when every character takes four bytes, and its envelope. */
-const MAX_BODY = 450_000_000
+export const MAX_BODY = 450_000_000
+
+/**
+ * Counts bytes on a cloned body stream when `content-length` is omitted on a POST request, aborting
+ * as soon as the limit is exceeded so chunked requests cannot bypass `MAX_BODY`.
+ */
+export async function bodyExceedsLimit(request: Request, maxBytes = MAX_BODY): Promise<boolean> {
+  if (request.method !== 'POST' || request.headers.has('content-length') || !request.body) return false
+  const reader = request.clone().body?.getReader()
+  if (!reader) return false
+  let seen = 0
+  try {
+    for (;;) {
+      const { done, value } = await reader.read()
+      if (done) return false
+      seen += value.byteLength
+      if (seen > maxBytes) {
+        await reader.cancel()
+        return true
+      }
+    }
+  } catch {
+    return false
+  }
+}
 
 const DEV_PORT = 4300 // vite.config.ts reads VIRE_DEV_PORT too
 const NITRO_DEFAULT_PORT = 3000

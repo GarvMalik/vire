@@ -5,8 +5,10 @@
  */
 import { createServerFn } from '@tanstack/react-start'
 import type {
+  AddCardInput,
   ChooseVersionInput,
   CreateCollectionInput,
+  EditNoteInput,
   IdInput,
   ListNotesInput,
   MarkDoubtInput,
@@ -66,3 +68,31 @@ export const setMembership = createServerFn({ method: 'POST' })
 export const saveConfusionSet = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof SaveSetInput>)
   .handler(handlers.saveConfusionSet)
+
+export const editNote = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof EditNoteInput>)
+  .handler(handlers.editNote)
+
+export const addCard = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof AddCardInput>)
+  .handler(handlers.addCard)
+
+export const deleteNote = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.deleteNote)
+
+export const restoreNote = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.restoreNote)
+
+export const deleteCard = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.deleteCard)
+
+export const restoreCard = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.restoreCard)
+
+export const deleteCollection = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.deleteCollection)

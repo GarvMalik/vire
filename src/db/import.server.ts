@@ -11,7 +11,7 @@
  * installation gets back the same rows, history included.
  */
 import { createHash } from 'node:crypto'
-import { sql } from 'drizzle-orm'
+import { sql, type SQL } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
 import { createScheduler, WEIGHT_COUNT } from '../lib/srs/scheduler'
@@ -335,12 +335,14 @@ function readVire(source: string, problems: Problem[]): Tables {
 
 // ---- what an import would do ----
 
+export type ImportedIds = { noteIds: string[]; cardIds: string[]; collectionIds: string[] }
+
 export type Plan = {
   preview: Omit<ImportPreview, 'token'>
   /** Changes if the file or the database would now give another result. */
   token: string
   /** Deletes what a pristine database loaded by itself, then adds the rows. Call inside one transaction. */
-  apply(conn: Conn): Promise<void>
+  apply(conn: Conn): Promise<ImportedIds>
 }
 
 const sha = (value: string) => createHash('sha256').update(value).digest('hex')
@@ -370,18 +372,16 @@ async function insertAll(conn: Conn, tables: Tables): Promise<void> {
   for (const table of EXPORTED_TABLES) await insert(conn, tableName(table), columnNames(table), tables[tableName(table) as TableName])
 }
 
-const all = (conn: Conn, query: string) => conn.all<Row>(sql.raw(query))
-
 /** What of `tables` is not in the database yet, with references moved to the rows that are. */
 async function onlyNew(
   conn: Conn,
   tables: Tables,
   problems: Problem[],
 ): Promise<{ rows: Tables; adopted: { id: string; from: Row }[] }> {
-  const column = async (query: string) => new Set((await all(conn, query)).map((r) => String(r.k)))
+  const column = async (query: SQL) => new Set((await conn.all<{ k: string | number }>(query)).map((r) => String(r.k)))
   /** Maps each id of the file to the id it has here; `added` are those that are new. */
   const match = async (name: 'collections' | 'notes' | 'confusion_sets') => {
-    const rows = await all(conn, `SELECT id, content_key FROM ${name}`)
+    const rows = await conn.all<Row>(sql`SELECT id, content_key FROM ${sql.identifier(name)}`)
     const byId = new Set(rows.map((r) => String(r.id)))
     const byKey = new Map(rows.filter((r) => r.content_key !== null).map((r) => [r.content_key, String(r.id)]))
     const to = new Map<string, string>()
@@ -400,14 +400,18 @@ async function onlyNew(
   const notes = await match('notes')
   const sets = await match('confusion_sets')
 
-  const memberships = await column("SELECT collection_id || ' ' || note_id AS k FROM collection_notes")
+  const memberships = await column(sql`SELECT collection_id || ' ' || note_id AS k FROM collection_notes`)
   const collectionNotes = tables.collection_notes
     .filter((r) => collections.added.has(r.collection_id as string) || notes.added.has(r.note_id as string))
     .map((r): Row => ({ ...r, collection_id: moved(collections.to, r.collection_id), note_id: moved(notes.to, r.note_id) }))
     .filter((r) => !memberships.has(pair(r.collection_id, r.note_id)))
 
-  const { added: newCardRows, to: cardTo } = matchCards(await all(conn, CARD_PLACES), tables.cards, notes)
-  const reviewed = await column('SELECT DISTINCT card_id AS k FROM review_logs')
+  const { added: newCardRows, to: cardTo } = matchCards(
+    await conn.all<Row>(sql`SELECT id, note_id, mode, place, deleted_at FROM cards`),
+    tables.cards,
+    notes,
+  )
+  const reviewed = await column(sql`SELECT DISTINCT card_id AS k FROM review_logs`)
   const withLogs = new Set(tables.review_logs.map((r) => r.card_id))
   /** Stored cards that have never been reviewed and get the file's history, with the file's row. */
   const adopted = tables.cards
@@ -426,17 +430,17 @@ async function onlyNew(
       note_id: moved(notes.to, r.note_id),
     }))
 
-  const haveSessions = await column('SELECT id AS k FROM sessions')
+  const haveSessions = await column(sql`SELECT id AS k FROM sessions`)
   const sessions = tables.sessions
     .filter((r) => !haveSessions.has(r.id as string))
     .map((r): Row => ({ ...r, confusion_set_id: moved(sets.to, r.confusion_set_id) }))
 
-  const haveWeights = await column('SELECT id AS k FROM weight_sets')
+  const haveWeights = await column(sql`SELECT id AS k FROM weight_sets`)
   // Which weights are in use is not changed by an import.
   const weightSets = tables.weight_sets.filter((r) => !haveWeights.has(r.id as string)).map((r): Row => ({ ...r, active: 0 }))
 
-  const haveLogs = await column('SELECT id AS k FROM review_logs')
-  const haveAttempts = await column('SELECT attempt_id AS k FROM review_logs')
+  const haveLogs = await column(sql`SELECT id AS k FROM review_logs`)
+  const haveAttempts = await column(sql`SELECT attempt_id AS k FROM review_logs`)
   const logs = tables.review_logs
     .filter((r) => takes.has(r.card_id as string) && !haveLogs.has(r.id as string) && !haveAttempts.has(r.attempt_id as string))
     .map((r): Row => ({ ...r, card_id: takes.get(r.card_id as string) as string }))
@@ -444,9 +448,9 @@ async function onlyNew(
   if (left > 0) note(problems, 0, `${left} reviews belong to cards that are already there, and are not imported.`)
 
   const newLogs = new Set(logs.map((r) => r.id))
-  const haveRemediations = await column('SELECT id AS k FROM remediations')
-  const haveCaptures = await column('SELECT id AS k FROM captures')
-  const haveSettings = await column('SELECT key AS k FROM settings')
+  const haveRemediations = await column(sql`SELECT id AS k FROM remediations`)
+  const haveCaptures = await column(sql`SELECT id AS k FROM captures`)
+  const haveSettings = await column(sql`SELECT key AS k FROM settings`)
   const rows: Tables = {
     collections: collections.rows,
     notes: notes.rows,
@@ -465,7 +469,6 @@ async function onlyNew(
   return { rows, adopted }
 }
 
-const CARD_PLACES = 'SELECT id, note_id, mode, place, deleted_at FROM cards'
 type NoteMatch = { to: Map<string, string>; added: Set<string> }
 
 /**
@@ -519,15 +522,15 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
   const problems: Problem[] = []
   const tables = readVire(source, problems)
   // A file whose notes are all here already has nothing to put in the place of anything.
-  const noteIds = new Set((await all(conn, 'SELECT id FROM notes')).map((r) => r.id))
-  const pristine = tables.notes.some((r) => !noteIds.has(r.id)) && (await isPristine(conn))
+  const noteIds = new Set((await conn.all<{ id: string }>(sql`SELECT id FROM notes`)).map((r) => r.id))
+  const pristine = tables.notes.some((r) => !noteIds.has(r.id as string)) && (await isPristine(conn))
   let adding: Tables
   let adopted: { id: string; from: Row }[] = []
   if (pristine) {
     adding = tables
     // If the file lacks some of what is here, the sync must run again at the next start and put it back.
     const keys = new Set([...tables.notes, ...tables.collections].map((r) => r.content_key))
-    const here = await all(conn, 'SELECT content_key FROM notes UNION ALL SELECT content_key FROM collections')
+    const here = await conn.all<{ content_key: string | null }>(sql`SELECT content_key FROM notes UNION ALL SELECT content_key FROM collections`)
     if (here.some((r) => r.content_key !== null && !keys.has(r.content_key)))
       adding = { ...tables, settings: tables.settings.filter((r) => r.key !== 'content') }
   } else ({ rows: adding, adopted } = await onlyNew(conn, tables, problems))
@@ -550,7 +553,12 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
         await tx.run(sql`DELETE FROM settings WHERE key = 'content'`)
       }
       await insertAll(tx, adding)
-      if (pristine) return
+      const inserted: ImportedIds = {
+        noteIds: adding.notes.map((r) => String(r.id)),
+        cardIds: adding.cards.map((r) => String(r.id)),
+        collectionIds: adding.collections.filter((r) => r.origin === 'user').map((r) => String(r.id)),
+      }
+      if (pristine) return inserted
       for (const { id: cardId, from } of adopted) {
         const changes = sql.join(SCHEDULE_COLUMNS.map((c) => {
           const column = sql.identifier(c)
@@ -563,6 +571,7 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
       // The file's state may have been worked out with other weights than the ones in use here.
       const given = [...new Set(adding.review_logs.map((r) => r.card_id as string))]
       if (given.length > 0) await replayCards(tx, false, given)
+      return inserted
     },
   }
 }
@@ -817,10 +826,14 @@ async function planText(conn: Conn, kind: 'csv' | 'anki', input: TextInput, now:
     // Not the deck: the preview is made before it has a name.
     token: sha(JSON.stringify([sha(input.text), chosen, input.track, items.length, skip])),
     async apply(tx) {
-      if (items.length === 0) return
+      if (items.length === 0) return { noteIds: [], cardIds: [], collectionIds: [] }
+      const insertedNotes: string[] = []
+      const insertedCards: string[] = []
+      const insertedCollections: string[] = []
       let deckId = deck?.id
       if (deckId === undefined) {
         deckId = uuidv7()
+        insertedCollections.push(deckId)
         const last = await tx.get<{ n: number }>(sql`SELECT coalesce(max(position), 0) AS n FROM collections`)
         await tx.insert(t.collections).values({
           id: deckId,
@@ -842,8 +855,12 @@ async function planText(conn: Conn, kind: 'csv' | 'anki', input: TextInput, now:
             ? [{ standard: extra.example, spoken: extra['spoken example'] ?? null, regional: null, gloss: extra['example meaning'] ?? null }]
             : []
           const detail = { ...NO_DETAIL, nuance: extra.note ?? null, examples }
-          return { front, back, cefr, detail, noteId: uuidv7() }
+          return { front, back, cefr, detail, noteId: uuidv7(), cardId: uuidv7() }
         })
+        for (const p of part) {
+          insertedNotes.push(p.noteId)
+          insertedCards.push(p.cardId)
+        }
         await tx.insert(t.notes).values(
           part.map(({ front, back, cefr, detail, noteId }) => ({
             id: noteId,
@@ -855,14 +872,14 @@ async function planText(conn: Conn, kind: 'csv' | 'anki', input: TextInput, now:
             origin: 'user' as const,
             source,
             licence: 'not stated',
-            reviewStatus: 'reviewed' as const,
+            reviewStatus: 'needs-review' as const,
           })),
         )
         await tx.insert(t.collectionNotes).values(part.map((p, i) => ({ collectionId: deckId, noteId: p.noteId, position: (start?.n ?? 0) + from + i })))
         await tx.insert(t.cards).values(
-          part.map(({ front, back, detail, noteId }) => ({
+          part.map(({ front, back, detail, noteId, cardId }) => ({
             ...state,
-            id: uuidv7(),
+            id: cardId,
             noteId,
             mode: 'flip' as const,
             // The meanings of a file made for Vire are in English. Of any other file that is not known.
@@ -887,6 +904,7 @@ async function planText(conn: Conn, kind: 'csv' | 'anki', input: TextInput, now:
           })),
         )
       }
+      return { noteIds: insertedNotes, cardIds: insertedCards, collectionIds: insertedCollections }
     },
   }
 }

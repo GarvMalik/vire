@@ -1,5 +1,5 @@
 import { spawn, spawnSync } from 'node:child_process'
-import { appendFileSync, chmodSync, copyFileSync, cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
+import { appendFileSync, chmodSync, copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterAll, afterEach, describe, expect, it } from 'vitest'
 import { listBackups, restoreFiles, restoreSteps, reviewsNewerThan } from '~/db/backup.server'
@@ -7,7 +7,8 @@ import { liveDataDir, resolveDataDir } from '~/db/datadir.server'
 import { explain } from '~/db/errors.server'
 import { acquireLock } from '~/db/lock.server'
 import { connect, migrationsFolder } from '~/db/migrate.server'
-import { DataError, type Db } from '~/db/open.server'
+import { DataError, openDatabase, type Db } from '~/db/open.server'
+import * as study from '~/db/study-service.server'
 import { guard } from '~/db/service.server'
 import { loadStarter } from '~/db/starter.server'
 import { DAY_MS } from '~/lib/shared/day'
@@ -367,5 +368,51 @@ describe('a missing or damaged database', () => {
     const name = /copy is (\S+vire\.db),/.exec(await refusal(db.dir))![1]!
     await restoreFiles(db.dir, name, migrationsFolder(), at(1, 14))
     expect(await logs(await openTest(db.dir, at(1, 15)))).toBe(2)
+  })
+
+  it('REQ-6104 configures WAL, synchronous NORMAL, foreign keys, and busy_timeout=5000 on open and cleans .scratch', async () => {
+    const dir = tempDir()
+    mkdirSync(join(dir, '.scratch/stale'), { recursive: true })
+    writeFileSync(join(dir, '.scratch/stale/preview.db'), 'x')
+    const db = await openTest(dir, at(1))
+    expect(existsSync(join(dir, '.scratch'))).toBe(false)
+    const journal = (await db.client.execute('PRAGMA journal_mode')).rows[0]?.journal_mode
+    const sync = Number((await db.client.execute('PRAGMA synchronous')).rows[0]?.synchronous)
+    const fk = Number((await db.client.execute('PRAGMA foreign_keys')).rows[0]?.foreign_keys)
+    const busy = Number((await db.client.execute('PRAGMA busy_timeout')).rows[0]?.timeout)
+    expect(journal).toBe('wal')
+    expect(sync).toBe(1) // NORMAL
+    expect(fk).toBe(1)
+    expect(busy).toBe(5000)
+    mkdirSync(join(dir, '.scratch/on-close'), { recursive: true })
+    await db.close(at(1, 11))
+    expect(existsSync(join(dir, '.scratch'))).toBe(false)
+  })
+
+  it('REQ-6106 B11 cleans orphaned .restore-state.json.tmp on startup recovery', async () => {
+    const db = await reviewed(1)
+    await db.close(at(1, 11))
+    const tmpMarker = join(db.dir, '.restore-state.json.tmp')
+    writeFileSync(tmpMarker, '{"phase":"moving"')
+    expect(existsSync(tmpMarker)).toBe(true)
+    const reopened = await openTest(db.dir, at(1, 12))
+    expect(existsSync(tmpMarker)).toBe(false)
+    await reopened.close()
+  })
+
+  it('REQ-6106 B7 surfaces a content sync failure warning on Db and getToday instead of only logging', async () => {
+    const dir = tempDir()
+    const badContent = join(tempDir(), 'bad-content')
+    mkdirSync(badContent, { recursive: true })
+    writeFileSync(join(badContent, 'manifest.json'), '{not valid json')
+    const db = await openDatabase({ mode: 'test', dir, now: at(1), contentDir: badContent })
+    try {
+      expect(db.contentSyncWarning).toBeTruthy()
+      const today = await study.getToday(db, null, at(1))
+      expect(today.ok).toBe(true)
+      if (today.ok) expect(today.data.contentSyncWarning).toBeTruthy()
+    } finally {
+      await db.close()
+    }
   })
 })

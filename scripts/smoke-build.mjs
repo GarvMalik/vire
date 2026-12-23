@@ -16,6 +16,28 @@ server.stderr.on('data', (d) => (log += d))
 
 const problems = []
 const expect = (condition, message) => condition || problems.push(message)
+
+// REQ-6101 (CVE-2026-102989): assert every resolved TanStack Start package clears the XSS fix floor.
+function compareSemver(a, b) {
+  const pa = a.split('.').map(Number)
+  const pb = b.split('.').map(Number)
+  for (let i = 0; i < 3; i++) {
+    const diff = (pa[i] ?? 0) - (pb[i] ?? 0)
+    if (diff !== 0) return diff
+  }
+  return 0
+}
+const lockfile = readFileSync('pnpm-lock.yaml', 'utf8')
+for (const [pkg, minVersion] of [
+  ['@tanstack/start-server-core', '1.169.39'],
+  ['@tanstack/react-start', '1.168.60'],
+]) {
+  const escaped = pkg.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+  const versions = [...new Set([...lockfile.matchAll(new RegExp(`['"]?${escaped}@(\\d+\\.\\d+\\.\\d+)`, 'g'))].map((m) => m[1]))]
+  expect(versions.length > 0, `no resolved versions found for ${pkg} in pnpm-lock.yaml`)
+  for (const version of versions) expect(compareSemver(version, minVersion) >= 0, `${pkg}@${version} is below security floor ${minVersion}`)
+}
+
 try {
   let health
   for (let i = 0; i < 80 && !health; i++) {
@@ -25,7 +47,12 @@ try {
   expect(health, 'server did not answer /health')
   expect(health?.analyser, 'Voikko did not load in the build')
   expect(health?.optimiser, 'the optimiser did not load in the build')
-  expect(health?.node?.startsWith('v24.'), `runs on ${health?.node}, not Node 24`)
+  expect(/^v(?:24|25)\./.test(health?.node ?? ''), `runs on ${health?.node}, expected Node >=24`)
+
+  // REQ-6101: /_serverFn/* must carry a restrictive Content-Security-Policy blocking inline scripts.
+  const fnReply = await fetch(`http://127.0.0.1:${port}/_serverFn/unknown`)
+  const fnCsp = fnReply.headers.get('content-security-policy') ?? ''
+  expect(fnCsp.includes("script-src 'nonce-") && fnCsp.includes("object-src 'none'") && !fnCsp.includes('unsafe-'), `weak CSP on /_serverFn/*: ${fnCsp}`)
 
   const listening = execFileSync('lsof', ['-nP', '-a', '-p', String(server.pid), '-iTCP', '-sTCP:LISTEN']).toString()
   expect(listening.includes(`127.0.0.1:${port}`) && !listening.includes('*:'), `listens beyond loopback:\n${listening}`)

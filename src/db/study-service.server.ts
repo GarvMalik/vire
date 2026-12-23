@@ -297,6 +297,7 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
       newHeldBack: queue.newHeldBack,
       contrast: (await offers(conn, cards, day, now)).map(({ setId, title, track, cards: size }) => ({ setId, title, track, cards: size })),
       leeches: (await repo.leechIds(conn)).length,
+      contentSyncWarning: db.contentSyncWarning,
     })
   })
 }

@@ -16,6 +16,10 @@ playwright-report/
 !tests/srs/fixtures/*.sqlite
 .data-dev/
 backups/
+data/profiles/
+data/snapshots/
+data/.scratch/
+.scratch/
 
 .claude/settings.local.json
 .claude/agent-roles.local.json

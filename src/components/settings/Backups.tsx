@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { BackupView } from '~/lib/shared/transfer'
-import { call } from '../call'
+import { call, LONG_TIMEOUT_MS } from '../call'
 import { plural } from '../memory/figures'
 import { transferApi } from '../transfer-client'
 import { Button } from '../ui/Button'
@@ -93,7 +93,7 @@ function Confirm({ backup, counted, onClose }: { backup: BackupView; counted: nu
     if (busy) return
     setBusy(true)
     setError('')
-    const answer = await call(() => transferApi.restoreBackup({ data: { name: backup.name, newer } }))
+    const answer = await call(() => transferApi.restoreBackup({ data: { name: backup.name, newer } }), { timeoutMs: LONG_TIMEOUT_MS })
     // Everything on screen came from the database that has just been replaced.
     if (answer.ok) return window.location.reload()
     setError(answer.error.message)

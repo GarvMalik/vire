@@ -17,14 +17,15 @@ const POSTS = [
   'startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings',
   'startContrast', 'swapCard', 'chooseCause', 'finishRemediation',
   'startCollection', 'listNotes', 'markDoubt', 'chooseVersion', 'createCollection', 'updateCollection', 'setMembership', 'saveConfusionSet',
+  'editNote', 'addCard', 'deleteNote', 'restoreNote', 'deleteCard', 'restoreCard', 'deleteCollection',
   'recognise', 'enrich', 'accept', 'discard', 'speak',
   'simulateLoad', 'moveDueDates', 'fitWeights', 'acceptFit', 'useWeights', 'reformulate', 'suggestReformulation', 'setSuspended',
-  'previewImport', 'runImport', 'makeBackup', 'previewRestore', 'restoreBackup',
+  'previewImport', 'runImport', 'undoImport', 'makeBackup', 'previewRestore', 'restoreBackup',
 ]
 const GETS = [
   'getToday', 'getSession', 'getSettings',
   'listCollections', 'getChapter', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
-  'getMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups',
+  'getMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
   'getAccess',
 ]
 const DUMMY_KEY = 'sk-dummy-0123456789-KEY'

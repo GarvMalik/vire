@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import type { Track } from '~/lib/shared/card'
-import { IMPORT_LIMIT, type Columns, type ImportPreview } from '~/lib/shared/transfer'
-import { call } from '../call'
+import { IMPORT_LIMIT, type Columns, type ImportBatchView, type ImportPreview } from '~/lib/shared/transfer'
+import { call, LONG_TIMEOUT_MS } from '../call'
 import { DataTable } from '../memory/DataTable'
 import { count, plural } from '../memory/figures'
 import { transferApi } from '../transfer-client'
@@ -36,9 +36,31 @@ export function Import({ onImported }: { onImported: () => void }) {
   const [working, setWorking] = useState('')
   const [error, setError] = useState('')
   const [done, setDone] = useState('')
+  const [batches, setBatches] = useState<ImportBatchView[]>([])
   const importing = useRef(false)
   /** The columns asked for last, so that a control changes at once and not when the file has been read again. */
   const [asking, setAsking] = useState<Columns | null>(null)
+
+  const refreshBatches = async () => {
+    const res = await call(() => transferApi.listImportBatches(), { quiet: true })
+    if (res.ok) setBatches(res.data)
+  }
+
+  useEffect(() => {
+    void refreshBatches()
+  }, [])
+
+  const undoBatch = async (batch: ImportBatchView) => {
+    if (working) return
+    setError('')
+    setWorking(`Undoing import of ${batch.name}.`)
+    const res = await call(() => transferApi.undoImport({ data: { id: batch.id } }), { timeoutMs: LONG_TIMEOUT_MS })
+    setWorking('')
+    if (!res.ok) return setError(res.error.message)
+    setDone(`Undid import of ${batch.name}: removed ${plural(res.data.notesRemoved, 'item')} and ${plural(res.data.cardsRemoved, 'card')}. Other reviews were kept.`)
+    void refreshBatches()
+    onImported()
+  }
 
   const look = async (chosen: File, lang: Track, columns: Columns | null) => {
     const turn = ++asked.current
@@ -86,8 +108,9 @@ export function Import({ onImported }: { onImported: () => void }) {
     importing.current = true
     setError('')
     setWorking(`Importing. A backup is made first. A large history can take up to a minute. ${KEEP_OPEN}`)
-    const answer = await call(() =>
-      transferApi.runImport({ data: { ...file, track, columns: preview.chosen, deck: own ? deck.trim() : null, token: preview.token } }),
+    const answer = await call(
+      () => transferApi.runImport({ data: { ...file, track, columns: preview.chosen, deck: own ? deck.trim() : null, token: preview.token } }),
+      { timeoutMs: LONG_TIMEOUT_MS },
     )
     importing.current = false
     setWorking('')
@@ -96,6 +119,7 @@ export function Import({ onImported }: { onImported: () => void }) {
     setPreview(null)
     setFile(null)
     if (input.current) input.current.value = ''
+    void refreshBatches()
     onImported()
   }
 
@@ -139,6 +163,27 @@ export function Import({ onImported }: { onImported: () => void }) {
       <p role="alert" className="type-body text-terracotta">
         {error}
       </p>
+
+      {batches.length > 0 && (
+        <div className="mt-4 border-t border-border pt-3">
+          <h3 className="mb-2 type-ui">Recent imports</h3>
+          <ul>
+            {batches.map((batch) => (
+              <li key={batch.id} className="flex flex-col gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+                <span className="min-w-0">
+                  <span className="block type-body">{batch.name}</span>
+                  <span className="block type-data text-ink-muted">
+                    {plural(batch.notes, 'item')}, {plural(batch.cards, 'card')}
+                  </span>
+                </span>
+                <Button variant="secondary" className="shrink-0" aria-disabled={working !== ''} onClick={() => void undoBatch(batch)}>
+                  Undo import<span className="sr-only"> of {batch.name}</span>
+                </Button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {file && preview && (
         <form onSubmit={(e) => void run(e)} noValidate className="mt-4 border-t border-border-strong pt-3">
