@@ -41,6 +41,13 @@
   body {
     min-height: 100dvh;
   }
+  /* Names the user gives can hold one very long word. */
+  h1,
+  h2,
+  h3 {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
   [lang='fi'] {
     hyphens: auto;
     overflow-wrap: break-word;

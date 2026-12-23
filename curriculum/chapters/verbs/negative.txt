@@ -57,6 +57,8 @@ rule: *Emme* ends in *-mme*, like every *me* form in the present.
 vs: Me tarvitsemme auton. | We need a car. | Me emme tarvitse autoa. | We don’t need a car.
 form: verb of denial, we
 ex: Me emme tarvitse autoa. | Me ei tarvita autoo. | We don’t need a car.
+> register | En ymmärrä. | Mä en ymmärrä. / En mä ymmärrä / Emmä ymmärrä.
+to: spoken
 
 # stem | nukkua | concept | - | A1.1 | The main verb is a bare stem
 nuance: The stem is what is left of the *minä* form without its *-n*. It is the same for all persons.
@@ -90,6 +92,8 @@ vs: Olen väsynyt. | I’m tired. | En ole väsynyt. | I’m not tired.
 form: *olla*, stem after *en*
 lemma: olla
 features: NEGATIVE=both TENSE=present_simple
+> register | En mä oo väsyny. | En ole väsynyt.
+to: standard
 
 # minulla-ei-ole | minulla ei ole | phrase | - | A1.1 | I don’t have
 nuance: The thing that is missing goes in the partitive: *aikaa*, *rahaa*, *autoa*.
@@ -107,6 +111,8 @@ features: PERSON=3 NUMBER=singular
 rule: ‘We’ is *meillä*, but the verb of denial is still *ei*, not *emme*.
 vs: Meillä ei ole koiraa. | We don’t have a dog. | Emme ole kotona. | We’re not at home.
 ex: Meillä ei ole koiraa. | Meillä ei oo koiraa. | We don’t have a dog.
+> register | Minulla ei ole aikaa. | Mulla ei oo aikaa. / Ei mulla oo aikaa. / Ei mul oo aikaa.
+to: spoken
 
 # etko | etkö | word | verb of denial | A1.1 | don’t you, aren’t you
 nuance: A negative question often expects ‘yes’, or works as a friendly invitation.
@@ -123,6 +129,8 @@ form: verb of denial, you, question
 rule: *Ei* and *-kö* make *eikö*. In speech it is usually *eiks*.
 vs: Onko kauppa auki? | Is the shop open? | Eikö kauppa ole auki? | Isn’t the shop open?
 ex: Eikö kauppa ole auki? | Eiks kauppa oo auki? | Isn’t the shop open?
+> register | Etsä tuu mukaan? | Etkö sinä tule mukaan?
+to: standard
 
 # enaa | ei enää | phrase | - | A1.2 | not any more, no longer
 nuance: The partner of *vielä*, ‘still’.
@@ -153,6 +161,8 @@ form: *mikään*, partitive
 rule: *Kukaan* does not deny anything by itself. The verb of denial is needed too.
 vs: Joku vastaa. | Somebody is answering. | Kukaan ei vastaa. | Nobody is answering.
 ex: Kukaan ei vastaa. | - | Nobody is answering.
+> register | En tarvitse mitään. | En mä tarvii mitään. / Mä en tarvii mitään.
+to: spoken
 
 # enka | enkä | word | verb of denial | A1.2 | and I don’t, nor do I
 nuance: Finnish joins ‘and’ to the verb of denial: *enkä*, *etkä*, *eikä*, *emmekä*, *ettekä*, *eivätkä*.

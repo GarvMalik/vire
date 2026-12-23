@@ -4,13 +4,13 @@ import type { GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
 import { LEARN_AHEAD_MS } from '~/lib/shared/scheduling'
 
 const card = (id: string, mode: StudyCard['mode'] = 'flip', version = 0): StudyCard => ({
-  id, noteId: id, version, mode, track: 'fi', collection: 'c', stage: 'acquisition',
+  id, noteId: id, version, mode, track: 'fi', collection: 'c', collectionAfterReveal: null, stage: 'acquisition',
   prompt: { lang: 'fi', instruction: 'i', text: id, cue: null, gloss: null },
   answer: { lang: 'en', display: `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
   intervals: { 1: 1, 2: 2, 3: 3, 4: 4 },
 })
 const view = (current: StudyCard | null, upcoming: StudyCard | null, extra: Partial<SessionView> = {}): SessionView => ({
-  sessionId: 's', studyDay: '2026-12-23', current, upcoming, done: 0, remaining: 3, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
+  sessionId: 's', studyDay: '2026-12-23', contrast: null, current, upcoming, done: 0, remaining: 3, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
 })
 const input = (cardId: string, grade: GradeInput['grade'] = 3, attemptId = 'a1'): GradeInput => ({
   sessionId: 's', attemptId, cardId, version: 0, grade, durationMs: 1, answerText: null,
@@ -29,7 +29,7 @@ describe('REQ-006 reveal', () => {
     const typing = run({ type: 'loaded', view: view(card('a', 'typed'), null) }, { type: 'submit', text: 'x' })
     expect(typing.revealed).toBe(false)
     expect((reduce(typing, { type: 'checked', cardId: 'zzz', check: null }) as Ready).revealed).toBe(false)
-    const checked = reduce(typing, { type: 'checked', cardId: 'a', check: { verdict: 'mismatch', matched: null, reason: null } })
+    const checked = reduce(typing, { type: 'checked', cardId: 'a', check: { verdict: 'mismatch', matched: null, reason: null, comparison: null } })
     expect((checked as Ready).revealed).toBe(true)
     expect(suggestedGrade(checked)).toBe(1)
   })

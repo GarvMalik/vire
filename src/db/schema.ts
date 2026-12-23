@@ -142,6 +142,8 @@ export const sessions = sqliteTable(
     endedAt: integer('ended_at'),
     /** The card an undo brought back. It is shown until the next grade. */
     pinnedCardId: text('pinned_card_id'),
+    /** Set for a contrast drill. A column and not a `kind`, whose CHECK would need the table rebuilt. */
+    confusionSetId: text('confusion_set_id').references((): AnySQLiteColumn => confusionSets.id),
   },
   (t) => [
     index('sessions_open').on(t.endedAt, t.studyDay),

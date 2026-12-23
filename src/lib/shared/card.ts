@@ -9,8 +9,8 @@ export type Cefr = z.infer<typeof Cefr>
 /** The six study modes of REQ-006. */
 export const Mode = z.enum(['flip', 'typed', 'register', 'listen', 'decide', 'upgrade'])
 export type Mode = z.infer<typeof Mode>
-/** The modes the study view can show so far. Cards of other modes are stored, but no queue or count includes them. */
-export const STUDY_MODES: readonly Mode[] = ['flip', 'typed']
+/** The modes the study view can show. Cards of other modes would be stored, but no queue or count would include them. */
+export const STUDY_MODES: readonly Mode[] = Mode.options
 
 /** `standard` is kirjakieli and `spoken` is puhekieli. They are registers, not right and wrong. */
 export const Register = z.enum(['standard', 'spoken'])

@@ -6,9 +6,9 @@ import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
 import { backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind } from './backup.server'
 import { syncContent } from './content.server'
 import { modeFromEnv, resolveDataDir, type Mode } from './datadir.server'
-import { DataError, restoreCommands } from './errors.server'
+import { DataError, explain, restoreCommands, UntouchedError } from './errors.server'
 import { acquireLock } from './lock.server'
-import { connect, migrateAndCheck, migrationsFolder, pendingMigrations } from './migrate.server'
+import { connect, migrateAndCheck, migrationsFolder, pendingMigrations, rehearseMigration } from './migrate.server'
 
 export { DataError }
 
@@ -66,13 +66,18 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
       const { pending, hasData } = await pendingMigrations(client, folder)
       if (!hasData && hasCopies(dir)) throw new DataError(missing)
       await client.execute('PRAGMA journal_mode = WAL')
-      if (pending > 0 && hasData) await makeBackup(dir, { kind: 'change', reason: 'migration' }, now)
+      if (pending > 0 && hasData) {
+        await rehearseMigration(client, dir, folder)
+        await makeBackup(dir, { kind: 'change', reason: 'migration' }, now)
+      }
       await migrateAndCheck(client, folder)
       if (!hasDailyBackup(dir, now)) await makeBackup(dir, { kind: 'daily' }, now)
       await makeBackup(dir, { kind: 'start' }, now)
       return client
-    } catch (error) {
+    } catch (caught) {
       client?.close()
+      const error = explain(caught)
+      if (error instanceof UntouchedError) throw error
       if (isDamage(error)) throw await withAdvice(damaged, dir, mode)
       // The checks know what is wrong; only here is it known what to do about it.
       if (error instanceof DataError && !error.message.includes(restoreCommands(mode).list)) throw await withAdvice(error.message, dir, mode)
@@ -122,11 +127,20 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
     },
     write: (at, work) =>
       queued(async () => {
-        if (!hasDailyBackup(dir, at)) await copy({ kind: 'daily' }, at)
-        unsaved = true
-        return work()
+        try {
+          if (!hasDailyBackup(dir, at)) await copy({ kind: 'daily' }, at)
+          unsaved = true
+          return await work()
+        } catch (error) {
+          throw explain(error)
+        }
       }),
-    backup: (what, at) => queued(() => copy(what, at)),
+    backup: (what, at) =>
+      queued(() =>
+        copy(what, at).catch((error: unknown) => {
+          throw explain(error)
+        }),
+      ),
     restore: (file, at) =>
       queued(async () => {
         const source = backupPath(dir, file)

@@ -289,6 +289,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mulla on punanen takki.",
+            "cue": null,
+            "gloss": "I have a red coat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla on punainen takki.",
+            "register": "standard",
+            "accept": [
+              "Minulla on punainen takki."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on punainen takki.",
+                "spoken": "Mulla on punanen takki.",
+                "regional": null,
+                "gloss": "I have a red coat."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -370,6 +401,38 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Minäkin haluan sellaisen.",
+                "spoken": "Mäkin haluun sellasen.",
+                "regional": null,
+                "gloss": "I want one like that too."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minäkin haluan sellaisen.",
+            "cue": null,
+            "gloss": "I want one like that too."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mäkin haluun sellasen.",
+            "register": "spoken",
+            "accept": [
+              "Mäkin haluun sellasen.",
+              "Mäkin haluun semmosen."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Minäkin haluan sellaisen.",
@@ -503,6 +566,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mulla oli kauhee päivä.",
+            "cue": null,
+            "gloss": "I had a terrible day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla oli kauhea päivä.",
+            "register": "standard",
+            "accept": [
+              "Minulla oli kauhea päivä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla oli kauhea päivä.",
+                "spoken": "Mulla oli kauhee päivä.",
+                "regional": null,
+                "gloss": "I had a terrible day."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -592,6 +686,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tämä kysymys on liian vaikea.",
+            "cue": null,
+            "gloss": "This question is too difficult."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tää kysymys on liian vaikee.",
+            "register": "spoken",
+            "accept": [
+              "Tää kysymys on liian vaikee."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä kysymys on liian vaikea.",
+                "spoken": "Tää kysymys on liian vaikee.",
+                "regional": null,
+                "gloss": "This question is too difficult."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -663,6 +788,37 @@
                 "bGloss": "into the coffee"
               }
             },
+            "examples": [
+              {
+                "standard": "Onko vielä kahvia?",
+                "spoken": "Onks vielä kahvii?",
+                "regional": null,
+                "gloss": "Is there any coffee left?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Onks vielä kahvii?",
+            "cue": null,
+            "gloss": "Is there any coffee left?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Onko vielä kahvia?",
+            "register": "standard",
+            "accept": [
+              "Onko vielä kahvia?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Onko vielä kahvia?",
@@ -779,6 +935,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Voiko tässä istua?",
+            "cue": null,
+            "gloss": "Can one sit here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voiks tässä istuu?",
+            "register": "spoken",
+            "accept": [
+              "Voiks tässä istuu?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voiko tässä istua?",
+                "spoken": "Voiks tässä istuu?",
+                "regional": null,
+                "gloss": "Can one sit here?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -864,6 +1051,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Voitsä kirjottaa sen tähän?",
+            "cue": null,
+            "gloss": "Could you write it here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voitko kirjoittaa sen tähän?",
+            "register": "standard",
+            "accept": [
+              "Voitko kirjoittaa sen tähän?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voitko kirjoittaa sen tähän?",
+                "spoken": "Voitsä kirjottaa sen tähän?",
+                "regional": null,
+                "gloss": "Could you write it here?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -934,6 +1152,38 @@
                 "bGloss": "I took a bun."
               }
             },
+            "examples": [
+              {
+                "standard": "Ottaisin yhden pullan.",
+                "spoken": "Mä ottasin yhden pullan.",
+                "regional": null,
+                "gloss": "I’d like one bun."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Ottaisin yhden pullan.",
+            "cue": null,
+            "gloss": "I’d like one bun."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä ottasin yhden pullan.",
+            "register": "spoken",
+            "accept": [
+              "Mä ottasin yhden pullan.",
+              "Mä ottasin yhen pullan."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Ottaisin yhden pullan.",
@@ -1060,6 +1310,37 @@
                 "spoken": "Se soittaa mulle illalla.",
                 "regional": null,
                 "gloss": "He or she will ring me in the evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Sä oot aina myöhässä.",
+            "cue": null,
+            "gloss": "You’re always late."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Olet aina myöhässä.",
+            "register": "standard",
+            "accept": [
+              "Olet aina myöhässä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olet aina myöhässä.",
+                "spoken": "Sä oot aina myöhässä.",
+                "regional": null,
+                "gloss": "You’re always late."
               }
             ]
           }

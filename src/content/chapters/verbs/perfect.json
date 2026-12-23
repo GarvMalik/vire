@@ -219,6 +219,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Olen jo syönyt.",
+            "cue": null,
+            "gloss": "I have already eaten."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä oon jo syöny.",
+            "register": "spoken",
+            "accept": [
+              "Mä oon jo syöny."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen jo syönyt.",
+                "spoken": "Mä oon jo syöny.",
+                "regional": null,
+                "gloss": "I have already eaten."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -340,6 +371,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Me ollaan muutettu Ouluun.",
+            "cue": null,
+            "gloss": "We have moved to Oulu."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Olemme muuttaneet Ouluun.",
+            "register": "standard",
+            "accept": [
+              "Olemme muuttaneet Ouluun."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemme muuttaneet Ouluun.",
+                "spoken": "Me ollaan muutettu Ouluun.",
+                "regional": null,
+                "gloss": "We have moved to Oulu."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -413,6 +475,39 @@
                 "bGloss": "When did you go to Lapland?"
               }
             },
+            "examples": [
+              {
+                "standard": "Oletko koskaan käynyt Lapissa?",
+                "spoken": "Ootsä koskaan käyny Lapissa?",
+                "regional": null,
+                "gloss": "Have you ever been to Lapland?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Oletko koskaan käynyt Lapissa?",
+            "cue": null,
+            "gloss": "Have you ever been to Lapland?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ootsä koskaan käyny Lapissa?",
+            "register": "spoken",
+            "accept": [
+              "Ootsä koskaan käyny Lapissa?",
+              "Ooks sä koskaan käyny Lapissa?",
+              "Ootko sä koskaan käyny Lapissa?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Oletko koskaan käynyt Lapissa?",
@@ -638,6 +733,37 @@
                 "bGloss": "I lived there for a year."
               }
             },
+            "examples": [
+              {
+                "standard": "Olen asunut täällä kolme vuotta.",
+                "spoken": "Mä oon asunu täällä kolme vuotta.",
+                "regional": null,
+                "gloss": "I have lived here for three years."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä oon asunu täällä kolme vuotta.",
+            "cue": null,
+            "gloss": "I have lived here for three years."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Olen asunut täällä kolme vuotta.",
+            "register": "standard",
+            "accept": [
+              "Olen asunut täällä kolme vuotta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Olen asunut täällä kolme vuotta.",

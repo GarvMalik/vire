@@ -81,6 +81,10 @@ vs: teen | I do | tekee | he or she does
 - `reg: spoken` for an answer in speech. `form:` overrides the short grammar line, which is otherwise written for you. `instruction:` overrides the usual wording. `vs` can end in ` | remark` when the lines comment on the forms and do not translate them.
 - `> decide | question sentence | answer` and `> listen | Which word is it? | answer` need `options: a; b; c`. A `listen` card also needs `lang: en`.
 
+- `> register | sentence shown | answer / another answer`, then `to: spoken` or `to: standard`. The two sentences are the two sides of one `ex` of the note, not a `~` line, and they differ. The gloss and instruction come by themselves. `no:`, `rule:`, `vs:` and `form:` are optional. Another spoken answer must follow from the sentence shown by the spoken rules.
+- `> upgrade | weak sentence | model / model` (English, 2 to 4 models), with `instruction:` naming the aim and `rule:` saying what the better version does. The weak sentence is correct grammar; its fault is precision, strength of claim, register or collocation. Every model uses the item. The user compares and grades.
+- Register and upgrade cards go last in their note, so that the places of earlier cards, and their schedules, do not move.
+
 `read: yes` at the top of a file means that a second reader has passed it. Only the orchestrator writes it. Without it everything in the file is `needs-review`.
 
 Words the analyser does not know go in `src/content/exceptions.<name>.json`, spoken forms that no rule explains in `src/content/spoken-forms.<name>.json`, one file for each writer, each entry with its reason. An entry holds in every file, so it is for the same word in another form or its everyday synonym (*leffa* for *elokuva*), never for a sentence built differently.

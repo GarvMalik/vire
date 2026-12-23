@@ -4,7 +4,17 @@
  * listNotes is a read, but POST, so that a search never travels in a URL.
  */
 import { createServerFn } from '@tanstack/react-start'
-import type { ChooseVersionInput, IdInput, ListNotesInput, MarkDoubtInput, StartCollectionInput } from '~/lib/shared/library'
+import type {
+  ChooseVersionInput,
+  CreateCollectionInput,
+  IdInput,
+  ListNotesInput,
+  MarkDoubtInput,
+  MembershipInput,
+  SaveSetInput,
+  StartCollectionInput,
+  UpdateCollectionInput,
+} from '~/lib/shared/library'
 import * as handlers from './library-handlers.server'
 import { unchecked } from './server-fn.server'
 
@@ -37,3 +47,22 @@ export const listDoubtful = createServerFn({ method: 'GET' })
 export const chooseVersion = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof ChooseVersionInput>)
   .handler(handlers.chooseVersion)
+
+export const listConfusionSets = createServerFn({ method: 'GET' })
+  .handler(handlers.listConfusionSets)
+
+export const createCollection = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof CreateCollectionInput>)
+  .handler(handlers.createCollection)
+
+export const updateCollection = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof UpdateCollectionInput>)
+  .handler(handlers.updateCollection)
+
+export const setMembership = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof MembershipInput>)
+  .handler(handlers.setMembership)
+
+export const saveConfusionSet = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof SaveSetInput>)
+  .handler(handlers.saveConfusionSet)

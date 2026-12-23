@@ -901,6 +901,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Olemme jo syöneet.",
+            "cue": null,
+            "gloss": "We’ve already eaten."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Me ollaan jo syöty.",
+            "register": "spoken",
+            "accept": [
+              "Me ollaan jo syöty.",
+              "Me ollaan syöty jo."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemme jo syöneet.",
+                "spoken": "Me ollaan jo syöty.",
+                "regional": null,
+                "gloss": "We’ve already eaten."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",

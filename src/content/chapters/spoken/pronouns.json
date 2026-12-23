@@ -421,6 +421,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Miten sä voit?",
+            "cue": null,
+            "gloss": "How are you feeling?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Miten sinä voit?",
+            "register": "standard",
+            "accept": [
+              "Miten sinä voit?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miten sinä voit?",
+                "spoken": "Miten sä voit?",
+                "regional": "Miten sää voit?",
+                "gloss": "How are you feeling?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -536,6 +567,37 @@
                 "spoken": "Mä näin sen eilen.",
                 "regional": null,
                 "gloss": "I saw him or her yesterday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Hän tulee huomenna.",
+            "cue": null,
+            "gloss": "He or she is coming tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se tulee huomenna.",
+            "register": "spoken",
+            "accept": [
+              "Se tulee huomenna."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän tulee huomenna.",
+                "spoken": "Se tulee huomenna.",
+                "regional": null,
+                "gloss": "He or she is coming tomorrow."
               }
             ]
           }
@@ -667,6 +729,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Ne asuu Turussa.",
+            "cue": null,
+            "gloss": "They live in Turku."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "He asuvat Turussa.",
+            "register": "standard",
+            "accept": [
+              "He asuvat Turussa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He asuvat Turussa.",
+                "spoken": "Ne asuu Turussa.",
+                "regional": null,
+                "gloss": "They live in Turku."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -785,6 +878,38 @@
                 "spoken": null,
                 "regional": null,
                 "gloss": "Let’s go for coffee!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Me menemme nyt.",
+            "cue": null,
+            "gloss": "We’re going now."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Me mennään nyt.",
+            "register": "spoken",
+            "accept": [
+              "Me mennään nyt.",
+              "Nyt me mennään."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Me menemme nyt.",
+                "spoken": "Me mennään nyt.",
+                "regional": null,
+                "gloss": "We’re going now."
               }
             ]
           }
@@ -918,6 +1043,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Me emme tienneet.",
+            "cue": null,
+            "gloss": "We didn’t know."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Me ei tiedetty.",
+            "register": "spoken",
+            "accept": [
+              "Me ei tiedetty.",
+              "Ei me tiedetty."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Me emme tienneet.",
+                "spoken": "Me ei tiedetty.",
+                "regional": null,
+                "gloss": "We didn’t know."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1030,6 +1187,38 @@
                 "spoken": "Missä sun koira on?",
                 "regional": null,
                 "gloss": "Where is your dog?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Tää on mun kirja.",
+            "cue": null,
+            "gloss": "This is my book."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tämä on minun kirjani.",
+            "register": "standard",
+            "accept": [
+              "Tämä on minun kirjani.",
+              "Tämä on kirjani."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä on minun kirjani.",
+                "spoken": "Tää on mun kirja.",
+                "regional": null,
+                "gloss": "This is my book."
               }
             ]
           }
@@ -1157,6 +1346,37 @@
                 "spoken": "Toi on hyvä.",
                 "regional": null,
                 "gloss": "That’s good."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mikä tämä on?",
+            "cue": null,
+            "gloss": "What is this?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mikä tää on?",
+            "register": "spoken",
+            "accept": [
+              "Mikä tää on?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä tämä on?",
+                "spoken": "Mikä tää on?",
+                "regional": null,
+                "gloss": "What is this?"
               }
             ]
           }

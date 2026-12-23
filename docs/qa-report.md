@@ -1,6 +1,433 @@
 # QA reports
 
-The newest is first. The Phase 2 report is below it, as it was.
+The newest is first. The older ones are as they were.
+
+# Phase 5, last check: import files, QA5-26 to 29 and the menu icons (T5.3)
+
+2026-12-23, 23:40. By the auditor of the second and third rechecks. Production build in the scratch folder `final5`, with `src` equal to the working tree. Temporary data, headless Chromium.
+
+## Verdict
+
+**T5.3 opens again, because of one P2 in the new import: QA5-30.** No P0 and no P1. No data is lost: an import only adds.
+
+| Gate | Verdict for what changed | Evidence |
+|---|---|---|
+| 2 End to end | **Fail**: QA5-30 | `transfer.spec.ts`: the 5 tests that were there pass, the new one for QA5-30 fails (2 of 2). The whole suite was not run |
+| 3 Accessibility | Pass | axe on the preview of a file. Links in the bar and in both rails are named by their words, and FI and EN are hidden from screen readers |
+| 5 Screenshots | Pass | 18 taken and looked at: the menu at 320, 390 and 1280 px and in the narrow rail, and the new part of Import, in both themes. The icons are clear and on one line |
+| 6 Security | Pass | HTML, scripts and formulas in a file are shown as text, nothing runs. The production guard and the transfer tests pass on this build (105 in three files), and no key name is in the client files |
+
+## New findings
+
+| Id | Where | What I did, and what happened | What should happen |
+|---|---|---|---|
+| QA5-30, **P2** | `src/db/import.server.ts:723`, `:740` | Fill in the template, choose it, and set the front to `meaning` and the back to `word`, to practise from English. The examples in the template become cards ("# viitsiä", "# imply"), and level, note and examples are left out without a word. The header still names `word` and `meaning`. The table in the preview shows the odd rows, for who looks | REQ-014: rows that start with `#` are left out, and the other columns are read, whichever side is the front |
+| QA5-31, P3 | `import.server.ts:639` | Save the template from Excel as "Text (Tab delimited)", `.txt`. It is taken for an Anki file: the header and the examples become cards, and the other columns are lost. As `.tsv` or `.csv` it works | A header with `word` and `meaning` is enough |
+| QA5-32, P3 | `import.server.ts:740` | Rows with `#` vanish without a word, by their first cell and not by `word`. A file with the columns `#,word,meaning` and `#1`, `#2` "adds 0 items" and gives no reason. So does a word that a spreadsheet turned into `#NAME?` | Say how many rows were left out, and look at `word` |
+| QA5-33, P3 | `src/server/import-help.server.ts:70`, `import.server.ts:855`, `:862` | Rule 9 has gap sentences and grammar questions put in `word`, with the answer in `meaning`. The table above it says that `meaning` is in English. The card asks "What does this mean?" above "Kirja on ___ (pöytä).", and "pöydällä" is marked as English, for the screen reader too | Leave such entries out and list them, or ask "Recall the answer." without marking the language |
+| QA5-34, P3 | `import.server.ts:760`, `:827` | A letter damaged by an old encoding is caught in `word` and `meaning` only. In a note or an example it is saved as it is. In an English file a spoken example is dropped, and the preview does not say so | As REQ-014 says: added without it, and the preview tells |
+
+Only QA5-30 has a test.
+
+## Verdicts
+
+- **REQ-014: met but for QA5-30.** The two files download and fit the importer.
+- QA5-26, P3: **fixed**.
+- QA5-27, P3: **partly**. The address is clean after arriving, and reload, Back and Forward agree with the list. An id that is not a uuid is still not ignored: `/english?pack=nonsense` says "The request was not valid." Returning nothing from `validateSearch` (`english.index.tsx:8`, `words.index.tsx:8`) does not take the raw value away; that the router passes it on is my guess. An unknown uuid says "Nothing here yet." A reload cures both
+- QA5-28, P3: **fixed**. DESIGN.md names the button.
+- QA5-29, P3: **fixed**. A save that fails keeps the text, and other text typed meanwhile stays.
+
+## The instructions, read as a strict AI
+
+I followed them on nine messy entries, and all nine were taken without a complaint. Limits, levels, asterisks and column names agree with the importer, and the marking of forms and registers with the content guide. The one contradiction is QA5-33.
+
+## Attacks that found nothing
+
+- Semicolons, tabs, CRLF, the line ends of old Macs, a byte order mark, UTF-16, quoted line breaks, empty columns and rows at the end, short rows. Headers in another case, order and with spaces.
+- Cells at exactly 600 and 900 characters, and beyond. A null character. `-kin` and `-ko` as words.
+- Other people's files: a level such as "Beginner" is named and left out, and `front,back,level,note` is read as before.
+- The same file twice adds nothing. JSON export and import gives level, note and example back.
+
+## Not checked
+
+Excel, Numbers and Google Sheets themselves: their files were imitated. One risk to try by hand: Excel with Finnish settings expects semicolons, so it may open the template, which has commas, in a single column. Also no real AI, no screen reader, and not the whole suite or `pnpm check`.
+
+# Phase 5, third recheck: QA5-19 to 25 and the icons (T5.3)
+
+2026-12-23, 23:28. By the auditor of the second recheck. Production build in the scratch folder `final4`, with `src` equal to the working tree. Temporary data, headless Chromium.
+
+## Verdict
+
+**T5.3 can close.** No P0, P1 or P2 is open. What is left is P3.
+
+| Gate | Verdict | Evidence |
+|---|---|---|
+| 2 End to end | Pass | The orchestrator reports 128 of 128 on this build. That run was not repeated here. `filters.spec.ts` and `recheck.spec.ts` were: 25 of 25, with one new test for QA5-23 |
+| 3 Accessibility | Pass, with P3 left | The names of links and buttons are their words alone, and every icon is hidden from screen readers. Nothing is wider than the screen at 320, 390 and 1440 px, nor with doubled text at 390 px |
+| 5 Screenshots | Pass, with P3 left | 44 taken and looked at, on contact sheets: Today, Finnish, Words, English and Settings at 320, 390 and 1440 px and with doubled text, in both themes, and four of long lists |
+
+Gates 1, 4 and 6 were not run again. The orchestrator reports that they pass.
+
+## Verdict for each finding
+
+| Id | Verdict | Seen how |
+|---|---|---|
+| QA5-06, P3 | Partly | Rows and pack names are readable now. With doubled text at 390 px the drop-downs still show "All l" and "Recently seen f", and the bar at the bottom takes 257 of 844 px |
+| QA5-19, P2 | **Fixed** | `filters.spec.ts`. Also with Next pressed while a shorter list was on its way, and with a search or a level changed while the empty page was being answered. Back from an item to a page that has gone shows the last page. Focus is then on the page's body, as the row is gone |
+| QA5-20, P3 | **Fixed** | `filters.spec.ts` |
+| QA5-21, P3 | **Fixed** | `filters.spec.ts`, and by eye with both marks on every item at 320 px |
+| QA5-22, P3 | **Fixed** | `filters.spec.ts`, by eye |
+| QA5-23, P3 | **Fixed** as described, see QA5-26 | New test: `Enter` on Discard during a save does nothing, a failed save keeps the form, and Discard then works |
+| QA5-24, P3 | **Fixed** as described, see QA5-27 | `Cmd`-click and `Shift`-click show the pack in the new tab, and the old tab keeps its level and list. A reload shows the pack |
+| QA5-25, P3 | **Fixed** | `filters.spec.ts` |
+
+## New findings, all P3
+
+None has a test.
+
+| Id | Where | What I did, and what happened | What should happen |
+|---|---|---|---|
+| QA5-26 | `src/components/capture/CapturePanel.tsx:174` | A save fails, then Discard. The field is empty, but "Your text is kept" from the failed save still stands there | Discard takes the old message away |
+| QA5-27 | `src/components/words/WordsScreen.tsx:41` | The address and the list part ways. After "Show everything", a reload opens the pack again. Open one pack from Memory, then another, and go Back to the first: its address, but the second pack's list. With a pack that is not there: "The request was not valid." and a "Try again" that cannot help, or "Nothing here yet. Capture adds your own words." | The address follows what is shown, and an unknown pack shows everything |
+| QA5-28 | `src/components/today/TodayScreen.tsx:119`, `DESIGN.md:168` | "Practise a chapter" has an icon. The rule allows them on buttons that add or download | Name it in the rule, or take it off |
+| QA5-29 | `CapturePanel.tsx:104` | Press "Add 2 cards", and `Esc` before a slow save is done. The cards are added. Opened again, the panel offers the same word as if it were new. Not new in this build | An empty field |
+
+## REQ-027
+
+**Met.** The gap of QA5-19 is closed, and the new line about search and emptied pages is true.
+
+## Not checked
+
+A screen reader, other browsers, real touch. The whole suite, the smoke test and the production guard on this build. Views that have no new icon.
+
+# Phase 5, second recheck (T5.3) and the filters (T5.5)
+
+2026-12-23, 23:17. By a new auditor, who read the first two reports but wrote neither. Production build in the scratch folder `final3`, with `src` equal to the working tree. Temporary data, headless Chromium, no real provider.
+
+## Verdict
+
+**T5.3 cannot close yet, because of one P2: QA5-19, in the new filters.** No P0 and no P1. All the earlier P2 are fixed.
+
+| Gate | Verdict | Evidence |
+|---|---|---|
+| 1 Unit and linguistic suite | Pass | `pnpm check`: all five parts pass. `vitest run`: 906 passed, 8 skipped, which need a build. `production-guard.test.ts` was run on this build separately: 74 of 74 |
+| 2 End to end | **Fail**: QA5-19 | The suite as it was: 121 of 121 in 2.0 minutes. Three tests were added after that. Two pass, and the one for QA5-19 fails each time (4 of 4). The files that changed were run again, the whole suite was not |
+| 3 Accessibility | Pass, with P3 left (QA5-20, 21, 22) | axe, Tab and layers in the same run |
+| 4 `audit:ui` | Pass | In `pnpm check` |
+| 5 Screenshots | Pass, with P3 left | 40 taken and looked at, on contact sheets: Today, Memory, Finnish, Words, English, capture and the drawer at 1440 and 390 px in both themes, and the lists at 320 px and with doubled text |
+| 6 Security | Pass on the three named points | No key name, provider address or `process.env` in 110 client files, the hostile text test passes, `drizzle-kit check` is clean |
+
+## The findings that were open
+
+| Id | Verdict | Seen how |
+|---|---|---|
+| QA5-06, P3 | Partly | No page is wider than 390 px with doubled text in the state the test opens. Three things are left, see QA5-21 |
+| QA5-07, P3 | **Fixed** | The title bar stays at the drawer's top, and no control stops under it, at 1440, 720, 390 and 320 px |
+| QA5-11, P3 | **Fixed** | At 1440 and 390 px the deck's heading has focus and stands 64 px from the top. See QA5-24 for a side effect |
+| QA5-16, P2 | **Fixed** | `recheck.spec.ts`. Drumming on the digit until 450 ms after the next card came, also with saves 0.9 s late, saves one grade. A digit works again after that. A double click on the choice does nothing to the next card either |
+| QA5-17, P2 | **Fixed** | `recheck.spec.ts`. Also when the late look-up fails, and with a new look-up begun meanwhile |
+| QA5-18, P3 | **Fixed** | `capture.spec.ts`, new test: a late answer and a late refusal |
+
+## New findings
+
+| Id | Where | What I did, and what happened | What should happen |
+|---|---|---|---|
+| QA5-19, **P2** | `src/components/words/WordsScreen.tsx:55`, `:137`, `:158` | Words, Progress "Not seen yet", 52 items, Next. Study three of them and come back to Words. It says "51 to 50 of 49", shows no rows, and has no Previous button. The same if Next is pressed while a shorter list is on its way. Changing a filter, or "Show all", brings the list back. Nothing is lost | The last page that exists |
+| QA5-20, P3 | `src/components/words/FilterBar.tsx:33` | Press "Show all" by keyboard. The button goes away and focus falls to the page's body. In Chromium Tab still goes on from there; a screen reader loses its place | Focus moves to something that stays, such as Level |
+| QA5-21, P3 | `src/components/words/NoteList.tsx:19`, `WordsScreen.tsx:215`, `FilterBar.tsx` | The right side of a row never wraps. By "Recently seen first", an item marked doubtful has its labels printed over the word at 320 px, and one that is also "unchecked" at 390 px. With doubled text at 390 px that happens to ordinary rows, Words is 392 px wide, a pack's name stands one letter to a line beside its buttons, and the drop-downs show "All" and "In" | The labels go below the word, and the buttons below the name, when there is no room |
+| QA5-22, P3 | `FilterBar.tsx:16` | At 320 px "In progress" is cut by its arrow | One to a row there, or less padding |
+| QA5-23, P3 | `CapturePanel.tsx:106` | Press "Add 2 cards", then Discard, and the save fails. The field is empty and the capture discarded, but the panel says "Your text is kept" | Only the failure |
+| QA5-24, P3 | `src/components/memory/MemoryScreen.tsx:139`, `WordsScreen.tsx:27` | `Cmd`-click a weak deck in Memory. The new tab shows the whole list, and the next visit to English in the old tab opens at that deck, without the filters that were set | Only a plain click counts, or the deck stands in the address |
+| QA5-25, P3 | `WordsScreen.tsx:131` | While searching, Order says "A to Z", but the best match comes first | "Best match first" while there is a search |
+
+Only QA5-19 has a test.
+
+## Requirements
+
+- **REQ-009: met.** The gap of QA5-17 is closed.
+- **REQ-025: met, with P3 left** (QA5-20 to 22). No screen reader was used.
+- **REQ-027: met but for QA5-19.** Level, progress and order work together and with search and packs, and each list says how much fits.
+
+Each state of progress means what a learner would expect. The three add up to the whole on Finnish, Words and English. A chapter that was stopped after study stays "In progress". A chapter whose cards are all put aside does too, with "0 of 0 settled", which is odd but follows the spec. An item without a level shows only under all levels.
+
+## Attacks that found nothing
+
+- A slow answer to an earlier filter does not replace the later one (new test).
+- Back, forward and back again from an item on page two with a search and two filters: same page, same filters, focus on the same row.
+- A filter changed within the pause of the typing. Letters pressed in a drop-down do not start shortcuts.
+- Discard that fails while a look-up or the model is still busy: text and form come back, and what is then added is what the panel shows.
+
+## Not checked
+
+A screen reader, other browsers, real touch. Suspended cards were tried on whole chapters only; the unit tests cover single items. The other views and the drawer's other card types were not looked at again.
+
+# Phase 5, recheck of QA5-01 to 15 (T5.3)
+
+2026-12-23, late evening. Production build in the scratch folder `fresh1`, with sources equal to the working tree when the recheck began (sha1 `546fbe30…`). It holds the fixes to QA5-01 to 15 and those of the security review. Three files changed in the working tree during the recheck (`WordsScreen.tsx`, `library-service.server.ts`, `lib/shared/library.ts`). Those changes were not tested here.
+
+## Verdict
+
+**T5.3 cannot close yet.** No P0 and no P1 is open, and the P1 (QA5-01) is fixed. But the fixes left two P2 defects, QA5-16 and QA5-17, and each has a test that fails, so gate 2 does not pass.
+
+| Gate | Verdict | Evidence |
+|---|---|---|
+| 1 Unit and linguistic suite | Pass | `pnpm check` on the build's sources: all five parts pass |
+| 2 End to end | **Fail**: QA5-16, QA5-17 | The suite as it was: 103 of 103. With the 14 tests of `recheck.spec.ts`: 115 of 117 |
+| 3 Accessibility | Pass | axe, Tab and layers in the same run. The new title bar of the dialogs covers no field at 1440, 720, 390 (doubled text) and 320 by 256 px |
+| 4 `audit:ui` | Pass | In the same check |
+| 5 Screenshots | Pass, with P3 left | 44 taken for this recheck in `qa5/shots-recheck`, 19 of them looked at. The 24 of the first round were not taken again |
+| 6 Security | Pass on the three named points | No key name or provider address in 109 client files, the hostile text test passes, `drizzle-kit check` is clean |
+
+In that second run the test for QA5-16 failed because of a mistake in its own setup, not because of the defect. It was corrected and then run six times alone: it failed each time for the defect. The whole suite was not run again after that.
+
+## Verdict for each finding
+
+| Id | Verdict | Seen how |
+|---|---|---|
+| QA5-01, P1 | **Fixed** | `attacks.spec.ts` |
+| QA5-02, P2 | **Fixed** for the case described. The same thing is still possible from the drawer: QA5-16 | `attacks.spec.ts`. With saves slowed to 0.4 and 0.9 s too |
+| QA5-03, P2 | **Fixed** | `attacks.spec.ts`. The question takes focus, and "Keep it" and `Esc` lose nothing |
+| QA5-04, P2 | **Fixed** | `attacks.spec.ts` |
+| QA5-05, P2 | **Fixed** | `attacks.spec.ts`, `recheck.spec.ts`, by eye |
+| QA5-06, P3 | Partly | Both bars wrap and nothing in them is cut (`recheck.spec.ts`). With doubled text at 390 px, Settings is still 170 px too wide and Words 45 px, and the bar at the bottom takes 257 of 844 px (`AppShell.tsx`) |
+| QA5-07, P3 | Partly | A failure and "Try again" come into view at 390, 320 and 720 px (`recheck.spec.ts`). At 1440 by 900 a card with a longer comparison still moves the drawer, here by 49 px, and cuts "Go over it" and Close (`Drawer.tsx:98`). The title bar that dialogs now have would settle it |
+| QA5-08, P3 | **Fixed** | `recheck.spec.ts`. Three quick changes in a row also settle on the last one |
+| QA5-09, P3 | **Fixed** | `recheck.spec.ts` finds two colours. Not seen by eye: the learner in the screenshots had no English |
+| QA5-10, P3 | **Fixed** | By eye. Memory now says why study may bring fewer |
+| QA5-11, P3 | Partly | Decks open under Words or English with the right one chosen (`recheck.spec.ts`). But the page stays at its top, and the chosen deck's list starts at 857 px of 844 on a wide window and at 1,393 px on a phone, so it looks like the plain Words page (`WordsScreen.tsx`) |
+| QA5-12, P3 | Not changed, and that is right | The language of a name that the user typed is not known. A wrong `lang` would be worse than a missing hyphen |
+| QA5-13, P3 | **Fixed** | `tests/ui/rest.test.ts`. Not tried in the browser again |
+| QA5-14, P3 | **Fixed** | `recheck.spec.ts`, by eye |
+| QA5-15, P3 | **Fixed** | Measured: the labels in the rail all start at 48 px, and the Close cross ends on the column's edge at both widths |
+
+## New findings
+
+| Id | Where | What I did, and what happened | What should happen |
+|---|---|---|---|
+| QA5-16, P2 | `src/components/remediation/Drawer.tsx:72`, `src/components/review/ReviewScreen.tsx:113` | On a card with choices, choose wrongly, say "I'm unsure of the rule", then press the digit of the right choice twice. The drawer closes, and the second press answers the next card. In five of six runs that saved an Again for a card nobody had read. The rest starts only after a digit that graded, and this one did not grade | The same rest when a card with choices appears after a digit in the drawer |
+| QA5-17, P2 | `src/components/capture/CapturePanel.tsx:112`, `:170` | Change "Recognised as" and press Discard before the answer arrives. The late answer puts the discarded capture back behind the empty panel. Every new text is then refused: "That capture is no longer open. Your text is kept." It goes on until the panel is closed and opened again. Nothing is lost, and it needs a slow answer | An answer that arrives after Discard is ignored |
+| QA5-18, P3 | `CapturePanel.tsx:102` | Press Discard while the model is still thinking. The empty panel says "That capture is no longer open. Your text is kept." | Nothing: the user threw it away |
+
+A small one: the comment in `ReviewScreen.tsx` about grade keys being ignored after a choice now stands above nothing.
+
+## REQ-009 and REQ-025
+
+- **REQ-009: met, with one gap.** The kind can be changed and the language follows, typed text stays, and a long text is refused with its length. The gap is QA5-17.
+- **REQ-025: met.** QA5-05 is fixed. The rest of QA5-06 is about the browser's text size alone. At 200% zoom and at 320 px everything works.
+
+## Attacks on the fixes that found nothing
+
+- Discard that fails, with and without something typed meanwhile. Text typed while cards are being saved. Discard while cards are being saved: they are added, and the panel says so.
+- A late answer from the model after Discard: the new text can be looked up.
+- Two presses of a grade while its save is slow.
+- Tab and Shift+Tab through the long capture form in eight window sizes. On a window 400 px high one field stops 3 px under the title bar.
+
+## Not checked
+
+The same as in the first round. Also the working tree after the build, and the 24 screenshots, which were not repeated.
+
+# Phase 5, the six gates (T5.1)
+
+2026-12-23. Everything below was found on **one production build, made at 19:47** from the working tree in a scratch folder (sha1 of `src`, `scripts` and `package.json`: `ad609327…`). It does not contain the fixes that the orchestrator has made since, for the security review or for QA5-01 to 05, and those have not been audited. Temporary data only, headless Chromium, no real provider. The studied data is a made-up learner: 35 days on the full course, 3,699 reviews.
+
+## Verdict
+
+**T5.1 cannot close on this build: one P1 is open (QA5-01).** No P0. Four P2, ten P3. No saved review was lost in any test. One can be added that nobody meant (QA5-02).
+
+| Gate | Verdict | Evidence |
+|---|---|---|
+| 1 Unit and linguistic suite | Pass | `vitest run`: 924 of 924 in 55 files. `content:check` passes |
+| 2 End to end | **Fail**: six tests, five defects | Two full runs with 3 workers, both 97 passed and 6 failed of 103, in 3.3 and 2.5 minutes. Journeys (a) to (f) themselves all pass |
+| 3 Accessibility | Pass for axe and keyboard, with QA5-05 open | No violation with the five tags, no exclusion, both themes. Tab, Escape and focus at 1440, 390, 320 and 720 px (200% zoom) |
+| 4 `audit:ui` | Pass | 1.0 s |
+| 5 Screenshots | Drift found: QA5-05 (P2) and small ones (P3) | 24 taken and each looked at, and about 100 of other states, most of them on contact sheets |
+| 6 Security | The three named points pass | See below. The wider review is in `docs/security-review.md` |
+
+The tests that fail for open defects are all in `tests/e2e/attacks.spec.ts` and carry the finding's number.
+
+## Findings
+
+| Id | Where | What I did, and what happened | What should happen |
+|---|---|---|---|
+| QA5-01, **P1** | `src/components/capture/CapturePanel.tsx:106`, `:242` | With no AI key: capture `vain`, which is taken for Finnish. Change "Recognised as" to "English expression", fill in the meaning, "Add 2 cards". The form keeps "Language: Finnish". The word is saved in the Finnish track and later asked for with "Write it in Finnish", unless the user sees and changes "Language" too. Only a changed text renews the form, not a changed kind | The user can change what was recognised (REQ-009), so the form follows. What was typed into it stays |
+| QA5-02, P2 | `src/components/review/ReviewScreen.tsx:100` | Press `3` twice on a card that is followed by one with choices. The next card is there after about 12 ms, and the second press picks its third choice. If that is wrong, Again is saved and the drawer opens, for a card that was never read. Undo takes it back. Same class as QA4-02 | Digits rest for a moment when the next card changes what they mean, as they do in the drawer (REQ-001, REQ-007) |
+| QA5-03, P2 | `CapturePanel.tsx:315` | Leave a capture open, open the panel elsewhere, type a sentence, press "Take up" on the open one. The sentence is gone, also from the browser's storage | Typed text is never lost without a word (REQ-009, `draft.ts:3`) |
+| QA5-04, P2 | `CapturePanel.tsx:212` | Paste 20,000 characters. 5,000 stay and nothing says that three quarters are missing | Say that the text was cut, or keep it and say that it is too long |
+| QA5-05, P2 | `CapturePanel.tsx:47` | Capture `sarvikuono`, `Enter`. Focus goes to the whole step, which scrolls the panel: its title, Close button and the captured word are out of view, at 1440 by 900 and at 390 by 844. On a phone no way out is in sight | The panel's top stays in view (DESIGN.md 4.5, REQ-025) |
+| QA5-06, P3 | `src/components/shell/AppShell.tsx:159` | Browser text size doubled, 390 px wide: the page is 505 px wide, and "Capture" and the last tabs are cut off. At 1440 px all is well. Page zoom, which is what REQ-025 asks for, works | The two bars wrap or shorten |
+| QA5-07, P3 | `src/components/remediation/Drawer.tsx:97` | At 1440 by 900 the drawer moves 14 px after the cause is chosen, which cuts "Go over it" and Close in half. On a phone (390 by 844 and 320 by 568), after a failed save, "Try again" is below the edge | Do not scroll where all fits; bring a failure into view |
+| QA5-08, P3 | `src/components/settings/Import.tsx:169` | "The first row names the columns" changes only when the server has read the file again. With a large file the box looks dead | It changes at once |
+| QA5-09, P3 | `src/styles/tokens.css:26` | The token for the English track is used nowhere. English bars in Memory have the Finnish colour | Use it as DESIGN.md 2.1 says, or take it out |
+| QA5-10, P3 | Today and Memory | Today counts 74 due besides 18 new, Memory says "Today has 82". Siblings that are held back make the difference, and nothing says so | One number, or a word about it |
+| QA5-11, P3 | `src/components/memory/MemoryScreen.tsx:131` | "Weakest areas" opens the pack "Core vocabulary" as a chapter under Finnish, though packs live under Words. The English set is the only row without a link | A link to the right section, for every row |
+| QA5-12, P3 | `src/components/finnish/ChapterScreen.tsx:87` | A very long Finnish chapter name breaks inside the word without a hyphen, as the heading has no `lang`. No heading of the supplied 70 chapters or the main pages breaks inside a word | `lang` where the name is Finnish |
+| QA5-13, P3 | `src/components/keys/rest.ts:4` | Hold `2` for a second on the cause. After 600 ms the repeats go into the answer field: `222222222222` | Repeats of a held key do nothing |
+| QA5-14, P3 | Review | With nothing started and nothing due: "Nothing left to review now. 0 reviews done." | Say that nothing has been started |
+| QA5-15, P3 | `AppShell.tsx:140` | "Shortcuts" stands 2 px right of the other labels in the rail, and the Close cross in review about 13 px inside the column's edge | On the line |
+
+## Journeys of gate 2
+
+Tests marked * are new in this audit.
+
+| Journey | Proved by |
+|---|---|
+| (a) `Cmd+K`, enrichment, study, typed sentence upgrade | `capture.spec.ts`*: an expression, a concept with its pairs and confusion set, a Finnish word with a form that does not exist, all against a fake Messages API on 127.0.0.1 |
+| (b) chapter, blocked drill, contrast drill, registers | `registers.spec.ts`* (browsing, both registers, the object tree), `contrast.spec.ts` |
+| (c) wrong answer, drawer, second try, wizard | `remediation.spec.ts` |
+| (d) own chapter | `own.spec.ts` |
+| (e) JSON and Markdown export | `transfer.spec.ts` |
+| (f) offline without keys | `offline.spec.ts`*: the network is cut for the browser and for the server |
+
+Also new: `everywhere.spec.ts` (axe, Tab and layers where nothing looked before), `day.spec.ts` (04:00, clock changes, backlog), `speed.spec.ts`, `attacks.spec.ts`.
+
+## Gate 6
+
+- 109 files in the built client folder: no name of a key, no provider address, no `process.env`, no source map. `production-guard.test.ts` looks for a dummy key in them.
+- The browser test for hostile text shows that it goes out as data, that nothing is saved unasked, and that markup is shown as text.
+- `drizzle-kit check` is clean, and `drizzle-kit generate` finds nothing to add. That a migration keeps every schedule and log is shown by unit tests, not by hand.
+
+## Speed (REQ-023): met
+
+Headless Chromium at 1440 by 900 on the production build, from the key's time stamp to the frame after the change. 12,727 cards, 100,000 reviews, 1,010 cards waiting.
+
+| 260 samples each | Median | p95 | Worst |
+|---|---|---|---|
+| Reveal, all | 12.5 ms | 24.7 ms | 33.8 ms |
+| of these, 125 typed answers that the server checks | 23.3 ms | 27.3 ms | 33.8 ms |
+| Grade to next card | 11.5 ms | 14.2 ms | 15.2 ms |
+
+One browser and one server of mine were running, beside the user's app, the usual desktop programs and other agents. Load average about 3 on this 8 GB Mac. `speed.spec.ts` repeats it with 210 samples and passes with two other tests running.
+
+## The fixes to QA4-01 to 14
+
+Fixed and seen: 01 to 07, 09, 10, 12, 13. QA4-08 is settled in the spec. QA4-11 was read in the code, not seen. QA4-14: `eslint .` runs without its cache and passes. Side effects: QA5-01 is the half of QA4-01 that was left, QA5-07 comes from the fix to QA4-06, QA5-08 from QA4-07 and QA5-13 from QA4-02.
+
+Two tests in `audit.spec.ts` failed at first because they pressed `n` in the first 20 ms after loading, before the page listens. They now wait until it does. No assertion was changed.
+
+## Attacks that found nothing
+
+- Back and forward, also with the drawer open. Two windows on one card, also with the drawer open. A server killed during a grade.
+- 03:59 and 04:01 on an ordinary night and on both nights when the clocks change, with undo across the boundary.
+- 41 overdue cards hold new ones back, 40 do not. 1,010 waiting cards open in 0.2 s.
+- An empty database. Decomposed letters in capture, search and answers. A card suspended while it is on screen. Reduced motion: nothing moves.
+
+A chapter cannot be deleted in this version, so "deleted while it is studied" could not be tried as written. The suspended card stands in for it.
+
+## Requirements
+
+"Unit" means the tests named after the requirement, all of which passed.
+
+| REQ | Result |
+|---|---|
+| 001 | Proved: unit, `reviews-are-kept`, `study`, `day`. QA5-02 adds a grade nobody meant |
+| 002 | Proved: unit, `study`, `reviews-are-kept`, `leaving`, `contrast` |
+| 003 | Proved: unit (`memory`, `phase4`). The page was seen by hand |
+| 004 | Proved: unit (`queue`, `due`), `day` |
+| 005 | Proved: unit, `contrast`, `own` |
+| 006 | Proved: `modes`, `private`, unit |
+| 007 | Proved: `remediation`, `everywhere`, `attacks`, unit |
+| 008 | Proved: `remediation`, `audit`, unit |
+| 009 | **Not met: QA5-01, 03, 04.** The rest is proved by `capture` and unit, with a fake model |
+| 010 | Proved: unit, `study`, `attacks` |
+| 011 | Proved: `registers`, `modes`, unit. Not heard |
+| 012 | Proved: `own`, `course`, unit |
+| 013 | Proved: unit. A fit on 3,431 usable reviews was seen by hand; it advised keeping the current weights |
+| 014 | Proved: `transfer`, unit. Not tried in Anki itself |
+| 015 | Proved: `offline`, `modes`, unit |
+| 016 | Proved: `capture`, unit |
+| 017 | Proved: `everywhere`, `study`, `registers`, unit |
+| 018 | Proved: `everywhere`, `study`, unit |
+| 019 | Proved: `private`, `offline`, unit. Not judged here beyond that: see the security review |
+| 020 | Proved: `reviews-are-kept`, `transfer`, unit. The code has changed since this build |
+| 021 | Proved: unit (`fetch-link`) only |
+| 022 | Proved: content tests, unit. Marking a doubt seen by hand |
+| 023 | Proved: `speed`, measured above |
+| 024 | Proved: `reviews-are-kept`, `day`, unit |
+| 025 | **Not met in one place: QA5-05.** Otherwise proved by the two `accessible` files, `everywhere` and `capture`. No screen reader was used |
+| 026 | Proved: `content:check`, content tests |
+
+## The specs
+
+- The coverage table names only a benchmark for REQ-023. It can now name `speed.spec.ts`.
+- REQ-009 sets no upper limit for a captured text. The code has 5,000 characters.
+
+## The tests
+
+A test server now stops within a second when the runner that started it is gone (`clock.ts`), and when it fails to start (`helpers.ts`). Before that, a run that was cut off left its servers behind. Proved by killing a runner.
+
+## Not checked
+
+A screen reader, real sound, a real phone, browsers other than Chromium, a real AI or speech provider, Anki desktop, a full disk, and the build with the fixes made after 19:47.
+
+# Phase 4 (T4.9)
+
+2026-12-23. Production builds of the working tree in a scratch folder, temporary data only, headless Chromium with no AI or speech key. Studied data came from `tests/e2e/lived.ts`: a made-up learner over 28 days (about 600 reviews), and over 35 days on the full course (1,702 reviews).
+
+## Verdict
+
+**After the fixes (written by the orchestrator, 2026-12-23): all 14 findings are fixed.** Browser suite 67 of 67 in 1.8 minutes with 3 workers, unit tests 876, the guard tests against the build 74 of 74, lint, types, interface audit and content check clean. The auditor's own tests cover QA4-01 to 06, unit tests QA4-07 and QA4-11. QA4-08 is settled in the spec: a reload is not a skip. QA4-09, 10, 12, 13 and 14 were changed and not looked at again by the auditor.
+
+As the auditor left it: **T4.9 cannot close: one P1 is open (QA4-01).** No P0. Five P2, eight P3.
+
+No review was lost in any test. Blocks, drills, the drawer, undo, the wizard, own chapters, export, import, backup and restore do what the specs say, apart from the findings below.
+
+Browser suite: **59 passed, 8 failed**, 67 tests. All eight failures are open findings: six tests in `audit.spec.ts`, written to fail until QA4-01, 02, 03, 05 and 06 are fixed, and `accessible-studied.spec.ts` in both themes for QA4-04.
+
+## Findings
+
+| Id | Where | What was done and what happened | What should happen |
+|---|---|---|---|
+| QA4-01, **P1** | `src/components/capture/CapturePanel.tsx:102` | With no AI key: capture `sarvikuno`, `Enter`, see the typo, correct it to `sarvikuono` in the top field, `Enter`, fill in the meaning, "Add 2 cards". The form below still says `sarvikuno`, and that is what is saved. The same happens with a wholly different text: the old word stands under the new one, also after a reload. `lookUp` clears `edits` but keeps `manual` | The form follows the text that was looked up (REQ-009) |
+| QA4-02, P2 | `src/components/remediation/Drawer.tsx:62` | On a card with choices, press `1` or `2` twice for the cause. The second press answers the card: "That differs from the expected answer". If that choice is the right one, the drawer closes with an answer nobody gave. Digits rest 600 ms after opening, but not after the cause | The same rest after the cause is chosen (REQ-007) |
+| QA4-03, P2 | `src/components/leeches/LeechScreen.tsx:92` | In the wizard, press `2` or `3` twice. The second press is typed into the form: "Type the missing word2", or `3` as the personal example | The second press does nothing (REQ-008) |
+| QA4-04, P2 | `src/components/finnish/ChapterScreen.tsx:87` | Name a chapter `Kolmivaihekilowattituntimittari ja muita pitkiä sanoja` and open it at 320 px. The page is 373 px wide and scrolls sideways. The heading has no `lang` and no wrapping rule | No sideways scrolling at 320 px (REQ-025) |
+| QA4-05, P2 | `src/components/capture/CapturePanel.tsx:308` | Leave a capture open, open the panel in another browser at 390 px. "Take up" and "Discard" stand beside the text, which is cut short: "Olen miettinyt pitkään sitä, ..." | Below 640 px the row stacks, buttons 12 px under the text (DESIGN.md 5) |
+| QA4-06, P2 | `src/components/remediation/Drawer.tsx:92` | At 390 by 844, and at 200% zoom, answer a typed card wrongly and choose "I'm unsure of the rule". The field comes to rest on the lower edge with its outline cut, and "Check", "Skip this step" and "Undo" are out of sight | The field with its whole outline and its button in view (DESIGN.md 5, Focus) |
+| QA4-07, P3 | `src/db/import.server.ts:686` | A CSV with the header `finnish;english` gets the card "finnish / english". Only headers such as `front`, `word`, `back` and `meaning` are known, and the preview offers no way to leave the first row out. REQ-014 says nothing about headers | A choice "The first row is a header" |
+| QA4-08, P3 | `src/components/review/useReview.ts:170` | Reload with the drawer open. The Again is saved and the card comes back, but no row says that the step was not done | REQ-007: "the skip is recorded". Or say in the spec that a reload is not a skip |
+| QA4-09, P3 | `src/components/remediation/Compare.tsx:30` | After a wrong choice, letters of unrelated words are compared: "State" and "Inside" are underlined as `Stat` and `Insid`, and a screen reader hears "marked: Stat" | The two choices, without marked letters |
+| QA4-10, P3 | `src/components/remediation/Drawer.tsx:150` | In the dark theme the chosen cause can hardly be told from the other one. "Noted." below it helps | A visible difference in both themes |
+| QA4-11, P3 | `src/components/memory/figures.ts:99` | "At 0.78, about 1 reviews a day" | "about 1 review a day" |
+| QA4-12, P3 | `src/components/settings/words.ts:10` | "587 usable reviews", then "the latest 104 reviews, which were not used for fitting (418 were)". That makes 522, and nothing explains the other 65 | One number, or a word about the difference |
+| QA4-13, P3 | `src/components/memory/Charts.tsx:63` | The label "recalled" starts about 10 px left of the text column, at every width | On the left edge of the column |
+| QA4-14, P3 | `package.json:23` | `pnpm lint` fails on `src/routes/export.$format.ts:6` with a type error. `eslint .` without `--cache` passes. The cache keeps results that depend on other files | No cache for rules that read types |
+
+A comment in `src/components/memory/figures.ts:54` calls 21 days "settled". Settled is an `S90` of 3 days or more.
+
+## Questions that were asked
+
+- **Target size, axe.** A limit of the rule, not a defect, as A-04 decided. axe measures only the part of a control that a fixed bar leaves uncovered. `clean.ts` now lets axe look at a window as tall as the page, where no exclusion is needed, and a second check scrolls to each control and fails if one stays covered. Neither finds anything, in both themes, at 1440 and 390 px.
+- **Rows with buttons.** Measured at 390, 660 and 1440 px on Today, Settings, English and an item's page; looked at in the dialogs for items and sets. Only QA4-05 breaks the rule.
+- **Drop-downs.** Every one is `Select`. There is no other `<select>` in `src`.
+- **A drill from a set of one's own** works and alternates its two chapters.
+- **Restore during a download.** With a 6.9 MB export held open, the dialog says "Restoring. Keep this window open." and after 30 s "Something is still reading or writing your data, such as a download." Nothing changed, and a second try succeeded. Other requests wait too: one took 28 s.
+- **200% zoom.** Nothing scrolls sideways. Review, drawer, Today, capture, Memory, restore and wizard were looked at; only QA4-06 shows.
+- **The line about slipping cards** on the finished screen was seen in both themes and used by touch.
+
+## Also checked
+
+- Retention: limits, the warning above 0.92, the sentence below 0.80, a comma as the decimal sign.
+- Fitted weights used and taken back: due dates stayed, and the memory state came back exactly.
+- Memory: cards seen and reviews in the next 30 days agree with the database. Lapses and calibration were not counted again.
+- Focus after the restore dialog, a fit, saving retention and suspending a card.
+
+## The specs
+
+- REQ-012 makes the cards of an own chapter available to contrast drills "at once". REQ-005 asks for 3 settled cards in each of two chapters first. Both cannot hold; the app follows REQ-005.
+- REQ-007 speaks of a wrong typed answer only. The app does the same for a wrong choice (D15).
+- DESIGN.md 4.1 shows "Object cases, step 2" under "Acquiring now". Nothing implements the step.
+
+## The tests
+
+Journeys (b) to (e) are in `contrast`, `remediation`, `own` and `transfer.spec.ts`, the six modes in `modes.spec.ts`, axe and widths in the two `accessible` files. The app was broken in 20 places in four builds, and every new test failed at least once. Four breaks went unnoticed at first. One showed a gap: an answer leaked beside the choices of a decision card. The test now finds it. The other three did not change what the test looks at, and were replaced by breaks that do.
+
+The suite takes 101 s with 4 workers and traces off, 118 s with traces, on a busy machine. The aim was 90 s. The failing tests wait for their time limits, so it will be a little faster once they pass.
+
+`pnpm test:e2e` was not run: `playwright.config.ts` still starts a server on port 4320 with one worker. The figures come from a scratch configuration.
+
+## Not checked
+
+A screen reader, sound, a real phone, browsers other than Chromium, features that need an AI key, a file imported into Anki desktop (T4.8), a restore interrupted halfway from the interface, and the speed limits of REQ-023.
 
 # Phase 3, with the full course (T3.9)
 

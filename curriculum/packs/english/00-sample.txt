@@ -20,6 +20,9 @@ instruction: Type the verb that fits the strength of the evidence
 ex: Phone records corroborate her account of the evening. | - | -
 > flip | corroborate | to add independent support to a claim
 ex: The study corroborates earlier findings. | - | -
+> upgrade | A second lab got the same result, which totally proves our finding. | A second laboratory obtained the same result, which corroborates our finding. / Our finding has since been corroborated by a second laboratory.
+instruction: Make the claim no stronger than the evidence
+rule: A second source that agrees adds support. *Corroborate* says that much and stops short of proof.
 
 # contend | contend | word | verb | C1 | to argue that something is so, against opposition
 nuance: It announces that the point is disputed. The writer reports the claim without endorsing it. *Contend with* is a different sense: to struggle against a difficulty.
@@ -36,6 +39,9 @@ rule: Use *contend* for a position held in a dispute.
 vs: She contends that it failed. | Her position, disputed. | She shows that it failed. | Presented as fact. | remark
 instruction: Type a verb for a disputed position
 ex: Critics contend that the figures understate the problem. | - | -
+> upgrade | The residents say the council is wrong and that nobody ever asked them. | The residents contend that the council is wrong and that they were never consulted. / The residents dispute the council’s position and contend that they were never consulted.
+instruction: Report a disputed position in a formal register
+rule: *Contend* marks a claim as one side of a dispute, without your endorsing it. *Consult* is tighter than *ask them*.
 
 # conflate | conflate | word | verb | C2 | to treat two different things as one
 nuance: It names an error of thought, so it is usually a criticism. It takes two things: *conflate A with B*, or *conflate A and B*.
@@ -52,6 +58,9 @@ rule: *Conflate* says that a distinction has been lost.
 vs: conflate risk and uncertainty | treat them as one | compare risk and uncertainty | keep them apart and look at both
 instruction: Type the verb for merging two ideas by mistake
 ex: It is easy to conflate the two questions. | - | -
+> upgrade | The speaker mixed up being popular and being right, as if they were one thing. | The speaker conflated popularity with correctness. / The speaker's argument conflates being popular with being right.
+instruction: Name the error of reasoning
+rule: *Conflate A with B* says that two different things have been treated as one.
 
 # warrant | warrant | word | verb | C1 | to justify, to be a good enough reason for
 nuance: The subject is the evidence or situation, the object is the response it justifies. Common in the negative and in careful conclusions.
@@ -68,6 +77,9 @@ rule: *Warrant* weighs whether the grounds are big enough for the response.
 vs: This warrants concern. | Concern is reasonable. | This requires action. | There is no choice.
 instruction: Type the verb that means "is reason enough for"
 ex: The findings warrant further study. | - | -
+> upgrade | These early numbers are a good enough reason to look into it more. | These preliminary figures warrant further investigation. / These early figures are sufficient to warrant a closer look.
+instruction: Make it fit a formal report
+rule: *Warrant* takes the response the evidence justifies as its object, and replaces the whole of *are a good enough reason to*.
 
 # be-that-as-it-may | be that as it may | phrase | - | C2 | even granting that, the point still stands
 nuance: Concedes a point without agreeing to its weight, then turns back to your own. It usually opens a sentence, and can also follow *but*.
@@ -97,3 +109,6 @@ rule: American readers may take *moot* to mean that the question no longer matte
 vs: a moot point | open to debate (British) | a mute point | a common mistake for it | remark
 instruction: What does this most likely mean in British English?
 ex: It is a moot point whether he intended it. | - | -
+> upgrade | People could argue for ever about whether the change actually helped. | Whether the change actually helped is a moot point. / It remains a moot point whether the change did any good.
+instruction: Say that the question is open, concisely
+rule: In British use *a moot point* is one still open to debate. American readers may take it to mean one that no longer matters.

@@ -81,9 +81,11 @@ Self-hosted from `@fontsource-variable/newsreader/opsz.css` (and `opsz-italic.cs
 
 **Desktop, from 1024px.** A 240px rail on `surface` with a hairline on its right edge. It collapses to 56px with `[`. Reading pages use an asymmetrical grid: 24px gutter, text column of at most 68ch, then a 220px margin column for notes, cards and glosses, like the outer margin of a printed grammar. The margin column folds under the paragraph it belongs to below 1200px.
 
-**Mobile, 390px.** 20px side margins. A bottom bar with five labelled items: Today, Finnish, Words, English, Memory. Capture is a labelled button in the top bar. During review the bottom bar gives way to the grade row.
+**Mobile, 390px.** 20px side margins. A bottom bar with five items, each an icon over its label: Today, Finnish, Words, English, Memory. Capture is a labelled button in the top bar. During review the bottom bar gives way to the grade row.
 
 **Study sheet.** At most 720px wide, with at least 48px of clear space on each side on desktop. While reviewing, the rail collapses to 56px and nothing else is on screen except a progress line in `data` type ("12 left, 5 of them coming back"). The first number is the one Today shows. The second is what has been answered and returns through its learning steps, so that every new answer moves one of the two. A total would grow as new cards come back through their learning steps.
+
+In a ruled list, the action of a row stands at its right edge at every width, and the text beside it wraps. Two short actions stand one above the other there on a phone. Only longer or more actions go below the text.
 
 Targets are at least 44×44px on touch and 32px high on desktop, with 24px as the absolute floor (WCAG 2.5.8). Nothing scrolls sideways at 320px, and all pages still work at 200% zoom.
 
@@ -98,15 +100,17 @@ Targets are at least 44×44px on touch and 32px high on desktop, with 24px as th
  ─────────────────────────────────────────────────────────
  Finnish, standard and spoken                          22
  English nuance                                         8
- Contrast: partitive or total object                    4
  ─────────────────────────────────────────────────────────
  [ Start  Space ]        Practise a chapter     Add something
 
+ Contrast
+ Partitive or total object, 17 cards                 [ Start ]
+
  Acquiring now
- Object cases, step 2                       3 of 9 settled
+ Object cases                               3 of 9 settled
 ```
 
-One sentence, one ruled list, one filled button. There are no stat tiles. When nothing is due it says when the next card is and offers a chapter.
+One sentence, one ruled list, one filled button, which comes before anything optional so that it is in view on a phone. Contrast drills have a section of their own, because their cards can be due as well and must not be counted twice. There are no stat tiles. When nothing is due it says when the next card is and offers a chapter.
 
 ### 4.2 Review
 
@@ -136,6 +140,8 @@ Neutral wording throughout. Never "Wrong", "Oops" or "Incorrect!".
 
 The index is a table of contents: domain, then chapters with their CEFR level and a count of settled cards, in one column with leader space and no boxes. A chapter page runs: title, the idea in one paragraph, worked examples, reference table, what it is confused with, cards. Tables use horizontal rules only, and morphemes are marked by weight (stem 400, ending 600).
 
+Above the contents, and above the list on Words and English, stand three labelled drop-downs: Level, Progress, Order. They are two to a row on a phone and one row from 640px. Below them one `data` line says how much fits, with "Show all" beside it once anything is chosen. By "Recently seen first" the domains give way to one list, and each row says when it was last seen.
+
 The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
 
 ### 4.5 Capture
@@ -147,18 +153,21 @@ A panel 640px wide, 12vh from the top; full height at 390px. One labelled field 
 Four figures in one column, each with a one-sentence reading above it written from the data ("You remember a little more than predicted"):
 
 1. Predicted against actual recall: points with a diagonal reference, sized by number of reviews, with bins of fewer than 10 reviews hollow.
-2. Cards by days to 90% recall (`S90`), per track: bars from zero.
+2. Cards by days to 90% recall (`S90`), per track: bars from zero, `fjord` for Finnish and `slate-en` for English.
 3. Next 30 days: daily bars from zero, today marked by a label.
 4. Weakest areas: a ruled table of chapters with lapses and a "Practise contrast" link.
+
+Below the figures stand two lists: the cards that keep slipping, with the way to the wizard, and the suspended cards, each with "Bring back" at the right edge.
 
 Chart rules: direct labels instead of legends, at most three gridlines in `border`, axes start at zero for lengths, and every chart has a table view and a text summary for screen readers. With too little data, the chart is replaced by a sentence saying how many reviews are still needed.
 
 ## 5. Components
 
 - **Buttons.** Primary: `fjord` fill, `on-accent` text. Secondary: `control` edge, `ink` text. Quiet: text with an underline on hover. Press scale 0.98.
-- **Fields.** `elevated` fill, 1px `control` edge, visible label above, help or error below, linked with `aria-describedby`. Placeholders show example input only and never replace a label.
+- **Rows with buttons.** Below 640px every row stacks: title and data, then its buttons 12px under them. From 640px every row has its buttons on the right. The length of a title never decides it, so rows in one list always look alike.
+- **Fields.** `elevated` fill, 1px `control` edge, visible label above, help or error below, linked with `aria-describedby`. Placeholders show example input only and never replace a label. A drop-down is the `Select` component: our 18px chevron, 12px from the edge, never the browser's own arrow.
 - **Focus.** 2px solid `fjord` outline, 2px offset, on `:focus-visible`, for every interactive element. When the app itself moves focus to a passage (prompt, answer), a 2px rule in the margin beside that passage replaces the outline. It is never removed or clipped, and never hidden under the grade row (WCAG 2.4.11).
-- **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail, for audio and for close. Always with a text label or an accessible name.
+- **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail and the bottom bar, for audio and for close, on the few buttons that add, download or lead to the chapters, and in search fields. In the rail and the bottom bar each shows what is behind it: a sun for Today, a dictionary for Words, a brain for Memory, and the letters FI and EN for the languages. Always with a text label or an accessible name. None in headings, lists or on the study sheet beyond audio and close.
 - **Loading.** Local reads show nothing for the first 150ms, then hairline skeletons in the shape of the content, not animated. Enrichment shows the panel's real layout with the step being worked on.
 - **Notices.** One line at the bottom of the sheet, in `role="status"`, with an undo where it applies. No toast stacks.
 

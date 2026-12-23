@@ -1,5 +1,5 @@
 import { Link, useRouterState } from '@tanstack/react-router'
-import { BookText, ChartLine, Languages, List, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
+import { BookA, Brain, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { DEFAULT_SETTINGS } from '~/lib/shared/scheduling'
 import { call } from '../call'
@@ -13,12 +13,20 @@ import { BUTTON, Button } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
 import { ApplySettings, HelpContext, SettingsContext } from './settings'
 
+/** A language has no picture of its own that is clear, so it gets its two letters. */
+const Letters = ({ children }: { children: string }) => (
+  <span aria-hidden="true" className="flex h-4.5 w-4.5 shrink-0 items-center justify-center type-data">
+    {children}
+  </span>
+)
+const ICON = { size: 18, strokeWidth: 1.5, 'aria-hidden': true, className: 'shrink-0' } as const
+
 const PLACES = [
-  { to: '/', label: 'Today', Icon: Sun },
-  { to: '/finnish', label: 'Finnish', Icon: BookText },
-  { to: '/words', label: 'Words', Icon: List },
-  { to: '/english', label: 'English', Icon: Languages },
-  { to: '/memory', label: 'Memory', Icon: ChartLine },
+  { to: '/', label: 'Today', icon: <Sun {...ICON} /> },
+  { to: '/finnish', label: 'Finnish', icon: <Letters>FI</Letters> },
+  { to: '/words', label: 'Words', icon: <BookA {...ICON} /> },
+  { to: '/english', label: 'English', icon: <Letters>EN</Letters> },
+  { to: '/memory', label: 'Memory', icon: <Brain {...ICON} /> },
 ] as const
 
 const RAIL_ITEM =
@@ -113,10 +121,10 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
       >
         <p className="mb-4 px-5 type-heading slim:sr-only">Vire</p>
         <ul className="flex flex-col">
-          {PLACES.map(({ to, label, Icon }) => (
+          {PLACES.map(({ to, label, icon }) => (
             <li key={to}>
               <Link to={to} className={RAIL_ITEM} title={label}>
-                <Icon size={18} strokeWidth={1.5} aria-hidden="true" className="shrink-0" />
+                {icon}
                 <span className="slim:sr-only">{label}</span>
               </Link>
             </li>
@@ -137,7 +145,7 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
             <span className="slim:sr-only">Settings</span>
           </Link>
           <button type="button" onClick={onHelp} className={RAIL_ITEM} aria-label="Keyboard shortcuts">
-            <span aria-hidden="true" className="w-5 shrink-0 text-center type-data">
+            <span aria-hidden="true" className="w-4.5 shrink-0 text-center type-data">
               ?
             </span>
             <span className="text-left slim:sr-only">Shortcuts</span>
@@ -156,13 +164,14 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
 
       <div className="flex min-w-0 flex-1 flex-col">
         {!reviewing && (
-          <header className="flex items-center justify-between border-b border-border px-5 py-2 lg:hidden">
+          <header className="flex flex-wrap items-center justify-between border-b border-border px-5 py-2 lg:hidden">
             <span className="type-heading">Vire</span>
-            <span className="flex items-center gap-4">
+            <span className="flex flex-wrap items-center gap-x-4">
               <Link to="/settings" className={BUTTON.quiet}>
                 Settings
               </Link>
               <Button variant="secondary" onClick={capture}>
+                <Plus size={18} strokeWidth={1.5} aria-hidden="true" />
                 Capture
               </Button>
             </span>
@@ -176,13 +185,14 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
         )}
         {!reviewing && (
           <nav aria-label="Main" className="sticky bottom-0 mt-auto border-t border-border bg-canvas pb-safe lg:hidden">
-            <ul className="flex px-3">
-              {PLACES.map(({ to, label }) => (
+            <ul className="flex flex-wrap px-3">
+              {PLACES.map(({ to, label, icon }) => (
                 <li key={to} className="flex-auto">
                   <Link
                     to={to}
-                    className="flex min-h-16 items-center justify-center border-t-2 border-transparent type-ui text-ink-muted current:border-fjord current:text-ink"
+                    className="flex min-h-16 flex-col items-center justify-center gap-1 border-t-2 border-transparent type-ui text-ink-muted current:border-fjord current:text-ink"
                   >
+                    {icon}
                     {label}
                   </Link>
                 </li>

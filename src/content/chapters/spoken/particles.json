@@ -261,6 +261,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "No niin, aloitetaan.",
+            "cue": null,
+            "gloss": "Right, let’s begin."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "No niin, alotetaan.",
+            "register": "spoken",
+            "accept": [
+              "No niin, alotetaan."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "No niin, aloitetaan.",
+                "spoken": "No niin, alotetaan.",
+                "regional": null,
+                "gloss": "Right, let’s begin."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -479,6 +510,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Kyllä mä sen osaan.",
+            "cue": null,
+            "gloss": "I can do it all right."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kyllä minä sen osaan.",
+            "register": "standard",
+            "accept": [
+              "Kyllä minä sen osaan.",
+              "Kyllä minä osaan sen.",
+              "Kyllä sen osaan.",
+              "Kyllä osaan sen."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kyllä minä sen osaan.",
+                "spoken": "Kyllä mä sen osaan.",
+                "regional": null,
+                "gloss": "I can do it all right."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -627,6 +692,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tulen ylihuomenna, siis keskiviikkona.",
+            "cue": null,
+            "gloss": "I’m coming the day after tomorrow, that is, on Wednesday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä tuun ylihuomenna, siis keskiviikkona.",
+            "register": "spoken",
+            "accept": [
+              "Mä tuun ylihuomenna, siis keskiviikkona."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulen ylihuomenna, siis keskiviikkona.",
+                "spoken": "Mä tuun ylihuomenna, siis keskiviikkona.",
+                "regional": null,
+                "gloss": "I’m coming the day after tomorrow, that is, on Wednesday."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -697,6 +793,37 @@
                 "bGloss": "I’ll have some of that."
               }
             },
+            "examples": [
+              {
+                "standard": "No tuota, en oikein tiedä.",
+                "spoken": "No tota, en mä oikein tiiä.",
+                "regional": null,
+                "gloss": "Well, um, I don’t really know."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "No tota, en mä oikein tiiä.",
+            "cue": null,
+            "gloss": "Well, um, I don’t really know."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "No tuota, en oikein tiedä.",
+            "register": "standard",
+            "accept": [
+              "No tuota, en oikein tiedä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "No tuota, en oikein tiedä.",
@@ -856,6 +983,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Hän sanoi, että hän tulee myöhemmin.",
+            "cue": null,
+            "gloss": "He or she said they’d come later."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se sano, et se tulee myöhemmin.",
+            "register": "spoken",
+            "accept": [
+              "Se sano, et se tulee myöhemmin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän sanoi, että hän tulee myöhemmin.",
+                "spoken": "Se sano, et se tulee myöhemmin.",
+                "regional": null,
+                "gloss": "He or she said they’d come later."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -971,6 +1129,37 @@
                 "spoken": "Mä tulisin kyllä, mut…",
                 "regional": null,
                 "gloss": "I would come, but…"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Asunto on pieni, mut mä viihdyn siinä.",
+            "cue": null,
+            "gloss": "The flat is small, but I like living in it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Asunto on pieni, mutta viihdyn siinä.",
+            "register": "standard",
+            "accept": [
+              "Asunto on pieni, mutta viihdyn siinä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asunto on pieni, mutta viihdyn siinä.",
+                "spoken": "Asunto on pieni, mut mä viihdyn siinä.",
+                "regional": null,
+                "gloss": "The flat is small, but I like living in it."
               }
             ]
           }
@@ -1093,6 +1282,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Syödään ensin ja puhutaan sitten.",
+            "cue": null,
+            "gloss": "Let’s eat first and talk then."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Syödään eka ja puhutaan sit.",
+            "register": "spoken",
+            "accept": [
+              "Syödään eka ja puhutaan sit.",
+              "Syödään ensin ja puhutaan sit."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syödään ensin ja puhutaan sitten.",
+                "spoken": "Syödään eka ja puhutaan sit.",
+                "regional": null,
+                "gloss": "Let’s eat first and talk then."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1164,6 +1385,37 @@
                 "bGloss": "We’d go for a swim."
               }
             },
+            "examples": [
+              {
+                "standard": "Mitä jos menisimme uimaan?",
+                "spoken": "Mitä jos me mentäis uimaan?",
+                "regional": null,
+                "gloss": "What if we went for a swim?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mitä jos me mentäis uimaan?",
+            "cue": null,
+            "gloss": "What if we went for a swim?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä jos menisimme uimaan?",
+            "register": "standard",
+            "accept": [
+              "Mitä jos menisimme uimaan?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Mitä jos menisimme uimaan?",

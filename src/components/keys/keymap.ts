@@ -84,7 +84,10 @@ export function commandFor(press: KeyPress, focus: FocusKind, singleKeys: boolea
 /** What the `?` sheet lists. `single` rows are switched off with single-key shortcuts. */
 export const SHORTCUTS: { keys: string[]; action: string; single: boolean }[] = [
   { keys: ['Space'], action: 'Show the answer, or start from Today', single: false },
-  { keys: ['Enter'], action: 'Check a typed answer', single: false },
+  { keys: ['Enter'], action: 'Check or compare what you wrote', single: false },
+  { keys: ['Shift + Enter'], action: 'New line in a rewrite', single: false },
+  { keys: ['1', '2', '3', '4'], action: 'Choose an option, before the answer', single: true },
+  { keys: ['1', '2'], action: 'A slip, or unsure of the rule, after Again', single: true },
   { keys: ['1', '2', '3', '4'], action: 'Again, Hard, Good, Easy', single: true },
   { keys: ['1', '2'], action: 'Yes or no in the decision tree', single: true },
   { keys: ['Z'], action: 'Undo the last grade', single: true },

@@ -389,6 +389,39 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "En ymmärrä.",
+            "cue": null,
+            "gloss": "I don’t understand."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä en ymmärrä.",
+            "register": "spoken",
+            "accept": [
+              "Mä en ymmärrä.",
+              "En mä ymmärrä",
+              "Emmä ymmärrä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En ymmärrä.",
+                "spoken": "Mä en ymmärrä.",
+                "regional": null,
+                "gloss": "I don’t understand."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -601,6 +634,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "En mä oo väsyny.",
+            "cue": null,
+            "gloss": "I’m not tired."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En ole väsynyt.",
+            "register": "standard",
+            "accept": [
+              "En ole väsynyt."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En ole väsynyt.",
+                "spoken": "En mä oo väsyny.",
+                "regional": null,
+                "gloss": "I’m not tired."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -713,6 +777,39 @@
                 "spoken": "Meillä ei oo koiraa.",
                 "regional": null,
                 "gloss": "We don’t have a dog."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minulla ei ole aikaa.",
+            "cue": null,
+            "gloss": "I don’t have time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mulla ei oo aikaa.",
+            "register": "spoken",
+            "accept": [
+              "Mulla ei oo aikaa.",
+              "Ei mulla oo aikaa.",
+              "Ei mul oo aikaa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla ei ole aikaa.",
+                "spoken": "Mulla ei oo aikaa.",
+                "regional": null,
+                "gloss": "I don’t have time."
               }
             ]
           }
@@ -837,6 +934,37 @@
                 "spoken": "Eiks kauppa oo auki?",
                 "regional": null,
                 "gloss": "Isn’t the shop open?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Etsä tuu mukaan?",
+            "cue": null,
+            "gloss": "Aren’t you coming along?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Etkö sinä tule mukaan?",
+            "register": "standard",
+            "accept": [
+              "Etkö sinä tule mukaan?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Etkö sinä tule mukaan?",
+                "spoken": "Etsä tuu mukaan?",
+                "regional": null,
+                "gloss": "Aren’t you coming along?"
               }
             ]
           }
@@ -1072,6 +1200,38 @@
                 "spoken": null,
                 "regional": null,
                 "gloss": "Nobody is answering."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "En tarvitse mitään.",
+            "cue": null,
+            "gloss": "I don’t need anything."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En mä tarvii mitään.",
+            "register": "spoken",
+            "accept": [
+              "En mä tarvii mitään.",
+              "Mä en tarvii mitään."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En tarvitse mitään.",
+                "spoken": "En mä tarvii mitään.",
+                "regional": null,
+                "gloss": "I don’t need anything."
               }
             ]
           }

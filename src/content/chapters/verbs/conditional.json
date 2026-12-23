@@ -349,6 +349,39 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Saisinko laskun?",
+            "cue": null,
+            "gloss": "Could I have the bill?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Saisinks mä laskun?",
+            "register": "spoken",
+            "accept": [
+              "Saisinks mä laskun?",
+              "Saisko laskun?",
+              "Saisinko mä laskun?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saisinko laskun?",
+                "spoken": "Saisinks mä laskun?",
+                "regional": null,
+                "gloss": "Could I have the bill?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -801,6 +834,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Jos minulla olisi aikaa, auttaisin sinua.",
+            "cue": null,
+            "gloss": "If I had time, I would help you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Jos mulla olis aikaa, mä auttaisin sua.",
+            "register": "spoken",
+            "accept": [
+              "Jos mulla olis aikaa, mä auttaisin sua.",
+              "Jos mulla ois aikaa, mä auttaisin sua."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jos minulla olisi aikaa, auttaisin sinua.",
+                "spoken": "Jos mulla olis aikaa, mä auttaisin sua.",
+                "regional": null,
+                "gloss": "If I had time, I would help you."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1059,6 +1124,37 @@
                 "spoken": "En mä ois uskonu sitä.",
                 "regional": null,
                 "gloss": "I wouldn’t have believed it."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä oisin tullu, jos sä oisit soittanu.",
+            "cue": null,
+            "gloss": "I would have come if you had called."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Olisin tullut, jos olisit soittanut.",
+            "register": "standard",
+            "accept": [
+              "Olisin tullut, jos olisit soittanut."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olisin tullut, jos olisit soittanut.",
+                "spoken": "Mä oisin tullu, jos sä oisit soittanu.",
+                "regional": null,
+                "gloss": "I would have come if you had called."
               }
             ]
           }

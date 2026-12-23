@@ -166,6 +166,17 @@ describe('speech', () => {
     expect(fileOf(await speak({ ...hei, lang: 'en' }, options())).voice).toBe('Daniel')
   })
 
+  it('REQ-019 hands no key to a voice program', async () => {
+    vi.stubEnv('ANTHROPIC_API_KEY', 'dummy-key-for-a-voice')
+    vi.stubEnv('AZURE_SPEECH_KEY', 'dummy-key-for-a-voice')
+    writeFileSync(say, readFileSync(say, 'utf8').replace('#!/bin/sh\n', `#!/bin/sh\n/usr/bin/env >> '${root}/environment'\n`))
+    fileOf(await speak(hei, options()))
+    vi.unstubAllEnvs()
+    const seen = readFileSync(join(root, 'environment'), 'utf8')
+    expect(seen).toMatch(/^PATH=/m)
+    expect(seen).not.toMatch(/KEY|dummy/)
+  })
+
   it('REQ-015 reports each new file once, and plays it even if the report fails', async () => {
     const onRecorded = vi.fn(() => Promise.reject(new Error('database')))
     const first = fileOf(await speak(hei, options({ onRecorded })))

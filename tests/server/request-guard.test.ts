@@ -37,6 +37,11 @@ describe('REQ-019 request guard', () => {
     expect(check('POST', { host: own, origin: `http://${own}` })).toBe(true)
     expect(check('POST', { host: own, 'sec-fetch-site': 'same-origin' })).toBe(true)
   })
+  it('refuses a body longer than any import, before reading it', () => {
+    const post = (length: number) => checkRequest('POST', new Headers({ host: own, 'sec-fetch-site': 'same-origin', 'content-length': String(length) }), port)
+    expect(post(400_000_000)).toEqual({ allowed: true })
+    expect(post(5_000_000_000)).toEqual({ allowed: false, status: 413 })
+  })
   it('allows no other method', () => {
     for (const method of ['PUT', 'PATCH', 'DELETE', 'OPTIONS']) {
       expect(checkRequest(method, new Headers({ host: own, 'sec-fetch-site': 'same-origin' }), port)).toEqual({
@@ -66,5 +71,17 @@ describe('REQ-019 content security policy', () => {
   })
   it('makes a fresh nonce each time', () => {
     expect(new Set(Array.from({ length: 50 }, newNonce)).size).toBe(50)
+  })
+})
+
+describe('REQ-019 exports', () => {
+  const get = (headers: Record<string, string>) => checkRequest('GET', new Headers({ host: '127.0.0.1:4310', ...headers }), 4310).allowed
+
+  it('REQ-019 a click in the app starts a download, and a link from elsewhere or a foreign Host does not', () => {
+    expect(get({ 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate' })).toBe(true)
+    expect(get({ 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate' })).toBe(false)
+    expect(get({ 'sec-fetch-site': 'same-site' })).toBe(false)
+    expect(get({ host: 'evil.test', 'sec-fetch-site': 'same-origin' })).toBe(false)
+    expect(get({ origin: 'http://evil.test' })).toBe(false)
   })
 })

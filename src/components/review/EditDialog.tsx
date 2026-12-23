@@ -88,7 +88,7 @@ export function EditDialog({ card, onSaved, onClose }: { card: Editable; onSaved
         <Field name="cue" label="Cue" value={prompt.cue ?? ''} lang={prompt.lang} />
         <Field name="gloss" label="Gloss" value={prompt.gloss ?? ''} lang="en" />
         <Field name="display" label="Answer" value={answer.display} lang={answer.lang} />
-        <Field name="accept" label="Accepted typed answers" value={answer.accept.join('\n')} lang={answer.lang} rows={3} help="One to a line." />
+        <Field name="accept" label="Accepted typed answers" value={answer.accept.join('\n')} lang={answer.lang} rows={3} help="One to a line. If you change the answer and not this list, only the new answer counts." />
         <Field name="form" label="Form" value={answer.form ?? ''} lang="en" />
         <Field name="note" label="Rule note" value={answer.note?.text ?? ''} lang="en" rows={5} help="Put asterisks around a cited word form to set it in italics: *-lla*." />
         <p role="alert" className="type-body text-terracotta">

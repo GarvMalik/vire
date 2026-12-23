@@ -61,6 +61,8 @@ vs: mä oon | I am | sä oot | you are
 reg: spoken
 form: *olla*, you, present, spoken
 ex: Missä sinä olet? | Missä sä oot? | Where are you?
+> register | Olen kotona. | Mä oon kotona.
+to: spoken
 
 # ei-oo | olla | concept | - | A1.3 | not to be, in speech
 nuance: One form serves every person: *en oo*, *et oo*, *ei oo*. ‘We’ is different, *me ei olla*, because it uses the passive.
@@ -72,6 +74,8 @@ rule: The negative verb already shows the person. What follows it is the bare sh
 vs: ei ole | standard | ei oo | spoken | remark
 reg: spoken
 form: *olla*, after the negative verb, spoken
+> register | Se ei oo täällä. | Hän ei ole täällä.
+to: standard
 
 # meen | mennä | word | verb, type 3 | A1.3 | to go
 spoken: mennä
@@ -89,6 +93,8 @@ rule: *Meet* is *menet*. The *-t* is the ending of *sä*.
 vs: sä meet | you go | se menee | he or she goes
 form: *mennä*, you, present, spoken
 ex: Mihin sinä menet? | Mihin sä meet? | Where are you going?
+> register | Menen kouluun bussilla. | Mä meen kouluun bussilla.
+to: spoken
 
 # tuun | tulla | word | verb, type 3 | A1.3 | to come
 spoken: tulla
@@ -109,6 +115,8 @@ vs: Tuu meille! | Come to our place! | Sä tuut meille. | You’re coming to our
 reg: spoken
 form: *tulla*, command, spoken
 ex: Tule meille! | Tuu meille! | Come to our place!
+> register | Mä tuun kohta. | Tulen kohta.
+to: standard
 
 # menee-tulee | mennä | concept | - | A1.3 | the third person stays whole
 nuance: This is the form with *se* and *ne*, and also with any noun: *bussi menee*.
@@ -120,6 +128,8 @@ rule: The third person does not take the short stem: *menee*, *tulee*, *on*.
 vs: mä meen | I go | se menee | he or she goes
 reg: spoken
 form: *mennä*, he or she, present
+> register | Hän menee töihin junalla. | Se menee töihin junalla.
+to: spoken
 
 # naan | nähdä | word | verb, type 2 | A1.3 | to see
 spoken: nähdä
@@ -132,6 +142,8 @@ rule: *Näe-* becomes *nää-*. The third person is *näkee* in both registers.
 vs: en näe | standard | en nää | spoken | remark
 reg: spoken
 form: *nähdä*, after the negative verb, spoken
+> register | Mä en nää mitään. | En näe mitään.
+to: standard
 
 # tarviin | tarvita | word | verb, type 5 | A1.3 | to need
 nuance: The negative is *en tarvii* or *en tarvi*, and it often means ‘I don’t have to’.
@@ -146,6 +158,8 @@ rule: Speech leaves out the *-tse-* of *tarvitsen*. *Tarviin* and *tarvin* are b
 vs: tarvitsen | standard | tarviin | spoken | remark
 reg: spoken
 form: *tarvita*, I, present, spoken
+> register | Tarvitsen uuden puhelimen. | Mä tarviin uuden puhelimen. / Mä tarvin uuden puhelimen.
+to: spoken
 
 # haluun | haluta | word | verb, type 4 | A1.3 | to want
 spoken: haluta
@@ -158,6 +172,8 @@ rule: The *a* takes on the sound of the *u* before it, so *-ua-* is heard as *-u
 vs: haluan | standard | haluun | spoken | remark
 reg: spoken
 form: *haluta*, I, present, spoken
+> register | Mä haluun levätä. | Haluan levätä.
+to: standard
 
 # nukkuun | nukkua | concept | - | A1.3 | going to do something, in speech
 nuance: *Nukkuun* looks like an illative and does the same work: it says where, or to what, you are going.
@@ -178,3 +194,5 @@ vs: lukemaan : lukeen | can shorten | syömään | stays whole | remark
 reg: spoken
 form: *syödä*, form in *-mään*
 ex: Menemme syömään. | Me mennään syömään. | We’re going to eat.
+> register | Menen nukkumaan. | Mä meen nukkuun. / Mä meen nukkumaan.
+to: spoken

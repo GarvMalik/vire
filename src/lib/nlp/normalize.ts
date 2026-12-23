@@ -24,7 +24,7 @@ export function differsOnlyInDots(a: string, b: string): boolean {
 export const DOTS_REASON = 'Only the dots differ. ä and a, and ö and o, are different letters.'
 
 /** Checks against the card's own lists. A rejected form wins over an accepted one. */
-export function checkListed(answer: CardAnswer, typed: string): AnswerCheck {
+export function checkListed(answer: CardAnswer, typed: string): Omit<AnswerCheck, 'comparison'> {
   const given = normalize(typed)
 
   const rejected = answer.reject.find((entry) => normalize(entry.text) === given)

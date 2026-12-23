@@ -1,12 +1,12 @@
 /** Migrations and the checks that follow every migration and restore (architecture.md section 3). */
-import { existsSync } from 'node:fs'
+import { existsSync, rmSync } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import { createClient, type Client } from '@libsql/client'
 import { drizzle } from 'drizzle-orm/libsql'
 import { migrate } from 'drizzle-orm/libsql/migrator'
 import { readMigrationFiles } from 'drizzle-orm/migrator'
-import { DataError } from './errors.server'
+import { DataError, explain, UntouchedError } from './errors.server'
 
 export const EXPECTED_TRIGGERS = [
   'review_logs_no_delete',
@@ -68,4 +68,32 @@ export async function migrateAndCheck(client: Client, folder: string): Promise<v
   await assertGuards(client)
   const after = (await logStats(client)).count
   if (after < before) throw new DataError(`Refusing to start: ${before - after} review log rows went missing in a migration.`)
+}
+
+/**
+ * Runs what is pending on a copy first. Migrations commit before their result can be checked, so one
+ * that loses rows must be found out before it touches the real database.
+ */
+export async function rehearseMigration(client: Client, dir: string, folder: string): Promise<void> {
+  const file = join(dir, 'rehearsal.db')
+  const clear = () => {
+    for (const end of ['', '-wal', '-shm', '-journal']) rmSync(`${file}${end}`, { force: true })
+  }
+  clear()
+  try {
+    await client.execute({ sql: 'VACUUM INTO ?', args: [file] })
+    const copy = connect(file)
+    try {
+      await migrateAndCheck(copy, folder)
+    } catch (caught) {
+      const error = explain(caught)
+      if (error instanceof UntouchedError) throw error
+      const why = error instanceof DataError ? ` ${error.message.replace(/^Refusing to start: /, 'On a copy, ')}` : ''
+      throw new UntouchedError(`This version of Vire cannot update your data safely, so it changed nothing.${why} Go back to the version you used before.`)
+    } finally {
+      copy.close()
+    }
+  } finally {
+    clear()
+  }
 }

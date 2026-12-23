@@ -1,0 +1,1 @@
+ALTER TABLE `sessions` ADD `confusion_set_id` text REFERENCES confusion_sets(id);

@@ -16,14 +16,14 @@ export function clean(text: string, max = 600): string {
   const plain = text.replace(/\s+/gu, ' ').replace(/[\p{Cc}\p{Cf}\p{Cs}]/gu, '').trim()
   return plain.length > max ? `${plain.slice(0, max - 1).replace(/[\ud800-\udbff]$/u, '').trimEnd()}…` : plain
 }
-const orNull = (text: string | null | undefined, max = 600) => (text ? clean(text, max) || null : null)
+export const orNull = (text: string | null | undefined, max = 600) => (text ? clean(text, max) || null : null)
 const firstWords = (text: string, count: number) => {
   const words = text.split(' ')
   return words.length > count ? `${words.slice(0, count).join(' ')}…` : text
 }
 
 /** True if the text shows the answer as whole words. */
-function gives(text: string, answer: string): boolean {
+export function gives(text: string, answer: string): boolean {
   const bare = (s: string) => ` ${wordsIn(normalize(s)).join(' ')} `
   const wanted = bare(answer)
   return wanted.trim() !== '' && bare(text).includes(wanted)
@@ -40,9 +40,9 @@ function expected(answer: string, lemma: string, analyzer: FinnishAnalyzer | nul
   return Object.keys(features).length > 0 ? { lemma, features } : { lemma: null, features: null }
 }
 
-type Shared = { track: Track; lemma: string; note: RuleNote | null; examples: Example[]; analyzer: FinnishAnalyzer | null }
+export type Shared = { track: Track; lemma: string; note: RuleNote | null; examples: Example[]; analyzer: FinnishAnalyzer | null }
 
-function produce(card: ProductionCard, shared: Shared): NoteCard | null {
+export function produce(card: ProductionCard, shared: Shared): NoteCard | null {
   const answer = clean(card.answer)
   if (!answer) return null
   const gap = orNull(card.gapSentence)
@@ -90,9 +90,15 @@ const detailOf = (some: Partial<NoteDetail>): NoteDetail => ({ nuance: null, spo
 
 type Sink = (form: string, card: number | null, where: string) => void
 
+const knows = (word: string, analyzer: FinnishAnalyzer) =>
+  [word, word.toLowerCase(), word.charAt(0).toUpperCase() + word.slice(1)].some((w) => analyzer.analyse(w).length > 0)
+
+/** The words of a Finnish string that the analyser does not know. */
+export const unknownWords = (text: string, analyzer: FinnishAnalyzer): string[] => wordsIn(text.replaceAll('___', ' ')).filter((w) => !knows(w, analyzer))
+
 /** Every Finnish string of a note is read word by word. */
 function checkForms(note: DraftNote, analyzer: FinnishAnalyzer, warn: Sink) {
-  const known = (word: string) => [word, word.toLowerCase(), word.charAt(0).toUpperCase() + word.slice(1)].some((w) => analyzer.analyse(w).length > 0)
+  const known = (word: string) => knows(word, analyzer)
   const standard = (text: string | null | undefined, card: number | null, where: string) => {
     for (const word of wordsIn(text ?? '')) if (!known(word)) warn(word, card, where)
   }

@@ -253,6 +253,42 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Voitko tyhjentää roskakorin?",
+            "cue": null,
+            "gloss": "Could you empty the bin?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voitsä tyhjentää roskiksen?",
+            "register": "spoken",
+            "accept": [
+              "Voitsä tyhjentää roskiksen?",
+              "Voitsä tyhjentää roskakorin?",
+              "Voiks sä tyhjentää roskiksen?",
+              "Voitko sä tyhjentää roskiksen?",
+              "Voiks sä tyhjentää roskakorin?",
+              "Voitko sä tyhjentää roskakorin?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voitko tyhjentää roskakorin?",
+                "spoken": "Voitsä tyhjentää roskiksen?",
+                "regional": null,
+                "gloss": "Could you empty the bin?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -381,6 +417,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Ostin tämän kirpputorilta.",
+                "spoken": "Mä ostin tän kirppikseltä.",
+                "regional": null,
+                "gloss": "I bought this at a flea market."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä ostin tän kirppikseltä.",
+            "cue": null,
+            "gloss": "I bought this at a flea market."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ostin tämän kirpputorilta.",
+            "register": "standard",
+            "accept": [
+              "Ostin tämän kirpputorilta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Ostin tämän kirpputorilta.",
@@ -662,12 +729,44 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mitä televisiosta tulee tänään?",
+            "cue": null,
+            "gloss": "What’s on TV today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä telkkarista tulee tänään?",
+            "register": "spoken",
+            "accept": [
+              "Mitä telkkarista tulee tänään?",
+              "Mitä telkusta tulee tänään?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä televisiosta tulee tänään?",
+                "spoken": "Mitä telkkarista tulee tänään?",
+                "regional": null,
+                "gloss": "What’s on TV today?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
       "licence": "Vire original content",
-      "reviewStatus": "reviewed",
-      "doubt": null
+      "reviewStatus": "needs-review",
+      "doubt": "Whether *telkusta*, listed as another way to say the register answer, is natural enough beside *telkkarista*."
     },
     {
       "key": "fi.spoken.words.lappari",
@@ -920,6 +1019,39 @@
                 "spoken": "Millon sun synttärit on?",
                 "regional": null,
                 "gloss": "When is your birthday?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Tuuks sä mun synttäreille?",
+            "cue": null,
+            "gloss": "Are you coming to my birthday party?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tuletko syntymäpäivilleni?",
+            "register": "standard",
+            "accept": [
+              "Tuletko syntymäpäivilleni?",
+              "Tuletko minun syntymäpäivilleni?",
+              "Tuletko syntymäpäiväjuhliini?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuletko syntymäpäivilleni?",
+                "spoken": "Tuuks sä mun synttäreille?",
+                "regional": null,
+                "gloss": "Are you coming to my birthday party?"
               }
             ]
           }

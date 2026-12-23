@@ -20,6 +20,9 @@ rule: *Allege* reports a charge of wrongdoing that nobody has yet proved.
 vs: They allege that he lied. | A charge, not yet proved. | They have shown that he lied. | A fact. | remark
 instruction: Type the verb a careful reporter uses for an unproved charge
 ex: The complaint alleges a serious breach of confidence.
+> upgrade | The complaint is about the manager stealing from the pension fund. | The complaint alleges that the manager stole from the pension fund. / The manager is alleged to have taken money from the pension fund.
+instruction: Make clear that nothing has been proved
+rule: *Allege* reports an accusation that is still to be tested, so the sentence does not state the theft as fact.
 
 # assert | assert | word | verb | C1 | to state firmly, as if it were beyond doubt
 nuance: It describes the manner of a statement: confident, with no support given yet. To call something *a mere assertion* is therefore a criticism. *Assert a right* and *assert yourself* are separate uses, about insisting on what is yours.
@@ -37,6 +40,9 @@ rule: *Assert* is for a confident statement that comes without support.
 vs: She asserts that it works. | confident, no support mentioned | She argues that it works. | with reasons | remark
 instruction: Type the verb for a confident statement with nothing behind it
 ex: It is easier to assert a link than to show one.
+> upgrade | He just said really strongly that he was right, without giving any proof. | He asserted that he was right but offered no evidence. / He merely asserted that he was right, without offering any evidence.
+instruction: Say it more precisely and more formally
+rule: *Assert* is to state something with force, and it can carry the point that force is all there is.
 
 # maintain | maintain | word | verb | C1 | to go on saying that something is true, in spite of doubt
 nuance: It suggests that others disagree and that the speaker has not moved. The everyday sense, to keep in good condition, is separate.
@@ -52,6 +58,9 @@ no: claims = Possible English, but *claim* does not say that she has held to it 
 rule: *Maintain* reports a position that has been held for some time against doubt.
 instruction: Type the verb for holding to a statement over the years
 ex: The company maintains that it broke no rules.
+> upgrade | Even now that the report is out, he keeps saying he did nothing wrong. | Despite the report, he maintains that he did nothing wrong. / He continues to maintain that he did nothing wrong, the report notwithstanding.
+instruction: Make it fit a news report
+rule: *Maintain* is holding to a claim against doubt. It sounds neutral where *keeps saying* sounds impatient.
 
 # posit | posit | word | verb | C2 | to put forward as a basis for argument or theory
 nuance: What is posited is assumed so that the reasoning can start. It may be tested later, but the word does not claim that it has been.
@@ -68,6 +77,9 @@ rule: To *posit* something is to assume it for the sake of the explanation.
 instruction: Type the verb for assuming that something exists so that a theory can work
 ex: The model posits three stages of learning.
 > flip | The author posits a link between the two events. | The author puts the link forward as an assumption to build on, not as something shown.
+> upgrade | The author just supposes there was an earlier text, and builds everything on that. | The author posits an earlier text and builds the whole argument on it. / The argument rests on an earlier text that the author merely posits.
+instruction: Make it fit academic criticism
+rule: *Posit* is to put something forward as a basis for argument, without having shown that it exists.
 
 # concede | concede | word | verb | C1 | to admit, often unwillingly, that a point against you is true
 nuance: It belongs to argument: you give up one point, often in order to keep the rest. The same idea of giving something up is in *concede defeat* and *concede a goal*.
@@ -85,6 +97,9 @@ rule: You *concede* what counts against you and carry on with the rest of your c
 vs: I concede that it is slow. | I give up that point. | I contend that it is slow. | That is my case. | remark
 instruction: Type the verb for giving ground on one point
 ex: The government conceded that the forecast had been wrong.
+> upgrade | Okay, you're right that the schedule was too tight, but the method was fine. | I concede that the schedule was too tight, but the method was sound. / I concede the point about the schedule, which was too tight; the method, however, was sound.
+instruction: Give ground gracefully in formal discussion
+rule: *Concede* grants one point to the other side while you keep the rest of your position.
 
 # attribute | attribute | word | verb | C1 | to say that something is caused by, or is the work of, a person or thing
 nuance: It reports a judgement about the cause, and the writer need not share it. The pattern is *attribute A to B*, where B is the cause. The verb is stressed on the second syllable, the noun *an attribute* on the first.
@@ -101,6 +116,9 @@ rule: The effect comes first and the cause follows *to*.
 vs: They attribute the fall to lighting. | the authors’ judgement | The fall was caused by lighting. | stated as fact | remark
 instruction: Type the verb that names a cause as someone’s judgement
 ex: She attributes her success to stubbornness.
+> upgrade | The better exam results are because of the smaller classes, I think. | I would attribute the improved exam results to the smaller classes. / The improvement in exam results may reasonably be attributed to smaller classes.
+instruction: Offer a cause as your judgement, in academic style
+rule: *Attribute A to B* presents the cause as an assessment that someone makes, which is more careful than *because of*.
 
 # purport | purport | word | verb | C2 | to claim or appear to be something, perhaps falsely
 nuance: The writer steps back from the claim and invites doubt. The subject is often a text, a picture or a study, and *to* with a verb follows. *Purported* and *purportedly* work in the same way.
@@ -118,6 +136,9 @@ vs: It purports to be neutral. | It says so; I have doubts. | It is meant to be 
 instruction: Type the verb that passes on a claim and quietly doubts it
 ex: The book purports to tell the whole story.
 > flip | a study that purports to show a link | A study that says it shows a link; the writer is not convinced that it does.
+> upgrade | The website says it is run by doctors, but I doubt it. | The website purports to be run by doctors. / The site purports to be a service run by doctors.
+instruction: Cast doubt on the claim in one verb
+rule: *Purport to* reports what something claims to be and signals that you do not vouch for it.
 
 # insinuate | insinuate | word | verb | C2 | to suggest something unpleasant without saying it openly
 nuance: The indirectness is deliberate, so that the speaker can deny it later. *Insinuate yourself into* is a separate use: to work your way into a position or someone’s favour by sly means.
@@ -149,6 +170,9 @@ rule: The sender *implies* and the receiver *infers*.
 vs: She implied that I was wrong. | She hinted at it. | I inferred that I was wrong. | I worked it out. | remark
 instruction: Type the verb for what a speaker’s words suggest
 ex: The word ‘still’ implies that you expected a change.
+> upgrade | Are you saying, without actually saying it, that I made the numbers up? | Are you implying that I made the figures up? / Do you mean to imply that I invented the figures?
+instruction: Say it in far fewer words
+rule: *Imply* already means to say something without saying it directly.
 
 # infer | infer | word | verb | C1 | to conclude from evidence, without being told
 nuance: It needs something to go on, with *from*: you infer a meaning from a tone, or a cause from its effects.
@@ -183,6 +207,9 @@ rule: Choose the reporting verb by what the evidence can carry.
 vs: The data suggest a link. | There may be one. | The data demonstrate a link. | There is one. | remark
 instruction: Type the verb that claims the matter is settled by evidence
 ex: The trial demonstrated a clear benefit for older patients.
+> upgrade | Our small survey proves that remote work makes people happier. | Our small survey suggests that remote work may make people happier; it cannot demonstrate it. / Though far too small to demonstrate a causal link, our survey points to greater satisfaction among remote workers.
+instruction: Say only as much as the study can show
+rule: *Demonstrate* is for evidence that settles the matter. A small survey can only *suggest* or *point to*.
 
 # substantiate | substantiate | word | verb | C1 | to give the facts that support a claim
 nuance: The question behind it is ‘where is your evidence?’ It is very common with a negative: *unsubstantiated rumours*, *failed to substantiate*.
@@ -200,6 +227,9 @@ instruction: Type the verb for backing a claim with facts
 ex: You will need receipts to substantiate your expenses.
 > flip | unsubstantiated rumours | Rumours for which nobody has given any evidence. They may still turn out to be true.
 ex: The report rests on unsubstantiated rumours.
+> upgrade | They made serious accusations but never backed them up with any real facts. | They made serious accusations that they never substantiated. / Their serious allegations were never substantiated.
+instruction: Make it concise and formal
+rule: *Substantiate* means to supply the facts behind a claim, and replaces *back up with real facts*.
 
 # refute | refute | word | verb | C1 | to prove that a statement is wrong
 nuance: Journalists and politicians often use it for ‘deny firmly’, and dictionaries record that sense. Many careful writers object to it, because it hides whether any proof was given. In formal writing, keep it for disproof.
@@ -218,6 +248,9 @@ instruction: Type the verb that says the accusation was disproved
 ex: One clear counter-example is enough to refute a general rule.
 > flip | ‘The minister refuted the claim.’ What two things might a journalist mean? | That the minister proved it false (the careful sense), or only denied it firmly (common in the news, and disputed).
 instruction: Say how this can be read
+> upgrade | The minister said the report was totally wrong, but gave no evidence. | The minister rejected the report but offered nothing to refute it. / The minister denied the findings without refuting any of them.
+instruction: Separate denying a claim from disproving it
+rule: *Refute* means to show that something is false. Saying so is only to *deny* or *reject*, though some speakers use *refute* loosely.
 
 # rebut | rebut | word | verb | C2 | to answer an argument or charge with arguments against it
 nuance: The stress is on answering. Whether the answer succeeds is often left open, although in law a presumption that has been *rebutted* has been defeated. The noun is *rebuttal*.
@@ -233,6 +266,9 @@ no: rebuke = To *rebuke* is to criticise a person sharply.
 rule: *Rebut* is what you do in a debate; *refute* is what you do if you win the point.
 instruction: Type the verb for replying with counter-arguments
 ex: He left himself no time to rebut the final point.
+> upgrade | In her reply she argued against each of their points one after another. | In her reply she rebutted their arguments point by point. / Her reply offered a point-by-point rebuttal of their case.
+instruction: Make it fit a formal account of a debate
+rule: *Rebut* is to answer with counter-arguments. It does not by itself say that the answer succeeded, as *refute* does.
 
 # attest | attest | word | verb | C2 | with *to*: to be clear evidence of something
 nuance: Things can attest as well as people: ruins, letters, results. In language study an *attested* form is one that is found in real texts. A document is *attested* when a witness confirms it by signing.
@@ -250,6 +286,9 @@ instruction: Type the verb for a thing that serves as evidence
 ex: Her notebooks attest to years of patient work.
 > flip | The word is first attested in 1590. | The earliest known text that contains the word is from 1590.
 ex: The name is attested in several old letters.
+> upgrade | All the old letters show clearly that they were very close friends. | The old letters attest to their close friendship. / Their closeness is amply attested by the surviving letters.
+instruction: Raise it to the register of a biography
+rule: *Attest to* presents something as testimony or clear evidence.
 
 # belie | belie | word | verb | C2 | to give a false impression of; to show to be untrue
 nuance: The two senses run in opposite directions. A calm face *belies* the fear behind it, because it hides the truth. Figures *belie* a claim, because they show the truth.
@@ -268,6 +307,9 @@ instruction: Type the verb for an appearance that misleads
 ex: The simple design belies the work that went into it.
 > flip | The sales figures belie the talk of a crisis. | The sales figures show that the talk of a crisis is wrong.
 ex: The full car park belies the story that nobody shops here.
+> upgrade | He looks calm, but that is misleading, because he is actually furious. | His calm appearance belies his fury. / His composure belies how angry he is.
+instruction: Compress it into one clause
+rule: *Belie* means that the surface gives a false picture of what is underneath.
 
 # undermine | undermine | word | verb | C1 | to weaken something gradually or at its base
 nuance: The picture is of digging under a wall. The thing may still stand, but it can no longer be relied on. It suits arguments, trust, authority and health.
@@ -283,6 +325,9 @@ no: underestimate = To *underestimate* is to judge something as smaller than it 
 rule: What is *undermined* is weaker than before but not yet gone.
 instruction: Type the verb for damage at the foundations
 ex: The leak undermined months of careful negotiation.
+> upgrade | Each new leak makes people trust the company a bit less. | Each new leak further undermines public trust in the company. / The steady stream of leaks is undermining confidence in the company.
+instruction: Use a stronger, more exact verb
+rule: *Undermine* describes weakening something gradually from below, which fits trust worn away leak by leak.
 
 # extrapolate | extrapolate | word | verb | C2 | to extend a known trend or finding to cases outside the evidence
 nuance: It assumes that things go on in the same way beyond the range that was studied. That is why it is so often used in a warning.
@@ -299,6 +344,9 @@ rule: To *extrapolate* is to go past the edge of the data on the same line.
 instruction: Type the verb for stretching a trend past the data
 ex: We cannot extrapolate from mice to people without further trials.
 > flip | extrapolating from a small sample | Assuming that what holds for a few cases holds for the many that were not studied.
+> upgrade | We can't just take what happened in one city and say it will happen everywhere. | We cannot extrapolate from a single city to everywhere else. / Findings from one city cannot safely be extrapolated to others.
+instruction: State the limit of the evidence
+rule: *Extrapolate* is to extend a finding beyond the cases it came from.
 
 # surmise | surmise | word | verb | C2 | to suppose that something is true, with little evidence
 nuance: It is an educated guess: some signs, but not enough for a conclusion. It can also be a noun: *a mere surmise*.
@@ -342,6 +390,9 @@ no: specifies = Good English. The card wants the verb that makes it a condition,
 rule: What is *stipulated* is part of the terms.
 instruction: Type the verb for laying something down as a condition
 ex: The rules stipulate a minimum age of eighteen.
+> upgrade | The contract says that you have to pay within thirty days. | The contract stipulates that payment must be made within thirty days. / The contract stipulates payment within thirty days.
+instruction: Make it fit legal or business writing
+rule: *Stipulate* is for a condition that a document or agreement lays down, not for anything it merely mentions.
 
 # caveat | caveat | word | noun | C1 | a warning that limits what has just been said
 nuance: A caveat does not withdraw the statement. It tells the reader how far to trust it, or in which conditions it holds.
@@ -357,6 +408,9 @@ no: exception = An exception is a case left out. Here all of the results are aff
 rule: A *caveat* tells the reader how far a claim can be trusted.
 instruction: Type the noun for a warning attached to a claim
 ex: She recommended the hotel, but with several caveats.
+> upgrade | The figures are good. But there is something you should watch out for: they only cover one month. | The figures are good, with one caveat: they cover only a single month. / The figures are encouraging, subject to the caveat that they cover only one month.
+instruction: Tighten it for a briefing
+rule: A *caveat* is a limit attached to what you have just claimed, so one noun replaces the warning sentence.
 
 # anecdotal | anecdotal | word | adjective | C1 | based on individual stories, not on systematic study
 nuance: It describes the kind of evidence, not whether it is true. Anecdotal evidence can be a good reason to begin a study and a poor reason to end one.
@@ -372,6 +426,9 @@ no: empirical = In research that means systematic observation, which is just wha
 rule: Single stories are *anecdotal* evidence, however many people tell them.
 instruction: Type the adjective for evidence made of personal stories
 ex: Reports of the side effect are largely anecdotal.
+> upgrade | I've heard from some people that the app helps them sleep, so it works. | There is anecdotal evidence that the app helps people sleep, but that does not show that it works. / The evidence that the app improves sleep is so far purely anecdotal.
+instruction: Say what kind of evidence this is
+rule: *Anecdotal* evidence rests on individual stories. Naming it so stops the stories from passing as a result.
 
 # conclusive | conclusive | word | adjective | C1 | settling a question beyond reasonable doubt
 nuance: It is often met in the negative: *no conclusive evidence*, *inconclusive results*. An inconclusive result is not a negative one: it leaves the question open.
@@ -388,6 +445,9 @@ rule: *Inconclusive* means that the question is still open, not that the answer 
 vs: The test was negative. | The answer was no. | The test was inconclusive. | There was no answer. | remark
 instruction: Type the adjective for a result that settles nothing
 ex: After six months the inquiry was closed as inconclusive.
+> upgrade | The test results don't really settle the question one way or the other. | The test results are not conclusive. / The results fall short of being conclusive.
+instruction: Say it concisely in a formal register
+rule: *Conclusive* evidence ends the doubt. To say that results are *not conclusive* leaves the question open without saying which way they lean.
 
 # tentative | tentative | word | adjective | C1 | not certain or final; offered with caution
 nuance: The caution belongs to the person: you put something forward and are ready to change it. Of movement or manner it means hesitant: *a tentative knock*.
@@ -400,6 +460,9 @@ ex: These conclusions are tentative, since only half the data are in.
 > flip | We have reached a tentative agreement. | We have agreed for now, but details may change and nothing is final.
 rule: A *tentative* claim is offered with care. It is not necessarily a weak one.
 vs: a tentative link | suggested with caution | a tenuous link | very weak in itself | remark
+> upgrade | We are not at all sure yet, but maybe the cause is the new software. | Our tentative conclusion is that the new software is the cause. / We would tentatively attribute the fault to the new software.
+instruction: State a cautious conclusion professionally
+rule: *Tentative* offers a conclusion and says in one word that it may be revised.
 
 # tenuous | tenuous | word | adjective | C2 | very weak or slight, so that it hardly holds
 nuance: The picture is of a thin thread. It is used for links, claims, arguments and positions: *a tenuous grip on power*.
@@ -416,6 +479,9 @@ rule: *Tenuous* judges the link, not the manner of the person who proposes it.
 instruction: Type the adjective for a connection as thin as thread
 ex: The film has only a tenuous relation to the book.
 > flip
+> upgrade | The connection between the drop in sales and the new logo is very, very weak. | The link between the fall in sales and the new logo is tenuous. / Any connection between the new logo and falling sales is tenuous at best.
+instruction: Replace the intensifiers
+rule: *Tenuous* means so thin that it barely holds, and *at best* adds that even that may be generous.
 
 # compelling | compelling | word | adjective | C1 | so strong or interesting that it is hard to resist
 nuance: Evidence and arguments are compelling when they are very hard to reject; a story or a performance is compelling when you cannot turn away from it.
@@ -461,6 +527,9 @@ instruction: Type the adjective for what could reasonably be true
 ex: None of the plausible explanations covers all the facts.
 > flip | Be careful with him. He is very plausible. | He sounds honest and convincing, and may well not be.
 ex: The caller was so plausible that I nearly gave him my address.
+> upgrade | His story could possibly maybe be true, I suppose. | His account is plausible. / His account is plausible, though so far unconfirmed.
+instruction: Say it without piling up hedges
+rule: *Plausible* means believable but not yet shown to be true, so it needs no *possibly* or *maybe* beside it.
 
 # specious | specious | word | adjective | C2 | seeming right or convincing but in fact wrong
 nuance: Two parts are needed: it looks good, and it fails. It is a sharper criticism than *wrong*, because it warns that people may be taken in.
@@ -478,6 +547,9 @@ vs: a specious argument | It looks sound but is not. | a spurious quotation | It
 instruction: Type the adjective for reasoning that only looks sound
 ex: He defended the cuts with specious talk of fairness.
 > flip
+> upgrade | That argument sounds really good at first but it is actually wrong. | That argument is specious. / The argument is superficially attractive but specious.
+instruction: Judge the argument in formal terms
+rule: *Specious* means convincing on the surface and false underneath.
 
 # ostensibly | ostensibly | word | adverb | C2 | according to what is said or shown, though perhaps not in fact
 nuance: It gives the official reason and suggests that there is another one. The adjective *ostensible* works in the same way, before a noun: *the ostensible reason*.
@@ -494,6 +566,9 @@ rule: *Ostensibly* gives the reason on show and leaves room for the real one.
 instruction: Type the adverb for a stated purpose that you do not quite believe
 ex: The committee is ostensibly independent.
 > flip | The trip was ostensibly for research. | Research was the stated reason; the speaker suspects another.
+> upgrade | He said the trip was for work, but we all know that wasn't really why. | The trip was ostensibly for work. / He travelled, ostensibly on business.
+instruction: Suggest doubt about the reason without accusing him
+rule: *Ostensibly* gives the stated reason and hints that there is another.
 
 # putative | putative | word | adjective | C2 | generally thought to be, though not proved
 nuance: It stands before the noun: *the putative author*, not *the author is putative*. It is more neutral than *so-called*, which mocks.
@@ -522,6 +597,9 @@ vs: It is arguably fair. | I lean towards yes. | It is arguable whether it is fa
 instruction: Type the adverb that makes a claim and admits another view
 ex: The second proposal is arguably the safer of the two.
 > flip | He is arguably the finest pianist of his generation. | A good case can be made that he is the finest. The speaker leans that way, but expects some to disagree.
+> upgrade | Some people might disagree, but I think this is the best thing she has ever written. | This is arguably the finest thing she has written. / Arguably, it is her best work.
+instruction: Make the claim compact and still open to debate
+rule: *Arguably* says that a case can be made and that others may dispute it.
 
 # presumably | presumably | word | adverb | C1 | as I suppose from the situation, without knowing
 nuance: The speaker draws the conclusion personally from what is likely. At the start of a sentence it can also ask gently for confirmation: *Presumably you have told her?*
@@ -538,6 +616,9 @@ rule: *Presumably* is your own reasoning. *Supposedly* is someone else’s claim
 vs: He is presumably ill. | I conclude it. | He is supposedly ill. | So they say; I wonder. | remark
 instruction: Type the adverb for a conclusion you draw from the signs
 ex: The key is missing, presumably because someone borrowed it.
+> upgrade | She hasn't answered, so I am guessing that she is still on the plane. | She has not replied, so she is presumably still on the plane. / Presumably she is still in the air, since she has not replied.
+instruction: Mark an inference from the circumstances
+rule: *Presumably* signals a supposition drawn from what you can see, not something you have been told.
 
 # may-well | may well | phrase | - | C1 | is quite likely to
 nuance: *Well* turns a bare possibility into a real likelihood. *Might well* and *could well* work in the same way. After *may as well* the meaning is different: there is no reason not to.
@@ -555,6 +636,9 @@ vs: We may well leave. | It is likely. | We may as well leave. | There is no rea
 instruction: Add the one word that makes this likely, not only possible
 ex: You may well be right.
 > flip | She may well have forgotten. | It is quite likely that she has forgotten.
+> upgrade | It's quite possible and actually fairly likely that prices will go up again. | Prices may well rise again. / We may well see prices rise again.
+instruction: Say how likely it is in two words
+rule: *May well* means a real likelihood, stronger than plain *may* and weaker than *will*.
 
 # equivocal | equivocal | word | adjective | C2 | open to more than one interpretation; not pointing clearly one way
 nuance: Of results it means that they point both ways; of a person’s words it can suggest that the vagueness is deliberate. The negative, *unequivocal*, is at least as common and means perfectly clear.
@@ -572,6 +656,9 @@ instruction: Type the adjective for evidence that points both ways
 ex: Studies of the effect have been equivocal.
 > flip | She has our unequivocal support. | We support her fully, and nobody can read it in another way.
 ex: The court’s answer was an unequivocal no.
+> upgrade | The study's results can be read in different ways and don't point clearly anywhere. | The study's results are equivocal. / The evidence from the study remains equivocal.
+instruction: Make it fit a literature review
+rule: *Equivocal* evidence allows more than one reading. It is not the same as evidence against.
 
 # preclude | preclude | word | verb | C2 | to make something impossible in advance
 nuance: The subject is usually a fact or a rule, not a person who steps in. The pattern is *preclude something* or *preclude someone from doing something*.
@@ -587,6 +674,9 @@ no: prevents = Correct English. The card wants the formal verb for ruling someth
 rule: A fact *precludes* something when it leaves no room for it.
 instruction: Type the formal verb for ruling something out by its nature
 ex: His age precludes him from competing.
+> upgrade | Because the files were deleted, it is now impossible to check what happened. | The deletion of the files precludes any verification of what happened. / The loss of the files precludes any check on what happened.
+instruction: Make it formal and compact
+rule: *Preclude* means to rule something out in advance.
 
 # bear-out | bear out | phrase | verb | C1 | to show that a statement or suspicion is right
 nuance: The subject is the later evidence and the object is the earlier claim. It is common in the passive, *borne out by*. A pronoun goes in the middle: *the facts bear her out*.
@@ -603,3 +693,6 @@ rule: *Bear, bore, borne*. The spelling *born* is kept for coming into the world
 vs: borne out by the facts | shown to be right | born in 1990 | came into the world | remark
 instruction: Type the right form, and mind the spelling
 ex: This view is borne out by experience.
+> upgrade | What happened later showed that the engineers had been right to worry. | Later events bore out the engineers' concerns. / The engineers' concerns were borne out by what followed.
+instruction: Make it tighter and more idiomatic
+rule: *Bear out* is what later facts do to a warning, a fear or a prediction.

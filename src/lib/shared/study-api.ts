@@ -1,4 +1,5 @@
 import type { Result } from './result'
+import type { CauseInput, CauseResult, RetryInput, RetryResult } from './remediation'
 import type { Settings } from './scheduling'
 import type { AnswerCheck, EditCardInput, GradeInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
 
@@ -11,11 +12,18 @@ export interface StudyApi {
   getToday(): Promise<Result<TodayView>>
   /** Resumes today's open session if there is one. */
   startSession(): Promise<Result<SessionView>>
+  /** Resumes today's open drill of this set if there is one. */
+  startContrast(args: { data: { setId: string } }): Promise<Result<SessionView>>
+  swapCard(args: { data: { sessionId: string; cardId: string } }): Promise<Result<SessionView>>
   getSession(args: { data: { sessionId: string } }): Promise<Result<SessionView>>
   checkAnswer(args: { data: { cardId: string; text: string } }): Promise<Result<AnswerCheck>>
   gradeCard(args: { data: GradeInput }): Promise<Result<SessionView>>
   /** Undoing the same attempt again changes nothing and succeeds. */
   undoGrade(args: { data: UndoInput }): Promise<Result<SessionView>>
+  /** After Again: a slip or a gap in the rule (REQ-007). */
+  chooseCause(args: { data: CauseInput }): Promise<Result<CauseResult>>
+  /** Records the corrected answer, or that the step was skipped. Never changes the schedule. */
+  finishRemediation(args: { data: RetryInput }): Promise<Result<RetryResult>>
   editCard(args: { data: EditCardInput }): Promise<Result<StudyCard>>
   endSession(args: { data: { sessionId: string } }): Promise<Result<null>>
   getSettings(): Promise<Result<Settings>>

@@ -3,7 +3,7 @@ import { z } from 'zod'
 import { ContentNote, NoteDetail } from '../lib/shared/content'
 
 const SEARCH_TEXT_LIMIT = 20_000
-const NO_DETAIL: NoteDetail = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
+export const NO_DETAIL: NoteDetail = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
 
 /** `text` is what search looks through. Rows from before Phase 3 have no `detail`. */
 export const NoteData = z.object({

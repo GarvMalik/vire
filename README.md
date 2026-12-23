@@ -1,0 +1,105 @@
+# Vire
+
+A keyboard-first study app for one person: precise English at C1 to C2, and Finnish from A1 to C2, both standard (*kirjakieli*) and spoken (*puhekieli*). It runs on your own Mac and keeps everything in one file there. No account is needed, and no network unless you use an AI service, a cloud voice or a link.
+
+It comes with 70 Finnish grammar chapters, nine Finnish word packs and one English pack.
+
+## Start
+
+You need macOS, [Git](https://git-scm.com) and [pnpm](https://pnpm.io/installation) 12. pnpm fetches the right version of Node by itself.
+
+```bash
+pnpm install
+```
+
+```bash
+pnpm build
+```
+
+```bash
+pnpm start
+```
+
+Then open <http://127.0.0.1:4310>. Only this Mac can reach that address. Stop the app with Control and C in the same window.
+
+To look around without touching your real data, use `pnpm demo` instead of `pnpm start`. It opens on <http://127.0.0.1:4311> and keeps its data in `.data-dev`.
+
+**To update:** stop the app, get the new version, then run `pnpm install`, `pnpm build` and `pnpm start` again. A copy of your data is saved before the database changes.
+
+## Keys
+
+Press `?` anywhere in the app for the whole list.
+
+| Key | Does |
+|---|---|
+| `Space` | Start, show the answer |
+| `1` `2` `3` `4` | Again, Hard, Good, Easy |
+| `Z` | Undo |
+| `A`, `Shift` and `A` | Play, play slowly |
+| `R` | Standard or spoken Finnish |
+| `N`, or `⌘` and `K` | Capture a word, sentence or link |
+| `E` | Edit the card |
+| `D` | Mark as doubtful |
+
+Single-key shortcuts can be switched off in Settings.
+
+## AI and voices (optional)
+
+Studying, search, answer checking, your own cards and backups all work without this. A key adds suggestions when you capture something, and cloud voices.
+
+```bash
+cp .env.example .env
+```
+
+Open `.env` in a text editor, fill in only what you want to use, and start the app again. Keys stay on the server side of the app and are never sent to the browser. Git ignores `.env`: never put a key in another file. The services charge for use, and they receive the text that you ask them about.
+
+| For | Fill in |
+|---|---|
+| Suggestions | `VIRE_AI_PROVIDER` (`anthropic`, `openai` or `google`) and that provider's key |
+| Cloud voices | `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`, or `ELEVENLABS_API_KEY` |
+
+Without a cloud voice, the app uses the Mac's Finnish voice, Satu. If you have not got it, add it in System Settings, under Accessibility, in the settings for spoken content.
+
+## Your data
+
+Everything is in `~/Library/Application Support/Vire`. This folder is **not** in Git and not on GitHub, so include it in your own backup, such as Time Machine.
+
+The app saves a checked copy each day and before every import, restore or update. It keeps the last 14 daily copies, and the others for 90 days. These copies are on the same disk: they help against mistakes, not against a lost or broken Mac.
+
+**Restore:** Settings, then Backups. It first says how many newer reviews would go. If the app does not start, stop it and use the terminal:
+
+```bash
+pnpm backups
+```
+
+```bash
+pnpm restore <file>
+```
+
+The second command only shows what would happen. Add `--yes` to do it.
+
+**Move to another Mac:** Settings, Export, JSON. On the other Mac, Settings, Import. Schedules and history come along.
+
+After many years the export can be too large to import (above about 140,000 reviews). Then copy the newest file from the `backups` folder to the other Mac, stop Vire there, and run `pnpm restore` with the path of that file.
+
+**Bring your own words:** in Settings, Import, there are two files to download. Give *Instructions for an AI* and your own file to an AI chat, and it makes a CSV file that fits. Or write the words into the *Template* yourself. Then choose the CSV file under Import. Look through what an AI made: it can be wrong.
+
+**Other formats:** Markdown for reading, CSV for spreadsheets, and text for Anki. Import reads CSV files and Anki decks exported as text, but not `.apkg` files.
+
+## How far to trust the Finnish
+
+A Finnish word analyser checked that the written forms exist, and a second AI read every sentence. No native speaker has read the course yet. Cards marked as unchecked say so. If something looks wrong, press `D`.
+
+## For development
+
+| Command | Does |
+|---|---|
+| `pnpm dev` | Development server on development data |
+| `pnpm check` | Types, code style, unit tests, design rules and content, all at once |
+| `pnpm build`, then `pnpm test:e2e` | Browser tests on the built app, with temporary data. The first time, run `pnpm exec playwright install chromium` |
+| `pnpm test:build` | Starts the built app and checks that it answers |
+| `pnpm content:compose` | Makes `src/content` from `curriculum/` |
+
+Do not run `pnpm build` while the app is running from the same folder: it replaces the files the app is using.
+
+The rules of the project are in [CLAUDE.md](CLAUDE.md), the requirements in [specs/requirements.md](specs/requirements.md), the design in [DESIGN.md](DESIGN.md), and the latest audit in [docs/qa-report.md](docs/qa-report.md).

@@ -241,6 +241,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Onko tämä paikka vapaa?",
+            "cue": null,
+            "gloss": "Is this seat free?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Onks tää paikka vapaa?",
+            "register": "spoken",
+            "accept": [
+              "Onks tää paikka vapaa?",
+              "Onko tää paikka vapaa?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tämä paikka vapaa?",
+                "spoken": "Onks tää paikka vapaa?",
+                "regional": null,
+                "gloss": "Is this seat free?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -361,6 +393,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Ooks sä jo valmis?",
+            "cue": null,
+            "gloss": "Are you ready yet?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Oletko jo valmis?",
+            "register": "standard",
+            "accept": [
+              "Oletko jo valmis?",
+              "Oletko sinä jo valmis?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Oletko jo valmis?",
+                "spoken": "Ooks sä jo valmis?",
+                "regional": null,
+                "gloss": "Are you ready yet?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -438,6 +502,40 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Haluatko teetä?",
+                "spoken": "Haluuks sä teetä?",
+                "regional": null,
+                "gloss": "Do you want some tea?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Haluatko teetä?",
+            "cue": null,
+            "gloss": "Do you want some tea?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Haluuks sä teetä?",
+            "register": "spoken",
+            "accept": [
+              "Haluuks sä teetä?",
+              "Haluutko sä teetä?",
+              "Haluutsä teetä?",
+              "Haluuksä teetä?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Haluatko teetä?",
@@ -526,6 +624,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Meneeks tää bussi keskustaan?",
+            "cue": null,
+            "gloss": "Does this bus go to the centre?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Meneekö tämä bussi keskustaan?",
+            "register": "standard",
+            "accept": [
+              "Meneekö tämä bussi keskustaan?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meneekö tämä bussi keskustaan?",
+                "spoken": "Meneeks tää bussi keskustaan?",
+                "regional": null,
+                "gloss": "Does this bus go to the centre?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -597,6 +726,37 @@
                 "bGloss": "Can you pay by card here?"
               }
             },
+            "examples": [
+              {
+                "standard": "Saako tähän istua?",
+                "spoken": "Saaks tähän istua?",
+                "regional": null,
+                "gloss": "Is it all right to sit here?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Saako tähän istua?",
+            "cue": null,
+            "gloss": "Is it all right to sit here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Saaks tähän istua?",
+            "register": "spoken",
+            "accept": [
+              "Saaks tähän istua?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Saako tähän istua?",
@@ -724,6 +884,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Eiks se tuu tänään?",
+            "cue": null,
+            "gloss": "Isn’t he or she coming today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Eikö hän tule tänään?",
+            "register": "standard",
+            "accept": [
+              "Eikö hän tule tänään?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Eikö hän tule tänään?",
+                "spoken": "Eiks se tuu tänään?",
+                "regional": null,
+                "gloss": "Isn’t he or she coming today?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -801,6 +992,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Etkö tule mukaan?",
+            "cue": null,
+            "gloss": "Aren’t you coming along?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Eks sä tuu mukaan?",
+            "register": "spoken",
+            "accept": [
+              "Eks sä tuu mukaan?",
+              "Etsä tuu mukaan?",
+              "Etkö sä tuu mukaan?",
+              "Et sä tuu mukaan?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Etkö tule mukaan?",
+                "spoken": "Eks sä tuu mukaan?",
+                "regional": null,
+                "gloss": "Aren’t you coming along?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -868,6 +1093,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Miksi olet noin hiljaa?",
+                "spoken": "Miks sä oot noin hiljaa?",
+                "regional": null,
+                "gloss": "Why are you so quiet?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Miks sä oot noin hiljaa?",
+            "cue": null,
+            "gloss": "Why are you so quiet?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Miksi olet noin hiljaa?",
+            "register": "standard",
+            "accept": [
+              "Miksi olet noin hiljaa?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Miksi olet noin hiljaa?",
@@ -958,6 +1214,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Milloin tulet kotiin?",
+            "cue": null,
+            "gloss": "When are you coming home?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Millon sä tuut kotiin?",
+            "register": "spoken",
+            "accept": [
+              "Millon sä tuut kotiin?",
+              "Koska sä tuut kotiin?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Milloin tulet kotiin?",
+                "spoken": "Millon sä tuut kotiin?",
+                "regional": null,
+                "gloss": "When are you coming home?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1028,6 +1316,37 @@
                 "bGloss": "Shall we go out?"
               }
             },
+            "examples": [
+              {
+                "standard": "Mennäänkö ulos?",
+                "spoken": "Mennäänks ulos?",
+                "regional": null,
+                "gloss": "Shall we go out?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mennäänkö ulos?",
+            "cue": null,
+            "gloss": "Shall we go out?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mennäänks ulos?",
+            "register": "spoken",
+            "accept": [
+              "Mennäänks ulos?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Mennäänkö ulos?",

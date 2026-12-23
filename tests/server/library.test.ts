@@ -53,10 +53,11 @@ describe('library server functions', () => {
   it.each([
     ['REQ-026 getChapter', 'getChapter', { id }, { id: 'x' }],
     ['REQ-024 startCollection', 'startCollection', { id, started: true }, { id }],
-    ['REQ-012 listNotes', 'listNotes', { track: 'fi', collectionId: null, query: 'pöytä', offset: 0 }, { track: null, collectionId: null, query: '', offset: -1 }],
+    ['REQ-012 listNotes', 'listNotes', { track: 'fi', collectionId: null, query: 'pöytä', offset: 0, level: null, progress: null, order: 'usual' }, { track: null, collectionId: null, query: '', offset: -1 }],
     ['REQ-022 getNote', 'getNote', { id }, {}],
     ['REQ-022 markDoubt', 'markDoubt', { id, note: null }, { id, note: 'a'.repeat(601) }],
     ['REQ-012 chooseVersion', 'chooseVersion', { id, keep: 'mine' }, { id, keep: 'both' }],
+    ['REQ-027 listNotes', 'listNotes', { track: null, collectionId: null, query: '', offset: 0, level: 'B1', progress: 'settled', order: 'seen' }, { track: null, collectionId: null, query: '', offset: 0, level: 'B3' }],
   ] as const)('%s validates its input and passes it on', async (_, name, good, bad) => {
     const run = library[name] as (args: { data: unknown }) => Promise<unknown>
     expect(await run({ data: bad })).toMatchObject({ ok: false, error: { code: 'invalid' } })

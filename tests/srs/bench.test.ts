@@ -41,6 +41,10 @@ it('REQ-023 builds a queue and shows the next card within 100 ms at 10,000 cards
         ${series(10000)} SELECT printf('00000000-0000-4000-8000-%012d', i), 'n' || (i % 5000), 'typed', '${prompt}', '${answer}',
         iif(i < 9000, 2, 0), iif(i < 9000, 'review', 'new'), iif(i < 9000, 20, 0), iif(i < 9000, 200, 0), iif(i < 9000, 5, 0),
         ${now} + iif(i % 15 = 0, -((i % 40) + 1) * 3600000, ((i % 40) + 1) * ${DAY_MS}), iif(i < 9000, ${now - 20 * DAY_MS}, NULL), iif(i < 9000, 11, 0), iif(i < 9000, 5, 0), iif(i < 9000, 3, NULL), 20 FROM s`)
+      // Ten confusion sets of five chapters, so that every studied card is in one, and some leeches.
+      await run(`INSERT INTO confusion_sets (id, title) ${series(10)} SELECT 'set' || i, 'Set ' || i FROM s`)
+      await run(`INSERT INTO confusion_members (set_id, collection_id) ${series(50)} SELECT 'set' || (i / 5), 'col' || i FROM s`)
+      await run(`UPDATE cards SET leech_at = ${now} - 1, misses = 5 WHERE state = 2 AND id LIKE '%7'`)
       // 100,000 reviews over 200 days, 500 a day.
       await run(`INSERT INTO review_logs (id, card_id, attempt_id, rating, state, schedule_status, stability, stability_fast, difficulty, due_at, reps, lapses, scheduled_days, learning_step, misses, reviewed_at, study_day, duration_ms, settings)
         ${series(100000)} SELECT printf('l%06d', i), printf('00000000-0000-4000-8000-%012d', i % 9000), 'a' || i, 3, 2, 'review', 5, 50, 5, 0, 1, 0, 1, 0, 0,
@@ -65,6 +69,9 @@ it('REQ-023 builds a queue and shows the next card within 100 ms at 10,000 cards
 
   const today: number[] = []
   for (let i = 0; i < 5; i++) await timed(today, () => service.getToday(db, null, now))
+  const seen = unwrap(await service.getToday(db, null, now))
+  expect(seen.contrast).toHaveLength(10)
+  expect(seen.leeches).toBeGreaterThan(500)
 
   const next: number[] = []
   for (let i = 0; i < 100; i++) view = await timed(next, () => grade(db, view, i % 7 === 0 ? 1 : 3, now + i * 5000))

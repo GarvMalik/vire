@@ -1,12 +1,14 @@
-import { spawnSync } from 'node:child_process'
-import { appendFileSync, copyFileSync, cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
+import { spawn, spawnSync } from 'node:child_process'
+import { appendFileSync, chmodSync, copyFileSync, cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { afterAll, afterEach, describe, expect, it } from 'vitest'
 import { listBackups, restoreFiles, restoreSteps, reviewsNewerThan } from '~/db/backup.server'
 import { liveDataDir, resolveDataDir } from '~/db/datadir.server'
+import { explain } from '~/db/errors.server'
 import { acquireLock } from '~/db/lock.server'
 import { connect, migrationsFolder } from '~/db/migrate.server'
 import { DataError, type Db } from '~/db/open.server'
+import { guard } from '~/db/service.server'
 import { loadStarter } from '~/db/starter.server'
 import { DAY_MS } from '~/lib/shared/day'
 import { at, cleanUp, grade, openTest, rows, seeded, start, tempDir } from './helpers'
@@ -92,7 +94,32 @@ describe('opening', () => {
     await db.close()
     const [drop, trigger] = ['DROP TRIGGER review_logs_no_delete;', /CREATE TRIGGER `review_logs_no_delete`[\s\S]*?END;/.exec(readFileSync('src/db/migrations/0001_guards.sql', 'utf8'))![0]]
     withMigration([drop, 'DELETE FROM review_logs;', trigger])
-    await expect(openTest(db.dir, at(1, 12))).rejects.toThrow(/went missing/)
+    await expect(openTest(db.dir, at(1, 12))).rejects.toThrow(/changed nothing.*went missing.*Go back to the version you used before/)
+    // It was found out on a copy: the real database still has its reviews, and trying again piles up no copies.
+    await expect(openTest(db.dir, at(1, 13))).rejects.toThrow(/went missing/)
+    expect(backups(db.dir).filter((n) => n.endsWith('-migration.db'))).toHaveLength(0)
+    expect(existsSync(join(db.dir, 'rehearsal.db'))).toBe(false)
+    delete process.env.VIRE_MIGRATIONS_DIR
+    expect(await logs(await openTest(db.dir, at(1, 14)))).toBe(2)
+  })
+
+  it('REQ-020 a full disk is named as such, without advice to restore an older copy', async () => {
+    const db = await reviewed()
+    // The database may not grow by a page more, which SQLite reports as a full disk.
+    const full = await db
+      .write(at(1, 12), async () => {
+        await db.client.execute('PRAGMA max_page_count = 1')
+        await db.client.execute("INSERT INTO settings (key, value) VALUES ('big', json_quote(hex(zeroblob(4000000))))")
+      })
+      .catch((error: unknown) => error)
+    expect(full).toBeInstanceOf(DataError)
+    expect((full as Error).message).toMatch(/disk is full.*reviews are safe/)
+    expect((full as Error).message).not.toMatch(/restore/)
+    expect(((await guard('x', () => Promise.reject(full as Error))) as { error: { message: string } }).error.message).toMatch(/disk is full/)
+    expect(explain(Object.assign(new Error('no space'), { code: 'ENOSPC' }))).toBeInstanceOf(DataError)
+    expect(explain(new Error('wrapped', { cause: Object.assign(new Error('x'), { code: 'SQLITE_FULL' }) }))).toBeInstanceOf(DataError)
+    const other = new Error('Failed query: insert ... params: The database or disk is full.')
+    expect(explain(other)).toBe(other)
   })
 
   it('REQ-019 dev and test refuse the real data folder, also through a link or another spelling', () => {
@@ -120,6 +147,38 @@ describe('opening', () => {
     acquireLock(db.dir)()
     writeFileSync(join(db.dir, 'vire.lock'), String(process.ppid))
     expect(() => acquireLock(db.dir)).toThrow(/already running/)
+    // A number written by an owner that is gone may belong to another program by now.
+    writeFileSync(join(db.dir, 'vire.lock'), `+${process.ppid}`)
+    const release = acquireLock(db.dir)
+    release()
+    const again = acquireLock(db.dir)
+    release()
+    expect(existsSync(join(db.dir, 'vire.lock'))).toBe(true)
+    expect(() => acquireLock(db.dir)).toThrow(/already running/)
+    again()
+    const closed = tempDir()
+    chmodSync(closed, 0o500)
+    expect(() => acquireLock(closed)).toThrow(/may not write to its data folder/)
+    chmodSync(closed, 0o700)
+  })
+
+  it('REQ-001 of several processes started at once after a crash, exactly one gets the folder', async () => {
+    const dir = tempDir()
+    const script = join(dir, 'take.mts')
+    writeFileSync(script, `import { acquireLock } from ${JSON.stringify(join(process.cwd(), 'src/db/lock.server.ts'))}
+      const [dir, end] = process.argv.slice(2)
+      try { acquireLock(dir); console.log('owner') } catch (error) { console.log(error.name) }
+      if (end === 'crash') process.kill(process.pid, 'SIGKILL')
+      process.stdin.resume().on('end', () => process.exit())`)
+    const take = (end = '') => spawn(process.execPath, ['--import', 'tsx', script, dir, end], { stdio: ['pipe', 'pipe', 'inherit'] })
+    const said = (child: ReturnType<typeof take>) => new Promise<string>((done) => child.stdout.once('data', (d: Buffer) => done(d.toString().trim())))
+    const crashed = take('crash')
+    const [first] = await Promise.all([said(crashed), new Promise((done) => crashed.once('close', done))])
+    expect(first).toBe('owner')
+    expect(existsSync(join(dir, 'vire.lock'))).toBe(true)
+    const children = [take(), take(), take()]
+    expect((await Promise.all(children.map(said))).sort()).toEqual(['DataError', 'DataError', 'owner'])
+    await Promise.all(children.map((c) => new Promise((done) => c.once('close', done) && c.stdin.end())))
   })
 
   it('REQ-001 the live database refuses the starter notes', async () => {

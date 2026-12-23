@@ -119,6 +119,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make the claim no stronger than the evidence",
+            "text": "A second lab got the same result, which totally proves our finding.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "A second laboratory obtained the same result, which corroborates our finding.",
+            "accept": [
+              "A second laboratory obtained the same result, which corroborates our finding.",
+              "Our finding has since been corroborated by a second laboratory."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A second source that agrees adds support. *Corroborate* says that much and stops short of proof.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Phone records corroborate her account of the evening.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -201,6 +235,40 @@
                 "bGloss": "Presented as fact.",
                 "remark": true
               }
+            },
+            "examples": [
+              {
+                "standard": "Critics contend that the figures understate the problem.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Report a disputed position in a formal register",
+            "text": "The residents say the council is wrong and that nobody ever asked them.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The residents contend that the council is wrong and that they were never consulted.",
+            "accept": [
+              "The residents contend that the council is wrong and that they were never consulted.",
+              "The residents dispute the council’s position and contend that they were never consulted."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Contend* marks a claim as one side of a dispute, without your endorsing it. *Consult* is tighter than *ask them*.",
+              "contrast": null
             },
             "examples": [
               {
@@ -297,6 +365,40 @@
             "examples": [
               {
                 "standard": "The findings warrant further study.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a formal report",
+            "text": "These early numbers are a good enough reason to look into it more.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "These preliminary figures warrant further investigation.",
+            "accept": [
+              "These preliminary figures warrant further investigation.",
+              "These early figures are sufficient to warrant a closer look."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Warrant* takes the response the evidence justifies as its object, and replaces the whole of *are a good enough reason to*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The results are striking enough to warrant a larger trial.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -400,6 +502,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make clear that nothing has been proved",
+            "text": "The complaint is about the manager stealing from the pension fund.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The complaint alleges that the manager stole from the pension fund.",
+            "accept": [
+              "The complaint alleges that the manager stole from the pension fund.",
+              "The manager is alleged to have taken money from the pension fund."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Allege* reports an accusation that is still to be tested, so the sentence does not state the theft as fact.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Two former employees allege that the safety records were altered.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -497,6 +633,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it more precisely and more formally",
+            "text": "He just said really strongly that he was right, without giving any proof.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He asserted that he was right but offered no evidence.",
+            "accept": [
+              "He asserted that he was right but offered no evidence.",
+              "He merely asserted that he was right, without offering any evidence."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Assert* is to state something with force, and it can carry the point that force is all there is.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The author asserts that the letter is genuine but never says why.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -578,6 +748,40 @@
             "examples": [
               {
                 "standard": "The company maintains that it broke no rules.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a news report",
+            "text": "Even now that the report is out, he keeps saying he did nothing wrong.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Despite the report, he maintains that he did nothing wrong.",
+            "accept": [
+              "Despite the report, he maintains that he did nothing wrong.",
+              "He continues to maintain that he did nothing wrong, the report notwithstanding."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Maintain* is holding to a claim against doubt. It sounds neutral where *keeps saying* sounds impatient.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He has always maintained that the signature was forged.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -686,6 +890,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Give ground gracefully in formal discussion",
+            "text": "Okay, you're right that the schedule was too tight, but the method was fine.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I concede that the schedule was too tight, but the method was sound.",
+            "accept": [
+              "I concede that the schedule was too tight, but the method was sound.",
+              "I concede the point about the schedule, which was too tight; the method, however, was sound."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Concede* grants one point to the other side while you keep the rest of your position.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Even her supporters concede that the timing was poor.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -779,6 +1017,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Offer a cause as your judgement, in academic style",
+            "text": "The better exam results are because of the smaller classes, I think.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I would attribute the improved exam results to the smaller classes.",
+            "accept": [
+              "I would attribute the improved exam results to the smaller classes.",
+              "The improvement in exam results may reasonably be attributed to smaller classes."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Attribute A to B* presents the cause as an assessment that someone makes, which is more careful than *because of*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The painting was long attributed to one of his pupils.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -866,6 +1138,40 @@
             "examples": [
               {
                 "standard": "The word ‘still’ implies that you expected a change.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it in far fewer words",
+            "text": "Are you saying, without actually saying it, that I made the numbers up?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Are you implying that I made the figures up?",
+            "accept": [
+              "Are you implying that I made the figures up?",
+              "Do you mean to imply that I invented the figures?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Imply* already means to say something without saying it directly.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Her tone implied that the matter was closed.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -1087,6 +1393,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say only as much as the study can show",
+            "text": "Our small survey proves that remote work makes people happier.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Our small survey suggests that remote work may make people happier; it cannot demonstrate it.",
+            "accept": [
+              "Our small survey suggests that remote work may make people happier; it cannot demonstrate it.",
+              "Though far too small to demonstrate a causal link, our survey points to greater satisfaction among remote workers."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Demonstrate* is for evidence that settles the matter. A small survey can only *suggest* or *point to*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The experiment demonstrates that the coating slows rust.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1197,6 +1537,40 @@
             "examples": [
               {
                 "standard": "The report rests on unsubstantiated rumours.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it concise and formal",
+            "text": "They made serious accusations but never backed them up with any real facts.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "They made serious accusations that they never substantiated.",
+            "accept": [
+              "They made serious accusations that they never substantiated.",
+              "Their serious allegations were never substantiated."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Substantiate* means to supply the facts behind a claim, and replaces *back up with real facts*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "No document has been found to substantiate the allegation.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -1326,6 +1700,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Separate denying a claim from disproving it",
+            "text": "The minister said the report was totally wrong, but gave no evidence.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The minister rejected the report but offered nothing to refute it.",
+            "accept": [
+              "The minister rejected the report but offered nothing to refute it.",
+              "The minister denied the findings without refuting any of them."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Refute* means to show that something is false. Saying so is only to *deny* or *reject*, though some speakers use *refute* loosely.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The new measurements refute the theory.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1407,6 +1815,40 @@
             "examples": [
               {
                 "standard": "The leak undermined months of careful negotiation.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Use a stronger, more exact verb",
+            "text": "Each new leak makes people trust the company a bit less.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Each new leak further undermines public trust in the company.",
+            "accept": [
+              "Each new leak further undermines public trust in the company.",
+              "The steady stream of leaks is undermining confidence in the company."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Undermine* describes weakening something gradually from below, which fits trust worn away leak by leak.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Constant changes of plan undermined the team’s trust in the management.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -1500,6 +1942,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit legal or business writing",
+            "text": "The contract says that you have to pay within thirty days.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The contract stipulates that payment must be made within thirty days.",
+            "accept": [
+              "The contract stipulates that payment must be made within thirty days.",
+              "The contract stipulates payment within thirty days."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Stipulate* is for a condition that a document or agreement lays down, not for anything it merely mentions.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The lease stipulates that no pets may be kept in the building.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1587,6 +2063,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Tighten it for a briefing",
+            "text": "The figures are good. But there is something you should watch out for: they only cover one month.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The figures are good, with one caveat: they cover only a single month.",
+            "accept": [
+              "The figures are good, with one caveat: they cover only a single month.",
+              "The figures are encouraging, subject to the caveat that they cover only one month."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A *caveat* is a limit attached to what you have just claimed, so one noun replaces the warning sentence.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The figures are reliable, with the caveat that they stop in 2019.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1667,6 +2177,40 @@
             "examples": [
               {
                 "standard": "Reports of the side effect are largely anecdotal.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say what kind of evidence this is",
+            "text": "I've heard from some people that the app helps them sleep, so it works.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "There is anecdotal evidence that the app helps people sleep, but that does not show that it works.",
+            "accept": [
+              "There is anecdotal evidence that the app helps people sleep, but that does not show that it works.",
+              "The evidence that the app improves sleep is so far purely anecdotal."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Anecdotal* evidence rests on individual stories. Naming it so stops the stories from passing as a result.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "There is anecdotal evidence that the treatment helps, but no trial has been done.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -1766,6 +2310,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it concisely in a formal register",
+            "text": "The test results don't really settle the question one way or the other.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The test results are not conclusive.",
+            "accept": [
+              "The test results are not conclusive.",
+              "The results fall short of being conclusive."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Conclusive* evidence ends the doubt. To say that results are *not conclusive* leaves the question open without saying which way they lean.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "There is no conclusive proof that the painting is his.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1839,6 +2417,40 @@
                 "bGloss": "very weak in itself",
                 "remark": true
               }
+            },
+            "examples": [
+              {
+                "standard": "These conclusions are tentative, since only half the data are in.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "State a cautious conclusion professionally",
+            "text": "We are not at all sure yet, but maybe the cause is the new software.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Our tentative conclusion is that the new software is the cause.",
+            "accept": [
+              "Our tentative conclusion is that the new software is the cause.",
+              "We would tentatively attribute the fault to the new software."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tentative* offers a conclusion and says in one word that it may be revised.",
+              "contrast": null
             },
             "examples": [
               {
@@ -2048,6 +2660,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it without piling up hedges",
+            "text": "His story could possibly maybe be true, I suppose.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "His account is plausible.",
+            "accept": [
+              "His account is plausible.",
+              "His account is plausible, though so far unconfirmed."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Plausible* means believable but not yet shown to be true, so it needs no *possibly* or *maybe* beside it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It is a plausible story, but I would like to see the receipts.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -2170,6 +2816,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make the claim compact and still open to debate",
+            "text": "Some people might disagree, but I think this is the best thing she has ever written.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This is arguably the finest thing she has written.",
+            "accept": [
+              "This is arguably the finest thing she has written.",
+              "Arguably, it is her best work."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Arguably* says that a case can be made and that others may dispute it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "This is arguably the most important chapter in the book.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -2255,6 +2935,40 @@
             "examples": [
               {
                 "standard": "The key is missing, presumably because someone borrowed it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Mark an inference from the circumstances",
+            "text": "She hasn't answered, so I am guessing that she is still on the plane.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "She has not replied, so she is presumably still on the plane.",
+            "accept": [
+              "She has not replied, so she is presumably still on the plane.",
+              "Presumably she is still in the air, since she has not replied."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Presumably* signals a supposition drawn from what you can see, not something you have been told.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The shop is dark, so it has presumably closed for the day.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -2384,6 +3098,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say how likely it is in two words",
+            "text": "It's quite possible and actually fairly likely that prices will go up again.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Prices may well rise again.",
+            "accept": [
+              "Prices may well rise again.",
+              "We may well see prices rise again."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*May well* means a real likelihood, stronger than plain *may* and weaker than *will*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The delay may well cost us the contract.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -2470,6 +3218,40 @@
             "examples": [
               {
                 "standard": "This view is borne out by experience.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it tighter and more idiomatic",
+            "text": "What happened later showed that the engineers had been right to worry.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Later events bore out the engineers' concerns.",
+            "accept": [
+              "Later events bore out the engineers' concerns.",
+              "The engineers' concerns were borne out by what followed."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Bear out* is what later facts do to a warning, a fear or a prediction.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The latest figures bear out her warning.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -2588,6 +3370,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "As I own no shares in either firm, I can give you a disinterested opinion.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Use the exact formal word",
+            "text": "We need someone to judge this who doesn't get anything out of the result.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We need a disinterested judge.",
+            "accept": [
+              "We need a disinterested judge.",
+              "The matter should go to a disinterested third party."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Disinterested* means with nothing to gain. *Uninterested*, not caring, would ask for the wrong judge.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "As I own no shares in either firm, I can give you a disinterested opinion.",
@@ -2810,6 +3626,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a policy paper",
+            "text": "Planting trees will make the heat in the city a bit less bad.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Planting trees will help to mitigate urban heat.",
+            "accept": [
+              "Planting trees will help to mitigate urban heat.",
+              "Tree planting can mitigate, though not eliminate, the effects of heat in cities."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mitigate* means to lessen the harm, and claims no cure.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Trees along the road mitigate the noise a little.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -2893,6 +3743,40 @@
             "examples": [
               {
                 "standard": "She has always flouted convention.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say that the rule-breaking is brazen",
+            "text": "The bar keeps breaking the noise rules and obviously doesn't care who knows.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The bar openly flouts the noise regulations.",
+            "accept": [
+              "The bar openly flouts the noise regulations.",
+              "The bar continues to flout the noise rules."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Flout* carries both the breach and the contempt for the rule. *Flaunt*, to show off, is a different word.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The company flouted safety rules for years.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -3010,6 +3894,40 @@
             "examples": [
               {
                 "standard": "You can rely on her to be discreet.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it concise and precise",
+            "text": "The training is split into three parts that are completely separate from each other.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The training is divided into three discrete modules.",
+            "accept": [
+              "The training is divided into three discrete modules.",
+              "The training consists of three discrete stages."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Discrete* means separate and distinct. *Discreet* means tactful.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The data are divided into discrete groups.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -3246,6 +4164,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "Many voters are ambivalent about the reform.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Raise the register",
+            "text": "I feel kind of good and kind of bad about the promotion.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I am ambivalent about the promotion.",
+            "accept": [
+              "I am ambivalent about the promotion.",
+              "My feelings about the promotion are ambivalent."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ambivalent* means pulled two ways. It is not the same as not caring, which is *indifferent*.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "Many voters are ambivalent about the reform.",
@@ -3525,6 +4477,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a research report",
+            "text": "The survey was made to get honest answers out of employees.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The survey was designed to elicit candid responses from employees.",
+            "accept": [
+              "The survey was designed to elicit candid responses from employees.",
+              "The survey aimed to elicit honest feedback from staff."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Elicit* is to draw out a response. *Candid* is a tighter word for honest and unguarded.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The interviewer’s silence elicited more than her questions did.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -3605,6 +4591,40 @@
             "examples": [
               {
                 "standard": "Cutting the bus service would exacerbate the problem.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit formal argument",
+            "text": "Raising rents now would make an already bad housing problem even worse.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Raising rents now would exacerbate an already serious housing problem.",
+            "accept": [
+              "Raising rents now would exacerbate an already serious housing problem.",
+              "A rent rise at this point would only exacerbate the housing problem."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Exacerbate* means to make something bad worse, so it needs a problem as its object.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The drought exacerbated an already serious shortage.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -3820,6 +4840,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it in a more literary register",
+            "text": "He doesn't really like to talk about what he did in the war.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He is reticent about his wartime experiences.",
+            "accept": [
+              "He is reticent about his wartime experiences.",
+              "He remains reticent on the subject of the war."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Reticent* describes reluctance to speak, especially about oneself.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She is reticent about her work, and I still do not know what she does.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -3906,6 +4960,40 @@
             "examples": [
               {
                 "standard": "Years without an accident had made them complacent.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a speech to colleagues",
+            "text": "We've done well so far, but we shouldn't just relax and think everything is fine.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We have done well so far, but we must not become complacent.",
+            "accept": [
+              "We have done well so far, but we must not become complacent.",
+              "Early success is no excuse for complacency."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Complacent* is being so satisfied that you stop watching for trouble.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The figures are good, but we cannot afford to be complacent.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -4212,6 +5300,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a formal report",
+            "text": "This kind of fraud happens a lot among small firms these days.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This type of fraud is now prevalent among small firms.",
+            "accept": [
+              "This type of fraud is now prevalent among small firms.",
+              "Fraud of this kind is currently prevalent among small businesses."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Prevalent* says that something is widespread in a given group or place.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The belief was prevalent among doctors until the 1950s.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -4293,6 +5415,40 @@
             "examples": [
               {
                 "standard": "Steam was superseded by diesel within twenty years.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Write it as an official notice",
+            "text": "This new policy replaces the old one, which you shouldn't use any more.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This policy supersedes the previous one.",
+            "accept": [
+              "This policy supersedes the previous one.",
+              "The previous policy is hereby superseded."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Supersede* means that the newer thing takes over and the older one no longer applies.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The 2016 guidelines have been superseded.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -4386,6 +5542,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it concise",
+            "text": "The budget cuts meant we had to make the research shorter and smaller than planned.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Budget cuts forced us to curtail the research.",
+            "accept": [
+              "Budget cuts forced us to curtail the research.",
+              "The research programme was curtailed by budget cuts."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Curtail* is to cut something short or reduce it before it has run its course.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Illness curtailed his career.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -4473,6 +5663,40 @@
             "examples": [
               {
                 "standard": "Fewer and fewer students choose Latin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Use the plain and exact wording",
+            "text": "The number of people who complained went down compared with last year.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Fewer people complained this year than last.",
+            "accept": [
+              "Fewer people complained this year than last.",
+              "There were fewer complaints this year than last."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With things you can count, careful written English uses *fewer*, not *less* or *a lower amount of*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Fewer people attended than we had hoped.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -4939,6 +6163,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Link the two statements in academic style",
+            "text": "Strong demand raises prices. It also works the other way: high prices reduce demand.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Strong demand raises prices; conversely, high prices reduce demand.",
+            "accept": [
+              "Strong demand raises prices; conversely, high prices reduce demand.",
+              "Strong demand pushes prices up. Conversely, high prices hold demand down."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Conversely* introduces the same relation looked at the other way round.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Tired people make mistakes and, conversely, making mistakes is tiring.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -5108,6 +6366,40 @@
             "examples": [
               {
                 "standard": "Few people have heard of the island, let alone been there.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Join the two points so that the second follows with force",
+            "text": "I haven't read the first chapter, and of course I also haven't finished the book.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I have not read the first chapter, let alone finished the book.",
+            "accept": [
+              "I have not read the first chapter, let alone finished the book.",
+              "I have not even opened the first chapter, let alone finished the book."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Let alone* follows a negative and adds something even less likely.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I have hardly had time to open the book, let alone finish it.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -5390,6 +6682,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Sum up a weighed judgement",
+            "text": "I looked at the good things and the bad things, and in the end I think we should accept.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "On balance, I think we should accept.",
+            "accept": [
+              "On balance, I think we should accept.",
+              "On balance, I would recommend accepting."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*On balance* says that both sides have been considered and one is heavier.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "On balance, I think that we were right to wait.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -5636,6 +6962,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make the example land in fewer words",
+            "text": "Cheap fixes cost more later, and the roof we had is an example of exactly that.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Cheap fixes cost more in the long run; our roof is a case in point.",
+            "accept": [
+              "Cheap fixes cost more in the long run; our roof is a case in point.",
+              "Cheap repairs rarely pay, and our roof is a case in point."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*A case in point* ties an example straight to the claim just made.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Good intentions can do harm. The new bridge is a case in point.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -5829,6 +7189,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Use an idiom that suits careful writing",
+            "text": "We shouldn't just believe the figures exactly as they appear.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We should not take the figures at face value.",
+            "accept": [
+              "We should not take the figures at face value.",
+              "These figures ought not to be accepted at face value."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Take at face value* is to accept something as it looks, without checking what lies behind it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I took his apology at face value and thought no more about it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -5936,6 +7330,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "Every party pays lip service to the environment.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make the criticism sharper and more idiomatic",
+            "text": "The university says it supports teaching, but it doesn't actually do anything.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The university pays no more than lip service to teaching.",
+            "accept": [
+              "The university pays no more than lip service to teaching.",
+              "The university's support for teaching amounts to lip service."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lip service* is support in words with no action behind it.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "Every party pays lip service to the environment.",
@@ -6228,6 +7656,40 @@
             "examples": [
               {
                 "standard": "The new law upset several vested interests.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Put the accusation in measured language",
+            "text": "Of course he likes the plan; he'll make money if it happens.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He has a vested interest in the plan.",
+            "accept": [
+              "He has a vested interest in the plan.",
+              "His enthusiasm is hardly surprising, given his vested interest in the outcome."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*A vested interest* names the personal stake without openly charging anyone with bad faith.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The builders have a vested interest in a quick decision.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -6684,6 +8146,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Give partial agreement neatly",
+            "text": "You're partly right, I suppose, but not really completely.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You are right up to a point.",
+            "accept": [
+              "You are right up to a point.",
+              "I agree with you up to a point."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Up to a point* grants part and keeps the rest open. In British use it can be a polite way of disagreeing.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I agree with you up to a point, but the costs worry me.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -6875,6 +8371,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Criticise it politely but clearly",
+            "text": "The report is really pretty bad in terms of accuracy.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The accuracy of the report leaves much to be desired.",
+            "accept": [
+              "The accuracy of the report leaves much to be desired.",
+              "As far as accuracy goes, the report leaves a great deal to be desired."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Leaves much to be desired* is a restrained form that readers understand as serious criticism.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The food was good, but the service left a lot to be desired.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -6961,6 +8491,40 @@
             "examples": [
               {
                 "standard": "It is easy to conflate the two questions.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Name the error of reasoning",
+            "text": "The speaker mixed up being popular and being right, as if they were one thing.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The speaker conflated popularity with correctness.",
+            "accept": [
+              "The speaker conflated popularity with correctness.",
+              "The speaker's argument conflates being popular with being right."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Conflate A with B* says that two different things have been treated as one.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The article conflates immigration with asylum.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -7143,6 +8707,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say that the question is open, concisely",
+            "text": "People could argue for ever about whether the change actually helped.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Whether the change actually helped is a moot point.",
+            "accept": [
+              "Whether the change actually helped is a moot point.",
+              "It remains a moot point whether the change did any good."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In British use *a moot point* is one still open to debate. American readers may take it to mean one that no longer matters.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Whether he intended it is a moot point.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "British sense: open to debate."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -7253,6 +8851,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "The theory posits a common ancestor for the two languages.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit academic criticism",
+            "text": "The author just supposes there was an earlier text, and builds everything on that.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The author posits an earlier text and builds the whole argument on it.",
+            "accept": [
+              "The author posits an earlier text and builds the whole argument on it.",
+              "The argument rests on an earlier text that the author merely posits."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Posit* is to put something forward as a basis for argument, without having shown that it exists.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "The theory posits a common ancestor for the two languages.",
@@ -7376,6 +9008,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "The document purports to be a record of the meeting.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Cast doubt on the claim in one verb",
+            "text": "The website says it is run by doctors, but I doubt it.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The website purports to be run by doctors.",
+            "accept": [
+              "The website purports to be run by doctors.",
+              "The site purports to be a service run by doctors."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Purport to* reports what something claims to be and signals that you do not vouch for it.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "The document purports to be a record of the meeting.",
@@ -7557,6 +9223,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a formal account of a debate",
+            "text": "In her reply she argued against each of their points one after another.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "In her reply she rebutted their arguments point by point.",
+            "accept": [
+              "In her reply she rebutted their arguments point by point.",
+              "Her reply offered a point-by-point rebuttal of their case."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Rebut* is to answer with counter-arguments. It does not by itself say that the answer succeeded, as *refute* does.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The defence called an expert to rebut the evidence on timing.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -7668,6 +9368,40 @@
             "examples": [
               {
                 "standard": "The name is attested in several old letters.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Raise it to the register of a biography",
+            "text": "All the old letters show clearly that they were very close friends.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The old letters attest to their close friendship.",
+            "accept": [
+              "The old letters attest to their close friendship.",
+              "Their closeness is amply attested by the surviving letters."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Attest to* presents something as testimony or clear evidence.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The queues attest to the popularity of the exhibition.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -7797,6 +9531,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Compress it into one clause",
+            "text": "He looks calm, but that is misleading, because he is actually furious.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "His calm appearance belies his fury.",
+            "accept": [
+              "His calm appearance belies his fury.",
+              "His composure belies how angry he is."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Belie* means that the surface gives a false picture of what is underneath.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "His quiet manner belies a fierce ambition.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -7904,6 +9672,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "The forecast extrapolates from only two years of figures.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "State the limit of the evidence",
+            "text": "We can't just take what happened in one city and say it will happen everywhere.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We cannot extrapolate from a single city to everywhere else.",
+            "accept": [
+              "We cannot extrapolate from a single city to everywhere else.",
+              "Findings from one city cannot safely be extrapolated to others."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Extrapolate* is to extend a finding beyond the cases it came from.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "The forecast extrapolates from only two years of figures.",
@@ -8228,6 +10030,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace the intensifiers",
+            "text": "The connection between the drop in sales and the new logo is very, very weak.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The link between the fall in sales and the new logo is tenuous.",
+            "accept": [
+              "The link between the fall in sales and the new logo is tenuous.",
+              "Any connection between the new logo and falling sales is tenuous at best."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tenuous* means so thin that it barely holds, and *at best* adds that even that may be generous.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "His claim to the title rests on a tenuous family connection.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -8436,6 +10272,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Judge the argument in formal terms",
+            "text": "That argument sounds really good at first but it is actually wrong.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That argument is specious.",
+            "accept": [
+              "That argument is specious.",
+              "The argument is superficially attractive but specious."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Specious* means convincing on the surface and false underneath.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The comparison is specious, because the two towns differ in size.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -8543,6 +10413,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "He was sent abroad, ostensibly for his health.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Suggest doubt about the reason without accusing him",
+            "text": "He said the trip was for work, but we all know that wasn't really why.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The trip was ostensibly for work.",
+            "accept": [
+              "The trip was ostensibly for work.",
+              "He travelled, ostensibly on business."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ostensibly* gives the stated reason and hints that there is another.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "He was sent abroad, ostensibly for his health.",
@@ -8745,6 +10649,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a literature review",
+            "text": "The study's results can be read in different ways and don't point clearly anywhere.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The study's results are equivocal.",
+            "accept": [
+              "The study's results are equivocal.",
+              "The evidence from the study remains equivocal."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Equivocal* evidence allows more than one reading. It is not the same as evidence against.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The minister gave an equivocal answer and left.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -8826,6 +10764,40 @@
             "examples": [
               {
                 "standard": "His age precludes him from competing.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it formal and compact",
+            "text": "Because the files were deleted, it is now impossible to check what happened.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The deletion of the files precludes any verification of what happened.",
+            "accept": [
+              "The deletion of the files precludes any verification of what happened.",
+              "The loss of the files precludes any check on what happened."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Preclude* means to rule something out in advance.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The agreement does not preclude further talks.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -9031,6 +11003,40 @@
             "examples": [
               {
                 "standard": "Only when the boxes arrived did we see the enormity of the task.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Find one noun for both qualities",
+            "text": "It took us a while to see how huge and terrible the loss was.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It took us some time to grasp the enormity of the loss.",
+            "accept": [
+              "It took us some time to grasp the enormity of the loss.",
+              "Only gradually did the enormity of the loss become clear."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Enormity* joins great scale with horror. For mere size, careful writers use *immensity* or *magnitude*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The film does not hide the enormity of what was done there.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -9497,6 +11503,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it sharply in a formal register",
+            "text": "He acts like he didn't know about it, which isn't honest at all.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "His professed ignorance is disingenuous.",
+            "accept": [
+              "His professed ignorance is disingenuous.",
+              "It is disingenuous of him to claim that he did not know."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Disingenuous* is pretending to a candour or innocence that one does not have.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "His surprise was disingenuous, since he had read the report a week earlier.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -9912,6 +11952,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it concise and formal",
+            "text": "Nobody said yes out loud, but the board let it happen, which means they agreed.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "By not objecting, the board gave its tacit consent.",
+            "accept": [
+              "By not objecting, the board gave its tacit consent.",
+              "The board's silence amounted to tacit approval."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tacit* agreement is understood from conduct and never put into words.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "By saying nothing, the manager gave tacit approval.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -10261,6 +12335,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Tighten it for an essay",
+            "text": "This is a problem that is extremely hard to solve and nobody has managed it.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This has proved an intractable problem.",
+            "accept": [
+              "This has proved an intractable problem.",
+              "The problem has so far proved intractable."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Intractable* covers both the difficulty and the failure of attempts. *Proved* reports experience without claiming that no solution exists.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The dispute over the border seemed intractable.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -10383,6 +12491,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it fit a formal proposal",
+            "text": "If we sign online, we don't need to meet in person any more.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Signing online would obviate the need for a meeting.",
+            "accept": [
+              "Signing online would obviate the need for a meeting.",
+              "An electronic signature obviates the need to meet in person."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Obviate the need for* means to make something unnecessary.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "A good index obviates the need for a long table of contents.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -10491,6 +12633,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "She eschews publicity and has never given an interview.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Say it as a matter of principle, in one verb",
+            "text": "The company chooses on purpose not to use any advertising at all.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The company eschews all advertising.",
+            "accept": [
+              "The company eschews all advertising.",
+              "The company eschews advertising altogether."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Eschew* is to avoid something on purpose, out of principle or taste.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "She eschews publicity and has never given an interview.",
@@ -10791,6 +12967,40 @@
             "examples": [
               {
                 "standard": "We will answer your questions insofar as the law allows.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "State the condition on the claim precisely",
+            "text": "The study is useful, but only as much as the sample represents everyone.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The study is useful only insofar as the sample is representative.",
+            "accept": [
+              "The study is useful only insofar as the sample is representative.",
+              "Insofar as the sample is representative, the study is useful."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Insofar as* limits a claim to the extent that the condition holds.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The rules matter only insofar as people follow them.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null
@@ -11108,6 +13318,40 @@
             "features": null,
             "form": null,
             "note": null,
+            "examples": [
+              {
+                "standard": "To call a law fair ‘because it is just’ begs the question.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Name the flaw in the logic",
+            "text": "Saying the method is reliable because its results can be trusted just goes round in a circle.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "To call the method reliable because its results can be trusted begs the question.",
+            "accept": [
+              "To call the method reliable because its results can be trusted begs the question.",
+              "That defence of the method simply begs the question."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In careful use *beg the question* is to assume what has to be proved. Many people use it for *raise the question*.",
+              "contrast": null
+            },
             "examples": [
               {
                 "standard": "To call a law fair ‘because it is just’ begs the question.",
@@ -11506,6 +13750,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Use an idiom for a curt dismissal",
+            "text": "The committee barely listened to our idea and dismissed it quickly.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The committee gave our proposal short shrift.",
+            "accept": [
+              "The committee gave our proposal short shrift.",
+              "Our proposal received short shrift from the committee."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Short shrift* is brief and unsympathetic treatment.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Anyone who asked for more time got short shrift.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -11575,6 +13853,40 @@
                 "bGloss": "I cannot really complain.",
                 "remark": true
               }
+            },
+            "examples": [
+              {
+                "standard": "It is not unreasonable to ask for a reply within a week.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make a measured claim that is hard to attack",
+            "text": "I guess it's sort of okay to expect them to tell us beforehand.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It is not unreasonable to expect advance notice.",
+            "accept": [
+              "It is not unreasonable to expect advance notice.",
+              "It seems not unreasonable to expect them to inform us in advance."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Not unreasonable* claims less than *reasonable*: it only says that objecting would be difficult.",
+              "contrast": null
             },
             "examples": [
               {
@@ -11694,6 +14006,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Disagree firmly but formally",
+            "text": "No, you're wrong. The data doesn't show that at all.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "With respect, the data do not show that.",
+            "accept": [
+              "With respect, the data do not show that.",
+              "With the greatest respect, I do not think the data bear that out."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*With respect* warns of disagreement and keeps the tone formal. It can sound cold, so it belongs in debate more than among friends.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "With respect, that is not what the contract says.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -11763,6 +14109,40 @@
                 "bGloss": "You are right about that.",
                 "remark": true
               }
+            },
+            "examples": [
+              {
+                "standard": "I hear what you say, but the date cannot be changed.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Refuse politely in a British meeting",
+            "text": "I don't agree with you and I'm not changing anything, whatever you say.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I hear what you say, but the plan will have to stand.",
+            "accept": [
+              "I hear what you say, but the plan will have to stand.",
+              "I hear what you say; even so, I am not minded to change the plan."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*I hear what you say* acknowledges the point and usually signals that it will not be acted on.",
+              "contrast": null
             },
             "examples": [
               {

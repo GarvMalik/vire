@@ -2,6 +2,7 @@
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, type Mode, type Track } from './card'
 import type { StudyDay } from './day'
+import type { Comparison } from './remediation'
 import { Grade, type Stage } from './scheduling'
 
 export type StudyCard = {
@@ -12,6 +13,8 @@ export type StudyCard = {
   track: Track
   /** The chapter or deck. Null during a contrast drill until reveal. */
   collection: string | null
+  /** In a contrast drill, the chapter to show once the answer is revealed. Null otherwise. Same rule as `answer`: not rendered before. */
+  collectionAfterReveal: string | null
   stage: Stage
   prompt: CardPrompt
   /** In memory so that reveal is instant. Must not be rendered before reveal (REQ-006). */
@@ -23,6 +26,8 @@ export type StudyCard = {
 export type SessionView = {
   sessionId: string
   studyDay: StudyDay
+  /** The confusion set, in a contrast drill. Null in the day's ordinary session. */
+  contrast: { setId: string; title: string } | null
   /** Null when nothing is left to study now. */
   current: StudyCard | null
   /** Sent ahead so that the next card appears at once. It can change after a grade. */
@@ -49,7 +54,13 @@ export type TodayView = {
   /** When nothing is due: the time of the next card, or null if there are no cards at all. */
   nextDueAt: number | null
   newHeldBack: boolean
+  /** Drills that can start now, as REQ-005 defines them. */
+  contrast: ContrastOffer[]
+  /** Cards flagged as leeches and not yet dealt with. */
+  leeches: number
 }
+
+export type ContrastOffer = { setId: string; title: string; track: Track; cards: number }
 
 export type AnswerCheck = {
   verdict: 'match' | 'mismatch'
@@ -57,11 +68,16 @@ export type AnswerCheck = {
   matched: string | null
   /** Why a real word is not the answer here, or that only ä/a or ö/o differ. */
   reason: string | null
+  /** For a mismatch: what differs, and what kind of mistake it is. */
+  comparison: Comparison | null
 }
 
 const id = z.uuid()
 
 export const SessionInput = z.object({ sessionId: id })
+export const ContrastInput = z.object({ setId: id })
+/** For a listening card that cannot be played: another card of its note takes its place, or it waits for another day. */
+export const SwapInput = z.object({ sessionId: id, cardId: id })
 /** Names the grade to take back, so that a repeated request cannot take back an earlier one too. */
 export const UndoInput = z.object({ sessionId: id, attemptId: id })
 export type UndoInput = z.infer<typeof UndoInput>

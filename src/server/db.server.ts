@@ -58,3 +58,63 @@ export async function studyDb(): Promise<Result<Db>> {
     return fail('unavailable', openFailure(error, process.env.VIRE_MODE === 'live'))
   }
 }
+
+/**
+ * A restore replaces the database under everyone's feet, so it runs alone (REQ-020). Every other use
+ * of the database is counted, and waits while a restore runs.
+ */
+type Gate = { users: number; closed: Promise<void> | undefined; drained: (() => void) | undefined }
+const gates = globalThis as typeof globalThis & { vireGate?: Gate }
+const gate = (): Gate => (gates.vireGate ??= { users: 0, closed: undefined, drained: undefined })
+
+/** How long a restore waits for work in hand, such as a slow download, before it gives up. */
+const DRAIN_MS = 30_000
+
+/** Holds restores off until the returned function is called. Calling it again does nothing. */
+export async function useDatabase(): Promise<() => void> {
+  const held = gate()
+  while (held.closed) await held.closed
+  held.users++
+  let released = false
+  return () => {
+    if (released) return
+    released = true
+    if (--held.users === 0) held.drained?.()
+  }
+}
+
+/** The database for one piece of work. Never nest one inside another: a waiting restore would stop both. */
+export async function withDb<T>(work: (db: Db, now: number) => Promise<Result<T>>): Promise<Result<T>> {
+  const release = await useDatabase()
+  try {
+    const db = await studyDb()
+    return db.ok ? await work(db.data, Date.now()) : db
+  } finally {
+    release()
+  }
+}
+
+/** For work that nothing else may overlap. */
+export async function withDbAlone<T>(work: (db: Db, now: number) => Promise<Result<T>>, drainMs = DRAIN_MS): Promise<Result<T>> {
+  const held = gate()
+  if (held.closed) return fail('unavailable', 'A restore is already running.')
+  let open = () => {}
+  held.closed = new Promise<void>((resolve) => (open = resolve))
+  let timer: NodeJS.Timeout | undefined
+  try {
+    if (held.users > 0) {
+      const quiet = await new Promise<boolean>((resolve) => {
+        timer = setTimeout(() => resolve(false), drainMs)
+        held.drained = () => resolve(true)
+      })
+      if (!quiet) return fail('unavailable', 'Something is still reading or writing your data, such as a download. Try again when it has finished.')
+    }
+    const db = await studyDb()
+    return db.ok ? await work(db.data, Date.now()) : db
+  } finally {
+    clearTimeout(timer)
+    held.drained = undefined
+    held.closed = undefined
+    open()
+  }
+}

@@ -1,11 +1,11 @@
 import { describe, expect, it } from 'vitest'
-import { buildManual, buildNotes, editsFrom, manualFrom, ticked } from '~/components/capture/draft'
+import { buildManual, buildNotes, carried, editsFrom, manualFrom, ticked } from '~/components/capture/draft'
 import { DECISION_KEY, decisionSteps, decisionTable, walk } from '~/components/finnish/decision'
 import { cellParts } from '~/components/finnish/table'
 import { byDomain } from '~/components/finnish/toc'
 import { commandFor, type KeyPress } from '~/components/keys/keymap'
 import { sayTarget } from '~/components/review/say'
-import { readSettings, fieldsOf } from '~/components/settings/form'
+import { readSettings, readRetention, fieldsOf } from '~/components/settings/form'
 import { pageRange, statusWords } from '~/components/words/format'
 import type { Suggestion } from '~/lib/shared/capture'
 import type { ChapterBody } from '~/lib/shared/content'
@@ -73,7 +73,7 @@ describe('REQ-026 the table of contents and reference cells', () => {
     expect(endings('Vie auto!')).toBe('Vie auto!')
   })
   it('groups Finnish chapters by domain in curriculum order', () => {
-    const chapter = (id: string, domain: CollectionSummary['domain']): CollectionSummary => ({ id, key: null, kind: 'chapter', track: 'fi', domain, title: id, cefr: null, started: false, settled: 0, total: 0 })
+    const chapter = (id: string, domain: CollectionSummary['domain']): CollectionSummary => ({ id, key: null, kind: 'chapter', track: 'fi', domain, title: id, cefr: null, started: false, settled: 0, total: 0, seenAt: null })
     expect(byDomain([chapter('b', 'object'), chapter('a', 'sounds'), { ...chapter('d', null), kind: 'deck' }]).map((g) => g.title)).toEqual(['Sounds and length', 'The object'])
   })
 })
@@ -86,6 +86,7 @@ describe('REQ-022 honest words about checking', () => {
   it('counts a page of a long list', () => {
     expect(pageRange(50, 50, 1600)).toBe('51 to 100 of 1,600')
     expect(pageRange(0, 1, 1)).toBe('1 item')
+    expect(pageRange(50, 0, 49)).toBe('')
   })
 })
 
@@ -124,13 +125,21 @@ describe('REQ-009 what capture sends', () => {
     const built = buildManual({ ...manual, meaning: 'house' }, 'fi-word')
     expect(built.ok && built.notes[0]?.cards.map((c) => c.mode)).toEqual(['flip', 'typed'])
   })
+  it('REQ-009 takes the language of a corrected kind, and keeps what the user typed', () => {
+    const [finnish, english] = [{ kind: 'fi-word', text: 'vain' }, { kind: 'en-item', text: 'vain' }] as const
+    const typed = { ...manualFrom(finnish), meaning: 'too proud' }
+    expect(carried(typed, finnish, english)).toEqual({ ...manualFrom(english), meaning: 'too proud' })
+    expect(carried({ ...typed, word: 'in vain' }, finnish, english)).toMatchObject({ track: 'en', word: 'in vain' })
+    // A sentence goes from the word's field to its own.
+    expect(carried(typed, finnish, { kind: 'fi-text', text: 'vain' })).toMatchObject({ track: 'fi', word: '', sentence: 'vain', meaning: 'too proud' })
+  })
 })
 
 describe('REQ-003 settings stay within their limits', () => {
   it('reads a comma as a decimal point and refuses what is out of range', () => {
-    const fields = fieldsOf(DEFAULT_SETTINGS)
-    expect(readSettings({ ...fields, retention: '0,85' }, DEFAULT_SETTINGS)).toMatchObject({ ok: true, data: { desiredRetention: 0.85 } })
-    expect(readSettings({ ...fields, retention: '0.99' }, DEFAULT_SETTINGS).ok).toBe(false)
-    expect(readSettings({ ...fields, newFi: '' }, DEFAULT_SETTINGS).ok).toBe(false)
+    expect(readRetention('0,85')).toBe(0.85)
+    expect(readRetention('0.99')).toBeNull()
+    expect(readRetention('')).toBeNull()
+    expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), newFi: '' }, DEFAULT_SETTINGS).ok).toBe(false)
   })
 })

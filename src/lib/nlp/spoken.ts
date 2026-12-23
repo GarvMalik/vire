@@ -144,6 +144,9 @@ function disowned(standard: string, spoken: string, suffix: RegExp, analyzer: Fi
 
 type Change = { from: string; to: string; why: string[] }
 
+/** *mä* and *mää*: two ways of saying the same standard word. */
+const siblings = (a: string, b: string) => [...TABLE.values()].some((said) => said.includes(a) && said.includes(b))
+
 function word(standard: string, spoken: string, regional: boolean, analyzer: FinnishAnalyzer | null, previous = ''): Change | null {
   if (standard === spoken) return { from: standard, to: spoken, why: [] }
   const why = variants(standard, regional).get(spoken) ?? (analyzer ? byAnalysis(standard, spoken, analyzer, previous) : null)
@@ -161,7 +164,12 @@ const OWNED_BY = /^(?:minun|sinun|meidän|teidän|mun|sun)$/u
 const words = (text: string) => normalize(text).split(' ').map((w) => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')).filter((w) => w !== '')
 
 /** Pairs the two phrases word by word. Null if the rules cannot get from one to the other. */
-export function spokenChanges(standard: string, spoken: string, options: { regional: boolean; analyzer: FinnishAnalyzer | null }): Change[] | null {
+export function spokenChanges(
+  standard: string,
+  spoken: string,
+  /** `siblings`: `standard` may itself be speech, so one spoken form also stands for another. */
+  options: { regional: boolean; analyzer: FinnishAnalyzer | null; siblings?: boolean },
+): Change[] | null {
   const a = words(standard)
   const b = words(spoken)
   if (a.length === 0 || b.length === 0 || a.length > 40 || b.length > 60) return null
@@ -179,11 +187,12 @@ export function spokenChanges(standard: string, spoken: string, options: { regio
     const tries: (() => [Change, number, number] | null)[] = [
       () => {
         const change = word(std, said, options.regional, options.analyzer, a[i - 1])
-        return change && [change, 1, 1]
+        if (change) return [change, 1, 1]
+        return options.siblings && siblings(std, said) ? [{ from: std, to: said, why: ['another spoken form'] }, 1, 1] : null
       },
       // haluatko sinä → haluuksä
       () => {
-        const change = PRONOUN_AFTER.test(a[i + 1] ?? '') && /s[aä]$/u.test(said) ? word(std, said, options.regional, options.analyzer) : null
+        const change = PRONOUN_AFTER.test(a[i + 1] ?? '') && /k[oö]$/u.test(std) && /s[aä]$/u.test(said) ? word(std, said, options.regional, options.analyzer) : null
         return change && [change, 2, 1]
       },
       // A pronoun that standard Finnish leaves to the verb ending.

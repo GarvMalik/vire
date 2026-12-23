@@ -5,6 +5,24 @@ export class DataError extends Error {
   override name = 'DataError'
 }
 
+/** The data is as it was, so the message must not be followed by advice to restore an older copy. */
+export class UntouchedError extends DataError {}
+
+const DISK_FULL = 'The disk is full. Your saved reviews are safe. Free some space, then try again.'
+
+/**
+ * `error`, or a message for the user if a full disk is behind it. Libraries wrap the
+ * cause, so it is looked for inside. Only codes count: a message can quote what was being saved.
+ */
+export function explain(error: unknown): unknown {
+  for (let e = error, depth = 0; e instanceof Error && depth < 6; e = e.cause, depth++) {
+    const { code, errno } = e as { code?: unknown; errno?: unknown }
+    if (code === 'ENOSPC' || errno === -28 || (typeof code === 'string' && code.startsWith('SQLITE_FULL')) || e.message.startsWith('SQLITE_FULL'))
+      return new UntouchedError(DISK_FULL)
+  }
+  return error
+}
+
 /** The commands that list and restore copies, for the data folder this mode uses. */
 export const restoreCommands = (mode: Mode): { list: string; restore: string } =>
   mode === 'live' ? { list: 'pnpm backups', restore: 'pnpm restore <file>' } : { list: 'pnpm db list', restore: 'pnpm db restore <file>' }

@@ -1,7 +1,7 @@
 import { X } from 'lucide-react'
 import { useEffect, useId, useRef, type ReactNode } from 'react'
 import { useShortcuts } from '../keys/KeyboardProvider'
-import { Button } from './Button'
+import { Button, ICON_AT_END } from './Button'
 
 /** A layer above the page. The native modal dialog keeps focus inside and the page behind inert. */
 export function Dialog({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
@@ -33,13 +33,14 @@ export function Dialog({ title, onClose, children }: { title: string; onClose: (
         event.preventDefault()
         onClose()
       }}
-      className="m-0 mx-auto h-dvh max-h-none w-full max-w-none overflow-y-auto bg-elevated p-5 text-ink lg:mt-palette-top lg:h-fit lg:max-h-drawer-tall lg:w-palette lg:rounded-md lg:border lg:border-border lg:p-8 lg:shadow-layer"
+      className="m-0 mx-auto h-dvh max-h-none w-full max-w-none scroll-pt-24 overflow-y-auto bg-elevated p-5 text-ink lg:mt-palette-top lg:h-fit lg:max-h-drawer-tall lg:w-palette lg:rounded-md lg:border lg:border-border lg:p-8 lg:shadow-layer"
     >
-      <div className="mb-4 flex items-center justify-between gap-4">
+      {/* Stays in sight, so that a long dialog keeps its name and its way out. */}
+      <div className="sticky -top-5 z-10 -mx-5 -mt-5 mb-1 flex items-center justify-between gap-4 bg-elevated px-5 pt-5 pb-3 lg:-top-8 lg:-mx-8 lg:-mt-8 lg:px-8 lg:pt-8">
         <h2 id={heading} className="type-heading">
           {title}
         </h2>
-        <Button onClick={onClose} aria-label="Close">
+        <Button onClick={onClose} aria-label="Close" className={ICON_AT_END}>
           <X size={18} strokeWidth={1.5} aria-hidden="true" />
         </Button>
       </div>

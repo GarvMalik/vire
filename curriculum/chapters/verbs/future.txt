@@ -57,6 +57,8 @@ rule: The present with *-ko* covers ‘will you’, ‘are you going to’ and �
 vs: Soitatko illalla? | Will you ring this evening? | Soititko eilen? | Did you ring yesterday?
 form: *soittaa*, you, present, question
 ex: Soitatko minulle illalla? | Soitatsä mulle illalla? | Will you ring me this evening?
+> register | Milloin te tulette takaisin? | Millon te tuutte takas? / Koska te tuutte takas? / Millon te tuutte takasin?
+to: spoken
 
 # total-object | lasku | concept | - | A2.2 | A total object points ahead
 nuance: Nothing in the verb changes. The object does the work.
@@ -138,3 +140,5 @@ no: pääsin = This is the past, ‘I got’.
 no: päästän = This is from *päästää*, ‘to let go’.
 rule: *Soitan* and *pääsen* are both in the present, and both are about later. *Päästä* is type 3, ‘to get somewhere’.
 vs: Soitan, kun pääsen perille. | I’ll ring when I get there. | Soitin, kun pääsin perille. | I rang when I got there.
+> register | Mä soitan, ku mä pääsen perille. | Soitan, kun pääsen perille.
+to: standard

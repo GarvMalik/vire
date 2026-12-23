@@ -1,5 +1,6 @@
 /** Turns the edit form into a card, or says which field is wrong and why. */
 import { CardAnswer, CardPrompt } from '~/lib/shared/card'
+import { normalize } from '~/lib/nlp/normalize'
 import type { StudyCard } from '~/lib/shared/study'
 
 export type EditField = 'instruction' | 'text' | 'cue' | 'gloss' | 'display' | 'accept' | 'form' | 'note'
@@ -39,13 +40,24 @@ export function readEdit({ mode, prompt, answer }: Pick<StudyCard, 'mode' | 'pro
   }
   // What is shown as the answer is always accepted when typed. A new one goes first, as the model answer.
   const display = read('display')
+  const changed = normalize(display) !== normalize(answer.display)
+  // The list as it was belongs to the old answer. One the user has written in is taken as it stands.
+  if (changed && accept.join('\n') === answer.accept.join('\n')) accept = []
   if ((mode === 'typed' || display !== answer.display) && !accept.includes(display)) accept = [display, ...accept]
   if (accept.length > ACCEPTED_LINES) return refuse(`Accepted typed answers: at most ${ACCEPTED_LINES} lines, counting the answer itself.`)
 
   const note = read('note')
-  const nextPrompt = CardPrompt.safeParse({ ...prompt, instruction: read('instruction'), text: read('text'), cue: read('cue') || null, gloss: read('gloss') || null })
+  // In a choice card the answer is one of the choices, so a new wording replaces the old one there too.
+  const options = prompt.options?.map((o) => (o === answer.display ? display : o))
+  if (options && (!options.includes(display) || new Set(options).size < options.length))
+    return refuse('Answer must stay one of the choices, and differ from the others.')
+  const nextPrompt = CardPrompt.safeParse({ ...prompt, ...(options ? { options } : {}), instruction: read('instruction'), text: read('text'), cue: read('cue') || null, gloss: read('gloss') || null })
   const nextAnswer = CardAnswer.safeParse({
     ...answer,
+    // The base word, its grammar and the forms to refuse describe the old answer, and would let it count as right.
+    ...(changed ? { lemma: null, features: null } : {}),
+    // A form the user now accepts is no longer refused: a refused one would win.
+    reject: changed ? [] : answer.reject.filter((entry) => !accept.some((form) => normalize(form) === normalize(entry.text))),
     display,
     accept,
     form: read('form') || null,

@@ -44,6 +44,8 @@ ex: No niin, valmista tuli. | - | There, all done.
 rule: It is one fixed phrase. *No* alone is ‘well’, and *niin* alone is ‘yes, right’.
 vs: No niin. | Right. | No, en tiedä. | Well, I don’t know.
 reg: spoken
+> register | No niin, aloitetaan. | No niin, alotetaan.
+to: spoken
 
 # niin | niin | word | particle | A2.2 | yes, that’s so; yes?
 nuance: After a yes-or-no question *niin* is not the plain yes. Use *joo* or repeat the verb.
@@ -69,6 +71,8 @@ reg: spoken
 > flip | Kyllä se siitä. | It’ll be all right.
 rule: A fixed phrase of comfort. No verb is said.
 ex: Kyllä se siitä. | - | It’ll be all right.
+> register | Kyllä mä sen osaan. | Kyllä minä sen osaan. / Kyllä minä osaan sen. / Kyllä sen osaan. / Kyllä osaan sen.
+to: standard
 
 # siis-eli | siis | word | particle | B1.1 | I mean; so
 nuance: *Siis* at the very start often shows surprise or a complaint. *Eli* also joins two names for the same thing: *puhekieli eli arkikieli*.
@@ -85,6 +89,8 @@ ex: Siis mitä? | - | Wait, what?
 rule: *Eli* puts what you have understood into words, so that the other person can confirm it.
 vs: Eli sä et tuu? | So you’re not coming? | Eks sä tuu? | Aren’t you coming?
 ex: Et siis tule? | Eli sä et tuu? | So you’re not coming?
+> register | Tulen ylihuomenna, siis keskiviikkona. | Mä tuun ylihuomenna, siis keskiviikkona.
+to: spoken
 
 # tota | tuota | word | particle | B1.1 | um, well
 nuance: In a question it softens the start: *Tota, onks sulla hetki aikaa?*
@@ -97,6 +103,8 @@ rule: *Tota* is the partitive of *tuo*, but here it points at nothing. It keeps 
 vs: No tota… | Well, um… | Mä otan tota. | I’ll have some of that.
 reg: spoken
 form: filler, from *tuo*
+> register | No tota, en mä oikein tiiä. | No tuota, en oikein tiedä.
+to: standard
 
 # silleen | silleen | word | adverb | B1.2 | like that; sort of
 nuance: *Sillai* means the same. *Mä olin silleen et* introduces a thought or a reaction, as ‘I was like’ does.
@@ -117,6 +125,8 @@ rule: *Että* loses its last syllable. In writing the full word stays, with a co
 vs: Se sano, et se tulee. | He or she said they’re coming. | Sä et tuu. | You’re not coming.
 reg: spoken
 form: *että*, spoken
+> register | Hän sanoi, että hän tulee myöhemmin. | Se sano, et se tulee myöhemmin.
+to: spoken
 
 # mut | mutta | word | conjunction | B1.1 | but
 nuance: *Mut hei* changes the subject: ‘but anyway, hey’.
@@ -133,6 +143,8 @@ form: *mutta*, spoken
 rule: The unfinished sentence is the refusal. The listener does not wait for more.
 vs: Mä tulisin kyllä, mut… | I would come, but… | Mä tuun kyllä. | I’ll come, don’t worry.
 ex: Tulisin kyllä, mutta… | Mä tulisin kyllä, mut… | I would come, but…
+> register | Asunto on pieni, mut mä viihdyn siinä. | Asunto on pieni, mutta viihdyn siinä.
+to: standard
 
 # sit | sitten | word | adverb | B1.1 | then
 nuance: *Mitä sit?* can be an honest ‘then what?’ or a sharp ‘so what?’.
@@ -149,6 +161,8 @@ form: *sitten*, spoken
 rule: At the end of a sentence *sit* means ‘in that case’: it takes up what has just been agreed.
 vs: No mennään sit. | Let’s go, then. | Sit me mentiin. | Then we went.
 ex: No mennään sitten. | No mennään sit. | Let’s go, then.
+> register | Syödään ensin ja puhutaan sitten. | Syödään eka ja puhutaan sit. / Syödään ensin ja puhutaan sit.
+to: spoken
 
 # mentais | mennä | concept | - | B1.1 | we would go; what if we went
 nuance: *Mentäiskö?* is a softer ‘shall we?’ than *mennäänkö*.
@@ -160,3 +174,5 @@ rule: *Me* takes the passive in every mood. The conditional *mentäisiin* loses 
 vs: Me mennään uimaan. | We’re going for a swim. | Me mentäis uimaan. | We’d go for a swim.
 reg: spoken
 form: *mennä*, passive conditional with *me*, spoken
+> register | Mitä jos me mentäis uimaan? | Mitä jos menisimme uimaan?
+to: standard

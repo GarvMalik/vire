@@ -221,6 +221,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Siitä tuli lääkäri.",
+            "cue": null,
+            "gloss": "He or she became a doctor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Hänestä tuli lääkäri.",
+            "register": "standard",
+            "accept": [
+              "Hänestä tuli lääkäri."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hänestä tuli lääkäri.",
+                "spoken": "Siitä tuli lääkäri.",
+                "regional": null,
+                "gloss": "He or she became a doctor."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -751,6 +782,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tulin iloiseksi viestistäsi.",
+            "cue": null,
+            "gloss": "Your message made me happy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä tulin iloseks sun viestistä.",
+            "register": "spoken",
+            "accept": [
+              "Mä tulin iloseks sun viestistä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulin iloiseksi viestistäsi.",
+                "spoken": "Mä tulin iloseks sun viestistä.",
+                "regional": null,
+                "gloss": "Your message made me happy."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -867,6 +929,37 @@
                 "spoken": "Mä söin lautasen tyhjäks.",
                 "regional": null,
                 "gloss": "I ate everything on my plate."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Lapsi huusi ittensä käheeks.",
+            "cue": null,
+            "gloss": "The child shouted itself hoarse."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Lapsi huusi itsensä käheäksi.",
+            "register": "standard",
+            "accept": [
+              "Lapsi huusi itsensä käheäksi."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lapsi huusi itsensä käheäksi.",
+                "spoken": "Lapsi huusi ittensä käheeks.",
+                "regional": null,
+                "gloss": "The child shouted itself hoarse."
               }
             ]
           }

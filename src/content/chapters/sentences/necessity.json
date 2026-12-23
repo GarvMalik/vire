@@ -262,6 +262,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minun täytyy lähteä.",
+            "cue": null,
+            "gloss": "I have to leave."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mun täytyy lähtee.",
+            "register": "spoken",
+            "accept": [
+              "Mun täytyy lähtee.",
+              "Mun pitää lähtee."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minun täytyy lähteä.",
+                "spoken": "Mun täytyy lähtee.",
+                "regional": null,
+                "gloss": "I have to leave."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -382,6 +414,37 @@
                 "spoken": "Pitääks sun jo mennä?",
                 "regional": null,
                 "gloss": "Do you have to go already?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Sun pitää levätä.",
+            "cue": null,
+            "gloss": "You need to rest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Sinun pitää levätä.",
+            "register": "standard",
+            "accept": [
+              "Sinun pitää levätä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sinun pitää levätä.",
+                "spoken": "Sun pitää levätä.",
+                "regional": null,
+                "gloss": "You need to rest."
               }
             ]
           }
@@ -580,6 +643,38 @@
                 "bGloss": "You’re not allowed to come."
               }
             },
+            "examples": [
+              {
+                "standard": "Sinun ei tarvitse tulla.",
+                "spoken": "Sun ei tarvii tulla.",
+                "regional": null,
+                "gloss": "You don’t need to come."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Sinun ei tarvitse tulla.",
+            "cue": null,
+            "gloss": "You don’t need to come."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Sun ei tarvii tulla.",
+            "register": "spoken",
+            "accept": [
+              "Sun ei tarvii tulla.",
+              "Ei sun tarvii tulla."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Sinun ei tarvitse tulla.",
@@ -870,6 +965,37 @@
                 "spoken": "Mun piti soittaa sulle, mut mä unohin.",
                 "regional": null,
                 "gloss": "I was supposed to ring you, but I forgot."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mun piti soittaa sulle.",
+            "cue": null,
+            "gloss": "I was meant to ring you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minun piti soittaa sinulle.",
+            "register": "standard",
+            "accept": [
+              "Minun piti soittaa sinulle."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minun piti soittaa sinulle.",
+                "spoken": "Mun piti soittaa sulle.",
+                "regional": null,
+                "gloss": "I was meant to ring you."
               }
             ]
           }

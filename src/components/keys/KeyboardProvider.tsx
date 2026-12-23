@@ -9,7 +9,8 @@ const NOT_TYPING = new Set(['button', 'checkbox', 'radio', 'submit', 'reset', 'r
 
 function focusKind(target: EventTarget | null): FocusKind {
   if (!(target instanceof HTMLElement)) return 'page'
-  if (target.isContentEditable || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement) return 'text'
+  if (target.isContentEditable || target instanceof HTMLSelectElement) return 'text'
+  if (target instanceof HTMLTextAreaElement) return target.dataset.answerField === 'fresh' ? 'fresh-answer' : 'text'
   if (target instanceof HTMLInputElement && !NOT_TYPING.has(target.type)) {
     return target.dataset.answerField === 'fresh' ? 'fresh-answer' : 'text'
   }

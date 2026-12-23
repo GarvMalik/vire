@@ -16,10 +16,10 @@ Browser (127.0.0.1)                     Node 24, one process
 └───────────────────────┘   /audio/    │   ├ src/lib/ai     model provider ──────▶ internet
                                        │   └ src/lib/audio  cache, voices ───────▶ internet
                                        └──────────────────────────────────────────┘
-                                         worker thread: optimiser, load simulation
+                                         worker thread: optimiser                 
 ```
 
-Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `backups/`, `audio/`), or in `VIRE_DATA_DIR`. It is outside the repository, so no git command can touch it. Only `pnpm start` and the restore command may open that folder. `pnpm dev` and `pnpm db:migrate` use `./.data-dev`, tests use temporary folders, and opening the real folder from either throws an error. A lock file allows one running instance per folder. This matters because you will be studying while later phases are being built.
+Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `backups/`, `audio/`), or in `VIRE_DATA_DIR`. It is outside the repository, so no git command can touch it. Only `pnpm start` and the restore command may open that folder. `pnpm dev` and `pnpm db:migrate` use `./.data-dev`, tests use temporary folders, and opening the real folder from either throws an error. A lock allows one running instance per folder: an open transaction on the empty file `lock.db`, which the system releases when the process ends, also after a crash. `vire.lock` names the owner. This matters because you will be studying while later phases are being built.
 
 "Offline" therefore means that the Mac has no internet. Study is unaffected, because the server is local.
 
@@ -53,7 +53,7 @@ SQLite through Drizzle. Times are UTC milliseconds. Ids are UUIDv7 text. JSON co
 | `collection_notes` | Many to many, with `position` |
 | `cards` | One way to test a note: `note_id`, `mode`, `prompt` JSON, `answer` JSON (`accept`, `reject`, `lemma`, `features`), `suspended_at`, `leech_at`, `misses`, `reformulated_at`, `success_days` and `first_rating` (worked out from the log at every grade and undo), `version`, `deleted_at`, and the scheduler state below |
 | `review_logs` | `card_id`, `session_id`, `attempt_id` unique, `rating`, `slip`, the complete state before the review with `misses` and `leech_at`, `reviewed_at`, `study_day`, `duration_ms`, `answer_text`, `weights_id`, `settings` JSON, `rolled_back_at` |
-| `sessions` | `kind`, `study_day`, `queue` JSON, `position`, `started_at`, `last_active_at`, `pinned_card_id` (the card an undo brought back), `ended_at`; an interrupted session can be resumed |
+| `sessions` | `kind`, `confusion_set_id` (a contrast drill), `study_day`, `queue` JSON, `position`, `started_at`, `last_active_at`, `pinned_card_id` (the card an undo brought back), `ended_at`; an interrupted session can be resumed |
 | `remediations` | `review_log_id`, `cause` (slip, gap), `error_kind`, `retry_text`, `retry_ok`, `skipped` |
 | `confusion_sets`, `confusion_members` | What is mixed with what |
 | `weight_sets` | `model`, `weights`, metrics before and after, `active` |
@@ -126,6 +126,8 @@ With those two steps, a card graded Good twice in its first session would not re
 6. Contrast drills are offered separately, as REQ-005 describes.
 
 **Leech:** `misses >= (reformulated_at ? 3 : 5) && s90 < 21`. Reformulating sets `misses` to 0. The rule is ours, since the brief's condition also looks at stability.
+
+**Simulating the load** runs in the server itself: 55 ms for 10,000 cards (*measured*).
 
 **Optimising** runs in a worker thread. Logs are sorted by time and split at 80%. Weights are fitted on the earlier part, and `FSRSBinding(w).evaluate()` scores both the current and the fitted weights on the later part. *Measured* on 480 synthetic reviews: held-out log loss 0.703 before and 0.588 after, in about half a second. If accepted, weights are fitted once more on everything, and each card's state is rebuilt from its log.
 
@@ -201,7 +203,7 @@ TanStack Start 1.x with Nitro. *Measured* on a throwaway production build:
 | Server code or key in the client files | None found | `*.server.ts` works; the build test looks for it every time |
 | Voikko after bundling | **Fails: WASM file not found** | Fixed with `nitro({ traceDeps: ['@yongsk0066/voikko*'] })`, which copies the whole package |
 
-So one request guard in `src/start.ts` runs before everything else, for functions and routes. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
+So one request guard in `src/start.ts` runs before everything else, for functions and routes. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST, except that reading a session closes one whose day is over. A POST that announces more than 450 MB is refused. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
 
 The guard does not cover Vite's own endpoints, so `pnpm dev` sets `server.host` to `127.0.0.1` with `strictPort`, and leaves `allowedHosts` and `cors` at their strict defaults.
 
@@ -260,6 +262,9 @@ Exact versions, checked against npm on 2026-12-23.
 | D11 | English glosses are written by us, not taken from Wiktionary | Avoids share-alike terms on the content | No |
 | D12 | Enrichment uses a low-cost model, and grammar packs a mid-tier one. Defaults: `claude-haiku-5-5` and `claude-sonnet-5-6`, both changeable in `.env` | Grammar explanations are where a weak model does most harm | No |
 | D13 | Version 1 imports Anki decks as text, not `.apkg` | An `.apkg` is an archive with someone else's database inside. Anki exports any deck as text | Yes |
+| D14 | A contrast drill is a session with `confusion_set_id` set, not a new `kind` | The CHECK on `kind` could only be changed by rebuilding the table the history points to | No |
+| D15 | A wrong typed answer saves Again at once and opens the drawer, which also offers "My answer was right". That takes the grade back and lets the user grade | The course has not been read by a native speaker, so a faulty answer key must not count against the learner. Using it is visible in the log as a rolled-back row | Added |
+| D16 | Exports are downloads from `/export/<format>`, not server function results | A full history can be tens of megabytes | No |
 
 **Corrections to the grammar in the brief,** applied in the content:
 

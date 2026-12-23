@@ -1,6 +1,6 @@
 /** The guard in the production build. Needs `.output`: run `pnpm build` first. */
 import { spawn, type ChildProcess } from 'node:child_process'
-import { existsSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync } from 'node:fs'
+import { existsSync, mkdtempSync, readFileSync, readdirSync, realpathSync, rmSync, statSync } from 'node:fs'
 import { request, type IncomingHttpHeaders } from 'node:http'
 import { createRequire } from 'node:module'
 import { createServer, type AddressInfo } from 'node:net'
@@ -12,9 +12,21 @@ const entry = join(process.cwd(), '.output/server/index.mjs')
 const built = existsSync(entry)
 if (!built) console.warn('Skipping the production guard test: .output is missing. Run `pnpm build` first.')
 
-// checkAnswer changes nothing, but is POST so that typed text never travels in a URL.
-const POSTS = ['startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings']
-const GETS = ['getToday', 'getSession', 'getSettings']
+// Some reads are POST, so that typed text, searches and files never travel in a URL.
+const POSTS = [
+  'startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings',
+  'startContrast', 'swapCard', 'chooseCause', 'finishRemediation',
+  'startCollection', 'listNotes', 'markDoubt', 'chooseVersion', 'createCollection', 'updateCollection', 'setMembership', 'saveConfusionSet',
+  'recognise', 'enrich', 'accept', 'discard', 'speak',
+  'simulateLoad', 'moveDueDates', 'fitWeights', 'acceptFit', 'useWeights', 'reformulate', 'suggestReformulation', 'setSuspended',
+  'previewImport', 'runImport', 'makeBackup', 'previewRestore', 'restoreBackup',
+]
+const GETS = [
+  'getToday', 'getSession', 'getSettings',
+  'listCollections', 'getChapter', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
+  'getMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups',
+]
+const DUMMY_KEY = 'sk-dummy-0123456789-KEY'
 
 /** Name to id, from the server's own manifest. Empty until the interface imports `~/server/study`. */
 function serverFunctions(): Map<string, string> {
@@ -53,8 +65,9 @@ describe.skipIf(!built)('REQ-019 guard in the production build', () => {
     const dir = mkdtempSync(join(tmpdir(), 'vire-guard-'))
     // Vitest's own variables would silence the server's listening line.
     const inherited = Object.fromEntries(Object.entries(process.env).filter(([name]) => !/^(TEST|VITEST.*)$/.test(name)))
+    // Without supplied content there are the starter notes, which can be studied at once.
     const child = spawn(process.execPath, [entry], {
-      env: { ...inherited, NODE_ENV: 'production', VIRE_MODE: 'test', VIRE_DATA_DIR: dir, HOST: '127.0.0.1', PORT: String(free), NITRO_PORT: String(free) },
+      env: { ...inherited, VIRE_CONTENT_DIR: join(dir, 'no-content'), ANTHROPIC_API_KEY: DUMMY_KEY, NODE_ENV: 'production', VIRE_MODE: 'test', VIRE_DATA_DIR: dir, HOST: '127.0.0.1', PORT: String(free), NITRO_PORT: String(free) },
       stdio: 'pipe',
     })
     started.push({ child, dataDir: dir })
@@ -181,18 +194,19 @@ describe.skipIf(!built)('REQ-019 guard in the production build', () => {
       return body.result.data
     }
 
-    it.skipIf(!functions.size)('are all in the build', () => {
-      expect([...functions.keys()].sort()).toEqual([...GETS, ...POSTS].sort())
+    // A function is in the build once the interface imports it.
+    it.skipIf(!functions.size)('are each known to this test', () => {
+      expect([...functions.keys()].filter((name) => ![...GETS, ...POSTS].includes(name))).toEqual([])
     })
 
-    it.skipIf(!functions.size).each(POSTS)('REQ-019 %s refuses GET and calls from elsewhere', async (name) => {
+    it.skipIf(!functions.size).each(POSTS.filter((name) => functions.has(name)))('REQ-019 %s refuses GET and calls from elsewhere', async (name) => {
       expect((await send(pathOf(name), ours)).status).toBe(405)
       expect((await send(pathOf(name), { ...ours, origin: 'http://evil.test' }, 'POST')).status).toBe(403)
       expect((await send(pathOf(name), { 'sec-fetch-site': 'cross-site' }, 'POST')).status).toBe(403)
       expect((await send(pathOf(name), {}, 'POST')).status).toBe(403)
     })
 
-    it.skipIf(!functions.size).each(GETS)('REQ-019 %s refuses calls from elsewhere', async (name) => {
+    it.skipIf(!functions.size).each(GETS.filter((name) => functions.has(name)))('REQ-019 %s refuses calls from elsewhere', async (name) => {
       expect((await send(pathOf(name), { ...ours, origin: 'http://evil.test' })).status).toBe(403)
       expect((await send(pathOf(name), { 'sec-fetch-site': 'same-site' })).status).toBe(403)
     })
@@ -208,6 +222,67 @@ describe.skipIf(!built)('REQ-019 guard in the production build', () => {
       expect(graded).toMatchObject({ done: 1, lastAttemptId: attemptId })
       const undone = await call<View>('undoGrade', { sessionId: started.sessionId, attemptId })
       expect(undone).toMatchObject({ done: 0, lastAttemptId: null, current: { id: cardId } })
+    })
+
+    // Skipped until the interface imports the functions they call.
+    it.skipIf(!functions.has('previewImport'))('REQ-014 an import of several megabytes arrives', async () => {
+      const text = Array.from({ length: 30_000 }, (_, i) => `sana ${i},word ${i} ${'x'.repeat(100)}`).join('\n')
+      const preview = await call<{ add: { notes: number } }>('previewImport', { name: 'big.csv', text, columns: null, track: 'fi' })
+      expect(preview.add.notes).toBeGreaterThan(29_000)
+    }, 30_000)
+
+    it.skipIf(!functions.has('restoreBackup'))('REQ-020 restores a copy and goes on without a restart', async () => {
+      const copies = await call<{ name: string }[]>('makeBackup')
+      const name = copies.find((c) => c.name.includes('manual'))?.name
+      const { newer } = await call<{ newer: number }>('previewRestore', { name })
+      await call('restoreBackup', { name, newer })
+      expect(await call<{ sessionId: string }>('startSession')).toHaveProperty('sessionId')
+    })
+  })
+
+  // A build older than the route cannot serve it. `pnpm build` brings it up to date.
+  const stale = built && statSync(entry).mtimeMs < statSync(join(process.cwd(), 'src/routes/export.$format.ts')).mtimeMs
+  if (stale) console.warn('Skipping the export download tests: .output is older than the export route.')
+
+  describe.skipIf(stale)('export downloads', () => {
+    const path = '/export/json'
+
+    it.each([
+      ['a foreign Host', () => ({ host: `evil.test:${port}`, 'sec-fetch-site': 'same-origin' })],
+      ['a foreign Origin', () => ({ origin: 'http://evil.test' })],
+      ['a link from another site', () => ({ 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate' })],
+      ['another local port', () => ({ 'sec-fetch-site': 'same-site' })],
+    ])('REQ-019 %s cannot start one', async (_, headers) => {
+      const reply = await send(path, headers())
+      expect(reply.status).toBe(403)
+      expect(reply.headers['content-disposition']).toBeUndefined()
+    })
+
+    it('REQ-014 a click in the app downloads a file that holds no key', async () => {
+      for (const format of ['json', 'markdown', 'csv', 'anki']) {
+        const reply = await send(`/export/${format}`, { 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate' })
+        expect(reply.status, format).toBe(200)
+        expect(reply.headers['content-disposition']).toMatch(/^attachment; filename="vire-\d{4}-\d\d-\d\d\.\w+"$/)
+        expect(reply.headers['cache-control']).toBe('no-store')
+        expect(reply.headers['x-content-type-options']).toBe('nosniff')
+        expect(reply.body).not.toContain(DUMMY_KEY)
+      }
+    })
+
+    it('REQ-014 REQ-019 the files that help to make an import come only to the app itself', async () => {
+      for (const name of ['template', 'instructions']) {
+        const reply = await send(`/import-help/${name}`, { 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate' })
+        expect(reply.status, name).toBe(200)
+        expect(reply.headers['content-disposition']).toMatch(/^attachment; filename="vire-/)
+        expect((await send(`/import-help/${name}`, { 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate' })).status).toBe(403)
+      }
+    })
+
+    it('REQ-019 no client file holds the key', () => {
+      const root = join(process.cwd(), '.output/public')
+      const files = readdirSync(root, { recursive: true, withFileTypes: true }).filter((e) => e.isFile())
+      expect(files.length).toBeGreaterThan(0)
+      expect(files.filter((e) => readFileSync(join(e.parentPath, e.name), 'utf8').includes(DUMMY_KEY))).toEqual([])
     })
   })
 

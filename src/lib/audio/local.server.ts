@@ -11,10 +11,14 @@ import { MAX_BYTES } from './cache.server'
 
 const LIMIT_MS = 30_000
 
+/** What a voice program may know of the environment. It has no use for the API keys in the rest. */
+const PASSED = ['PATH', 'HOME', 'TMPDIR', 'LANG', 'LC_ALL', 'LC_CTYPE', '__CF_USER_TEXT_ENCODING']
+const environment = () => Object.fromEntries(PASSED.flatMap((name) => (process.env[name] === undefined ? [] : [[name, process.env[name]]])))
+
 /** Standard output as text. `input` goes to standard input and nowhere else. */
 function run(program: string, args: readonly string[], input: string): Promise<string> {
   return new Promise((resolve, reject) => {
-    const child = spawn(program, args, { shell: false, stdio: ['pipe', 'pipe', 'ignore'], timeout: LIMIT_MS, killSignal: 'SIGKILL' })
+    const child = spawn(program, args, { shell: false, env: environment(), stdio: ['pipe', 'pipe', 'ignore'], timeout: LIMIT_MS, killSignal: 'SIGKILL' })
     let output = ''
     child.stdout.setEncoding('utf8').on('data', (chunk: string) => {
       if (output.length < 200_000) output += chunk

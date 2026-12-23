@@ -1,25 +1,6 @@
 /** REQ-025: axe on every state in both themes, then what axe does not see. */
-import AxeBuilder from '@axe-core/playwright'
-import type { Page } from '@playwright/test'
-import { expect, field, finished, gradeSaved, grades, openReview, reveal, test } from './helpers'
-
-const TAGS = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']
-
-const SIZES = [[1440, 900], [390, 844], [320, 568], [720, 450]] as const
-
-/** axe at 1440 and 390px, and no sideways scrolling at 320px and 200% zoom (1440 by 900 becomes 720 by 450) either. */
-async function clean(page: Page, state: string) {
-  for (const [width, height] of SIZES) {
-    await page.setViewportSize({ width, height })
-    const at = `${state} at ${width}px`
-    if (width === 1440 || width === 390) {
-      const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze()
-      expect(violations.map((v) => `${at}: ${v.id} ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`)).toEqual([])
-    }
-    const { wide, view } = await page.evaluate(() => ({ wide: document.documentElement.scrollWidth, view: document.documentElement.clientWidth }))
-    expect(wide, `${at} scrolls sideways`).toBeLessThanOrEqual(view)
-  }
-}
+import { clean } from './clean'
+import { answerWith, drawer, drawerField, expect, field, finished, gradeSaved, grades, openReview, reveal, test } from './helpers'
 
 for (const colorScheme of ['light', 'dark'] as const) {
   test(`REQ-025 axe and width in every state: ${colorScheme}`, async ({ browser, app }) => {
@@ -31,7 +12,16 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await clean(page, 'Today')
     await openReview(page, app.url)
     await clean(page, 'typed card')
-    await reveal(page, 'pöydässä')
+    await answerWith(page, 'pöydässä')
+    await expect(drawer(page)).toBeVisible()
+    await clean(page, 'drawer')
+    await drawer(page).getByRole('button', { name: 'I’m unsure of the rule' }).click()
+    await drawerField(page).fill('pöydässä')
+    await page.keyboard.press('Enter')
+    await expect(drawer(page).getByText('This is the inessive')).toHaveCount(2)
+    await clean(page, 'drawer with the rule and a second wrong answer')
+    await drawer(page).getByRole('button', { name: 'My answer was right' }).click()
+    await expect(grades(page)).toBeVisible()
     await clean(page, 'mismatch')
     await page.keyboard.press('e')
     await expect(page.getByRole('dialog', { name: 'Edit card' })).toBeVisible()
@@ -58,7 +48,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
   })
 }
 
-test('REQ-025 the theme is set before the first paint, and reduced motion is respected', async ({ browser }) => {
+test('REQ-025 the theme is set before the first paint, and reduced motion is respected', async ({ browser, shared }) => {
   const context = await browser.newContext({ colorScheme: 'dark', reducedMotion: 'reduce' })
   await context.addInitScript(() => {
     const seen = new MutationObserver(() => {
@@ -69,7 +59,7 @@ test('REQ-025 the theme is set before the first paint, and reduced motion is res
     seen.observe(document, { childList: true, subtree: true })
   })
   const page = await context.newPage()
-  await page.goto('/')
+  await page.goto(shared.url)
   expect(await page.evaluate(() => (window as unknown as { themeAtBody: string }).themeAtBody)).toBe('dark')
   const moving = await page.evaluate(() =>
     [...document.querySelectorAll('a, button')].filter((e) => /transform|scale|all/.test(getComputedStyle(e).transitionProperty)).length,
@@ -78,10 +68,10 @@ test('REQ-025 the theme is set before the first paint, and reduced motion is res
   await context.close()
 })
 
-test('REQ-025 every page has a title of its own', async ({ page }) => {
+test('REQ-025 every page has a title of its own', async ({ page, shared }) => {
   const titles: string[] = []
-  for (const path of ['/', '/finnish', '/words', '/english', '/memory', '/capture', '/review']) {
-    await page.goto(path)
+  for (const path of ['/', '/finnish', '/words', '/english', '/memory', '/capture', '/settings', '/leeches', '/words/doubtful', '/review']) {
+    await page.goto(shared.url + path)
     await expect(page.getByRole('heading', { level: 1 })).toBeAttached()
     titles.push(await page.title())
   }

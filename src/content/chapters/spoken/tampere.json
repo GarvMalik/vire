@@ -298,6 +298,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Lehdet putoo puista.",
+            "cue": null,
+            "gloss": "The leaves are falling from the trees."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Lehdet putoavat puista.",
+            "register": "standard",
+            "accept": [
+              "Lehdet putoavat puista."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lehdet putoavat puista.",
+                "spoken": "Lehdet putoo puista.",
+                "regional": "Lehret putoo puista.",
+                "gloss": "The leaves are falling from the trees."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -425,6 +456,37 @@
                 "spoken": "Yhen kerran vaan.",
                 "regional": "Yhren kerran vaan.",
                 "gloss": "Just one time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mitä tälle voi tehdä?",
+            "cue": null,
+            "gloss": "What can be done about this?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä tälle voi tehä?",
+            "register": "spoken",
+            "accept": [
+              "Mitä tälle voi tehä?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä tälle voi tehdä?",
+                "spoken": "Mitä tälle voi tehä?",
+                "regional": "Mitä tälle voi tehrä?",
+                "gloss": "What can be done about this?"
               }
             ]
           }

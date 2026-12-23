@@ -1,5 +1,6 @@
 /** The one place that talks to ts-fsrs. Pure: the time is always passed in (architecture.md section 4). */
 import { DefaultScheduler } from 'ts-fsrs'
+import { FSRS7_DEFAULT_WEIGHTS, FSRS7_MODEL_BOUNDS, FSRS7Algorithm } from 'ts-fsrs/models/fsrs-7'
 import { DAY_MS } from '../shared/day'
 import { GRADES, type Grade, type SchedulerState } from '../shared/scheduling'
 
@@ -168,5 +169,24 @@ export function pick(s: SchedulerState): SchedulerState {
     lapses: s.lapses,
     scheduledDays: s.scheduledDays,
     learningStep: s.learningStep,
+  }
+}
+
+/** The weights that ship with ts-fsrs. */
+export const DEFAULT_WEIGHTS: readonly number[] = FSRS7_DEFAULT_WEIGHTS
+export const WEIGHT_COUNT = FSRS7_DEFAULT_WEIGHTS.length
+
+export type Memory = { stability: number; stabilityFast: number; difficulty: number }
+
+/**
+ * The FSRS-7 memory model alone, without steps, fuzz or dates. The load simulation runs it hundreds
+ * of thousands of times, which the scheduler above is too slow for. Times are days.
+ */
+export function memoryModel(weights: readonly number[] | null) {
+  const model = new FSRS7Algorithm(weights ?? FSRS7_DEFAULT_WEIGHTS, FSRS7_MODEL_BOUNDS)
+  return {
+    next: (memory: Memory | null, elapsedDays: number, rating: Grade): Memory => model.next_state(memory, elapsedDays, rating),
+    interval: (memory: Memory, desiredRetention: number): number => model.next_interval(memory, desiredRetention),
+    recall: (memory: Memory, elapsedDays: number): number => model.curve(elapsedDays, memory).retrievability,
   }
 }

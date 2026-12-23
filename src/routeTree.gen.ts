@@ -12,14 +12,17 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CaptureRouteImport } from './routes/capture'
 import { Route as HealthRouteImport } from './routes/health'
+import { Route as LeechesRouteImport } from './routes/leeches'
 import { Route as MemoryRouteImport } from './routes/memory'
 import { Route as ReviewRouteImport } from './routes/review'
 import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as AudioHashRouteImport } from './routes/audio.$hash'
 import { Route as EnglishIndexRouteImport } from './routes/english.index'
 import { Route as EnglishIdRouteImport } from './routes/english.$id'
+import { Route as ExportFormatRouteImport } from './routes/export.$format'
 import { Route as FinnishIndexRouteImport } from './routes/finnish.index'
 import { Route as FinnishIdRouteImport } from './routes/finnish.$id'
+import { Route as ImportHelpNameRouteImport } from './routes/import-help.$name'
 import { Route as WordsIndexRouteImport } from './routes/words.index'
 import { Route as WordsIdRouteImport } from './routes/words.$id'
 import { Route as WordsDoubtfulRouteImport } from './routes/words.doubtful'
@@ -37,6 +40,11 @@ const CaptureRoute = CaptureRouteImport.update({
 const HealthRoute = HealthRouteImport.update({
   id: '/health',
   path: '/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeechesRoute = LeechesRouteImport.update({
+  id: '/leeches',
+  path: '/leeches',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MemoryRoute = MemoryRouteImport.update({
@@ -69,6 +77,11 @@ const EnglishIdRoute = EnglishIdRouteImport.update({
   path: '/english/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ExportFormatRoute = ExportFormatRouteImport.update({
+  id: '/export/$format',
+  path: '/export/$format',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FinnishIndexRoute = FinnishIndexRouteImport.update({
   id: '/finnish/',
   path: '/finnish/',
@@ -77,6 +90,11 @@ const FinnishIndexRoute = FinnishIndexRouteImport.update({
 const FinnishIdRoute = FinnishIdRouteImport.update({
   id: '/finnish/$id',
   path: '/finnish/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ImportHelpNameRoute = ImportHelpNameRouteImport.update({
+  id: '/import-help/$name',
+  path: '/import-help/$name',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WordsIndexRoute = WordsIndexRouteImport.update({
@@ -99,12 +117,15 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
+  '/leeches': typeof LeechesRoute
   '/memory': typeof MemoryRoute
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
   '/english/$id': typeof EnglishIdRoute
+  '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
+  '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
   '/english/': typeof EnglishIndexRoute
@@ -115,12 +136,15 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
+  '/leeches': typeof LeechesRoute
   '/memory': typeof MemoryRoute
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
   '/english/$id': typeof EnglishIdRoute
+  '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
+  '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
   '/english': typeof EnglishIndexRoute
@@ -132,12 +156,15 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
+  '/leeches': typeof LeechesRoute
   '/memory': typeof MemoryRoute
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
   '/english/$id': typeof EnglishIdRoute
+  '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
+  '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
   '/english/': typeof EnglishIndexRoute
@@ -150,12 +177,15 @@ export interface FileRouteTypes {
     | '/'
     | '/capture'
     | '/health'
+    | '/leeches'
     | '/memory'
     | '/review'
     | '/settings'
     | '/audio/$hash'
     | '/english/$id'
+    | '/export/$format'
     | '/finnish/$id'
+    | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
     | '/english/'
@@ -166,12 +196,15 @@ export interface FileRouteTypes {
     | '/'
     | '/capture'
     | '/health'
+    | '/leeches'
     | '/memory'
     | '/review'
     | '/settings'
     | '/audio/$hash'
     | '/english/$id'
+    | '/export/$format'
     | '/finnish/$id'
+    | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
     | '/english'
@@ -182,12 +215,15 @@ export interface FileRouteTypes {
     | '/'
     | '/capture'
     | '/health'
+    | '/leeches'
     | '/memory'
     | '/review'
     | '/settings'
     | '/audio/$hash'
     | '/english/$id'
+    | '/export/$format'
     | '/finnish/$id'
+    | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
     | '/english/'
@@ -199,12 +235,15 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CaptureRoute: typeof CaptureRoute
   HealthRoute: typeof HealthRoute
+  LeechesRoute: typeof LeechesRoute
   MemoryRoute: typeof MemoryRoute
   ReviewRoute: typeof ReviewRoute
   SettingsRoute: typeof SettingsRoute
   AudioHashRoute: typeof AudioHashRoute
   EnglishIdRoute: typeof EnglishIdRoute
+  ExportFormatRoute: typeof ExportFormatRoute
   FinnishIdRoute: typeof FinnishIdRoute
+  ImportHelpNameRoute: typeof ImportHelpNameRoute
   WordsIdRoute: typeof WordsIdRoute
   WordsDoubtfulRoute: typeof WordsDoubtfulRoute
   EnglishIndexRoute: typeof EnglishIndexRoute
@@ -233,6 +272,13 @@ declare module '@tanstack/react-router' {
       path: '/health'
       fullPath: '/health'
       preLoaderRoute: typeof HealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/leeches': {
+      id: '/leeches'
+      path: '/leeches'
+      fullPath: '/leeches'
+      preLoaderRoute: typeof LeechesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/memory': {
@@ -277,6 +323,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnglishIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/export/$format': {
+      id: '/export/$format'
+      path: '/export/$format'
+      fullPath: '/export/$format'
+      preLoaderRoute: typeof ExportFormatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/finnish/': {
       id: '/finnish/'
       path: '/finnish'
@@ -289,6 +342,13 @@ declare module '@tanstack/react-router' {
       path: '/finnish/$id'
       fullPath: '/finnish/$id'
       preLoaderRoute: typeof FinnishIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/import-help/$name': {
+      id: '/import-help/$name'
+      path: '/import-help/$name'
+      fullPath: '/import-help/$name'
+      preLoaderRoute: typeof ImportHelpNameRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/words/': {
@@ -319,12 +379,15 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CaptureRoute: CaptureRoute,
   HealthRoute: HealthRoute,
+  LeechesRoute: LeechesRoute,
   MemoryRoute: MemoryRoute,
   ReviewRoute: ReviewRoute,
   SettingsRoute: SettingsRoute,
   AudioHashRoute: AudioHashRoute,
   EnglishIdRoute: EnglishIdRoute,
+  ExportFormatRoute: ExportFormatRoute,
   FinnishIdRoute: FinnishIdRoute,
+  ImportHelpNameRoute: ImportHelpNameRoute,
   WordsIdRoute: WordsIdRoute,
   WordsDoubtfulRoute: WordsDoubtfulRoute,
   EnglishIndexRoute: EnglishIndexRoute,

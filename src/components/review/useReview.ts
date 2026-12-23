@@ -2,12 +2,16 @@ import { useBlocker } from '@tanstack/react-router'
 import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import type { AppError } from '~/lib/shared/result'
 import type { Grade } from '~/lib/shared/scheduling'
-import type { GradeInput, StudyCard } from '~/lib/shared/study'
+import type { AnswerCheck, GradeInput, StudyCard } from '~/lib/shared/study'
 import { call } from '../call'
 import { studyApi } from '../study-client'
-import { canGrade, canUndo, GRADE_WORDS, initialState, failedSave, leaveRule, reduce, unsaved, type Action, type Failed, type Notice, type ReviewState } from './machine'
+import { canGrade, canUndo, gradesItself, GRADE_WORDS, initialState, failedSave, leaveRule, reduce, unsaved, type Action, type Cause, type Failed, type Notice, type ReviewState, type Step } from './machine'
 
-export function useReview() {
+/** An error after which it is not known whether the write happened, so the same thing can be sent again. */
+const unsure = (error: AppError) => error.code === 'unavailable' || error.code === 'internal'
+
+/** `drill`: the confusion set of a contrast drill. Null for the day's session. */
+export function useReview(drill: string | null = null) {
   const [state, dispatch] = useReducer(reduce, initialState)
   const latest = useRef<ReviewState>(state)
   const shownAt = useRef(0)
@@ -25,10 +29,10 @@ export function useReview() {
   }, [turn])
 
   const load = useCallback(async (notice?: Notice) => {
-    const result = await call(() => studyApi.startSession())
+    const result = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
     if (result.ok) dispatch(notice ? { type: 'loaded', view: result.data, notice } : { type: 'loaded', view: result.data })
     else dispatch({ type: 'loadFailed', error: result.error })
-  }, [])
+  }, [drill])
 
   useEffect(() => {
     void load()
@@ -49,7 +53,7 @@ export function useReview() {
       }
       const error: AppError = result.error
       // No reply, or a passing fault: it may or may not have happened, so the same attempt can be named again.
-      if (error.code === 'unavailable' || error.code === 'internal') apply({ type: 'undoFailed', error })
+      if (unsure(error)) apply({ type: 'undoFailed', error })
       else await load({ kind: 'info', message: `${error.message} Nothing was undone.` })
       return false
     },
@@ -68,9 +72,10 @@ export function useReview() {
       undoAfterSave.current = true
       return done
     }
-    if (now.status !== 'ready' || !canUndo(now) || now.view.lastAttemptId === null) return done
+    const attemptId = now.status === 'ready' ? (now.miss?.attemptId ?? now.view.lastAttemptId) : null
+    if (now.status !== 'ready' || !canUndo(now) || attemptId === null) return done
     apply({ type: 'undo' })
-    work.current = sendUndo(now.view.sessionId, now.view.lastAttemptId)
+    work.current = sendUndo(now.view.sessionId, attemptId)
     return work.current
   }, [apply, sendUndo])
 
@@ -147,6 +152,122 @@ export function useReview() {
     work.current = send(input)
   }
 
+  /** Sends what the drawer asked for. The state holds it, so that trying again sends the same. */
+  const sendStep = async (step: Step): Promise<boolean> => {
+    const now = latest.current
+    if (now.status !== 'ready' || !now.miss) return true
+    const { sessionId } = now.view
+    const { attemptId } = now.miss
+    let failure: AppError
+    if (step.kind === 'cause') {
+      const result = await call(() => studyApi.chooseCause({ data: { sessionId, attemptId, cause: step.cause, replacementId: step.replacementId } }))
+      if (result.ok) {
+        apply({ type: 'causeSaved', attemptId: result.data.attemptId, view: result.data.session })
+        return true
+      }
+      failure = result.error
+    } else if (step.kind === 'finish') {
+      const result = await call(() => studyApi.finishRemediation({ data: { attemptId, retryText: step.retryText } }))
+      if (result.ok) {
+        apply({ type: 'finished' })
+        return true
+      }
+      failure = result.error
+    } else {
+      const result = await call(() => studyApi.undoGrade({ data: { sessionId, attemptId } }))
+      if (result.ok) {
+        apply({ type: 'overridden', view: result.data })
+        return true
+      }
+      failure = result.error
+    }
+    if (unsure(failure)) apply({ type: 'stepFailed', error: failure })
+    else await load({ kind: 'info', message: `${failure.message} The last step was not saved.` })
+    return false
+  }
+
+  /** Puts a step on the drawer and sends it, unless the state refused it. */
+  const step = (action: Action) => {
+    const before = latest.current
+    apply(action)
+    const now = latest.current
+    if (now !== before && now.status === 'ready' && now.miss?.saving) work.current = sendStep(now.miss.saving)
+  }
+
+  const grade = (chosen: Grade) => {
+    const now = latest.current
+    if (now.status !== 'ready' || !canGrade(now, chosen)) return
+    if (now.pending?.status === 'failed') return retry()
+    if (now.pending) {
+      // An undo asked for during this save is about to replace the card.
+      if (!undoAfterSave.current) apply({ type: 'queue', grade: chosen, durationMs: elapsed() })
+      return
+    }
+    const input = give(chosen, elapsed())
+    if (input) work.current = send(input)
+  }
+
+  /** Shows the answer beside what was written or picked. A wrong one saves Again at once (D15). */
+  const answered = (cardId: string, check: AnswerCheck | null) => {
+    apply({ type: 'checked', cardId, check })
+    const now = latest.current
+    if (now.status === 'ready' && now.card?.id === cardId && gradesItself(now)) grade(1)
+  }
+
+  const submit = async (text: string, how?: 'chosen') => {
+    const now = latest.current
+    if (now.status !== 'ready' || !now.card || now.revealed || now.typed?.checking || text.trim() === '') return
+    const { id: cardId, mode, answer } = now.card
+    // A rewrite has many right answers: nothing is checked, and the learner grades.
+    if (mode === 'upgrade') {
+      apply({ type: 'submit', text, how: 'written' })
+      apply({ type: 'checked', cardId, check: null })
+      return
+    }
+    apply(how ? { type: 'submit', text, how } : { type: 'submit', text })
+    const result = await call(() => studyApi.checkAnswer({ data: { cardId, text } }))
+    if (how !== 'chosen') return answered(cardId, result.ok ? result.data : null)
+    // Which choice is right is known here. The check only says what differs.
+    const right = text === answer.display || answer.accept.includes(text)
+    const found = result.ok ? result.data : null
+    answered(cardId, { verdict: right ? 'match' : 'mismatch', matched: right ? text : null, reason: found?.reason ?? null, comparison: right ? null : (found?.comparison ?? null) })
+  }
+
+  /** The corrected answer in the drawer. Only one that fits is recorded, so that it can be tried again. */
+  const correct = async (text: string) => {
+    const now = latest.current
+    if (now.status !== 'ready' || !now.card || !now.miss || now.miss.saving || now.miss.retry?.status === 'checking' || text.trim() === '') return
+    const { id: cardId, mode, answer, prompt } = now.card
+    // There is nothing to check a recall card against.
+    if (mode === 'flip') return step({ type: 'finish', retryText: text })
+    if (prompt.options) {
+      if (text === answer.display || answer.accept.includes(text)) return step({ type: 'finish', retryText: text })
+      apply({ type: 'retryChecking' })
+      return apply({ type: 'retryChecked', reason: null })
+    }
+    apply({ type: 'retryChecking' })
+    const result = await call(() => studyApi.checkAnswer({ data: { cardId, text } }))
+    const after = latest.current
+    // Skipped, undone or closed while it was being checked.
+    if (after.status !== 'ready' || after.miss?.retry?.status !== 'checking' || after.card?.id !== cardId) return
+    if (!result.ok) return apply({ type: 'retryUnchecked', message: `${result.error.message} Your answer is still here.` })
+    if (result.data.verdict === 'match') return step({ type: 'finish', retryText: text })
+    apply({ type: 'retryChecked', reason: result.data.reason })
+  }
+
+  /** Puts another card in the place of a listening card that nothing here can play. */
+  const swap = async (cardId: string): Promise<string | null> => {
+    const now = latest.current
+    if (now.status !== 'ready' || now.card?.id !== cardId || now.revealed || now.pending || now.undo) return null
+    const result = await call(() => studyApi.swapCard({ data: { sessionId: now.view.sessionId, cardId } }))
+    if (!result.ok) return result.error.message
+    const after = latest.current
+    if (after.status !== 'ready' || after.card?.id !== cardId) return null
+    if (result.data.current?.id === cardId) return 'This card could not be set aside.'
+    apply({ type: 'loaded', view: result.data, notice: { kind: 'info', message: 'That card needs sound, and nothing here can play it. It waits for another day.' } })
+    return null
+  }
+
   // Leaving waits for whatever is on its way, and stays if that did not work (REQ-002).
   // Once a save is known to have failed, leaving again asks: the user decides, and is never held.
   const [leaving, setLeaving] = useState<{ failed: Failed; answer: (leave: boolean) => void } | null>(null)
@@ -196,30 +317,23 @@ export function useReview() {
       dispatch({ type: 'load' })
       void load()
     },
-    reveal: () => dispatch({ type: 'reveal' }),
-    submit: async (text: string) => {
-      const now = latest.current
-      if (now.status !== 'ready' || !now.card || now.revealed || now.typed?.checking || text.trim() === '') return
-      const cardId = now.card.id
-      dispatch({ type: 'submit', text })
-      const result = await call(() => studyApi.checkAnswer({ data: { cardId, text } }))
-      dispatch({ type: 'checked', cardId, check: result.ok ? result.data : null })
-    },
-    grade: (grade: Grade) => {
-      const now = latest.current
-      if (now.status !== 'ready' || !canGrade(now, grade)) return
-      if (now.pending?.status === 'failed') return retry()
-      if (now.pending) {
-        // An undo asked for during this save is about to replace the card.
-        if (!undoAfterSave.current) apply({ type: 'queue', grade, durationMs: elapsed() })
-        return
-      }
-      const input = give(grade, elapsed())
-      if (input) work.current = send(input)
-    },
+    reveal: () => apply({ type: 'reveal' }),
+    submit,
+    choose: (option: string) => void submit(option, 'chosen'),
+    grade,
     retry,
     undo,
     retryUndo,
-    edited: (card: StudyCard) => dispatch({ type: 'edited', card }),
+    swap,
+    chooseCause: (cause: Cause) => step({ type: 'chooseCause', cause, replacementId: crypto.randomUUID() }),
+    correct,
+    skip: () => step({ type: 'finish', retryText: null }),
+    override: () => step({ type: 'override' }),
+    retryStep: () => step({ type: 'retryStep' }),
+    askClose: () => apply({ type: 'askClose' }),
+    stay: () => apply({ type: 'stay' }),
+    /** Closes a drawer whose save failed, after the user has said so. The session is read afresh. */
+    abandon: () => void load({ kind: 'info', message: 'Closed without knowing that it was saved.' }),
+    edited: (card: StudyCard) => apply({ type: 'edited', card }),
   }
 }

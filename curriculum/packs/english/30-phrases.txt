@@ -34,6 +34,9 @@ instruction: Complete the phrase that sets a limit to the claim
 ex: I am interested in the past insofar as it explains the present.
 > flip | I will help insofar as I can. | I will help as much as I can, and there may be limits to that.
 ex: We will answer your questions insofar as the law allows.
+> upgrade | The study is useful, but only as much as the sample represents everyone. | The study is useful only insofar as the sample is representative. / Insofar as the sample is representative, the study is useful.
+instruction: State the condition on the claim precisely
+rule: *Insofar as* limits a claim to the extent that the condition holds.
 
 # albeit | albeit | word | conjunction | C1 | although
 nuance: It adds a limit in a few words and is normally followed by an adjective, an adverb or a phrase, not by a full clause. It is said as three words, *all-be-it*.
@@ -90,6 +93,9 @@ no: Contrarily = It is rare and means in an opposite or stubborn way.
 rule: Look for a pair that has been turned round: A to B, then B to A.
 instruction: Type the adverb for a relation that is turned round
 ex: A strong currency makes imports cheap. Conversely, a weak one makes them dear.
+> upgrade | Strong demand raises prices. It also works the other way: high prices reduce demand. | Strong demand raises prices; conversely, high prices reduce demand. / Strong demand pushes prices up. Conversely, high prices hold demand down.
+instruction: Link the two statements in academic style
+rule: *Conversely* introduces the same relation looked at the other way round.
 
 # to-that-end | to that end | phrase | - | C1 | for that purpose
 nuance: The sentence before states an aim, and the phrase introduces what is done about it. *To this end* is equally common.
@@ -119,6 +125,9 @@ rule: Easy thing, *let alone*, hard thing.
 vs: He cannot walk, let alone run. | right order | He cannot run, let alone walk. | wrong order: walking is easier | remark
 instruction: Complete the phrase that goes on to something even less likely
 ex: Few people have heard of the island, let alone been there.
+> upgrade | I haven't read the first chapter, and of course I also haven't finished the book. | I have not read the first chapter, let alone finished the book. / I have not even opened the first chapter, let alone finished the book.
+instruction: Join the two points so that the second follows with force
+rule: *Let alone* follows a negative and adds something even less likely.
 
 # for-all | for all | phrase | preposition | C2 | in spite of
 nuance: It stands before a noun, usually with a possessive: *for all her money*. It grants the fact and denies that it made the difference one might expect. *For all I know* is separate: ‘I do not know, and it may be so’.
@@ -190,6 +199,9 @@ no: average = *On average* is about numbers.
 rule: Picture a pair of scales: one side is heavier, and the other is not empty.
 instruction: Complete the phrase for a verdict after weighing
 ex: The changes have been, on balance, good for the town.
+> upgrade | I looked at the good things and the bad things, and in the end I think we should accept. | On balance, I think we should accept. / On balance, I would recommend accepting.
+instruction: Sum up a weighed judgement
+rule: *On balance* says that both sides have been considered and one is heavier.
 
 // Fixed expressions
 
@@ -208,6 +220,9 @@ instruction: Type the verb that no reader will object to here
 ex: The report raises the question of who knew.
 > flip | ‘You can trust him, because he never lies’ begs the question. | The reason already assumes what it should prove: that he is honest.
 instruction: Explain this in the traditional sense of the phrase
+> upgrade | Saying the method is reliable because its results can be trusted just goes round in a circle. | To call the method reliable because its results can be trusted begs the question. / That defence of the method simply begs the question.
+instruction: Name the flaw in the logic
+rule: In careful use *beg the question* is to assume what has to be proved. Many people use it for *raise the question*.
 
 # exception-proves-rule | the exception that proves the rule | phrase | - | C2 | an exception that shows there is a rule for the other cases
 nuance: The idea comes from law: if an exception has to be stated, a rule must cover all the rest. In everyday use the phrase often says only that one odd case does not change the general truth. An exception does not prove a rule by breaking it.
@@ -261,6 +276,9 @@ no: fact = *In fact* and *in point of fact* are different phrases, for ‘really
 rule: Statement first, then *a case in point*.
 instruction: Complete the phrase for a fitting example
 ex: Fashions come back. A case in point is the vinyl record.
+> upgrade | Cheap fixes cost more later, and the roof we had is an example of exactly that. | Cheap fixes cost more in the long run; our roof is a case in point. / Cheap repairs rarely pay, and our roof is a case in point.
+instruction: Make the example land in fewer words
+rule: *A case in point* ties an example straight to the claim just made.
 
 # per-se | per se | phrase | adverb | C1 | in itself; as such
 nuance: It separates the thing itself from its effects or circumstances, and is most common after a negative. It is Latin and is written as two words.
@@ -288,6 +306,9 @@ rule: Values and prices go with *at*: *at face value*, *at a low price*, *at cos
 instruction: Type the preposition that belongs in the phrase
 ex: These figures should not be taken at face value.
 > flip | I would not take that story at face value. | I would not simply believe it: there may be more behind it.
+> upgrade | We shouldn't just believe the figures exactly as they appear. | We should not take the figures at face value. / These figures ought not to be accepted at face value.
+instruction: Use an idiom that suits careful writing
+rule: *Take at face value* is to accept something as it looks, without checking what lies behind it.
 
 # lip-service | pay lip service to | phrase | verb | C1 | to say that you support something but do nothing about it
 nuance: It is always a criticism, and a contrast with real behaviour usually follows.
@@ -304,6 +325,9 @@ rule: *Lip service* is paid with the lips and with nothing else.
 instruction: Type the verb that goes with this noun
 ex: They paid lip service to the idea and then forgot it.
 > flip
+> upgrade | The university says it supports teaching, but it doesn't actually do anything. | The university pays no more than lip service to teaching. / The university's support for teaching amounts to lip service.
+instruction: Make the criticism sharper and more idiomatic
+rule: *Lip service* is support in words with no action behind it.
 
 # table-a-motion | table a motion | phrase | verb | C2 | British: to put forward for discussion; American: to postpone discussion
 nuance: The two meanings are nearly opposite. In British use the paper is laid on the table to be talked about; in American use it is left there. With a mixed audience, choose another verb.
@@ -347,6 +371,9 @@ rule: The word is *shrift*, with an *r*. It hardly occurs outside this phrase.
 instruction: Complete the phrase, and mind the old word at the end
 ex: The idea received short shrift from the committee.
 > flip
+> upgrade | The committee barely listened to our idea and dismissed it quickly. | The committee gave our proposal short shrift. / Our proposal received short shrift from the committee.
+instruction: Use an idiom for a curt dismissal
+rule: *Short shrift* is brief and unsympathetic treatment.
 
 // Collocations
 
@@ -394,6 +421,9 @@ instruction: Type the adjective in the phrase for a personal stake
 ex: Teachers have a vested interest in good school buildings.
 > flip | The reform was blocked by vested interests. | It was stopped by powerful groups that gain from things as they are.
 ex: The new law upset several vested interests.
+> upgrade | Of course he likes the plan; he'll make money if it happens. | He has a vested interest in the plan. / His enthusiasm is hardly surprising, given his vested interest in the outcome.
+instruction: Put the accusation in measured language
+rule: *A vested interest* names the personal stake without openly charging anyone with bad faith.
 
 # stark-contrast | in stark contrast to | phrase | - | C1 | completely and strikingly different from
 nuance: *Stark* means hard and bare, and it goes with a small group of nouns: *a stark choice*, *a stark warning*, *a stark reminder*.
@@ -425,6 +455,9 @@ ex: It is not unreasonable to ask for a reply within a week.
 rule: The double negative marks careful approval.
 vs: a reasonable price | I am happy with it. | a not unreasonable price | I cannot really complain. | remark
 instruction: How warm is this approval?
+> upgrade | I guess it's sort of okay to expect them to tell us beforehand. | It is not unreasonable to expect advance notice. / It seems not unreasonable to expect them to inform us in advance.
+instruction: Make a measured claim that is hard to attack
+rule: *Not unreasonable* claims less than *reasonable*: it only says that objecting would be difficult.
 
 # to-say-the-least | to say the least | phrase | - | C1 | and that is putting it mildly
 nuance: It tells the listener that the word just used is weaker than the truth. It follows the word, usually after a comma.
@@ -464,6 +497,9 @@ vs: With respect, you are mistaken. | I disagree. | With respect to your questio
 instruction: What is the speaker really telling the listener?
 > flip | I am writing with respect to your order. | I am writing about your order. No disagreement is meant.
 ex: The two plans are similar with respect to cost.
+> upgrade | No, you're wrong. The data doesn't show that at all. | With respect, the data do not show that. / With the greatest respect, I do not think the data bear that out.
+instruction: Disagree firmly but formally
+rule: *With respect* warns of disagreement and keeps the tone formal. It can sound cold, so it belongs in debate more than among friends.
 
 # hear-what-you-say | I hear what you say | phrase | - | C2 | often: I have listened, but I do not agree
 nuance: It confirms that the words arrived and says nothing about accepting them. From some speakers it is sincere, so listen for what follows, which is very often *but*. *I hear what you’re saying* is used in the same way.
@@ -476,6 +512,9 @@ ex: I hear what you say, but the date cannot be changed.
 rule: Hearing is not agreeing.
 vs: I hear what you say. | I listened. | I take your point. | You are right about that. | remark
 instruction: What has the speaker probably decided?
+> upgrade | I don't agree with you and I'm not changing anything, whatever you say. | I hear what you say, but the plan will have to stand. / I hear what you say; even so, I am not minded to change the plan.
+instruction: Refuse politely in a British meeting
+rule: *I hear what you say* acknowledges the point and usually signals that it will not be acted on.
 
 # brave-decision | a brave decision | phrase | noun | C2 | when said drily: a risky and probably unwise decision
 nuance: The words are praise, but in an office or in politics they are often a warning. *Courageous* and *bold* can be used in the same way. When a real danger has been faced, the phrase means what it says.
@@ -509,6 +548,9 @@ ex: I agree with you up to a point, but the costs worry me.
 > flip | ‘Was the meeting useful?’ ‘Up to a point.’ | Only partly, and perhaps not very.
 rule: As a whole answer, *up to a point* draws attention to where the agreement stops.
 instruction: How much of a yes is this answer?
+> upgrade | You're partly right, I suppose, but not really completely. | You are right up to a point. / I agree with you up to a point.
+instruction: Give partial agreement neatly
+rule: *Up to a point* grants part and keeps the rest open. In British use it can be a polite way of disagreeing.
 
 # might-want-to | you might want to | phrase | - | C1 | a polite way to say ‘you should’
 nuance: It looks like a guess about your wishes, but it is advice, and from a superior it can be an instruction. *You may wish to* is the formal version.
@@ -536,3 +578,6 @@ rule: What is left *to be desired* is what is missing.
 instruction: Complete the polite complaint
 ex: The heating leaves something to be desired.
 > flip | The acoustics leave something to be desired. | They are not good. ‘Something’ is polite, and the complaint may be a serious one.
+> upgrade | The report is really pretty bad in terms of accuracy. | The accuracy of the report leaves much to be desired. / As far as accuracy goes, the report leaves a great deal to be desired.
+instruction: Criticise it politely but clearly
+rule: *Leaves much to be desired* is a restrained form that readers understand as serious criticism.

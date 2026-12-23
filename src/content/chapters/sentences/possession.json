@@ -451,6 +451,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Hänellä on koira.",
+            "cue": null,
+            "gloss": "He or she has a dog."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Sillä on koira.",
+            "register": "spoken",
+            "accept": [
+              "Sillä on koira."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hänellä on koira.",
+                "spoken": "Sillä on koira.",
+                "regional": null,
+                "gloss": "He or she has a dog."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -576,6 +607,37 @@
                 "spoken": "Meillä ei oo saunaa.",
                 "regional": null,
                 "gloss": "We don’t have a sauna."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mulla ei oo pyörää.",
+            "cue": null,
+            "gloss": "I don’t have a bike."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla ei ole pyörää.",
+            "register": "standard",
+            "accept": [
+              "Minulla ei ole pyörää."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla ei ole pyörää.",
+                "spoken": "Mulla ei oo pyörää.",
+                "regional": null,
+                "gloss": "I don’t have a bike."
               }
             ]
           }
@@ -796,6 +858,37 @@
                 "bGloss": "I have one child."
               }
             },
+            "examples": [
+              {
+                "standard": "Onko sinulla lapsia?",
+                "spoken": "Onks sulla lapsia?",
+                "regional": null,
+                "gloss": "Do you have children?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Onko sinulla lapsia?",
+            "cue": null,
+            "gloss": "Do you have children?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Onks sulla lapsia?",
+            "register": "spoken",
+            "accept": [
+              "Onks sulla lapsia?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Onko sinulla lapsia?",

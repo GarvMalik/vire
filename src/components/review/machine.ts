@@ -1,11 +1,14 @@
 /** The review view's state. Pure, so that every path through a grade can be tested. */
 import type { AppError } from '~/lib/shared/result'
+import type { CauseInput } from '~/lib/shared/remediation'
 import { LEARN_AHEAD_MS, type Grade } from '~/lib/shared/scheduling'
 import type { AnswerCheck, GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
+import { shuffled } from './choices'
 
 export const GRADE_WORDS: Record<Grade, string> = { 1: 'Again', 2: 'Hard', 3: 'Good', 4: 'Easy' }
 
-export type Typed = { text: string; check: AnswerCheck | null; checking: boolean }
+/** `how`: picked from the options, or a rewrite that nobody but the learner can judge. Otherwise typed and checked. */
+export type Typed = { text: string; check: AnswerCheck | null; checking: boolean; how?: 'chosen' | 'written' }
 
 export type Pending = {
   input: GradeInput
@@ -14,6 +17,33 @@ export type Pending = {
   typed: Typed | null
   before: SessionView
   status: 'saving' | 'failed'
+  /** This grade opens the drawer once it is saved, so the card stays where it is until then. */
+  drawer: boolean
+}
+
+export type Cause = CauseInput['cause']
+
+/** What the drawer is sending. Kept whole, so that trying again sends the same thing. */
+export type Step =
+  | { kind: 'cause'; cause: Cause; replacementId: string }
+  | { kind: 'finish'; retryText: string | null }
+  | { kind: 'override' }
+
+/** The drawer after a miss (REQ-007). The card and what was typed stay in the state around it. */
+export type Miss = {
+  /** The attempt the step belongs to: the Hard, if a slip replaced the Again. */
+  attemptId: string
+  cause: Cause | null
+  /** The Again was replaced by Hard. */
+  changed: boolean
+  saving: Step | null
+  failed: Step | null
+  /** Why it failed. */
+  error: string | null
+  /** Closing was asked for while something is unsaved, and the user is asked first. */
+  asking: boolean
+  /** A corrected answer being checked, or what was found wrong with the last one. */
+  retry: { status: 'checking' } | { status: 'mismatch'; reason: string | null } | null
 }
 
 /** A grade given while the previous one was still being saved. It is for this card at this version only. */
@@ -35,6 +65,11 @@ export type Ready = {
   /** An undo that the server has not answered yet, or did not answer. Nothing else is saved until it does. */
   undo: { attemptId: string; status: 'sending' | 'failed' } | null
   notice: Notice | null
+  miss: Miss | null
+  /** "My answer was right" was used on this card, so Again opens no second drawer. */
+  overridden: boolean
+  /** The options of a choice card, in the order they are shown. */
+  options: string[]
   /** Goes up each time a card is put in front of the user, so that focus can follow. */
   turn: number
 }
@@ -46,7 +81,20 @@ export type Action =
   | { type: 'loaded'; view: SessionView; notice?: Notice }
   | { type: 'loadFailed'; error: AppError }
   | { type: 'reveal' }
-  | { type: 'submit'; text: string }
+  | { type: 'submit'; text: string; how?: Typed['how'] }
+  | { type: 'chooseCause'; cause: Cause; replacementId: string }
+  | { type: 'causeSaved'; attemptId: string; view: SessionView }
+  | { type: 'retryChecking' }
+  | { type: 'retryChecked'; reason: string | null }
+  | { type: 'retryUnchecked'; message: string }
+  | { type: 'finish'; retryText: string | null }
+  | { type: 'finished' }
+  | { type: 'override' }
+  | { type: 'overridden'; view: SessionView }
+  | { type: 'stepFailed'; error: AppError }
+  | { type: 'retryStep' }
+  | { type: 'askClose' }
+  | { type: 'stay' }
   | { type: 'checked'; cardId: string; check: AnswerCheck | null }
   | { type: 'grade'; input: GradeInput }
   | { type: 'queue'; grade: Grade; durationMs: number }
@@ -62,6 +110,9 @@ export type Action =
 
 export const initialState: ReviewState = { status: 'loading' }
 
+const optionsOf = (view: SessionView, card: StudyCard | null): string[] =>
+  card?.prompt.options ? shuffled(card.prompt.options, `${view.sessionId}:${card.id}:${view.done}`) : []
+
 const present = (view: SessionView, turn: number, notice: Notice | null): Ready => ({
   status: 'ready',
   view,
@@ -72,32 +123,39 @@ const present = (view: SessionView, turn: number, notice: Notice | null): Ready 
   queued: null,
   undo: null,
   notice,
+  miss: null,
+  overridden: false,
+  options: optionsOf(view, view.current),
   turn,
 })
 
 /** A grade can be given: the answer is showing. While the previous one is being saved, it waits its turn. */
 export function canGrade(state: ReviewState, grade: Grade): boolean {
-  if (state.status !== 'ready' || !state.card || state.undo) return false
+  if (state.status !== 'ready' || !state.card || state.undo || state.miss) return false
+  // The drawer opens when this one is saved, and the card does not take another grade meanwhile.
+  if (state.pending?.drawer && state.pending.status === 'saving') return false
   // A failed grade can only be sent again as it was: it may already have been saved.
   if (state.pending?.status === 'failed') return state.pending.input.grade === grade
   return state.revealed
 }
 
 export function canUndo(state: ReviewState): boolean {
-  return state.status === 'ready' && state.view.lastAttemptId !== null && !state.pending && !state.undo
+  return state.status === 'ready' && state.view.lastAttemptId !== null && !state.pending && !state.undo && !state.miss?.saving
 }
 
 /** Something the user did has not reached the database: a grade, a waiting grade or an undo. */
 export function unsaved(state: ReviewState): boolean {
-  return state.status === 'ready' && (state.pending !== null || state.queued !== null || state.undo !== null)
+  if (state.status !== 'ready') return false
+  return state.pending !== null || state.queued !== null || state.undo !== null || Boolean(state.miss?.saving || state.miss?.failed)
 }
 
 /** A save that was tried and did not work, named by what the user would call it. */
-export type Failed = { kind: 'grade'; grade: Grade; word: string; lang: StudyCard['track'] } | { kind: 'undo' }
+export type Failed = { kind: 'grade'; grade: Grade; word: string; lang: StudyCard['track'] } | { kind: 'undo' } | { kind: 'step' }
 
 export function failedSave(state: ReviewState): Failed | null {
   if (state.status !== 'ready') return null
   if (state.undo?.status === 'failed') return { kind: 'undo' }
+  if (state.miss?.failed) return { kind: 'step' }
   if (state.pending?.status !== 'failed') return null
   const { card, input } = state.pending
   // A typed card asks with a sentence, so its answer is the word. Otherwise the word is what was asked.
@@ -111,9 +169,30 @@ export function leaveRule(state: ReviewState): 'go' | 'wait' | 'ask' {
   return failedSave(state) ? 'ask' : 'wait'
 }
 
-/** After a typed answer that does not match, Again is the suggested choice. */
+/** After a typed answer that does not match, Again is the suggested choice. Not once the user has said it was right. */
 export function suggestedGrade(state: ReviewState): Grade | null {
-  return state.status === 'ready' && state.revealed && state.typed?.check?.verdict === 'mismatch' ? 1 : null
+  return state.status === 'ready' && state.revealed && !state.overridden && state.typed?.check?.verdict === 'mismatch' ? 1 : null
+}
+
+/** A wrong typed or chosen answer saves Again by itself (D15). */
+export function gradesItself(state: ReviewState): boolean {
+  return state.status === 'ready' && state.revealed && !state.overridden && state.typed?.check?.verdict === 'mismatch'
+}
+
+/** "My answer was right" is offered after a mismatch, typed or chosen (D15). */
+export function canOverride(state: ReviewState): boolean {
+  if (state.status !== 'ready' || !state.miss || state.miss.saving || state.miss.failed || state.undo) return false
+  return state.typed?.check?.verdict === 'mismatch'
+}
+
+const stepping = (miss: Miss | null): miss is Miss => miss !== null && miss.saving === null
+
+/** The drawer closes and the next card comes, with the line that says what was saved. */
+function moveOn(state: Ready): Ready {
+  const { card, miss, view, turn } = state
+  if (!card || !miss) return state
+  const grade: Grade = miss.changed ? 2 : 1
+  return present(view, turn + 1, { kind: 'graded', grade, inMs: card.intervals[grade] })
 }
 
 export function reduce(state: ReviewState, action: Action): ReviewState {
@@ -129,7 +208,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
 
     case 'submit':
       if (!state.card || state.revealed || state.typed?.checking || action.text.trim() === '') return state
-      return { ...state, typed: { text: action.text, check: null, checking: true } }
+      return { ...state, typed: { text: action.text, check: null, checking: true, ...(action.how ? { how: action.how } : {}) } }
 
     case 'checked':
       if (state.card?.id !== action.cardId || !state.typed?.checking) return state
@@ -138,6 +217,9 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
     case 'grade': {
       if (!state.card || state.pending || !canGrade(state, action.input.grade)) return state
       const { view, card } = state
+      const pending: Pending = { input: action.input, card, typed: state.typed, before: view, status: 'saving', drawer: action.input.grade === 1 && !state.overridden }
+      // Again keeps the card on screen: the drawer opens beside it.
+      if (pending.drawer) return { ...state, queued: null, pending, notice: null }
       const next = view.upcoming
       return {
         ...state,
@@ -147,7 +229,9 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
         revealed: false,
         typed: null,
         queued: null,
-        pending: { input: action.input, card, typed: state.typed, before: view, status: 'saving' },
+        pending,
+        overridden: false,
+        options: optionsOf({ ...view, done: view.done + 1 }, next),
         notice: { kind: 'graded', grade: action.input.grade, inMs: card.intervals[action.input.grade] },
         turn: state.turn + 1,
       }
@@ -169,6 +253,10 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
 
     case 'gradeSaved': {
       if (state.pending?.input.attemptId !== action.attemptId) return state
+      if (state.pending.drawer) {
+        const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null }
+        return { ...state, view: action.view, pending: null, queued: null, notice: null, miss }
+      }
       const shown = state.card
       const now = action.view.current
       const same = shown !== null && now !== null && shown.id === now.id && shown.version === now.version
@@ -198,9 +286,66 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
     }
 
     case 'undo': {
-      const attemptId = state.view.lastAttemptId
+      const attemptId = state.miss ? state.miss.attemptId : state.view.lastAttemptId
       return attemptId !== null && canUndo(state) ? { ...state, undo: { attemptId, status: 'sending' } } : state
     }
+
+    case 'chooseCause':
+      // Chosen once: a slip has already changed the grade, and only an Again has a cause.
+      if (!stepping(state.miss) || state.miss.cause || state.miss.failed || state.undo) return state
+      return { ...state, miss: { ...state.miss, saving: { kind: 'cause', cause: action.cause, replacementId: action.replacementId } } }
+
+    case 'causeSaved': {
+      const step = state.miss?.saving
+      if (!state.miss || step?.kind !== 'cause') return state
+      const changed = action.attemptId !== state.miss.attemptId
+      return { ...state, view: action.view, miss: { ...state.miss, attemptId: action.attemptId, cause: step.cause, changed, saving: null } }
+    }
+
+    case 'retryChecking':
+      if (!stepping(state.miss) || state.miss.failed || state.miss.retry?.status === 'checking') return state
+      return { ...state, miss: { ...state.miss, retry: { status: 'checking' } } }
+
+    case 'retryChecked':
+      if (!state.miss || state.miss.retry?.status !== 'checking') return state
+      return { ...state, miss: { ...state.miss, retry: { status: 'mismatch', reason: action.reason } } }
+
+    case 'retryUnchecked':
+      if (!state.miss || state.miss.retry?.status !== 'checking') return state
+      return { ...state, miss: { ...state.miss, retry: null, error: action.message } }
+
+    case 'finish':
+      if (!stepping(state.miss) || state.miss.failed || state.undo) return state
+      return { ...state, miss: { ...state.miss, saving: { kind: 'finish', retryText: action.retryText }, error: null } }
+
+    case 'finished':
+      return state.miss?.saving?.kind === 'finish' ? moveOn(state) : state
+
+    case 'override':
+      if (!canOverride(state) || !state.miss) return state
+      return { ...state, miss: { ...state.miss, saving: { kind: 'override' } } }
+
+    case 'overridden': {
+      if (state.miss?.saving?.kind !== 'override') return state
+      const next = present(action.view, state.turn + 1, { kind: 'info', message: 'Grade taken back. Choose the grade yourself.' })
+      // Should the session show another card, it starts hidden like any other.
+      if (next.card?.id !== state.card?.id) return next
+      return { ...next, revealed: true, typed: state.typed, overridden: true, options: state.options }
+    }
+
+    case 'stepFailed':
+      if (!state.miss?.saving) return state
+      return { ...state, miss: { ...state.miss, saving: null, failed: state.miss.saving, error: action.error.message } }
+
+    case 'retryStep':
+      if (!state.miss?.failed) return state
+      return { ...state, miss: { ...state.miss, saving: state.miss.failed, failed: null, error: null, asking: false } }
+
+    case 'askClose':
+      return state.miss && (state.miss.failed || state.undo?.status === 'failed') ? { ...state, miss: { ...state.miss, asking: true } } : state
+
+    case 'stay':
+      return state.miss?.asking ? { ...state, miss: { ...state.miss, asking: false } } : state
 
     case 'retryUndo':
       return state.undo?.status === 'failed' ? { ...state, undo: { ...state.undo, status: 'sending' }, notice: null } : state
@@ -212,8 +357,12 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       if (!state.undo) return state
       return { ...state, undo: { ...state.undo, status: 'failed' }, notice: { kind: 'failed', message: action.error.message } }
 
-    case 'edited':
+    case 'edited': {
       if (state.card?.id !== action.card.id) return state
-      return { ...state, card: action.card, view: { ...state.view, current: action.card }, notice: { kind: 'info', message: 'Card saved.' } }
+      // The server answers as outside a drill: a drill goes on hiding the chapter.
+      const card = state.view.contrast ? { ...action.card, collection: null, collectionAfterReveal: state.card.collectionAfterReveal } : action.card
+      const same = JSON.stringify(card.prompt.options) === JSON.stringify(state.card.prompt.options)
+      return { ...state, card, options: same ? state.options : optionsOf(state.view, card), view: { ...state.view, current: card }, notice: { kind: 'info', message: 'Card saved.' } }
+    }
   }
 }

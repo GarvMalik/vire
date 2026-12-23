@@ -1,3 +1,4 @@
+import { sql } from 'drizzle-orm'
 import { afterAll, describe, expect, it } from 'vitest'
 import * as capture from '~/db/capture-service.server'
 import { syncContent } from '~/db/content.server'
@@ -61,6 +62,10 @@ describe('captures', () => {
     expect(ready).toMatchObject({ status: 'ready', text: 'halko', link: { title: 'A' }, suggestions: [{ selected: [true, false] }] })
     expect(unwrap(await capture.getCapture(db, { id: second.id }, at(2)))).toEqual(ready)
     expect(unwrap(await capture.openCaptures(db, null, at(2))).map((c) => c.id)).toEqual([second.id, first.id])
+    // One that cannot be read does not hide the others.
+    await db.orm.run(sql`INSERT INTO captures VALUES ('odd', 'x', NULL, NULL, 'ready', NULL, 9)`)
+    expect(unwrap(await capture.openCaptures(db, null, at(2))).map((c) => c.id)).toEqual([second.id, first.id])
+    await db.orm.run(sql`DELETE FROM captures WHERE id = 'odd'`)
 
     // Another kind starts again; the text stays.
     const changed = unwrap(await capture.updateCapture(db, { id: second.id, kind: 'concept' }, at(2)))

@@ -5,7 +5,7 @@ import { useShortcuts } from '../keys/KeyboardProvider'
 import { Button } from '../ui/Button'
 import { usePlayer } from './player'
 
-const Context = createContext<ReturnType<typeof usePlayer>>({ play: () => Promise.resolve(), stop: () => {}, note: '' })
+const Context = createContext<ReturnType<typeof usePlayer>>({ play: () => Promise.resolve('none' as const), stop: () => {}, note: '' })
 
 /**
  * The voice of a reading page. `A` and `Shift+A` play the passage that has focus, and otherwise the
@@ -40,6 +40,9 @@ export function Heard({ className = '' }: { className?: string }) {
     </p>
   )
 }
+
+/** For a view that has to know whether anything was heard. */
+export const usePlay = () => useContext(Context).play
 
 /** Silences whatever is playing when `when` changes, such as to another card. */
 export function Hush({ when }: { when: unknown }) {

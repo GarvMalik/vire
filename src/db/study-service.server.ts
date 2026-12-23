@@ -4,15 +4,31 @@
  */
 import type { LibSQLDatabase } from 'drizzle-orm/libsql'
 import type { z } from 'zod'
+import { drillFor, type DrillCard } from '../lib/srs/contrast'
 import { availableAt, isDue } from '../lib/srs/due'
 import type { Scheduler } from '../lib/srs/scheduler'
 import { buildQueue, gradedNotes, isBuried, type Queue, type QueueCard } from '../lib/srs/queue'
 import { estimateMinutes, progress, type SessionPool } from '../lib/srs/session'
-import { stageOf } from '../lib/srs/stage'
+import { stageOf, takesTypedAnswer } from '../lib/srs/stage'
+import { CardAnswer, CardPrompt, STUDY_MODES, type Track } from '../lib/shared/card'
+import { CauseInput, RetryInput, type CauseResult, type RetryResult } from '../lib/shared/remediation'
 import { DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { LEARN_AHEAD_MS, Settings } from '../lib/shared/scheduling'
-import { EditCardInput, GradeInput, SessionInput, UndoInput, type SessionView, type StudyCard, type TodayView } from '../lib/shared/study'
+import {
+  ContrastInput,
+  EditCardInput,
+  GradeInput,
+  SessionInput,
+  SwapInput,
+  UndoInput,
+  type AnswerCheck,
+  type ContrastOffer,
+  type SessionView,
+  type StudyCard,
+  type TodayView,
+} from '../lib/shared/study'
+import { readJson } from './json.server'
 import type { Db } from './open.server'
 import * as repo from './repo.server'
 import { badInput, guard as guardFor, schedulerFor } from './service.server'
@@ -38,9 +54,10 @@ const toQueueCard = (c: repo.LightCard, scheduler: Scheduler, now: number): Queu
 }
 
 async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, settings: Settings, now: number): Promise<Queue> {
+  const aside = await repo.setAsideOn(conn, day)
   const since = studyDayOf(now - USUAL_LOAD_DAYS * DAY_MS)
   return buildQueue({
-    cards,
+    cards: aside.size === 0 ? cards : cards.filter((c) => !aside.has(c.id)),
     gradedToday: await repo.gradedOn(conn, day),
     newIntroducedToday: await repo.newIntroducedOn(conn, day),
     newPerDay: settings.newPerDay,
@@ -50,37 +67,54 @@ async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: Study
   })
 }
 
-/** What the session still holds: its queue, the learning steps coming due, and an undone card. */
-async function poolFor(conn: repo.Conn, session: Pick<repo.SessionRow, 'studyDay' | 'queue' | 'pinnedCardId'>, now: number): Promise<SessionPool> {
+type Pooled = Pick<repo.SessionRow, 'studyDay' | 'queue' | 'pinnedCardId'> & { id?: string; confusionSetId?: string | null }
+
+/**
+ * What the session still holds: its queue, the learning steps coming due, and an undone card. A drill
+ * brings back only the cards last graded in it.
+ */
+async function poolFor(conn: repo.Conn, session: Pooled, now: number): Promise<SessionPool> {
   const graded = await repo.gradedOn(conn, session.studyDay)
   const today = new Set(graded.map((g) => g.cardId))
   const notes = gradedNotes(graded)
+  const aside = await repo.setAsideOn(conn, session.studyDay)
+  const drill = Boolean(session.confusionSetId)
   // A card graded today comes back through its learning steps, not through the queue.
-  const queue = (await repo.liveQueue(conn, session.queue, now, session.studyDay)).filter((c) => !today.has(c.id) && !notes.has(c.noteId))
+  const queue = (await repo.liveQueue(conn, session.queue, now, session.studyDay, drill)).filter(
+    (c) => !today.has(c.id) && !notes.has(c.noteId) && !aside.has(c.id),
+  )
   const queued = new Set(queue.map((c) => c.id))
-  const learning = (await repo.learningCards(conn, now + LEARN_AHEAD_MS)).filter((c) => !queued.has(c.id) && !isBuried(c, notes))
+  let learning = (await repo.learningCards(conn, now + LEARN_AHEAD_MS)).filter((c) => !queued.has(c.id) && !isBuried(c, notes) && !aside.has(c.id))
+  if (drill) {
+    const own = []
+    for (const c of learning) if ((await repo.newestCardSession(conn, c.id)) === session.id) own.push(c)
+    learning = own
+  }
   let pinned: SessionPool['pinned'] = null
   if (session.pinnedCardId) {
     const card = await repo.getCard(conn, session.pinnedCardId)
-    if (card && card.deletedAt === null && card.suspendedAt === null && card.noteDeletedAt === null && !isBuried(card, notes))
+    if (card && card.deletedAt === null && card.suspendedAt === null && card.noteDeletedAt === null && !isBuried(card, notes) && !aside.has(card.id))
       pinned = { id: card.id, noteId: card.noteId }
   }
   return { queue, learning, pinned }
 }
 
-async function studyCard(conn: repo.Conn, scheduler: Scheduler, cardId: string, now: number): Promise<StudyCard> {
+/** In a drill, `setId` hides the chapter until reveal. */
+async function studyCard(conn: repo.Conn, scheduler: Scheduler, cardId: string, now: number, setId: string | null = null): Promise<StudyCard> {
   const content = await repo.cardContent(conn, cardId)
   if (!content) throw new Error('Card disappeared while it was being loaded.')
   const { row } = content
   const card = repo.toCard(row)
   const next = scheduler.preview(card, now)
+  const chapter = setId === null ? null : ((await repo.setNotes(conn, { setId, noteId: row.noteId }))[0]?.chapter ?? content.collection)
   return {
     id: row.id,
     noteId: row.noteId,
     version: row.version,
     mode: row.mode,
     track: content.track,
-    collection: content.collection,
+    collection: setId === null ? content.collection : null,
+    collectionAfterReveal: chapter,
     stage: stageOf({ state: row.state, s90: scheduler.s90(card), successDays: row.successDays, firstRating: row.firstRating }),
     prompt: content.prompt,
     answer: content.answer,
@@ -93,17 +127,89 @@ async function view(conn: LibSQLDatabase, session: repo.SessionRow, now: number)
   const pool = await poolFor(conn, session, now)
   const { current, upcoming, remaining, returning } = progress(pool, now)
   const done = await repo.reviewsInSession(conn, session.id)
+  const setId = session.confusionSetId
+  const set = setId === null ? undefined : (await repo.confusionSets(conn)).find((s) => s.id === setId)
+  let nextDueAt: number | null = null
+  if (!current && setId === null) {
+    const aside = await repo.setAsideOn(conn, session.studyDay)
+    nextDueAt = (await repo.learningCards(conn)).find((c) => !aside.has(c.id))?.dueAt ?? null
+  }
   return {
     sessionId: session.id,
     studyDay: session.studyDay,
-    current: current && (await studyCard(conn, scheduler, current.id, now)),
-    upcoming: upcoming && (await studyCard(conn, scheduler, upcoming.id, now)),
+    contrast: set ? { setId: set.id, title: set.title } : null,
+    current: current && (await studyCard(conn, scheduler, current.id, now, setId)),
+    upcoming: upcoming && (await studyCard(conn, scheduler, upcoming.id, now, setId)),
     done,
     remaining,
     returning,
     lastAttemptId: (await repo.latestSessionLog(conn, session.id))?.attemptId ?? null,
-    nextDueAt: current ? null : ((await repo.learningCards(conn))[0]?.dueAt ?? null),
+    nextDueAt,
   }
+}
+
+type Drill = { setId: string; title: string; chapterIds: string[]; track: Track; ids: string[] | null }
+
+/** Every confusion set, with the drill it would give now. `cards` are the light cards of the whole database. */
+async function drills(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, now: number): Promise<Drill[]> {
+  const members = await repo.setNotes(conn)
+  if (members.length === 0) return []
+  const graded = new Set((await repo.gradedOn(conn, day)).map((g) => g.noteId))
+  const aside = await repo.setAsideOn(conn, day)
+  const started = await repo.drilledSets(conn)
+  const byNote = new Map<string, QueueCard[]>()
+  for (const card of cards) {
+    const list = byNote.get(card.noteId)
+    if (list) list.push(card)
+    else byNote.set(card.noteId, [card])
+  }
+  return (await repo.confusionSets(conn)).map((set) => {
+    const chapterIds = new Set<string>()
+    const drillCards: DrillCard[] = []
+    let track: Track = 'fi'
+    for (const member of members) {
+      if (member.setId !== set.id) continue
+      chapterIds.add(member.chapterId)
+      for (const card of byNote.get(member.noteId) ?? []) {
+        if (aside.has(card.id)) continue
+        track = card.track
+        drillCards.push({
+          id: card.id,
+          noteId: card.noteId,
+          chapterId: member.chapterId,
+          stage: card.stage,
+          due: isDue(card, now, day),
+          retrievability: card.retrievability,
+        })
+      }
+    }
+    const ids = drillFor({ cards: drillCards, gradedNotes: graded, started: started.has(set.id) })
+    return { setId: set.id, title: set.title, chapterIds: [...chapterIds], track, ids }
+  })
+}
+
+/** Drills that can be started or resumed now, with the chapters each one mixes. */
+async function offers(
+  conn: repo.Conn,
+  cards: readonly QueueCard[],
+  day: StudyDay,
+  now: number,
+): Promise<(ContrastOffer & { chapterIds: string[] })[]> {
+  const out: (ContrastOffer & { chapterIds: string[] })[] = []
+  for (const { setId, title, track, ids, chapterIds } of await drills(conn, cards, day, now)) {
+    const open = await repo.openSessionOn(conn, day, setId)
+    const left = open ? progress(await poolFor(conn, open, now), now) : null
+    const size = left?.current ? left.remaining : ids?.length
+    if (size) out.push({ setId, title, track, cards: size, chapterIds })
+  }
+  return out
+}
+
+/** For the statistics: which confusion sets can be practised now, and which chapters each one mixes. */
+export async function availableContrasts(conn: repo.Conn, now: number): Promise<(ContrastOffer & { chapterIds: string[] })[]> {
+  const { scheduler } = await schedulerFor(conn)
+  const cards = (await repo.lightCards(conn)).map((c) => toQueueCard(c, scheduler, now))
+  return offers(conn, cards, studyDayOf(now), now)
 }
 
 const isStale = (s: repo.SessionRow, now: number): boolean => s.studyDay !== studyDayOf(now) && now - s.lastActiveAt > IDLE_MS
@@ -167,11 +273,12 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
     let nextDueAt: number | null = null
     if (counted.size === 0 && cards.length > 0) {
       const graded = gradedNotes(await repo.gradedOn(conn, day))
+      const aside = await repo.setAsideOn(conn, day)
       const tomorrow = studyDayEnd(day)
       nextDueAt = cards.reduce((soonest, c) => {
         // Anything already open to study but not queued is held until tomorrow.
         const from = c.state === 0 ? tomorrow : availableAt(c)
-        const at = isBuried(c, graded) ? Math.max(from, tomorrow) : isDue(c, now, day) ? tomorrow : from
+        const at = isBuried(c, graded) || aside.has(c.id) ? Math.max(from, tomorrow) : isDue(c, now, day) ? tomorrow : from
         return Math.min(soonest, at)
       }, Number.MAX_SAFE_INTEGER)
     }
@@ -188,6 +295,8 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
         .map(({ collectionId, title, settled, total }) => ({ collectionId, title, settled, total })),
       nextDueAt,
       newHeldBack: queue.newHeldBack,
+      contrast: (await offers(conn, cards, day, now)).map(({ setId, title, track, cards: size }) => ({ setId, title, track, cards: size })),
+      leeches: (await repo.leechIds(conn)).length,
     })
   })
 }
@@ -207,9 +316,190 @@ export function startSession(db: Db, _input: unknown, now: number): Promise<Resu
       }
       // A finished session stays, so that its last grade can still be undone.
       if (open && queue.ids.length === 0) return open
-      return conn.transaction((tx) => repo.replaceSession(tx, day, queue.ids, now))
+      return conn.transaction((tx) => repo.replaceSession(tx, day, queue.ids, now, null, now - IDLE_MS))
     })
     return ok(await view(db.orm, session, now))
+  })
+}
+
+/** Resumes today's open drill of the set if it has a card left, else makes one (REQ-005). */
+export function startContrast(db: Db, input: { setId: string }, now: number): Promise<Result<SessionView>> {
+  return guard(async () => {
+    const parsed = ContrastInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { setId } = parsed.data
+    const outcome = await db.write(now, async () => {
+      const conn = db.orm
+      const day = studyDayOf(now)
+      const open = await repo.openSessionOn(conn, day, setId)
+      if (open && progress(await poolFor(conn, open, now), now).current) {
+        await repo.updateSession(conn, open.id, { lastActiveAt: now })
+        return ok(open)
+      }
+      const { scheduler } = await schedulerFor(conn)
+      const cards = (await repo.lightCards(conn)).map((c) => toQueueCard(c, scheduler, now))
+      const drill = (await drills(conn, cards, day, now)).find((d) => d.setId === setId)
+      if (!drill) return fail('not_found', 'That contrast drill does not exist.')
+      const ids = drill.ids
+      // A finished drill stays, so that its last grade can still be undone.
+      if (!ids) return open ? ok(open) : fail('invalid', 'There are not enough settled cards for this drill now.')
+      return ok(await conn.transaction((tx) => repo.replaceSession(tx, day, ids, now, setId, now - IDLE_MS)))
+    })
+    return outcome.ok ? ok(await view(db.orm, outcome.data, now)) : outcome
+  })
+}
+
+/**
+ * For a listening card that cannot be played: the best other card of its note takes its place, and
+ * otherwise it leaves without a grade. Either way it waits for another study day.
+ */
+export function swapCard(db: Db, input: { sessionId: string; cardId: string }, now: number): Promise<Result<SessionView>> {
+  return guard(async () => {
+    const parsed = SwapInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { sessionId, cardId } = parsed.data
+    const outcome = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const session = await repo.getSessionRow(tx, sessionId)
+        if (!session) return noSession()
+        if (session.endedAt !== null || isStale(session, now)) return closedSession()
+        const aside = await repo.setAsideOn(tx, session.studyDay)
+        if (aside.has(cardId)) return ok(session)
+        const card = await repo.getCard(tx, cardId)
+        const pool = await poolFor(tx, session, now)
+        const held = [...pool.queue, ...pool.learning, ...(pool.pinned ? [pool.pinned] : [])].some((c) => c.id === cardId)
+        if (!card || !held) return fail('not_found', 'That card is not in this session.')
+
+        const graded = gradedNotes(await repo.gradedOn(tx, session.studyDay))
+        const { scheduler } = await schedulerFor(tx)
+        const others = graded.has(card.noteId) ? [] : await repo.noteCards(tx, card.noteId)
+        const best = others
+          .filter((c) => c.id !== cardId && c.mode !== 'listen' && STUDY_MODES.includes(c.mode) && c.suspendedAt === null && !aside.has(c.id))
+          .filter((c) => {
+            if (session.confusionSetId !== null)
+              return stageOf({ ...c, s90: scheduler.s90(repo.toCard(c)) }) === 'settled'
+            // A new card only takes the place of a new one, so that the daily limit holds.
+            return c.state === 0 ? card.state === 0 : isDue(c, now, session.studyDay)
+          })
+          .map((c) => ({ card: c, recall: scheduler.retrievability(repo.toCard(c), now) }))
+          .sort((a, b) => Number(a.card.state === 0) - Number(b.card.state === 0) || a.recall - b.recall || a.card.place - b.card.place)[0]?.card
+
+        const queue = session.queue.flatMap((id) => (id !== cardId ? [id] : best ? [best.id] : []))
+        if (best && !queue.includes(best.id)) queue.unshift(best.id)
+        queue.push(`${repo.SET_ASIDE}${cardId}`)
+        const pinnedCardId = session.pinnedCardId === cardId ? (best?.id ?? null) : session.pinnedCardId
+        const change = { queue, pinnedCardId, lastActiveAt: now }
+        await repo.updateSession(tx, session.id, change)
+        return ok({ ...session, ...change })
+      }),
+    )
+    return outcome.ok ? ok(await view(db.orm, outcome.data, now)) : outcome
+  })
+}
+
+/**
+ * After Again: a gap in the rule is only recorded. A slip on a typed answer takes the Again back and
+ * saves a Hard marked as a slip in its place, in one transaction (REQ-007). Sending it again changes nothing.
+ */
+export function chooseCause(db: Db, input: CauseInput, now: number): Promise<Result<CauseResult>> {
+  return guard(async () => {
+    const parsed = CauseInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { sessionId, attemptId, cause, replacementId } = parsed.data
+    const outcome = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const session = await repo.getSessionRow(tx, sessionId)
+        if (!session) return noSession()
+        const log = await repo.logByAttempt(tx, attemptId)
+        if (!log || log.sessionId !== session.id) return fail('not_found', 'That grade is not part of this session.')
+        if (log.rating !== 1) return fail('invalid', 'Only an Again has a cause to choose.')
+        const replaced = await repo.logByAttempt(tx, replacementId)
+        if (replaced) {
+          if (cause !== 'slip' || !replaced.slip || replaced.cardId !== log.cardId || replaced.sessionId !== session.id) return badInput()
+          return ok({ session, attemptId: replacementId })
+        }
+        const card = await repo.getCard(tx, log.cardId)
+        if (!card) return fail('not_found', 'That card is no longer there.')
+        const typed = log.answerText !== null && takesTypedAnswer({ mode: card.mode, options: readJson(CardPrompt, card.prompt).options })
+        if (cause === 'gap' || !typed) {
+          if (log.rolledBackAt !== null && !(await repo.remediationFor(tx, log.id))) return changedCard()
+          await repo.saveRemediation(tx, log.id, { cause })
+          return ok({ session, attemptId })
+        }
+        if (session.endedAt !== null || isStale(session, now)) return closedSession()
+        if (card.deletedAt !== null || card.suspendedAt !== null || card.noteDeletedAt !== null)
+          return fail('not_found', 'That card is no longer there.')
+        if ((await repo.latestSessionLog(tx, session.id))?.id !== log.id || (await repo.newestCardLog(tx, log.cardId)) !== log.id)
+          return changedCard()
+        const { scheduler, settings, weightsId } = await schedulerFor(tx)
+        await repo.undoReview(tx, scheduler, card, log, weightsId, now)
+        const restored = await repo.getCard(tx, log.cardId)
+        if (!restored) throw new Error('Card disappeared during a slip.')
+        await repo.saveReview(tx, scheduler, {
+          card: restored,
+          grade: 2,
+          slip: true,
+          sessionId: session.id,
+          attemptId: replacementId,
+          studyDay: log.studyDay,
+          durationMs: log.durationMs,
+          answerText: log.answerText,
+          weightsId,
+          settings: { desiredRetention: settings.desiredRetention, maximumIntervalDays: settings.maximumIntervalDays },
+          // The answer was given when the Again was saved, not when the user called it a slip.
+          now: log.reviewedAt,
+        })
+        const hard = await repo.logByAttempt(tx, replacementId)
+        if (!hard) throw new Error('The replacing grade was not saved.')
+        await repo.saveRemediation(tx, hard.id, { cause })
+        const change = { lastActiveAt: now, pinnedCardId: null }
+        await repo.updateSession(tx, session.id, change)
+        return ok({ session: { ...session, ...change }, attemptId: replacementId })
+      }),
+    )
+    if (!outcome.ok) return outcome
+    return ok({ attemptId: outcome.data.attemptId, session: await view(db.orm, outcome.data.session, now) })
+  })
+}
+
+/** Checks a corrected answer. Null where there is no way to tell. */
+export type RetryCheck = (answer: CardAnswer, typed: string) => AnswerCheck | null | Promise<AnswerCheck | null>
+
+/** Records the corrected answer or the skip, once for each attempt. Never touches the schedule (REQ-007). */
+export function finishRemediation(db: Db, input: RetryInput, now: number, check: RetryCheck): Promise<Result<RetryResult>> {
+  return guard(async () => {
+    const parsed = RetryInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { attemptId, retryText } = parsed.data
+    const log = await repo.logByAttempt(db.orm, attemptId)
+    if (!log || !(log.rating === 1 || log.slip)) return fail('not_found', 'There is no miss to finish here.')
+    const card = await repo.getCard(db.orm, log.cardId)
+    if (!card) return fail('not_found', 'That card is no longer there.')
+    const answer = readJson(CardAnswer, card.answer)
+    // Cards the user grades by comparing have no right or wrong for the app to find.
+    const checked = async (text: string | null) => (text === null || card.mode === 'flip' || card.mode === 'upgrade' ? null : check(answer, text))
+    const verdict = await checked(retryText)
+    const miss = await checked(log.answerText)
+    const retryOk = verdict === null ? null : verdict.verdict === 'match'
+
+    const first = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const row = await repo.remediationFor(tx, log.id)
+        if (row && (row.skipped || row.retryText !== null)) return ok(row)
+        const current = await repo.logByAttempt(tx, attemptId)
+        if (current?.rolledBackAt !== null) return changedCard()
+        await repo.saveRemediation(tx, log.id, {
+          errorKind: miss?.comparison?.kind ?? null,
+          retryText,
+          retryOk,
+          skipped: retryText === null,
+        })
+        return ok(null)
+      }),
+    )
+    if (!first.ok) return first
+    if (first.data === null) return ok({ ok: retryOk, reason: verdict?.reason ?? null })
+    return ok({ ok: first.data.retryOk, reason: (await checked(first.data.retryText))?.reason ?? null })
   })
 }
 

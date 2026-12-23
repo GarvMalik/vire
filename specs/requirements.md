@@ -63,6 +63,7 @@ WHEN a chapter has cards in Acquisition, the study engine SHALL present them, du
 WHEN at least 2 chapters in a confusion set each have at least 3 settled cards, the engine SHALL offer contrast drills that mix them, with no two cards in a row from the same chapter where the set allows it.
 
 - A drill is made of settled cards from the set whose note has not been graded that study day, due cards first. It needs at least 6 cards. Its grades are ordinary reviews and do reschedule, which FSRS allows because it uses the time that actually passed.
+- A drill has at most 20 cards. A set's first drill holds cards from at least 2 chapters.
 - A drill never says which chapter a card comes from until it is revealed.
 - If settled cards lapse until the condition no longer holds, the drill stays available and blocked practice of the lapsed cards returns.
 
@@ -71,7 +72,11 @@ WHEN the user presses Again or submits a wrong typed answer, the study view SHAL
 
 - The grade saved is Again. **Changed:** if the user chooses "slip" on a typed answer, it is replaced by Hard, using the same mechanism as undo. A slip does not count towards settling a card, and does count towards a leech, so calling everything a slip hides nothing.
 - The corrected answer is recorded but is not a review and does not change scheduling.
+- "My answer was right" takes the grade back and leaves the grading to the user (D15).
+- A wrong choice on a card with options counts as a wrong typed answer here, except that a slip leaves its grade as it is.
+- Reloading or closing the window with the drawer open keeps the grade and records no step.
 - The step can be skipped, and the skip is recorded. **Changed:** the brief makes it compulsory; without a way out, a faulty card would block the session.
+- A slip on a card without a typed answer is recorded and leaves the grade as it is.
 - With no rule note on the card, the drawer shows the chapter's note, or only the comparison. It never calls a model during study.
 
 ### REQ-008 Leeches (event)
@@ -80,6 +85,7 @@ WHEN a card has at least 5 misses and an `S90` under 21 days, the scheduler SHAL
 - Choices: split into simpler cards, add a contrasting cue, attach a personal example, suspend.
 - All four work by hand without an AI key. AI suggestions are drafts to edit.
 - Reformulating sets the count back to zero, and from then on the card is flagged after 3 misses.
+- Memory lists the suspended cards. Each can be brought back from there or from its item, with the schedule it had. A card that left the course in an update is not listed and cannot be brought back.
 
 ### REQ-013 Personal optimisation (event)
 WHEN there are at least 300 usable reviews, again at 1,000, and then after each further 1,000, Memory settings SHALL offer to fit personal weights, and SHALL show log loss and RMSE for the current and the fitted weights before anything is saved.
@@ -108,6 +114,7 @@ WHEN a typed Finnish answer is checked, or generated Finnish is validated, the l
 - `ä` and `a`, and `ö` and `o`, are different letters. If they are the only difference, the drawer says so.
 - Case, outer spaces and final punctuation are ignored. Unicode is normalised to NFC.
 - If the analyser cannot load, listed answers still work.
+- When the user changes a card's answer, the old base word, grammar and rejected forms go with it. The accepted list starts again from the new answer, unless the user has changed the list too: then it is taken as written. A form the user adds to the list is no longer rejected.
 
 ### REQ-011 Registers and audio (event)
 WHEN a Finnish card or example is on screen, the app SHALL switch between standard and spoken with `R`, and play audio with `A` at normal speed and `Shift+A` at 0.80.
@@ -133,15 +140,25 @@ WHEN the user submits a phrase, sentence, Finnish word, grammar concept or link 
 - A concept gets: a note of at most 150 words, 2 contrasting pairs, and its likely confusion set.
 - At least 2 cards ask the user to produce language, not only recognise it.
 - Duplicate search works offline: exact, by lemma, and by similarity of text. **Changed:** meaning-based search through embeddings is used only when a provider that offers it is set up.
-- The user sees what kind of input was recognised and can change it.
+- The user sees what kind of input was recognised and can change it. The language of the cards follows, and what the user typed stays. **Added.**
+- A text of more than 5,000 characters is kept in the field and refused with its length, never cut. Taking up an open capture asks first if it would replace typed text. **Added.**
 - Finnish forms from a model go through the analyser. Those that fail are marked and not selected by default.
 - A failed or cancelled request keeps the typed text.
 - With no AI key, the same panel offers manual entry.
 
 ### REQ-012 Own chapters and decks (event)
-WHEN the user creates a chapter, concept or deck, the app SHALL store it in the same tables as the supplied content and make its cards available to scheduling, contrast drills and search at once.
+WHEN the user creates a chapter, concept or deck, the app SHALL store it in the same tables as the supplied content and make its cards available to scheduling and search at once, and to contrast drills as soon as REQ-005 allows.
 
 - Supplied content can be edited. A later content update never overwrites the user's edits; it offers them side by side.
+
+### REQ-027 Filters in the long lists (event) — added on 2026-12-23
+WHEN the user sets a level, a progress or an order on Finnish, Words or English, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
+
+- Level: A1 to C2. What has no level shows only under all levels.
+- Progress puts every chapter and item in exactly one of three: not started or not seen; in progress; settled, when everything studied in it has left Acquisition.
+- Order: as in the course or by the alphabet, or recently seen first, with the study day it was last reviewed. What has never been seen comes after, in the usual order.
+- A search puts the best match first unless recently seen first is chosen. A page that study or a filter has emptied gives way to the last one there is.
+- Filters work together with search and with a shown pack, and one button takes them all off.
 
 ### REQ-016 Hostile text (unwanted behaviour)
 IF captured or fetched text contains instructions aimed at a model, THEN the extraction service SHALL still treat it only as text to analyse.
@@ -176,7 +193,11 @@ The app SHALL export everything the user has made or done as JSON, notes and cha
 
 - The JSON export holds every table except the search indexes and the audio cache, which can be rebuilt. Imported into an empty database, it gives the same rows back, including schedules, logs, weights and settings.
 - Text that a spreadsheet would run as a formula is escaped in CSV.
-- An import only adds. Items that already exist are skipped, never updated. Replacing everything is what Restore is for.
+- Files up to 100 million characters are read, which is about 140,000 reviews. A longer history moves as a backup copy with `pnpm restore`.
+- An import leaves the settings as they are, unless nothing has been studied or made here yet. It then says that the file's settings and started chapters take their place.
+- An import only adds. Items that already exist are skipped, never updated. A card that exists here but has never been studied takes over its history from the file, so that moving to another computer loses nothing. Replacing everything is what Restore is for.
+- Two files help to make one that fits: instructions for any AI the user chooses, to turn the user's own file into a CSV for Vire, and a template to fill in by hand. The app itself sends nothing to an AI for this.
+- A CSV file whose first row names `word` and `meaning` may also have `level`, `note`, `example`, `spoken example` and `example meaning`, in any order. They become the card's level, note and example. A level such as `B1` alone counts as B1.1. IF one of these cannot be used, THEN the row is added without it and the preview says so. The two sides may be swapped in the preview, and the rest comes along. Rows whose word starts with `#` are left out and counted in the preview, and rows a spreadsheet left empty are ignored.
 - An import checks the whole file first, shows what it will add and skip, and then runs in one transaction.
 
 ### REQ-015 Offline and without keys (unwanted behaviour)
@@ -188,7 +209,7 @@ IF there is no API key, or no network, THEN the app SHALL keep study, manual edi
 The server SHALL listen on `127.0.0.1` only, SHALL refuse requests whose `Host` or `Origin` is not its own or that come from another site or local app, and SHALL never send an API key to the browser.
 
 - Exception: the app's own scripts, styles and fonts under `/assets/` are served without the check. They hold no data and no keys.
-- Keys and captured text appear in no log and no export. Tests look for a dummy key in client files, logs and exports.
+- Keys appear in no log and no export. Captured text appears in no log; the JSON export holds it, as REQ-014 asks. Tests look for a dummy key in client files, logs and exports.
 - Only `pnpm start` and the restore command open the real data folder. Development and tests use their own, and fail if pointed at it.
 
 ### REQ-020 Backups (event) — added
@@ -198,6 +219,9 @@ WHEN the app starts or first writes on a new study day, and before any migration
 - A copy is also refreshed when the app closes normally. No copy is ever replaced by one with fewer reviews.
 - IF the database is missing but copies or replaced files exist, THEN the app SHALL NOT start empty. It says so and gives the restore command. The same goes for a damaged database.
 - Restoring is possible from settings and with a command (`pnpm backups`, `pnpm restore <file>`). It first shows how many reviews are newer than the chosen copy.
+
+- IF the disk is full, THEN the app SHALL say so, say that saved reviews are safe, and not advise restoring a copy.
+- A migration runs on a copy first. IF it fails there, THEN the real database is not touched.
 
 ### REQ-023 Speed (ubiquitous) — added
 With 10,000 cards and 100,000 log rows, on the user's machine, 95% of reveals SHALL appear within 50 ms and 95% of grades SHALL show the next card within 100 ms.
@@ -237,6 +261,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-020 | T2.3, T4.8 | integration test: back up, damage, restore |
 | REQ-021 | T3.6 | unit with private addresses and redirects |
 | REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |
-| REQ-023 | T2.4, T5.1 | benchmark |
+| REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |
+| REQ-027 | T5.5 | unit, e2e `filters.spec.ts` |
 | REQ-025 | T2.6, T5.1 | axe, key sequences, screenshots |

@@ -566,6 +566,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minusta on hauskaa laulaa.",
+            "cue": null,
+            "gloss": "I think it’s fun to sing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Musta on hauskaa laulaa.",
+            "register": "spoken",
+            "accept": [
+              "Musta on hauskaa laulaa.",
+              "Mun mielestä on hauskaa laulaa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minusta on hauskaa laulaa.",
+                "spoken": "Musta on hauskaa laulaa.",
+                "regional": null,
+                "gloss": "I think it’s fun to sing."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -961,6 +993,40 @@
                 "bGloss": "You miss me."
               }
             },
+            "examples": [
+              {
+                "standard": "Minun on ikävä sinua.",
+                "spoken": "Mulla on ikävä sua.",
+                "regional": null,
+                "gloss": "I miss you."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mulla on ikävä sua.",
+            "cue": null,
+            "gloss": "I miss you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minun on ikävä sinua.",
+            "register": "standard",
+            "accept": [
+              "Minun on ikävä sinua.",
+              "Minulla on ikävä sinua.",
+              "Minulla on sinua ikävä.",
+              "Minun on sinua ikävä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Minun on ikävä sinua.",

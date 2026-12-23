@@ -16,9 +16,36 @@ const message = (result: ReturnType<typeof edit>) => (result.ok ? '' : result.me
 describe('card edit', () => {
   it('REQ-007 always accepts the answer that is shown', () => {
     const next = edit({ display: 'pöydän päällä' })
-    expect(next.ok && next.answer.accept).toEqual(['pöydän päällä', 'pöydällä'])
+    expect(next.ok && next.answer.accept).toEqual(['pöydän päällä'])
     const flip = edit({ display: 'on top of the table', accept: 'pöydällä' }, 'flip')
-    expect(flip.ok && flip.answer.accept).toEqual(['on top of the table', 'pöydällä'])
+    expect(flip.ok && flip.answer.accept).toEqual(['on top of the table'])
+  })
+
+  const taught = {
+    ...card,
+    answer: { ...card.answer, accept: ['pöydällä', 'pöydälläni'], features: { SIJAMUOTO: 'ulko_olento', NUMBER: 'singular' }, reject: [{ text: 'pöydässä', reason: 'Inside, not on.' }] },
+  }
+  const change = (changes: Partial<Record<EditField, string>>) => {
+    const next = readEdit(taught, (name) => ({ ...filled, accept: 'pöydällä\npöydälläni', ...changes })[name])
+    if (!next.ok) throw new Error(next.message)
+    return next.answer
+  }
+
+  it('REQ-010 a new answer leaves nothing of the old one behind', () => {
+    expect(change({ display: 'pöydälle' })).toMatchObject({ accept: ['pöydälle'], lemma: null, features: null, reject: [] })
+  })
+
+  it('REQ-010 a list the user has written in is taken as it stands', () => {
+    expect(change({ display: 'pöydälle', accept: 'pöydällä\npöydälleni' }).accept).toEqual(['pöydälle', 'pöydällä', 'pöydälleni'])
+  })
+
+  it('REQ-010 an edit that leaves the answer, or changes only its capitals, keeps what is known about it', () => {
+    expect(change({ note: 'My own rule' })).toEqual({ ...taught.answer, note: { text: 'My own rule', contrast: null } })
+    expect(change({ display: 'Pöydällä' })).toMatchObject({ lemma: 'pöytä', features: taught.answer.features, reject: taught.answer.reject, accept: ['Pöydällä', 'pöydällä', 'pöydälläni'] })
+  })
+
+  it('REQ-010 a form the user starts to accept is no longer refused', () => {
+    expect(change({ accept: 'pöydällä\npöydässä' })).toMatchObject({ accept: ['pöydällä', 'pöydässä'], reject: [] })
   })
 
   it('REQ-007 refuses a typed card that could never be answered, and says why', () => {

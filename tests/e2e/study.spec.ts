@@ -1,5 +1,5 @@
 /** Whole sessions: by keyboard, by touch, answer checking and undo. */
-import { expect, field, finished, grades, gradeSaved, logs, openReview, prompt, query, reveal, schedule, test, undoButton } from './helpers'
+import { answer, answerWith, drawer, expect, field, finished, grades, gradeSaved, logs, openReview, prompt, query, reveal, schedule, test, undoButton } from './helpers'
 
 test('REQ-017 REQ-018 a whole session from the keyboard', async ({ page, app }) => {
   await page.goto(app.url)
@@ -12,10 +12,10 @@ test('REQ-017 REQ-018 a whole session from the keyboard', async ({ page, app }) 
   await expect(field(page)).toHaveValue('1234zen?[ äöåÄÖ')
   await expect(page.getByRole('dialog')).toHaveCount(0)
 
-  await reveal(page, 'pöydässä')
-  await expect(page.getByRole('region', { name: /^Answer/ })).toBeFocused()
-  await expect(page.getByText('This is the inessive')).toBeVisible()
-  await expect(page.getByRole('button', { name: /^Again.*suggested/ })).toBeVisible()
+  await answerWith(page, 'pöydällä')
+  await expect(answer(page)).toBeFocused()
+  await expect(answer(page)).toContainText('Matches')
+  await expect(grades(page)).toBeVisible()
 
   // Only the top layer hears shortcuts.
   await page.keyboard.press('?')
@@ -23,7 +23,7 @@ test('REQ-017 REQ-018 a whole session from the keyboard', async ({ page, app }) 
   for (const key of ['1', '3', 'z', 'e', 'n']) await page.keyboard.press(key)
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
-  await expect(page.getByRole('region', { name: /^Answer/ })).toBeFocused()
+  await expect(answer(page)).toBeFocused()
   expect(logs(app.dir)).toHaveLength(0)
 
   let count = 0
@@ -82,20 +82,42 @@ test('REQ-001 REQ-002 undo steps back to the start and restores every card exact
   expect(logs(app.dir)).toHaveLength(keys.length)
 })
 
+test('REQ-007 REQ-010 a wrong typed answer saves Again and opens the drawer, which is the only layer that hears keys', async ({ page, app }) => {
+  await openReview(page, app.url)
+  await answerWith(page, 'pöydässä')
+  await expect(drawer(page)).toBeVisible()
+  await expect(drawer(page).getByRole('region', { name: 'What was expected' })).toBeFocused()
+  await expect(drawer(page)).toContainText('This is the inessive')
+  expect(logs(app.dir).map((l) => [l.rating, l.undone])).toEqual([[1, 0]])
+  for (const key of ['?', 'e', 'n', 'd', 'r', '[', 'Space']) await page.keyboard.press(key)
+  await expect(page.getByRole('dialog')).toHaveCount(1)
+  await expect(drawer(page)).toBeVisible()
+  await page.keyboard.press('Escape')
+  await expect(drawer(page)).toHaveCount(0)
+  expect(logs(app.dir)).toHaveLength(1)
+})
+
 test('REQ-010 listed answers, near misses and Unicode', async ({ page, app }) => {
   await openReview(page, app.url)
   await expect(prompt(page)).toContainText('Kirja on')
+  for (const typed of ['  PÖYDÄLLÄ. ', 'po\u0308yda\u0308lla\u0308']) {
+    await answerWith(page, typed)
+    await expect(answer(page)).toContainText('Matches')
+    expect(logs(app.dir)).toHaveLength(0)
+    await page.reload()
+  }
   const tries: [string, RegExp][] = [
-    ['  PÖYDÄLLÄ. ', /Matches/],
-    ['po\u0308yda\u0308lla\u0308', /Matches/],
     ['pöydälla', /Only the dots differ/],
     ['pöytällä', /Expected/],
     ['pöydässä', /This is the inessive/],
   ]
   for (const [typed, seen] of tries) {
-    await reveal(page, typed)
-    await expect(page.getByRole('region', { name: /^Answer/ })).toContainText(seen)
-    await page.reload()
+    await answerWith(page, typed)
+    await expect(drawer(page)).toContainText(seen)
+    // Undo brings the same card back for the next try.
+    await page.keyboard.press('z')
+    await expect(page.getByText('Grade undone.')).toBeVisible()
+    await expect(prompt(page)).toContainText('Kirja on')
   }
-  expect(logs(app.dir)).toHaveLength(0)
+  expect(logs(app.dir).map((l) => [l.rating, l.undone])).toEqual(tries.map(() => [1, 1]))
 })

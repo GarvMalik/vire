@@ -48,6 +48,8 @@ vs: nimesi | your name, standard | sun nimi | your name, spoken | remark
 > flip | Mikä nimenne on? | What is your name? (polite, to one person)
 rule: *-nne* is the ending for *te*, which is also the polite form of address.
 vs: nimesi | your, one person you address as *sinä* | nimenne | your, several people or politely | remark
+> register | Mikä sun nimi on? | Mikä nimesi on? / Mikä sinun nimesi on? / Mikä on nimesi? / Mikä on sinun nimesi?
+to: standard
 
 # puhelimeni | puhelin | concept | - | A2.2 | My phone: the ending on the stem
 nuance: Words that hide their stem show it here: *huone : huoneeni*, *vieras : vieraani*.
@@ -58,6 +60,8 @@ no: puhelinni = The ending goes on the stem, *puhelime-*, even in the basic form
 no: puhelimenni = No *-n* stands before *-ni*.
 rule: Even where the case is the basic form, the possessive takes the stem of the other cases.
 vs: puhelin : puhelimeni | my phone | huone : huoneeni | my room
+> register | Puhelimeni on rikki. | Mun puhelin on rikki.
+to: spoken
 
 # autossamme | auto | concept | - | A2.2 | In our car: case first, owner last
 nuance: The reverse of English, where ‘in’ and ‘our’ come before the noun.
@@ -68,6 +72,8 @@ no: autommessa = The case ending comes first and the owner last.
 no: autossa = This is ‘in the car’, with no owner.
 rule: Stem, case, owner, in that order.
 vs: autossamme | in our car | autostamme | out of our car
+> register | Avaimet on meiän autossa. | Avaimet ovat autossamme. / Avaimet ovat meidän autossamme.
+to: standard
 
 # laukkuuni | laukku | word | noun | A1.2 | bag
 nuance: The illative loses its *-n* but keeps the long vowel.
@@ -80,6 +86,8 @@ no: laukkuni = With a short *u* this is ‘my bag’, not ‘into my bag’.
 no: laukussani = This is where the wallet is now. Putting takes ‘into’.
 rule: Only the vowel length separates *laukkuni*, ‘my bag’, from *laukkuuni*, ‘into my bag’.
 vs: laukkuuni | into my bag | laukussani | in my bag
+> register | Laitoin lompakon laukkuuni. | Mä laitoin lompakon mun laukkuun.
+to: spoken
 
 # takkinsa | takki | word | noun | A1.1 | coat, jacket
 nuance: *Kk* weakens in *takin* but not in *takkini* and *takkinsa*.
@@ -127,6 +135,8 @@ no: mielessäni = This is ‘in my mind’, in thought.
 no: mieleni = This is ‘my mind’, with no case for ‘from’.
 rule: An opinion is seen ‘from’ someone’s mind: *mielestäni*, *mielestäsi*, *mielestämme*.
 vs: mielestäni | in my opinion, standard | mun mielestä | in my opinion, spoken | remark
+> register | Mun mielestä se on liian kallis. | Mielestäni se on liian kallis. / Minun mielestäni se on liian kallis. / Se on mielestäni liian kallis. / Se on minun mielestäni liian kallis. / Minusta se on liian kallis.
+to: standard
 
 # kanssani | kanssa | word | postposition | A1.3 | with
 nuance: Words such as *kanssa*, *takana* and *luona* take the ending when their noun is a pronoun: *kanssani*, *takanasi*, *luonamme*.
@@ -137,3 +147,5 @@ no: kanssa minun = The pronoun comes before *kanssa*, and *kanssa* takes the end
 rule: *Minun kanssani* and *kanssani* are both right. With a noun there is no ending: *ystävän kanssa*.
 vs: kanssani | with me, standard | mun kanssa | with me, spoken | remark
 form: *kanssa* with *-ni*
+> register | Tuletko kanssani kävelylle? | Tuutsä mun kanssa kävelylle? / Tuuks sä mun kanssa kävelylle? / Tuutko sä mun kanssa kävelylle?
+to: spoken

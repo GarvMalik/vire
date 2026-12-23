@@ -1,6 +1,6 @@
 # Vire tasks
 
-Status: approved at Gate 1 on 2026-12-23. Phase 2 (T2.1 to T2.9) is done, and the user passed its checkpoint on 2026-12-23. Phase 3 is done and waits for the user's checkpoint. Phase 4 has not started.
+Status: approved at Gate 1 on 2026-12-23. Phase 2 (T2.1 to T2.9) is done, and the user passed its checkpoint on 2026-12-23. Phase 3 is done; the user started Phase 4 after it. Phase 4 (T4.1 to T4.11) is done, and the user approved it on 2026-12-23. Phase 5 started on 2026-12-23.
 
 **Where Phase 3 stands (2026-12-23).**
 
@@ -59,7 +59,7 @@ Order: T3.1 → (T3.2, T3.6, T3.7) → T3.10 → (T3.3, T3.4, T3.5, T3.11) → T
 
 ## Phase 4: adaptive testing and memory
 
-Order: (T4.1, T4.5, T4.6, T4.8) → T4.10 → (T4.2, T4.3, T4.4, T4.7) → T4.9. **qa** writes journeys (b) to (e) meanwhile, so the interface tasks have them to pass.
+Built 2026-12-23, audited, and all 14 findings fixed. Open: an import into Anki desktop (T4.8), a screen reader, sound and a real phone have not been tried. Order: (T4.1, T4.5, T4.6, T4.8, T4.10, T4.11) → (T4.2, T4.3, T4.4, T4.7) → T4.9. **qa** writes journeys (b) to (e) meanwhile, so the interface tasks have them to pass.
 
 | Id | Owner | Task | REQ | Done when |
 |---|---|---|---|---|
@@ -72,9 +72,12 @@ Order: (T4.1, T4.5, T4.6, T4.8) → T4.10 → (T4.2, T4.3, T4.4, T4.7) → T4.9.
 | T4.7 | ui | Memory view with four figures, own chapters and decks, optimiser, export, import and restore screens | 003, 012, 013, 014, 020 | Chart text summaries match the data; e2e path (d) |
 | T4.8 | srs | Export and import: JSON, Markdown, CSV, Anki text | 014, 020 | JSON round trip is identical; a file imports into Anki desktop |
 | T4.10 | ai | Server functions for contrast sessions, remediation, leech actions, statistics, optimiser, own chapters, export, import, restore | 005, 007, 008, 012 to 014, 020 | Inputs validated; each has a test |
+| T4.11 | ling | Register and sentence upgrade cards, which the course lacked | 006, 011 | At least 80 and 60, read by a second reader; no existing card moves |
 | T4.9 | qa | Audit | | No P0 or P1 open |
 
 ## Phase 5: audit and finish
+
+Known and left as it is, all P3: with doubled text on a phone some drop-downs cut their text and the bottom bar grows tall (QA5-06). Not tried by anyone: a disk that is really full, Safari, a real phone, a screen reader, how the voices sound, AI suggestions with a real key, the instructions for an AI in a real AI chat, and an import into Anki desktop. No Finnish speaker has read the course.
 
 Order: (T5.1, T5.2) → T5.3, repeated until clean → T5.4
 
@@ -83,6 +86,8 @@ Order: (T5.1, T5.2) → T5.3, repeated until clean → T5.4
 | T5.1 | qa | All six acceptance gates in full, 24 screenshots (6 views × 2 sizes × 2 themes) looked at one by one, benchmark | Report in `docs/qa-report.md` |
 | T5.2 | sec | Security and data-loss review | Report returned |
 | T5.3 | owners | Fix, then the same auditor checks again | No P0 or P1 open; every P2 fixed or listed |
+| T5.5 | orch | Filters by level, progress and order on Finnish, Words and English (REQ-027), asked for by the user during this phase | Unit and e2e tests; seen at 320, 390 and 1440px; the auditor has checked it |
+| T5.6 | orch | Asked for by the user during this phase: two files under Import that help to make one that fits, with level, note and examples (REQ-014), and icons in the bottom bar and on a few buttons | Unit and e2e tests; the auditor has checked it |
 | T5.4 | orch | README with setup, backup and keys; final requirement-by-requirement check | Every REQ has a passing test or is listed as not met |
 
 ## Content manifest

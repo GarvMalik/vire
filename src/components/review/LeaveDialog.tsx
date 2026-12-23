@@ -9,6 +9,8 @@ export function LeaveDialog({ failed, onAnswer }: { failed: Failed; onAnswer: (l
       <p id="leave-unsaved" className="type-body">
         {failed.kind === 'undo' ? (
           'The undo may not have gone through.'
+        ) : failed.kind === 'step' ? (
+          'The step after that grade may not be saved.'
         ) : (
           <>
             {GRADE_WORDS[failed.grade]} for <span lang={failed.lang}>{failed.word}</span> may not be saved. If it is not, the card stays due.

@@ -278,6 +278,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä meen hakeen lapset koulusta.",
+            "cue": null,
+            "gloss": "I’m going to pick the children up from school."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Menen hakemaan lapset koulusta.",
+            "register": "standard",
+            "accept": [
+              "Menen hakemaan lapset koulusta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen hakemaan lapset koulusta.",
+                "spoken": "Mä meen hakeen lapset koulusta.",
+                "regional": null,
+                "gloss": "I’m going to pick the children up from school."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -517,6 +548,38 @@
                 "spoken": "Lääkäri kielsi mua nostamasta mitään painavaa.",
                 "regional": null,
                 "gloss": "The doctor told me not to lift anything heavy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tulen juuri uimasta.",
+            "cue": null,
+            "gloss": "I’ve just been swimming."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä tuun just uimasta.",
+            "register": "spoken",
+            "accept": [
+              "Mä tuun just uimasta.",
+              "Mä tuun juuri uimasta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulen juuri uimasta.",
+                "spoken": "Mä tuun just uimasta.",
+                "regional": null,
+                "gloss": "I’ve just been swimming."
               }
             ]
           }

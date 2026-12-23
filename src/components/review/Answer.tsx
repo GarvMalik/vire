@@ -3,6 +3,7 @@ import type { Example, Register, RuleNote } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
 import { Registers } from '../Registers'
 import { useSettings } from '../shell/settings'
+import { differs } from '../remediation/words'
 import { Forms, Gloss } from './Forms'
 import { promptType } from './format'
 import type { Typed } from './machine'
@@ -13,13 +14,28 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
   const { regionalNotes } = useSettings()
   const regional = regionalNotes ? answer.examples.flatMap((e) => (e.regional ? [e.regional] : [])) : []
 
+  // A rewrite shows every model answer, and a register card the other accepted sentences.
+  const listed = card.mode === 'upgrade' || card.mode === 'register'
+  const models = listed ? [...new Set([answer.display, ...answer.accept])] : [answer.display]
+  const others = models.slice(1)
+  // The two registers of the sentence in the question, side by side.
+  const pair: Example | null =
+    card.mode === 'register' && answer.register
+      ? answer.register === 'spoken'
+        ? { standard: card.prompt.text, spoken: answer.display, regional: null, gloss: null }
+        : { standard: answer.display, spoken: card.prompt.text, regional: null, gloss: null }
+      : null
+  const examples = pair ? answer.examples.filter((e) => e.standard !== pair.standard) : answer.examples
+
   return (
     <>
       <div ref={ref} tabIndex={-1} data-quiet-focus role="region" aria-labelledby="answer-label answer-text">
         <span id="answer-label" className="sr-only">
           Answer
         </span>
-        {typed ? (
+        {card.mode === 'upgrade' ? (
+          <Rewrite card={card} typed={typed} models={models} />
+        ) : typed ? (
           <Comparison card={card} typed={typed} />
         ) : (
           <>
@@ -30,10 +46,25 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
           </>
         )}
       </div>
+      {card.mode === 'register' && others.length > 0 && (
+        <div className="mt-4">
+          <p className="type-data text-ink-subtle">Also accepted</p>
+          {others.map((text) => (
+            <p key={text} lang={answer.lang} className="type-reading">
+              {text}
+            </p>
+          ))}
+        </div>
+      )}
+      {pair && (
+        <div className="mt-8 border-t border-border pt-4">
+          <Registers example={pair} lang={card.track} active={register} />
+        </div>
+      )}
       {answer.note && <Note note={answer.note} lang={card.track} />}
-      {answer.examples.length > 0 && (
+      {examples.length > 0 && (
         <div className="mt-8 flex flex-col gap-6">
-          {answer.examples.map((example) => (
+          {examples.map((example) => (
             <Pair key={example.standard} example={example} lang={card.track} register={register} />
           ))}
         </div>
@@ -53,21 +84,48 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
   )
 }
 
-/** What was typed above what was expected, on one left edge. */
+/** The learner's version above the model answers. No verdict: the learner grades. */
+function Rewrite({ card, typed, models }: { card: StudyCard; typed: Typed | null; models: string[] }) {
+  const { answer } = card
+  return (
+    <>
+      {typed && (
+        <div className="mb-6">
+          <p className="type-data text-ink-subtle">Your version</p>
+          <p lang={answer.lang} className="whitespace-pre-wrap type-reading">
+            {typed.text}
+          </p>
+        </div>
+      )}
+      <p className="type-data text-ink-subtle">{models.length === 1 ? 'Model answer' : 'Model answers'}</p>
+      <ul id="answer-text" className="flex flex-col gap-3">
+        {models.map((text) => (
+          <li key={text} lang={answer.lang} className="type-reading">
+            {text}
+          </li>
+        ))}
+      </ul>
+      {answer.form && <FormLine text={answer.form} lang={card.track} />}
+    </>
+  )
+}
+
+/** What was typed or picked above what was expected, on one left edge. */
 function Comparison({ card, typed }: { card: StudyCard; typed: Typed }) {
   const { answer } = card
   const match = typed.check?.verdict === 'match'
   const other = match && typed.check?.matched !== answer.display
+  const found = typed.check?.comparison
   const remark = !typed.check
     ? 'The answer could not be checked. Compare the two yourself.'
     : other
       ? 'Your form is also accepted.'
-      : typed.check.reason
+      : (typed.check.reason ?? (found?.kind === 'register' ? differs(card, found.label) : null))
   return (
     <>
       <dl className="flex flex-col gap-4 sm:grid sm:grid-cols-answer sm:items-baseline sm:gap-x-6 sm:gap-y-3">
         <div className="sm:contents">
-          <dt className="type-data text-ink-subtle">You wrote</dt>
+          <dt className="type-data text-ink-subtle">{typed.how === 'chosen' ? 'You chose' : 'You wrote'}</dt>
           <dd lang={answer.lang} className="type-reading">
             {typed.text}
           </dd>
@@ -80,7 +138,7 @@ function Comparison({ card, typed }: { card: StudyCard; typed: Typed }) {
         </div>
         <div className="sm:contents">
           <dt className="type-data text-ink-subtle sm:mt-3">{match && !other ? 'Matches' : other ? 'Model answer' : 'Expected'}</dt>
-          <dd id="answer-text" lang={answer.lang} className="type-headword sm:mt-3">
+          <dd id="answer-text" lang={answer.lang} className={`sm:mt-3 ${card.mode === 'register' ? 'type-reading' : 'type-headword'}`}>
             {answer.display}
           </dd>
         </div>
@@ -99,7 +157,7 @@ function FormLine({ text, lang }: { text: string; lang: StudyCard['track'] }) {
   )
 }
 
-function Note({ note, lang }: { note: RuleNote; lang: StudyCard['track'] }) {
+export function Note({ note, lang }: { note: RuleNote; lang: StudyCard['track'] }) {
   return (
     <div className="mt-6">
       <p className="max-w-measure type-body">

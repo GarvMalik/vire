@@ -4,18 +4,25 @@
  */
 /* eslint-disable @typescript-eslint/no-unused-vars -- every operation has the shape (db, input, now), used or not */
 import { and, eq, isNull, sql, type SQL } from 'drizzle-orm'
-import type { z } from 'zod'
+import { v7 as uuidv7 } from 'uuid'
+import { z } from 'zod'
 import { CardAnswer, CardPrompt, type Cefr, type Track } from '../lib/shared/card'
 import { ChapterBody, type Domain, type NoteKind, type ReviewStatus } from '../lib/shared/content'
 import {
   ChooseVersionInput,
+  CreateCollectionInput,
   IdInput,
   ListNotesInput,
   MarkDoubtInput,
+  MembershipInput,
+  SaveSetInput,
+  UpdateCollectionInput,
   PAGE_SIZE,
   StartCollectionInput,
   type ChapterView,
   type CollectionSummary,
+  type Filters,
+  type ConfusionSetView,
   type DoubtfulHit,
   type NoteHit,
   type NoteList,
@@ -26,7 +33,7 @@ import type { SchedulerState } from '../lib/shared/scheduling'
 import type { Scheduler } from '../lib/srs/scheduler'
 import { stageOf } from '../lib/srs/stage'
 import { applyPending } from './content.server'
-import { NoteData, PackBody, PendingUpdate, readJson } from './json.server'
+import { NoteData, PackBody, PendingUpdate, readJson, writeJson } from './json.server'
 import type { Db } from './open.server'
 import * as repo from './repo.server'
 import { badInput, guard as guardFor, schedulerFor } from './service.server'
@@ -65,6 +72,15 @@ async function summaries(conn: repo.Conn, id?: string): Promise<(CollectionSumma
         WHERE c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${repo.studied} ${one}`,
     ['collectionId', 'state', 'stability', 'stabilityFast', 'difficulty', 'successDays', 'firstRating'],
   )
+  const seen = new Map(
+    (
+      await conn.all<{ id: string; seenAt: number }>(sql`
+        SELECT cn.collection_id AS id, max(c.last_review_at) AS seenAt
+        FROM collection_notes cn JOIN notes n ON n.id = cn.note_id JOIN cards c ON c.note_id = n.id
+        WHERE c.last_review_at IS NOT NULL AND c.deleted_at IS NULL AND n.deleted_at IS NULL ${one}
+        GROUP BY cn.collection_id`)
+    ).map((r) => [r.id, r.seenAt]),
+  )
   const { scheduler } = await schedulerFor(conn)
   const counts = new Map<string, { settled: number; total: number }>()
   for (const card of cards) {
@@ -83,6 +99,7 @@ async function summaries(conn: repo.Conn, id?: string): Promise<(CollectionSumma
     cefr: r.cefr as Cefr | null,
     started: r.startedAt !== null,
     ...(counts.get(r.id) ?? { settled: 0, total: 0 }),
+    seenAt: seen.get(r.id) ?? null,
     body: r.body,
   }))
 }
@@ -99,7 +116,8 @@ export function getChapter(db: Db, input: { id: string }, _now: number): Promise
     if (!parsed.success) return badInput()
     const [found] = await summaries(db.orm, parsed.data.id)
     if (!found) return noCollection()
-    const body = found.body === null || found.kind === 'deck' ? null : readJson(ChapterBody, found.body)
+    const schema = found.key === null ? OwnChapterBody : ChapterBody
+    const body = found.body === null || found.kind === 'deck' ? null : readJson(schema, found.body)
     const intro = found.body === null || found.kind === 'chapter' ? null : readJson(PackBody, found.body).intro
     const related: ChapterView['related'] = []
     for (const { key } of body?.confusedWith ?? []) {
@@ -135,6 +153,148 @@ export function startCollection(db: Db, input: { id: string; started: boolean },
   })
 }
 
+// ---- the user's own chapters and decks (REQ-012) ----
+
+/** A chapter of the user's own has its idea and no sections, which a supplied chapter must have. */
+export const OwnChapterBody = ChapterBody.extend({ sections: z.array(ChapterBody.shape.sections.element).max(8) })
+
+const ownBody = (kind: 'chapter' | 'deck', text: string | null): string | null => {
+  if (!text) return null
+  return kind === 'deck' ? writeJson(PackBody, { intro: text }) : writeJson(OwnChapterBody, { idea: text, sections: [], confusedWith: [] })
+}
+
+const summaryOf = async (conn: repo.Conn, id: string): Promise<Result<CollectionSummary>> => {
+  const [found] = await summaries(conn, id)
+  return found ? ok(summary(found)) : noCollection()
+}
+
+/** Made at the end of the order, and started from birth. */
+export function createCollection(db: Db, input: z.input<typeof CreateCollectionInput>, now: number): Promise<Result<CollectionSummary>> {
+  return guard(async () => {
+    const parsed = CreateCollectionInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { kind, track, title, cefr, text } = parsed.data
+    const id = uuidv7()
+    await db.write(now, () =>
+      db.orm.run(sql`
+        INSERT INTO collections (id, kind, track, title, cefr, body, origin, started_at, position)
+        SELECT ${id}, ${kind}, ${track}, ${title}, ${cefr}, ${ownBody(kind, text)}, 'user', ${now}, coalesce(max(position), 0) + 1 FROM collections
+      `),
+    )
+    return summaryOf(db.orm, id)
+  })
+}
+
+export function updateCollection(db: Db, input: z.input<typeof UpdateCollectionInput>, now: number): Promise<Result<CollectionSummary>> {
+  return guard(async () => {
+    const parsed = UpdateCollectionInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id, title, cefr, text } = parsed.data
+    const refused = await db.write(now, async () => {
+      const found = await db.orm.select().from(t.collections).where(eq(t.collections.id, id)).get()
+      if (!found) return noCollection()
+      if (found.origin !== 'user') return fail('invalid', 'Supplied chapters and decks cannot be renamed.')
+      await db.orm
+        .update(t.collections)
+        .set({ title, cefr, body: ownBody(found.kind, text), editedAt: now })
+        .where(eq(t.collections.id, id))
+      return null
+    })
+    return refused ?? summaryOf(db.orm, id)
+  })
+}
+
+/**
+ * Puts a note in a chapter or deck, or takes it out. A supplied note's place among the supplied
+ * chapters follows the content, which the next update would put back, so that is refused.
+ */
+export function setMembership(db: Db, input: z.input<typeof MembershipInput>, now: number): Promise<Result<NoteView>> {
+  return guard(async () => {
+    const parsed = MembershipInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { noteId, collectionId, member } = parsed.data
+    const refused = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const note = await tx
+          .select()
+          .from(t.notes)
+          .where(and(eq(t.notes.id, noteId), isNull(t.notes.deletedAt)))
+          .get()
+        if (!note) return noNote()
+        const collection = await tx.select().from(t.collections).where(eq(t.collections.id, collectionId)).get()
+        if (!collection) return noCollection()
+        const held = await tx.select().from(t.collectionNotes).where(eq(t.collectionNotes.noteId, noteId))
+        if (held.some((m) => m.collectionId === collectionId) === member) return null
+        if (note.contentKey !== null && collection.contentKey !== null)
+          return fail('invalid', 'A supplied item stays in the supplied chapters it came in. Use a chapter or deck of your own.')
+        if (member) {
+          if (note.track !== collection.track) return fail('invalid', 'The item and the chapter or deck are in different languages.')
+          await tx.run(sql`
+            INSERT INTO collection_notes (collection_id, note_id, position)
+            SELECT ${collectionId}, ${noteId}, coalesce(max(position), -1) + 1 FROM collection_notes WHERE collection_id = ${collectionId}
+          `)
+        } else {
+          if (held.length === 1) return fail('invalid', 'This is the only chapter or deck the item is in. Add it to another first.')
+          await tx.delete(t.collectionNotes).where(and(eq(t.collectionNotes.collectionId, collectionId), eq(t.collectionNotes.noteId, noteId)))
+        }
+        return null
+      }),
+    )
+    return refused ?? viewOf(db.orm, noteId)
+  })
+}
+
+// ---- confusion sets ----
+
+async function setViews(conn: repo.Conn): Promise<ConfusionSetView[]> {
+  const members = await conn.all<{ setId: string; id: string; title: string }>(sql`
+    SELECT m.set_id AS setId, coalesce(col.id, n.id) AS id, coalesce(col.title, n.lemma) AS title
+    FROM confusion_members m LEFT JOIN collections col ON col.id = m.collection_id LEFT JOIN notes n ON n.id = m.note_id
+    ORDER BY col.position, m.rowid
+  `)
+  return (await repo.confusionSets(conn)).map((set) => ({
+    id: set.id,
+    title: set.title,
+    origin: set.contentKey === null ? ('user' as const) : ('supplied' as const),
+    members: members.filter((m) => m.setId === set.id).map(({ id, title }) => ({ id, title })),
+  }))
+}
+
+export function listConfusionSets(db: Db, _input: unknown, _now: number): Promise<Result<ConfusionSetView[]>> {
+  return guard(async () => ok(await setViews(db.orm)))
+}
+
+/** Makes or changes a set of the user's own. Its members are chapters and decks. */
+export function saveConfusionSet(db: Db, input: z.input<typeof SaveSetInput>, now: number): Promise<Result<ConfusionSetView[]>> {
+  return guard(async () => {
+    const parsed = SaveSetInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id, title } = parsed.data
+    const members = [...new Set(parsed.data.members)]
+    if (members.length < 2) return fail('invalid', 'A set needs at least two different chapters or decks.')
+    const refused = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        for (const member of members) {
+          const found = await tx.select({ id: t.collections.id }).from(t.collections).where(eq(t.collections.id, member)).get()
+          if (!found) return noCollection()
+        }
+        const setId = id ?? uuidv7()
+        if (id === null) await tx.insert(t.confusionSets).values({ id: setId, title })
+        else {
+          const set = await tx.select().from(t.confusionSets).where(eq(t.confusionSets.id, id)).get()
+          if (!set) return fail('not_found', 'That set does not exist.')
+          if (set.contentKey !== null) return fail('invalid', 'Supplied sets cannot be changed.')
+          await tx.update(t.confusionSets).set({ title }).where(eq(t.confusionSets.id, id))
+          await tx.delete(t.confusionMembers).where(eq(t.confusionMembers.setId, id))
+        }
+        for (const collectionId of members) await tx.insert(t.confusionMembers).values({ setId, collectionId })
+        return null
+      }),
+    )
+    return refused ?? ok(await setViews(db.orm))
+  })
+}
+
 // ---- notes ----
 
 type HitRow = {
@@ -146,6 +306,7 @@ type HitRow = {
   cefr: Cefr | null
   reviewStatus: ReviewStatus
   doubtful: number
+  seenAt: number | null
   doubtNote: string | null
   authorDoubt: string | null
 }
@@ -154,7 +315,8 @@ type HitRow = {
 const hits = (conn: repo.Conn, from: SQL): Promise<HitRow[]> =>
   conn.all<HitRow>(sql`
     SELECT n.id, n.track, n.kind, n.lemma, json_extract(n.data, '$.gloss') AS gloss, n.cefr,
-           n.review_status AS reviewStatus, n.doubt_note IS NOT NULL AS doubtful, n.doubt_note AS doubtNote,
+           n.review_status AS reviewStatus, n.doubt_note IS NOT NULL AS doubtful,
+           (SELECT max(c.last_review_at) FROM cards c WHERE c.note_id = n.id AND c.deleted_at IS NULL) AS seenAt, n.doubt_note AS doubtNote,
            CASE WHEN n.origin = 'supplied' THEN n.author_doubt END AS authorDoubt
     ${from}
   `)
@@ -162,17 +324,14 @@ const hits = (conn: repo.Conn, from: SQL): Promise<HitRow[]> =>
 const toHit = ({ doubtNote: _doubtNote, authorDoubt: _authorDoubt, doubtful, ...rest }: HitRow): NoteHit => ({ ...rest, doubtful: doubtful === 1 })
 
 /** The notes of `ids` that are there, in the order of `ids`. */
-export const noteHits = async (conn: repo.Conn, ids: readonly string[]): Promise<NoteHit[]> => (await filtered(conn, ids, null, null)).map(toHit)
+export const noteHits = async (conn: repo.Conn, ids: readonly string[]): Promise<NoteHit[]> => (await filtered(conn, ids, sql``)).map(toHit)
 
 /** The notes of `ids`, in their order, that are there and pass the filters. */
-function filtered(conn: repo.Conn, ids: readonly string[], track: Track | null, collectionId: string | null): Promise<HitRow[]> {
-  const inTrack = track === null ? sql`` : sql`AND n.track = ${track}`
-  const inCollection =
-    collectionId === null ? sql`` : sql`AND EXISTS (SELECT 1 FROM collection_notes cn WHERE cn.note_id = n.id AND cn.collection_id = ${collectionId})`
+function filtered(conn: repo.Conn, ids: readonly string[], only: SQL): Promise<HitRow[]> {
   return hits(
     conn,
     sql`FROM json_each(${JSON.stringify(ids)}) q CROSS JOIN notes n ON n.id = q.value
-        WHERE n.deleted_at IS NULL ${inTrack} ${inCollection} ORDER BY q.key`,
+        WHERE n.deleted_at IS NULL ${only} ORDER BY q.key`,
   )
 }
 
@@ -199,8 +358,7 @@ const folded = sql.raw(
 async function search(
   conn: repo.Conn,
   query: string,
-  track: Track | null,
-  collectionId: string | null,
+  only: SQL,
 ): Promise<{ rows: HitRow[]; folded: boolean }> {
   const text = query.normalize('NFC').replaceAll('\0', ' ')
   const tokens = text.split(/\s+/u).filter((token) => /[\p{L}\p{N}]/u.test(token))
@@ -211,7 +369,7 @@ async function search(
   if (tokens.every((token) => [...token].length >= 3))
     for (const id of await matching(conn, 'search_parts', tokens.map(quoted).join(' '))) ids.add(id)
 
-  const exact = await filtered(conn, [...ids], track, collectionId)
+  const exact = await filtered(conn, [...ids], only)
   if (exact.length > 0) {
     const wanted = text.toLowerCase()
     const same = (row: HitRow) => Number(row.lemma.toLowerCase() === wanted)
@@ -225,29 +383,60 @@ async function search(
   const loose = await conn.all<{ id: string }>(
     sql`SELECT n.id FROM notes n WHERE n.deleted_at IS NULL AND ${sql.join(conditions, sql` AND `)} ORDER BY length(n.lemma), n.lemma, n.id`,
   )
-  const rows = await filtered(conn, loose.map((r) => r.id), track, collectionId)
+  const rows = await filtered(conn, loose.map((r) => r.id), only)
   return { rows, folded: rows.length > 0 }
+}
+
+/**
+ * The ids of the notes that are in one state of progress, as SQL on `n` (REQ-027). Whether a card is
+ * settled depends on S90, which SQL cannot work out, so the seen cards are read. Suspended cards count
+ * as seen, but not towards settled.
+ */
+async function ofProgress(conn: repo.Conn, progress: Filters['progress']): Promise<SQL> {
+  if (progress === null) return sql``
+  if (progress === 'new') return sql`AND NOT EXISTS (SELECT 1 FROM cards c WHERE c.note_id = n.id AND c.deleted_at IS NULL AND c.state <> 0)`
+  const cards = await repo.packed<Omit<CardStanding, 'collectionId'> & { noteId: string; counts: number }>(
+    conn,
+    sql`SELECT json_group_array(json_array(c.note_id, c.state, c.stability, c.stability_fast, c.difficulty, c.success_days, c.first_rating, c.suspended_at IS NULL AND ${repo.studied})) AS rows
+        FROM cards c
+        WHERE c.deleted_at IS NULL AND c.note_id IN (SELECT note_id FROM cards WHERE state <> 0 AND deleted_at IS NULL)`,
+    ['noteId', 'state', 'stability', 'stabilityFast', 'difficulty', 'successDays', 'firstRating', 'counts'],
+  )
+  const { scheduler } = await schedulerFor(conn)
+  // Undefined while only cards that do not count have come by.
+  const settled = new Map<string, boolean | undefined>()
+  for (const card of cards) {
+    const before = settled.get(card.noteId)
+    settled.set(card.noteId, card.counts ? before !== false && isSettled(scheduler, { ...card, collectionId: '' }) : before)
+  }
+  const ids = [...settled].filter(([, all]) => (all ?? false) === (progress === 'settled')).map(([id]) => id)
+  return sql`AND n.id IN (SELECT value FROM json_each(${JSON.stringify(ids)}))`
 }
 
 export function listNotes(db: Db, input: z.input<typeof ListNotesInput>, _now: number): Promise<Result<NoteList>> {
   return guard(async () => {
     const parsed = ListNotesInput.safeParse(input)
     if (!parsed.success) return badInput()
-    const { track, collectionId, query, offset } = parsed.data
+    const { track, collectionId, query, offset, level, progress, order } = parsed.data
+    const inTrack = track === null ? sql`` : sql`AND n.track = ${track}`
+    const only = sql`${inTrack} ${level === null ? sql`` : sql`AND n.cefr LIKE ${`${level}%`}`} ${await ofProgress(db.orm, progress)}`
     const page = (rows: HitRow[]) => rows.slice(offset, offset + PAGE_SIZE).map(toHit)
 
     if (query !== '') {
-      const found = await search(db.orm, query, track, collectionId)
+      const inCollection =
+        collectionId === null ? sql`` : sql`AND EXISTS (SELECT 1 FROM collection_notes cn WHERE cn.note_id = n.id AND cn.collection_id = ${collectionId})`
+      const found = await search(db.orm, query, sql`${only} ${inCollection}`)
+      // The sort keeps the best matches first among those seen at the same time or never.
+      if (order === 'seen') found.rows.sort((a, b) => (b.seenAt ?? 0) - (a.seenAt ?? 0))
       return ok({ hits: page(found.rows), total: found.rows.length, folded: found.folded })
     }
-    const inTrack = track === null ? sql`` : sql`AND n.track = ${track}`
     const from =
       collectionId === null
-        ? sql`FROM notes n WHERE n.deleted_at IS NULL ${inTrack}`
-        : sql`FROM collection_notes cn JOIN notes n ON n.id = cn.note_id WHERE cn.collection_id = ${collectionId} AND n.deleted_at IS NULL ${inTrack}`
-    const order = collectionId === null ? sql`n.lemma COLLATE NOCASE, n.id` : sql`cn.position, n.id`
+        ? sql`FROM notes n WHERE n.deleted_at IS NULL ${only}`
+        : sql`FROM collection_notes cn JOIN notes n ON n.id = cn.note_id WHERE cn.collection_id = ${collectionId} AND n.deleted_at IS NULL ${only}`
+    const usual = collectionId === null ? sql`n.lemma COLLATE NOCASE, n.id` : sql`cn.position, n.id`
     const total = (await db.orm.get<{ n: number }>(sql`SELECT count(*) AS n ${from}`))?.n ?? 0
-    const rows = await hits(db.orm, sql`${from} ORDER BY ${order} LIMIT ${PAGE_SIZE} OFFSET ${offset}`)
+    const rows = await hits(db.orm, sql`${from} ORDER BY ${order === 'seen' ? sql`seenAt DESC NULLS LAST, ` : sql``}${usual} LIMIT ${PAGE_SIZE} OFFSET ${offset}`)
     return ok({ hits: rows.map(toHit), total, folded: false })
   })
 }
@@ -282,6 +471,7 @@ export async function noteView(conn: repo.Conn, id: string): Promise<NoteView | 
     cefr: note.cefr as Cefr | null,
     reviewStatus: note.reviewStatus,
     doubtful: note.doubtNote !== null,
+    seenAt: cards.reduce<number | null>((last, c) => (c.lastReviewAt !== null && c.lastReviewAt > (last ?? 0) ? c.lastReviewAt : last), null),
     pos: note.pos,
     origin: note.origin,
     detail: data.detail,
@@ -289,6 +479,7 @@ export async function noteView(conn: repo.Conn, id: string): Promise<NoteView | 
       id: c.id,
       version: c.version,
       suspended: c.suspendedAt !== null,
+      withdrawn: c.withdrawnAt !== null,
       mode: c.mode,
       prompt: readJson(CardPrompt, c.prompt),
       answer: readJson(CardAnswer, c.answer),

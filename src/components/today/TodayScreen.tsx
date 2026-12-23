@@ -1,8 +1,10 @@
 import { Link, useNavigate } from '@tanstack/react-router'
+import { BookText, Plus } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import type { TodayView } from '~/lib/shared/study'
 import { call } from '../call'
 import { useShortcuts } from '../keys/KeyboardProvider'
+import { LeechLine } from '../leeches/LeechLine'
 import { dayName, whenAt } from '../review/format'
 import { Page } from '../shell/Page'
 import { studyApi } from '../study-client'
@@ -78,24 +80,9 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
   return (
     <>
       {count > 0 ? (
-        <>
-          <p className="type-reading">
-            {count} to review, about {today.estimatedMinutes === 1 ? '1 minute' : `${today.estimatedMinutes} minutes`}
-          </p>
-          <ul className="mt-4 border-y border-border-strong">
-            {rows
-              .filter((r) => r.count > 0)
-              .map((r) => (
-                <li key={r.label} className="flex items-baseline justify-between gap-4 border-t border-border py-3 first:border-t-0">
-                  <span className="type-body">{r.label}</span>
-                  <span className="flex shrink-0 gap-4 whitespace-nowrap type-data">
-                    {r.fresh > 0 && <span className="text-ink-subtle">{r.fresh === r.count ? 'all new' : `${r.fresh} new`}</span>}
-                    <span>{r.count}</span>
-                  </span>
-                </li>
-              ))}
-          </ul>
-        </>
+        <p className="type-reading">
+          {count} to review, about {today.estimatedMinutes === 1 ? '1 minute' : `${today.estimatedMinutes} minutes`}
+        </p>
       ) : (
         <div className="border-b border-border-strong pb-4">
           <p className="type-reading">
@@ -104,6 +91,21 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
           {nothingStarted && <p className="mt-2 type-body text-ink-muted">Start a Finnish chapter, and its cards come up here.</p>}
           {today.openSessionId === null && today.nextDueAt !== null && <p className="mt-2 type-body text-ink-muted">The next card is ready {whenAt(today.nextDueAt, now)}.</p>}
         </div>
+      )}
+      {count > 0 && (
+        <ul className="mt-4 border-y border-border-strong">
+          {rows
+            .filter((r) => r.count > 0)
+            .map((r) => (
+              <li key={r.label} className="flex items-baseline justify-between gap-4 border-t border-border py-3 first:border-t-0">
+                <span className="type-body">{r.label}</span>
+                <span className="flex shrink-0 gap-4 whitespace-nowrap type-data">
+                  {r.fresh > 0 && <span className="text-ink-subtle">{r.fresh === r.count ? 'all new' : `${r.fresh} new`}</span>}
+                  <span>{r.count}</span>
+                </span>
+              </li>
+            ))}
+        </ul>
       )}
       {today.newHeldBack && <p className="mt-3 type-body text-ink-muted">New cards are held back until the backlog is smaller.</p>}
 
@@ -114,19 +116,43 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
           </Link>
         )}
         <Link to="/finnish" className={nothingStarted ? BUTTON.primary : BUTTON.quiet}>
+          <BookText size={18} strokeWidth={1.5} aria-hidden="true" />
           {nothingStarted ? 'Choose a chapter' : 'Practise a chapter'}
         </Link>
         <Link to="/capture" className={BUTTON.quiet}>
+          <Plus size={18} strokeWidth={1.5} aria-hidden="true" />
           Add something
         </Link>
       </div>
 
+      <LeechLine count={today.leeches} />
+
+      {today.contrast.length > 0 && (
+        <section className="mt-12">
+          <h2 className="type-heading">Contrast</h2>
+          <p className="mt-1 type-body text-ink-muted">Chapters that are easy to mix up, in one round.</p>
+          <ul className="mt-3 border-t border-border">
+            {today.contrast.map((drill) => (
+              <li key={drill.setId} className="flex items-center justify-between gap-4 border-b border-border py-3">
+                <div>
+                  <p className="type-body">{drill.title}</p>
+                  <p className="type-data text-ink-muted">{drill.cards === 1 ? '1 card' : `${drill.cards} cards`}</p>
+                </div>
+                <Link to="/review" search={{ drill: drill.setId }} className={`${BUTTON.secondary} shrink-0`}>
+                  Start <span className="sr-only">contrast drill: {drill.title}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {today.acquiring.length > 0 && (
-        <section className="mt-16">
+        <section className="mt-12">
           <h2 className="type-heading">Acquiring now</h2>
           <ul className="mt-3 border-t border-border">
             {today.acquiring.map((c) => (
-              <li key={c.collectionId} className="flex flex-wrap items-baseline justify-between gap-x-4 border-b border-border py-3">
+              <li key={c.collectionId} className="flex flex-col gap-x-4 border-b border-border py-3 sm:flex-row sm:items-baseline sm:justify-between">
                 <span className="type-body">{c.title}</span>
                 <span className="type-data text-ink-muted">
                   {c.settled} of {c.total} settled

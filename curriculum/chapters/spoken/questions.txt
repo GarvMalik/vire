@@ -43,6 +43,8 @@ rule: *-ko* is reduced to *-ks*. It still sits on the first word.
 vs: onko | standard | onks | spoken | remark
 reg: spoken
 form: *olla*, question, spoken
+> register | Onko tämä paikka vapaa? | Onks tää paikka vapaa? / Onko tää paikka vapaa?
+to: spoken
 
 # ooks | olla | concept | - | A2.1 | asking one person
 nuance: *Ootko* is just as spoken as *ooks sä*. With *ootko* the pronoun can be left out.
@@ -60,6 +62,8 @@ vs: ootko | spoken | oletko | standard | remark
 instruction: Say this in standard Finnish
 to: fi
 ex: Oletko kotona? | Ootko sä kotona? | Are you at home?
+> register | Ooks sä jo valmis? | Oletko jo valmis? / Oletko sinä jo valmis?
+to: standard
 
 # haluuks | haluta | concept | - | A2.1 | do you want, would you like
 nuance: Among friends this is the ordinary way to offer something. It is not blunt.
@@ -72,6 +76,8 @@ rule: *Haluta* has the short stem *haluu-* in speech. *Haluuks sä*, *haluut sä
 vs: haluatko | standard | haluuks sä | spoken | remark
 reg: spoken
 form: *haluta*, you, question, spoken
+> register | Haluatko teetä? | Haluuks sä teetä? / Haluutko sä teetä? / Haluutsä teetä? / Haluuksä teetä?
+to: spoken
 
 # meneeks | mennä | concept | - | A2.1 | asking about it, him or her
 ex: Meneekö tämä bussi keskustaan? | Meneeks tää bussi keskustaan? | Does this bus go to the centre?
@@ -82,6 +88,8 @@ rule: The third person stays whole before *-ks*, as it does everywhere: *meneeks
 vs: meeks sä | are you going | meneeks se | is it going
 reg: spoken
 form: *mennä*, it, question, spoken
+> register | Meneeks tää bussi keskustaan? | Meneekö tämä bussi keskustaan?
+to: standard
 
 # saaks | saada | concept | - | A2.1 | may I, may one
 nuance: With no person named, the question is general, ‘is it allowed’, and in practice it is a polite way to ask for yourself.
@@ -93,6 +101,8 @@ rule: *Saa* with *-ks*. *Saanks* is ‘may I’, from *saanko*.
 vs: Saaks tähän istua? | Is it all right to sit here? | Voiks täällä maksaa kortilla? | Can you pay by card here?
 reg: spoken
 form: *saada*, no person, question, spoken
+> register | Saako tähän istua? | Saaks tähän istua?
+to: spoken
 
 # eiks | eikö | word | verb | A2.1 | doesn’t it, isn’t it
 nuance: *Eiks niin?* asks the listener to agree, like ‘right?’ or ‘isn’t it?’.
@@ -109,6 +119,8 @@ form: negative verb, question, spoken
 rule: *Eiks niin* is one fixed phrase for every tense and person, unlike the English tags.
 vs: Eiks niin? | Right? | Eiks se tuu? | Isn’t he or she coming?
 ex: Kiva paikka, eikö niin? | Kiva paikka, eiks niin? | Nice place, isn’t it?
+> register | Eiks se tuu tänään? | Eikö hän tule tänään?
+to: standard
 
 # eks | etkö | word | verb | A2.1 | don’t you
 spoken: eks
@@ -119,6 +131,8 @@ rule: *Et* loses its *-t* before *-ks*, just as *oot* does in *ooks*.
 vs: Eks sä tuu? | Aren’t you coming? | Eiks se tuu? | Isn’t he or she coming?
 reg: spoken
 form: negative verb, you, question, spoken
+> register | Etkö tule mukaan? | Eks sä tuu mukaan? / Etsä tuu mukaan? / Etkö sä tuu mukaan? / Et sä tuu mukaan?
+to: spoken
 
 # miks | miksi | word | question word | A2.1 | why
 nuance: *Miks ei?* is ‘why not?’, also as a cheerful way to accept a suggestion.
@@ -130,6 +144,8 @@ rule: The final *-i* goes after *s*. No question ending is added, because the qu
 vs: miksi | standard | miks | spoken | remark
 reg: spoken
 form: *miksi*, spoken
+> register | Miks sä oot noin hiljaa? | Miksi olet noin hiljaa?
+to: standard
 
 # millon | milloin | word | question word | A2.1 | when
 nuance: *Koska* also asks ‘when’, in both registers.
@@ -142,6 +158,8 @@ rule: The *i* of the second syllable drops out, as in many longer words.
 vs: milloin | standard | millon | spoken | remark
 reg: spoken
 form: *milloin*, spoken
+> register | Milloin tulet kotiin? | Millon sä tuut kotiin? / Koska sä tuut kotiin?
+to: spoken
 
 # mennaanks | mennä | phrase | - | A2.1 | shall we go
 spoken: mennäänks
@@ -153,3 +171,5 @@ rule: The passive form does the work of ‘we’, and with the question ending i
 vs: Mennään ulos! | Let’s go out! | Mennäänks ulos? | Shall we go out?
 reg: spoken
 form: *mennä*, passive, question, spoken
+> register | Mennäänkö ulos? | Mennäänks ulos?
+to: spoken

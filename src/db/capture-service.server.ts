@@ -59,7 +59,7 @@ const Fields = z.object({
   suggestions: z.array(StoredSuggestion).max(10),
 })
 /** `captures.draft`. */
-const Draft = Fields.pick({ track: true, lemmas: true, status: true, message: true, suggestions: true }).extend({
+export const Draft = Fields.pick({ track: true, lemmas: true, status: true, message: true, suggestions: true }).extend({
   title: z.string().nullable(),
   /** The notes that accepting made. Empty while the capture is open. */
   noteIds: z.array(z.string()).default([]),
@@ -214,7 +214,14 @@ export function openCaptures(db: Db, _input: unknown, _now: number): Promise<Res
       .where(inArray(t.captures.status, [...OPEN]))
       .orderBy(desc(t.captures.createdAt), desc(t.captures.id))
     const views: CaptureView[] = []
-    for (const row of rows) views.push(await viewOf(db.orm, row))
+    for (const row of rows) {
+      try {
+        views.push(await viewOf(db.orm, row))
+      } catch (error) {
+        // One that cannot be read must not hide the others.
+        console.error('open capture:', error instanceof Error ? error.name : 'unknown error')
+      }
+    }
     return ok(views)
   })
 }

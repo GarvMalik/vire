@@ -328,13 +328,13 @@ describe('new cards', () => {
     expect((await noteNamed(db, 'talo')).collections.map((c) => c.title)).toEqual(['Alpha', 'Home'])
   })
 
-  it('REQ-024 cards of modes the study view cannot show are stored but never counted', async () => {
+  it('REQ-006 cards of every mode are counted, now that the study view shows all six', async () => {
     const content = fixture()
     content.chapters[0]!.notes[0]!.cards = [card('decide', 'only', 'x')]
     const db = await open(writeContent(content))
     const alpha = await startChapter(db, 'Alpha')
-    expect(alpha.total).toBe(10)
-    expect((await offered(db)).remaining).toBe(5)
+    expect(alpha.total).toBe(11)
+    expect((await offered(db)).remaining).toBe(6)
     expect((await noteNamed(db, 'talo')).cards).toHaveLength(1)
   })
 })
@@ -367,7 +367,9 @@ describe('a Phase 2 database', () => {
       expect(only(before.cards, await kept('SELECT * FROM cards'))).toEqual(before.cards)
       expect(only(before.notes, await kept('SELECT * FROM notes'))).toEqual(before.notes)
       expect(await kept('SELECT * FROM review_logs ORDER BY rowid')).toEqual(before.logs)
-      expect(await kept('SELECT * FROM sessions ORDER BY id')).toEqual(before.sessions)
+      expect(only(before.sessions, await kept('SELECT * FROM sessions'))).toEqual(before.sessions)
+      // 0003 adds one column to sessions, empty in every old row, and rebuilds nothing.
+      expect(await kept('SELECT DISTINCT confusion_set_id FROM sessions')).toEqual([{ confusion_set_id: null }])
       expect(await kept("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name")).toEqual(before.triggers)
 
       const list = unwrap(await library.listCollections(db, null, at(1, 12)))

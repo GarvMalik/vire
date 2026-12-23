@@ -1,12 +1,15 @@
 import { Link } from '@tanstack/react-router'
 import { X } from 'lucide-react'
-import { useEffect, useRef, useState, type FormEvent, type Ref, type RefObject } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ChangeEvent, type FormEvent, type Ref, type RefObject } from 'react'
 import type { Register } from '~/lib/shared/card'
+import type { StudyCard } from '~/lib/shared/study'
 import { Heard, Hush, PlayButtons, PlayerProvider } from '../audio/Play'
 import { useShortcuts } from '../keys/KeyboardProvider'
+import { restDigits, SETTLE_MS } from '../keys/rest'
 import { useOpenHelp } from '../shell/settings'
-import { BUTTON, Button } from '../ui/Button'
+import { BUTTON, Button, ICON_AT_END } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
+import { Drawer } from '../remediation/Drawer'
 import { Doubt } from '../words/Doubt'
 import { Skeleton } from '../ui/Loading'
 import { Answer } from './Answer'
@@ -14,23 +17,26 @@ import { EditDialog } from './EditDialog'
 import { longInterval, progressWords, whenAt } from './format'
 import { GradeRow } from './GradeRow'
 import { LeaveDialog } from './LeaveDialog'
+import { Listen } from './Listen'
 import { canGrade, canUndo, GRADE_WORDS, suggestedGrade, type Ready } from './machine'
+import { Options } from './Options'
 import { Prompt } from './Prompt'
 import { hasSpoken, sayTarget } from './say'
 import { useReview } from './useReview'
+import { Leeches } from './Leeches'
 
 const SHEET = 'mx-auto flex w-full max-w-sheet flex-1 flex-col px-5 lg:px-12'
 
-export function ReviewScreen() {
+export function ReviewScreen({ drill = null }: { drill?: string | null }) {
   return (
     <PlayerProvider placed>
-      <Review />
+      <Review drill={drill} />
     </PlayerProvider>
   )
 }
 
-function Review() {
-  const review = useReview()
+function Review({ drill }: { drill: string | null }) {
+  const review = useReview(drill)
   const openHelp = useOpenHelp()
   const { state } = review
   const [editing, setEditing] = useState(false)
@@ -38,20 +44,36 @@ function Review() {
   const sheet = useRef<HTMLElement>(null)
   const prompt = useRef<HTMLDivElement>(null)
   const answer = useRef<HTMLDivElement>(null)
-  const field = useRef<HTMLInputElement>(null)
+  const field = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
+  const chosenAt = useRef(-SETTLE_MS)
   const finished = useRef<HTMLDivElement>(null)
 
   const ready = state.status === 'ready' ? state : null
   const card = ready?.card ?? null
   const turn = ready?.turn ?? 0
   const revealed = ready?.revealed ?? false
+  const choosing = Boolean(card?.prompt.options) && !revealed
+  const writes = card?.mode === 'typed' || card?.mode === 'register' || card?.mode === 'upgrade'
+  const listening = card?.mode === 'listen' && !revealed
+  const choose = (option: string) => {
+    chosenAt.current = performance.now()
+    review.choose(option)
+  }
+
+  // A second press of the digit that ended the last card, here or in the drawer, would pick a choice on this one.
+  useLayoutEffect(() => {
+    if (choosing) restDigits()
+    // Once for each card, when it comes: `choosing` ends with its answer.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [turn])
 
   // Every card starts in standard.
   const [chosen, setChosen] = useState<{ turn: number; register: Register }>({ turn: 0, register: 'standard' })
   const register = chosen.turn === turn ? chosen.register : 'standard'
   const switchable = card !== null && revealed && hasSpoken(card)
   const switchRegister = () => setChosen({ turn, register: register === 'standard' ? 'spoken' : 'standard' })
-  const sound = card && sayTarget(card, revealed, register)
+  // A listening card has its own controls until it is revealed: its sound is the question.
+  const sound = card && !listening ? sayTarget(card, revealed, register) : null
   // The first example, in the active register. Never before reveal: it may hold the answer.
   const example = revealed ? card?.answer.examples[0] : undefined
   const sentence = example && ((register === 'spoken' && example.spoken) || example.standard)
@@ -76,17 +98,22 @@ function Review() {
     switch (command.type) {
       case 'primary':
         if (!card || revealed) return false
-        if (card.mode === 'typed') field.current?.focus()
+        if (writes) field.current?.focus()
         else review.reveal()
         return true
       case 'grade':
-        review.grade(command.grade)
+        if (choosing) {
+          const option = ready?.options[command.grade - 1]
+          if (option !== undefined) choose(option)
+        } else if (performance.now() - chosenAt.current >= SETTLE_MS) {
+          review.grade(command.grade)
+        }
         return true
       case 'undo':
         void review.undo()
         return true
       case 'edit':
-        if (!revealed || ready?.pending || ready?.undo) return false
+        if (!revealed || ready?.pending || ready?.undo || ready?.miss) return false
         setEditing(true)
         return true
       case 'register':
@@ -104,6 +131,8 @@ function Review() {
   })
 
   return (
+    // The sheet moves aside for the drawer, so that the card stays in view beside it.
+    <div className={`flex flex-1 flex-col ${ready?.miss ? 'lg:pr-drawer' : ''}`}>
     <main id="content" ref={sheet} tabIndex={-1} data-quiet-focus="sheet" aria-label="Study sheet" className={SHEET}>
       <h1 className="sr-only">Review</h1>
       <div className="flex min-h-16 items-center justify-between gap-4">
@@ -123,7 +152,7 @@ function Review() {
             </Button>
           </span>
           {/* Loaded in advance, so that leaving still works if the app has been stopped. */}
-          <Link to="/" preload="render" className={BUTTON.quiet} aria-label="Leave review">
+          <Link to="/" preload="render" className={`${BUTTON.quiet} ${ICON_AT_END}`} aria-label="Leave review">
             <X size={18} strokeWidth={1.5} aria-hidden="true" />
           </Link>
         </div>
@@ -142,11 +171,12 @@ function Review() {
         </div>
       )}
 
-      {ready && !card && <Finished state={ready} ref={finished} />}
+      {ready && !card && <Finished state={ready} drill={drill !== null} ref={finished} />}
 
       {ready && card && (
         <div key={turn} className="flex-1 pb-8">
-          <Prompt card={card} ref={prompt} />
+          <Prompt card={card} chapter={revealed ? (card.collectionAfterReveal ?? card.collection) : card.collection} drill={drill !== null} ref={prompt} />
+          {listening && <Listen card={card} busy={ready.pending !== null || ready.undo !== null} onUnplayable={review.swap} />}
           {/* The sound of the card, above the fold and clear of the grade row. `A` plays the first. */}
           {sound && (
             <div className="mt-4 flex flex-wrap items-center gap-4">
@@ -179,8 +209,15 @@ function Review() {
                   <Doubt key={card.noteId} noteId={card.noteId} />
                 </div>
               </>
-            ) : card.mode === 'typed' ? (
-              <TypedForm lang={card.answer.lang} checking={ready.typed?.checking ?? false} onSubmit={review.submit} onReveal={review.reveal} field={field} />
+            ) : choosing ? (
+              <>
+                <Options options={ready.options} lang={card.answer.lang} busy={ready.typed?.checking ?? false} label="Choices" onChoose={choose} />
+                <Button onClick={review.reveal} aria-keyshortcuts="Space" className="mt-4">
+                  Show answer <Kbd>Space</Kbd>
+                </Button>
+              </>
+            ) : writes ? (
+              <WrittenForm card={card} checking={ready.typed?.checking ?? false} onSubmit={review.submit} onReveal={review.reveal} field={field} />
             ) : (
               <Button onClick={review.reveal} aria-keyshortcuts="Space">
                 Show answer <Kbd>Space</Kbd>
@@ -192,8 +229,9 @@ function Review() {
 
       {ready && (
         // A rule only when there is something here to divide from the sheet. Empty, it takes no room.
-        <div className={`sticky bottom-0 mt-auto bg-canvas pb-safe ${revealed || noticeText(ready, review.slowLeave) || canUndo(ready) ? 'border-t border-border' : ''}`}>
-          <NoticeLine state={ready} slowLeave={review.slowLeave} inField={card?.mode === 'typed' && !revealed} onUndo={() => void review.undo()} onRetry={review.retry} onRetryUndo={review.retryUndo} />
+        // Put away while the drawer is open: what it offers is in the drawer.
+        <div className={`sticky bottom-0 mt-auto bg-canvas pb-safe ${ready.miss ? 'invisible' : ''} ${revealed || noticeText(ready, review.slowLeave) || canUndo(ready) ? 'border-t border-border' : ''}`}>
+          <NoticeLine state={ready} slowLeave={review.slowLeave} inField={writes && !revealed} onUndo={() => void review.undo()} onRetry={review.retry} onRetryUndo={review.retryUndo} />
           {card && revealed && (
             <div className="min-h-24">
               <GradeRow intervals={card.intervals} suggested={suggestedGrade(ready)} chosen={ready.pending?.status === 'failed' ? ready.pending.input.grade : (ready.queued?.grade ?? null)} allowed={(g) => canGrade(ready, g)} onGrade={review.grade} />
@@ -202,59 +240,77 @@ function Review() {
         </div>
       )}
 
+      {ready?.miss && card && <Drawer state={ready} actions={review} />}
+
       {review.leaving && <LeaveDialog failed={review.leaving.failed} onAnswer={review.leaving.answer} />}
 
       {editing && card && <EditDialog card={card} onClose={() => setEditing(false)} onSaved={review.edited} />}
     </main>
+    </div>
   )
 }
 
-function TypedForm({
-  lang,
+/** The answer in writing: a line, or for a rewrite a passage, where Enter sends and Shift+Enter breaks the line. */
+function WrittenForm({
+  card,
   checking,
   onSubmit,
   onReveal,
   field,
 }: {
-  lang: string
+  card: StudyCard
   checking: boolean
   onSubmit: (text: string) => Promise<void>
   onReveal: () => void
-  field: RefObject<HTMLInputElement | null>
+  field: RefObject<(HTMLInputElement & HTMLTextAreaElement) | null>
 }) {
   const [text, setText] = useState('')
   const [fresh, setFresh] = useState(true)
+  const rewrite = card.mode === 'upgrade'
   const submit = (event: FormEvent) => {
     event.preventDefault()
     void onSubmit(text)
   }
+  const shared = {
+    id: 'typed-answer',
+    ref: field,
+    'data-answer-field': fresh ? 'fresh' : 'typed',
+    'aria-describedby': 'card-prompt',
+    lang: card.answer.lang,
+    value: text,
+    onChange: (e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+      setText(e.target.value)
+      setFresh(false)
+    },
+    readOnly: checking,
+    maxLength: 600,
+    autoComplete: 'off',
+    autoCapitalize: rewrite ? 'sentences' : 'none',
+    autoCorrect: 'off',
+    spellCheck: false,
+    className: 'min-h-target w-full rounded-sm border border-control bg-elevated px-3 py-2 type-reading',
+  }
   return (
     <form onSubmit={submit}>
       <label htmlFor="typed-answer" className="mb-2 block type-ui">
-        Your answer
+        {rewrite ? 'Your version' : 'Your answer'}
       </label>
-      <input
-        id="typed-answer"
-        ref={field}
-        data-answer-field={fresh ? 'fresh' : 'typed'}
-        aria-describedby="card-prompt"
-        lang={lang}
-        value={text}
-        onChange={(e) => {
-          setText(e.target.value)
-          setFresh(false)
-        }}
-        readOnly={checking}
-        maxLength={600}
-        autoComplete="off"
-        autoCapitalize="none"
-        autoCorrect="off"
-        spellCheck={false}
-        className="min-h-target w-full rounded-sm border border-control bg-elevated px-3 py-2 type-reading"
-      />
+      {rewrite ? (
+        <textarea
+          {...shared}
+          rows={3}
+          onKeyDown={(e) => {
+            if (e.key !== 'Enter' || e.shiftKey || e.nativeEvent.isComposing) return
+            e.preventDefault()
+            if (!e.repeat) void onSubmit(text)
+          }}
+        />
+      ) : (
+        <input {...shared} />
+      )}
       <div className="mt-4 flex flex-wrap items-center gap-6">
         <Button type="submit" variant="primary" aria-disabled={checking || text.trim() === ''}>
-          Check <Kbd onAccent>Enter</Kbd>
+          {rewrite ? 'Compare' : 'Check'} <Kbd onAccent>Enter</Kbd>
         </Button>
         <Button onClick={onReveal}>Show answer</Button>
       </div>
@@ -303,19 +359,22 @@ function NoticeLine({ state, slowLeave, inField, onUndo, onRetry, onRetryUndo }:
   )
 }
 
-function Finished({ state, ref }: { state: Ready; ref: Ref<HTMLDivElement> }) {
+function Finished({ state, drill, ref }: { state: Ready; drill: boolean; ref: Ref<HTMLDivElement> }) {
   const { done, nextDueAt } = state.view
+  // As on Today: no started chapter or pack has a card.
+  const nothingStarted = !drill && done === 0 && nextDueAt === null
   const [now] = useState(() => Date.now())
   if (state.pending) return <Skeleton />
   return (
     <div className="flex-1 pt-12">
       <div ref={ref} tabIndex={-1} data-quiet-focus>
-      <p className="type-title">Nothing left to review now.</p>
+      <p className="type-title">{nothingStarted ? 'Nothing is started yet.' : drill ? 'The drill is done.' : 'Nothing left to review now.'}</p>
       <p className="mt-4 type-body text-ink-muted">
-        {done === 1 ? '1 review done.' : `${done} reviews done.`}
+        {nothingStarted ? 'Start a Finnish chapter, and its cards come up here.' : done === 1 ? '1 review done.' : `${done} reviews done.`}
         {nextDueAt !== null && ` The next card is ready ${whenAt(nextDueAt, now)}.`}
       </p>
       </div>
+      <Leeches />
       <Link to="/" className={`${BUTTON.secondary} mt-8`}>
         Back to Today
       </Link>

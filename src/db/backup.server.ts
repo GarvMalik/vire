@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, s
 import { basename, isAbsolute, join, resolve } from 'node:path'
 import type { Client } from '@libsql/client'
 import { DAY_MS, studyDayOf } from '../lib/shared/day'
-import { DataError } from './errors.server'
+import { DataError, explain } from './errors.server'
 import { connect, logStats, migrateAndCheck, pendingMigrations } from './migrate.server'
 
 export const DAILY_KEPT = 14
@@ -12,7 +12,7 @@ export const DB_FILE = 'vire.db'
 const DB_FILES = [DB_FILE, `${DB_FILE}-wal`, `${DB_FILE}-shm`]
 
 /** `daily`: once a study day. `start`: the latest start of the app. `change`: before anything that rewrites data. */
-export type BackupKind = { kind: 'daily' } | { kind: 'start' } | { kind: 'change'; reason: 'migration' | 'restore' | 'import' | 'weights' | 'content' | 'manual' }
+export type BackupKind = { kind: 'daily' } | { kind: 'start' } | { kind: 'change'; reason: 'migration' | 'restore' | 'import' | 'weights' | 'due-dates' | 'content' | 'manual' }
 export type BackupInfo = { name: string; path: string; createdAt: number; reviews: number; newestReview: number | null }
 
 export const backupsDir = (dir: string): string => join(dir, 'backups')
@@ -267,6 +267,6 @@ export async function restoreFiles(dir: string, file: string, folder: string, no
     for (const step of steps) await step()
   } catch (error) {
     recoverRestore(dir)
-    throw error
+    throw explain(error)
   }
 }

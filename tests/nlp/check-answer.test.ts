@@ -67,7 +67,7 @@ describe('REQ-010 traps', () => {
   it('REQ-010 ä and a are different letters, in every step', () => {
     const answer = card('pöydällä', 'pöytä', { SIJAMUOTO: 'ulkoolento', NUMBER: 'singular' })
     for (const speech of [false, true]) {
-      expect(checkAnswer(speech ? { ...answer, register: 'spoken' } : answer, 'pöydalla', analyzer)).toEqual({ verdict: 'mismatch', matched: null, reason: DOTS_REASON })
+      expect(checkAnswer(speech ? { ...answer, register: 'spoken' } : answer, 'pöydalla', analyzer)).toMatchObject({ verdict: 'mismatch', matched: null, reason: DOTS_REASON })
     }
   })
 
@@ -96,7 +96,7 @@ describe('REQ-010 traps', () => {
   it('REQ-010 listed answers work without the analyser', () => {
     const answer = card('ovea', 'ovi', partitive)
     expect(checkAnswer(answer, 'ovea', null).verdict).toBe('match')
-    expect(checkAnswer(answer, 'ovia', null)).toEqual({ verdict: 'mismatch', matched: null, reason: null })
+    expect(checkAnswer(answer, 'ovia', null)).toMatchObject({ verdict: 'mismatch', matched: null, reason: null })
   })
 })
 

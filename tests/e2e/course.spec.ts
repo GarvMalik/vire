@@ -36,5 +36,5 @@ test('REQ-025 an English item stands under English', async ({ page, course }) =>
   await page.goto(`${course.url}/english`)
   await page.getByRole('list', { name: 'English' }).getByRole('link').first().click()
   await expect(page).toHaveURL(/\/english\/./)
-  await expect(page.getByRole('navigation', { name: 'Main' }).locator('[aria-current=page]')).toHaveText(['English'])
+  await expect(page.getByRole('navigation', { name: 'Main' }).locator('[aria-current=page]')).toHaveAccessibleName('English')
 })

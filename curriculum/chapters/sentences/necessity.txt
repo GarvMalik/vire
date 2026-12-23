@@ -44,6 +44,8 @@ no: mun = The spoken form of *minun*. This sentence is standard.
 rule: The person who has to act is in the genitive, and the verb stays in the third person singular whoever that is.
 vs: Minun täytyy lähteä. | I have to leave. | Lähden. | I’m leaving.
 lemma: minä
+> register | Minun täytyy lähteä. | Mun täytyy lähtee. / Mun pitää lähtee.
+to: spoken
 
 # pitaa | pitää | word | verb, type 1 | A2.1 | should, must, to have to
 nuance: Very common in speech. Depending on tone it ranges from advice to obligation.
@@ -59,6 +61,8 @@ lemma: sinä
 rule: The question ending goes on *pitää*, which starts the sentence.
 vs: Pitääkö sinun mennä? | Do you have to go? | Pidätkö siitä? | Do you like it?
 ex: Pitääkö sinun jo mennä? | Pitääks sun jo mennä? | Do you have to go already?
+> register | Sun pitää levätä. | Sinun pitää levätä.
+to: standard
 
 # on-pakko | on pakko | phrase | - | A2.2 | have no choice but to
 nuance: Stronger than *täytyy*: there is no way round it. *Pakko* is a noun meaning compulsion. In speech the subject and even *on* can be dropped: *pakko mennä*.
@@ -89,6 +93,8 @@ vs: Sinun ei tarvitse tulla. | You don’t need to come. | Sinä et saa tulla. |
 form: *tarvita*, negative stem
 lemma: tarvita
 features: NEGATIVE=both TENSE=present_simple
+> register | Sinun ei tarvitse tulla. | Sun ei tarvii tulla. / Ei sun tarvii tulla.
+to: spoken
 
 # ei-saa | ei saa | phrase | - | A2.2 | must not, may not
 nuance: The prohibition. English ‘must not’ is usually *ei saa*; *ei pidä* and, more formally, *ei tule* also mean it, but *ei täydy* does not. With a person, either *sinä et saa* or the impersonal *ei saa*.
@@ -131,6 +137,8 @@ form: *pitää*, past
 lemma: pitää
 features: PERSON=3 NUMBER=singular TENSE=past_imperfective MOOD=indicative
 ex: Minun piti soittaa sinulle, mutta unohdin. | Mun piti soittaa sulle, mut mä unohin. | I was supposed to ring you, but I forgot.
+> register | Mun piti soittaa sulle. | Minun piti soittaa sinulle.
+to: standard
 
 # on-mentava | on mentävä | phrase | - | B2.1 | must, is to be done
 nuance: Formal and written: notices, instructions, rules. The form ends in *-tava*, *-tävä*, *-ttava* or *-ttävä* and is the passive participle. A singular total object stays bare: *lomake on täytettävä*.

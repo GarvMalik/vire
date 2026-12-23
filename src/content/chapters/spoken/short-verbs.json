@@ -361,6 +361,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Olen kotona.",
+            "cue": null,
+            "gloss": "I’m at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä oon kotona.",
+            "register": "spoken",
+            "accept": [
+              "Mä oon kotona."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen kotona.",
+                "spoken": "Mä oon kotona.",
+                "regional": null,
+                "gloss": "I’m at home."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -432,6 +463,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Hän ei ole täällä.",
+                "spoken": "Se ei oo täällä.",
+                "regional": null,
+                "gloss": "He or she isn’t here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Se ei oo täällä.",
+            "cue": null,
+            "gloss": "He or she isn’t here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Hän ei ole täällä.",
+            "register": "standard",
+            "accept": [
+              "Hän ei ole täällä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Hän ei ole täällä.",
@@ -569,6 +631,37 @@
                 "spoken": "Mihin sä meet?",
                 "regional": null,
                 "gloss": "Where are you going?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Menen kouluun bussilla.",
+            "cue": null,
+            "gloss": "I go to school by bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä meen kouluun bussilla.",
+            "register": "spoken",
+            "accept": [
+              "Mä meen kouluun bussilla."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen kouluun bussilla.",
+                "spoken": "Mä meen kouluun bussilla.",
+                "regional": null,
+                "gloss": "I go to school by bus."
               }
             ]
           }
@@ -713,6 +806,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä tuun kohta.",
+            "cue": null,
+            "gloss": "I’ll be there soon."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tulen kohta.",
+            "register": "standard",
+            "accept": [
+              "Tulen kohta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulen kohta.",
+                "spoken": "Mä tuun kohta.",
+                "regional": null,
+                "gloss": "I’ll be there soon."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -783,6 +907,37 @@
                 "bGloss": "he or she goes"
               }
             },
+            "examples": [
+              {
+                "standard": "Hän menee töihin junalla.",
+                "spoken": "Se menee töihin junalla.",
+                "regional": null,
+                "gloss": "He or she goes to work by train."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Hän menee töihin junalla.",
+            "cue": null,
+            "gloss": "He or she goes to work by train."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se menee töihin junalla.",
+            "register": "spoken",
+            "accept": [
+              "Se menee töihin junalla."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Hän menee töihin junalla.",
@@ -872,6 +1027,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "En näe mitään.",
+                "spoken": "Mä en nää mitään.",
+                "regional": null,
+                "gloss": "I can’t see anything."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä en nää mitään.",
+            "cue": null,
+            "gloss": "I can’t see anything."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En näe mitään.",
+            "register": "standard",
+            "accept": [
+              "En näe mitään."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "En näe mitään.",
@@ -975,6 +1161,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tarvitsen uuden puhelimen.",
+            "cue": null,
+            "gloss": "I need a new phone."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä tarviin uuden puhelimen.",
+            "register": "spoken",
+            "accept": [
+              "Mä tarviin uuden puhelimen.",
+              "Mä tarvin uuden puhelimen."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarvitsen uuden puhelimen.",
+                "spoken": "Mä tarviin uuden puhelimen.",
+                "regional": null,
+                "gloss": "I need a new phone."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1055,6 +1273,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Haluan levätä.",
+                "spoken": "Mä haluun levätä.",
+                "regional": null,
+                "gloss": "I want to rest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä haluun levätä.",
+            "cue": null,
+            "gloss": "I want to rest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Haluan levätä.",
+            "register": "standard",
+            "accept": [
+              "Haluan levätä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Haluan levätä.",
@@ -1194,6 +1443,38 @@
                 "spoken": "Me mennään syömään.",
                 "regional": null,
                 "gloss": "We’re going to eat."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Menen nukkumaan.",
+            "cue": null,
+            "gloss": "I’m going to bed."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä meen nukkuun.",
+            "register": "spoken",
+            "accept": [
+              "Mä meen nukkuun.",
+              "Mä meen nukkumaan."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen nukkumaan.",
+                "spoken": "Mä meen nukkuun.",
+                "regional": null,
+                "gloss": "I’m going to bed."
               }
             ]
           }

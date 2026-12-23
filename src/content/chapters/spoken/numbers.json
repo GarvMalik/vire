@@ -314,6 +314,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Kaksi kahvia, kiitos.",
+            "cue": null,
+            "gloss": "Two coffees, please."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kaks kahvii, kiitos.",
+            "register": "spoken",
+            "accept": [
+              "Kaks kahvii, kiitos.",
+              "Kaks kahvia, kiitos."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaksi kahvia, kiitos.",
+                "spoken": "Kaks kahvii, kiitos.",
+                "regional": null,
+                "gloss": "Two coffees, please."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -385,6 +417,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Herään seitsemältä.",
+                "spoken": "Mä herään seittemältä.",
+                "regional": null,
+                "gloss": "I wake up at seven."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä herään seittemältä.",
+            "cue": null,
+            "gloss": "I wake up at seven."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Herään seitsemältä.",
+            "register": "standard",
+            "accept": [
+              "Herään seitsemältä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Herään seitsemältä.",
@@ -468,6 +531,38 @@
                 "bGloss": "at eight"
               }
             },
+            "examples": [
+              {
+                "standard": "Kauppa on auki kahdeksaan.",
+                "spoken": "Kauppa on auki kaheksaan.",
+                "regional": null,
+                "gloss": "The shop is open until eight."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Kauppa on auki kahdeksaan.",
+            "cue": null,
+            "gloss": "The shop is open until eight."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kauppa on auki kaheksaan.",
+            "register": "spoken",
+            "accept": [
+              "Kauppa on auki kaheksaan.",
+              "Kauppa on auki kasiin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Kauppa on auki kahdeksaan.",
@@ -596,6 +691,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Lippu maksaa kakskyt euroo.",
+            "cue": null,
+            "gloss": "The ticket costs twenty euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Lippu maksaa kaksikymmentä euroa.",
+            "register": "standard",
+            "accept": [
+              "Lippu maksaa kaksikymmentä euroa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lippu maksaa kaksikymmentä euroa.",
+                "spoken": "Lippu maksaa kakskyt euroo.",
+                "regional": null,
+                "gloss": "The ticket costs twenty euros."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -671,6 +797,38 @@
                 "bGloss": "40"
               }
             },
+            "examples": [
+              {
+                "standard": "Täytän kesällä kolmekymmentä.",
+                "spoken": "Mä täytän kesällä kolkyt.",
+                "regional": null,
+                "gloss": "I’m turning thirty in the summer."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Täytän kesällä kolmekymmentä.",
+            "cue": null,
+            "gloss": "I’m turning thirty in the summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä täytän kesällä kolkyt.",
+            "register": "spoken",
+            "accept": [
+              "Mä täytän kesällä kolkyt.",
+              "Mä täytän kesällä kolmekyt."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Täytän kesällä kolmekymmentä.",
@@ -797,6 +955,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Se tekee kolme viiskyt.",
+            "cue": null,
+            "gloss": "That’ll be three fifty."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se tekee kolme euroa viisikymmentä senttiä.",
+            "register": "standard",
+            "accept": [
+              "Se tekee kolme euroa viisikymmentä senttiä.",
+              "Se tekee kolme viisikymmentä.",
+              "Se tekee kolme euroa viisikymmentä.",
+              "Se tekee kolme euroa ja viisikymmentä senttiä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Se tekee kolme euroa viisikymmentä senttiä.",
+                "spoken": "Se tekee kolme viiskyt.",
+                "regional": null,
+                "gloss": "That’ll be three fifty."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -881,6 +1073,40 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Taksi maksoi kymmenen euroa.",
+                "spoken": "Taksi makso kympin.",
+                "regional": null,
+                "gloss": "The taxi cost ten euros."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Taksi maksoi kymmenen euroa.",
+            "cue": null,
+            "gloss": "The taxi cost ten euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Taksi makso kympin.",
+            "register": "spoken",
+            "accept": [
+              "Taksi makso kympin.",
+              "Taksi makso kymmenen euroo.",
+              "Taksi makso kymmenen euroa.",
+              "Taksi maksoi kympin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Taksi maksoi kymmenen euroa.",
@@ -1007,6 +1233,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Kello on puoli kolme.",
+            "cue": null,
+            "gloss": "It’s half past two."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kello on puol kolme.",
+            "register": "spoken",
+            "accept": [
+              "Kello on puol kolme."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kello on puoli kolme.",
+                "spoken": "Kello on puol kolme.",
+                "regional": null,
+                "gloss": "It’s half past two."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1077,6 +1334,37 @@
                 "bGloss": "five past"
               }
             },
+            "examples": [
+              {
+                "standard": "Kello on viittä vaille yhdeksän.",
+                "spoken": "Kello on viittä vaille yheksän.",
+                "regional": null,
+                "gloss": "It’s five to nine."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Kello on viittä vaille yheksän.",
+            "cue": null,
+            "gloss": "It’s five to nine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kello on viittä vaille yhdeksän.",
+            "register": "standard",
+            "accept": [
+              "Kello on viittä vaille yhdeksän."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Kello on viittä vaille yhdeksän.",

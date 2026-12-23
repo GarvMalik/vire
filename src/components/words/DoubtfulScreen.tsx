@@ -79,7 +79,7 @@ export function DoubtfulScreen() {
 function Row({ note, children }: { note: DoubtfulHit; children?: ReactNode }) {
   return (
     <li className="border-b border-border py-2">
-      <NoteLink note={note} className="flex min-h-target items-baseline gap-4">
+      <NoteLink note={note} className="flex min-h-target flex-wrap items-baseline gap-x-4">
         <HitLine note={note} labels={false} />
       </NoteLink>
       {note.doubtNote && (

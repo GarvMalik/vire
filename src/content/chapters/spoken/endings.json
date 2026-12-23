@@ -258,6 +258,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Meillä on uus naapuri.",
+            "cue": null,
+            "gloss": "We have a new neighbour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Meillä on uusi naapuri.",
+            "register": "standard",
+            "accept": [
+              "Meillä on uusi naapuri."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meillä on uusi naapuri.",
+                "spoken": "Meillä on uus naapuri.",
+                "regional": null,
+                "gloss": "We have a new neighbour."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -325,6 +356,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Kello on viisi.",
+                "spoken": "Kello on viis.",
+                "regional": null,
+                "gloss": "It’s five o’clock."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Kello on viisi.",
+            "cue": null,
+            "gloss": "It’s five o’clock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kello on viis.",
+            "register": "spoken",
+            "accept": [
+              "Kello on viis."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Kello on viisi.",
@@ -405,6 +467,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Mitä tämä on suomeksi?",
+                "spoken": "Mitä tää on suomeks?",
+                "regional": null,
+                "gloss": "What is this in Finnish?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mitä tämä on suomeksi?",
+            "cue": null,
+            "gloss": "What is this in Finnish?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä tää on suomeks?",
+            "register": "spoken",
+            "accept": [
+              "Mitä tää on suomeks?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Mitä tämä on suomeksi?",
@@ -539,6 +632,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Se ei oo vielä tullu.",
+            "cue": null,
+            "gloss": "He or she hasn’t come yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Hän ei ole vielä tullut.",
+            "register": "standard",
+            "accept": [
+              "Hän ei ole vielä tullut.",
+              "Hän ei vielä ole tullut."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän ei ole vielä tullut.",
+                "spoken": "Se ei oo vielä tullu.",
+                "regional": null,
+                "gloss": "He or she hasn’t come yet."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -602,6 +727,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Se on niin kallis.",
+                "spoken": "Se on nii kallis.",
+                "regional": null,
+                "gloss": "It’s so expensive."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Se on niin kallis.",
+            "cue": null,
+            "gloss": "It’s so expensive."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se on nii kallis.",
+            "register": "spoken",
+            "accept": [
+              "Se on nii kallis."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Se on niin kallis.",
@@ -682,6 +838,37 @@
                 "bGloss": "than"
               }
             },
+            "examples": [
+              {
+                "standard": "Soitan, kun olen kotona.",
+                "spoken": "Mä soitan, ku mä oon kotona.",
+                "regional": null,
+                "gloss": "I’ll ring when I’m at home."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä soitan, ku mä oon kotona.",
+            "cue": null,
+            "gloss": "I’ll ring when I’m at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Soitan, kun olen kotona.",
+            "register": "standard",
+            "accept": [
+              "Soitan, kun olen kotona."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Soitan, kun olen kotona.",
@@ -807,6 +994,38 @@
                 "spoken": "Me asutaan tossa talossa.",
                 "regional": null,
                 "gloss": "We live in that building."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Asun tässä talossa.",
+            "cue": null,
+            "gloss": "I live in this building."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä asun tässä talossa.",
+            "register": "spoken",
+            "accept": [
+              "Mä asun tässä talossa.",
+              "Mä asun täs talos."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asun tässä talossa.",
+                "spoken": "Mä asun tässä talossa.",
+                "regional": null,
+                "gloss": "I live in this building."
               }
             ]
           }
@@ -1008,6 +1227,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mulla on nälkä.",
+            "cue": null,
+            "gloss": "I’m hungry."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla on nälkä.",
+            "register": "standard",
+            "accept": [
+              "Minulla on nälkä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on nälkä.",
+                "spoken": "Mulla on nälkä.",
+                "regional": null,
+                "gloss": "I’m hungry."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1078,6 +1328,37 @@
                 "bGloss": "The keys are in the pocket."
               }
             },
+            "examples": [
+              {
+                "standard": "Avaimet ovat takin taskussa.",
+                "spoken": "Avaimet on takin taskussa.",
+                "regional": null,
+                "gloss": "The keys are in the coat pocket."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Avaimet ovat takin taskussa.",
+            "cue": null,
+            "gloss": "The keys are in the coat pocket."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Avaimet on takin taskussa.",
+            "register": "spoken",
+            "accept": [
+              "Avaimet on takin taskussa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Avaimet ovat takin taskussa.",

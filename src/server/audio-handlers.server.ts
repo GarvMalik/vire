@@ -3,13 +3,15 @@ import { recordAudio } from '~/db/capture-service.server'
 import { speak as record, type SpeakOptions } from '~/lib/audio/speak.server'
 import { SpeakInput } from '~/lib/shared/audio'
 import { fail, ok } from '~/lib/shared/result'
-import { studyDb } from './db.server'
+import { withDb } from './db.server'
 import { handle } from './server-fn.server'
 
 /** The row is a record of what was made. Playback needs only the file. */
 const onRecorded: NonNullable<SpeakOptions['onRecorded']> = async (recording) => {
-  const db = await studyDb()
-  if (db.ok) await recordAudio(db.data, { ...recording, createdAt: Date.now() })
+  await withDb(async (db, now) => {
+    await recordAudio(db, { ...recording, createdAt: now })
+    return ok(null)
+  })
 }
 
 export const speak = handle('speak', SpeakInput, async (input) => {

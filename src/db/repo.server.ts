@@ -1,5 +1,5 @@
 /** The only code that reads and writes the tables. Writers must run inside `db.write` and one transaction. */
-import { and, desc, eq, isNull, sql, type SQL } from 'drizzle-orm'
+import { and, desc, eq, isNull, lt, ne, or, sql, type SQL } from 'drizzle-orm'
 import type { LibSQLDatabase } from 'drizzle-orm/libsql'
 import { v7 as uuidv7 } from 'uuid'
 import { pick, type Scheduler, type SchedulerCard } from '../lib/srs/scheduler'
@@ -105,7 +105,15 @@ export async function lightCards(conn: Conn, dueBy?: { now: number; day: StudyDa
 export type CardRef = { id: string; noteId: string; dueAt: number }
 
 /** Of `ids`, in their order, those still to be studied: not gone, and new or due. */
-export function liveQueueQuery(ids: readonly string[], now: number, day: StudyDay): SQL {
+export function liveQueueQuery(ids: readonly string[], now: number, day: StudyDay, drill = false): SQL {
+  // A drill is made of settled cards, which need not be due.
+  const open = drill
+    ? sql`c.state <> 0`
+    : sql`(c.state <> 0 OR EXISTS (
+        SELECT 1 FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
+        WHERE cn.note_id = c.note_id AND (col.started_at IS NOT NULL OR (n.origin = 'user' AND col.origin = 'supplied'))
+      ))
+      AND (c.state = 0 OR ${isDueSql(now, day)})`
   return sql`
     SELECT json_group_array(json_array(c.id, c.note_id, c.due_at) ORDER BY q.key) AS rows
     FROM json_each(${JSON.stringify(ids)}) q
@@ -113,16 +121,12 @@ export function liveQueueQuery(ids: readonly string[], now: number, day: StudyDa
     CROSS JOIN cards c ON c.id = q.value
     CROSS JOIN notes n ON n.id = c.note_id
     WHERE c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${studied}
-      AND (c.state <> 0 OR EXISTS (
-        SELECT 1 FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
-        WHERE cn.note_id = c.note_id AND (col.started_at IS NOT NULL OR (n.origin = 'user' AND col.origin = 'supplied'))
-      ))
-      AND (c.state = 0 OR ${isDueSql(now, day)})
+      AND ${open}
   `
 }
 
-export async function liveQueue(conn: Conn, ids: readonly string[], now: number, day: StudyDay): Promise<CardRef[]> {
-  return packed<CardRef>(conn, liveQueueQuery(ids, now, day), ['id', 'noteId', 'dueAt'])
+export async function liveQueue(conn: Conn, ids: readonly string[], now: number, day: StudyDay, drill = false): Promise<CardRef[]> {
+  return packed<CardRef>(conn, liveQueueQuery(ids, now, day, drill), ['id', 'noteId', 'dueAt'])
 }
 
 /** Cards in their learning or relearning steps that are due by `dueBy`, or all of them. */
@@ -389,21 +393,45 @@ export async function getSessionRow(conn: Conn, id: string): Promise<SessionRow 
   return row && session(row)
 }
 
-export async function openSessionOn(conn: Conn, studyDay: string): Promise<SessionRow | undefined> {
+/** The open session of that study day: the ordinary one, or with `setId` the drill of that confusion set. */
+export async function openSessionOn(conn: Conn, studyDay: string, setId: string | null = null): Promise<SessionRow | undefined> {
   const row = await conn
     .select()
     .from(t.sessions)
-    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay)))
+    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay), drillOf(setId)))
     .orderBy(desc(t.sessions.startedAt), desc(t.sessions.id))
     .limit(1)
     .get()
   return row && session(row)
 }
 
-/** Closes every open session and starts a new one with this queue. */
-export async function replaceSession(conn: Conn, studyDay: string, queue: string[], now: number): Promise<SessionRow> {
-  await conn.update(t.sessions).set({ endedAt: now }).where(isNull(t.sessions.endedAt))
-  const row = { id: uuidv7(), kind: 'study' as const, studyDay, position: 0, startedAt: now, lastActiveAt: now, endedAt: null, pinnedCardId: null }
+const drillOf = (setId: string | null) => (setId === null ? isNull(t.sessions.confusionSetId) : eq(t.sessions.confusionSetId, setId))
+
+/**
+ * Starts a session with this queue, in place of the open one of its kind, so that the ordinary session
+ * and each drill stay open side by side. Sessions of other days that have gone idle are closed too.
+ */
+export async function replaceSession(
+  conn: Conn,
+  studyDay: string,
+  queue: string[],
+  now: number,
+  setId: string | null = null,
+  idleBefore: number = now,
+): Promise<SessionRow> {
+  const stale = and(ne(t.sessions.studyDay, studyDay), lt(t.sessions.lastActiveAt, idleBefore))
+  await conn.update(t.sessions).set({ endedAt: now }).where(and(isNull(t.sessions.endedAt), or(drillOf(setId), stale)))
+  const row = {
+    id: uuidv7(),
+    kind: 'study' as const,
+    studyDay,
+    position: 0,
+    startedAt: now,
+    lastActiveAt: now,
+    endedAt: null,
+    pinnedCardId: null,
+    confusionSetId: setId,
+  }
   await conn.insert(t.sessions).values({ ...row, queue: writeJson(SessionQueue, queue) })
   return { ...row, queue }
 }
@@ -411,9 +439,124 @@ export async function replaceSession(conn: Conn, studyDay: string, queue: string
 export async function updateSession(
   conn: Conn,
   id: string,
-  change: Partial<Pick<SessionRow, 'position' | 'lastActiveAt' | 'endedAt' | 'pinnedCardId'>>,
+  change: Partial<Pick<SessionRow, 'position' | 'lastActiveAt' | 'endedAt' | 'pinnedCardId' | 'queue'>>,
 ): Promise<void> {
-  await conn.update(t.sessions).set(change).where(eq(t.sessions.id, id))
+  const { queue, ...rest } = change
+  const set = queue === undefined ? rest : { ...rest, queue: writeJson(SessionQueue, queue) }
+  await conn.update(t.sessions).set(set).where(eq(t.sessions.id, id))
+}
+
+/**
+ * A queue entry with this mark is a card that left its session without a grade, because it could not
+ * be played. It waits for another day, so no queue of the same study day takes it up again.
+ */
+export const SET_ASIDE = '!'
+
+export async function setAsideOn(conn: Conn, studyDay: string): Promise<Set<string>> {
+  const rows = await conn.all<{ id: string }>(sql`
+    SELECT substr(q.value, 2) AS id FROM sessions s, json_each(s.queue) q
+    WHERE s.study_day = ${studyDay} AND instr(s.queue, ${`"${SET_ASIDE}`}) > 0 AND substr(q.value, 1, 1) = ${SET_ASIDE}
+  `)
+  return new Set(rows.map((r) => r.id))
+}
+
+// ---- confusion sets ----
+
+/** A note of a confusion set, under the chapter it belongs to it by. */
+export type SetNote = { setId: string; noteId: string; chapterId: string; chapter: string; position: number }
+
+/** Members that are chapters bring their notes; a member that is a note goes by the chapters it is in. */
+export async function setNotes(conn: Conn, only?: { setId: string; noteId: string }): Promise<SetNote[]> {
+  const where = only ? sql`AND m.set_id = ${only.setId} AND cn.note_id = ${only.noteId}` : sql``
+  const rows = await packed<SetNote>(
+    conn,
+    sql`SELECT json_group_array(json_array(set_id, note_id, id, title, position)) AS rows FROM (
+          SELECT m.set_id, cn.note_id, col.id, col.title, col.position
+          FROM confusion_members m JOIN collection_notes cn ON cn.collection_id = m.collection_id
+          JOIN collections col ON col.id = cn.collection_id WHERE 1 ${where}
+          UNION ALL
+          SELECT m.set_id, cn.note_id, col.id, col.title, col.position
+          FROM confusion_members m JOIN collection_notes cn ON cn.note_id = m.note_id
+          JOIN collections col ON col.id = cn.collection_id WHERE 1 ${where}
+        )`,
+    ['setId', 'noteId', 'chapterId', 'chapter', 'position'],
+  )
+  return rows.sort((a, b) => a.position - b.position || (a.chapterId < b.chapterId ? -1 : a.chapterId > b.chapterId ? 1 : 0))
+}
+
+export const confusionSets = (conn: Conn) => conn.select().from(t.confusionSets).orderBy(t.confusionSets.title, t.confusionSets.id)
+
+/** Sets of which a drill has ever been started. */
+export async function drilledSets(conn: Conn): Promise<Set<string>> {
+  const rows = await conn.all<{ id: string }>(sql`SELECT DISTINCT confusion_set_id AS id FROM sessions WHERE confusion_set_id IS NOT NULL`)
+  return new Set(rows.map((r) => r.id))
+}
+
+/** The session of the card's newest grade that is not rolled back. */
+export async function newestCardSession(conn: Conn, cardId: string): Promise<string | null> {
+  const row = await conn
+    .select({ id: t.reviewLogs.sessionId })
+    .from(t.reviewLogs)
+    .where(and(eq(t.reviewLogs.cardId, cardId), isNull(t.reviewLogs.rolledBackAt)))
+    .orderBy(desc(saved))
+    .limit(1)
+    .get()
+  return row?.id ?? null
+}
+
+/** Every card of a note that is not deleted, in its place order. */
+export async function noteCards(conn: Conn, noteId: string): Promise<CardRow[]> {
+  return conn
+    .select()
+    .from(t.cards)
+    .where(and(eq(t.cards.noteId, noteId), isNull(t.cards.deletedAt)))
+    .orderBy(t.cards.place, t.cards.id)
+}
+
+// ---- remediations and leeches ----
+
+export type RemediationRow = typeof t.remediations.$inferSelect
+
+export async function remediationFor(conn: Conn, reviewLogId: string): Promise<RemediationRow | undefined> {
+  return conn.select().from(t.remediations).where(eq(t.remediations.reviewLogId, reviewLogId)).get()
+}
+
+/** One row for each review log row: made, or changed. */
+export async function saveRemediation(
+  conn: Conn,
+  reviewLogId: string,
+  change: Partial<Pick<RemediationRow, 'cause' | 'errorKind' | 'retryText' | 'retryOk' | 'skipped'>>,
+): Promise<void> {
+  const row = await remediationFor(conn, reviewLogId)
+  if (row) await conn.update(t.remediations).set(change).where(eq(t.remediations.id, row.id))
+  else await conn.insert(t.remediations).values({ ...change, id: uuidv7(), reviewLogId })
+}
+
+/** Cards flagged as leeches that the study view could show: suspending one deals with it. */
+export async function leechIds(conn: Conn): Promise<string[]> {
+  const rows = await conn.all<{ id: string }>(sql`
+    SELECT c.id FROM cards c JOIN notes n ON n.id = c.note_id
+    WHERE c.leech_at IS NOT NULL AND c.suspended_at IS NULL AND c.deleted_at IS NULL AND n.deleted_at IS NULL AND ${studied}
+    ORDER BY c.misses DESC, c.leech_at, c.id
+  `)
+  return rows.map((r) => r.id)
+}
+
+/** The newest answers that were wrong, newest first. */
+export async function wrongAnswers(conn: Conn, cardId: string, limit: number): Promise<string[]> {
+  const rows = await conn
+    .select({ text: t.reviewLogs.answerText })
+    .from(t.reviewLogs)
+    .where(
+      and(
+        eq(t.reviewLogs.cardId, cardId),
+        isNull(t.reviewLogs.rolledBackAt),
+        sql`(${t.reviewLogs.rating} = 1 OR ${t.reviewLogs.slip} = 1) AND trim(coalesce(${t.reviewLogs.answerText}, '')) <> ''`,
+      ),
+    )
+    .orderBy(desc(saved))
+    .limit(limit)
+  return rows.flatMap((r) => (r.text === null ? [] : [r.text]))
 }
 
 // ---- settings and weights ----

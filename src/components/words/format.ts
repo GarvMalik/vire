@@ -12,7 +12,7 @@ const count = (n: number) => n.toLocaleString('en-GB')
 
 /** `51 to 100 of 1,600` */
 export function pageRange(offset: number, shown: number, total: number): string {
-  if (total === 0) return ''
+  if (total === 0 || shown === 0) return ''
   return total <= shown ? `${count(total)} ${total === 1 ? 'item' : 'items'}` : `${count(offset + 1)} to ${count(offset + shown)} of ${count(total)}`
 }
 

@@ -1,6 +1,6 @@
 /** Chapters, words, search and doubtful items: shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
-import { Track, type Cefr } from './card'
+import { Cefr, Track } from './card'
 import type { ChapterBody, Domain, NoteCard, NoteDetail, NoteKind, ReviewStatus } from './content'
 import type { Result } from './result'
 
@@ -19,7 +19,17 @@ export type CollectionSummary = {
   started: boolean
   settled: number
   total: number
+  /** When one of its cards was last reviewed. */
+  seenAt: number | null
 }
+
+/** The filters of the long lists (REQ-027). */
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
+/** Everything is in exactly one: nothing seen, something seen, or all that is studied settled. */
+export const PROGRESS = ['new', 'learning', 'settled'] as const
+export const ORDERS = ['usual', 'seen'] as const
+export type Filters = { level: (typeof LEVELS)[number] | null; progress: (typeof PROGRESS)[number] | null; order: (typeof ORDERS)[number] }
+export const NO_FILTERS: Filters = { level: null, progress: null, order: 'usual' }
 
 export type NoteHit = {
   id: string
@@ -31,6 +41,8 @@ export type NoteHit = {
   reviewStatus: ReviewStatus
   /** The user's own mark (REQ-022). */
   doubtful: boolean
+  /** When one of its cards was last reviewed. */
+  seenAt: number | null
 }
 
 /** In the list of doubtful items: one the user marked, or a supplied one whose author was not sure. */
@@ -50,7 +62,7 @@ export type NoteView = NoteHit & {
   pos: string | null
   origin: 'supplied' | 'user'
   detail: NoteDetail
-  cards: (NoteCard & { id: string; version: number; suspended: boolean })[]
+  cards: (NoteCard & { id: string; version: number; suspended: boolean; /** Left the course in an update. */ withdrawn: boolean })[]
   collections: { id: string; title: string }[]
   source: string
   licence: string
@@ -69,6 +81,9 @@ export const ListNotesInput = z.object({
   /** Empty lists everything. */
   query: z.string().trim().max(200),
   offset: z.number().int().min(0).max(100_000),
+  level: z.enum(LEVELS).nullable().default(null),
+  progress: z.enum(PROGRESS).nullable().default(null),
+  order: z.enum(ORDERS).default('usual'),
 })
 export type ListNotesInput = z.input<typeof ListNotesInput>
 export type NoteList = {
@@ -84,7 +99,23 @@ export const StartCollectionInput = z.object({ id, started: z.boolean() })
 export const MarkDoubtInput = z.object({ id, note: z.string().trim().max(600).nullable() })
 export const ChooseVersionInput = z.object({ id, keep: z.enum(['mine', 'supplied']) })
 
+/** The user's own chapters and decks (REQ-012). `text` becomes the idea of a chapter. */
+const own = { title: z.string().trim().min(1).max(200), cefr: Cefr.nullable(), text: z.string().trim().max(1200).nullable() }
+export const CreateCollectionInput = z.object({ kind: z.enum(['chapter', 'deck']), track: Track, ...own })
+export const UpdateCollectionInput = z.object({ id, ...own })
+export const MembershipInput = z.object({ noteId: id, collectionId: id, member: z.boolean() })
+export type ConfusionSetView = { id: string; title: string; origin: 'supplied' | 'user'; members: { id: string; title: string }[] }
+/** A null id makes a set. Supplied sets cannot be changed. */
+export const SaveSetInput = z.object({ id: id.nullable(), title: own.title, members: z.array(id).min(2).max(6) })
+
 export interface LibraryApi {
+  createCollection(args: { data: z.input<typeof CreateCollectionInput> }): Promise<Result<CollectionSummary>>
+  /** Only the user's own. */
+  updateCollection(args: { data: z.input<typeof UpdateCollectionInput> }): Promise<Result<CollectionSummary>>
+  /** Taking out the last membership is refused: a card belongs somewhere. */
+  setMembership(args: { data: z.input<typeof MembershipInput> }): Promise<Result<NoteView>>
+  listConfusionSets(): Promise<Result<ConfusionSetView[]>>
+  saveConfusionSet(args: { data: z.input<typeof SaveSetInput> }): Promise<Result<ConfusionSetView[]>>
   listCollections(): Promise<Result<CollectionSummary[]>>
   getChapter(args: { data: { id: string } }): Promise<Result<ChapterView>>
   /** Stopping keeps cards already seen in review, and only holds back the new ones. */

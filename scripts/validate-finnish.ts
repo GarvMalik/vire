@@ -212,6 +212,30 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
     if (JSON.stringify(value).includes('*')) add(file, path, 'marks with * in a line that is shown as it is')
   }
 
+  /** A register card asks for the other line of an example, in the register it names (REQ-011). */
+  const registerCard = (file: string, path: string, card: ContentNote['cards'][number]) => {
+    const { prompt, answer } = card
+    const to = answer.register
+    if (!to || prompt.lang !== 'fi' || answer.lang !== 'fi') return add(file, path, 'a register card is Finnish on both sides and names the register of its answer')
+    const [from, into] = to === 'spoken' ? (['standard', 'spoken'] as const) : (['spoken', 'standard'] as const)
+    const pair = answer.examples.find((e) => !e.reworded && e.spoken !== null && plain(e.spoken) !== plain(e.standard) && plain(e[from] ?? '') === plain(prompt.text) && plain(e[into] ?? '') === plain(answer.display))
+    if (!pair) add(file, path, 'the sentence and its answer are not the two registers of an example', answer.display)
+    for (const form of answer.accept) {
+      // Another way of saying it must still be what speech makes of the sentence shown; a written one must be standard.
+      if (to === 'spoken') speech(file, `${path}.answer.accept`, prompt.text, form)
+      else check(file, `${path}.answer.accept`, words(form))
+    }
+  }
+
+  /** An English rewrite: model answers to compare with, and what makes them better (REQ-006, mode 6). */
+  const upgradeCard = (file: string, path: string, card: ContentNote['cards'][number]) => {
+    const { prompt, answer } = card
+    if (prompt.lang !== 'en' || answer.lang !== 'en') add(file, path, 'an upgrade card is English')
+    if (new Set(answer.accept.map(plain)).size < 2 || answer.accept.length > 4) add(file, path, 'an upgrade card needs 2 to 4 different model answers')
+    if (answer.accept[0] !== answer.display) add(file, path, 'the first model answer is the one shown', answer.display)
+    if (!answer.note) add(file, path, 'an upgrade card needs a rule for what the better version does')
+  }
+
   const note = (file: string, at: string, n: ContentNote, spokenItem: boolean) => {
     const fi = n.key.startsWith('fi.')
     if (n.reviewStatus === 'needs-review' && !n.doubt) add(file, at, 'needs-review without a doubt')
@@ -240,7 +264,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       const heard = new Set(answer.examples.flatMap((e) => words(e.spoken ?? '')).map(lower))
       if (fi) prose(file, path, { prompt, note: answer.note, reject: answer.reject, form: answer.form, examples: answer.examples })
       if (prompt.lang === 'fi') {
-        check(file, `${path}.prompt.text`, words(prompt.text), loose, heard)
+        // The sentence shown to be written out is speech, held against its pair in `registerCard`.
+        check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' && answer.register === 'standard'), heard)
         check(file, `${path}.prompt.cue`, words(prompt.cue ?? ''), loose, heard)
       }
       if (answer.lang === 'fi') {
@@ -267,6 +292,9 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         }
       }
       if (prompt.options && !prompt.options.includes(answer.display)) add(file, `${path}.prompt.options`, 'the answer is not one of the options', answer.display)
+      if (mode === 'register') registerCard(file, path, card)
+      if (mode === 'upgrade') upgradeCard(file, path, card)
+      if (mode !== 'register' && mode !== 'upgrade' && n.cards.slice(0, i).some((c) => c.mode === 'register' || c.mode === 'upgrade')) add(file, path, 'register and upgrade cards go last in their note')
 
       if (mode !== 'typed' || answer.lang !== 'fi') return
       typedCard(file, `${path}.answer`, answer, spokenItem || answer.register === 'spoken')

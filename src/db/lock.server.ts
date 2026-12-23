@@ -1,12 +1,18 @@
-/** One running instance per data folder. A lock left by a dead process is taken over. */
-import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+/**
+ * One running instance per data folder. The lock is an open transaction on an empty SQLite file: the
+ * system lets go of it when the process ends, however it ends, so there is never a stale one to judge.
+ */
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { DataError } from './errors.server'
+import { DatabaseSync } from 'node:sqlite'
+import { DataError, explain, UntouchedError } from './errors.server'
 
-const held = new Set<string>()
+const SQLITE_BUSY = 5
+/** The open locks by file. Kept here, because one that nothing refers to is closed, and so released, when memory is cleaned up. */
+const held = new Map<string, DatabaseSync>()
 // One listener for the process, however many folders are opened.
 process.once('exit', () => {
-  for (const file of held) rmSync(file, { force: true })
+  for (const file of held.keys()) rmSync(file, { force: true })
 })
 
 const isAlive = (pid: number): boolean => {
@@ -18,34 +24,52 @@ const isAlive = (pid: number): boolean => {
   }
 }
 
+const read = (file: string): string => {
+  try {
+    return readFileSync(file, 'utf8').trim()
+  } catch {
+    return ''
+  }
+}
+
+/** Not allowed, or not possible, to write there: as Node says it, and as SQLite does (READONLY, CANTOPEN). */
+const isUnwritable = (error: unknown): boolean => {
+  const { code, errcode } = error as { code?: unknown; errcode?: unknown }
+  return code === 'EACCES' || code === 'EPERM' || code === 'EROFS' || errcode === 8 || errcode === 14
+}
+
 export function acquireLock(dir: string): () => void {
-  mkdirSync(dir, { recursive: true })
+  // Names the owner for the message, and keeps out versions of Vire from before lock.db.
   const file = join(resolve(dir), 'vire.lock')
   const busy = (owner: string) =>
-    new DataError(`Vire is already running on this data folder (process ${owner}): ${dir}. Stop the other one, then try again.`)
+    new DataError(`Vire is already running on this data folder (process ${owner || 'unknown'}): ${dir}. Stop the other one, then try again.`)
   if (held.has(file)) throw busy(String(process.pid))
 
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
-      writeFileSync(file, String(process.pid), { flag: 'wx' })
-      held.add(file)
-      return () => {
-        if (held.delete(file)) rmSync(file, { force: true })
-      }
-    } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== 'EEXIST') throw error
-    }
-    try {
-      const owner = Number(readFileSync(file, 'utf8').trim())
-      // Our own id without an entry in `held` means an earlier process had the same number.
-      if (Number.isInteger(owner) && owner > 0 && owner !== process.pid && isAlive(owner)) throw busy(String(owner))
-      // Renaming first means that of two newcomers only one removes the stale file.
-      const stale = `${file}.stale-${process.pid}`
-      renameSync(file, stale)
-      rmSync(stale, { force: true })
-    } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error
-    }
+  let lock: DatabaseSync | undefined
+  try {
+    mkdirSync(dir, { recursive: true })
+    // Newcomers that start together get in each other's way for a moment. Without a wait, all of them could give up.
+    lock = new DatabaseSync(join(resolve(dir), 'lock.db'), { timeout: 250 })
+    lock.exec('BEGIN EXCLUSIVE')
+    // `+` marks an owner that also holds lock.db. As that is ours now, such an owner is gone, whoever has its number today.
+    const owner = read(file)
+    const pid = Number(owner)
+    if (!owner.startsWith('+') && Number.isInteger(pid) && pid > 0 && pid !== process.pid && isAlive(pid)) throw busy(owner)
+    writeFileSync(file, `+${process.pid}`)
+  } catch (error) {
+    lock?.close()
+    if ((error as { errcode?: unknown }).errcode === SQLITE_BUSY) throw busy(read(file).replace('+', ''))
+    if (isUnwritable(error)) throw new UntouchedError(`Vire may not write to its data folder: ${dir}. Your data is as it was. Allow writing there, then try again.`)
+    throw explain(error)
   }
-  throw busy('unknown')
+  const mine = lock
+  let released = false
+  held.set(file, mine)
+  return () => {
+    if (released) return
+    released = true
+    held.delete(file)
+    rmSync(file, { force: true })
+    mine.close()
+  }
 }

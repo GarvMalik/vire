@@ -391,6 +391,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Talo, jossa asumme, on vanha.",
+            "cue": null,
+            "gloss": "The house we live in is old."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se talo, missä me asutaan, on vanha.",
+            "register": "spoken",
+            "accept": [
+              "Se talo, missä me asutaan, on vanha.",
+              "Talo, missä me asutaan, on vanha.",
+              "Se talo, jossa me asutaan, on vanha.",
+              "Talo, jossa me asutaan, on vanha."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talo, jossa asumme, on vanha.",
+                "spoken": "Se talo, missä me asutaan, on vanha.",
+                "regional": null,
+                "gloss": "The house we live in is old."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -599,6 +633,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Se leffa, minkä me nähtiin eilen, oli pitkä.",
+            "cue": null,
+            "gloss": "The film we saw yesterday was long."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Elokuva, jonka näimme eilen, oli pitkä.",
+            "register": "standard",
+            "accept": [
+              "Elokuva, jonka näimme eilen, oli pitkä.",
+              "Se elokuva, jonka näimme eilen, oli pitkä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Elokuva, jonka näimme eilen, oli pitkä.",
+                "spoken": "Se leffa, minkä me nähtiin eilen, oli pitkä.",
+                "regional": null,
+                "gloss": "The film we saw yesterday was long."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -756,6 +822,39 @@
                 "bGloss": "the person who lives here"
               }
             },
+            "examples": [
+              {
+                "standard": "Ihmiset, jotka asuvat täällä, ovat mukavia.",
+                "spoken": "Ne ihmiset, jotka asuu täällä, on mukavia.",
+                "regional": null,
+                "gloss": "The people who live here are nice."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Ihmiset, jotka asuvat täällä, ovat mukavia.",
+            "cue": null,
+            "gloss": "The people who live here are nice."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ne ihmiset, jotka asuu täällä, on mukavia.",
+            "register": "spoken",
+            "accept": [
+              "Ne ihmiset, jotka asuu täällä, on mukavia.",
+              "Ihmiset, jotka asuu täällä, on mukavia.",
+              "Ne ihmiset, ketkä asuu täällä, on mukavia."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Ihmiset, jotka asuvat täällä, ovat mukavia.",

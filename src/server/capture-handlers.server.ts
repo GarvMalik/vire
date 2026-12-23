@@ -6,15 +6,12 @@ import { modelsFromEnv } from '~/lib/ai/provider.server'
 import { AcceptInput, RecogniseInput } from '~/lib/shared/capture'
 import { IdInput } from '~/lib/shared/library'
 import type { Result } from '~/lib/shared/result'
-import { studyDb } from './db.server'
+import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
-async function withDb<T>(work: (db: Db) => Promise<Result<T>>): Promise<Result<T>> {
-  const db = await studyDb()
-  return db.ok ? work(db.data) : db
-}
+type Using = <T>(work: (db: Db) => Promise<Result<T>>) => Promise<Result<T>>
 
-export const captureStore = (using: typeof withDb): CaptureStore => ({
+export const captureStore = (using: Using): CaptureStore => ({
   create: (input, now) => using((db) => database.createCapture(db, input, now)),
   update: (change, now) => using((db) => database.updateCapture(db, change, now)),
   get: (input, now) => using((db) => database.getCapture(db, input, now)),

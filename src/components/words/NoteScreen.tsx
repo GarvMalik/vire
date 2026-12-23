@@ -1,9 +1,10 @@
 import { Link } from '@tanstack/react-router'
-import { useState, type ReactNode } from 'react'
+import { useRef, useState, type ReactNode } from 'react'
 import { STUDY_MODES, type Track } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
 import type { NoteView } from '~/lib/shared/library'
 import { PlayButtons, PlayerProvider } from '../audio/Play'
+import { BringBack } from '../BringBack'
 import { call } from '../call'
 import { libraryApi } from '../library-client'
 import { Registers } from '../Registers'
@@ -15,6 +16,7 @@ import { Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
 import { useLoad, useTitle } from '../useLoad'
+import { Membership } from './Collections'
 import { Doubt } from './Doubt'
 import { MODE_LABELS, statusWords } from './format'
 
@@ -169,6 +171,8 @@ function CardText({ card, lang }: { card: NoteCard; lang: Track }) {
 
 function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: NoteView) => void; onEdited: () => void }) {
   const [editing, setEditing] = useState<NoteView['cards'][number] | null>(null)
+  const [notice, setNotice] = useState('')
+  const cards = useRef<HTMLUListElement>(null)
   const concept = note.kind === 'concept'
   return (
     <>
@@ -197,11 +201,29 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
 
       <Section title="Cards">
         {note.cards.length === 0 && <p className="type-body text-ink-muted">No cards.</p>}
-        <ul>
+        <p role="status" className="type-data text-ink-muted">
+          {notice}
+        </p>
+        <ul ref={cards}>
           {note.cards.map((card, i) => (
-            <li key={card.id} className="border-b border-border py-3">
+            <li key={card.id} tabIndex={-1} data-quiet-focus data-card={card.id} className="border-b border-border py-3">
               <CardText card={card} lang={note.track} />
-              {card.suspended && <p className="type-data text-ink-muted">Set aside: not reviewed.</p>}
+              {card.withdrawn && <p className="type-data text-ink-muted">No longer part of the course: not reviewed.</p>}
+              {card.suspended && !card.withdrawn && (
+                <div className="my-2">
+                  <p className="mb-2 type-data text-ink-muted">Suspended: not reviewed until you bring it back.</p>
+                  <BringBack
+                    cardId={card.id}
+                    name={`card ${i + 1}`}
+                    onDone={() => {
+                      setNotice(`Card ${i + 1} is back in your reviews.`)
+                      // The button goes away, and focus must not go with it.
+                      cards.current?.querySelector<HTMLElement>(`[data-card="${card.id}"]`)?.focus()
+                      onEdited()
+                    }}
+                  />
+                </div>
+              )}
               <Button className="-ml-2" onClick={() => setEditing(card)}>
                 Edit<span className="sr-only"> card {i + 1}</span>
               </Button>
@@ -210,14 +232,12 @@ function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: N
         </ul>
       </Section>
 
+      <Section title="Part of">
+        <Membership note={note} onChange={onChange} />
+      </Section>
+
       <Section title="Where it is from">
         <dl className="grid grid-cols-answer items-baseline gap-x-6 gap-y-1">
-          {note.collections.length > 0 && (
-            <>
-              <dt className="type-data text-ink-muted">Part of</dt>
-              <dd className="type-body">{note.collections.map((c) => c.title).join(', ')}</dd>
-            </>
-          )}
           <dt className="type-data text-ink-muted">Source</dt>
           <dd className="type-body">{note.source}</dd>
           <dt className="type-data text-ink-muted">Licence</dt>
@@ -275,7 +295,7 @@ function Update({ note, onChange }: { note: NoteView; onChange: (note: NoteView)
           </section>
         ))}
       </div>
-      <div className="mt-4 flex flex-wrap gap-4">
+      <div className="mt-4 flex flex-wrap gap-x-4 gap-y-3">
         <Button variant="secondary" aria-disabled={busy} onClick={() => void choose('mine')}>
           Keep mine
         </Button>

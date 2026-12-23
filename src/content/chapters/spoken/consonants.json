@@ -267,6 +267,38 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "En mä tiiä vielä.",
+            "cue": null,
+            "gloss": "I don’t know yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En tiedä vielä.",
+            "register": "standard",
+            "accept": [
+              "En tiedä vielä.",
+              "En vielä tiedä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En tiedä vielä.",
+                "spoken": "En mä tiiä vielä.",
+                "regional": null,
+                "gloss": "I don’t know yet."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -339,6 +371,38 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Tuo on meidän automme.",
+                "spoken": "Toi on meiän auto.",
+                "regional": null,
+                "gloss": "That’s our car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Toi on meiän auto.",
+            "cue": null,
+            "gloss": "That’s our car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tuo on meidän automme.",
+            "register": "standard",
+            "accept": [
+              "Tuo on meidän automme.",
+              "Tuo on automme."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Tuo on meidän automme.",
@@ -428,6 +492,38 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Mitä voimme tehdä?",
+                "spoken": "Mitä me voidaan tehä?",
+                "regional": null,
+                "gloss": "What can we do?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Mitä voimme tehdä?",
+            "cue": null,
+            "gloss": "What can we do?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä me voidaan tehä?",
+            "register": "spoken",
+            "accept": [
+              "Mitä me voidaan tehä?",
+              "Mitä me voidaan tehdä?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Mitä voimme tehdä?",
@@ -558,6 +654,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Milloin lähdemme?",
+            "cue": null,
+            "gloss": "When are we leaving?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Millon me lähetään?",
+            "register": "spoken",
+            "accept": [
+              "Millon me lähetään?",
+              "Millon me lähdetään?",
+              "Koska me lähetään?",
+              "Millon lähetään?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Milloin lähdemme?",
+                "spoken": "Millon me lähetään?",
+                "regional": null,
+                "gloss": "When are we leaving?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -629,6 +759,37 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Tulen takaisin kahden tunnin päästä.",
+                "spoken": "Mä tuun takas kahen tunnin päästä.",
+                "regional": null,
+                "gloss": "I’ll be back in two hours."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä tuun takas kahen tunnin päästä.",
+            "cue": null,
+            "gloss": "I’ll be back in two hours."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tulen takaisin kahden tunnin päästä.",
+            "register": "standard",
+            "accept": [
+              "Tulen takaisin kahden tunnin päästä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Tulen takaisin kahden tunnin päästä.",
@@ -717,6 +878,37 @@
                 "bGloss": "Take a little!"
               }
             },
+            "examples": [
+              {
+                "standard": "Odota vähän!",
+                "spoken": "Oota vähän!",
+                "regional": null,
+                "gloss": "Wait a moment!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Odota vähän!",
+            "cue": null,
+            "gloss": "Wait a moment!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Oota vähän!",
+            "register": "spoken",
+            "accept": [
+              "Oota vähän!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Odota vähän!",
@@ -862,6 +1054,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Kato tätä!",
+            "cue": null,
+            "gloss": "Look at this!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Katso tätä!",
+            "register": "standard",
+            "accept": [
+              "Katso tätä!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Katso tätä!",
+                "spoken": "Kato tätä!",
+                "regional": null,
+                "gloss": "Look at this!"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -930,6 +1153,39 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Tein tämän itse.",
+                "spoken": "Mä tein tän itte.",
+                "regional": null,
+                "gloss": "I made this myself."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tein tämän itse.",
+            "cue": null,
+            "gloss": "I made this myself."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä tein tän itte.",
+            "register": "spoken",
+            "accept": [
+              "Mä tein tän itte.",
+              "Mä tein tän ite.",
+              "Mä tein tän itse."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Tein tämän itse.",
@@ -1019,6 +1275,37 @@
                 "bGloss": "I can’t go."
               }
             },
+            "examples": [
+              {
+                "standard": "En viitsi lähteä ulos.",
+                "spoken": "Mä en viitti lähtee ulos.",
+                "regional": null,
+                "gloss": "I can’t be bothered to go out."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mä en viitti lähtee ulos.",
+            "cue": null,
+            "gloss": "I can’t be bothered to go out."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En viitsi lähteä ulos.",
+            "register": "standard",
+            "accept": [
+              "En viitsi lähteä ulos."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "En viitsi lähteä ulos.",

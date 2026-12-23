@@ -38,6 +38,8 @@ rule: *Olen* and the participle together make the tense. The participle stays *s
 vs: Söin aamulla. | I ate in the morning. | Olen jo syönyt. | I have already eaten.
 form: *syödä*, *-nut* participle
 lemma: syönyt
+> register | Olen jo syönyt. | Mä oon jo syöny.
+to: spoken
 
 # perfect-several | muuttaa | concept | - | A2.2 | The perfect with several people
 nuance: In speech ‘we’ takes the passive: *me ollaan muutettu*.
@@ -54,6 +56,8 @@ rule: *Olette* is polite, but the person is one, so the participle is in the sin
 vs: Oletteko jo tilannut? | to one person | Oletteko jo tilanneet? | to several people | remark
 form: *tilata*, *te* as polite address
 ex: Oletteko jo tilannut? | - | Have you ordered yet?
+> register | Me ollaan muutettu Ouluun. | Olemme muuttaneet Ouluun.
+to: standard
 
 # experience | käydä | concept | - | A2.2 | Have you ever
 nuance: *Koskaan* means both ‘ever’ and, with a denial, ‘never’.
@@ -65,6 +69,8 @@ rule: Experience up to now, with no time given, is in the perfect.
 vs: Oletko käynyt Lapissa? | Have you been to Lapland? | Milloin kävit Lapissa? | When did you go to Lapland?
 form: *käydä*, *-nut* participle
 lemma: käynyt
+> register | Oletko koskaan käynyt Lapissa? | Ootsä koskaan käyny Lapissa? / Ooks sä koskaan käyny Lapissa? / Ootko sä koskaan käyny Lapissa?
+to: spoken
 
 # born | syntyä | concept | - | A2.2 | A past fact that still holds
 nuance: Used when presenting yourself. In a life story the past is as good: *synnyin vuonna 1995*.
@@ -92,6 +98,8 @@ rule: The perfect reaches up to now. The past closes the period: *asuin siellä 
 vs: Olen asunut täällä vuoden. | I have lived here for a year. | Asuin siellä vuoden. | I lived there for a year.
 form: *asua*, *-nut* participle
 lemma: asunut
+> register | Mä oon asunu täällä kolme vuotta. | Olen asunut täällä kolme vuotta.
+to: standard
 
 # perfect-denied | nähdä | concept | - | A2.2 | The perfect denied
 nuance: *Vielä* with a denied perfect is ‘not yet’.

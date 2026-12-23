@@ -53,6 +53,8 @@ rule: Both ask for help. *Voitko* is plain, and *voisitko* leaves more room to s
 vs: Voitko auttaa? | Can you help? | Voisitko auttaa? | Could you help?
 form: *voida*, you, conditional, question
 ex: Voisitko auttaa minua? | Voisitsä auttaa mua? | Could you help me?
+> register | Saisinko laskun? | Saisinks mä laskun? / Saisko laskun? / Saisinko mä laskun?
+to: spoken
 
 # strong | nukkua | concept | - | A2.2 | Always the strong grade
 nuance: In type 1 this differs from the present: *nukun*, but *nukkuisin*; *annan*, but *antaisin*.
@@ -106,6 +108,8 @@ no: olis = The spoken form of *olisi*. This sentence is standard.
 rule: I don’t have time, and the sentence imagines that I did. Both verbs are in the conditional.
 vs: Jos on aikaa, autan. | If there’s time, I’ll help. | Jos olisi aikaa, auttaisin. | If there were time, I’d help.
 form: *olla*, third person, conditional
+> register | Jos minulla olisi aikaa, auttaisin sinua. | Jos mulla olis aikaa, mä auttaisin sua. / Jos mulla ois aikaa, mä auttaisin sua.
+to: spoken
 
 # denied | uskoa | concept | - | A2.2 | The conditional denied
 nuance: One form for all persons, the same as the *hän* form.
@@ -140,6 +144,8 @@ rule: The verb of denial, then *olisi* without a personal ending, then the parti
 vs: En uskoisi sitä. | I wouldn’t believe it. | En olisi uskonut sitä. | I wouldn’t have believed it.
 form: *uskoa*, perfect conditional, denied
 ex: En olisi uskonut sitä. | En mä ois uskonu sitä. | I wouldn’t have believed it.
+> register | Mä oisin tullu, jos sä oisit soittanu. | Olisin tullut, jos olisit soittanut.
+to: standard
 
 # wish | olla | concept | - | B1.1 | If only
 nuance: The ending *-pa* or *-pä* on a conditional at the start of the sentence makes a wish.

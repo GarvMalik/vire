@@ -1,8 +1,10 @@
 /** Answer checking, in the order of architecture.md section 5 (REQ-010). */
 import type { CardAnswer } from '~/lib/shared/card'
 import type { AnswerCheck } from '~/lib/shared/study'
+import { CASES, compare } from './compare'
 import type { Analysis, FinnishAnalyzer } from './finnish-analyzer'
 import { checkListed, normalize } from './normalize'
+import { isSentence, sameSentence, sentenceWords } from './sentence'
 import { spokenChanges } from './spoken'
 
 /** Markers that change what a form means, so an answer may not add one the card does not ask for. */
@@ -24,11 +26,6 @@ function fits(analysis: Analysis, lemma: string, features: Record<string, string
   )
 }
 
-const CASES: Record<string, string> = {
-  nimento: 'nominative', omanto: 'genitive', osanto: 'partitive', olento: 'essive', tulento: 'translative', kohdanto: 'accusative',
-  sisaolento: 'inessive', sisaeronto: 'elative', sisatulento: 'illative', ulkoolento: 'adessive', ulkoeronto: 'ablative', ulkotulento: 'allative',
-  vajanto: 'abessive', seuranto: 'comitative', keinonto: 'instructive', kerrontosti: 'adverb in -sti',
-}
 const PEOPLE: Record<string, string> = { '1': 'first person', '2': 'second person', '3': 'third person', '4': 'passive' }
 const TENSES: Record<string, string> = { present_simple: 'present', past_imperfective: 'past' }
 const MOODS: Record<string, string> = { conditional: 'conditional', imperative: 'imperative', potential: 'potential', 'A-infinitive': 'A infinitive', 'E-infinitive': 'E infinitive', 'MA-infinitive': 'MA infinitive' }
@@ -42,7 +39,7 @@ function describe(f: Record<string, string>): string {
 }
 
 /** Says which other form was typed, when the analyser knows it. */
-function compare(typed: Analysis[], lemma: string, features: Record<string, string>, given: string): string | null {
+function explain(typed: Analysis[], lemma: string, features: Record<string, string>, given: string): string | null {
   const wanted = describe(features)
   // *leikata* is also what follows *ei* in the passive, which is not what anyone who types it means.
   const basic = typed.find((a) => a.lemma === lemma && a.features.MOOD === 'A-infinitive' && given === lemma)
@@ -71,20 +68,37 @@ function withoutPronoun(answer: CardAnswer, typed: string): string {
   return rest.length > 0 && pronouns?.includes(normalize(first)) ? rest.join(' ') : typed
 }
 
+type Verdict = Omit<AnswerCheck, 'comparison'>
+
 export function checkAnswer(answer: CardAnswer, typed: string, analyzer: FinnishAnalyzer | null): AnswerCheck {
   const bare = answer.lang === 'fi' ? withoutPronoun(answer, typed) : typed
-  if (bare !== typed && checkListed(answer, typed).verdict !== 'match') return checkForm(answer, bare, analyzer)
-  return checkForm(answer, typed, analyzer)
+  const stripped = bare !== typed && checkListed(answer, typed).verdict !== 'match'
+  const given = stripped ? bare : typed
+  const verdict = checkForm(answer, given, analyzer)
+  const pronoun = stripped ? (typed.trim().split(/\s+/u)[0] ?? '') : ''
+  return { ...verdict, comparison: verdict.verdict === 'match' ? null : compare(answer, given, analyzer, pronoun) }
 }
 
-function checkForm(answer: CardAnswer, typed: string, analyzer: FinnishAnalyzer | null): AnswerCheck {
+function checkForm(answer: CardAnswer, typed: string, analyzer: FinnishAnalyzer | null): Verdict {
   const listed = checkListed(answer, typed)
   const rejected = answer.reject.some((entry) => normalize(entry.text) === normalize(typed))
   if (listed.verdict === 'match' || rejected || answer.lang !== 'fi') return listed
 
+  if (isSentence(answer)) {
+    const said = sentenceWords(typed).join(' ')
+    // A rejected form wins, however it is punctuated.
+    const no = answer.reject.find((entry) => sentenceWords(entry.text).join(' ') === said)
+    if (no) return { verdict: 'mismatch', matched: null, reason: no.reason }
+    const matched = answer.accept.find((form) => sameSentence(answer, form, typed, analyzer))
+    // The rules below are for one word: on a sentence they would add pronouns to anything.
+    return matched === undefined ? listed : { verdict: 'match', matched, reason: null }
+  }
+
   if (answer.register === 'spoken') {
-    const matched = answer.accept.find((form) => spokenChanges(form, typed, { regional: false, analyzer }) !== null)
+    const matched = answer.accept.find((form) => spokenChanges(form, typed, { regional: false, analyzer, siblings: true }) !== null)
     if (matched !== undefined) return { verdict: 'match', matched, reason: null }
+    // The standard form of the answer is the other register, however well the analyser knows it.
+    if (answer.accept.some((form) => spokenChanges(typed, form, { regional: false, analyzer }) !== null)) return listed
   }
 
   const { lemma, features } = answer
@@ -97,5 +111,5 @@ function checkForm(answer: CardAnswer, typed: string, analyzer: FinnishAnalyzer 
   // The analyser never overrules the dots: ä and a are different letters.
   if (listed.reason !== null) return listed
   if (found.some((a) => fits(a, lemma, features))) return { verdict: 'match', matched: lower, reason: null }
-  return { ...listed, reason: compare(found, lemma, features, lower) }
+  return { ...listed, reason: explain(found, lemma, features, lower) }
 }

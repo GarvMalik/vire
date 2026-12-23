@@ -1,0 +1,357 @@
+/**
+ * The database side of `MemoryApi` (src/lib/shared/memory.ts), without the leech operations:
+ * statistics, the load simulation, moving due dates, and personal weights (REQ-003, REQ-013).
+ */
+/* eslint-disable @typescript-eslint/no-unused-vars -- every operation has the shape (db, input, now), used or not */
+import { eq, sql } from 'drizzle-orm'
+import { v7 as uuidv7 } from 'uuid'
+import { z } from 'zod'
+import { isBetter, MIN_USABLE, offer, trainingSet, type TrainingReview } from '../lib/srs/optimise'
+import { createScheduler, DEFAULT_WEIGHTS, pick, WEIGHT_COUNT, type Scheduler } from '../lib/srs/scheduler'
+import { simulateLoad as simulate, typicalInterval } from '../lib/srs/simulate'
+import { summarise } from '../lib/srs/stage'
+import { calibration, forecast, s90Histogram, type Outcome } from '../lib/srs/stats'
+import type { Track } from '../lib/shared/card'
+import { DAY_MS, studyDayOf } from '../lib/shared/day'
+import {
+  AcceptFitInput,
+  SimulateInput,
+  UseWeightsInput,
+  type Fit,
+  type FitReport,
+  type LoadSimulation,
+  type MemoryStats,
+  type Optimiser,
+} from '../lib/shared/memory'
+import { fail, ok, type Result } from '../lib/shared/result'
+import { DEFAULT_SETTINGS, Grade, type SchedulerState } from '../lib/shared/scheduling'
+import { readJson, Weights, writeJson } from './json.server'
+import type { Db } from './open.server'
+import { runFit, type FitJob, type FitResult } from './optimise-worker.server'
+import * as repo from './repo.server'
+import * as t from './schema'
+import { badInput, guard as guardFor, schedulerFor } from './service.server'
+import { availableContrasts } from './study-service.server'
+
+const guard = <T>(work: () => Promise<Result<T>>): Promise<Result<T>> => guardFor('memory service', work)
+
+const MODEL = 'FSRS-7'
+const LAPSE_DAYS = 90
+const WEAKEST = 8
+const USUAL_LOAD_DAYS = 14
+const SEED = 20_261_223
+
+/** What is kept in `weight_sets.metrics_before` and `metrics_after`. */
+export const Metrics = z.object({ logLoss: z.number(), rmse: z.number(), usable: z.number().int().min(0).optional() })
+export const StoredWeights = z.array(z.number()).length(WEIGHT_COUNT)
+
+// ---- statistics ----
+
+async function calibrationOutcomes(conn: repo.Conn): Promise<Outcome[]> {
+  // The first review of each card on each study day, if the card was in the review state then.
+  type Row = Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty' | 'lastReviewAt'> & {
+    rating: number
+    slip: number
+    reviewedAt: number
+    weightsId: string | null
+  }
+  const rows = await repo.packed<Row>(
+    conn,
+    sql`SELECT json_group_array(json_array(state, stability, stability_fast, difficulty, last_review_at, rating, slip, reviewed_at, weights_id)) AS rows
+        FROM review_logs
+        WHERE rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id, study_day)
+          AND state = 2`,
+    ['state', 'stability', 'stabilityFast', 'difficulty', 'lastReviewAt', 'rating', 'slip', 'reviewedAt', 'weightsId'],
+  )
+  // Recall as it was predicted then: from the log's own before-state and the weights in force at the time.
+  const schedulers = new Map<string | null, Scheduler>()
+  for (const id of new Set(rows.map((r) => r.weightsId))) {
+    const set = id === null ? undefined : await conn.select().from(t.weightSets).where(eq(t.weightSets.id, id)).get()
+    schedulers.set(id, await createScheduler({ ...DEFAULT_SETTINGS, weights: set ? readJson(Weights, set.weights) : null }))
+  }
+  return rows.map((r) => {
+    const before: SchedulerState = { ...r, scheduleStatus: 'review', dueAt: 0, reps: 0, lapses: 0, scheduledDays: 0, learningStep: 0 }
+    return {
+      predicted: (schedulers.get(r.weightsId) as Scheduler).retrievability(before, r.reviewedAt),
+      // A slip is not a successful recall.
+      success: r.rating > 1 && !r.slip,
+    }
+  })
+}
+
+async function weakestCollections(conn: repo.Conn, now: number): Promise<MemoryStats['weakest']> {
+  const rows = await conn.all<{ collectionId: string; kind: 'chapter' | 'deck'; title: string; track: Track; lapses: number; reviews: number }>(sql`
+    SELECT col.id AS collectionId, col.kind, col.title, col.track,
+           sum(l.state = 2 AND l.rating = 1) AS lapses, count(*) AS reviews
+    FROM review_logs l
+    JOIN cards c ON c.id = l.card_id
+    JOIN collection_notes cn ON cn.note_id = c.note_id
+    JOIN collections col ON col.id = cn.collection_id
+    WHERE l.rolled_back_at IS NULL AND l.reviewed_at > ${now - LAPSE_DAYS * DAY_MS}
+    GROUP BY col.id
+    HAVING sum(l.state = 2 AND l.rating = 1) > 0
+    ORDER BY lapses DESC, reviews, col.title, col.id
+    LIMIT ${WEAKEST}
+  `)
+  // The same drills as Today offers, so that a link from here never leads to one that cannot start.
+  const offers = rows.length > 0 ? await availableContrasts(conn, now) : []
+  return rows.map((r) => ({ ...r, setId: offers.find((o) => o.chapterIds.includes(r.collectionId))?.setId ?? null }))
+}
+
+export function getMemoryStats(db: Db, _input: unknown, now: number): Promise<Result<MemoryStats>> {
+  return guard(async () => {
+    const conn = db.orm
+    const { scheduler } = await schedulerFor(conn)
+    const cards = await repo.packed<Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty' | 'dueAt'> & { track: Track }>(
+      conn,
+      sql`SELECT json_group_array(json_array(n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at)) AS rows
+          FROM cards c JOIN notes n ON n.id = c.note_id
+          WHERE c.state <> 0 AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${repo.studied}`,
+      ['track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt'],
+    )
+    const rest = { scheduleStatus: 'review', lastReviewAt: null, reps: 0, lapses: 0, scheduledDays: 0, learningStep: 0 }
+    const count = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL`)
+    return ok({
+      reviews: count?.n ?? 0,
+      calibration: calibration(await calibrationOutcomes(conn)),
+      s90: s90Histogram(cards.map((c) => ({ track: c.track, s90: scheduler.s90({ ...rest, ...c }) }))),
+      forecast: forecast(cards.map((c) => c.dueAt), now),
+      weakest: await weakestCollections(conn, now),
+    })
+  })
+}
+
+// ---- load ----
+
+export function simulateLoad(db: Db, input: z.input<typeof SimulateInput>, now: number): Promise<Result<LoadSimulation>> {
+  return guard(async () => {
+    const parsed = SimulateInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { desiredRetention } = parsed.data
+    const conn = db.orm
+    const settings = await repo.readSettings(conn)
+    const weights = (await repo.activeWeights(conn))?.weights ?? null
+    const cards = await repo.lightCards(conn)
+    // New cards in the order the queue would bring them.
+    cards.sort((a, b) => a.collectionPosition - b.collectionPosition || a.notePosition - b.notePosition || (a.id < b.id ? -1 : 1))
+    const day = studyDayOf(now)
+    const base = {
+      cards,
+      newPerDay: settings.newPerDay,
+      newIntroducedToday: await repo.newIntroducedOn(conn, day),
+      usualDailyLoad: await repo.usualDailyLoad(conn, studyDayOf(now - USUAL_LOAD_DAYS * DAY_MS), day),
+      maximumIntervalDays: settings.maximumIntervalDays,
+      weights,
+      now,
+      seed: SEED,
+    }
+    const mean = (days: number[]) => days.reduce((sum, n) => sum + n, 0) / days.length
+    const days = simulate({ ...base, desiredRetention })
+    const current = desiredRetention === settings.desiredRetention ? days : simulate({ ...base, desiredRetention: settings.desiredRetention })
+    return ok({
+      desiredRetention,
+      days,
+      average: mean(days),
+      currentAverage: mean(current),
+      typicalInterval: typicalInterval(desiredRetention, settings.maximumIntervalDays, weights),
+    })
+  })
+}
+
+// ---- replaying the history ----
+
+/**
+ * Works out every reviewed card, or those in `only`, again from its log without the rolled-back rows, with the weights and
+ * settings that are saved now. Due dates stay where they are unless `moveDueDates`. Call inside one
+ * transaction: what it reads then includes every grade saved before it, and none can land meanwhile.
+ */
+export async function replayCards(conn: repo.Conn, moveDueDates: boolean, only?: readonly string[]): Promise<number> {
+  const { scheduler } = await schedulerFor(conn)
+  const chosen = only === undefined ? sql`` : sql`AND l.card_id IN (SELECT value FROM json_each(${JSON.stringify(only)}))`
+  type Row = { cardId: string; rating: number; slip: number; reviewedAt: number; studyDay: string; dueAt: number }
+  const rows = await repo.packed<Row>(
+    conn,
+    sql`SELECT json_group_array(json_array(l.card_id, l.rating, l.slip, l.reviewed_at, l.study_day, c.due_at) ORDER BY l.card_id, l.rowid) AS rows
+        FROM review_logs l JOIN cards c ON c.id = l.card_id WHERE l.rolled_back_at IS NULL ${chosen}`,
+    ['cardId', 'rating', 'slip', 'reviewedAt', 'studyDay', 'dueAt'],
+  )
+  // Where each card started, read exactly, because it goes into what is written back.
+  const firsts = await conn
+    .select()
+    .from(t.reviewLogs)
+    .where(sql`${t.reviewLogs}.rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id)`)
+  const initial = new Map(firsts.map((l) => [l.cardId, pick(l as SchedulerState)]))
+
+  let moved = 0
+  for (let from = 0, to = 0; from < rows.length; from = to) {
+    const { cardId, dueAt } = rows[from] as Row
+    while (rows[to]?.cardId === cardId) to++
+    const history = rows.slice(from, to).map((r) => ({ rating: Grade.parse(r.rating), slip: r.slip === 1, reviewedAt: r.reviewedAt, studyDay: r.studyDay }))
+    const state = scheduler.replay(cardId, initial.get(cardId) as SchedulerState, history)
+    const { dueAt: newDue, scheduledDays, ...memory } = state
+    if (moveDueDates && newDue !== dueAt) moved++
+    await conn
+      .update(t.cards)
+      .set({
+        ...memory,
+        ...(moveDueDates ? { dueAt: newDue, scheduledDays } : {}),
+        ...summarise(history),
+        // An open tab holds the old intervals, so its grade must be refused.
+        version: sql`${t.cards.version} + 1`,
+      })
+      .where(eq(t.cards.id, cardId))
+  }
+  return moved
+}
+
+export function moveDueDates(db: Db, _input: unknown, now: number): Promise<Result<{ moved: number }>> {
+  return guard(async () => {
+    await db.backup({ kind: 'change', reason: 'due-dates' }, now)
+    const moved = await db.write(now, () => db.orm.transaction((tx) => replayCards(tx, true)))
+    return ok({ moved })
+  })
+}
+
+// ---- personal weights ----
+
+async function trainingReviews(conn: repo.Conn): Promise<TrainingReview[]> {
+  return repo.packed<TrainingReview>(
+    conn,
+    sql`SELECT json_group_array(json_array(card_id, rating, reviewed_at, study_day, state) ORDER BY card_id, rowid) AS rows
+        FROM review_logs WHERE rolled_back_at IS NULL`,
+    ['cardId', 'rating', 'reviewedAt', 'studyDay', 'state'],
+  )
+}
+
+/** Usable reviews as REQ-013 defines them. */
+async function usableReviews(conn: repo.Conn): Promise<number> {
+  const row = await conn.get<{ n: number }>(sql`
+    SELECT coalesce(sum(n), 0) AS n FROM (
+      SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id HAVING count(DISTINCT study_day) >= 2
+    )
+  `)
+  return row?.n ?? 0
+}
+
+const storedMetrics = (text: string | null) => (text === null ? null : readJson(Metrics, text))
+const fitOf = (metrics: z.infer<typeof Metrics> | null): Fit | null => metrics && { logLoss: metrics.logLoss, rmse: metrics.rmse }
+
+async function optimiserView(conn: repo.Conn): Promise<Optimiser> {
+  const usable = await usableReviews(conn)
+  const rows = await conn.select().from(t.weightSets).where(eq(t.weightSets.model, MODEL)).orderBy(sql`${t.weightSets.createdAt} DESC`, sql`${t.weightSets.id} DESC`)
+  const fittedAt = Math.max(0, ...rows.map((r) => storedMetrics(r.metricsAfter)?.usable ?? 0))
+  return {
+    usable,
+    ...offer(usable, fittedAt),
+    sets: rows.map((r) => ({
+      id: r.id,
+      createdAt: r.createdAt,
+      active: r.active,
+      before: fitOf(storedMetrics(r.metricsBefore)),
+      after: fitOf(storedMetrics(r.metricsAfter)),
+    })),
+  }
+}
+
+export function getOptimiser(db: Db, _input: unknown, _now: number): Promise<Result<Optimiser>> {
+  return guard(async () => ok(await optimiserView(db.orm)))
+}
+
+const notFitted = () => fail('unavailable', 'The weights could not be fitted. The weights in use have not changed.')
+
+/** Null if the optimiser failed or took too long. Its message holds an error's name only. */
+async function fitted(job: FitJob): Promise<FitResult | null> {
+  try {
+    return await runFit(job)
+  } catch (error) {
+    console.error('memory service:', error instanceof Error ? error.message : 'the optimiser failed')
+    return null
+  }
+}
+
+/** The last fit of each data folder, until it is accepted. Nothing of it is saved before that. */
+const pending = new Map<string, FitReport>()
+
+export function fitWeights(db: Db, _input: unknown, _now: number): Promise<Result<FitReport>> {
+  return guard(async () => {
+    const conn = db.orm
+    const set = trainingSet(await trainingReviews(conn))
+    if (set.usable < MIN_USABLE)
+      return fail('invalid', `Fitting needs ${MIN_USABLE} reviews of cards studied on two days or more. There are ${set.usable}.`)
+    if (set.train.length === 0 || set.test.length === 0) return fail('invalid', 'There is not enough history to fit weights yet.')
+    const current = (await repo.activeWeights(conn))?.weights ?? DEFAULT_WEIGHTS
+    const result = await fitted({ cards: set.cards, train: set.train, test: set.test, current })
+    if (!result?.current || !result.fitted) return notFitted()
+    const report: FitReport = {
+      fitId: uuidv7(),
+      trainedOn: set.train.length / 2,
+      measuredOn: set.test.length / 2,
+      current: result.current,
+      fitted: result.fitted,
+      recommended: isBetter(result.fitted, result.current),
+    }
+    pending.set(db.dir, report)
+    return ok(report)
+  })
+}
+
+/** Makes `id` the weights in use, or the defaults. Call inside one transaction. */
+async function activate(conn: repo.Conn, id: string | null): Promise<void> {
+  await conn.update(t.weightSets).set({ active: false }).where(eq(t.weightSets.model, MODEL))
+  if (id !== null) await conn.update(t.weightSets).set({ active: true }).where(eq(t.weightSets.id, id))
+}
+
+export function acceptFit(db: Db, input: z.input<typeof AcceptFitInput>, now: number): Promise<Result<Optimiser>> {
+  return guard(async () => {
+    const parsed = AcceptFitInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { fitId, moveDueDates: move } = parsed.data
+    const report = pending.get(db.dir)
+    if (!report || report.fitId !== fitId) return fail('not_found', 'That fit is no longer there. Fit again.')
+    // Once more on everything. This takes a while, so it is done before anything is locked.
+    const set = trainingSet(await trainingReviews(db.orm), 0)
+    const result = await fitted({ cards: set.cards, train: set.train, test: [], current: null })
+    if (!result) return notFitted()
+    const { weights } = result
+    await db.backup({ kind: 'change', reason: 'weights' }, now)
+    const saved = await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        if (pending.get(db.dir)?.fitId !== fitId) return false
+        const id = uuidv7()
+        await tx.insert(t.weightSets).values({
+          id,
+          model: MODEL,
+          weights: writeJson(StoredWeights, weights),
+          metricsBefore: writeJson(Metrics, report.current),
+          metricsAfter: writeJson(Metrics, { ...report.fitted, usable: set.usable }),
+          active: false,
+          createdAt: now,
+        })
+        await activate(tx, id)
+        await replayCards(tx, move)
+        return true
+      }),
+    )
+    if (!saved) return fail('not_found', 'That fit is no longer there. Fit again.')
+    pending.delete(db.dir)
+    return ok(await optimiserView(db.orm))
+  })
+}
+
+export function useWeights(db: Db, input: z.input<typeof UseWeightsInput>, now: number): Promise<Result<Optimiser>> {
+  return guard(async () => {
+    const parsed = UseWeightsInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { id, moveDueDates: move } = parsed.data
+    if (id !== null && !(await db.orm.select({ id: t.weightSets.id }).from(t.weightSets).where(eq(t.weightSets.id, id)).get()))
+      return fail('not_found', 'Those weights are not there.')
+    await db.backup({ kind: 'change', reason: 'weights' }, now)
+    await db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        await activate(tx, id)
+        await replayCards(tx, move)
+      }),
+    )
+    return ok(await optimiserView(db.orm))
+  })
+}

@@ -12,6 +12,8 @@ playwright-report/
 !.env.example
 *.db
 *.db-*
+*.sqlite*
+!tests/srs/fixtures/*.sqlite
 .data-dev/
 backups/
 

@@ -46,6 +46,8 @@ rule: The *-i* goes after *s*: *uus*, *viis*, *kuus*. Words of two short syllabl
 vs: uusi | standard | uus | spoken | remark
 reg: spoken
 form: *uusi*, spoken
+> register | Meillä on uus naapuri. | Meillä on uusi naapuri.
+to: standard
 
 # viis | viisi | word | number | A2.1 | five
 nuance: *Kuusi*, ‘six’, works the same way, *kuus*. The tree *kuusi*, a spruce, keeps its *-i*.
@@ -57,6 +59,8 @@ rule: *Yksi*, *kaksi*, *viisi* and *kuusi* all lose the *-i* in speech.
 vs: viisi | standard | viis | spoken | remark
 reg: spoken
 form: *viisi*, spoken
+> register | Kello on viisi. | Kello on viis.
+to: spoken
 
 # suomeks | suomi | concept | - | A2.1 | the ending -ksi in speech
 nuance: The question below is one of the most useful in a learner’s day.
@@ -68,6 +72,8 @@ rule: *-ksi* becomes *-ks*: *suomeks*, *englanniks*, *valmiiks*.
 vs: suomeksi | standard | suomeks | spoken | remark
 reg: spoken
 form: *suomi*, translative, spoken
+> register | Mitä tämä on suomeksi? | Mitä tää on suomeks?
+to: spoken
 
 # tullu | tulla | concept | - | A2.1 | the participle in speech
 nuance: *Ollu*, *menny*, *käyny*, *syöny* and *tehny* are among the ones you will hear daily.
@@ -86,6 +92,8 @@ vs: väsynyt | standard | väsyny | spoken | remark
 reg: spoken
 form: *väsynyt*, spoken
 ex: Olen todella väsynyt. | Mä oon tosi väsyny. | I’m really tired.
+> register | Se ei oo vielä tullu. | Hän ei ole vielä tullut. / Hän ei vielä ole tullut.
+to: standard
 
 # nii | niin | word | particle | A2.1 | so; yes, right
 spoken: nii
@@ -95,6 +103,8 @@ rule: The *-n* of *niin* is weak in speech and often not heard. Writing keeps it
 vs: niin | standard | nii | spoken | remark
 reg: spoken
 form: *niin*, spoken
+> register | Se on niin kallis. | Se on nii kallis.
+to: spoken
 
 # ku | kun | word | conjunction | A2.1 | when
 nuance: *Ku* also stands for *kuin*, ‘than’, and often means ‘because’. The sentence tells which.
@@ -107,6 +117,8 @@ rule: *Kun* and *kuin* can both sound like *ku*. In writing they stay apart.
 vs: kun | when | kuin | than
 reg: spoken
 form: *kun*, spoken
+> register | Mä soitan, ku mä oon kotona. | Soitan, kun olen kotona.
+to: standard
 
 # talos | talo | concept | - | A2.1 | in the house, short form
 nuance: *Talos* is typical of Helsinki. *Talossa* is spoken Finnish as well.
@@ -125,6 +137,8 @@ vs: talossa | everywhere | talos | the south above all | remark
 reg: spoken
 form: *talo*, inessive
 ex: Asumme tuossa talossa. | Me asutaan tossa talossa. | We live in that building.
+> register | Asun tässä talossa. | Mä asun tässä talossa. / Mä asun täs talos.
+to: spoken
 
 # taal | täällä | word | adverb | A2.1 | here
 nuance: *Siel* is *siellä*, ‘there’, and *tuol* is *tuolla*, ‘over there’.
@@ -155,6 +169,8 @@ rule: *Mulla* and *mul* are the same word. The model answer is the fuller one.
 vs: Mulla on koira. | I have a dog. | Mun koira nukkuu. | My dog is sleeping.
 reg: spoken
 form: *minä*, adessive, spoken
+> register | Mulla on nälkä. | Minulla on nälkä.
+to: standard
 
 # avaimet | avain | concept | - | A2.1 | an ending that stays
 ex: Avaimet ovat takin taskussa. | Avaimet on takin taskussa. | The keys are in the coat pocket.
@@ -165,3 +181,5 @@ rule: In speech the verb is singular, *on*, but the noun keeps its plural *-t*. 
 vs: Avain on taskussa. | The key is in the pocket. | Avaimet on taskussa. | The keys are in the pocket.
 reg: spoken
 form: *avain*, t-plural
+> register | Avaimet ovat takin taskussa. | Avaimet on takin taskussa.
+to: spoken

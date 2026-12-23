@@ -71,6 +71,8 @@ vs: sinulle | standard | sulle | spoken | remark
 reg: spoken
 form: *sinä*, allative, spoken
 ex: Minä soitan sinulle illalla. | Mä soitan sulle illalla. | I’ll ring you this evening.
+> register | Miten sä voit? | Miten sinä voit?
+to: standard
 
 # se | se | word | pronoun | A1.2 | he, she (spoken); it
 nuance: *Hän* also occurs in speech, for instance about pets as a joke, or when reporting someone’s words. In standard written Finnish use *hän* for a person.
@@ -88,6 +90,8 @@ vs: sen | spoken | hänet | standard | remark
 instruction: Say this in standard Finnish
 to: fi
 ex: Minä näin hänet eilen. | Mä näin sen eilen. | I saw him or her yesterday.
+> register | Hän tulee huomenna. | Se tulee huomenna.
+to: spoken
 
 # ne | ne | word | pronoun | A1.2 | they (spoken)
 nuance: In writing *ne* is for things and animals. In speech it covers people too.
@@ -107,6 +111,8 @@ reg: spoken
 form: singular verb with *ne*
 lemma: asua
 features: PERSON=3 NUMBER=singular TENSE=present_simple
+> register | Ne asuu Turussa. | He asuvat Turussa.
+to: standard
 
 # me-passive | mennä | concept | - | A1.2 | we + passive
 nuance: *Mennään!* on its own also means ‘let’s go’.
@@ -124,6 +130,8 @@ rule: Without *me* the same form is a suggestion, also in everyday writing.
 vs: Mennään! | Let’s go! | Me mennään. | We’re going.
 form: passive as a suggestion
 ex: Mennään kahville! | - | Let’s go for coffee!
+> register | Me menemme nyt. | Me mennään nyt. / Nyt me mennään.
+to: spoken
 
 # me-past | käydä | concept | - | A2.1 | we + passive, past and negative
 nuance: In the negative the verb of negation is *ei*, not *emme*.
@@ -143,6 +151,8 @@ rule: The negative verb no longer shows the person.
 vs: me emme tienneet | standard | me ei tiedetty | spoken | remark
 reg: spoken
 form: *ei* with *me*
+> register | Me emme tienneet. | Me ei tiedetty. / Ei me tiedetty.
+to: spoken
 
 # mun | minä | concept | - | A1.2 | owner without a suffix
 nuance: Both the suffix and its absence are regular in their own register.
@@ -159,6 +169,8 @@ vs: sun koira | spoken | sinun koirasi | standard | remark
 instruction: Say this in standard Finnish
 to: fi
 ex: Missä koirasi on? | Missä sun koira on? | Where is your dog?
+> register | Tää on mun kirja. | Tämä on minun kirjani. / Tämä on kirjani.
+to: standard
 
 # taa-toi | tämä | word | pronoun | A1.2 | this, that (spoken: tää, toi)
 nuance: *Toi* also looks like the past of *tuoda*, ‘brought’. Context separates them.
@@ -177,3 +189,5 @@ rule: *Tämä* is *tää* and *tuo* is *toi* in the basic form. Other forms shor
 vs: tämä ja tuo | standard | tää ja toi | spoken | remark
 reg: spoken
 form: *tuo*, spoken
+> register | Mikä tämä on? | Mikä tää on?
+to: spoken

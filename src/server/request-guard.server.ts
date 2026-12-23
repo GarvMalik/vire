@@ -4,7 +4,10 @@
  * pass through here.
  */
 
-export type Verdict = { allowed: true } | { allowed: false; status: 403 | 405 }
+export type Verdict = { allowed: true } | { allowed: false; status: 403 | 405 | 413 }
+
+/** Room for the longest import (IMPORT_LIMIT) when every character takes four bytes, and its envelope. */
+const MAX_BODY = 450_000_000
 
 const DEV_PORT = 4300 // vite.config.ts reads VIRE_DEV_PORT too
 const NITRO_DEFAULT_PORT = 3000
@@ -18,7 +21,7 @@ export function serverPort(env: Record<string, string | undefined>, dev: boolean
 const ownHosts = (port: number) => [`127.0.0.1:${port}`, `localhost:${port}`]
 
 export function checkRequest(method: string, headers: Headers, port: number): Verdict {
-  const refuse = (status: 403 | 405 = 403): Verdict => ({ allowed: false, status })
+  const refuse = (status: 403 | 405 | 413 = 403): Verdict => ({ allowed: false, status })
 
   // A rebound DNS name arrives with its own Host, however well its Origin matches.
   const host = headers.get('host')?.toLowerCase()
@@ -38,7 +41,8 @@ export function checkRequest(method: string, headers: Headers, port: number): Ve
   if (method !== 'POST') return refuse(405)
   // A write needs proof that our own page sent it. Missing headers are not proof, nor is `none`.
   const sameOrigin = site === 'same-origin' || (site === null && origin !== null)
-  return sameOrigin ? { allowed: true } : refuse()
+  if (!sameOrigin) return refuse()
+  return Number(headers.get('content-length') ?? 0) > MAX_BODY ? refuse(413) : { allowed: true }
 }
 
 export function newNonce(): string {

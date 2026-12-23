@@ -85,6 +85,17 @@ export function manualFrom({ kind, text }: Pick<CaptureView, 'kind' | 'text'>): 
   }
 }
 
+/** What was filled in for one kind of capture, for another kind of the same text. What the user changed stays as it is. */
+export function carried(manual: Manual, from: Pick<CaptureView, 'kind' | 'text'>, to: Pick<CaptureView, 'kind' | 'text'>): Manual {
+  const [old, fresh] = [manualFrom(from), manualFrom(to)]
+  return {
+    ...manual,
+    track: fresh.track,
+    word: manual.word === old.word ? fresh.word : manual.word,
+    sentence: manual.sentence === old.sentence ? fresh.sentence : manual.sentence,
+  }
+}
+
 export type Built = { ok: true; notes: DraftNote[] } | { ok: false; message: string }
 const refuse = (message: string): Built => ({ ok: false, message })
 

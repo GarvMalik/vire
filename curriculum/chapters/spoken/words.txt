@@ -44,6 +44,8 @@ rule: Every word of this kind in *-is* has the stem *-ikse-*: *roskiksen*, *kirp
 vs: roskis : roskiksen | bin | kaunis : kauniin | beautiful, another type | remark
 reg: spoken
 form: *roskis*, genitive form
+> register | Voitko tyhjentää roskakorin? | Voitsä tyhjentää roskiksen? / Voitsä tyhjentää roskakorin? / Voiks sä tyhjentää roskiksen? / Voitko sä tyhjentää roskiksen? / Voiks sä tyhjentää roskakorin? / Voitko sä tyhjentää roskakorin?
+to: spoken
 
 # kirppis | kirppis | word | noun | B1.1 | flea market
 nuance: As a place it takes the outer cases, *kirppikseltä* and *kirppiksellä*, just like *tori*.
@@ -63,6 +65,8 @@ lang: en
 to: fi
 rule: *Kirpp-* is the beginning of *kirpputori*. *Kirppu* is a flea and *tori* a market square.
 vs: kirpputori : kirppis | flea market | roskakori : roskis | bin | remark
+> register | Mä ostin tän kirppikseltä. | Ostin tämän kirpputorilta.
+to: standard
 
 # julkkis | julkkis | word | noun | B1.1 | celebrity
 nuance: A little ironic, as ‘celeb’ is in English. Newspapers use it in headlines.
@@ -89,6 +93,7 @@ form: *jälkkäri*, partitive
 nuance: *Telkku* is another short word for it. *Televisio* sounds more formal.
 forms: genitive = telkkarin; partitive = telkkaria; illative = telkkariin
 ex: Mitä televisiosta tulee tänään? | Mitä telkkarista tulee tänään? | What’s on TV today?
+doubt: Whether *telkusta*, listed as another way to say the register answer, is natural enough beside *telkkarista*.
 > typed | Mitä ___ tulee tänään? | telkkarista | telkkari
 no: telkkarissa = English says ‘on’, but a programme ‘comes from’ the television: *telkkarista*.
 no: televisiosta = Good Finnish, and the neutral word. The card asks for *telkkari*.
@@ -96,6 +101,8 @@ rule: With *tulla* the case is *-sta*. The *kk* stays long in every form.
 vs: Mitä telkkarista tulee? | What’s on TV? | Mä näin sen telkkarissa. | I saw it on TV.
 reg: spoken
 form: *telkkari*, elative
+> register | Mitä televisiosta tulee tänään? | Mitä telkkarista tulee tänään? / Mitä telkusta tulee tänään?
+to: spoken
 
 # lappari | läppäri | word | noun | A2.2 | laptop
 nuance: In shops and offices you also read *kannettava*, ‘portable’, on its own.
@@ -128,6 +135,8 @@ form: *synttärit*, plural allative
 rule: *Synttärit* is plural even for one day, and the verb *on* is singular, as usual in speech.
 vs: synttärit | birthday | sun synttäreillä | at your birthday party
 ex: Milloin sinun syntymäpäiväsi on? | Millon sun synttärit on? | When is your birthday?
+> register | Tuuks sä mun synttäreille? | Tuletko syntymäpäivilleni? / Tuletko minun syntymäpäivilleni? / Tuletko syntymäpäiväjuhliini?
+to: standard
 
 # paikkarit | päikkärit | word | noun, plural | B1.1 | nap
 nuance: Said of adults as well as children. The verb is *ottaa* or *nukkua*.

@@ -12,6 +12,7 @@ import { Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
 import { useLoad, useTitle } from '../useLoad'
+import { OwnControls } from '../words/Collections'
 import { NoteList } from '../words/NoteList'
 import { decisionTable } from './decision'
 import { DecisionTree } from './DecisionTree'
@@ -30,7 +31,7 @@ function Row({ note, className = '', children }: { note?: ReactNode; className?:
 
 /** A page of a grammar book: the asymmetrical grid of DESIGN.md 3. */
 export function ChapterScreen({ id }: { id: string }) {
-  const { state, retry, set } = useLoad(id, () => libraryApi.getChapter({ data: { id } }))
+  const { state, retry, set, reload } = useLoad(id, () => libraryApi.getChapter({ data: { id } }))
   useTitle(state.status === 'ready' ? state.data.title : null)
 
   return (
@@ -46,13 +47,13 @@ export function ChapterScreen({ id }: { id: string }) {
             </Link>
           </div>
         )}
-        {state.status === 'ready' && <Chapter view={state.data} onChange={set} />}
+        {state.status === 'ready' && <Chapter view={state.data} onChange={set} onItems={reload} />}
       </main>
     </PlayerProvider>
   )
 }
 
-function Chapter({ view, onChange }: { view: ChapterView; onChange: (view: ChapterView) => void }) {
+function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (view: ChapterView) => void; onItems: () => void }) {
   const { body } = view
   const tree = decisionTable(view.key, body)
 
@@ -144,10 +145,11 @@ function Chapter({ view, onChange }: { view: ChapterView; onChange: (view: Chapt
           <h2 id="practised" className="mb-3 type-heading">
             What you practise
           </h2>
+          {view.key === null && <OwnControls view={view} onChanged={onItems} />}
           {view.notes.length > 0 ? (
             <NoteList notes={view.notes} label="What you practise" />
           ) : (
-            <p className="type-body text-ink-muted">This chapter has no cards.</p>
+            <p className="type-body text-ink-muted">{view.key === null ? 'No items yet. Add items to practise them here.' : 'This chapter has no cards.'}</p>
           )}
         </Row>
       </section>

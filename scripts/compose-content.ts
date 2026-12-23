@@ -122,8 +122,82 @@ const flat = (text: string) => text.replace(/[.,;:!?…"“”]/gu, ' ').replace
 
 type DraftCard = { mode: Mode; parts: string[]; line: number; own: Line[] }
 
+const answers = (text: string | undefined) => (text ?? '').split(' / ').map((a) => a.trim()).filter((a) => a !== '')
+
+function ruleNote(draft: DraftCard): RuleNote | null {
+  const rule = draft.own.find((l) => l.head === 'rule')?.rest
+  const vs = draft.own.find((l) => l.head === 'vs')?.rest
+  if (!rule) {
+    if (vs) throw new ComposeError('"vs:" needs a "rule:"')
+    return null
+  }
+  const [a = '', aGloss, b = '', bGloss, remark] = vs ? fields(vs) : []
+  return { text: rule, contrast: vs ? { a, aGloss: orNull(aGloss), b, bGloss: orNull(bGloss), ...(remark === 'remark' ? { remark: true } : {}) } : null }
+}
+
+const rejected = (draft: DraftCard) =>
+  draft.own.filter((l) => l.head === 'no').map((l) => {
+    const at = l.rest.indexOf(' = ')
+    if (at < 0) throw new ComposeError(`line ${l.n}: "no:" needs "form = reason"`)
+    return { text: l.rest.slice(0, at).trim(), reason: l.rest.slice(at + 3).trim() }
+  })
+
+function only(draft: DraftCard, names: string[]) {
+  for (const l of draft.own) if (!names.includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a ${draft.mode} card`)
+}
+
+const INSTRUCTIONS = { spoken: 'Say it as you would in everyday speech', standard: 'Write it in standard Finnish' } as const
+
+/** `> register | sentence shown | answer`, `to:` the register asked for. The pair is an example of the note. */
+function registerCard(draft: DraftCard, note: { examples: Example[] }, fi: boolean): Card {
+  only(draft, ['to', 'instruction', 'no', 'rule', 'vs', 'form'])
+  if (!fi) throw new ComposeError('a register card is for Finnish')
+  const get = (name: string) => draft.own.find((l) => l.head === name)?.rest
+  const to = get('to')
+  if (to !== 'spoken' && to !== 'standard') throw new ComposeError('a register card needs "to: spoken" or "to: standard"')
+  const text = orNull(draft.parts[0])
+  const accept = answers(draft.parts[1])
+  const display = accept[0]
+  if (text === null || display === undefined) throw new ComposeError('a register card needs the sentence shown and its answer')
+  const [from, into] = to === 'spoken' ? (['standard', 'spoken'] as const) : (['spoken', 'standard'] as const)
+  const match = note.examples.find((e) => !e.reworded && flat(e[from] ?? '') === flat(text) && flat(e[into] ?? '') === flat(display))
+  if (!match) throw new ComposeError(`no example of the note pairs "${text}" with "${display}" (a line marked ~ does not count)`)
+  if (flat(match.standard) === flat(match.spoken ?? '')) throw new ComposeError(`"${text}" is the same in both registers`)
+  if (match.gloss === null) throw new ComposeError(`the example "${match.standard}" needs its English`)
+  return {
+    mode: 'register',
+    prompt: { lang: 'fi', instruction: get('instruction') ?? INSTRUCTIONS[to], text, cue: null, gloss: match.gloss },
+    answer: {
+      lang: 'fi', display, register: to, accept, reject: rejected(draft),
+      lemma: null, features: null, form: orNull(get('form')), note: ruleNote(draft), examples: [match],
+    },
+  }
+}
+
+/** `> upgrade | weak sentence | model / model`: many answers can be right, so the user compares (REQ-006). */
+function upgradeCard(draft: DraftCard, note: { examples: Example[] }, fi: boolean): Card {
+  only(draft, ['instruction', 'rule', 'vs', 'ex'])
+  if (fi) throw new ComposeError('an upgrade card is for English')
+  const text = orNull(draft.parts[0])
+  const accept = answers(draft.parts[1])
+  const display = accept[0]
+  const instruction = draft.own.find((l) => l.head === 'instruction')?.rest
+  const note_ = ruleNote(draft)
+  if (text === null || display === undefined || accept.length < 2 || accept.length > 4) throw new ComposeError('an upgrade card needs a sentence and 2 to 4 model answers')
+  if (!instruction) throw new ComposeError('an upgrade card needs an "instruction:" that names the aim')
+  if (!note_) throw new ComposeError('an upgrade card needs a "rule:" for what the better version does')
+  const own = draft.own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
+  return {
+    mode: 'upgrade',
+    prompt: { lang: 'en', instruction, text, cue: null, gloss: null },
+    answer: { lang: 'en', display, accept, reject: [], lemma: null, features: null, form: null, note: note_, examples: own.length > 0 ? own : note.examples.slice(0, 1) },
+  }
+}
+
 function card(draft: DraftCard, note: { lemma: string; kind: string; examples: Example[] }, fi: boolean, analyzer: FinnishAnalyzer): Card {
   const { mode, parts } = draft
+  if (mode === 'register') return registerCard(draft, note, fi)
+  if (mode === 'upgrade') return upgradeCard(draft, note, fi)
   const get = (name: string) => draft.own.find((l) => l.head === name)?.rest
   const known = new Set(['no', 'rule', 'vs', 'form', 'lemma', 'features', 'is', 'instruction', 'ex', 'reg', 'options', 'lang', 'to'])
   for (const l of draft.own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a card`)
@@ -161,13 +235,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
     features = negated(analyzer, text, display, lemma) ?? grammar(analyzer, display, lemma, (get('is') ?? '').split(' ').filter(Boolean))
   }
 
-  const rule = get('rule')
-  const vs = get('vs')
-  let note_: RuleNote | null = null
-  if (rule) {
-    const [a = '', aGloss, b = '', bGloss, remark] = vs ? fields(vs) : []
-    note_ = { text: rule, contrast: vs ? { a, aGloss: orNull(aGloss), b, bGloss: orNull(bGloss), ...(remark === 'remark' ? { remark: true } : {}) } : null }
-  } else if (vs) throw new ComposeError('"vs:" needs a "rule:"')
+  const note_ = ruleNote(draft)
 
   const instruction =
     get('instruction') ??
@@ -185,11 +253,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
     display,
     ...(spoken ? { register: 'spoken' as const } : {}),
     accept,
-    reject: draft.own.filter((l) => l.head === 'no').map((l) => {
-      const at = l.rest.indexOf(' = ')
-      if (at < 0) throw new ComposeError(`line ${l.n}: "no:" needs "form = reason"`)
-      return { text: l.rest.slice(0, at).trim(), reason: l.rest.slice(at + 3).trim() }
-    }),
+    reject: rejected(draft),
     lemma,
     features,
     form: form !== undefined ? orNull(form) : features && lemma ? [`*${lemma}*`, describe(features)].filter(Boolean).join(', ') : null,
@@ -224,6 +288,11 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
           drafts.push({ mode: mode as Mode, parts, line: l.n, own: [] })
         } else drafts.at(-1)?.own.push(l)
       }
+      // Cards added later go last, so that the places of the earlier ones, which hold their schedules, stay.
+      const late = (d: DraftCard) => d.mode === 'register' || d.mode === 'upgrade'
+      const firstLate = drafts.findIndex(late)
+      const early = firstLate < 0 ? undefined : drafts.slice(firstLate).find((d) => !late(d))
+      if (early) throw new ComposeError(`line ${early.line}: register and upgrade cards go last in their note`)
       for (const draft of drafts) {
         // `> flip` alone asks what the word means.
         if (draft.mode === 'flip' && draft.parts.length === 0 && gloss) draft.parts = [lemma, gloss]

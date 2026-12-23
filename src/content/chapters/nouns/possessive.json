@@ -319,6 +319,40 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mikä sun nimi on?",
+            "cue": null,
+            "gloss": "What is your name?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mikä nimesi on?",
+            "register": "standard",
+            "accept": [
+              "Mikä nimesi on?",
+              "Mikä sinun nimesi on?",
+              "Mikä on nimesi?",
+              "Mikä on sinun nimesi?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä nimesi on?",
+                "spoken": "Mikä sun nimi on?",
+                "regional": null,
+                "gloss": "What is your name?"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -402,6 +436,37 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Puhelimeni on rikki.",
+            "cue": null,
+            "gloss": "My phone is broken."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mun puhelin on rikki.",
+            "register": "spoken",
+            "accept": [
+              "Mun puhelin on rikki."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Puhelimeni on rikki.",
+                "spoken": "Mun puhelin on rikki.",
+                "regional": null,
+                "gloss": "My phone is broken."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -476,6 +541,38 @@
                 "bGloss": "out of our car"
               }
             },
+            "examples": [
+              {
+                "standard": "Avaimet ovat autossamme.",
+                "spoken": "Avaimet on meiän autossa.",
+                "regional": null,
+                "gloss": "The keys are in our car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Avaimet on meiän autossa.",
+            "cue": null,
+            "gloss": "The keys are in our car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Avaimet ovat autossamme.",
+            "register": "standard",
+            "accept": [
+              "Avaimet ovat autossamme.",
+              "Avaimet ovat meidän autossamme."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Avaimet ovat autossamme.",
@@ -576,6 +673,37 @@
                 "bGloss": "in my bag"
               }
             },
+            "examples": [
+              {
+                "standard": "Laitoin lompakon laukkuuni.",
+                "spoken": "Mä laitoin lompakon mun laukkuun.",
+                "regional": null,
+                "gloss": "I put the wallet in my bag."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Laitoin lompakon laukkuuni.",
+            "cue": null,
+            "gloss": "I put the wallet in my bag."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä laitoin lompakon mun laukkuun.",
+            "register": "spoken",
+            "accept": [
+              "Mä laitoin lompakon mun laukkuun."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Laitoin lompakon laukkuuni.",
@@ -970,6 +1098,41 @@
               }
             ]
           }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Mun mielestä se on liian kallis.",
+            "cue": null,
+            "gloss": "I think it’s too expensive."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mielestäni se on liian kallis.",
+            "register": "standard",
+            "accept": [
+              "Mielestäni se on liian kallis.",
+              "Minun mielestäni se on liian kallis.",
+              "Se on mielestäni liian kallis.",
+              "Se on minun mielestäni liian kallis.",
+              "Minusta se on liian kallis."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mielestäni se on liian kallis.",
+                "spoken": "Mun mielestä se on liian kallis.",
+                "regional": null,
+                "gloss": "I think it’s too expensive."
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
@@ -1052,6 +1215,39 @@
                 "remark": true
               }
             },
+            "examples": [
+              {
+                "standard": "Tuletko kanssani kävelylle?",
+                "spoken": "Tuutsä mun kanssa kävelylle?",
+                "regional": null,
+                "gloss": "Will you come for a walk with me?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Tuletko kanssani kävelylle?",
+            "cue": null,
+            "gloss": "Will you come for a walk with me?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tuutsä mun kanssa kävelylle?",
+            "register": "spoken",
+            "accept": [
+              "Tuutsä mun kanssa kävelylle?",
+              "Tuuks sä mun kanssa kävelylle?",
+              "Tuutko sä mun kanssa kävelylle?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
             "examples": [
               {
                 "standard": "Tuletko kanssani kävelylle?",
