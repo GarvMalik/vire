@@ -174,7 +174,9 @@ export function partOfCourse({ chapters = [], items = [] }: Part): string {
       .sort()
       .map((f) => read<T>(join(kind, f)))
   const every = all<Chapter>('chapters')
-  const packs = all<Pack>('packs')
+  // In the order of the manifest, so that a new pack at its end does not change what the tests are given.
+  const order = read<Manifest>('manifest.json').packs.map((p) => p.key)
+  const packs = all<Pack>('packs').sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key))
   const kept = every.filter((c) => chapters.includes(c.key))
   if (kept.length !== chapters.length) throw new Error(`Not all of ${chapters.join(', ')} are in the course.`)
 

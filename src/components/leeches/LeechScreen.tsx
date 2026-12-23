@@ -41,7 +41,7 @@ export function LeechScreen() {
   }
 
   return (
-    <Page title="Cards that keep slipping" aside={leech ? <p className="type-data text-ink-muted">{left.length} to look at</p> : null}>
+    <Page title="Cards that keep slipping" under="/memory" aside={leech ? <p className="type-data text-ink-muted">{left.length} to look at</p> : null}>
       {state.status === 'loading' && <Skeleton />}
       {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
       {state.status === 'ready' && !leech && (

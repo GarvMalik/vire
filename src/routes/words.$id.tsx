@@ -8,5 +8,5 @@ export const Route = createFileRoute('/words/$id')({
 
 function Note() {
   const { id } = Route.useParams()
-  return <NoteScreen key={id} id={id} />
+  return <NoteScreen key={id} id={id} under="/words" />
 }

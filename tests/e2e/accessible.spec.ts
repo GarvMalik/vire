@@ -70,7 +70,7 @@ test('REQ-025 the theme is set before the first paint, and reduced motion is res
 
 test('REQ-025 every page has a title of its own', async ({ page, shared }) => {
   const titles: string[] = []
-  for (const path of ['/', '/finnish', '/words', '/english', '/memory', '/capture', '/settings', '/leeches', '/words/doubtful', '/review']) {
+  for (const path of ['/', '/finnish', '/words', '/decks', '/memory', '/capture', '/settings', '/leeches', '/words/doubtful', '/review']) {
     await page.goto(shared.url + path)
     await expect(page.getByRole('heading', { level: 1 })).toBeAttached()
     titles.push(await page.title())

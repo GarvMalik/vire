@@ -77,7 +77,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
     await page.keyboard.press('Escape')
 
     // Memory, settings and an export.
-    for (const path of ['/memory', '/settings', '/english', '/words/doubtful', '/leeches']) {
+    for (const path of ['/memory', '/settings', '/decks', '/words/doubtful', '/leeches']) {
       await page.goto(app.url + path)
       await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
       await expect(page.getByRole('alert').filter({ hasText: /\S/ })).toHaveCount(0)

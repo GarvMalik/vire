@@ -1,0 +1,1404 @@
+{
+  "key": "en.pack.slang-genz",
+  "track": "en",
+  "title": "Gen Z slang",
+  "intro": "Slang of people born after about 1997, much of it older than they are: many of these words come from Black American English and from ballroom, the drag balls of Black and Latino gay and trans people in New York. It changes fast, and some of it will sound dated soon. Learn it to understand it. Used by the wrong person, it sounds like trying too hard.",
+  "notes": [
+    {
+      "key": "en.slang-genz.slay",
+      "kind": "word",
+      "lemma": "slay",
+      "pos": "verb",
+      "cefr": "B2.1",
+      "gloss": "to do something extremely well, or look wonderful",
+      "detail": {
+        "nuance": "It first meant to kill, and still does in old stories. As praise it often stands alone: *Slay!* It comes from Black American and ballroom culture.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "You slayed that presentation.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; not rude; already used with irony",
+        "collocations": [
+          "you slayed",
+          "slay the look",
+          "slay, queen"
+        ],
+        "near": [
+          {
+            "text": "nail it",
+            "difference": "*Nail it* is for a task done exactly right, and sounds natural from anybody."
+          },
+          {
+            "text": "kill it",
+            "difference": "The same idea in slightly older slang."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "You slayed!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You were brilliant!",
+            "accept": [
+              "You were brilliant!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "You slayed that presentation.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the past tense of the slang verb for doing brilliantly",
+            "text": "She ___ every single song tonight.",
+            "cue": "sl…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "slayed",
+            "accept": [
+              "slayed"
+            ],
+            "reject": [
+              {
+                "text": "slew",
+                "reason": "That is the old past tense of killing. The slang sense has *slayed*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In this sense the past is regular: *slayed*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She slayed every single song tonight.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.mid",
+      "kind": "word",
+      "lemma": "mid",
+      "pos": "adjective",
+      "cefr": "B2.1",
+      "gloss": "average, and so disappointing",
+      "detail": {
+        "nuance": "It sounds neutral, but it is an insult: people expected more. It mostly stands after a verb.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Everyone loved the film, but I thought it was mid.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": "Weaker than *bad*, but colder.",
+        "register": "slang; not rude in form, but it is a put-down",
+        "collocations": [
+          "so mid",
+          "kind of mid",
+          "the food was mid"
+        ],
+        "near": [
+          {
+            "text": "meh",
+            "difference": "Older, and more of a shrug. *Mid* is a harder judgement."
+          },
+          {
+            "text": "mediocre",
+            "difference": "The formal word with the same sting."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "mid",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "average, and so disappointing",
+            "accept": [
+              "average, and so disappointing"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Everyone loved the film, but I thought it was mid.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the slang for ‘only average’",
+            "text": "Fifty euros for dinner, and the food was ___.",
+            "cue": "m…d",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "mid",
+            "accept": [
+              "mid"
+            ],
+            "reject": [
+              {
+                "text": "meh",
+                "reason": "Right in meaning, but the hint asks for the word that ends in *d*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It is short for *middle*: neither good nor bad.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Fifty euros for dinner, and the food was mid.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.no-cap",
+      "kind": "phrase",
+      "lemma": "no cap",
+      "pos": null,
+      "cefr": "B2.2",
+      "gloss": "no lie; I’m serious",
+      "detail": {
+        "nuance": "*Cap* is a lie or an exaggeration, and *to cap* is to lie. The phrase stands at the start or the end of a sentence.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That was the best pizza of my life, no cap.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang, mostly young; from Black American English; not rude",
+        "collocations": [
+          "no cap",
+          "that’s cap",
+          "stop capping"
+        ],
+        "near": [
+          {
+            "text": "for real",
+            "difference": "The same, older, and safe at any age."
+          },
+          {
+            "text": "honestly",
+            "difference": "The neutral word."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "no cap",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "no lie; I’m serious",
+            "accept": [
+              "no lie; I’m serious"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That was the best pizza of my life, no cap.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "That’s cap.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That’s a lie.",
+            "accept": [
+              "That’s a lie."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That was the best pizza of my life, no cap.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the slang for ‘I’m serious’",
+            "text": "I ran ten kilometres before breakfast, no ___.",
+            "cue": "c…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "cap",
+            "accept": [
+              "cap"
+            ],
+            "reject": [
+              {
+                "text": "lie",
+                "reason": "*No lie* exists and means the same. The hint asks for the newer word."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Cap* is the lie, so *no cap* is the truth.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I ran ten kilometres before breakfast, no cap.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.rizz",
+      "kind": "word",
+      "lemma": "rizz",
+      "pos": "noun",
+      "cefr": "B2.2",
+      "gloss": "the skill of charming people you are attracted to",
+      "detail": {
+        "nuance": "It is generally explained as the middle of *charisma*. The verb is *rizz up*. Oxford made it the word of the year for 2023.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He’s shy, but he’s got rizz.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang, mostly young; not rude",
+        "collocations": [
+          "have rizz",
+          "zero rizz",
+          "rizz someone up"
+        ],
+        "near": [
+          {
+            "text": "charm",
+            "difference": "*Charm* works on everybody. *Rizz* is about flirting."
+          },
+          {
+            "text": "game",
+            "difference": "The older slang for the same skill: *he’s got game*."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "rizz",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "the skill of charming people you are attracted to",
+            "accept": [
+              "the skill of charming people you are attracted to"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He’s shy, but he’s got rizz.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the slang for skill at flirting",
+            "text": "She smiled once and got his number. That’s ___.",
+            "cue": "ri…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "rizz",
+            "accept": [
+              "rizz"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *have rizz*. It takes no article and no plural.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She smiled once and got his number. That’s rizz.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.lowkey",
+      "kind": "word",
+      "lemma": "lowkey",
+      "pos": "adverb",
+      "cefr": "B2.2",
+      "gloss": "a little, secretly, or more than I like to admit",
+      "detail": {
+        "nuance": "It softens a feeling, or admits it quietly. Its opposite is *highkey*: openly, very much. As an ordinary adjective, *low-key* means quiet and modest: *a low-key wedding*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m lowkey nervous about tomorrow.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang as an adverb; not rude",
+        "collocations": [
+          "lowkey obsessed",
+          "lowkey want to",
+          "lowkey nervous"
+        ],
+        "near": [
+          {
+            "text": "kind of",
+            "difference": "The neutral way to soften. It does not suggest a secret."
+          },
+          {
+            "text": "secretly",
+            "difference": "*Secretly* means that nobody knows. *Lowkey* tells you, half as a joke."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "lowkey",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a little, secretly, or more than I like to admit",
+            "accept": [
+              "a little, secretly, or more than I like to admit"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m lowkey nervous about tomorrow.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "They had a low-key wedding.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It was small and simple.",
+            "accept": [
+              "It was small and simple."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m lowkey nervous about tomorrow.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the slang adverb for a feeling you admit quietly",
+            "text": "I complain about the show, but I ___ love it.",
+            "cue": "l…key",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "lowkey",
+            "accept": [
+              "lowkey",
+              "low-key",
+              "low key"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "As an adverb it stands before the verb or the adjective.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I complain about the show, but I lowkey love it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.the-ick",
+      "kind": "phrase",
+      "lemma": "the ick",
+      "pos": "noun",
+      "cefr": "B2.2",
+      "gloss": "a sudden feeling that you no longer fancy someone",
+      "detail": {
+        "nuance": "A small thing sets it off: how they run, how they talk to a waiter. Once you have it, it rarely goes away. It is now also used of anything that puts you off. The thing itself is called *an ick*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He clicked his fingers at the waiter, and I got the ick.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British television made it popular; not rude",
+        "collocations": [
+          "get the ick",
+          "give someone the ick",
+          "my biggest ick"
+        ],
+        "near": [
+          {
+            "text": "turn-off",
+            "difference": "An older word for something unattractive. It need not be sudden."
+          },
+          {
+            "text": "disgust",
+            "difference": "Far stronger, and serious."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "the ick",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a sudden feeling that you no longer fancy someone",
+            "accept": [
+              "a sudden feeling that you no longer fancy someone"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He clicked his fingers at the waiter, and I got the ick.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the phrase for being suddenly put off",
+            "text": "It gives me the ___ when people chew with their mouth open.",
+            "cue": "i…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "ick",
+            "accept": [
+              "ick"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *get* the ick, and somebody or something *gives* it to you.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It gives me the ick when people chew with their mouth open.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.yap",
+      "kind": "word",
+      "lemma": "yap",
+      "pos": "verb",
+      "cefr": "B2.2",
+      "gloss": "to talk a lot about nothing much",
+      "detail": {
+        "nuance": "First it was the sharp bark of a small dog. Now friends say it of themselves: a *yapper* loves to talk.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "We were yapping until two in the morning.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; an insult to a stranger, a joke among friends",
+        "collocations": [
+          "yap about",
+          "love to yap",
+          "stop yapping",
+          "a yap session"
+        ],
+        "near": [
+          {
+            "text": "chat",
+            "difference": "*Chat* goes both ways. *Yapping* is mostly one person."
+          },
+          {
+            "text": "ramble",
+            "difference": "*Ramble* is to lose the thread."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "yap",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to talk a lot about nothing much",
+            "accept": [
+              "to talk a lot about nothing much"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "We were yapping until two in the morning.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the slang for talking on and on",
+            "text": "Sorry, I’ve been ___ for an hour. How are you?",
+            "cue": "y…, like the bark of a small dog",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "yapping",
+            "accept": [
+              "yapping"
+            ],
+            "reject": [
+              {
+                "text": "yammering",
+                "reason": "Right in meaning, but the hint asks for the small dog’s bark."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *yap about* something, or *yap to* somebody.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Sorry, I’ve been yapping for an hour. How are you?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.its-giving",
+      "kind": "phrase",
+      "lemma": "it’s giving",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "it has the feel of",
+      "detail": {
+        "nuance": "What follows is a noun, a name or a whole scene: *it’s giving grandma*. With nothing after it, *it’s giving* is praise. It comes from ballroom culture.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "White sofa, white walls, no books: it’s giving dentist.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; not rude, but often a tease",
+        "collocations": [
+          "it’s giving",
+          "it’s giving main character",
+          "what it’s giving"
+        ],
+        "near": [
+          {
+            "text": "it reminds me of",
+            "difference": "The neutral way to say it."
+          },
+          {
+            "text": "vibes",
+            "difference": "*Holiday vibes* says the same with a noun."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "it’s giving",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "it has the feel of",
+            "accept": [
+              "it has the feel of"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "White sofa, white walls, no books: it’s giving dentist.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the slang for ‘it has the feel of’",
+            "text": "A cape and sunglasses indoors? It’s ___ vampire.",
+            "cue": "g…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "giving",
+            "accept": [
+              "giving"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "No article is needed after it: *it’s giving vampire*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "A cape and sunglasses indoors? It’s giving vampire.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.ate",
+      "kind": "phrase",
+      "lemma": "ate that",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "did that perfectly",
+      "detail": {
+        "nuance": "The whole phrase is *ate and left no crumbs*: nothing was left to improve. It comes from Black American and ballroom culture.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "She ate that dance and left no crumbs.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": "As strong as *slay*.",
+        "register": "slang; not rude",
+        "collocations": [
+          "she ate",
+          "ate that up",
+          "ate and left no crumbs"
+        ],
+        "near": [
+          {
+            "text": "devoured",
+            "difference": "The same joke, one size bigger."
+          },
+          {
+            "text": "aced it",
+            "difference": "Safe at any age, and mostly for tests and interviews."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "She ate that.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "She did it perfectly.",
+            "accept": [
+              "She did it perfectly."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "She ate that dance and left no crumbs.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the phrase for a perfect performance",
+            "text": "He ate and left no ___.",
+            "cue": "what falls off bread",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "crumbs",
+            "accept": [
+              "crumbs"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "An empty plate: nothing was left to improve.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He ate and left no crumbs.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.delulu",
+      "kind": "word",
+      "lemma": "delulu",
+      "pos": "adjective",
+      "cefr": "C1",
+      "gloss": "believing something nice that is plainly not true",
+      "detail": {
+        "nuance": "From *delusional*, first used by K-pop fans about people who thought they would marry a star. Now people say it of themselves, as a joke: *delulu is the solulu*, ‘the solution’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He liked one photo and I’m planning the wedding. I’m so delulu.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang, playful; not rude, unlike *delusional*",
+        "collocations": [
+          "so delulu",
+          "a bit delulu",
+          "in my delulu era"
+        ],
+        "near": [
+          {
+            "text": "delusional",
+            "difference": "A real insult, and also a medical word."
+          },
+          {
+            "text": "wishful thinking",
+            "difference": "The neutral phrase for the same thing."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "delulu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "believing something nice that is plainly not true",
+            "accept": [
+              "believing something nice that is plainly not true"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He liked one photo and I’m planning the wedding. I’m so delulu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the playful word for ‘delusional’",
+            "text": "She thinks he’ll text back after two years. She’s completely ___.",
+            "cue": "del…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "delulu",
+            "accept": [
+              "delulu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It is a softened *delusional*, for harmless dreams.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She thinks he’ll text back after two years. She’s completely delulu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.touch-grass",
+      "kind": "phrase",
+      "lemma": "touch grass",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "to go outside and get away from the internet",
+      "detail": {
+        "nuance": "It is mostly an order, to somebody who takes an online argument too seriously. Said of yourself, it is a healthy plan.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "You’ve been arguing with strangers all night. Go touch grass.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; not rude in words, but dismissive",
+        "collocations": [
+          "go touch grass",
+          "need to touch grass"
+        ],
+        "near": [
+          {
+            "text": "get a life",
+            "difference": "Older, ruder, and not only about the internet."
+          },
+          {
+            "text": "log off",
+            "difference": "The neutral advice."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "touch grass",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to go outside and get away from the internet",
+            "accept": [
+              "to go outside and get away from the internet"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "You’ve been arguing with strangers all night. Go touch grass.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the slang for leaving the internet for a while",
+            "text": "I’ve been online since Friday. I need to touch ___.",
+            "cue": "gr…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "grass",
+            "accept": [
+              "grass"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "No article: *touch grass*, not *touch the grass*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’ve been online since Friday. I need to touch grass.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-genz.crash-out",
+      "kind": "phrase",
+      "lemma": "crash out",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "to lose control and do something reckless",
+      "detail": {
+        "nuance": "It is about anger or despair, often with no thought for what comes after. In older British slang *crash out* means to fall asleep, so listen to the context. The noun is *a crash-out*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "If this printer jams once more, I’m going to crash out.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; from Black American English; not rude",
+        "collocations": [
+          "about to crash out",
+          "crash out over",
+          "a full crash-out"
+        ],
+        "near": [
+          {
+            "text": "lose it",
+            "difference": "Understood by everybody, for anger, tears or laughter."
+          },
+          {
+            "text": "snap",
+            "difference": "One sudden moment. A *crash-out* can last all day."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "crash out",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to lose control and do something reckless",
+            "accept": [
+              "to lose control and do something reckless"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "If this printer jams once more, I’m going to crash out.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "He was so tired that he crashed out on the sofa. (British)",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He fell asleep there at once.",
+            "accept": [
+              "He fell asleep there at once."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "If this printer jams once more, I’m going to crash out.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the slang for losing control",
+            "text": "He read one comment and completely ___ out.",
+            "cue": "c…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "crashed",
+            "accept": [
+              "crashed"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You crash out *over* something.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He read one comment and completely crashed out.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

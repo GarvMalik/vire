@@ -24,7 +24,7 @@ export function SettingsScreen() {
   const { state, retry } = useLoad('settings', () => studyApi.getSettings())
   return (
     <PlayerProvider>
-      <Page title="Settings">
+      <Page title="Settings" under="/">
         {state.status === 'loading' && <Skeleton />}
         {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
         {state.status === 'ready' && <Sections initial={state.data} />}
@@ -141,7 +141,7 @@ function Form({ saved, onSaved }: { saved: Settings; onSaved: (settings: Setting
       <fieldset className="grid grid-cols-2 gap-4">
         <legend className="mb-1 type-ui">New cards a day</legend>
         <TextField label="Finnish" inputMode="numeric" value={fields.newFi} onChange={(e) => set({ newFi: e.target.value })} />
-        <TextField label="English" inputMode="numeric" value={fields.newEn} onChange={(e) => set({ newEn: e.target.value })} />
+        <TextField label="Decks" inputMode="numeric" value={fields.newEn} onChange={(e) => set({ newEn: e.target.value })} />
       </fieldset>
       <div>
         <Check label="Single-key shortcuts" help="Cmd or Ctrl shortcuts keep working when this is off." checked={fields.singleKeys} onChange={(e) => set({ singleKeys: e.target.checked })} />

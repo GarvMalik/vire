@@ -1,4 +1,3 @@
-import { Link } from '@tanstack/react-router'
 import { useRef, useState, type ReactNode } from 'react'
 import { STUDY_MODES, type Track } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
@@ -20,7 +19,7 @@ import { Membership } from './Collections'
 import { Doubt } from './Doubt'
 import { MODE_LABELS, statusWords } from './format'
 
-export function NoteScreen({ id }: { id: string }) {
+export function NoteScreen({ id, under }: { id: string; under: '/words' | '/decks' }) {
   const { state, retry, reload, set } = useLoad(id, () => libraryApi.getNote({ data: { id } }))
   const note = state.status === 'ready' ? state.data : null
   useTitle(note?.lemma ?? null)
@@ -28,16 +27,9 @@ export function NoteScreen({ id }: { id: string }) {
   return (
     <PlayerProvider>
       {/* The word itself is the page's heading. */}
-      <Page title={note ? <span lang={note.track}>{note.lemma}</span> : 'Item'}>
+      <Page title={note ? <span lang={note.track}>{note.lemma}</span> : 'Item'} under={under}>
         {state.status === 'loading' && <Skeleton />}
-        {state.status === 'error' && (
-          <>
-            <Failed message={state.message} onRetry={retry} />
-            <Link to="/words" className="mt-4 block type-ui underline underline-offset-4">
-              All words
-            </Link>
-          </>
-        )}
+        {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
         {note && <Note note={note} onChange={set} onEdited={reload} />}
       </Page>
     </PlayerProvider>

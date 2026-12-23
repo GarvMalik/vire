@@ -35,7 +35,7 @@ Every contrast figure below was computed from the OKLCH values. The hex equivale
 | `pine` | `oklch(0.405 0.0564 174.6)` | 7.41 | `oklch(0.714 0.0790 169.9)` | 6.16 | Stable memory, Easy |
 | `ochre` | `oklch(0.509 0.0995 69.3)` | 5.00 | `oklch(0.757 0.1174 73.3)` | 6.82 | Puhekieli, Hard, caution |
 | `terracotta` | `oklch(0.488 0.1353 31.5)` | 5.71 | `oklch(0.689 0.1303 31.2)` | 5.12 | Again, lapse, remediation |
-| `slate-en` | `oklch(0.396 0.0615 264.5)` | 7.97 | `oklch(0.730 0.0625 264.1)` | 6.28 | English track |
+| `slate-en` | `oklch(0.396 0.0615 264.5)` | 7.97 | `oklch(0.730 0.0625 264.1)` | 6.28 | Decks (English) |
 | `on-accent` **new** | same value as `elevated` | 5.75 | same value as `canvas` | 6.18 | Text on a filled accent |
 
 Two tokens are added to the brief's wall:
@@ -81,11 +81,13 @@ Self-hosted from `@fontsource-variable/newsreader/opsz.css` (and `opsz-italic.cs
 
 **Desktop, from 1024px.** A 240px rail on `surface` with a hairline on its right edge. It collapses to 56px with `[`. Reading pages use an asymmetrical grid: 24px gutter, text column of at most 68ch, then a 220px margin column for notes, cards and glosses, like the outer margin of a printed grammar. The margin column folds under the paragraph it belongs to below 1200px.
 
-**Mobile, 390px.** 20px side margins. A bottom bar with five items, each an icon over its label: Today, Finnish, Words, English, Memory. Capture is a labelled button in the top bar. During review the bottom bar gives way to the grade row.
+**Mobile, 390px.** 20px side margins. A bottom bar with five items, each an icon over its label: Today, Finnish, Words, Decks, Memory. Capture is a labelled button in the top bar. During review the bottom bar gives way to the grade row.
 
 **Study sheet.** At most 720px wide, with at least 48px of clear space on each side on desktop. While reviewing, the rail collapses to 56px and nothing else is on screen except a progress line in `data` type ("12 left, 5 of them coming back"). The first number is the one Today shows. The second is what has been answered and returns through its learning steps, so that every new answer moves one of the two. A total would grow as new cards come back through their learning steps.
 
 In a ruled list, the action of a row stands at its right edge at every width, and the text beside it wraps. Two short actions stand one above the other there on a phone. Only longer or more actions go below the text.
+
+**The way back.** A page that is not in the main navigation starts with "Back", an arrow and the word, above its title: an item, a chapter, Doubtful items, Cards that keep slipping, Settings, Capture, and a page that is not found. It leads to the page the reader came from, or to the page above for someone who arrived by an address. An open pack has "Back to packs" in the same place, which leads to its row. The review keeps its cross, because leaving it ends something. Nothing else on a page may do the same job under another name.
 
 Targets are at least 44×44px on touch and 32px high on desktop, with 24px as the absolute floor (WCAG 2.5.8). Nothing scrolls sideways at 320px, and all pages still work at 200% zoom.
 
@@ -99,7 +101,7 @@ Targets are at least 44×44px on touch and 32px high on desktop, with 24px as th
  34 to review, about 12 minutes
  ─────────────────────────────────────────────────────────
  Finnish, standard and spoken                          22
- English nuance                                         8
+ Decks                                                  8
  ─────────────────────────────────────────────────────────
  [ Start  Space ]        Practise a chapter     Add something
 
@@ -140,7 +142,7 @@ Neutral wording throughout. Never "Wrong", "Oops" or "Incorrect!".
 
 The index is a table of contents: domain, then chapters with their CEFR level and a count of settled cards, in one column with leader space and no boxes. A chapter page runs: title, the idea in one paragraph, worked examples, reference table, what it is confused with, cards. Tables use horizontal rules only, and morphemes are marked by weight (stem 400, ending 600).
 
-Above the contents, and above the list on Words and English, stand three labelled drop-downs: Level, Progress, Order. They are two to a row on a phone and one row from 640px. Below them one `data` line says how much fits, with "Show all" beside it once anything is chosen. By "Recently seen first" the domains give way to one list, and each row says when it was last seen.
+Above the contents, and above the list on Words and Decks, stand three labelled drop-downs: Level, Progress, Order. They are two to a row on a phone and one row from 640px. Below them one `data` line says how much fits, with "Show all" beside it once anything is chosen. By "Recently seen first" the domains give way to one list, and each row says when it was last seen.
 
 The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
 
@@ -153,7 +155,7 @@ A panel 640px wide, 12vh from the top; full height at 390px. One labelled field 
 Four figures in one column, each with a one-sentence reading above it written from the data ("You remember a little more than predicted"):
 
 1. Predicted against actual recall: points with a diagonal reference, sized by number of reviews, with bins of fewer than 10 reviews hollow.
-2. Cards by days to 90% recall (`S90`), per track: bars from zero, `fjord` for Finnish and `slate-en` for English.
+2. Cards by days to 90% recall (`S90`), per track: bars from zero, `fjord` for Finnish and `slate-en` for Decks.
 3. Next 30 days: daily bars from zero, today marked by a label.
 4. Weakest areas: a ruled table of chapters with lapses and a "Practise contrast" link.
 
@@ -177,7 +179,7 @@ The app icon is a cream serif V on fjord blue, the primary colour of the light t
 - **Rows with buttons.** Below 640px every row stacks: title and data, then its buttons 12px under them. From 640px every row has its buttons on the right. The length of a title never decides it, so rows in one list always look alike.
 - **Fields.** `elevated` fill, 1px `control` edge, visible label above, help or error below, linked with `aria-describedby`. Placeholders show example input only and never replace a label. A drop-down is the `Select` component: our 18px chevron, 12px from the edge, never the browser's own arrow.
 - **Focus.** 2px solid `fjord` outline, 2px offset, on `:focus-visible`, for every interactive element. When the app itself moves focus to a passage (prompt, answer), a 2px rule in the margin beside that passage replaces the outline. It is never removed or clipped, and never hidden under the grade row (WCAG 2.4.11).
-- **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail and the bottom bar, for audio and for close, on the few buttons that add, download or lead to the chapters, and in search fields. In the rail and the bottom bar each shows what is behind it: a sun for Today, a dictionary for Words, a brain for Memory, and the letters FI and EN for the languages. Always with a text label or an accessible name. None in headings, lists or on the study sheet beyond audio and close.
+- **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail and the bottom bar, for audio and for close, on the few buttons that add, download or lead to the chapters, and in search fields. In the rail and the bottom bar each shows what is behind it: a sun for Today, a dictionary for Words, a brain for Memory, stacked sheets for Decks, and the letters FI for Finnish. Always with a text label or an accessible name. None in headings, lists or on the study sheet beyond audio and close.
 - **Loading.** Local reads show nothing for the first 150ms, then hairline skeletons in the shape of the content, not animated. Enrichment shows the panel's real layout with the step being worked on.
 - **Notices.** One line at the bottom of the sheet, in `role="status"`, with an undo where it applies. No toast stacks.
 

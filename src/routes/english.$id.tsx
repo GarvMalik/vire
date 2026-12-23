@@ -1,12 +1,8 @@
-import { createFileRoute } from '@tanstack/react-router'
-import { NoteScreen } from '~/components/words/NoteScreen'
+/** An old address of an item. */
+import { createFileRoute, redirect } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/english/$id')({
-  head: () => ({ meta: [{ title: 'Item · Vire' }] }),
-  component: Note,
+  beforeLoad: ({ params }) => {
+    throw redirect({ to: '/decks/$id', params, replace: true })
+  },
 })
-
-function Note() {
-  const { id } = Route.useParams()
-  return <NoteScreen key={id} id={id} />
-}

@@ -106,7 +106,7 @@ export const Chapter = z.object({
 })
 export type Chapter = z.infer<typeof Chapter>
 
-/** One file: src/content/packs/<name>.json. Vocabulary packs and the English set. */
+/** One file: src/content/packs/<name>.json. Vocabulary packs of either language. */
 export const Pack = z.object({
   key: ContentKey,
   track: Track,

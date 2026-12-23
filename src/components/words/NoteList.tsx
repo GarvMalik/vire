@@ -27,10 +27,10 @@ export function HitLine({ note, labels = true, now }: { note: NoteHit; labels?: 
   )
 }
 
-/** An English item stands under English, every other one under Words, wherever the link is. */
+/** An item of a deck stands under Decks, a Finnish one under Words, wherever the link is. */
 export function NoteLink({ note, className, children, ...rest }: { note: Pick<NoteHit, 'id' | 'track'>; className: string; lang?: string; children: ReactNode }) {
   return (
-    <Link to={note.track === 'en' ? '/english/$id' : '/words/$id'} params={{ id: note.id }} className={className} {...rest}>
+    <Link to={note.track === 'en' ? '/decks/$id' : '/words/$id'} params={{ id: note.id }} className={className} {...rest}>
       {children}
     </Link>
   )

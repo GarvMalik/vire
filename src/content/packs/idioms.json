@@ -1,0 +1,922 @@
+{
+  "key": "en.pack.idioms",
+  "track": "en",
+  "title": "Idioms with places and peoples",
+  "intro": "Idioms that people really use in conversation, starting with those built on the names of places and peoples. Each says how formal it is and where it is at home.",
+  "notes": [
+    {
+      "key": "en.idioms.rome-in-a-day",
+      "kind": "sentence",
+      "lemma": "Rome wasn’t built in a day",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "great things take time",
+      "detail": {
+        "nuance": "It comforts somebody who is impatient with slow progress, their own included. Said to someone who is waiting for *your* work, it can sound like an excuse.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "You have only studied for a month. Rome wasn’t built in a day.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "neutral; a proverb",
+        "collocations": [
+          "remember, Rome wasn’t built in a day",
+          "well, Rome wasn’t built in a day"
+        ],
+        "near": [
+          {
+            "text": "slow and steady wins the race",
+            "difference": "This praises steady work. The Rome proverb only asks for patience."
+          },
+          {
+            "text": "all in good time",
+            "difference": "This asks somebody to wait, and can sound strict."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Rome wasn’t built in a day",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "great things take time",
+            "accept": [
+              "great things take time"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "You have only studied for a month. Rome wasn’t built in a day.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the proverb about patience",
+            "text": "Keep practising: Rome wasn’t ___ in a day.",
+            "cue": "b…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "built",
+            "accept": [
+              "built"
+            ],
+            "reject": [
+              {
+                "text": "made",
+                "reason": "The verb is fixed: a city is *built*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The proverb is a passive in the past: *was not built*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Keep practising: Rome wasn’t built in a day.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.greek-to-me",
+      "kind": "sentence",
+      "lemma": "it’s all Greek to me",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "I don’t understand any of it",
+      "detail": {
+        "nuance": "It is said of something too technical or complicated, not of a person who mumbles. Shakespeare used it in *Julius Caesar*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I tried to read the contract, but it’s all Greek to me.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal",
+        "collocations": [
+          "it’s all Greek to me",
+          "it was Greek to me"
+        ],
+        "near": [
+          {
+            "text": "over my head",
+            "difference": "*It went over my head* says it was too difficult, or that you missed the point of a joke. *All Greek to me* says it might as well be a foreign language."
+          },
+          {
+            "text": "make no sense",
+            "difference": "*It makes no sense* blames the thing. *Greek to me* blames your own lack of knowledge."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "it’s all Greek to me",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I don’t understand any of it",
+            "accept": [
+              "I don’t understand any of it"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I tried to read the contract, but it’s all Greek to me.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the idiom for ‘I understood nothing’",
+            "text": "She explained the tax rules twice, but it was all ___ to me.",
+            "cue": "G…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Greek",
+            "accept": [
+              "Greek"
+            ],
+            "reject": [
+              {
+                "text": "Latin",
+                "reason": "Easy to guess, but the English idiom has *Greek*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In English the language nobody understands is *Greek*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She explained the tax rules twice, but it was all Greek to me.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.go-dutch",
+      "kind": "phrase",
+      "lemma": "go Dutch",
+      "pos": "verb phrase",
+      "cefr": "B2.1",
+      "gloss": "to share the cost, so that each pays for themselves",
+      "detail": {
+        "nuance": "It is used of meals and dates, mostly between two people. Say *go Dutch*, never *go the Dutch*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Let’s go Dutch. Then nobody owes anybody anything.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal",
+        "collocations": [
+          "let’s go Dutch",
+          "go Dutch on dinner"
+        ],
+        "near": [
+          {
+            "text": "split the bill",
+            "difference": "*Split the bill* mostly means dividing the total evenly. *Go Dutch* is often used for that too, but strictly each pays for what they had."
+          },
+          {
+            "text": "it’s on me",
+            "difference": "The opposite: I am paying for everybody."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Let’s go Dutch.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let’s each pay our share.",
+            "accept": [
+              "Let’s each pay our share."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Let’s go Dutch. Then nobody owes anybody anything.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the idiom for each paying their share",
+            "text": "They always go ___ on dates.",
+            "cue": "D…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Dutch",
+            "accept": [
+              "Dutch"
+            ],
+            "reject": [
+              {
+                "text": "halves",
+                "reason": "*Go halves* works too, but then the total is shared equally. The gap asks for a nationality."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Go Dutch* is fixed. The preposition after it is *on*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "They always go Dutch on dates.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.when-in-rome",
+      "kind": "sentence",
+      "lemma": "when in Rome, do as the Romans do",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "follow the customs of the place you are in",
+      "detail": {
+        "nuance": "People mostly say only the first half, *when in Rome*, and leave the rest to the listener. It often excuses something you would not do at home.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I don’t normally eat dinner at eleven, but when in Rome!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "neutral; a proverb",
+        "collocations": [
+          "well, when in Rome",
+          "when in Rome, as they say"
+        ],
+        "near": [
+          {
+            "text": "go with the flow",
+            "difference": "*Go with the flow* is about being relaxed. *When in Rome* is about local customs."
+          },
+          {
+            "text": "fit in",
+            "difference": "*Fit in* is about being accepted, not about following customs for a while."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "when in Rome, do as the Romans do",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "follow the customs of the place you are in",
+            "accept": [
+              "follow the customs of the place you are in"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I don’t normally eat dinner at eleven, but when in Rome!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Everyone else is jumping into the icy lake. Well, when in Rome …",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ll do what the locals do.",
+            "accept": [
+              "I’ll do what the locals do."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I don’t normally eat dinner at eleven, but when in Rome!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the proverb",
+            "text": "When in Rome, do as the ___ do.",
+            "cue": "R…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Romans",
+            "accept": [
+              "Romans"
+            ],
+            "reject": [
+              {
+                "text": "Italians",
+                "reason": "The proverb is about the people of the city."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The proverb is fixed. In speech its first half is enough.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "When in Rome, do as the Romans do.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.new-york-minute",
+      "kind": "phrase",
+      "lemma": "in a New York minute",
+      "pos": "adverbial",
+      "cefr": "B2.2",
+      "gloss": "at once; very quickly",
+      "detail": {
+        "nuance": "It is mostly said of something you would do without a second thought: *I would do it in a New York minute*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "If they offered me the job, I would take it in a New York minute.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American",
+        "collocations": [
+          "would do it in a New York minute",
+          "gone in a New York minute"
+        ],
+        "near": [
+          {
+            "text": "in a heartbeat",
+            "difference": "*In a heartbeat* means the same, stresses that you would not hesitate, and is used everywhere."
+          },
+          {
+            "text": "in no time",
+            "difference": "*In no time* is about how short the wait is, not about willingness."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "in a New York minute",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "at once; very quickly",
+            "accept": [
+              "at once; very quickly"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "If they offered me the job, I would take it in a New York minute.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the American idiom for ‘at once’",
+            "text": "I would move back there in a New York ___.",
+            "cue": "m…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "minute",
+            "accept": [
+              "minute"
+            ],
+            "reject": [
+              {
+                "text": "second",
+                "reason": "*In a second* is an idiom too, but without *New York*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The phrase is fixed: *in a New York minute*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I would move back there in a New York minute.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.pardon-my-french",
+      "kind": "phrase",
+      "lemma": "pardon my French",
+      "pos": null,
+      "cefr": "B2.2",
+      "gloss": "sorry for swearing",
+      "detail": {
+        "nuance": "It comes just before or just after a rude word, and is usually more of a joke than an apology. It has nothing to do with speaking French.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That was a bloody stupid idea, pardon my French.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, humorous",
+        "collocations": [
+          "pardon my French, but",
+          "excuse my French"
+        ],
+        "near": [
+          {
+            "text": "excuse my language",
+            "difference": "The same apology, a little more serious."
+          },
+          {
+            "text": "no offence",
+            "difference": "*No offence* is for a remark that may hurt somebody, not for a rude word."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "pardon my French",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "sorry for swearing",
+            "accept": [
+              "sorry for swearing"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That was a bloody stupid idea, pardon my French.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the joking apology for a rude word",
+            "text": "Pardon my ___, but this is a load of crap.",
+            "cue": "F…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "French",
+            "accept": [
+              "French"
+            ],
+            "reject": [
+              {
+                "text": "language",
+                "reason": "*Excuse my language* is right. With *pardon*, the usual word is *French*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*French* stands for the swear word.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Pardon my French, but this is a load of crap.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.french-leave",
+      "kind": "phrase",
+      "lemma": "take French leave",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "to leave without telling anyone or asking permission",
+      "detail": {
+        "nuance": "It is used of slipping away from a party without a goodbye, and of being away from work without permission. It sounds a little old-fashioned, and it is more British than American.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He got bored and took French leave before the speeches.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, slightly dated; mostly British",
+        "collocations": [
+          "take French leave",
+          "decide to take French leave"
+        ],
+        "near": [
+          {
+            "text": "slip away",
+            "difference": "*Slip away* only says that nobody noticed. *French leave* adds that you should have said something."
+          },
+          {
+            "text": "Irish goodbye",
+            "difference": "The usual American phrase for leaving a party without a word. It rests on a stereotype, and some people dislike it."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "take French leave",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to leave without telling anyone or asking permission",
+            "accept": [
+              "to leave without telling anyone or asking permission"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He got bored and took French leave before the speeches.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the idiom for going without a word",
+            "text": "Nobody saw her go: she must have taken French ___.",
+            "cue": "l…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "leave",
+            "accept": [
+              "leave"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Leave* is a noun here, as in *annual leave*: time away that you are allowed. *French* leave is the kind you did not ask for.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Nobody saw her go: she must have taken French leave.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.idioms.be-switzerland",
+      "kind": "phrase",
+      "lemma": "be Switzerland",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "to stay neutral and not take sides",
+      "detail": {
+        "nuance": "The country stands for neutrality. People say it of themselves, half as a joke, when two friends argue. There is no article and no *like*: *I’m Switzerland*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Don’t ask me who is right. I’m Switzerland.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, often joking",
+        "collocations": [
+          "I’m Switzerland",
+          "stay Switzerland",
+          "try to be Switzerland"
+        ],
+        "near": [
+          {
+            "text": "sit on the fence",
+            "difference": "This is a criticism: someone who cannot or will not decide. *I’m Switzerland* is a choice to stay out of it."
+          },
+          {
+            "text": "not take sides",
+            "difference": "The plain way to say it, right in any style."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "I’m Switzerland.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m not taking sides.",
+            "accept": [
+              "I’m not taking sides."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Don’t ask me who is right. I’m Switzerland.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the country that stands for not taking sides",
+            "text": "You two sort it out. I’m ___ in this.",
+            "cue": "the country known for being neutral",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Switzerland",
+            "accept": [
+              "Switzerland"
+            ],
+            "reject": [
+              {
+                "text": "Swiss",
+                "reason": "*Swiss* would only tell us your nationality."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The name of the country stands for its neutrality.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "You two sort it out. I’m Switzerland in this.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

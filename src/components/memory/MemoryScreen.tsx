@@ -72,10 +72,10 @@ export function Figures({ stats }: { stats: MemoryStats }) {
           <>
             {(['fi', 'en'] as const).map((track) => (
               <div key={track} className="mb-4">
-                <h3 className="mb-1 type-ui">{track === 'fi' ? 'Finnish' : 'English'}</h3>
+                <h3 className="mb-1 type-ui">{track === 'fi' ? 'Finnish' : 'Decks'}</h3>
                 <Bars
                   track={track}
-                  name={`Chart of ${track === 'fi' ? 'Finnish' : 'English'} cards by days to 90% recall. The table below holds the numbers.`}
+                  name={`Chart of the cards in ${track === 'fi' ? 'Finnish' : 'Decks'} by days to 90% recall. The table below holds the numbers.`}
                   values={stats.s90.map((b) => b[track])}
                   top={s90.top}
                   ticks={stats.s90.map((b, at) => ({ at, text: binTick(b) }))}
@@ -83,7 +83,7 @@ export function Figures({ stats }: { stats: MemoryStats }) {
               </div>
             ))}
             <p className="type-data text-ink-muted">Cards by days, from the number shown up to the next.</p>
-            <AsTable caption="Cards by days to 90% recall" head={['Days', 'Finnish', 'English']} rows={s90.rows} />
+            <AsTable caption="Cards by days to 90% recall" head={['Days', 'Finnish', 'Decks']} rows={s90.rows} />
           </>
         )}
       </Figure>
@@ -139,7 +139,7 @@ function Weakest({ rows }: { rows: MemoryStats['weakest'] }) {
                 </Link>
               ) : (
                 <Link
-                  to={row.track === 'fi' ? '/words' : '/english'}
+                  to={row.track === 'fi' ? '/words' : '/decks'}
                   search={{ pack: row.collectionId }}
                   onClick={(event) => {
                     // Another tab opens at the pack by its address, and changes nothing here.

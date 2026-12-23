@@ -1,0 +1,1339 @@
+{
+  "key": "en.pack.rare-finds",
+  "track": "en",
+  "title": "Rare finds",
+  "intro": "Words and phrases from the corners of English: Scotland, Australia, London markets, the sea and the American South. You will not need them often. When one turns up, few learners will know it, and you will.",
+  "notes": [
+    {
+      "key": "en.rare-finds.arvo",
+      "kind": "word",
+      "lemma": "arvo",
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "afternoon",
+      "detail": {
+        "nuance": "Australians shorten words and often add *-o*: *smoko* is a break, a *servo* is a petrol station. *This arvo* means this afternoon.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Are you coming to the beach this arvo?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; Australian; not rude",
+        "collocations": [
+          "this arvo",
+          "Saturday arvo",
+          "see you this arvo"
+        ],
+        "near": [
+          {
+            "text": "brekkie",
+            "difference": "Shortened in another way: breakfast, also in Britain."
+          },
+          {
+            "text": "servo",
+            "difference": "The same ending: a service station."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "arvo",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "afternoon",
+            "accept": [
+              "afternoon"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Are you coming to the beach this arvo?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the Australian word for ‘afternoon’",
+            "text": "I’ll drop it off this ___, after lunch.",
+            "cue": "a…o",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "arvo",
+            "accept": [
+              "arvo"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Short form plus *-o* is a common Australian pattern.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’ll drop it off this arvo, after lunch.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.yeah-nah",
+      "kind": "phrase",
+      "lemma": "yeah, nah",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "no, said gently",
+      "detail": {
+        "nuance": "Australia and New Zealand. *Yeah* shows that you have heard and understood, and *nah* is the real answer. The last word counts: *nah, yeah* means yes.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Want another one? – Yeah, nah, I’m driving.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; Australian and New Zealand; friendly",
+        "collocations": [
+          "yeah, nah, I’m good",
+          "nah, yeah"
+        ],
+        "near": [
+          {
+            "text": "not really",
+            "difference": "The neutral way to say a soft no."
+          },
+          {
+            "text": "no worries",
+            "difference": "Not a refusal: ‘that is fine’ or ‘you’re welcome’."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "yeah, nah",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "no, said gently",
+            "accept": [
+              "no, said gently"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Want another one? – Yeah, nah, I’m driving.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Is he any good? – Nah, yeah, he’s brilliant.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Yes, he is.",
+            "accept": [
+              "Yes, he is."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Want another one? – Yeah, nah, I’m driving.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the gentle Australian ‘no’",
+            "text": "Coming for a swim? – Yeah, ___, it’s freezing.",
+            "cue": "na…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "nah",
+            "accept": [
+              "nah"
+            ],
+            "reject": [
+              {
+                "text": "no",
+                "reason": "*Yeah, no* is said too, with the same meaning. The hint asks for the slang spelling."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The last of the two words is the answer.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Coming for a swim? – Yeah, nah, it’s freezing.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.peng",
+      "kind": "word",
+      "lemma": "peng",
+      "pos": "adjective",
+      "cefr": "C1",
+      "gloss": "very attractive, or very tasty",
+      "detail": {
+        "nuance": "From the multicultural English of young London, along with *bare* for ‘a lot of’ and *peak* for ‘bad luck’. It is said of people and of food.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The chicken from that place is peng.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; London, spread by music and television; not rude",
+        "collocations": [
+          "peng food",
+          "looking peng",
+          "that’s peng"
+        ],
+        "near": [
+          {
+            "text": "fit",
+            "difference": "General British slang for attractive, only of people."
+          },
+          {
+            "text": "lush",
+            "difference": "Used of food, weather and people, above all in Wales and the south-west of England."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "peng",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "very attractive, or very tasty",
+            "accept": [
+              "very attractive, or very tasty"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The chicken from that place is peng.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the London slang for ‘very attractive’ or ‘delicious’",
+            "text": "Her new trainers are ___.",
+            "cue": "p…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "peng",
+            "accept": [
+              "peng"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "One word praises both looks and taste.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Her new trainers are peng.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.whole-nine-yards",
+      "kind": "phrase",
+      "lemma": "the whole nine yards",
+      "pos": "noun phrase",
+      "cefr": "C1",
+      "gloss": "everything there is; all of it",
+      "detail": {
+        "nuance": "American, and a famous puzzle: many stories explain the nine yards, and none of them is proved. A hundred years ago some people said *the whole six yards*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "They had a band, fireworks, the whole nine yards.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American, understood everywhere; not rude",
+        "collocations": [
+          "go the whole nine yards",
+          "the whole nine yards"
+        ],
+        "near": [
+          {
+            "text": "the full monty",
+            "difference": "The British equal, also of undressing completely."
+          },
+          {
+            "text": "lock, stock and barrel",
+            "difference": "About moving or selling everything, not about effort."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "the whole nine yards",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "everything there is; all of it",
+            "accept": [
+              "everything there is; all of it"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "They had a band, fireworks, the whole nine yards.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the phrase for ‘absolutely everything’",
+            "text": "The hotel had a pool, a spa, the whole nine ___.",
+            "cue": "about 90 centimetres each",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "yards",
+            "accept": [
+              "yards"
+            ],
+            "reject": [
+              {
+                "text": "metres",
+                "reason": "The phrase never went metric."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The number is fixed today, although nobody knows why it is nine.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The hotel had a pool, a spa, the whole nine yards.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.not-my-circus",
+      "kind": "sentence",
+      "lemma": "not my circus, not my monkeys",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "it’s not my problem",
+      "detail": {
+        "nuance": "Translated from a Polish proverb. It watches somebody else’s chaos with relief. People often say only the first half.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "They’re fighting about the seating plan. Not my circus, not my monkeys.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, humorous; not rude, though it can sound cold",
+        "collocations": [
+          "not my circus",
+          "not my circus, not my monkeys"
+        ],
+        "near": [
+          {
+            "text": "none of my business",
+            "difference": "About privacy: I should not ask."
+          },
+          {
+            "text": "not my department",
+            "difference": "About duties at work: somebody else is responsible."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "not my circus, not my monkeys",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "it’s not my problem",
+            "accept": [
+              "it’s not my problem"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "They’re fighting about the seating plan. Not my circus, not my monkeys.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the saying borrowed from Polish",
+            "text": "Not my circus, not my ___.",
+            "cue": "they do tricks in the circus",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "monkeys",
+            "accept": [
+              "monkeys"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The two halves say the same. The second makes it funny.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Not my circus, not my monkeys.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.bobs-your-uncle",
+      "kind": "sentence",
+      "lemma": "Bob’s your uncle",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "and there you have it; it’s as simple as that",
+      "detail": {
+        "nuance": "It ends a list of easy steps. Nobody is sure who Bob was. A popular story names Robert Cecil, a prime minister who gave his nephew a post in the government.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Add water, stir, and Bob’s your uncle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; slightly old-fashioned",
+        "collocations": [
+          "and Bob’s your uncle",
+          "press the button, and Bob’s your uncle"
+        ],
+        "near": [
+          {
+            "text": "voilà",
+            "difference": "Shows the result with pride, and is used everywhere."
+          },
+          {
+            "text": "easy-peasy",
+            "difference": "Says that the task is simple. It does not end the instructions."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Bob’s your uncle",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "and there you have it; it’s as simple as that",
+            "accept": [
+              "and there you have it; it’s as simple as that"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Add water, stir, and Bob’s your uncle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the British phrase that ends easy instructions",
+            "text": "Turn the key twice, and Bob’s your ___.",
+            "cue": "your mother’s brother, for example",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "uncle",
+            "accept": [
+              "uncle"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It comes last, after the final step.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Turn the key twice, and Bob’s your uncle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.dreich",
+      "kind": "word",
+      "lemma": "dreich",
+      "pos": "adjective",
+      "cefr": "C2",
+      "gloss": "grey, wet and dull, and in no hurry to stop",
+      "detail": {
+        "nuance": "Scots, and mostly about the weather. A *dreich* day has a low sky and thin rain from morning to night. It is said with the *ch* of *loch*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "It’s a dreich day, so we’re staying in with a book.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; Scottish, understood by many in Britain; not rude",
+        "collocations": [
+          "a dreich day",
+          "dreich weather",
+          "a bit dreich out"
+        ],
+        "near": [
+          {
+            "text": "drizzly",
+            "difference": "*Drizzly* is only the rain. *Dreich* is the whole mood."
+          },
+          {
+            "text": "bleak",
+            "difference": "*Bleak* can be beautiful or tragic. *Dreich* is just dull."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "dreich",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "grey, wet and dull, and in no hurry to stop",
+            "accept": [
+              "grey, wet and dull, and in no hurry to stop"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "It’s a dreich day, so we’re staying in with a book.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the Scots word for grey, wet weather",
+            "text": "Edinburgh in November can be ___ for weeks.",
+            "cue": "dr…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "dreich",
+            "accept": [
+              "dreich"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Dreich* first meant long and tedious, and dull weather feels like that.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Edinburgh in November can be dreich for weeks.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.swither",
+      "kind": "word",
+      "lemma": "swither",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to be unable to choose between two things",
+      "detail": {
+        "nuance": "Scots. You go back and forth without any drama: fish or pie, stay or go.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m swithering between the soup and the pie.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; Scottish, also Northern Irish; not rude",
+        "collocations": [
+          "swither between",
+          "swither about",
+          "still swithering"
+        ],
+        "near": [
+          {
+            "text": "dither",
+            "difference": "The nearest English word. *Dither* sounds more nervous, and is more of a criticism."
+          },
+          {
+            "text": "waver",
+            "difference": "*Waver* is to become less sure of something you had decided."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "swither",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to be unable to choose between two things",
+            "accept": [
+              "to be unable to choose between two things"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m swithering between the soup and the pie.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the Scots verb for going back and forth",
+            "text": "She ___ for a week and then bought both.",
+            "cue": "sw…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "swithered",
+            "accept": [
+              "swithered"
+            ],
+            "reject": [
+              {
+                "text": "dithered",
+                "reason": "Right in meaning, but the hint asks for the Scots word."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You swither *between* two things, or *about* one.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She swithered for a week and then bought both.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.butchers",
+      "kind": "phrase",
+      "lemma": "have a butcher’s",
+      "pos": "verb phrase",
+      "cefr": "C2",
+      "gloss": "to have a look",
+      "detail": {
+        "nuance": "Cockney rhyming slang: *butcher’s hook* rhymes with *look*, and then the rhyming word is left out. That is why it makes no sense to outsiders.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Give it here and let me have a butcher’s.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; London, known all over Britain; not rude",
+        "collocations": [
+          "have a butcher’s",
+          "have a butcher’s at",
+          "let’s have a butcher’s"
+        ],
+        "near": [
+          {
+            "text": "have a gander",
+            "difference": "Also slang for a look, from the long neck of a goose."
+          },
+          {
+            "text": "take a peek",
+            "difference": "A quick look, perhaps a secret one."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "have a butcher’s",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to have a look",
+            "accept": [
+              "to have a look"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Give it here and let me have a butcher’s.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the rhyming slang for ‘a look’",
+            "text": "Come and have a ___ at this.",
+            "cue": "b…; the full phrase rhymes with ‘look’",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "butcher’s",
+            "accept": [
+              "butcher’s",
+              "butcher's",
+              "butchers"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In rhyming slang the word that rhymes is mostly the one left out.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Come and have a butcher’s at this.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.three-sheets",
+      "kind": "phrase",
+      "lemma": "three sheets to the wind",
+      "pos": "adjective phrase",
+      "cefr": "C2",
+      "gloss": "very drunk",
+      "detail": {
+        "nuance": "A *sheet* is a rope that holds a sail, not the sail itself. With three of them loose, the ship staggers like a drunk.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "By ten o’clock my uncle was three sheets to the wind.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": "Stronger than *tipsy*, and more colourful than *drunk*.",
+        "register": "informal, humorous; everywhere, slightly old-fashioned; not rude",
+        "collocations": [
+          "three sheets to the wind by midnight",
+          "already three sheets to the wind"
+        ],
+        "near": [
+          {
+            "text": "tipsy",
+            "difference": "The other end: a little drunk."
+          },
+          {
+            "text": "hammered",
+            "difference": "Modern slang for the same state."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "three sheets to the wind",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "very drunk",
+            "accept": [
+              "very drunk"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "By ten o’clock my uncle was three sheets to the wind.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the sailors’ phrase for ‘very drunk’",
+            "text": "He was three ___ to the wind before the speeches began.",
+            "cue": "ropes on a sailing ship",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "sheets",
+            "accept": [
+              "sheets"
+            ],
+            "reject": [
+              {
+                "text": "sails",
+                "reason": "The *sheets* are the ropes that hold the sails."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The number can change for fun, but *three* is the usual one.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He was three sheets to the wind before the speeches began.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.cattywampus",
+      "kind": "word",
+      "lemma": "cattywampus",
+      "pos": "adjective",
+      "cefr": "C2",
+      "gloss": "crooked; not lined up",
+      "detail": {
+        "nuance": "From the American South and Midwest. Its cousin *catty-corner*, or *kitty-corner*, means diagonally opposite.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The picture is hanging all cattywampus.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, humorous; American, regional; not rude",
+        "collocations": [
+          "all cattywampus",
+          "hanging cattywampus"
+        ],
+        "near": [
+          {
+            "text": "wonky",
+            "difference": "The British word for crooked or unsteady."
+          },
+          {
+            "text": "askew",
+            "difference": "The neutral word, more often written than said."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "cattywampus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "crooked; not lined up",
+            "accept": [
+              "crooked; not lined up"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The picture is hanging all cattywampus.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the American word for ‘crooked’",
+            "text": "The wind left the fence completely ___.",
+            "cue": "catty…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "cattywampus",
+            "accept": [
+              "cattywampus",
+              "catawampus"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It stands after the noun or the verb: *the shelf is cattywampus*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The wind left the fence completely cattywampus.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.rare-finds.throw-a-wobbly",
+      "kind": "phrase",
+      "lemma": "throw a wobbly",
+      "pos": "verb phrase",
+      "cefr": "C2",
+      "gloss": "to become suddenly and childishly angry",
+      "detail": {
+        "nuance": "It is a tantrum, mostly an adult’s, and the speaker finds it a little funny. *Wobbler* is also used.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He threw a wobbly because his coffee was cold.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British, and *chuck a wobbly* in Australia; not rude",
+        "collocations": [
+          "throw a wobbly",
+          "throw a wobbly over"
+        ],
+        "near": [
+          {
+            "text": "throw a tantrum",
+            "difference": "The neutral phrase, first of all for small children."
+          },
+          {
+            "text": "hit the roof",
+            "difference": "Real anger, without the smile."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "throw a wobbly",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to become suddenly and childishly angry",
+            "accept": [
+              "to become suddenly and childishly angry"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He threw a wobbly because his coffee was cold.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the British phrase for a sudden fit of temper",
+            "text": "The star threw a ___ and refused to go on stage.",
+            "cue": "w…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "wobbly",
+            "accept": [
+              "wobbly",
+              "wobbler"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *throw* it, as you throw a tantrum or a fit.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The star threw a wobbly and refused to go on stage.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

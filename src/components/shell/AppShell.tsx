@@ -1,5 +1,5 @@
 import { Link, useRouterState } from '@tanstack/react-router'
-import { BookA, Brain, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
+import { BookA, Brain, Layers, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { DEFAULT_SETTINGS } from '~/lib/shared/scheduling'
 import { call } from '../call'
@@ -15,7 +15,7 @@ import { BUTTON, Button } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
 import { ApplySettings, HelpContext, SettingsContext } from './settings'
 
-/** A language has no picture of its own that is clear, so it gets its two letters. */
+/** A language has no picture of its own that is clear, so Finnish gets its two letters. */
 const Letters = ({ children }: { children: string }) => (
   <span aria-hidden="true" className="flex h-4.5 w-4.5 shrink-0 items-center justify-center type-data">
     {children}
@@ -27,7 +27,7 @@ const PLACES = [
   { to: '/', label: 'Today', icon: <Sun {...ICON} /> },
   { to: '/finnish', label: 'Finnish', icon: <Letters>FI</Letters> },
   { to: '/words', label: 'Words', icon: <BookA {...ICON} /> },
-  { to: '/english', label: 'English', icon: <Letters>EN</Letters> },
+  { to: '/decks', label: 'Decks', icon: <Layers {...ICON} /> },
   { to: '/memory', label: 'Memory', icon: <Brain {...ICON} /> },
 ] as const
 
@@ -74,7 +74,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 }
 
 /** Pages that are a list of links to what was just read. */
-const LISTS = ['/finnish', '/words', '/words/doubtful', '/english']
+const LISTS = ['/finnish', '/words', '/words/doubtful', '/decks']
 
 function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }) {
   const reviewing = useRouterState({ select: (s) => s.location.pathname === '/review' })

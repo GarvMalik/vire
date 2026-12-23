@@ -6,6 +6,7 @@ import { call } from '../call'
 import { settledWords } from '../finnish/toc'
 import { libraryApi } from '../library-client'
 import { Forms } from '../review/Forms'
+import { BackIcon } from '../shell/Back'
 import { Page } from '../shell/Page'
 import { Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
@@ -23,28 +24,29 @@ const EVERYTHING: Where = { query: '', offset: 0, pack: null, filters: NO_FILTER
 /** Where each list was left, so that going back from an item returns there. In memory only. */
 const left: Record<string, Where> = {}
 let arriving = false
-/** Makes the next visit to Words or English open at one pack. */
+/** Makes the next visit to Words or Decks open at one pack. */
 export function leaveAt(track: Track, pack: string) {
   arriving = true
-  left[track === 'fi' ? 'Words' : 'English'] = { ...EVERYTHING, pack }
+  left[track === 'fi' ? 'Words' : 'Decks'] = { ...EVERYTHING, pack }
 }
 
 /** The packs stand above the list, so whatever changes the list also goes to it. */
 function toList() {
   const heading = document.getElementById('list')
   heading?.focus({ preventScroll: true })
-  heading?.scrollIntoView()
+  // With the way back to the packs, which stands above the heading.
+  heading?.closest('section')?.scrollIntoView()
 }
 
-/** Words shows everything; English shows the English track. Both list their packs. */
-export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'English'; track: Track | null; /** The pack in the address, for a window that starts here. */ open?: string | null }) {
+/** Words is for Finnish. Decks holds everything else. Each lists its packs above its items. */
+export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'Decks'; track: Track; /** The pack in the address, for a window that starts here. */ open?: string | null }) {
   const [arrived] = useState(() => open !== null && left[title] === undefined)
   const [where, setWhere] = useState<Where>(() => left[title] ?? { ...EVERYTHING, pack: open })
   const [now] = useState(() => Date.now())
   // The pack is read from the address once. After that the list is what the user makes of it, and a reload starts afresh.
   const navigate = useNavigate()
   useEffect(() => {
-    if (open !== null) void navigate({ to: title === 'Words' ? '/words' : '/english', search: {}, replace: true, resetScroll: false })
+    if (open !== null) void navigate({ to: title === 'Words' ? '/words' : '/decks', search: {}, replace: true, resetScroll: false })
   }, [open, title, navigate])
   const [typed, setTyped] = useState(where.query)
   useEffect(() => {
@@ -77,7 +79,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'E
     },
     true,
   )
-  const packs = collections.state.status === 'ready' ? collections.state.data.filter((c) => c.kind === 'deck' && c.track === (track ?? 'fi')) : []
+  const packs = collections.state.status === 'ready' ? collections.state.data.filter((c) => c.kind === 'deck' && c.track === track) : []
   const pack = packs.find((p) => p.id === where.pack)
   const ready = pack !== undefined && list.state.status === 'ready'
   useEffect(() => {
@@ -92,6 +94,12 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'E
     setWhere({ ...EVERYTHING, pack: id })
     toList()
   }
+  /** Closes the pack and goes to its row, where it was opened. */
+  const backToPacks = (id: string) => {
+    setTyped('')
+    setWhere(EVERYTHING)
+    document.getElementById(`pack-${id}`)?.focus()
+  }
   const page = (offset: number) => {
     setWhere((w) => ({ ...w, offset }))
     toList()
@@ -103,14 +111,12 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'E
       aside={
         <span className="flex flex-wrap items-center gap-x-4 gap-y-3 sm:gap-x-6">
           <Button onClick={() => document.querySelector<HTMLElement>('#content input[type=search]')?.focus()}>Search</Button>
-          {title === 'Words' && (
-            <Link to="/words/doubtful" className="inline-flex min-h-target items-center type-ui underline underline-offset-4">
-              Doubtful items
-            </Link>
-          )}
+          <Link to="/words/doubtful" className="inline-flex min-h-target items-center type-ui underline underline-offset-4">
+            Doubtful items
+          </Link>
           <MakeCollection
             kind="deck"
-            track={track ?? 'fi'}
+            track={track}
             onMade={(made) => {
               collections.reload()
               show(made.id)
@@ -133,15 +139,16 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'E
       )}
 
       <section aria-labelledby="list">
-        <h2 id="list" tabIndex={-1} data-quiet-focus className="mb-3 type-heading">
-          {pack ? pack.title : track === 'en' ? 'All English items' : 'All words'}
-        </h2>
-        {pack && <Deck key={pack.id} id={pack.id} track={pack.track} onChanged={() => (collections.reload(), list.reload())} />}
         {pack && (
-          <Button onClick={() => show(null)} className="mb-2">
-            Show everything
+          <Button onClick={() => backToPacks(pack.id)} className="mb-2">
+            <BackIcon />
+            Back to packs
           </Button>
         )}
+        <h2 id="list" tabIndex={-1} data-quiet-focus className="mb-3 type-heading">
+          {pack ? pack.title : title === 'Decks' ? 'All items' : 'All words'}
+        </h2>
+        {pack && <Deck key={pack.id} id={pack.id} track={pack.track} onChanged={() => (collections.reload(), list.reload())} />}
         <TextField label="Search" type="search" value={typed} maxLength={200} onChange={(e) => setTyped(e.target.value)} className="mb-4" />
         <FilterBar
           value={where.filters}
@@ -239,7 +246,7 @@ function Pack({ pack, shown, onShow, onChanged }: { pack: CollectionSummary; sho
           </span>
         </span>
         <span className="ml-auto flex shrink-0 flex-col items-end sm:flex-row sm:gap-3">
-          <Button onClick={onShow}>
+          <Button id={`pack-${pack.id}`} onClick={onShow}>
             {shown ? 'Hide words' : 'Show words'}<span className="sr-only">: {pack.title}</span>
           </Button>
           <Button variant="secondary" onClick={() => void toggle()}>

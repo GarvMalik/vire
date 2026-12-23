@@ -3,7 +3,7 @@ import type { Locator, Page } from '@playwright/test'
 import { clean } from './clean'
 import { answerWith, drawer, expect, gotoReady, gradeSaved, isGrade, openReview, PICKED, prompt, reveal, start, test, type App } from './helpers'
 
-const PAGES = ['/', '/finnish', '/words', '/english', '/memory', '/settings', '/leeches', '/words/doubtful', '/capture'] as const
+const PAGES = ['/', '/finnish', '/words', '/decks', '/memory', '/settings', '/leeches', '/words/doubtful', '/capture'] as const
 const settled = async (page: Page) => {
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
   // Skeletons are gone and what is read from the server is there.
@@ -17,7 +17,7 @@ for (const colorScheme of ['light', 'dark'] as const) {
     start(app)
     const context = await browser.newContext({ colorScheme })
     const page = await context.newPage()
-    for (const path of ['/finnish', '/words', '/english', '/words/doubtful']) {
+    for (const path of ['/finnish', '/words', '/decks', '/words/doubtful']) {
       await gotoReady(page, app.url + path)
       await settled(page)
       await clean(page, path)
@@ -26,12 +26,12 @@ for (const colorScheme of ['light', 'dark'] as const) {
     await page.locator('#content li a[href^="/finnish/"]').last().click()
     await expect(page.getByRole('heading', { name: 'What you practise' })).toBeVisible()
     await clean(page, 'a chapter')
-    for (const section of ['/words', '/english']) {
+    for (const section of ['/words', '/decks']) {
       await gotoReady(page, app.url + section)
       await settled(page)
       await page.getByRole('button', { name: /^Show words/ }).first().click()
       await page.getByRole('list', { name: 'Words' }).or(page.locator('#content ul')).getByRole('link').last().click()
-      await expect(page).toHaveURL(/\/(words|english)\/[0-9a-f-]{36}/)
+      await expect(page).toHaveURL(/\/(words|decks)\/[0-9a-f-]{36}/)
       await settled(page)
       await clean(page, `an item under ${section}`)
       await page.keyboard.press('d')

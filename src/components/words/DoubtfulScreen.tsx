@@ -1,4 +1,3 @@
-import { Link } from '@tanstack/react-router'
 import { useState, type ReactNode } from 'react'
 import type { DoubtfulHit } from '~/lib/shared/library'
 import { call } from '../call'
@@ -29,12 +28,7 @@ export function DoubtfulScreen() {
   }
 
   return (
-    <Page title="Doubtful items">
-      <p className="mb-4">
-        <Link to="/words" className="inline-flex min-h-target items-center type-ui underline underline-offset-4">
-          All words
-        </Link>
-      </p>
+    <Page title="Doubtful items" under="/words">
       <p role="status" className="type-data text-ink-muted">
         {said}
       </p>

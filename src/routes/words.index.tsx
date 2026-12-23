@@ -11,5 +11,5 @@ export const Route = createFileRoute('/words/')({
 
 function WordsPage() {
   const { pack } = Route.useSearch()
-  return <WordsScreen key="words" title="Words" track={null} open={pack ?? null} />
+  return <WordsScreen key="words" title="Words" track="fi" open={pack ?? null} />
 }

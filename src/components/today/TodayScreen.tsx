@@ -75,7 +75,7 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
   const nothingStarted = count === 0 && today.openSessionId === null && today.nextDueAt === null
   const rows = [
     { label: 'Finnish, standard and spoken', count: today.due.fi + today.fresh.fi, fresh: today.fresh.fi },
-    { label: 'English nuance', count: today.due.en + today.fresh.en, fresh: today.fresh.en },
+    { label: 'Decks', count: today.due.en + today.fresh.en, fresh: today.fresh.en },
   ]
   return (
     <>

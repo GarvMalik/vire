@@ -152,7 +152,7 @@ WHEN the user creates a chapter, concept or deck, the app SHALL store it in the 
 - Supplied content can be edited. A later content update never overwrites the user's edits; it offers them side by side.
 
 ### REQ-027 Filters in the long lists (event) — added on 2026-12-23
-WHEN the user sets a level, a progress or an order on Finnish, Words or English, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
+WHEN the user sets a level, a progress or an order on Finnish, Words or Decks, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
 
 - Level: A1 to C2. What has no level shows only under all levels.
 - Progress puts every chapter and item in exactly one of three: not started or not seen; in progress; settled, when everything studied in it has left Acquisition.
@@ -182,7 +182,9 @@ The app SHALL come with the chapters, vocabulary packs and English set listed in
 - `content:check` fails if a domain, pack or count in the manifest is missing.
 - Every Finnish word, and every chapter example where the registers differ, has a standard and a spoken form.
 - Each chapter has at least 6 notes, so that a block can be filled although siblings are held back.
-- Supplied vocabulary stops at B2 (C1 for spoken Finnish), as in the brief's list of packs. Grammar goes to C2. Words above that come from the user's own capture.
+- Words lists Finnish only. Decks holds the English packs, and what the user adds besides Finnish (changed on 2026-12-24 at the user's request; the section was called English).
+- Slang is marked with where it is said, how rude it is and, for the newest, that it may date.
+- Supplied Finnish vocabulary stops at B2 (C1 for spoken Finnish), as in the brief's list of packs. Grammar goes to C2. Words above that come from the user's own capture.
 
 ## Data and operation
 
@@ -245,6 +247,7 @@ WHILE building a day's queue, the queue builder SHALL respect a limit on new car
 ### REQ-025 Accessibility and themes (ubiquitous) — added
 Every view and layer SHALL meet WCAG 2.2 AA in both themes at 390px and 1440px, and work at 320px and at 200% zoom.
 
+- Every page outside the main navigation has a visible way back at the top, to where the user came from, or to the page above for one who arrived by an address (added on 2026-12-24 at the user's request).
 - Automated checks find only part of the problems. The keyboard, focus order, zoom and screen reader names are checked separately.
 
 ## Not in scope

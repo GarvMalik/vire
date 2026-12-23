@@ -1,0 +1,1388 @@
+{
+  "key": "en.pack.slang-american",
+  "track": "en",
+  "title": "American slang",
+  "intro": "Slang and everyday idioms from the United States. Films and the internet have carried much of it around the world, but it still sounds American. Each item says how rude it is.",
+  "notes": [
+    {
+      "key": "en.slang-american.yall",
+      "kind": "word",
+      "lemma": "y’all",
+      "pos": "pronoun",
+      "cefr": "B1.2",
+      "gloss": "you, when speaking to more than one person",
+      "detail": {
+        "nuance": "*You* was once only plural. When it replaced *thou* for one person too, English had no separate plural, and the American South made one from *you all*. It has spread partly because it includes everybody. *All y’all* means every single one of you.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Are y’all coming to the lake on Saturday?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; Southern and Black American, now wider; friendly",
+        "collocations": [
+          "hey, y’all",
+          "are y’all coming?",
+          "thank y’all",
+          "all y’all"
+        ],
+        "near": [
+          {
+            "text": "you guys",
+            "difference": "The usual plural in the rest of the United States. Some people avoid it for a mixed group."
+          },
+          {
+            "text": "youse",
+            "difference": "The same idea in Ireland, Scotland, Liverpool and parts of New York and Australia."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "y’all",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "you, when speaking to more than one person",
+            "accept": [
+              "you, when speaking to more than one person"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Are y’all coming to the lake on Saturday?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the Southern American word for ‘you’ in the plural",
+            "text": "Thank ___ for coming! (to a whole room)",
+            "cue": "the Southern plural of ‘you’",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "y’all",
+            "accept": [
+              "y’all",
+              "y'all",
+              "yall",
+              "you all"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The apostrophe stands for the missing *ou*: *you all* becomes *y’all*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Thank y’all for coming! (to a whole room)",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.rain-check",
+      "kind": "phrase",
+      "lemma": "take a rain check",
+      "pos": "verb phrase",
+      "cefr": "B2.2",
+      "gloss": "to say no now, but perhaps another time",
+      "detail": {
+        "nuance": "It turns down an invitation politely and says that you would like to be asked again. It comes from baseball, where a ticket for a game stopped by rain was good for another day.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I can’t do dinner tonight. Can I take a rain check?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American, now widely understood; polite",
+        "collocations": [
+          "take a rain check",
+          "take a rain check on that",
+          "can I get a rain check?"
+        ],
+        "near": [
+          {
+            "text": "put off",
+            "difference": "*Put off* moves something to later, and may sound unwilling."
+          },
+          {
+            "text": "call it off",
+            "difference": "*Call it off* cancels it altogether."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "take a rain check",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to say no now, but perhaps another time",
+            "accept": [
+              "to say no now, but perhaps another time"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I can’t do dinner tonight. Can I take a rain check?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the polite way to say ‘another time’",
+            "text": "I’m beat. Can I take a rain ___ on that drink?",
+            "cue": "c…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "check",
+            "accept": [
+              "check"
+            ],
+            "reject": [
+              {
+                "text": "cheque",
+                "reason": "In this idiom the spelling is *check*, in Britain too."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You take a rain check *on* something.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’m beat. Can I take a rain check on that drink?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.sketchy",
+      "kind": "word",
+      "lemma": "sketchy",
+      "pos": "adjective",
+      "cefr": "B2.2",
+      "gloss": "that seems unsafe or suspicious",
+      "detail": {
+        "nuance": "It is a feeling more than a fact: a *sketchy* street, website or guy. The older sense, ‘without detail’, is still alive: *the details are sketchy*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That website looks kind of sketchy.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American, spreading; not rude",
+        "collocations": [
+          "a sketchy neighborhood",
+          "a sketchy website",
+          "kind of sketchy",
+          "sketchy details"
+        ],
+        "near": [
+          {
+            "text": "dodgy",
+            "difference": "The British cousin. It also covers bad food and broken things."
+          },
+          {
+            "text": "shady",
+            "difference": "*Shady* is about dishonest people and deals."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "sketchy",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "that seems unsafe or suspicious",
+            "accept": [
+              "that seems unsafe or suspicious"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That website looks kind of sketchy.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "The details are still sketchy.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We don’t know much about it yet.",
+            "accept": [
+              "We don’t know much about it yet."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That website looks kind of sketchy.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the American word for ‘suspicious, maybe unsafe’",
+            "text": "Don’t park there at night. It’s a ___ area.",
+            "cue": "sk…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "sketchy",
+            "accept": [
+              "sketchy"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sketchy* says that you do not trust it, though you may not know why.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Don’t park there at night. It’s a sketchy area.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.bail",
+      "kind": "word",
+      "lemma": "bail",
+      "pos": "verb",
+      "cefr": "B2.2",
+      "gloss": "to leave suddenly, or not turn up as agreed",
+      "detail": {
+        "nuance": "*Bail on* somebody is to let them down at the last moment. It has nothing to do with money for a court here.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sorry, I have to bail. My sister needs me.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American, spreading; not rude",
+        "collocations": [
+          "bail on someone",
+          "have to bail",
+          "bail at the last minute"
+        ],
+        "near": [
+          {
+            "text": "flake",
+            "difference": "*Flake* is to fail to come, and says that the person often does it."
+          },
+          {
+            "text": "ditch",
+            "difference": "*Ditch* is harder: you leave somebody on purpose."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "bail",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to leave suddenly, or not turn up as agreed",
+            "accept": [
+              "to leave suddenly, or not turn up as agreed"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sorry, I have to bail. My sister needs me.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb for letting somebody down at the last moment",
+            "text": "He ___ on us an hour before the party.",
+            "cue": "b…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "bailed",
+            "accept": [
+              "bailed"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *bail on* a person or a plan. You can also *bail out of* a plan.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He bailed on us an hour before the party.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.call-shotgun",
+      "kind": "phrase",
+      "lemma": "call shotgun",
+      "pos": "verb phrase",
+      "cefr": "B2.2",
+      "gloss": "to claim the front passenger seat",
+      "detail": {
+        "nuance": "The first to shout *Shotgun!* gets the seat. The name recalls the armed guard who sat beside the driver of a stagecoach.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I call shotgun! You had the front seat last time.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, playful; American, now widely understood",
+        "collocations": [
+          "call shotgun",
+          "ride shotgun",
+          "I call shotgun!"
+        ],
+        "near": [
+          {
+            "text": "dibs",
+            "difference": "*Dibs* claims anything at all: *dibs on the last slice*."
+          },
+          {
+            "text": "ride shotgun",
+            "difference": "To sit there. *Call shotgun* is only to claim it."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "call shotgun",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to claim the front passenger seat",
+            "accept": [
+              "to claim the front passenger seat"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I call shotgun! You had the front seat last time.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the word for the seat beside the driver",
+            "text": "She rode ___ and picked the music.",
+            "cue": "s…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "shotgun",
+            "accept": [
+              "shotgun"
+            ],
+            "reject": [
+              {
+                "text": "front",
+                "reason": "You sit *in the front*, but the phrase is *ride shotgun*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You *call* shotgun first and then *ride* shotgun.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She rode shotgun and picked the music.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.lemon",
+      "kind": "word",
+      "lemma": "a lemon",
+      "pos": "noun",
+      "cefr": "B2.2",
+      "gloss": "something you bought that turns out not to work",
+      "detail": {
+        "nuance": "Mostly a car, and one that keeps breaking down. Every American state has a *lemon law* to protect buyers.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The car was cheap, but it turned out to be a lemon.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American first, understood elsewhere; not rude",
+        "collocations": [
+          "turn out to be a lemon",
+          "buy a lemon",
+          "a lemon law"
+        ],
+        "near": [
+          {
+            "text": "rip-off",
+            "difference": "A *rip-off* costs too much. A *lemon* does not work."
+          },
+          {
+            "text": "dud",
+            "difference": "A *dud* is any single thing that fails, such as a firework or a battery."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "That car is a lemon.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It has been faulty since the day it was bought.",
+            "accept": [
+              "It has been faulty since the day it was bought."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The car was cheap, but it turned out to be a lemon.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the fruit that stands for a bad buy",
+            "text": "Three repairs in a month! They sold me a ___.",
+            "cue": "l…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "lemon",
+            "accept": [
+              "lemon"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A *lemon* was bad from the start, though you did not see it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Three repairs in a month! They sold me a lemon.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.throw-shade",
+      "kind": "phrase",
+      "lemma": "throw shade",
+      "pos": "verb phrase",
+      "cefr": "B2.2",
+      "gloss": "to insult someone in an indirect, clever way",
+      "detail": {
+        "nuance": "The insult is never said openly, so it can be denied. It comes from Black and Latino drag culture in New York, and many people first met it in the film *Paris Is Burning*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Was she throwing shade at my cooking?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; American, now international; not rude in itself",
+        "collocations": [
+          "throw shade at",
+          "no shade, but",
+          "throwing some shade"
+        ],
+        "near": [
+          {
+            "text": "diss",
+            "difference": "A *diss* is open. Everybody hears that it is an insult."
+          },
+          {
+            "text": "a backhanded compliment",
+            "difference": "One way of throwing shade: praise with an insult inside."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "throw shade",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to insult someone in an indirect, clever way",
+            "accept": [
+              "to insult someone in an indirect, clever way"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Was she throwing shade at my cooking?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "No shade, but that jacket is too small.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I don’t mean it as an insult, but the jacket is too small.",
+            "accept": [
+              "I don’t mean it as an insult, but the jacket is too small."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Was she throwing shade at my cooking?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the phrase for a hidden insult",
+            "text": "‘You look so rested for once.’ Is he throwing ___?",
+            "cue": "sh…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "shade",
+            "accept": [
+              "shade"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You throw shade *at* somebody.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "‘You look so rested for once.’ Is he throwing shade?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.on-the-fritz",
+      "kind": "phrase",
+      "lemma": "on the fritz",
+      "pos": "adjective phrase",
+      "cefr": "C1",
+      "gloss": "not working properly",
+      "detail": {
+        "nuance": "It is for machines that work now and then, or have just stopped. Nobody knows for certain where *fritz* comes from.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The dishwasher is on the fritz again.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, slightly old-fashioned; American; not rude",
+        "collocations": [
+          "go on the fritz",
+          "on the fritz again"
+        ],
+        "near": [
+          {
+            "text": "out of order",
+            "difference": "What a notice on a machine says. It is neutral."
+          },
+          {
+            "text": "acting up",
+            "difference": "It works, but badly. It is also said of children and of a sore knee."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "on the fritz",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "not working properly",
+            "accept": [
+              "not working properly"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The dishwasher is on the fritz again.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the American phrase for ‘not working’",
+            "text": "My phone’s been on the ___ ever since I dropped it.",
+            "cue": "f…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "fritz",
+            "accept": [
+              "fritz"
+            ],
+            "reject": [
+              {
+                "text": "blink",
+                "reason": "*On the blink* is right in Britain, and means the same. The hint asks for the American word."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The phrase is fixed: *on the fritz*, or *go on the fritz*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "My phone’s been on the fritz ever since I dropped it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.jonesing",
+      "kind": "phrase",
+      "lemma": "jonesing for",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "wanting something very badly",
+      "detail": {
+        "nuance": "A *jones* was first a drug habit. Now it is mostly a joke about coffee, chocolate or the sea. It is nearly always in the *-ing* form.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m jonesing for a burger.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": "Stronger than *wanting*. It borrows the language of addiction.",
+        "register": "slang; American; not rude, but avoid it with people for whom addiction is real",
+        "collocations": [
+          "jonesing for a coffee",
+          "seriously jonesing for"
+        ],
+        "near": [
+          {
+            "text": "craving",
+            "difference": "The neutral word, right anywhere."
+          },
+          {
+            "text": "dying for",
+            "difference": "*Dying for a coffee* is as strong, and common everywhere."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "jonesing for",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "wanting something very badly",
+            "accept": [
+              "wanting something very badly"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m jonesing for a burger.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the American slang for craving something",
+            "text": "It’s been two days, and I’m ___ for some decent coffee.",
+            "cue": "j…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "jonesing",
+            "accept": [
+              "jonesing"
+            ],
+            "reject": [
+              {
+                "text": "dying",
+                "reason": "Right in meaning, but the hint asks for the slang word with *j*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You are *jonesing for* something.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It’s been two days, and I’m jonesing for some decent coffee.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.bougie",
+      "kind": "word",
+      "lemma": "bougie",
+      "pos": "adjective",
+      "cefr": "C1",
+      "gloss": "fancy and expensive, perhaps showing off",
+      "detail": {
+        "nuance": "From *bourgeois*. It can be a criticism, or a joke about your own taste for good coffee. It is said ‘BOO-zhee’ and also spelled *boujee*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He only drinks water from Iceland. He’s so bougie.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; American, from Black American English; not rude, but it can sting",
+        "collocations": [
+          "a bougie café",
+          "so bougie",
+          "feeling bougie"
+        ],
+        "near": [
+          {
+            "text": "posh",
+            "difference": "Used everywhere of elegant places. Of people and accents it is British, and about social class."
+          },
+          {
+            "text": "fancy",
+            "difference": "Neutral, and mostly approving."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "bougie",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "fancy and expensive, perhaps showing off",
+            "accept": [
+              "fancy and expensive, perhaps showing off"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "He only drinks water from Iceland. He’s so bougie.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the slang for ‘fancy, and wants you to know it’",
+            "text": "Twelve dollars for toast? This place is so ___.",
+            "cue": "bou…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "bougie",
+            "accept": [
+              "bougie",
+              "boujee",
+              "bourgie"
+            ],
+            "reject": [
+              {
+                "text": "bourgeois",
+                "reason": "That is the word it comes from. The slang is shorter."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Bougie* laughs a little at expensive taste.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Twelve dollars for toast? This place is so bougie.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.cop-out",
+      "kind": "word",
+      "lemma": "a cop-out",
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "an easy way to avoid a decision or a duty",
+      "detail": {
+        "nuance": "It says that the person could have done the hard thing and chose not to. The verb is *cop out*, without a hyphen.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "‘It was all a dream’ is such a cop-out for an ending.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American first, now used everywhere; critical",
+        "collocations": [
+          "such a cop-out",
+          "a bit of a cop-out",
+          "cop out of"
+        ],
+        "near": [
+          {
+            "text": "excuse",
+            "difference": "An *excuse* is only the reason you give. A *cop-out* is the whole escape."
+          },
+          {
+            "text": "compromise",
+            "difference": "A *compromise* gives each side something. A *cop-out* gives up."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "That’s a cop-out.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You’re avoiding the hard part.",
+            "accept": [
+              "You’re avoiding the hard part."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "‘It was all a dream’ is such a cop-out for an ending.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the noun for avoiding the hard part",
+            "text": "Saying ‘it depends’ and stopping there is a ___.",
+            "cue": "c…-…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "cop-out",
+            "accept": [
+              "cop-out",
+              "cop out",
+              "copout"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The noun has a hyphen and the verb has none: *don’t cop out*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Saying ‘it depends’ and stopping there is a cop-out.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-american.monday-morning-quarterback",
+      "kind": "phrase",
+      "lemma": "a Monday-morning quarterback",
+      "pos": "noun",
+      "cefr": "C2",
+      "gloss": "someone who says afterwards what should have been done",
+      "detail": {
+        "nuance": "Professional American football is mostly played on Sundays. On Monday every fan knows better than the quarterback did. It is used of politics and business as well.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "It’s easy to be a Monday-morning quarterback once you know the score.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; American; mildly critical",
+        "collocations": [
+          "be a Monday-morning quarterback",
+          "no Monday-morning quarterbacking"
+        ],
+        "near": [
+          {
+            "text": "hindsight",
+            "difference": "*Hindsight* is the clear view afterwards. The quarterback is the person who boasts of it."
+          },
+          {
+            "text": "backseat driver",
+            "difference": "A *backseat driver* gives advice you did not ask for *while* you act."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "a Monday-morning quarterback",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "someone who says afterwards what should have been done",
+            "accept": [
+              "someone who says afterwards what should have been done"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "It’s easy to be a Monday-morning quarterback once you know the score.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Complete the phrase for somebody who is wise after the event",
+            "text": "You weren’t in the room, so don’t be a Monday-morning ___.",
+            "cue": "q…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "quarterback",
+            "accept": [
+              "quarterback"
+            ],
+            "reject": [
+              {
+                "text": "driver",
+                "reason": "A *backseat driver* is the one who interferes during the action."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It is about judging after the event.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "You weren’t in the room, so don’t be a Monday-morning quarterback.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

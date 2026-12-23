@@ -7,6 +7,7 @@ import { call } from '../call'
 import { libraryApi } from '../library-client'
 import { Registers } from '../Registers'
 import { Forms, Gloss } from '../review/Forms'
+import { Back } from '../shell/Back'
 import { useSettings } from '../shell/settings'
 import { Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
@@ -37,14 +38,12 @@ export function ChapterScreen({ id }: { id: string }) {
   return (
     <PlayerProvider>
       <main id="content" tabIndex={-1} data-quiet-focus className="mx-auto w-full max-w-reading flex-1 px-5 py-8 lg:px-12 lg:py-16">
+        <Back to="/finnish" />
         {state.status !== 'ready' && <h1 className="type-title">Chapter</h1>}
         {state.status === 'loading' && <Skeleton />}
         {state.status === 'error' && (
           <div className="mt-8">
             <Failed message={state.message} onRetry={retry} />
-            <Link to="/finnish" className="mt-4 block type-ui underline underline-offset-4">
-              All chapters
-            </Link>
           </div>
         )}
         {state.status === 'ready' && <Chapter view={state.data} onChange={set} onItems={reload} />}
@@ -59,11 +58,6 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
 
   return (
     <article>
-      <p className="mb-2">
-        <Link to="/finnish" className="inline-flex min-h-target items-center type-ui text-ink-muted underline-offset-4 pointer-fine:hover:underline">
-          All chapters
-        </Link>
-      </p>
       <Row
         note={
           <div className="border-t border-border-strong pt-3">

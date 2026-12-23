@@ -89,6 +89,8 @@ Order: (T5.1, T5.2) → T5.3, repeated until clean → T5.4
 | T5.5 | orch | Filters by level, progress and order on Finnish, Words and English (REQ-027), asked for by the user during this phase | Unit and e2e tests; seen at 320, 390 and 1440px; the auditor has checked it |
 | T5.6 | orch | Asked for by the user during this phase: two files under Import that help to make one that fits, with level, note and examples (REQ-014), and icons in the bottom bar and on a few buttons | Unit and e2e tests; the auditor has checked it |
 | T5.7 | orch | Use from a phone, asked for by the user on 2026-12-24: sign-in, sessions, one outside address, the command `pnpm phone`, icons and manifest (REQ-028, D8, D17) | Unit and e2e tests; security review and auditor have checked it |
+| T5.8 | orch | Asked for by the user on 2026-12-24: the English section becomes Decks, Words lists Finnish only, and six English packs are added: idioms, C1 phrases, British, American and Gen Z slang, rare finds (REQ-025, REQ-026) | Content check; second reader's findings are closed; old addresses lead on; e2e tests |
+| T5.9 | orch | Asked for by the user on 2026-12-24: a visible way back on every page outside the main navigation, and from an open pack (REQ-025, DESIGN 3) | e2e tests; seen at 390px |
 | T5.4 | orch | README with setup, backup and keys; final requirement-by-requirement check | Every REQ has a passing test or is listed as not met |
 
 ## Content manifest
@@ -108,7 +110,8 @@ The brief gives topics but no amounts. These are proposed.
 | Seven everyday-life packs, A2 to B2, 60 each | 420 |
 | Spoken Finnish and discourse words | 120 |
 | English C1 to C2 | 120 |
-| **Total** | **1,060** |
+| English added on 2026-12-24: idioms 8, C1 phrases 6, British, American and Gen Z slang and rare finds, 12 each | 62 |
+| **Total** | **1,122** |
 
 How quality is held:
 

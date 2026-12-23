@@ -39,7 +39,7 @@ function Root() {
 
 function NotFound() {
   return (
-    <Page title="Page not found">
+    <Page title="Page not found" under="/">
       <p className="type-body text-ink-muted">There is nothing at this address.</p>
       <Link to="/" className={`${BUTTON.secondary} mt-6`}>
         Go to Today

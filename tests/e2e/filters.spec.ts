@@ -12,7 +12,7 @@ test('REQ-027 chapters by level and progress, kept on the way back, and shown ag
   for (const text of await links.allInnerTexts()) expect(text).toContain('C1')
 
   await links.first().press('Enter')
-  await expect(page.getByRole('link', { name: 'All chapters' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Back', exact: true })).toBeVisible()
   await page.goBack()
   await expect(links).toHaveCount(2)
   await expect(links.first()).toBeFocused()
@@ -54,13 +54,13 @@ test('REQ-027 filters work with search, a pack and the pages of the list', async
   await expect(status).toHaveText('Nothing matches “talo” with these filters.')
   await page.getByRole('button', { name: /^Show words.*Core vocabulary/ }).click()
   await expect(page.getByLabel('Level')).toHaveValue('')
-  await page.getByRole('button', { name: 'Show everything' }).click()
+  await page.getByRole('button', { name: 'Back to packs' }).click()
   await expect(status).toHaveText(all)
   await page.getByLabel('Order').selectOption('Recently seen first')
   await expect(page.getByRole('list', { name: 'Words' }).getByRole('link').first()).toContainText('not seen yet')
-  await gotoReady(page, `${course.url}/english`)
+  await gotoReady(page, `${course.url}/decks`)
   await page.getByLabel('Level').selectOption('C2')
-  await expect(page.getByRole('list', { name: 'English' }).getByRole('link').first()).toContainText('C2')
+  await expect(page.getByRole('list', { name: 'Decks' }).getByRole('link').first()).toContainText('C2')
 })
 
 test('REQ-027 QA5-19 a list that got shorter through study does not come back empty', async ({ page, part }) => {
@@ -134,14 +134,14 @@ test('REQ-027 QA5-24 a weak deck opened in another tab is shown there, and chang
   await expect(other.locator('#list')).toHaveText(name)
   await expect(other.locator('#list')).toBeInViewport()
   // The address no longer says so, and cannot disagree with the list later (QA5-27).
-  await expect(other).toHaveURL(/\/english$/)
+  await expect(other).toHaveURL(/\/decks$/)
   // A pack that is not there gives the whole list.
   for (const pack of ['nonsense', '0190a000-0000-7000-8000-000000000009']) {
-    await other.goto(`${lived.url}/english?pack=${pack}`)
+    await other.goto(`${lived.url}/decks?pack=${pack}`)
     await expect(other.locator('#content p[role=status]').filter({ hasText: /item/ })).toBeVisible()
-    await expect(other.locator('#list')).toHaveText('All English items')
+    await expect(other.locator('#list')).toHaveText('All items')
   }
-  await expect(other.getByRole('navigation', { name: 'Main' }).locator('[aria-current=page]')).toHaveAccessibleName('English')
+  await expect(other.getByRole('navigation', { name: 'Main' }).locator('[aria-current=page]')).toHaveAccessibleName('Decks')
 })
 
 for (const [width, px] of [[320, 16], [390, 32]] as const)

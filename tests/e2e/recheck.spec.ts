@@ -169,7 +169,7 @@ test('REQ-025 QA5-06 with doubled text no page of a phone is wider than the scre
   test.setTimeout(60_000)
   await page.setViewportSize({ width: 390, height: 844 })
   await textSize(page, 32)
-  for (const path of ['/', '/finnish', '/words', '/english', '/memory', '/settings', '/leeches', '/capture']) {
+  for (const path of ['/', '/finnish', '/words', '/decks', '/memory', '/settings', '/leeches', '/capture']) {
     await gotoReady(page, `${lived.url}${path}`)
     await expect(page.locator('#content [aria-busy=true]')).toHaveCount(0)
     const [size, wide] = await page.evaluate(() => [getComputedStyle(document.documentElement).fontSize, document.documentElement.scrollWidth])
@@ -216,7 +216,7 @@ test('REQ-025 QA5-09 QA5-11 English has its own colour in Memory, and a weak dec
   // The learner's Finnish deck is empty, so the English one stands for both.
   const name = `${PICKED}, English`
   await page.getByRole('link', { name, exact: true }).click()
-  await expect(page).toHaveURL(/\/english$/)
+  await expect(page).toHaveURL(/\/decks$/)
   await expect(page.locator('#list')).toHaveText(name)
   // Its list, and not the top of the page.
   await expect(page.locator('#list')).toBeInViewport()

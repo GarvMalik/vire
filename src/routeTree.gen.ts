@@ -17,6 +17,8 @@ import { Route as MemoryRouteImport } from './routes/memory'
 import { Route as ReviewRouteImport } from './routes/review'
 import { Route as SettingsRouteImport } from './routes/settings'
 import { Route as AudioHashRouteImport } from './routes/audio.$hash'
+import { Route as DecksIndexRouteImport } from './routes/decks.index'
+import { Route as DecksIdRouteImport } from './routes/decks.$id'
 import { Route as EnglishIndexRouteImport } from './routes/english.index'
 import { Route as EnglishIdRouteImport } from './routes/english.$id'
 import { Route as ExportFormatRouteImport } from './routes/export.$format'
@@ -65,6 +67,16 @@ const SettingsRoute = SettingsRouteImport.update({
 const AudioHashRoute = AudioHashRouteImport.update({
   id: '/audio/$hash',
   path: '/audio/$hash',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DecksIndexRoute = DecksIndexRouteImport.update({
+  id: '/decks/',
+  path: '/decks/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DecksIdRoute = DecksIdRouteImport.update({
+  id: '/decks/$id',
+  path: '/decks/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnglishIndexRoute = EnglishIndexRouteImport.update({
@@ -122,12 +134,14 @@ export interface FileRoutesByFullPath {
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
+  '/decks/$id': typeof DecksIdRoute
   '/english/$id': typeof EnglishIdRoute
   '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
   '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
+  '/decks/': typeof DecksIndexRoute
   '/english/': typeof EnglishIndexRoute
   '/finnish/': typeof FinnishIndexRoute
   '/words/': typeof WordsIndexRoute
@@ -141,12 +155,14 @@ export interface FileRoutesByTo {
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
+  '/decks/$id': typeof DecksIdRoute
   '/english/$id': typeof EnglishIdRoute
   '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
   '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
+  '/decks': typeof DecksIndexRoute
   '/english': typeof EnglishIndexRoute
   '/finnish': typeof FinnishIndexRoute
   '/words': typeof WordsIndexRoute
@@ -161,12 +177,14 @@ export interface FileRoutesById {
   '/review': typeof ReviewRoute
   '/settings': typeof SettingsRoute
   '/audio/$hash': typeof AudioHashRoute
+  '/decks/$id': typeof DecksIdRoute
   '/english/$id': typeof EnglishIdRoute
   '/export/$format': typeof ExportFormatRoute
   '/finnish/$id': typeof FinnishIdRoute
   '/import-help/$name': typeof ImportHelpNameRoute
   '/words/$id': typeof WordsIdRoute
   '/words/doubtful': typeof WordsDoubtfulRoute
+  '/decks/': typeof DecksIndexRoute
   '/english/': typeof EnglishIndexRoute
   '/finnish/': typeof FinnishIndexRoute
   '/words/': typeof WordsIndexRoute
@@ -182,12 +200,14 @@ export interface FileRouteTypes {
     | '/review'
     | '/settings'
     | '/audio/$hash'
+    | '/decks/$id'
     | '/english/$id'
     | '/export/$format'
     | '/finnish/$id'
     | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
+    | '/decks/'
     | '/english/'
     | '/finnish/'
     | '/words/'
@@ -201,12 +221,14 @@ export interface FileRouteTypes {
     | '/review'
     | '/settings'
     | '/audio/$hash'
+    | '/decks/$id'
     | '/english/$id'
     | '/export/$format'
     | '/finnish/$id'
     | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
+    | '/decks'
     | '/english'
     | '/finnish'
     | '/words'
@@ -220,12 +242,14 @@ export interface FileRouteTypes {
     | '/review'
     | '/settings'
     | '/audio/$hash'
+    | '/decks/$id'
     | '/english/$id'
     | '/export/$format'
     | '/finnish/$id'
     | '/import-help/$name'
     | '/words/$id'
     | '/words/doubtful'
+    | '/decks/'
     | '/english/'
     | '/finnish/'
     | '/words/'
@@ -240,12 +264,14 @@ export interface RootRouteChildren {
   ReviewRoute: typeof ReviewRoute
   SettingsRoute: typeof SettingsRoute
   AudioHashRoute: typeof AudioHashRoute
+  DecksIdRoute: typeof DecksIdRoute
   EnglishIdRoute: typeof EnglishIdRoute
   ExportFormatRoute: typeof ExportFormatRoute
   FinnishIdRoute: typeof FinnishIdRoute
   ImportHelpNameRoute: typeof ImportHelpNameRoute
   WordsIdRoute: typeof WordsIdRoute
   WordsDoubtfulRoute: typeof WordsDoubtfulRoute
+  DecksIndexRoute: typeof DecksIndexRoute
   EnglishIndexRoute: typeof EnglishIndexRoute
   FinnishIndexRoute: typeof FinnishIndexRoute
   WordsIndexRoute: typeof WordsIndexRoute
@@ -307,6 +333,20 @@ declare module '@tanstack/react-router' {
       path: '/audio/$hash'
       fullPath: '/audio/$hash'
       preLoaderRoute: typeof AudioHashRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/decks/': {
+      id: '/decks/'
+      path: '/decks'
+      fullPath: '/decks/'
+      preLoaderRoute: typeof DecksIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/decks/$id': {
+      id: '/decks/$id'
+      path: '/decks/$id'
+      fullPath: '/decks/$id'
+      preLoaderRoute: typeof DecksIdRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/english/': {
@@ -384,12 +424,14 @@ const rootRouteChildren: RootRouteChildren = {
   ReviewRoute: ReviewRoute,
   SettingsRoute: SettingsRoute,
   AudioHashRoute: AudioHashRoute,
+  DecksIdRoute: DecksIdRoute,
   EnglishIdRoute: EnglishIdRoute,
   ExportFormatRoute: ExportFormatRoute,
   FinnishIdRoute: FinnishIdRoute,
   ImportHelpNameRoute: ImportHelpNameRoute,
   WordsIdRoute: WordsIdRoute,
   WordsDoubtfulRoute: WordsDoubtfulRoute,
+  DecksIndexRoute: DecksIndexRoute,
   EnglishIndexRoute: EnglishIndexRoute,
   FinnishIndexRoute: FinnishIndexRoute,
   WordsIndexRoute: WordsIndexRoute,
