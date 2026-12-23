@@ -1,0 +1,1203 @@
+{
+  "key": "fi.verbs.type-1",
+  "domain": "verbs",
+  "title": "Verb type 1: the present and gradation",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "A Finnish verb is a stem that carries the meaning and an ending that says who. In type 1, the largest group, the stem is the basic form without its last *a* or *ä*. One thing moves: in most words a *k*, *p* or *t* before the last vowel weakens when the ending closes the syllable.",
+    "sections": [
+      {
+        "heading": "Stem and ending",
+        "text": "A type 1 verb ends in two vowels, the last of them *a* or *ä*: *puhua*, *lukea*, *tietää*. Dropping that last vowel gives the stem. The endings are *-n*, *-t*, a lengthened vowel, *-mme*, *-tte* and *-vat* or *-vät*. The personal pronoun can be left out with *minä*, *sinä*, *me* and *te*, because the ending already says who.",
+        "examples": [
+          {
+            "standard": "Asutteko täällä?",
+            "spoken": "Asutteks te täällä?",
+            "regional": null,
+            "gloss": "Do you live here?"
+          }
+        ],
+        "table": {
+          "caption": "Three verbs in the present",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "puhua",
+              "lang": "fi"
+            },
+            {
+              "title": "nukkua",
+              "lang": "fi"
+            },
+            {
+              "title": "antaa",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "puhu|n",
+              "nuku|n",
+              "anna|n"
+            ],
+            [
+              "sinä",
+              "puhu|t",
+              "nuku|t",
+              "anna|t"
+            ],
+            [
+              "hän",
+              "puhu|u",
+              "nukku|u",
+              "anta|a"
+            ],
+            [
+              "me",
+              "puhu|mme",
+              "nuku|mme",
+              "anna|mme"
+            ],
+            [
+              "te",
+              "puhu|tte",
+              "nuku|tte",
+              "anna|tte"
+            ],
+            [
+              "he",
+              "puhu|vat",
+              "nukku|vat",
+              "anta|vat"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where gradation strikes",
+        "text": "A stop consonant at the start of the last syllable weakens when that syllable is closed by a consonant. The endings *-n*, *-t*, *-mme* and *-tte* close it. The third person forms do not, so they keep the grade of the basic form. In type 1 the basic form is always the strong one. There is no gradation after *s*, nor in *tk*: *ostan*, *muistan*, *itken*.",
+        "examples": [
+          {
+            "standard": "Nukun yläkerrassa, ja lapset nukkuvat alakerrassa.",
+            "spoken": "Mä nukun yläkerrassa ja lapset nukkuu alakerrassa.",
+            "regional": null,
+            "gloss": "I sleep upstairs and the children sleep downstairs."
+          }
+        ],
+        "table": {
+          "caption": "Grade changes met in type 1",
+          "columns": [
+            {
+              "title": "Change",
+              "lang": "fi"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "I",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "kk : k",
+              "nukkua",
+              "nuku|n",
+              "to sleep"
+            ],
+            [
+              "pp : p",
+              "oppia",
+              "opi|n",
+              "to learn"
+            ],
+            [
+              "tt : t",
+              "ottaa",
+              "ota|n",
+              "to take"
+            ],
+            [
+              "k : –",
+              "lukea",
+              "lue|n",
+              "to read"
+            ],
+            [
+              "t : d",
+              "tietää",
+              "tiedä|n",
+              "to know"
+            ],
+            [
+              "nt : nn",
+              "antaa",
+              "anna|n",
+              "to give"
+            ],
+            [
+              "lt : ll",
+              "kieltää",
+              "kiellä|n",
+              "to forbid"
+            ],
+            [
+              "rt : rr",
+              "kertoa",
+              "kerro|n",
+              "to tell"
+            ],
+            [
+              "p : v",
+              "sopia",
+              "sovi|n",
+              "to suit, to agree"
+            ],
+            [
+              "k : j",
+              "kulkea",
+              "kulje|n",
+              "to go along"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Past forms are another matter",
+        "text": "The past adds *i* and can change the stem vowel, as in *antaa*, *annoin*. It has its own chapter. Some verbs also change *t* to *s* there: *tietää*, *tiesin*.",
+        "examples": [
+          {
+            "standard": "Tiesin sen.",
+            "spoken": "Mä tiesin sen.",
+            "regional": null,
+            "gloss": "I knew it."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.types-4-6",
+        "why": "There gradation runs the other way: the basic form is weak and the personal forms are strong, as in *tavata*, *tapaan*."
+      },
+      {
+        "key": "fi.nouns.gradation",
+        "why": "Nouns follow the same principle, and word type B reverses it."
+      },
+      {
+        "key": "fi.verbs.types-2-3",
+        "why": "Types 2 and 3 build the stem differently: *syödä*, *syön*; *mennä*, *menen*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.type-1.puhua",
+      "kind": "word",
+      "lemma": "puhua",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to speak",
+      "detail": {
+        "nuance": "Takes the partitive for a language: *puhua suomea*. To talk about something is *puhua* with *-sta*.",
+        "spoken": "puhua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "puhun"
+          },
+          {
+            "label": "he or she",
+            "form": "puhuu"
+          },
+          {
+            "label": "I, past",
+            "form": "puhuin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Puhun vähän suomea.",
+            "spoken": "Mä puhun vähän suomee.",
+            "regional": null,
+            "gloss": "I speak a little Finnish."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vähän suomea.",
+            "cue": "puhua, minä",
+            "gloss": "I speak a little Finnish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhun",
+            "accept": [
+              "puhun"
+            ],
+            "reject": [
+              {
+                "text": "puhuu",
+                "reason": "This is the form for *hän*. With *minä* the ending is *-n*."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*puhua*, I, present",
+            "note": {
+              "text": "Type 1 verbs end in two vowels, the second being *a* or *ä*. Take that last vowel away and add the personal ending. *Puhu-* has nothing that can grade, so the stem never changes.",
+              "contrast": {
+                "a": "minä puhun",
+                "aGloss": "I speak",
+                "b": "hän puhuu",
+                "bGloss": "he or she speaks"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puhun vähän suomea.",
+                "spoken": "Mä puhun vähän suomee.",
+                "regional": null,
+                "gloss": "I speak a little Finnish."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "he puhuvat",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "they speak",
+            "accept": [
+              "they speak"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*puhua*, they, present",
+            "note": {
+              "text": "The ending for *he* is *-vat* or *-vät*. In speech it is replaced by the singular with *ne*.",
+              "contrast": {
+                "a": "he puhuvat",
+                "aGloss": "they speak, standard",
+                "b": "ne puhuu",
+                "bGloss": "they speak, spoken"
+              }
+            },
+            "examples": [
+              {
+                "standard": "He puhuvat suomea.",
+                "spoken": "Ne puhuu suomee.",
+                "regional": null,
+                "gloss": "They speak Finnish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.nukkua",
+      "kind": "word",
+      "lemma": "nukkua",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to sleep",
+      "detail": {
+        "nuance": "To fall asleep is *nukahtaa*; to go to bed is *mennä nukkumaan*.",
+        "spoken": "nukkua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "nukun"
+          },
+          {
+            "label": "he or she",
+            "form": "nukkuu"
+          },
+          {
+            "label": "I, past",
+            "form": "nukuin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nukun hyvin.",
+            "spoken": "Mä nukun hyvin.",
+            "regional": null,
+            "gloss": "I sleep well."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hyvin.",
+            "cue": "nukkua, minä",
+            "gloss": "I sleep well."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukun",
+            "accept": [
+              "nukun"
+            ],
+            "reject": [
+              {
+                "text": "nukkun",
+                "reason": "The *-n* closes the syllable, so the long *kk* has to weaken."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*nukkua*, I, present, *kk→k*",
+            "note": {
+              "text": "The ending *-n* closes the syllable, so *kk* weakens to *k*. In *hän nukkuu* the syllable ends in a vowel and *kk* stays.",
+              "contrast": {
+                "a": "minä nukun",
+                "aGloss": "I sleep",
+                "b": "hän nukkuu",
+                "bGloss": "he or she sleeps"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Nukun hyvin.",
+                "spoken": "Mä nukun hyvin.",
+                "regional": null,
+                "gloss": "I sleep well."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vauva ___ jo.",
+            "cue": "nukkua",
+            "gloss": "The baby is already asleep."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukkuu",
+            "accept": [
+              "nukkuu"
+            ],
+            "reject": [
+              {
+                "text": "nukuu",
+                "reason": "The third person keeps the strong grade, *kk*."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*nukkua*, he or she, present",
+            "note": {
+              "text": "The ending *-n* closes the syllable, so *kk* weakens to *k*. In *hän nukkuu* the syllable ends in a vowel and *kk* stays.",
+              "contrast": {
+                "a": "minä nukun",
+                "aGloss": "I sleep",
+                "b": "hän nukkuu",
+                "bGloss": "he or she sleeps"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vauva nukkuu jo.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The baby is already asleep."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.ottaa",
+      "kind": "word",
+      "lemma": "ottaa",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to take",
+      "detail": {
+        "nuance": "Also ‘to have’ when ordering or serving yourself.",
+        "spoken": "ottaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "otan"
+          },
+          {
+            "label": "he or she",
+            "form": "ottaa"
+          },
+          {
+            "label": "I, past",
+            "form": "otin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otan kahvia.",
+            "spoken": "Mä otan kahvii.",
+            "regional": null,
+            "gloss": "I’ll have some coffee."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kahvia.",
+            "cue": "ottaa, minä",
+            "gloss": "I’ll have some coffee."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "otan",
+            "accept": [
+              "otan"
+            ],
+            "reject": [
+              {
+                "text": "ottan",
+                "reason": "The syllable is closed by *-n*, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "ottaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*ottaa*, I, present, *tt→t*",
+            "note": {
+              "text": "*Tt* weakens to *t* before the closing ending. *Ottaa* is the usual verb for having or ordering food and drink.",
+              "contrast": {
+                "a": "minä otan",
+                "aGloss": "I take",
+                "b": "he ottavat",
+                "bGloss": "they take"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Otan kahvia.",
+                "spoken": "Mä otan kahvii.",
+                "regional": null,
+                "gloss": "I’ll have some coffee."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Otatko teetä?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Will you have some tea?",
+            "accept": [
+              "Will you have some tea?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The question ending *-ko* or *-kö* comes after the personal ending.",
+              "contrast": {
+                "a": "Otatko teetä?",
+                "aGloss": "Will you have some tea?",
+                "b": "Otat teetä.",
+                "bGloss": "You’re having tea."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Otatko teetä?",
+                "spoken": "Otaksä teetä?",
+                "regional": null,
+                "gloss": "Will you have some tea?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.antaa",
+      "kind": "word",
+      "lemma": "antaa",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to give",
+      "detail": {
+        "nuance": "The receiver goes in the allative, *-lle*. *Antaa* with an infinitive means ‘to let’.",
+        "spoken": "antaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "annan"
+          },
+          {
+            "label": "he or she",
+            "form": "antaa"
+          },
+          {
+            "label": "I, past",
+            "form": "annoin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Annan sinulle avaimen.",
+            "spoken": "Mä annan sulle avaimen.",
+            "regional": null,
+            "gloss": "I’ll give you the key."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sinulle avaimen.",
+            "cue": "antaa, minä",
+            "gloss": "I’ll give you the key."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "annan",
+            "accept": [
+              "annan"
+            ],
+            "reject": [
+              {
+                "text": "antan",
+                "reason": "*Nt* cannot stand before the closed syllable here. It becomes *nn*."
+              }
+            ],
+            "lemma": "antaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*antaa*, I, present, *nt→nn*",
+            "note": {
+              "text": "*Nt* weakens to *nn*. The same change turns *lt* into *ll* and *rt* into *rr*.",
+              "contrast": {
+                "a": "minä annan",
+                "aGloss": "I give",
+                "b": "hän antaa",
+                "bGloss": "he or she gives"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Annan sinulle avaimen.",
+                "spoken": "Mä annan sulle avaimen.",
+                "regional": null,
+                "gloss": "I’ll give you the key."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.tietaa",
+      "kind": "word",
+      "lemma": "tietää",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to know (a fact)",
+      "detail": {
+        "nuance": "Knowing a person or place is *tuntea*. Knowing how to do something is *osata*.",
+        "spoken": "tietää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tiedän"
+          },
+          {
+            "label": "he or she",
+            "form": "tietää"
+          },
+          {
+            "label": "I, past",
+            "form": "tiesin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En tiedä.",
+            "spoken": "En tiiä.",
+            "regional": null,
+            "gloss": "I don’t know."
+          },
+          {
+            "standard": "Tiedätkö, missä asema on?",
+            "spoken": "Tiiätsä, missä asema on?",
+            "regional": null,
+            "gloss": "Do you know where the station is?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vastauksen.",
+            "cue": "tietää, minä",
+            "gloss": "I know the answer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiedän",
+            "accept": [
+              "tiedän"
+            ],
+            "reject": [
+              {
+                "text": "tietän",
+                "reason": "*T* weakens to *d* when *-n* closes the syllable."
+              },
+              {
+                "text": "tunnen",
+                "reason": "*Tuntea* is for knowing a person or a place, not an answer."
+              }
+            ],
+            "lemma": "tietää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tietää*, I, present, *t→d*",
+            "note": {
+              "text": "A single *t* weakens to *d*. The negative uses the same weak stem: *en tiedä*.",
+              "contrast": {
+                "a": "minä tiedän",
+                "aGloss": "I know",
+                "b": "hän tietää",
+                "bGloss": "he or she knows"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tiedän vastauksen.",
+                "spoken": "Mä tiiän vastauksen.",
+                "regional": null,
+                "gloss": "I know the answer."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "En tiedä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I don’t know.",
+            "accept": [
+              "I don’t know."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tietää*, negative",
+            "note": {
+              "text": "In speech *tiedä* is very often *tiiä*.",
+              "contrast": {
+                "a": "En tiedä.",
+                "aGloss": "standard",
+                "b": "En tiiä.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "En tiedä.",
+                "spoken": "En tiiä.",
+                "regional": null,
+                "gloss": "I don’t know."
+              },
+              {
+                "standard": "Tiedätkö, missä asema on?",
+                "spoken": "Tiiätsä, missä asema on?",
+                "regional": null,
+                "gloss": "Do you know where the station is?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.lukea",
+      "kind": "word",
+      "lemma": "lukea",
+      "pos": "verb, type 1",
+      "cefr": "A1.1",
+      "gloss": "to read",
+      "detail": {
+        "nuance": "Also ‘to study a subject’, and for written text, ‘to say’: *siinä lukee*.",
+        "spoken": "lukea",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "luen"
+          },
+          {
+            "label": "he or she",
+            "form": "lukee"
+          },
+          {
+            "label": "I, past",
+            "form": "luin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Luetko paljon?",
+            "spoken": "Luetsä paljon?",
+            "regional": null,
+            "gloss": "Do you read much?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ illalla kirjaa.",
+            "cue": "lukea, minä",
+            "gloss": "In the evening I read a book."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luen",
+            "accept": [
+              "luen"
+            ],
+            "reject": [
+              {
+                "text": "luken",
+                "reason": "In *lukea* the weak grade of *k* is nothing at all: *luen*."
+              }
+            ],
+            "lemma": "lukea",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*lukea*, I, present, *k* drops",
+            "note": {
+              "text": "A single *k* usually disappears in the weak grade, leaving the two vowels side by side. After *l* or *r* and before *e* it becomes *j*: *kulkea*, *kuljen*.",
+              "contrast": {
+                "a": "minä luen",
+                "aGloss": "I read",
+                "b": "hän lukee",
+                "bGloss": "he or she reads"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luen illalla kirjaa.",
+                "spoken": "Mä luen illalla kirjaa.",
+                "regional": null,
+                "gloss": "In the evening I read a book."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ paljon.",
+            "cue": "lukea",
+            "gloss": "He or she reads a lot."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukee",
+            "accept": [
+              "lukee"
+            ],
+            "reject": [
+              {
+                "text": "lukea",
+                "reason": "This is the basic form, ‘to read’."
+              }
+            ],
+            "lemma": "lukea",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*lukea*, he or she, present",
+            "note": {
+              "text": "The third person singular doubles the last vowel of the stem: *luke-* gives *lukee*. The grade is strong.",
+              "contrast": {
+                "a": "minä luen",
+                "aGloss": "I read",
+                "b": "hän lukee",
+                "bGloss": "he or she reads"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän lukee paljon.",
+                "spoken": "Se lukee paljon.",
+                "regional": null,
+                "gloss": "He or she reads a lot."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.oppia",
+      "kind": "word",
+      "lemma": "oppia",
+      "pos": "verb, type 1",
+      "cefr": "A1.2",
+      "gloss": "to learn",
+      "detail": {
+        "nuance": "*Oppia* is to come to know something; *opiskella* is to study it.",
+        "spoken": "oppia",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "opin"
+          },
+          {
+            "label": "he or she",
+            "form": "oppii"
+          },
+          {
+            "label": "I, past",
+            "form": "opin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opimme koko ajan.",
+            "spoken": "Me opitaan koko ajan.",
+            "regional": null,
+            "gloss": "We are learning all the time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ koko ajan.",
+            "cue": "oppia, me",
+            "gloss": "We are learning all the time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opimme",
+            "accept": [
+              "opimme"
+            ],
+            "reject": [
+              {
+                "text": "oppimme",
+                "reason": "*-mme* closes the syllable before it, so *pp* weakens."
+              }
+            ],
+            "lemma": "oppia",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*oppia*, we, present, *pp→p*",
+            "note": {
+              "text": "*Pp* weakens to *p* with every ending that closes the syllable, including *-mme*.",
+              "contrast": {
+                "a": "me opimme",
+                "aGloss": "we learn",
+                "b": "he oppivat",
+                "bGloss": "they learn"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opimme koko ajan.",
+                "spoken": "Me opitaan koko ajan.",
+                "regional": null,
+                "gloss": "We are learning all the time."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.type-1.strong-third",
+      "kind": "concept",
+      "lemma": "kirjoittaa",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "Which persons keep the strong grade",
+      "detail": {
+        "nuance": "In type 1 the basic form, *hän* and *he* are strong. *Minä*, *sinä*, *me* and *te* are weak.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirjoitan viestin.",
+            "spoken": "Mä kirjotan viestin.",
+            "regional": null,
+            "gloss": "I’ll write a message."
+          },
+          {
+            "standard": "He kirjoittavat kirjeen.",
+            "spoken": "Ne kirjottaa kirjeen.",
+            "regional": null,
+            "gloss": "They will write a letter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "He ___ kirjeen.",
+            "cue": "kirjoittaa",
+            "gloss": "They will write a letter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjoittavat",
+            "accept": [
+              "kirjoittavat"
+            ],
+            "reject": [
+              {
+                "text": "kirjoitavat",
+                "reason": "The third person plural keeps the strong grade, *tt*."
+              }
+            ],
+            "lemma": "kirjoittaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*kirjoittaa*, they, present, strong",
+            "note": {
+              "text": "*He* takes the strong grade, like *hän*: *-vat* and *-vät* begin a new syllable, so they do not close the one that holds the *k*, *p* or *t*. All the other persons take the weak grade.",
+              "contrast": {
+                "a": "minä kirjoitan",
+                "aGloss": "I write",
+                "b": "he kirjoittavat",
+                "bGloss": "they write"
+              }
+            },
+            "examples": [
+              {
+                "standard": "He kirjoittavat kirjeen.",
+                "spoken": "Ne kirjottaa kirjeen.",
+                "regional": null,
+                "gloss": "They will write a letter."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ viestin.",
+            "cue": "kirjoittaa, sinä",
+            "gloss": "You will write a message."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjoitat",
+            "accept": [
+              "kirjoitat"
+            ],
+            "reject": [
+              {
+                "text": "kirjoittat",
+                "reason": "The ending *-t* closes the syllable, so *tt* weakens."
+              }
+            ],
+            "lemma": "kirjoittaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*kirjoittaa*, you, present, *tt→t*",
+            "note": {
+              "text": "With *sinä* the ending *-t* closes the syllable, so *tt* weakens to *t*.",
+              "contrast": {
+                "a": "sinä kirjoitat",
+                "aGloss": "you write",
+                "b": "he kirjoittavat",
+                "bGloss": "they write"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirjoitat viestin.",
+                "spoken": "Sä kirjotat viestin.",
+                "regional": null,
+                "gloss": "You will write a message."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

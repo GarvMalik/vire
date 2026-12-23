@@ -1,0 +1,139 @@
+key: fi.nouns.possessive
+read: yes
+idea: Standard Finnish marks the owner on the thing owned: *puhelimeni* is ‘my phone’ in one word. The pronoun *minun* can come before it but does not replace the ending. Speech has turned this round. It keeps the pronoun and usually drops the ending: *mun puhelin*. So you need the endings to read and write, and the pronouns to talk.
+confused: fi.spoken.pronouns | *Mun kirja* and *sun koira* are the spoken pattern, without the ending.
+confused: fi.nouns.basic-forms | When the owner is a noun, it takes *-n* and the thing owned has no ending: *Liisan takki*.
+confused: fi.sentences.possession | *Minulla on* says that you have something. The possessive says whose a thing is.
+confused: fi.nouns.gradation | With a possessive ending a word like *takki* stays strong: *takkini*.
+
+== The endings
+The ending comes last, after the case: *autossa*, *autossamme*. It goes on the stem, so *nimi* gives *nimeni* and *puhelin* gives *puhelimeni*. ‘His’, ‘her’ and ‘their’ share one ending, *-nsa* or *-nsä*. After a case ending in a vowel it mostly has a second shape, a lengthened vowel and *-n*: *autossaan*. Both *autossaan* and *autossansa* are right.
+table: One noun with every owner
+| Owner | Basic form | In | Meaning (en)
+| minun | auto|ni | autossa|ni | my car
+| sinun | auto|si | autossa|si | your car
+| hänen | auto|nsa | autossa|an | his or her car
+| meidän | auto|mme | autossa|mme | our car
+| teidän | auto|nne | autossa|nne | your car
+| heidän | auto|nsa | autossa|an | their car
+ex: Avaimet ovat autossamme. | Avaimet on meiän autossa. | The keys are in our car.
+
+== What the ending pushes out
+Three case endings give way to the possessive: the *-n* of the genitive, the *-t* of the plural and the *-n* of the illative. *Autoni* is therefore ‘my car’, ‘of my car’ and ‘my cars’, and the sentence decides. The illative stays recognisable by its long vowel: *autoon*, *autooni*. In the translative, *-ksi* becomes *-kse-*: *ilokseni*, ‘to my delight’. Where an ending has given way, the consonants are strong: *takin*, but *takkini*. Where the case ending is still there they behave as usual: *takissani*.
+table: Endings that give way
+| Without (en) | Basic form | With -ni | Meaning (en)
+| basic form | takki | takki|ni | my coat
+| genitive | takin | takki|ni | of my coat
+| t-plural | takit | takki|ni | my coats
+| illative | takkiin | takkii|ni | into my coat
+| inessive | takissa | takissa|ni | in my coat
+ex: Laitoin lompakon laukkuuni. | Mä laitoin lompakon mun laukkuun. | I put the wallet in my bag.
+
+== When the pronoun is needed
+*Minun*, *sinun*, *meidän* and *teidän* can be left out, because the ending says it. *Hänen* and *heidän* carry information: *hän unohti takkinsa* means one’s own coat, *hän unohti hänen takkinsa* someone else’s. A noun or a name as owner never brings the ending with it. Speech leaves the ending out except in a few set phrases, and makes ‘one’s own’ clear with *oma*.
+ex: Hän unohti takkinsa. | Se unohti takin. | He or she forgot their coat.
+ex: Tämä on Liisan takki. | Tää on Liisan takki. | This is Liisa’s coat.
+
+# nimi | nimi | word | noun | A1.1 | name
+nuance: An old word in *-i*, so the ending goes on *nime-*.
+forms: my = nimeni; your = nimesi; his or her = nimensä
+ex: Mikä nimesi on? | Mikä sun nimi on? | What is your name?
+ex: Mikä nimenne on? | ~ Mikä teiän nimi on? | What is your name? (polite)
+> typed | Mikä ___ on? | nimesi / sinun nimesi | nimi, sinä | What is your name?
+form: *nimi*, basic form with *-si*
+no: nimisi = The stem is *nime-*, as in *nimen*.
+no: nimensi = The *-n* of the genitive goes away before a possessive ending.
+rule: The ending for *sinä* is *-si*. The pronoun is not needed: *mikä nimesi on?*
+vs: nimesi | your name, standard | sun nimi | your name, spoken | remark
+> flip | Mikä nimenne on? | What is your name? (polite, to one person)
+rule: *-nne* is the ending for *te*, which is also the polite form of address.
+vs: nimesi | your, one person you address as *sinä* | nimenne | your, several people or politely | remark
+
+# puhelimeni | puhelin | concept | - | A2.2 | My phone: the ending on the stem
+nuance: Words that hide their stem show it here: *huone : huoneeni*, *vieras : vieraani*.
+ex: Puhelimeni on rikki. | Mun puhelin on rikki. | My phone is broken.
+> typed | ___ on rikki. | puhelimeni / minun puhelimeni | puhelin, minä
+form: *puhelin*, basic form with *-ni*
+no: puhelinni = The ending goes on the stem, *puhelime-*, even in the basic form.
+no: puhelimenni = No *-n* stands before *-ni*.
+rule: Even where the case is the basic form, the possessive takes the stem of the other cases.
+vs: puhelin : puhelimeni | my phone | huone : huoneeni | my room
+
+# autossamme | auto | concept | - | A2.2 | In our car: case first, owner last
+nuance: The reverse of English, where ‘in’ and ‘our’ come before the noun.
+ex: Avaimet ovat autossamme. | Avaimet on meiän autossa. | The keys are in our car.
+> typed | Avaimet ovat ___. | autossamme / meidän autossamme | auto, me
+form: *auto*, inessive with *-mme*
+no: autommessa = The case ending comes first and the owner last.
+no: autossa = This is ‘in the car’, with no owner.
+rule: Stem, case, owner, in that order.
+vs: autossamme | in our car | autostamme | out of our car
+
+# laukkuuni | laukku | word | noun | A1.2 | bag
+nuance: The illative loses its *-n* but keeps the long vowel.
+forms: genitive = laukun; partitive = laukkua; illative = laukkuun
+ex: Laitoin lompakon laukkuuni. | Mä laitoin lompakon mun laukkuun. | I put the wallet in my bag.
+> typed | Laitoin lompakon ___. | laukkuuni / minun laukkuuni | laukku, minä
+form: *laukku*, illative with *-ni*
+no: laukkuunni = The *-n* of the illative goes away before the possessive.
+no: laukkuni = With a short *u* this is ‘my bag’, not ‘into my bag’.
+no: laukussani = This is where the wallet is now. Putting takes ‘into’.
+rule: Only the vowel length separates *laukkuni*, ‘my bag’, from *laukkuuni*, ‘into my bag’.
+vs: laukkuuni | into my bag | laukussani | in my bag
+
+# takkinsa | takki | word | noun | A1.1 | coat, jacket
+nuance: *Kk* weakens in *takin* but not in *takkini* and *takkinsa*.
+forms: genitive = takin; partitive = takkia; illative = takkiin
+ex: Hän unohti takkinsa. | Se unohti takin. | He or she forgot their coat.
+ex: Hän unohti hänen takkinsa. | Se unohti sen takin. | He or she forgot the other person’s coat.
+> typed | Hän unohti ___. | takkinsa | takki, hän | He or she forgot their own coat.
+form: *takki*, total object with *-nsa*
+no: takinsa = Before a possessive ending the grade is strong, *kk*.
+no: hänen takkinsa = Good Finnish, but the coat would then belong to someone else.
+rule: When the owner is the subject of the sentence, *-nsa* stands alone, with no *hänen*.
+vs: Hän unohti takkinsa. | They forgot their own coat. | Hän unohti hänen takkinsa. | They forgot someone else’s coat.
+> flip | Hän unohti hänen takkinsa. | He or she forgot the other person’s coat.
+rule: *Hänen* points away from the subject.
+vs: takkinsa | one’s own coat | hänen takkinsa | that other person’s coat
+
+# huoneessaan | huone | concept | - | A2.2 | The second ending for his, her and their
+nuance: In the cases that end in a vowel, such as *-ssa*, *-lla* and the partitive in *-ta*, the form with a long vowel and *-n* is the usual one.
+ex: Hän on huoneessaan. | ~ Se on omassa huoneessa. | He or she is in their room.
+> typed | Hän on ___. | huoneessaan / huoneessansa | huone, hän
+form: *huone*, inessive with *-an*
+no: huoneensa = This is ‘his or her room’, with no ‘in’.
+no: huoneessa = This is ‘in the room’, with no owner.
+no: hänen huoneessaan = Good Finnish, but the room would then belong to someone else.
+rule: *Huoneessa* and *-an* make *huoneessaan*. The longer *huoneessansa* means the same and is less common.
+vs: huoneessaan | in one’s own room | hänen huoneessaan | in that other person’s room
+
+# noun-owner | takki | concept | - | A2.1 | A noun as owner
+nuance: The endings belong to pronouns. A name or a noun in the genitive is enough by itself.
+ex: Tämä on Liisan takki. | Tää on Liisan takki. | This is Liisa’s coat.
+> decide | Tämä on Liisan ___. | takki | This is Liisa’s coat.
+rule: After a noun or a name in the genitive there is no possessive ending.
+vs: Liisan takki | Liisa’s coat | hänen takkinsa | his or her coat
+options: takki; takkinsa
+instruction: Which form is right?
+to: fi
+
+# mielestani | mielestäni | phrase | adverb | A2.2 | in my opinion
+nuance: The elative of *mieli*, ‘mind’. With another person’s name: *Liisan mielestä*.
+spoken: mun mielestä
+ex: Mielestäni se on liian kallis. | Mun mielestä se on liian kallis. | I think it’s too expensive.
+> typed | ___ se on liian kallis. | mielestäni / minun mielestäni | mieli, minä
+form: *mieli*, elative with *-ni*
+no: mielessäni = This is ‘in my mind’, in thought.
+no: mieleni = This is ‘my mind’, with no case for ‘from’.
+rule: An opinion is seen ‘from’ someone’s mind: *mielestäni*, *mielestäsi*, *mielestämme*.
+vs: mielestäni | in my opinion, standard | mun mielestä | in my opinion, spoken | remark
+
+# kanssani | kanssa | word | postposition | A1.3 | with
+nuance: Words such as *kanssa*, *takana* and *luona* take the ending when their noun is a pronoun: *kanssani*, *takanasi*, *luonamme*.
+forms: with me = kanssani; with you = kanssasi; with him or her = hänen kanssaan
+ex: Tuletko kanssani kävelylle? | Tuutsä mun kanssa kävelylle? | Will you come for a walk with me?
+> typed | Tuletko ___ kävelylle? | kanssani / minun kanssani | kanssa, minä
+no: kanssa minun = The pronoun comes before *kanssa*, and *kanssa* takes the ending: *minun kanssani*.
+rule: *Minun kanssani* and *kanssani* are both right. With a noun there is no ending: *ystävän kanssa*.
+vs: kanssani | with me, standard | mun kanssa | with me, spoken | remark
+form: *kanssa* with *-ni*

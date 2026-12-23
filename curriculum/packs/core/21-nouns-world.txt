@@ -1,0 +1,609 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+
+# maa | maa | word | noun | A1.1 | country; land, ground
+nuance: The outer cases often mean the countryside: *maalla*, ‘in the country’, *maalta*, ‘from the country’. *Maalla* is also ‘on land’.
+forms: genitive = maan; partitive = maata; illative = maahan
+ex: Tulen maasta, jossa ei ole talvea. | Mä tuun maasta, missä ei oo talvea. | I come from a country that has no winter.
+> typed | Tulen ___, jossa ei ole talvea. | maasta | maa
+no: maalta = This is ‘from the countryside’. A state is *maasta*.
+no: maista = This is the plural, ‘from countries’.
+> flip | Asumme maalla. | We live in the countryside.
+ex: Asumme maalla. | Me asutaan maalla. | We live in the countryside.
+
+# kaupunki | kaupunki | word | noun | A1.1 | town, city
+nuance: One word for a town and a city. *Kaupungilla* is ‘out in town’, at the shops and cafés.
+forms: genitive = kaupungin; partitive = kaupunkia; illative = kaupunkiin
+ex: Kesällä kaupungissa on paljon turisteja. | - | In summer there are a lot of tourists in the city.
+> typed | Kesällä ___ on paljon turisteja. | kaupungissa | kaupunki
+no: kaupunkissa = The *-ssa* closes the syllable, so *nk* weakens to *ng*.
+no: kaupungilla = Good Finnish for being out in the streets and shops. The gloss has ‘in the city’.
+> flip
+
+# kyla | kylä | word | noun | A2.1 | village
+nuance: *Kylään* and *kylässä* are also used of visiting someone, in a city too.
+forms: genitive = kylän; partitive = kylää; illative = kylään
+ex: Tulkaa joskus kylään! | - | Come and visit us some time.
+> typed | Tulkaa joskus ___! | kylään | kylä
+no: kylälle = This is ‘to the village’, to its shops and people. The phrase for visiting has the illative.
+no: kylässä = This is ‘on a visit’, already there. *Tulla* asks *mihin*.
+> flip | Olimme lauantaina kylässä. | We were visiting someone on Saturday.
+ex: Olimme lauantaina kylässä. | Me oltiin lauantaina kylässä. | We were visiting someone on Saturday.
+
+# katu | katu | word | noun | A1.2 | street
+nuance: A street in a town. In addresses it is the end of the name: *Hämeenkatu 5*.
+forms: genitive = kadun; partitive = katua; illative = katuun
+ex: Lapset eivät saa leikkiä kadulla. | Lapset ei saa leikkiä kadulla. | Children mustn’t play in the street.
+> typed | Lapset eivät saa leikkiä ___. | kadulla | katu
+no: katulla = The *-lla* closes the syllable, so *t* weakens to *d*.
+no: kadussa = This is ‘in the surface of the street’, as a hole is.
+
+# tie | tie | word | noun | A1.2 | road, way
+nuance: *Teillä* is also ‘at your place’ or ‘you have’, from *te*. The context shows which is meant.
+forms: genitive = tien; partitive = tietä; illative = tiehen
+ex: Talvella teillä on jäätä. | - | In winter there is ice on the roads.
+> typed | Talvella ___ on jäätä. | teillä | tie
+no: tiellä = This is one road.
+no: tieillä = In *tie* only the second of the two vowels is left before the plural *i*: *te-*.
+is: ulkoolento
+> flip
+
+# puisto | puisto | word | noun | A1.2 | park
+nuance: From *puu*, ‘tree’.
+forms: genitive = puiston; partitive = puistoa; illative = puistoon
+ex: Mennäänkö puistoon kävelemään? | Mennäänks puistoon kävelemään? | Shall we go for a walk in the park?
+> typed | Mennäänkö ___ kävelemään? | puistoon | puisto
+no: puistossa = English walks ‘in’ the park. *Mennä* asks *mihin* and takes the illative.
+
+# metsa | metsä | word | noun | A1.2 | forest, wood
+nuance: *Metsällä* and *metsälle* are about hunting.
+forms: genitive = metsän; partitive = metsää; illative = metsään
+ex: Kävelimme tunnin metsässä. | Me käveltiin tunti metsässä. | We walked in the forest for an hour.
+> typed | Kävelimme tunnin ___. | metsässä | metsä
+no: metsällä = This is ‘out hunting’.
+no: metsissä = This is the plural, ‘in the forests’.
+> flip
+
+# jarvi | järvi | word | noun | A1.2 | lake
+nuance: An old *-i* word: *järven*. Tampere lies between two, *Näsijärvi* and *Pyhäjärvi*.
+forms: genitive = järven; partitive = järveä; illative = järveen
+ex: Hyppäsin laiturilta järveen. | Mä hyppäsin laiturilta järveen. | I jumped off the jetty into the lake.
+> typed | Hyppäsin laiturilta ___. | järveen | järvi
+no: järviin = This is the plural, ‘into lakes’. The singular stem is *järve-*.
+no: järvelle = This is ‘out on the lake’, as with a boat.
+
+# meri | meri | word | noun | A1.2 | sea
+nuance: The partitive has a back vowel: *merta*. The other endings have front vowels.
+forms: genitive = meren; partitive = merta; illative = mereen
+ex: Laiva on jo merellä. | - | The ship is already at sea.
+> typed | Laiva on jo ___. | merellä | meri
+no: meressä = This is ‘in the sea’, in the water itself.
+no: merillä = This is the plural, used of working at sea: *olla merillä*.
+> flip
+
+# joki | joki | word | noun | A2.1 | river
+nuance: An old *-i* word in which *k* also drops: *joen*, *joessa*, but *jokea* and *jokeen*.
+forms: genitive = joen; partitive = jokea; illative = jokeen
+ex: Vanha silta vie joen yli. | - | The old bridge takes you over the river.
+> typed | Vanha silta vie ___ yli. | joen | joki
+no: jokin = This is another word, the pronoun ‘something’.
+no: joken = The *-n* closes the syllable, and *k* drops.
+no: jokea = *Yli* takes the genitive.
+
+# saari | saari | word | noun | A2.1 | island
+forms: genitive = saaren; partitive = saarta; illative = saareen
+ex: Järvessä on paljon saaria. | - | There are a lot of islands in the lake.
+> typed | Järvessä on paljon ___. | saaria | saari
+no: saarta = This is singular. After *paljon* things that can be counted are plural.
+no: saareja = That is how new words such as *tuoli* go. *Saari* is an old word: *saaria*.
+> flip
+
+# ranta | ranta | word | noun | A1.2 | shore, beach
+nuance: Any shore, of a lake, a river or the sea. A sandy beach is *hiekkaranta*.
+forms: genitive = rannan; partitive = rantaa; illative = rantaan
+ex: Makasimme koko päivän rannalla. | Me maattiin koko päivä rannalla. | We lay on the beach all day.
+> typed | Makasimme koko päivän ___. | rannalla | ranta
+no: rantalla = The *-lla* closes the syllable, so *nt* weakens to *nn*.
+no: rannassa = This is right at the edge of the water, as a moored boat is.
+
+# puu | puu | word | noun | A1.2 | tree; wood
+nuance: The tree and the material. A forest is *metsä*.
+forms: genitive = puun; partitive = puuta; illative = puuhun
+ex: Kissa kiipesi puuhun. | Kissa kiipes puuhun. | The cat climbed up the tree.
+> typed | Kissa kiipesi ___. | puuhun | puu
+no: puuseen = Words of one syllable have *-h-* and the vowel again: *puuhun*.
+no: puulle = *Kiivetä*, ‘to climb’, takes the illative with a tree.
+> flip | Pöytä on puuta. | The table is made of wood.
+form: *puu*, partitive
+ex: Pöytä on puuta. | - | The table is made of wood.
+
+# kukka | kukka | word | noun | A1.1 | flower
+forms: genitive = kukan; partitive = kukkaa; illative = kukkaan
+ex: Veimme äidille kukkia. | Me vietiin äidille kukkia. | We took Mum some flowers.
+> typed | Veimme äidille ___. | kukkia | kukka
+no: kukkoja = This is from *kukko*, ‘cockerel’. In *kukka* the *a* disappears.
+no: kukat = This is ‘the flowers’, already spoken of. The gloss says ‘some’.
+> flip
+
+# elain | eläin | word | noun | A1.2 | animal
+nuance: From *elää*, ‘to live’. The *n* is *m* before a vowel. A pet is *lemmikki*.
+forms: genitive = eläimen; partitive = eläintä; illative = eläimeen
+ex: Pidätkö eläimistä? | Tykkäätsä eläimistä? | Do you like animals?
+> typed | Pidätkö ___? | eläimistä | eläin
+no: eläimiä = Good Finnish for ‘do you keep animals?’. Liking takes the elative.
+no: eläinistä = Before a vowel the *n* is *m*: *eläime-*.
+
+# koira | koira | word | noun | A1.1 | dog
+forms: genitive = koiran; partitive = koiraa; illative = koiraan
+ex: Lähden koiran kanssa ulos. | Mä lähen koiran kanssa ulos. | I’m going out with the dog.
+> typed | Lähden ___ kanssa ulos. | koiran / koirani | koira
+no: koiraa = *Kanssa* takes the genitive.
+no: koirien = This is with several dogs.
+> flip
+
+# kissa | kissa | word | noun | A1.1 | cat
+forms: genitive = kissan; partitive = kissaa; illative = kissaan
+ex: Etsimme kissaa koko illan. | Me etittiin kissaa koko ilta. | We looked for the cat all evening.
+> typed | Etsimme ___ koko illan. | kissaa / kissaamme | kissa
+no: kissan = Looking for something does not yet reach it, so *etsiä* takes the partitive.
+> flip
+
+# lintu | lintu | word | noun | A1.2 | bird
+forms: genitive = linnun; partitive = lintua; illative = lintuun
+ex: Talvella annamme linnuille siemeniä. | Talvella me annetaan linnuille siemeniä. | In winter we give the birds seeds.
+> typed | Talvella annamme ___ siemeniä. | linnuille | lintu
+no: lintuille = The *-lle* closes the syllable in the plural too, so *nt* weakens to *nn*.
+no: linnulle = This is to one bird.
+
+# kala | kala | word | noun | A1.1 | fish
+nuance: *Lähteä kalaan* is to go fishing, and *olla kalassa* to be out fishing.
+forms: genitive = kalan; partitive = kalaa; illative = kalaan
+ex: Syömme kalaa kerran viikossa. | Me syödään kalaa kerran viikossa. | We eat fish once a week.
+> typed | Syömme ___ kerran viikossa. | kalaa | kala
+no: kalan = This is one whole fish. Fish as food, in no set amount, is in the partitive.
+> flip | Lähdetään kalaan! | Let’s go fishing.
+ex: Lähdetään kalaan! | Lähetään kalaan! | Let’s go fishing.
+
+# saa | sää | word | noun | A1.2 | weather
+nuance: *Ilma*, ‘air’, is also used of the weather, most of all in speech.
+forms: genitive = sään; partitive = säätä; illative = säähän
+ex: Suomalaiset puhuvat usein säästä. | Suomalaiset puhuu usein säästä. | Finns often talk about the weather.
+> typed | Suomalaiset puhuvat usein ___. | säästä | sää
+no: säätä = This is the partitive. What you talk about is in the elative.
+no: säällä = This is ‘in … weather’: *huonolla säällä*, ‘in bad weather’.
+> flip
+
+# aurinko | aurinko | word | noun | A1.2 | sun
+forms: genitive = auringon; partitive = aurinkoa; illative = aurinkoon
+ex: Älä istu liian kauan auringossa! | - | Don’t sit in the sun too long.
+> typed | Älä istu liian kauan ___! | auringossa | aurinko
+no: aurinkossa = The *-ssa* closes the syllable, so *nk* weakens to *ng*.
+no: aurinkoon = This is ‘into the sun’. Sitting there a long time asks *missä*.
+
+# sade | sade | word | noun | A2.1 | rain
+nuance: The verb is *sataa*. The strong grade *t* is in most forms, the weak *d* in *sade* and *sadetta*.
+forms: genitive = sateen; partitive = sadetta; illative = sateeseen
+ex: Juoksin sateessa kotiin. | Mä juoksin sateessa kotiin. | I ran home in the rain.
+> typed | Juoksin ___ kotiin. | sateessa | sade
+no: sadeessa = Only the basic form and the partitive *sadetta* have *d* in the singular.
+no: sateesta = This is ‘out of the rain’.
+> flip
+
+# lumi | lumi | word | noun | A1.2 | snow
+nuance: Snow on the ground or in the air. ‘It’s snowing’ is *sataa lunta*.
+forms: genitive = lumen; partitive = lunta; illative = lumeen
+ex: Auto jäi kiinni lumeen. | - | The car got stuck in the snow.
+> typed | Auto jäi kiinni ___. | lumeen | lumi
+no: lumessa = English is stuck ‘in’. *Jäädä* asks *mihin* and takes the illative.
+no: lumiin = This is the plural. The singular stem of this old word is *lume-*.
+
+# tuuli | tuuli | word | noun | A1.2 | wind
+nuance: Also a mood in phrases: *olla hyvällä tuulella*, ‘to be in a good mood’.
+forms: genitive = tuulen; partitive = tuulta; illative = tuuleen
+ex: Ulkona ei ole yhtään tuulta. | Ulkona ei oo yhtään tuulta. | There’s no wind at all outside.
+> typed | Ulkona ei ole yhtään ___. | tuulta | tuuli
+no: tuulea = After *l* the *e* is left out: *tuulta*.
+no: tuulia = This is the plural, ‘winds’.
+> flip
+
+# kesa | kesä | word | noun | A1.1 | summer
+nuance: *Kesällä* is both ‘in summer’ and ‘in the summer’. ‘This summer’ is *tänä kesänä*.
+forms: genitive = kesän; partitive = kesää; illative = kesään
+ex: Mitä aiot tehdä kesällä? | Mitä sä aiot tehä kesällä? | What are you going to do in the summer?
+> typed | Mitä aiot tehdä ___? | kesällä | kesä
+no: kesässä = The seasons take *-lla* or *-llä*.
+no: kesänä = This form needs a word before it: *tänä kesänä*, *viime kesänä*.
+
+# talvi | talvi | word | noun | A1.1 | winter
+nuance: An old *-i* word: *talven*, *talvella*.
+forms: genitive = talven; partitive = talvea; illative = talveen
+ex: Olimme koko talven Espanjassa. | Me oltiin koko talvi Espanjassa. | We were in Spain all winter.
+> typed | Olimme koko ___ Espanjassa. | talven | talvi
+no: talvin = This is found in the phrase *talvin kesin*, ‘in winter and summer alike’. The singular stem is *talve-*.
+no: talvella = This is ‘in winter’, with no *koko*. A whole length of time is like a total object.
+> flip
+
+# syksy | syksy | word | noun | A1.1 | autumn
+forms: genitive = syksyn; partitive = syksyä; illative = syksyyn
+ex: Olen opiskellut suomea viime syksystä asti. | Mä oon opiskellu suomee viime syksystä asti. | I have been studying Finnish since last autumn.
+> typed | Olen opiskellut suomea viime ___ asti. | syksystä | syksy
+no: syksynä = *Viime syksynä* is ‘last autumn’. The point where something started is in the elative.
+no: syksyyn = With *asti* this is ‘until autumn’.
+
+# kevat | kevät | word | noun | A1.1 | spring
+nuance: The stem is *kevää-* in most forms: *kevään*, *keväällä*. The partitive is *kevättä*.
+forms: genitive = kevään; partitive = kevättä; illative = kevääseen
+ex: Lumi sulaa vasta keväällä. | - | The snow doesn’t melt until spring.
+> typed | Lumi sulaa vasta ___. | keväällä | kevät
+no: kevällä = The vowel of the stem is long: *kevää-*.
+no: keväässä = The seasons take *-lla* or *-llä*.
+> flip
+
+# vuosi | vuosi | word | noun | A1.1 | year
+nuance: ‘Last year’ is *viime vuonna*, and ‘Happy New Year’ is *hyvää uutta vuotta*.
+spoken: vuos
+forms: genitive = vuoden; partitive = vuotta; illative = vuoteen
+ex: Kurssi kestää vuoden. | - | The course lasts a year.
+> typed | Kurssi kestää ___. | vuoden | vuosi
+no: vuosin = The *s* is *d* in the weak grade: *vuode-*.
+no: vuotta = This goes with a number: *kaksi vuotta*. One year is *vuoden*.
+
+# kuukausi | kuukausi | word | noun | A1.2 | month
+nuance: *Kuu*, ‘moon’, is also used for ‘month’: *kerran kuussa*. The names of the months end in it: *tammikuu*.
+spoken: kuukaus
+forms: genitive = kuukauden; partitive = kuukautta; illative = kuukauteen
+ex: Siivoamme rappukäytävän kerran kuukaudessa. | Me siivotaan rappukäytävä kerran kuussa. | We clean the stairwell once a month.
+> typed | Siivoamme rappukäytävän kerran ___. | kuukaudessa | kuukausi
+no: kuukausissa = This is the plural. ‘A month’ after *kerran* is the singular inessive.
+no: kuussa = Good Finnish and very common, from *kuu*. The card asks for *kuukausi*.
+no: kuukausessa = The *s* is *d* in the weak grade: *kuukaude-*.
+> flip
+
+# viikko | viikko | word | noun | A1.1 | week
+nuance: ‘This week’ is *tällä viikolla* and ‘last week’ *viime viikolla*.
+forms: genitive = viikon; partitive = viikkoa; illative = viikkoon
+ex: Nähdään ensi viikolla! | Nähään ensi viikolla! | See you next week.
+> typed | Nähdään ensi ___! | viikolla | viikko
+no: viikkolla = The *-lla* closes the syllable, so *kk* weakens to *k*.
+no: viikossa = This is ‘within a week’, or ‘a week’ in *kerran viikossa*.
+> flip
+
+# tunti | tunti | word | noun | A1.1 | hour; lesson
+nuance: A lesson at school too: *suomen tunti*.
+forms: genitive = tunnin; partitive = tuntia; illative = tuntiin
+ex: Tulen tunnin kuluttua. | Mä tuun tunnin päästä. | I’ll come in an hour.
+> typed | Tulen ___ kuluttua. | tunnin | tunti
+no: tuntin = The *-n* closes the syllable, so *nt* weakens to *nn*.
+no: tunnissa = This is ‘within an hour’, and it does not go with *kuluttua*.
+
+# minuutti | minuutti | word | noun | A1.2 | minute
+forms: genitive = minuutin; partitive = minuuttia; illative = minuuttiin
+ex: Odota viisi minuuttia! | Oota viis minuuttii! | Wait five minutes.
+> typed | Odota viisi ___! | minuuttia | minuutti
+no: minuutteja = This is plural. After a number the noun is in the partitive singular.
+no: minuutia = The partitive keeps the strong grade, *tt*.
+
+# hetki | hetki | word | noun | A2.1 | moment
+nuance: An old *-i* word. *Tk* does not weaken: *hetken*.
+forms: genitive = hetken; partitive = hetkeä; illative = hetkeen
+ex: Voitko odottaa hetken? | Voitsä oottaa hetken? | Can you wait a moment?
+> typed | Voitko odottaa ___? | hetken | hetki
+no: hetkeä = This is waiting for a certain moment to come: *odotan oikeaa hetkeä*.
+no: hetkin = The stem of this old word is *hetke-*.
+> flip | Hetki vain! | Just a moment.
+ex: Hetki vain! | - | Just a moment.
+
+# aamu | aamu | word | noun | A1.1 | morning
+nuance: The greeting has another word: *huomenta*. In the evening it is *hyvää iltaa*.
+forms: genitive = aamun; partitive = aamua; illative = aamuun
+ex: Juhlat jatkuivat aamuun asti. | Juhlat jatku aamuun asti. | The party went on until morning.
+> typed | Juhlat jatkuivat ___ asti. | aamuun | aamu
+no: aamun = *Asti* with the illative is ‘until’.
+no: aamusta = With *asti* this is ‘since the morning’.
+> flip
+
+# ilta | ilta | word | noun | A1.1 | evening
+nuance: *Illalla* is ‘in the evening’, and ‘this evening’ is *tänä iltana* or just *illalla*.
+forms: genitive = illan; partitive = iltaa; illative = iltaan
+ex: Soitan sinulle illalla. | Mä soitan sulle illalla. | I’ll ring you in the evening.
+> typed | Soitan sinulle ___. | illalla | ilta
+no: iltalla = The *-lla* closes the syllable, so *lt* weakens to *ll*.
+no: iltana = This form needs a word before it: *tänä iltana*, *eräänä iltana*.
+
+# yo | yö | word | noun | A1.1 | night
+nuance: The plural stem is *öi-*: *öitä*, *öisin*, ‘at night, every night’.
+forms: genitive = yön; partitive = yötä; illative = yöhön
+ex: Heräsin yöllä kaksi kertaa. | Mä heräsin yöllä kaks kertaa. | I woke up twice in the night.
+> typed | Heräsin ___ kaksi kertaa. | yöllä | yö
+no: yössä = With a number of times this is ‘a night’, as a rate: *kaksi kertaa yössä*, ‘twice a night’. By itself, ‘in the dark of night’, it is literary. ‘In the night’ as a time is *yöllä*.
+> flip | Hyvää yötä! | Good night.
+ex: Hyvää yötä! | - | Good night.
+
+# viikonloppu | viikonloppu | word | noun | A1.2 | weekend
+nuance: *Viikon* and *loppu*, ‘the end of the week’. ‘At the weekend’ is *viikonloppuna*.
+forms: genitive = viikonlopun; partitive = viikonloppua; illative = viikonloppuun
+ex: Lähdemme mökille viikonlopuksi. | Me lähetään mökille viikonlopuks. | We’re going to the cottage for the weekend.
+> typed | Lähdemme mökille ___. | viikonlopuksi | viikonloppu
+no: viikonloppuksi = The *-ksi* closes the syllable, so *pp* weakens to *p*.
+no: viikonloppuna = Good Finnish for ‘at the weekend’. ‘For the weekend’ is the translative.
+> flip | Hyvää viikonloppua! | Have a good weekend.
+ex: Hyvää viikonloppua! | - | Have a good weekend.
+
+# kello | kello | word | noun | A1.1 | clock, watch; time by the clock
+nuance: *Kello kolme* and *kolmelta* are both ‘at three’. Also a bell.
+forms: genitive = kellon; partitive = kelloa; illative = kelloon
+ex: Katsoin kelloa ja nousin ylös. | Mä katoin kelloo ja nousin ylös. | I looked at the clock and got up.
+> typed | Katsoin ___ ja nousin ylös. | kelloa | kello
+no: kellon = Looking at something has no result, so the object is in the partitive.
+> flip | Paljonko kello on? | What time is it?
+ex: Paljonko kello on? | Paljon kello on? | What time is it?
+
+# kieli | kieli | word | noun | A1.2 | language; tongue
+nuance: An old *-i* word: *kielen*, *kieltä*. Names of languages have a small letter: *suomi*, *englanti*.
+forms: genitive = kielen; partitive = kieltä; illative = kieleen
+ex: Olen kiinnostunut kielistä. | Mä oon kiinnostunu kielistä. | I’m interested in languages.
+> typed | Olen kiinnostunut ___. | kielistä | kieli
+no: kielestä = This is one language.
+no: kielissä = English is interested ‘in’. *Kiinnostunut* takes the elative.
+
+# sana | sana | word | noun | A1.1 | word
+forms: genitive = sanan; partitive = sanaa; illative = sanaan
+ex: Etsin sanoja sanakirjasta. | Mä etin sanoja sanakirjasta. | I’m looking up words in the dictionary.
+> typed | Etsin ___ sanakirjasta. | sanoja | sana
+no: sania = The first vowel is *a*, so the last *a* becomes *o* before the plural: *sanoja*.
+no: sanaa = This is one word.
+> flip
+
+# lause | lause | word | noun | A2.1 | sentence, clause
+nuance: Strictly a clause, with one verb. A whole sentence from capital letter to full stop is *virke*, but in everyday use *lause* covers both.
+forms: genitive = lauseen; partitive = lausetta; illative = lauseeseen
+ex: Lauseesta puuttuu verbi. | - | There’s a verb missing from the sentence.
+> typed | ___ puuttuu verbi. | lauseesta | lause
+no: lauseessa = This is ‘in the sentence’. *Puuttua*, ‘to be missing’, takes the elative.
+no: lausesta = *Lause* has a long *ee* before this ending: *lausee-*.
+> flip
+
+# kysymys | kysymys | word | noun | A1.2 | question
+nuance: From *kysyä*, ‘to ask’. ‘To ask a question’ is *esittää kysymys* or, less formally, *kysyä*.
+forms: genitive = kysymyksen; partitive = kysymystä; illative = kysymykseen
+ex: Onko vielä kysymyksiä? | Onks vielä kysymyksiä? | Are there any more questions?
+> typed | Onko vielä ___? | kysymyksiä | kysymys
+no: kysymystä = This is singular. The gloss has the plural.
+no: kysymysiä = The stem is *kysymykse-*, and the *e* goes before the plural *i*.
+
+# vastaus | vastaus | word | noun | A1.2 | answer, reply
+nuance: From *vastata*, ‘to answer’.
+forms: genitive = vastauksen; partitive = vastausta; illative = vastaukseen
+ex: Sain vastauksen heti. | Mä sain vastauksen heti. | I got an answer straight away.
+> typed | Sain ___ heti. | vastauksen | vastaus
+no: vastauden = That is how *rakkaus : rakkauden* goes. *Vastaus* has *-ukse-*.
+no: vastausta = This is the partitive. One whole answer that arrived is a total object.
+> flip
+
+# asia | asia | word | noun | A1.2 | thing, matter
+nuance: A matter, not an object. A thing that you can touch is *esine* or *tavara*.
+forms: genitive = asian; partitive = asiaa; illative = asiaan
+ex: Minulla on paljon asioita mielessä. | Mulla on paljon asioita mielessä. | I have a lot of things on my mind.
+> typed | Minulla on paljon ___ mielessä. | asioita | asia
+no: asiaa = This is singular. *Paljon asiaa* is ‘a lot to say’. Several things are in the plural.
+no: asiat = This is ‘the things’. *Paljon* takes the partitive.
+> flip | Asia selvä. | Right, that’s clear.
+ex: Asia selvä. | - | Right, that’s clear.
+
+# juttu | juttu | word | noun | A2.1 | thing; story, article
+nuance: The everyday word for *asia*, and also for a story someone tells or an article in a paper.
+forms: genitive = jutun; partitive = juttua; illative = juttuun
+ex: Tulemme hyvin juttuun. | Me tullaan hyvin juttuun. | We get on well.
+> typed | Tulemme hyvin ___. | juttuun | juttu
+no: jutuun = The illative keeps the strong grade, *tt*.
+no: juttuihin = This is the plural. The phrase for getting on with someone has the singular.
+> flip
+
+# syy | syy | word | noun | A2.1 | reason, cause; fault
+forms: genitive = syyn; partitive = syytä; illative = syyhyn
+ex: Koira haukkui ilman syytä. | - | The dog was barking for no reason.
+> typed | Koira haukkui ilman ___. | syytä | syy
+no: syyn = *Ilman*, ‘without’, takes the partitive.
+no: syyttä = Good Finnish for ‘without reason’ by itself. With *ilman* the word is in the partitive.
+> flip | Se on minun syyni. | It’s my fault.
+ex: Se on minun syyni. | Se on mun syy. | It’s my fault.
+
+# ongelma | ongelma | word | noun | A2.1 | problem
+nuance: ‘No problem’, said to reassure someone, is *ei hätää*.
+forms: genitive = ongelman; partitive = ongelmaa; illative = ongelmaan
+ex: Meillä on ongelmia lämmityksen kanssa. | - | We’re having problems with the heating.
+> typed | Meillä on ___ lämmityksen kanssa. | ongelmia | ongelma
+no: ongelmoita = In *ongelma* the *a* disappears before the plural *i*.
+no: ongelmaa = This is singular. The gloss has the plural.
+
+# apu | apu | word | noun | A1.2 | help
+nuance: *Apua!* on its own is a cry for help. The verb is *auttaa*.
+forms: genitive = avun; partitive = apua; illative = apuun
+ex: Voinko olla avuksi? | Voinks mä olla avuks? | Can I help you?
+> typed | Voinko olla ___? | avuksi / avuksesi / avuksenne | apu
+no: apuksi = The *-ksi* closes the syllable, so *p* weakens to *v*.
+no: apuna = This is ‘as a helper’, already helping. The set phrase for offering help has *-ksi*.
+> flip
+
+# tapa | tapa | word | noun | A2.1 | way; habit, custom
+nuance: Good manners are *hyvät tavat*. *Tapaa* is also ‘he or she meets’, from *tavata*.
+forms: genitive = tavan; partitive = tapaa; illative = tapaan
+ex: Minulla on tapana herätä aikaisin. | Mulla on tapana herätä aikasin. | I tend to wake up early.
+> typed | Minulla on ___ herätä aikaisin. | tapana | tapa
+no: tavana = The essive keeps the strong grade, *p*.
+no: tapaan = This is ‘in the … way’, *suomalaiseen tapaan*, and also ‘I meet’. The set phrase for a habit has the essive, *-na*.
+> flip
+
+# tarina | tarina | word | noun | A2.1 | story, tale
+nuance: Told or made up. A news story is *juttu* or *uutinen*, and a fairy tale *satu*.
+forms: genitive = tarinan; partitive = tarinaa; illative = tarinaan
+ex: Isoisä kertoi meille tarinoita sodasta. | Isoisä kerto meille tarinoita sodasta. | Grandfather told us stories about the war.
+> typed | Isoisä kertoi meille ___ sodasta. | tarinoita | tarina
+no: tarinia = The *a* of *tarina* becomes *o* before the plural *i*.
+no: tarinaa = This is one story, still going on.
+
+# uutinen | uutinen | word | noun | A2.1 | piece of news
+nuance: The news on television or radio is plural: *uutiset*. From *uusi*, ‘new’.
+forms: genitive = uutisen; partitive = uutista; illative = uutiseen
+ex: Kuulin asiasta uutisista. | ~ Mä kuulin siitä uutisista. | I heard about it on the news.
+> typed | Kuulin asiasta ___. | uutisista | uutinen
+no: uutisissa = This is ‘in the news’, where it was mentioned. What you hear comes out of it: *mistä*.
+no: uutisesta = This is from one piece of news.
+> flip
+
+# totuus | totuus | word | noun | A2.2 | truth
+nuance: From *tosi*, ‘true’. ‘To be honest’ is *totta puhuen*.
+forms: genitive = totuuden; partitive = totuutta; illative = totuuteen
+ex: Haluan tietää totuuden. | Mä haluun tietää totuuden. | I want to know the truth.
+> typed | Haluan tietää ___. | totuuden | totuus
+no: totuuksen = That is how *vastaus : vastauksen* goes. *Totuus* names a quality and has *-uude-*.
+
+# virhe | virhe | word | noun | A1.2 | mistake, error
+nuance: ‘By accident’ is *vahingossa*.
+forms: genitive = virheen; partitive = virhettä; illative = virheeseen
+ex: Anteeksi, tein virheen. | Sori, mä tein virheen. | Sorry, I made a mistake.
+> typed | Anteeksi, tein ___. | virheen | virhe
+no: virhen = The genitive of *virhe* has a long *ee*: *virheen*.
+no: virheitä = This is ‘mistakes’, several of them.
+> flip
+
+# muutos | muutos | word | noun | A2.2 | change
+nuance: From *muuttaa*, ‘to change’ or ‘to move house’. The move to another home is *muutto*.
+forms: genitive = muutoksen; partitive = muutosta; illative = muutokseen
+ex: Aikatauluun tuli muutoksia. | - | There were some changes to the timetable.
+> typed | Aikatauluun tuli ___. | muutoksia | muutos
+no: muutosia = The stem is *muutokse-*, and the *e* goes before the plural *i*.
+no: muutokset = This is ‘the changes’, already known. The gloss says ‘some’.
+
+# mahdollisuus | mahdollisuus | word | noun | A2.2 | possibility, chance, opportunity
+nuance: From *mahdollinen*, ‘possible’.
+forms: genitive = mahdollisuuden; partitive = mahdollisuutta; illative = mahdollisuuteen
+ex: Kaupungissa on enemmän mahdollisuuksia. | - | There are more opportunities in the city.
+> typed | Kaupungissa on enemmän ___. | mahdollisuuksia | mahdollisuus
+no: mahdollisuutta = This is singular. ‘More’ of things that can be counted is plural.
+no: mahdollisuuteja = The singular has *-uude-*, but the plural has *-uuksi-*.
+> flip
+
+# valinta | valinta | word | noun | A2.2 | choice, selection
+nuance: From *valita*, ‘to choose’. The range on offer in a shop is *valikoima*.
+forms: genitive = valinnan; partitive = valintaa; illative = valintaan
+ex: Olen tyytyväinen valintaan. | Mä oon tyytyväinen valintaan. | I’m happy with the choice.
+> typed | Olen tyytyväinen ___. | valintaan / valintaani | valinta
+no: valinnaan = The illative keeps the strong grade, *nt*.
+no: valinnasta = *Tyytyväinen*, ‘satisfied’, asks *mihin*. *Iloinen*, ‘glad’, does take *-sta*.
+
+# alku | alku | word | noun | A2.1 | beginning, start
+nuance: *Aluksi* is ‘at first’, and *alusta asti* ‘from the beginning’.
+forms: genitive = alun; partitive = alkua; illative = alkuun
+ex: Vuoden alussa on aina kiire. | - | At the start of the year it’s always busy.
+> typed | Vuoden ___ on aina kiire. | alussa | alku
+no: alkussa = The *-ssa* closes the syllable, and *k* drops after *l*.
+no: aluksi = This is ‘at first’, and it does not go with *vuoden*.
+> flip
+
+# loppu | loppu | word | noun | A1.2 | end
+nuance: *Lopuksi* is ‘finally, to finish with’, and *lopussa* ‘at the end’.
+forms: genitive = lopun; partitive = loppua; illative = loppuun
+ex: Luitko kirjan loppuun? | Luitsä kirjan loppuun? | Did you read the book to the end?
+> typed | Luitko kirjan ___? | loppuun | loppu
+no: lopuun = The illative keeps the strong grade, *pp*.
+no: lopussa = This is ‘at the end’. The gloss has ‘to the end’.
+> flip | Maito on loppu. | We’re out of milk.
+form: *loppu*, ‘finished, used up’
+ex: Maito on loppu. | - | We’re out of milk.
+
+# osa | osa | word | noun | A2.1 | part, some
+nuance: With the elative it is ‘some of’: *osa vieraista*, ‘some of the guests’. Also a role in a play or film.
+forms: genitive = osan; partitive = osaa; illative = osaan
+ex: Näin elokuvasta vain osan. | Mä näin leffasta vaan osan. | I saw only part of the film.
+> typed | Näin elokuvasta vain ___. | osan | osa
+no: osat = This is ‘the parts’. The gloss has one part.
+no: osaa = This is the partitive. One part, seen from start to finish, is a total object.
+
+# puoli | puoli | word | noun | A2.1 | half; side
+nuance: An old *-i* word. *Puolella* is ‘on the side of’, *puolesta* ‘on behalf of’.
+forms: genitive = puolen; partitive = puolta; illative = puoleen
+ex: Kiitos koko perheen puolesta! | - | Thank you on behalf of the whole family.
+> typed | Kiitos koko perheen ___! | puolesta | puoli
+no: puolelta = This is ‘from the side of’: *isän puolelta*, ‘on my father’s side’.
+no: puolista = This is the plural. The singular stem is *puole-*.
+> flip | Kello on puoli kolme. | It’s half past two.
+ex: Kello on puoli kolme. | - | It’s half past two.
+
+# paikka | paikka | word | noun | A1.2 | place; seat
+nuance: Also a job in *työpaikka*, and a filling in a tooth.
+forms: genitive = paikan; partitive = paikkaa; illative = paikkaan
+ex: Varasin paikan ikkunan vierestä. | Mä varasin paikan ikkunan vierestä. | I booked a seat by the window.
+> typed | Varasin ___ ikkunan vierestä. | paikan | paikka
+no: paikkan = The *-n* closes the syllable, so *kk* weakens to *k*.
+no: paikkaa = This is the partitive. Booking one seat is complete, so the object is total.
+> flip | Onko tämä paikka vapaa? | Is this seat free?
+ex: Onko tämä paikka vapaa? | Onks tää paikka vapaa? | Is this seat free?
+
+# matka | matka | word | noun | A1.2 | journey, trip; distance
+nuance: *Tk* does not weaken: *matkan*, *matkalla*.
+forms: genitive = matkan; partitive = matkaa; illative = matkaan
+ex: Olen jo matkalla. | Mä oon jo matkalla. | I’m already on my way.
+> typed | Olen jo ___. | matkalla | matka
+no: madkalla = *T* does not weaken before *k*.
+no: matkassa = Good Finnish for being along with others. Being on the way is *matkalla*.
+> flip | Hyvää matkaa! | Have a good trip.
+ex: Hyvää matkaa! | - | Have a good trip.
+
+# suunta | suunta | word | noun | A2.1 | direction
+forms: genitive = suunnan; partitive = suuntaa; illative = suuntaan
+ex: Tämä bussi menee keskustan suuntaan. | Tää bussi menee keskustan suuntaan. | This bus goes towards the centre.
+> typed | Tämä bussi menee keskustan ___. | suuntaan | suunta
+no: suunnaan = The illative keeps the strong grade, *nt*.
+no: suunnassa = This is where something is: ‘over towards the centre’. *Mennä* asks *mihin*.
+
+# vari | väri | word | noun | A1.2 | colour
+nuance: ‘What colour is it?’ is *minkä värinen se on?*
+forms: genitive = värin; partitive = väriä; illative = väriin
+ex: Saat valita värin itse. | Sä saat valita värin ite. | You can choose the colour yourself.
+> typed | Saat valita ___ itse. | värin | väri
+no: vären = *Väri* is a new word and keeps its *i*.
+no: värejä = This is ‘some colours’. The gloss has one.
+> flip
+
+# koko | koko | word | noun | A2.1 | size
+nuance: Before a noun *koko* is ‘whole, all’ and does not change: *koko päivän*, ‘all day’.
+forms: genitive = koon; partitive = kokoa; illative = kokoon
+ex: Vuokra riippuu asunnon koosta. | Vuokra riippuu kämpän koosta. | The rent depends on the size of the flat.
+> typed | Vuokra riippuu asunnon ___. | koosta | koko
+no: kokosta = This is from *kokko*, ‘bonfire’. In *koko* the *k* drops before *-sta*, which leaves *koo-*.
+no: koossa = This is ‘in the size’. *Riippua* takes the elative.
+> flip | koko päivän | all day, the whole day
+form: *koko* before a noun
+ex: Nukuin koko päivän. | Mä nukuin koko päivän. | I slept all day.
+
+# maara | määrä | word | noun | A2.2 | amount, number
+nuance: How much or how many: *veden määrä*, *ihmisten määrä*. A number that you write or ring is *numero*.
+forms: genitive = määrän; partitive = määrää; illative = määrään
+ex: Kannattaa vähentää suolan määrää. | - | It’s a good idea to cut down on the amount of salt.
+> typed | Kannattaa vähentää suolan ___. | määrää | määrä
+no: määrän = *Vähentää*, ‘to reduce’, only makes the amount smaller, so its object is in the partitive.
+
+# numero | numero | word | noun | A1.1 | number; size of clothes or shoes
+nuance: A digit, or a number that names something, as a telephone, a house or a shoe size. A quantity is *määrä*, and a number in mathematics *luku*.
+forms: genitive = numeron; partitive = numeroa; illative = numeroon
+ex: Soittakaa numeroon 112! | - | Call 112.
+> typed | Soittakaa ___ 112! | numeroon | numero
+no: numerolle = A person you ring is in the allative, but a number is in the illative.
+no: numeroa = *Soittaa* does not take the partitive for whom or what you ring.
+
+# raha | raha | word | noun | A1.1 | money
+nuance: Singular for money in general. The plural *rahat* is a certain sum, your own above all.
+forms: genitive = rahan; partitive = rahaa; illative = rahaan
+ex: Rahat loppuivat kesken matkan. | Rahat loppu kesken matkan. | The money ran out in the middle of the trip.
+> typed | ___ loppuivat kesken matkan. | rahat / rahani / rahamme | raha
+no: rahaa = This is some money, in no set amount. The money you had with you is *rahat*.
+> flip
+
+# koulu | koulu | word | noun | A1.1 | school
+forms: genitive = koulun; partitive = koulua; illative = kouluun
+ex: Lapset menevät kouluun bussilla. | Lapset menee kouluun bussilla. | The children go to school by bus.
+> typed | Lapset menevät ___ bussilla. | kouluun | koulu
+no: koululle = This is to the school building or its yard. Going to school as a pupil is *kouluun*.
+no: koulussa = This is ‘at school’. *Mennä* asks *mihin*.

@@ -1,0 +1,5867 @@
+{
+  "key": "fi.pack.transport",
+  "track": "fi",
+  "title": "Transport and travel",
+  "intro": "Words for the stop, the platform, the timetable and the street: getting on and off, asking the way, and reading what the screen and the sign say.",
+  "notes": [
+    {
+      "key": "fi.transport.bussi",
+      "kind": "word",
+      "lemma": "bussi",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "bus",
+      "detail": {
+        "nuance": "Travelling by it is *bussilla*. The official word is *linja-auto*, as in *linja-autoasema*, the coach station.",
+        "spoken": "bussi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "bussin"
+          },
+          {
+            "label": "partitive",
+            "form": "bussia"
+          },
+          {
+            "label": "illative",
+            "form": "bussiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Menen töihin bussilla.",
+            "spoken": "Mä meen töihin bussilla.",
+            "regional": null,
+            "gloss": "I go to work by bus."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ehdin juuri ___.",
+            "cue": "bussi",
+            "gloss": "I just managed to get on the bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "bussiin",
+            "accept": [
+              "bussiin"
+            ],
+            "reject": [
+              {
+                "text": "bussille",
+                "reason": "Said too, of reaching the stop in time. The gloss is about getting on the bus."
+              },
+              {
+                "text": "bussissa",
+                "reason": "*Ehtiä* asks where to: *mihin*."
+              }
+            ],
+            "lemma": "bussi",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*bussi*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ehdin juuri bussiin.",
+                "spoken": "Mä ehdin just bussiin.",
+                "regional": null,
+                "gloss": "I just managed to get on the bus."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.juna",
+      "kind": "word",
+      "lemma": "juna",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "train",
+      "detail": {
+        "nuance": "A local train is *lähijuna*, and a long-distance one *kaukojuna*.",
+        "spoken": "juna",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "junan"
+          },
+          {
+            "label": "partitive",
+            "form": "junaa"
+          },
+          {
+            "label": "illative",
+            "form": "junaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Matkustimme junalla Turkuun.",
+            "spoken": "Me matkustettiin junalla Turkuun.",
+            "regional": null,
+            "gloss": "We travelled to Turku by train."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Matkustimme ___ Turkuun.",
+            "cue": "juna",
+            "gloss": "We travelled to Turku by train."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "junalla",
+            "accept": [
+              "junalla"
+            ],
+            "reject": [
+              {
+                "text": "junassa",
+                "reason": "Good Finnish for what happens on board: *nukuin junassa*. The means of travel is in *-lla*."
+              }
+            ],
+            "lemma": "juna",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*juna*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Matkustimme junalla Turkuun.",
+                "spoken": "Me matkustettiin junalla Turkuun.",
+                "regional": null,
+                "gloss": "We travelled to Turku by train."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.pyora",
+      "kind": "word",
+      "lemma": "pyörä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "bicycle; wheel",
+      "detail": {
+        "nuance": "The full word is *polkupyörä*. To cycle is *pyöräillä* or simply *mennä pyörällä*.",
+        "spoken": "pyörä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pyörän"
+          },
+          {
+            "label": "partitive",
+            "form": "pyörää"
+          },
+          {
+            "label": "illative",
+            "form": "pyörään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käyn töissä pyörällä.",
+            "spoken": "Mä käyn töissä pyörällä.",
+            "regional": null,
+            "gloss": "I go to work by bike."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn töissä ___.",
+            "cue": "pyörä",
+            "gloss": "I go to work by bike."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pyörällä",
+            "accept": [
+              "pyörällä",
+              "pyörälläni"
+            ],
+            "reject": [
+              {
+                "text": "pyörässä",
+                "reason": "This is for something in the bicycle itself: *pyörässä on vika*. The means of travel is in *-llä*."
+              }
+            ],
+            "lemma": "pyörä",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pyörä*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käyn töissä pyörällä.",
+                "spoken": "Mä käyn töissä pyörällä.",
+                "regional": null,
+                "gloss": "I go to work by bike."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.raitiovaunu",
+      "kind": "word",
+      "lemma": "raitiovaunu",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "tram",
+      "detail": {
+        "nuance": "The standard word. People say *ratikka*, and in Tampere the tram system itself is called *Tampereen Ratikka*, so there you also read it in official information.",
+        "spoken": "ratikka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "raitiovaunun"
+          },
+          {
+            "label": "partitive",
+            "form": "raitiovaunua"
+          },
+          {
+            "label": "illative",
+            "form": "raitiovaunuun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kumpi on nopeampi, bussi vai raitiovaunu?",
+            "spoken": "Kumpi on nopeempi, bussi vai ratikka?",
+            "regional": null,
+            "gloss": "Which is quicker, the bus or the tram?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nousin ___ keskustassa.",
+            "cue": "raitiovaunu",
+            "gloss": "I got on the tram in the centre."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "raitiovaunuun",
+            "accept": [
+              "raitiovaunuun"
+            ],
+            "reject": [
+              {
+                "text": "raitiovaunusta",
+                "reason": "Good Finnish for the opposite: *nousin raitiovaunusta*, I got off the tram."
+              },
+              {
+                "text": "ratikkaan",
+                "reason": "Good spoken Finnish. The card asks for the standard word, *raitiovaunu*."
+              }
+            ],
+            "lemma": "raitiovaunu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*raitiovaunu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nousin raitiovaunuun keskustassa.",
+                "spoken": "Mä nousin ratikkaan keskustassa.",
+                "regional": null,
+                "gloss": "I got on the tram in the centre."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mennäänkö ratikalla?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Shall we take the tram?",
+            "accept": [
+              "Shall we take the tram?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mennäänkö raitiovaunulla?",
+                "spoken": "Mennäänks ratikalla?",
+                "regional": null,
+                "gloss": "Shall we take the tram?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.pysakki",
+      "kind": "word",
+      "lemma": "pysäkki",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "stop (bus, tram)",
+      "detail": {
+        "nuance": "Trains stop at an *asema*, buses and trams mostly at a *pysäkki*.",
+        "spoken": "pysäkki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pysäkin"
+          },
+          {
+            "label": "partitive",
+            "form": "pysäkkiä"
+          },
+          {
+            "label": "illative",
+            "form": "pysäkkiin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Odotan sinua pysäkillä.",
+            "spoken": "Mä ootan sua pysäkillä.",
+            "regional": null,
+            "gloss": "I’ll wait for you at the stop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odotan sinua ___.",
+            "cue": "pysäkki",
+            "gloss": "I’ll wait for you at the stop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pysäkillä",
+            "accept": [
+              "pysäkillä"
+            ],
+            "reject": [
+              {
+                "text": "pysäkissä",
+                "reason": "You are ‘on’ a stop in Finnish, as on a station: *pysäkillä*, *asemalla*."
+              },
+              {
+                "text": "pysäkkillä",
+                "reason": "The ending closes the syllable, so *kk* weakens to *k*."
+              }
+            ],
+            "lemma": "pysäkki",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pysäkki*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Odotan sinua pysäkillä.",
+                "spoken": "Mä ootan sua pysäkillä.",
+                "regional": null,
+                "gloss": "I’ll wait for you at the stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.rautatieasema",
+      "kind": "word",
+      "lemma": "rautatieasema",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "railway station",
+      "detail": {
+        "nuance": "Literally ‘iron road station’. In speech mostly just *asema*.",
+        "spoken": "asema",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rautatieaseman"
+          },
+          {
+            "label": "partitive",
+            "form": "rautatieasemaa"
+          },
+          {
+            "label": "illative",
+            "form": "rautatieasemaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asumme rautatieaseman lähellä.",
+            "spoken": "Me asutaan aseman lähellä.",
+            "regional": null,
+            "gloss": "We live near the railway station."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asumme ___ lähellä.",
+            "cue": "rautatieasema",
+            "gloss": "We live near the railway station."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rautatieaseman",
+            "accept": [
+              "rautatieaseman"
+            ],
+            "reject": [
+              {
+                "text": "rautatieasemalla",
+                "reason": "This is ‘at the station’. The word before *lähellä* is in the genitive."
+              }
+            ],
+            "lemma": "rautatieasema",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*rautatieasema*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asumme rautatieaseman lähellä.",
+                "spoken": "Me asutaan aseman lähellä.",
+                "regional": null,
+                "gloss": "We live near the railway station."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.lippu",
+      "kind": "word",
+      "lemma": "lippu",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "ticket; flag",
+      "detail": {
+        "nuance": "For travel and for concerts alike. What you put in the ballot box is *äänestyslippu*.",
+        "spoken": "lippu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lipun"
+          },
+          {
+            "label": "partitive",
+            "form": "lippua"
+          },
+          {
+            "label": "illative",
+            "form": "lippuun"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Osta lippu ennen matkaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Buy a ticket before the journey."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostitko ___ jo?",
+            "cue": "lippu",
+            "gloss": "Did you already buy the tickets?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liput",
+            "accept": [
+              "liput"
+            ],
+            "reject": [
+              {
+                "text": "lipun",
+                "reason": "This is one ticket. The gloss has the plural."
+              },
+              {
+                "text": "lippuja",
+                "reason": "This is ‘any tickets, some tickets’. The gloss is about certain ones, all of them."
+              }
+            ],
+            "lemma": "lippu",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*lippu*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostitko liput jo?",
+                "spoken": "Ostitsä liput jo?",
+                "regional": null,
+                "gloss": "Did you already buy the tickets?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.suoraan",
+      "kind": "word",
+      "lemma": "suoraan",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "straight, directly",
+      "detail": {
+        "nuance": "The illative of *suora*, straight. It also means ‘frankly’: *sano suoraan*.",
+        "spoken": "suoraan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mene suoraan eteenpäin.",
+            "spoken": "Mee suoraan eteenpäin.",
+            "regional": null,
+            "gloss": "Go straight ahead."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mene ___ eteenpäin.",
+            "cue": "suora",
+            "gloss": "Go straight ahead."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suoraan",
+            "accept": [
+              "suoraan"
+            ],
+            "reject": [
+              {
+                "text": "suora",
+                "reason": "This is the adjective, for a noun: *suora tie*. With a verb you need *suoraan*."
+              }
+            ],
+            "lemma": "suora",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*suora*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mene suoraan eteenpäin.",
+                "spoken": "Mee suoraan eteenpäin.",
+                "regional": null,
+                "gloss": "Go straight ahead."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pääseekö sinne suoraan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can you get there direct, without changing?",
+            "accept": [
+              "Can you get there direct, without changing?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pääseekö sinne suoraan?",
+                "spoken": "Pääseeks sinne suoraan?",
+                "regional": null,
+                "gloss": "Can you get there direct?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.oikea",
+      "kind": "word",
+      "lemma": "oikea",
+      "pos": "adjective",
+      "cefr": "A2.1",
+      "gloss": "right (side); right, correct",
+      "detail": {
+        "nuance": "For directions the ending does the work: *oikealle*, to the right, *oikealla*, on the right, *oikealta*, from the right.",
+        "spoken": "oikee",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "oikean"
+          },
+          {
+            "label": "partitive",
+            "form": "oikeaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käänny oikealle.",
+            "spoken": "Käänny oikeelle.",
+            "regional": null,
+            "gloss": "Turn right."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käänny ___.",
+            "cue": "oikea",
+            "gloss": "Turn right."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oikealle",
+            "accept": [
+              "oikealle"
+            ],
+            "reject": [
+              {
+                "text": "oikealla",
+                "reason": "This is where something is, ‘on the right’. Turning asks where to: *-lle*."
+              }
+            ],
+            "lemma": "oikea",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*oikea*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käänny oikealle.",
+                "spoken": "Käänny oikeelle.",
+                "regional": null,
+                "gloss": "Turn right."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olemmeko oikeassa junassa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Are we on the right train?",
+            "accept": [
+              "Are we on the right train?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemmeko oikeassa junassa?",
+                "spoken": "Ollaanks me oikeessa junassa?",
+                "regional": null,
+                "gloss": "Are we on the right train?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.vasen",
+      "kind": "word",
+      "lemma": "vasen",
+      "pos": "adjective",
+      "cefr": "A2.1",
+      "gloss": "left",
+      "detail": {
+        "nuance": "Before most endings the word is *vasemma-*. The partitive is *vasenta* and the illative *vasempaan*.",
+        "spoken": "vasen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vasemman"
+          },
+          {
+            "label": "partitive",
+            "form": "vasenta"
+          },
+          {
+            "label": "illative",
+            "form": "vasempaan"
+          },
+          {
+            "label": "gradation",
+            "form": "mm : mp"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pysäkki on vasemmalla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The stop is on the left."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pysäkki on ___.",
+            "cue": "vasen",
+            "gloss": "The stop is on the left."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vasemmalla",
+            "accept": [
+              "vasemmalla"
+            ],
+            "reject": [
+              {
+                "text": "vasemmalle",
+                "reason": "This is the direction, ‘to the left’. The stop is already there: *-lla*."
+              },
+              {
+                "text": "vasenalla",
+                "reason": "Before this ending the word is *vasemma-*."
+              }
+            ],
+            "lemma": "vasen",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*vasen*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pysäkki on vasemmalla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The stop is on the left."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.lentokentta",
+      "kind": "word",
+      "lemma": "lentokenttä",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "airport",
+      "detail": {
+        "nuance": "Official names and signs also use *lentoasema*. *Kenttä* is a field.",
+        "spoken": "lentokenttä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lentokentän"
+          },
+          {
+            "label": "partitive",
+            "form": "lentokenttää"
+          },
+          {
+            "label": "illative",
+            "form": "lentokenttään"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Menemme lentokentälle taksilla.",
+            "spoken": "Me mennään lentokentälle taksilla.",
+            "regional": null,
+            "gloss": "We’re going to the airport by taxi."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menemme ___ taksilla.",
+            "cue": "lentokenttä",
+            "gloss": "We’re going to the airport by taxi."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lentokentälle",
+            "accept": [
+              "lentokentälle"
+            ],
+            "reject": [
+              {
+                "text": "lentokenttään",
+                "reason": "An airport is an open place in Finnish, like a station: *lentokentällä*, *lentokentälle*."
+              },
+              {
+                "text": "lentokenttälle",
+                "reason": "The ending closes the syllable, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "lentokenttä",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*lentokenttä*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menemme lentokentälle taksilla.",
+                "spoken": "Me mennään lentokentälle taksilla.",
+                "regional": null,
+                "gloss": "We’re going to the airport by taxi."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.passi",
+      "kind": "word",
+      "lemma": "passi",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "passport",
+      "detail": {
+        "nuance": "Finnish citizens apply for one from the police. An identity card is *henkilökortti*.",
+        "spoken": "passi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "passin"
+          },
+          {
+            "label": "partitive",
+            "form": "passia"
+          },
+          {
+            "label": "illative",
+            "form": "passiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En löydä passia.",
+            "spoken": "Mä en löydä passia.",
+            "regional": null,
+            "gloss": "I can’t find my passport."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En löydä ___.",
+            "cue": "passi",
+            "gloss": "I can’t find my passport."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "passia",
+            "accept": [
+              "passia",
+              "passiani"
+            ],
+            "reject": [
+              {
+                "text": "passin",
+                "reason": "In a negative sentence the object is in the partitive."
+              }
+            ],
+            "lemma": "passi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*passi*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En löydä passia.",
+                "spoken": "Mä en löydä passia.",
+                "regional": null,
+                "gloss": "I can’t find my passport."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onko passisi voimassa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is your passport valid?",
+            "accept": [
+              "Is your passport valid?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko passisi voimassa?",
+                "spoken": "Onks sun passi voimassa?",
+                "regional": null,
+                "gloss": "Is your passport valid?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.seuraava-pysakki",
+      "kind": "phrase",
+      "lemma": "Seuraava pysäkki",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Next stop",
+      "detail": {
+        "nuance": "What the voice and the screen on board say, with the name after it.",
+        "spoken": "Seuraava pysäkki",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Seuraava pysäkki on yliopisto.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The next stop is the university."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Seuraava pysäkki",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Next stop",
+            "accept": [
+              "Next stop"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Seuraava pysäkki on yliopisto.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The next stop is the university."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Jään pois ___ pysäkillä.",
+            "cue": "seuraava",
+            "gloss": "I’m getting off at the next stop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seuraavalla",
+            "accept": [
+              "seuraavalla"
+            ],
+            "reject": [
+              {
+                "text": "seuraava",
+                "reason": "The adjective takes the same case as its noun, *pysäkillä*."
+              },
+              {
+                "text": "seuraavana",
+                "reason": "This is for days: *seuraavana päivänä*. A stop is in *-lla*."
+              }
+            ],
+            "lemma": "seuraava",
+            "features": {
+              "PARTICIPLE": "present_active",
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*seuraava*, participle, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jään pois seuraavalla pysäkillä.",
+                "spoken": "Mä jään pois seuraavalla pysäkillä.",
+                "regional": null,
+                "gloss": "I’m getting off at the next stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.meneeko-keskustaan",
+      "kind": "phrase",
+      "lemma": "Meneekö tämä bussi keskustaan?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Does this bus go to the centre?",
+      "detail": {
+        "nuance": "For the way to a stop you can ask *miltä pysäkiltä pääsee keskustaan?*",
+        "spoken": "Meneeks tää bussi keskustaan?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Meneekö tämä bussi keskustaan?",
+            "spoken": "Meneeks tää bussi keskustaan?",
+            "regional": null,
+            "gloss": "Does this bus go to the centre?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Meneekö tämä bussi ___?",
+            "cue": "keskusta",
+            "gloss": "Does this bus go to the centre?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keskustaan",
+            "accept": [
+              "keskustaan"
+            ],
+            "reject": [
+              {
+                "text": "keskustalle",
+                "reason": "The centre is an ‘inside’ place: *keskustassa*, *keskustaan*. The *-lle* form belongs to the word for the town: *kaupungille*, into town."
+              },
+              {
+                "text": "keskustassa",
+                "reason": "This is where the bus runs. *Mennä* asks *mihin*."
+              }
+            ],
+            "lemma": "keskusta",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*keskusta*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meneekö tämä bussi keskustaan?",
+                "spoken": "Meneeks tää bussi keskustaan?",
+                "regional": null,
+                "gloss": "Does this bus go to the centre?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.paikka-vapaa",
+      "kind": "phrase",
+      "lemma": "Onko tämä paikka vapaa?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Is this seat free?",
+      "detail": {
+        "nuance": "Shorter and just as polite: *onko tässä vapaata?* Taken is *varattu*.",
+        "spoken": "Onks tää paikka vapaa?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko tämä paikka vapaa?",
+            "spoken": "Onks tää paikka vapaa?",
+            "regional": null,
+            "gloss": "Is this seat free?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Onko tämä paikka vapaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is this seat free?",
+            "accept": [
+              "Is this seat free?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tämä paikka vapaa?",
+                "spoken": "Onks tää paikka vapaa?",
+                "regional": null,
+                "gloss": "Is this seat free?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko tässä ___?",
+            "cue": "vapaa",
+            "gloss": "Is this free?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vapaata",
+            "accept": [
+              "vapaata"
+            ],
+            "reject": [
+              {
+                "text": "vapaa",
+                "reason": "This describes a named thing: *onko tämä paikka vapaa?* With only *tässä*, ‘here’, it is in the partitive."
+              }
+            ],
+            "lemma": "vapaa",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vapaa*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tässä vapaata?",
+                "spoken": "Onks tässä vapaata?",
+                "regional": null,
+                "gloss": "Is this free?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.miten-paasen",
+      "kind": "phrase",
+      "lemma": "Miten pääsen rautatieasemalle?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "How do I get to the railway station?",
+      "detail": {
+        "nuance": "*Päästä* is to get somewhere, to manage to reach it. In speech people often drop the person: *miten pääsee asemalle?*",
+        "spoken": "Miten mä pääsen asemalle?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Miten pääsen rautatieasemalle?",
+            "spoken": "Miten mä pääsen asemalle?",
+            "regional": null,
+            "gloss": "How do I get to the railway station?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Miten ___ rautatieasemalle?",
+            "cue": "päästä, minä",
+            "gloss": "How do I get to the railway station?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääsen",
+            "accept": [
+              "pääsen"
+            ],
+            "reject": [
+              {
+                "text": "päästän",
+                "reason": "This is from *päästää*, to let somebody go or in."
+              },
+              {
+                "text": "pääsee",
+                "reason": "Good Finnish, and usual: ‘how does one get’. The cue asks for the form with *minä*."
+              }
+            ],
+            "lemma": "päästä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*päästä*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miten pääsen rautatieasemalle?",
+                "spoken": "Miten mä pääsen asemalle?",
+                "regional": null,
+                "gloss": "How do I get to the railway station?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.laituri",
+      "kind": "word",
+      "lemma": "laituri",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "platform; jetty",
+      "detail": {
+        "nuance": "At a railway or coach station you stand on it. By a lake it is the jetty you swim from.",
+        "spoken": "laituri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "laiturin"
+          },
+          {
+            "label": "partitive",
+            "form": "laituria"
+          },
+          {
+            "label": "illative",
+            "form": "laituriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Odota minua laiturilla.",
+            "spoken": "Oota mua laiturilla.",
+            "regional": null,
+            "gloss": "Wait for me on the platform."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odota minua ___.",
+            "cue": "laituri",
+            "gloss": "Wait for me on the platform."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laiturilla",
+            "accept": [
+              "laiturilla"
+            ],
+            "reject": [
+              {
+                "text": "laiturissa",
+                "reason": "Good Finnish for a boat or a train standing at it: *juna on laiturissa*. A person stands on it: *-lla*."
+              }
+            ],
+            "lemma": "laituri",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*laituri*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Odota minua laiturilla.",
+                "spoken": "Oota mua laiturilla.",
+                "regional": null,
+                "gloss": "Wait for me on the platform."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "laituri",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "platform; jetty",
+            "accept": [
+              "platform; jetty"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Odota minua laiturilla.",
+                "spoken": "Oota mua laiturilla.",
+                "regional": null,
+                "gloss": "Wait for me on the platform."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.vaunu",
+      "kind": "word",
+      "lemma": "vaunu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "carriage, wagon",
+      "detail": {
+        "nuance": "The ticket gives both the carriage, *vaunu*, and the seat, *paikka*. The plural *vaunut* can also be a pram.",
+        "spoken": "vaunu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaunun"
+          },
+          {
+            "label": "partitive",
+            "form": "vaunua"
+          },
+          {
+            "label": "illative",
+            "form": "vaunuun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Paikkani on vaunussa neljä.",
+            "spoken": "Mun paikka on vaunussa neljä.",
+            "regional": null,
+            "gloss": "My seat is in carriage four."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Paikkani on ___ neljä.",
+            "cue": "vaunu",
+            "gloss": "My seat is in carriage four."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaunussa",
+            "accept": [
+              "vaunussa"
+            ],
+            "reject": [
+              {
+                "text": "vaunulla",
+                "reason": "The seat is inside the carriage: *-ssa*."
+              }
+            ],
+            "lemma": "vaunu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*vaunu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paikkani on vaunussa neljä.",
+                "spoken": "Mun paikka on vaunussa neljä.",
+                "regional": null,
+                "gloss": "My seat is in carriage four."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kertalippu",
+      "kind": "word",
+      "lemma": "kertalippu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "single ticket",
+      "detail": {
+        "nuance": "*Kerta* is one time. In city traffic it usually holds for a certain time, so that you can change on the way.",
+        "spoken": "kertalippu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kertalipun"
+          },
+          {
+            "label": "partitive",
+            "form": "kertalippua"
+          },
+          {
+            "label": "illative",
+            "form": "kertalippuun"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Saako kertalipulla vaihtaa bussia?",
+            "spoken": "Saaks kertalipulla vaihtaa bussia?",
+            "regional": null,
+            "gloss": "Can you change buses on a single ticket?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Saako ___ vaihtaa bussia?",
+            "cue": "kertalippu",
+            "gloss": "Can you change buses on a single ticket?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kertalipulla",
+            "accept": [
+              "kertalipulla"
+            ],
+            "reject": [
+              {
+                "text": "kertalippulla",
+                "reason": "The ending closes the syllable, so *pp* weakens to *p*."
+              }
+            ],
+            "lemma": "kertalippu",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kertalippu*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saako kertalipulla vaihtaa bussia?",
+                "spoken": "Saaks kertalipulla vaihtaa bussia?",
+                "regional": null,
+                "gloss": "Can you change buses on a single ticket?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.matkakortti",
+      "kind": "word",
+      "lemma": "matkakortti",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "travel card",
+      "detail": {
+        "nuance": "You ‘show’ it to the reader: *näytä matkakortti lukijalle*.",
+        "spoken": "matkakortti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "matkakortin"
+          },
+          {
+            "label": "partitive",
+            "form": "matkakorttia"
+          },
+          {
+            "label": "illative",
+            "form": "matkakorttiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Unohdin matkakortin kotiin.",
+            "spoken": "Mä unohdin matkakortin kotiin.",
+            "regional": null,
+            "gloss": "I left the travel card at home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Unohdin ___ kotiin.",
+            "cue": "matkakortti",
+            "gloss": "I left the travel card at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "matkakortin",
+            "accept": [
+              "matkakortin",
+              "matkakorttini"
+            ],
+            "reject": [
+              {
+                "text": "matkakorttia",
+                "reason": "Leaving it behind is complete, so the object is total."
+              }
+            ],
+            "lemma": "matkakortti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*matkakortti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Unohdin matkakortin kotiin.",
+                "spoken": "Mä unohdin matkakortin kotiin.",
+                "regional": null,
+                "gloss": "I left the travel card at home."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Näytä matkakortti lukijalle.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Hold the travel card to the reader.",
+            "accept": [
+              "Hold the travel card to the reader."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Näytä matkakortti lukijalle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Hold the travel card to the reader."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.aikataulu",
+      "kind": "word",
+      "lemma": "aikataulu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "timetable, schedule",
+      "detail": {
+        "nuance": "Also of work: *tiukka aikataulu*, a tight schedule.",
+        "spoken": "aikataulu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "aikataulun"
+          },
+          {
+            "label": "partitive",
+            "form": "aikataulua"
+          },
+          {
+            "label": "illative",
+            "form": "aikatauluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Juna on aikataulussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The train is on time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juna on ___.",
+            "cue": "aikataulu",
+            "gloss": "The train is on time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aikataulussa",
+            "accept": [
+              "aikataulussa",
+              "aikataulussaan"
+            ],
+            "reject": [
+              {
+                "text": "aikataululla",
+                "reason": "Keeping to the timetable is being ‘in’ it: *-ssa*."
+              }
+            ],
+            "lemma": "aikataulu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*aikataulu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juna on aikataulussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The train is on time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olemme myöhässä aikataulusta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We’re behind schedule.",
+            "accept": [
+              "We’re behind schedule."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemme myöhässä aikataulusta.",
+                "spoken": "Me ollaan myöhässä aikataulusta.",
+                "regional": null,
+                "gloss": "We’re behind schedule."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.vaihto",
+      "kind": "word",
+      "lemma": "vaihto",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "change, transfer; exchange",
+      "detail": {
+        "nuance": "Between two buses or trains, and also of money and of students: *olla vaihdossa* is to be on an exchange.",
+        "spoken": "vaihto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaihdon"
+          },
+          {
+            "label": "partitive",
+            "form": "vaihtoa"
+          },
+          {
+            "label": "illative",
+            "form": "vaihtoon"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Matkassa on yksi vaihto.",
+            "spoken": "Matkassa on yks vaihto.",
+            "regional": null,
+            "gloss": "There’s one change on the journey."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pääseekö sinne ilman ___?",
+            "cue": "vaihto",
+            "gloss": "Can you get there without changing?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaihtoa",
+            "accept": [
+              "vaihtoa",
+              "vaihtoja"
+            ],
+            "reject": [
+              {
+                "text": "vaihdon",
+                "reason": "*Ilman* takes the partitive."
+              }
+            ],
+            "lemma": "vaihto",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vaihto*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pääseekö sinne ilman vaihtoa?",
+                "spoken": "Pääseeks sinne ilman vaihtoa?",
+                "regional": null,
+                "gloss": "Can you get there without changing?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.matkustaja",
+      "kind": "word",
+      "lemma": "matkustaja",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "passenger, traveller",
+      "detail": {
+        "nuance": "The word of announcements: *hyvät matkustajat* opens many of them.",
+        "spoken": "matkustaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "matkustajan"
+          },
+          {
+            "label": "partitive",
+            "form": "matkustajaa"
+          },
+          {
+            "label": "illative",
+            "form": "matkustajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kaikkien matkustajien täytyy vaihtaa junaa.",
+            "spoken": "Kaikkien matkustajien täytyy vaihtaa junaa.",
+            "regional": null,
+            "gloss": "All passengers have to change trains."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaikkien ___ täytyy vaihtaa junaa.",
+            "cue": "matkustaja",
+            "gloss": "All passengers have to change trains."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "matkustajien",
+            "accept": [
+              "matkustajien"
+            ],
+            "reject": [
+              {
+                "text": "matkustajat",
+                "reason": "With *täytyy* the people are in the genitive."
+              },
+              {
+                "text": "matkustajan",
+                "reason": "This is one passenger. *Kaikkien* is plural."
+              }
+            ],
+            "lemma": "matkustaja",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "plural"
+            },
+            "form": "*matkustaja*, genitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaikkien matkustajien täytyy vaihtaa junaa.",
+                "spoken": "Kaikkien matkustajien täytyy vaihtaa junaa.",
+                "regional": null,
+                "gloss": "All passengers have to change trains."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kuljettaja",
+      "kind": "word",
+      "lemma": "kuljettaja",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "driver",
+      "detail": {
+        "nuance": "Of any vehicle, as a job or at the moment. In speech *kuski*.",
+        "spoken": "kuski",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuljettajan"
+          },
+          {
+            "label": "partitive",
+            "form": "kuljettajaa"
+          },
+          {
+            "label": "illative",
+            "form": "kuljettajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kysy kuljettajalta.",
+            "spoken": "Kysy kuskilta.",
+            "regional": null,
+            "gloss": "Ask the driver."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kiitimme ___.",
+            "cue": "kuljettaja",
+            "gloss": "We thanked the driver."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuljettajaa",
+            "accept": [
+              "kuljettajaa"
+            ],
+            "reject": [
+              {
+                "text": "kuljettajalle",
+                "reason": "*Kiitos* goes with *-lle*, but the verb *kiittää* takes the partitive."
+              },
+              {
+                "text": "kuljettajan",
+                "reason": "*Kiittää* takes the partitive."
+              }
+            ],
+            "lemma": "kuljettaja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuljettaja*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kiitimme kuljettajaa.",
+                "spoken": "Me kiitettiin kuskia.",
+                "regional": null,
+                "gloss": "We thanked the driver."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.pysahtya",
+      "kind": "word",
+      "lemma": "pysähtyä",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to stop, to come to a stop",
+      "detail": {
+        "nuance": "The bus itself stops. To make something stop is *pysäyttää*, and to stop doing something is *lopettaa*.",
+        "spoken": "pysähtyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "pysähdyn"
+          },
+          {
+            "label": "I, past",
+            "form": "pysähdyin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Bussi ei pysähdy täällä.",
+            "spoken": "Bussi ei pysähy täällä.",
+            "regional": null,
+            "gloss": "The bus doesn’t stop here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Bussi ei ___ täällä.",
+            "cue": "pysähtyä",
+            "gloss": "The bus doesn’t stop here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pysähdy",
+            "accept": [
+              "pysähdy"
+            ],
+            "reject": [
+              {
+                "text": "pysähtyy",
+                "reason": "After *ei* the verb loses its personal ending."
+              },
+              {
+                "text": "pysähty",
+                "reason": "The form after *ei* has the weak grade: *t* becomes *d*."
+              },
+              {
+                "text": "pysäytä",
+                "reason": "This is from *pysäyttää*, to make something stop."
+              }
+            ],
+            "lemma": "pysähtyä",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*pysähtyä*, form after the negative verb, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussi ei pysähdy täällä.",
+                "spoken": "Bussi ei pysähy täällä.",
+                "regional": null,
+                "gloss": "The bus doesn’t stop here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Bussi pysähtyy",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "bus stopping (the lit sign on board)",
+            "accept": [
+              "bus stopping (the lit sign on board)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussi pysähtyy seuraavalla pysäkillä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The bus will stop at the next stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.painaa",
+      "kind": "word",
+      "lemma": "painaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to press; to weigh",
+      "detail": {
+        "nuance": "You press the button when you want to get off. *Paljonko se painaa?* asks for the weight.",
+        "spoken": "painaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "painan"
+          },
+          {
+            "label": "I, past",
+            "form": "painoin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Paina nappia ennen pysäkkiä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Press the button before the stop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Paina ___ ennen pysäkkiä.",
+            "cue": "nappi",
+            "gloss": "Press the button before the stop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nappia",
+            "accept": [
+              "nappia"
+            ],
+            "reject": [
+              {
+                "text": "nappi",
+                "reason": "What you press on is usually in the partitive: *painaa nappia*."
+              }
+            ],
+            "lemma": "nappi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*nappi*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paina nappia ennen pysäkkiä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Press the button before the stop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Laukku painaa kymmenen kiloa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The bag weighs ten kilos.",
+            "accept": [
+              "The bag weighs ten kilos."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laukku painaa kymmenen kiloa.",
+                "spoken": "Laukku painaa kymmenen kiloo.",
+                "regional": null,
+                "gloss": "The bag weighs ten kilos."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.myohassa",
+      "kind": "word",
+      "lemma": "myöhässä",
+      "pos": "adverb",
+      "cefr": "A2.2",
+      "gloss": "late, behind time",
+      "detail": {
+        "nuance": "Goes with *olla*: *olen myöhässä*, I’m late. Late in the day is *myöhään*.",
+        "spoken": "myöhässä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Juna on kymmenen minuuttia myöhässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The train is ten minutes late."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "myöhässä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "late, behind time",
+            "accept": [
+              "late, behind time"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juna on kymmenen minuuttia myöhässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The train is ten minutes late."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Anteeksi, olen vähän myöhässä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Sorry, I’m running a bit late.",
+            "accept": [
+              "Sorry, I’m running a bit late."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Anteeksi, olen vähän myöhässä.",
+                "spoken": "Anteeks, mä oon vähän myöhässä.",
+                "regional": null,
+                "gloss": "Sorry, I’m running a bit late."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.myohastya",
+      "kind": "word",
+      "lemma": "myöhästyä",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to be late, to miss (a bus, a train)",
+      "detail": {
+        "nuance": "What you are late for or miss is in *-sta*.",
+        "spoken": "myöhästyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "myöhästyn"
+          },
+          {
+            "label": "I, past",
+            "form": "myöhästyin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Myöhästyin junasta.",
+            "spoken": "Mä myöhästyin junasta.",
+            "regional": null,
+            "gloss": "I missed the train."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ junasta.",
+            "cue": "myöhästyä, minä",
+            "gloss": "I missed the train."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "myöhästyin",
+            "accept": [
+              "myöhästyin"
+            ],
+            "reject": [
+              {
+                "text": "myöhästyn",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "myöhästyä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*myöhästyä*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Myöhästyin junasta.",
+                "spoken": "Mä myöhästyin junasta.",
+                "regional": null,
+                "gloss": "I missed the train."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Älä myöhästy!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Don’t be late!",
+            "accept": [
+              "Don’t be late!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Älä myöhästy!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t be late!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.risteys",
+      "kind": "word",
+      "lemma": "risteys",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "crossroads, junction",
+      "detail": {
+        "nuance": null,
+        "spoken": "risteys",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "risteyksen"
+          },
+          {
+            "label": "partitive",
+            "form": "risteystä"
+          },
+          {
+            "label": "illative",
+            "form": "risteykseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käänny risteyksestä vasemmalle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Turn left at the crossroads."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käänny ___ vasemmalle.",
+            "cue": "risteys",
+            "gloss": "Turn left at the crossroads."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "risteyksestä",
+            "accept": [
+              "risteyksestä",
+              "risteyksessä"
+            ],
+            "reject": [
+              {
+                "text": "risteysestä",
+                "reason": "The stem of *risteys* is *risteykse-*."
+              },
+              {
+                "text": "risteykseen",
+                "reason": "This would be going into the crossroads. The place where you turn off is usually in *-stä*, or in *-ssä*."
+              }
+            ],
+            "lemma": "risteys",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*risteys*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käänny risteyksestä vasemmalle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Turn left at the crossroads."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.liikennevalot",
+      "kind": "word",
+      "lemma": "liikennevalot",
+      "pos": "noun, plural",
+      "cefr": "A2.2",
+      "gloss": "traffic lights",
+      "detail": {
+        "nuance": "In speech simply *valot*. The colours are *punainen*, *keltainen* and *vihreä*, and for a green light one can say *vihreä palaa*.",
+        "spoken": "liikennevalot",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "liikennevalojen"
+          },
+          {
+            "label": "partitive",
+            "form": "liikennevaloja"
+          },
+          {
+            "label": "illative",
+            "form": "liikennevaloihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Liikennevalot eivät toimi.",
+            "spoken": "Liikennevalot ei toimi.",
+            "regional": null,
+            "gloss": "The traffic lights aren’t working."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Auto pysähtyi ___.",
+            "cue": "liikennevalot",
+            "gloss": "The car stopped at the traffic lights."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liikennevaloihin",
+            "accept": [
+              "liikennevaloihin",
+              "liikennevaloissa"
+            ],
+            "reject": [],
+            "lemma": "liikennevalo",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "plural"
+            },
+            "form": "*liikennevalo*, illative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Auto pysähtyi liikennevaloihin.",
+                "spoken": "Auto pysähty liikennevaloihin.",
+                "regional": null,
+                "gloss": "The car stopped at the traffic lights."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kaantya",
+      "kind": "word",
+      "lemma": "kääntyä",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to turn",
+      "detail": {
+        "nuance": "You or the road turns. To turn a thing over or round is *kääntää*, which also means ‘to translate’.",
+        "spoken": "kääntyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "käännyn"
+          },
+          {
+            "label": "I, past",
+            "form": "käännyin"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käänny kulmasta oikealle.",
+            "spoken": "Käänny kulmasta oikeelle.",
+            "regional": null,
+            "gloss": "Turn right at the corner."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kulmasta oikealle.",
+            "cue": "kääntyä, sinä",
+            "gloss": "Turn right at the corner."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käänny",
+            "accept": [
+              "käänny"
+            ],
+            "reject": [
+              {
+                "text": "käänty",
+                "reason": "The imperative has the weak grade: *nt* becomes *nn*."
+              },
+              {
+                "text": "käännä",
+                "reason": "This is from *kääntää*, to turn something."
+              },
+              {
+                "text": "käännyt",
+                "reason": "This tells what you do. Advice about the way is often the imperative, without *-t*."
+              }
+            ],
+            "lemma": "kääntyä",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*kääntyä*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käänny kulmasta oikealle.",
+                "spoken": "Käänny kulmasta oikeelle.",
+                "regional": null,
+                "gloss": "Turn right at the corner."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.pyoratie",
+      "kind": "word",
+      "lemma": "pyörätie",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "cycle path",
+      "detail": {
+        "nuance": "Marked with a blue sign. Where the sign shows both a walker and a bicycle, the path is for both. If an upright line divides the sign, each has a side of its own.",
+        "spoken": "pyörätie",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pyörätien"
+          },
+          {
+            "label": "partitive",
+            "form": "pyörätietä"
+          },
+          {
+            "label": "illative",
+            "form": "pyörätiehen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Älä kävele pyörätiellä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t walk on the cycle path."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Älä kävele ___.",
+            "cue": "pyörätie",
+            "gloss": "Don’t walk on the cycle path."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pyörätiellä",
+            "accept": [
+              "pyörätiellä"
+            ],
+            "reject": [
+              {
+                "text": "pyörätiessä",
+                "reason": "This would be inside the surface of the road, like a hole. You walk on it: *-llä*."
+              }
+            ],
+            "lemma": "pyörätie",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pyörätie*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Älä kävele pyörätiellä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t walk on the cycle path."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kypara",
+      "kind": "word",
+      "lemma": "kypärä",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "helmet",
+      "detail": {
+        "nuance": "For cycling *pyöräilykypärä*. It goes on the head: *kypärä päähän*.",
+        "spoken": "kypärä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kypärän"
+          },
+          {
+            "label": "partitive",
+            "form": "kypärää"
+          },
+          {
+            "label": "illative",
+            "form": "kypärään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käytätkö kypärää?",
+            "spoken": "Käytätsä kypärää?",
+            "regional": null,
+            "gloss": "Do you wear a helmet?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käytätkö ___?",
+            "cue": "kypärä",
+            "gloss": "Do you wear a helmet?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kypärää",
+            "accept": [
+              "kypärää"
+            ],
+            "reject": [
+              {
+                "text": "kypärän",
+                "reason": "Wearing something as a habit does not come to an end, so the object is in the partitive."
+              }
+            ],
+            "lemma": "kypärä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kypärä*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käytätkö kypärää?",
+                "spoken": "Käytätsä kypärää?",
+                "regional": null,
+                "gloss": "Do you wear a helmet?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.liukas",
+      "kind": "word",
+      "lemma": "liukas",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "slippery",
+      "detail": {
+        "nuance": "The word of winter. The studs people put under their shoes are *liukuesteet*, and grit on the pavement is *hiekoitussepeli*.",
+        "spoken": "liukas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "liukkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "liukasta"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Varo, tie on liukas.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Careful, the road is slippery."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Varo, täällä on ___.",
+            "cue": "liukas",
+            "gloss": "Careful, it’s slippery here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liukasta",
+            "accept": [
+              "liukasta"
+            ],
+            "reject": [
+              {
+                "text": "liukas",
+                "reason": "This describes a certain thing: *tie on liukas*. For the ground here in general it is *on liukasta*."
+              }
+            ],
+            "lemma": "liukas",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*liukas*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Varo, täällä on liukasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Careful, it’s slippery here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "liukas",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "slippery",
+            "accept": [
+              "slippery"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Varo, tie on liukas.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Careful, the road is slippery."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.ajokortti",
+      "kind": "word",
+      "lemma": "ajokortti",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "driving licence",
+      "detail": {
+        "nuance": "In speech often just *kortti*: *onks sulla kortti?*",
+        "spoken": "ajokortti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ajokortin"
+          },
+          {
+            "label": "partitive",
+            "form": "ajokorttia"
+          },
+          {
+            "label": "illative",
+            "form": "ajokorttiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sain ajokortin viime kesänä.",
+            "spoken": "Mä sain ajokortin viime kesänä.",
+            "regional": null,
+            "gloss": "I got my driving licence last summer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain ___ viime kesänä.",
+            "cue": "ajokortti",
+            "gloss": "I got my driving licence last summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ajokortin",
+            "accept": [
+              "ajokortin",
+              "ajokorttini"
+            ],
+            "reject": [
+              {
+                "text": "ajokorttin",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "ajokorttia",
+                "reason": "You got the whole card, so the object is total."
+              }
+            ],
+            "lemma": "ajokortti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ajokortti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain ajokortin viime kesänä.",
+                "spoken": "Mä sain ajokortin viime kesänä.",
+                "regional": null,
+                "gloss": "I got my driving licence last summer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.matkalaukku",
+      "kind": "word",
+      "lemma": "matkalaukku",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "suitcase",
+      "detail": {
+        "nuance": "Bags and cases together are *matkatavarat*, luggage. What you take into the cabin is *käsimatkatavarat*.",
+        "spoken": "matkalaukku",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "matkalaukun"
+          },
+          {
+            "label": "partitive",
+            "form": "matkalaukkua"
+          },
+          {
+            "label": "illative",
+            "form": "matkalaukkuun"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pakkasin matkalaukun illalla.",
+            "spoken": "Mä pakkasin matkalaukun illalla.",
+            "regional": null,
+            "gloss": "I packed my suitcase in the evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pakkasin ___ illalla.",
+            "cue": "matkalaukku",
+            "gloss": "I packed my suitcase in the evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "matkalaukun",
+            "accept": [
+              "matkalaukun",
+              "matkalaukkuni"
+            ],
+            "reject": [
+              {
+                "text": "matkalaukkun",
+                "reason": "*-n* closes the syllable, so *kk* weakens to *k*."
+              }
+            ],
+            "lemma": "matkalaukku",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*matkalaukku*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pakkasin matkalaukun illalla.",
+                "spoken": "Mä pakkasin matkalaukun illalla.",
+                "regional": null,
+                "gloss": "I packed my suitcase in the evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.jaada-pois",
+      "kind": "phrase",
+      "lemma": "jäädä pois",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "to get off (a bus, a tram, a train)",
+      "detail": {
+        "nuance": "Literally ‘to stay away’, which it also means: *jäädä pois töistä* is to stay off work. Getting on is *nousta kyytiin*.",
+        "spoken": "jäädä pois",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Missä minun pitää jäädä pois?",
+            "spoken": "Missä mun pitää jäädä pois?",
+            "regional": null,
+            "gloss": "Where do I have to get off?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Missä minun pitää jäädä pois?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Where do I have to get off?",
+            "accept": [
+              "Where do I have to get off?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Missä minun pitää jäädä pois?",
+                "spoken": "Missä mun pitää jäädä pois?",
+                "regional": null,
+                "gloss": "Where do I have to get off?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ pois tällä pysäkillä.",
+            "cue": "jäädä, minä",
+            "gloss": "I’m getting off at this stop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jään",
+            "accept": [
+              "jään"
+            ],
+            "reject": [
+              {
+                "text": "jätän",
+                "reason": "This is from *jättää*, to leave something. You yourself ‘stay off’: *jäädä*."
+              }
+            ],
+            "lemma": "jäädä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*jäädä*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jään pois tällä pysäkillä.",
+                "spoken": "Mä jään pois tällä pysäkillä.",
+                "regional": null,
+                "gloss": "I’m getting off at this stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.paasisinko-ohi",
+      "kind": "phrase",
+      "lemma": "Anteeksi, pääsisinkö ohi?",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Excuse me, could I get past?",
+      "detail": {
+        "nuance": "For getting to the door of a full bus. Many people say only *anteeksi* and move.",
+        "spoken": "Anteeks, pääsisinks mä ohi?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Anteeksi, pääsisinkö ohi?",
+            "spoken": "Anteeks, pääsisinks mä ohi?",
+            "regional": null,
+            "gloss": "Excuse me, could I get past?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Anteeksi, ___ ohi?",
+            "cue": "päästä, minä",
+            "gloss": "Excuse me, could I get past?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääsisinkö",
+            "accept": [
+              "pääsisinkö"
+            ],
+            "reject": [
+              {
+                "text": "pääsenkö",
+                "reason": "Good Finnish, and more direct, ‘can I get past’. The gloss says ‘could’, so it is the conditional."
+              },
+              {
+                "text": "pääsisinko",
+                "reason": "The harmony of *päästä* is front vowel: *-kö*."
+              }
+            ],
+            "lemma": "päästä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "conditional",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*päästä*, I, present, conditional",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Anteeksi, pääsisinkö ohi?",
+                "spoken": "Anteeks, pääsisinks mä ohi?",
+                "regional": null,
+                "gloss": "Excuse me, could I get past?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kiitos-kyydista",
+      "kind": "phrase",
+      "lemma": "Kiitos kyydistä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Thanks for the lift",
+      "detail": {
+        "nuance": "To somebody who drove you, and from some passengers to the bus driver.",
+        "spoken": "Kiitos kyydistä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kiitos kyydistä!",
+            "spoken": "Kiitti kyydistä!",
+            "regional": null,
+            "gloss": "Thanks for the lift!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kiitos ___!",
+            "cue": "kyyti",
+            "gloss": "Thanks for the lift!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kyydistä",
+            "accept": [
+              "kyydistä"
+            ],
+            "reject": [
+              {
+                "text": "kyytistä",
+                "reason": "The ending closes the syllable, so *t* becomes *d*."
+              },
+              {
+                "text": "kyydille",
+                "reason": "With *kiitos* the person is in *-lle*, but the reason is in *-sta*."
+              }
+            ],
+            "lemma": "kyyti",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*kyyti*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kiitos kyydistä!",
+                "spoken": "Kiitti kyydistä!",
+                "regional": null,
+                "gloss": "Thanks for the lift!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.raide",
+      "kind": "word",
+      "lemma": "raide",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "track, rail; platform number",
+      "detail": {
+        "nuance": "Timetables and announcements for trains give the track, *raide*, where English gives the platform.",
+        "spoken": "raide",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "raiteen"
+          },
+          {
+            "label": "partitive",
+            "form": "raidetta"
+          },
+          {
+            "label": "illative",
+            "form": "raiteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "d : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Juna lähtee raiteelta kolme.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The train leaves from platform three."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juna lähtee ___ kolme.",
+            "cue": "raide",
+            "gloss": "The train leaves from platform three."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "raiteelta",
+            "accept": [
+              "raiteelta"
+            ],
+            "reject": [
+              {
+                "text": "raideelta",
+                "reason": "Before most endings the word is *raitee-*: the *d* becomes *t*."
+              },
+              {
+                "text": "raiteella",
+                "reason": "This is where it stands. *Lähteä* asks where from."
+              }
+            ],
+            "lemma": "raide",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*raide*, ablative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juna lähtee raiteelta kolme.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The train leaves from platform three."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kausilippu",
+      "kind": "word",
+      "lemma": "kausilippu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "season ticket",
+      "detail": {
+        "nuance": "*Kausi* is a period. It is bought for a number of days, during which you can travel as much as you like.",
+        "spoken": "kausilippu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kausilipun"
+          },
+          {
+            "label": "partitive",
+            "form": "kausilippua"
+          },
+          {
+            "label": "illative",
+            "form": "kausilippuun"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Latasin kausilipun kortille.",
+            "spoken": "Mä latasin kausilipun kortille.",
+            "regional": null,
+            "gloss": "I loaded a season ticket onto the card."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Latasin ___ kortille.",
+            "cue": "kausilippu",
+            "gloss": "I loaded a season ticket onto the card."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kausilipun",
+            "accept": [
+              "kausilipun"
+            ],
+            "reject": [
+              {
+                "text": "kausilippun",
+                "reason": "*-n* closes the syllable, so *pp* weakens to *p*."
+              }
+            ],
+            "lemma": "kausilippu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kausilippu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Latasin kausilipun kortille.",
+                "spoken": "Mä latasin kausilipun kortille.",
+                "regional": null,
+                "gloss": "I loaded a season ticket onto the card."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kausilippuni on vanhentunut.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "My season ticket has expired.",
+            "accept": [
+              "My season ticket has expired."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kausilippuni on vanhentunut.",
+                "spoken": "Mun kausilippu on vanhentunu.",
+                "regional": null,
+                "gloss": "My season ticket has expired."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.menopaluu",
+      "kind": "word",
+      "lemma": "menopaluu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "return ticket, return journey",
+      "detail": {
+        "nuance": "*Meno* is going and *paluu* coming back. One way only is *menolippu*.",
+        "spoken": "menopaluu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "menopaluun"
+          },
+          {
+            "label": "partitive",
+            "form": "menopaluuta"
+          },
+          {
+            "label": "illative",
+            "form": "menopaluuseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Yksi menopaluu Turkuun, kiitos.",
+            "spoken": "Yks menopaluu Turkuun, kiitos.",
+            "regional": null,
+            "gloss": "A return to Turku, please."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "menopaluu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "return ticket, return journey",
+            "accept": [
+              "return ticket, return journey"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Yksi menopaluu Turkuun, kiitos.",
+                "spoken": "Yks menopaluu Turkuun, kiitos.",
+                "regional": null,
+                "gloss": "A return to Turku, please."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ Turkuun.",
+            "cue": "menopaluu",
+            "gloss": "I bought a return to Turku."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "menopaluun",
+            "accept": [
+              "menopaluun"
+            ],
+            "reject": [
+              {
+                "text": "menopaluu",
+                "reason": "The thing you bought is a total object, and here it needs *-n*."
+              }
+            ],
+            "lemma": "menopaluu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*menopaluu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin menopaluun Turkuun.",
+                "spoken": "Mä ostin menopaluun Turkuun.",
+                "regional": null,
+                "gloss": "I bought a return to Turku."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.lipuntarkastaja",
+      "kind": "word",
+      "lemma": "lipuntarkastaja",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "ticket inspector",
+      "detail": {
+        "nuance": "Whoever travels without a valid ticket has to pay a penalty fare, *tarkastusmaksu*.",
+        "spoken": "lipuntarkastaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lipuntarkastajan"
+          },
+          {
+            "label": "partitive",
+            "form": "lipuntarkastajaa"
+          },
+          {
+            "label": "illative",
+            "form": "lipuntarkastajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Näytin lipun lipuntarkastajalle.",
+            "spoken": "Mä näytin lipun tarkastajalle.",
+            "regional": null,
+            "gloss": "I showed the ticket to the inspector."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Näytin lipun ___.",
+            "cue": "lipuntarkastaja",
+            "gloss": "I showed the ticket to the inspector."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lipuntarkastajalle",
+            "accept": [
+              "lipuntarkastajalle",
+              "tarkastajalle"
+            ],
+            "reject": [
+              {
+                "text": "lipuntarkastajaa",
+                "reason": "The ticket is the object. The person you show it to is in *-lle*."
+              }
+            ],
+            "lemma": "lipuntarkastaja",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*lipuntarkastaja*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Näytin lipun lipuntarkastajalle.",
+                "spoken": "Mä näytin lipun tarkastajalle.",
+                "regional": null,
+                "gloss": "I showed the ticket to the inspector."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "lipuntarkastaja",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "ticket inspector",
+            "accept": [
+              "ticket inspector"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Näytin lipun lipuntarkastajalle.",
+                "spoken": "Mä näytin lipun tarkastajalle.",
+                "regional": null,
+                "gloss": "I showed the ticket to the inspector."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.paatepysakki",
+      "kind": "word",
+      "lemma": "päätepysäkki",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "last stop, terminus",
+      "detail": {
+        "nuance": "From *pää*, end. The driver may take a break there, and everybody gets off.",
+        "spoken": "päätepysäkki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päätepysäkin"
+          },
+          {
+            "label": "partitive",
+            "form": "päätepysäkkiä"
+          },
+          {
+            "label": "illative",
+            "form": "päätepysäkkiin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nukahdin ja heräsin vasta päätepysäkillä.",
+            "spoken": "Mä nukahdin ja heräsin vasta päätepysäkillä.",
+            "regional": null,
+            "gloss": "I fell asleep and only woke up at the last stop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nukahdin ja heräsin vasta ___.",
+            "cue": "päätepysäkki",
+            "gloss": "I fell asleep and only woke up at the last stop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päätepysäkillä",
+            "accept": [
+              "päätepysäkillä"
+            ],
+            "reject": [
+              {
+                "text": "päätepysäkille",
+                "reason": "*Herätä* asks where you are when you wake: *-llä*."
+              }
+            ],
+            "lemma": "päätepysäkki",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*päätepysäkki*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nukahdin ja heräsin vasta päätepysäkillä.",
+                "spoken": "Mä nukahdin ja heräsin vasta päätepysäkillä.",
+                "regional": null,
+                "gloss": "I fell asleep and only woke up at the last stop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "päätepysäkki",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "last stop, terminus",
+            "accept": [
+              "last stop, terminus"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nukahdin ja heräsin vasta päätepysäkillä.",
+                "spoken": "Mä nukahdin ja heräsin vasta päätepysäkillä.",
+                "regional": null,
+                "gloss": "I fell asleep and only woke up at the last stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kulkea",
+      "kind": "word",
+      "lemma": "kulkea",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to go, to run (of traffic)",
+      "detail": {
+        "nuance": "What buses, roads and people do along a way. *Junat eivät kulje* means that there are no trains.",
+        "spoken": "kulkea",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kuljen"
+          },
+          {
+            "label": "I, past",
+            "form": "kuljin"
+          },
+          {
+            "label": "gradation",
+            "form": "k : j"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuljen samaa reittiä joka päivä.",
+            "spoken": "Mä kuljen samaa reittiä joka päivä.",
+            "regional": null,
+            "gloss": "I go the same way every day."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ samaa reittiä joka päivä.",
+            "cue": "kulkea, minä",
+            "gloss": "I go the same way every day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuljen",
+            "accept": [
+              "kuljen"
+            ],
+            "reject": [
+              {
+                "text": "kulken",
+                "reason": "In a closed syllable the *k* between *l* and *e* becomes *j*."
+              }
+            ],
+            "lemma": "kulkea",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*kulkea*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuljen samaa reittiä joka päivä.",
+                "spoken": "Mä kuljen samaa reittiä joka päivä.",
+                "regional": null,
+                "gloss": "I go the same way every day."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kulkeeko tämä bussi keskustan kautta?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Does this bus go through the centre?",
+            "accept": [
+              "Does this bus go through the centre?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kulkeeko tämä bussi keskustan kautta?",
+                "spoken": "Kulkeeks tää bussi keskustan kautta?",
+                "regional": null,
+                "gloss": "Does this bus go through the centre?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.peruttu",
+      "kind": "word",
+      "lemma": "peruttu",
+      "pos": "adjective",
+      "cefr": "B1.1",
+      "gloss": "cancelled",
+      "detail": {
+        "nuance": "The word on the departure board, from *perua*, to cancel. *Peruutettu* is just as good.",
+        "spoken": "peruttu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "perutun"
+          },
+          {
+            "label": "partitive",
+            "form": "peruttua"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Juna on peruttu.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The train has been cancelled."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "peruttu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "cancelled",
+            "accept": [
+              "cancelled"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juna on peruttu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The train has been cancelled."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lento on ___.",
+            "cue": "perua",
+            "gloss": "The flight has been cancelled."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "peruttu",
+            "accept": [
+              "peruttu",
+              "peruutettu"
+            ],
+            "reject": [
+              {
+                "text": "perunut",
+                "reason": "This would mean that the flight itself has cancelled something. For what is done to it you need the passive form."
+              }
+            ],
+            "lemma": "peruttu",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*perua*, passive past participle",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lento on peruttu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The flight has been cancelled."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.ruuhka",
+      "kind": "word",
+      "lemma": "ruuhka",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "traffic jam, congestion",
+      "detail": {
+        "nuance": "The rush hour is *ruuhka-aika*. Also of any place or time with too much at once: *jouluruuhka* in the shops.",
+        "spoken": "ruuhka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ruuhkan"
+          },
+          {
+            "label": "partitive",
+            "form": "ruuhkaa"
+          },
+          {
+            "label": "illative",
+            "form": "ruuhkaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Jäimme ruuhkaan.",
+            "spoken": "Me jäätiin ruuhkaan.",
+            "regional": null,
+            "gloss": "We got stuck in traffic."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Jäimme ___.",
+            "cue": "ruuhka",
+            "gloss": "We got stuck in traffic."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ruuhkaan",
+            "accept": [
+              "ruuhkaan"
+            ],
+            "reject": [
+              {
+                "text": "ruuhkassa",
+                "reason": "Good Finnish with *olla*: *olimme ruuhkassa*. *Jäädä* asks *mihin*."
+              }
+            ],
+            "lemma": "ruuhka",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*ruuhka*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jäimme ruuhkaan.",
+                "spoken": "Me jäätiin ruuhkaan.",
+                "regional": null,
+                "gloss": "We got stuck in traffic."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.reitti",
+      "kind": "word",
+      "lemma": "reitti",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "route",
+      "detail": {
+        "nuance": "An online journey planner is often called *reittiopas*. In the forest *reitti* is a marked trail.",
+        "spoken": "reitti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "reitin"
+          },
+          {
+            "label": "partitive",
+            "form": "reittiä"
+          },
+          {
+            "label": "illative",
+            "form": "reittiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä on nopein reitti keskustaan?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What’s the quickest way to the centre?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valitsimme toisen ___.",
+            "cue": "reitti",
+            "gloss": "We chose another route."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "reitin",
+            "accept": [
+              "reitin"
+            ],
+            "reject": [
+              {
+                "text": "reittin",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "reittiä",
+                "reason": "*Toisen* shows that the object is total, and the noun has the same ending."
+              }
+            ],
+            "lemma": "reitti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*reitti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitsimme toisen reitin.",
+                "spoken": "Me valittiin toinen reitti.",
+                "regional": null,
+                "gloss": "We chose another route."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.eksya",
+      "kind": "word",
+      "lemma": "eksyä",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to get lost",
+      "detail": {
+        "nuance": "Of people and animals. A thing that is lost is *kadonnut* or *hukassa*.",
+        "spoken": "eksyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "eksyn"
+          },
+          {
+            "label": "I, past",
+            "form": "eksyin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Eksyimme metsään.",
+            "spoken": "Me eksyttiin metsään.",
+            "regional": null,
+            "gloss": "We got lost in the forest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Eksyimme ___.",
+            "cue": "metsä",
+            "gloss": "We got lost in the forest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "metsään",
+            "accept": [
+              "metsään"
+            ],
+            "reject": [
+              {
+                "text": "metsässä",
+                "reason": "Good Finnish for losing your way while already in the forest. The usual pattern with *eksyä* is *mihin*, and the card asks for that."
+              }
+            ],
+            "lemma": "metsä",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*metsä*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Eksyimme metsään.",
+                "spoken": "Me eksyttiin metsään.",
+                "regional": null,
+                "gloss": "We got lost in the forest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olen eksyksissä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m lost.",
+            "accept": [
+              "I’m lost."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen eksyksissä.",
+                "spoken": "Mä oon eksyksissä.",
+                "regional": null,
+                "gloss": "I’m lost."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.suojatie",
+      "kind": "word",
+      "lemma": "suojatie",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "pedestrian crossing",
+      "detail": {
+        "nuance": "Literally ‘shelter road’. A driver has to give way to somebody who is on it or about to step onto it.",
+        "spoken": "suojatie",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "suojatien"
+          },
+          {
+            "label": "partitive",
+            "form": "suojatietä"
+          },
+          {
+            "label": "illative",
+            "form": "suojatiehen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ylitä katu suojatietä pitkin.",
+            "spoken": "Mee kadun yli suojatietä pitkin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Cross the street on the pedestrian crossing."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ylitä katu ___ pitkin.",
+            "cue": "suojatie",
+            "gloss": "Cross the street on the pedestrian crossing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suojatietä",
+            "accept": [
+              "suojatietä"
+            ],
+            "reject": [
+              {
+                "text": "suojatien",
+                "reason": "*Pitkin*, along, takes the partitive."
+              }
+            ],
+            "lemma": "suojatie",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*suojatie*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ylitä katu suojatietä pitkin.",
+                "spoken": "Mee kadun yli suojatietä pitkin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Cross the street on the pedestrian crossing."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "suojatie",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "pedestrian crossing",
+            "accept": [
+              "pedestrian crossing"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ylitä katu suojatietä pitkin.",
+                "spoken": "Mee kadun yli suojatietä pitkin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Cross the street on the pedestrian crossing."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.ylittaa",
+      "kind": "word",
+      "lemma": "ylittää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to cross; to exceed",
+      "detail": {
+        "nuance": "Cross a street or a border, exceed a limit or a budget. In speech *mennä yli* is usual for a street.",
+        "spoken": "ylittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "ylitän"
+          },
+          {
+            "label": "I, past",
+            "form": "ylitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ylitimme rajan aamulla.",
+            "spoken": "Me ylitettiin raja aamulla.",
+            "regional": null,
+            "gloss": "We crossed the border in the morning."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ rajan aamulla.",
+            "cue": "ylittää, me",
+            "gloss": "We crossed the border in the morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ylitimme",
+            "accept": [
+              "ylitimme"
+            ],
+            "reject": [
+              {
+                "text": "ylitettiin",
+                "reason": "In speech this goes with *me*. The standard form ends in *-mme*."
+              },
+              {
+                "text": "ylitämme",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "ylittää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*ylittää*, we, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ylitimme rajan aamulla.",
+                "spoken": "Me ylitettiin raja aamulla.",
+                "regional": null,
+                "gloss": "We crossed the border in the morning."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ylittää",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to cross; to exceed",
+            "accept": [
+              "to cross; to exceed"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ylitimme rajan aamulla.",
+                "spoken": "Me ylitettiin raja aamulla.",
+                "regional": null,
+                "gloss": "We crossed the border in the morning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.pysakoida",
+      "kind": "word",
+      "lemma": "pysäköidä",
+      "pos": "verb, type 2",
+      "cefr": "B1.1",
+      "gloss": "to park",
+      "detail": {
+        "nuance": "The word of signs and laws. In speech *parkkeerata*.",
+        "spoken": "parkkeerata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "pysäköin"
+          },
+          {
+            "label": "I, past",
+            "form": "pysäköin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tähän ei saa pysäköidä.",
+            "spoken": "Tähän ei saa parkkeerata.",
+            "regional": null,
+            "gloss": "You can’t park here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ei saa pysäköidä.",
+            "cue": "tämä",
+            "gloss": "You can’t park here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tähän",
+            "accept": [
+              "tähän",
+              "tässä"
+            ],
+            "reject": [
+              {
+                "text": "täällä",
+                "reason": "Good Finnish for the whole area, ‘around here’. The card asks for a form of *tämä*."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tähän ei saa pysäköidä.",
+                "spoken": "Tähän ei saa parkkeerata.",
+                "regional": null,
+                "gloss": "You can’t park here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pysäköinti kielletty",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "No parking",
+            "accept": [
+              "No parking"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pysäköinti kielletty.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "No parking."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kyyti",
+      "kind": "word",
+      "lemma": "kyyti",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "lift, ride",
+      "detail": {
+        "nuance": "*Kyydissä* is on board, and *nousta kyytiin* is to get on or in.",
+        "spoken": "kyyti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kyydin"
+          },
+          {
+            "label": "partitive",
+            "form": "kyytiä"
+          },
+          {
+            "label": "illative",
+            "form": "kyytiin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarvitsetko kyydin asemalle?",
+            "spoken": "Tarviitsä kyydin asemalle?",
+            "regional": null,
+            "gloss": "Do you need a lift to the station?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarvitsetko ___ asemalle?",
+            "cue": "kyyti",
+            "gloss": "Do you need a lift to the station?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kyydin",
+            "accept": [
+              "kyydin",
+              "kyytiä"
+            ],
+            "reject": [
+              {
+                "text": "kyytin",
+                "reason": "*-n* closes the syllable, so *t* becomes *d*."
+              }
+            ],
+            "lemma": "kyyti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kyyti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarvitsetko kyydin asemalle?",
+                "spoken": "Tarviitsä kyydin asemalle?",
+                "regional": null,
+                "gloss": "Do you need a lift to the station?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kyyti",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "lift, ride",
+            "accept": [
+              "lift, ride"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarvitsetko kyydin asemalle?",
+                "spoken": "Tarviitsä kyydin asemalle?",
+                "regional": null,
+                "gloss": "Do you need a lift to the station?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.perilla",
+      "kind": "word",
+      "lemma": "perillä",
+      "pos": "adverb",
+      "cefr": "B1.1",
+      "gloss": "there, at one’s destination",
+      "detail": {
+        "nuance": "Being there, at the end of the way. Getting there is *päästä perille*. In another use, *olla perillä jostakin* is to know about something.",
+        "spoken": "perillä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olemme perillä kahdeksalta.",
+            "spoken": "Me ollaan perillä kaheksalta.",
+            "regional": null,
+            "gloss": "We’ll be there at eight."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olemme perillä kahdeksalta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We’ll be there at eight.",
+            "accept": [
+              "We’ll be there at eight."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemme perillä kahdeksalta.",
+                "spoken": "Me ollaan perillä kaheksalta.",
+                "regional": null,
+                "gloss": "We’ll be there at eight."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pääsimme perille.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We got there.",
+            "accept": [
+              "We got there."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pääsimme perille.",
+                "spoken": "Me päästiin perille.",
+                "regional": null,
+                "gloss": "We got there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.milta-raiteelta",
+      "kind": "phrase",
+      "lemma": "Miltä raiteelta juna lähtee?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Which platform does the train leave from?",
+      "detail": {
+        "nuance": "The two words have the same ending. In the reply it stays: *raiteelta kaksi*.",
+        "spoken": "Miltä raiteelta juna lähtee?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Miltä raiteelta juna lähtee?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Which platform does the train leave from?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ raiteelta juna lähtee?",
+            "cue": "mikä",
+            "gloss": "Which platform does the train leave from?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "miltä",
+            "accept": [
+              "miltä"
+            ],
+            "reject": [
+              {
+                "text": "mistä",
+                "reason": "Good Finnish alone: *mistä juna lähtee?* Before *raiteelta* the question word takes the same case, *-ltä*."
+              },
+              {
+                "text": "millä",
+                "reason": "This would go with *raiteella*, on which track."
+              }
+            ],
+            "lemma": "mikä",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*mikä*, ablative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miltä raiteelta juna lähtee?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Which platform does the train leave from?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.ei-linjalla",
+      "kind": "phrase",
+      "lemma": "ei linjalla",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "not in service",
+      "detail": {
+        "nuance": "What the front of a bus says when it is not taking passengers. *Linja* is a route.",
+        "spoken": "ei linjalla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Bussissa luki: ei linjalla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The sign on the bus said: not in service."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ei linjalla",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "not in service",
+            "accept": [
+              "not in service"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussissa luki: ei linjalla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The sign on the bus said: not in service."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tämä bussi ei ole ___.",
+            "cue": "linja",
+            "gloss": "This bus is not in service."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "linjalla",
+            "accept": [
+              "linjalla"
+            ],
+            "reject": [
+              {
+                "text": "linjassa",
+                "reason": "This is ‘in line, in a straight row’. A bus at work is ‘on’ its line: *-lla*."
+              }
+            ],
+            "lemma": "linja",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*linja*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä bussi ei ole linjalla.",
+                "spoken": "Tää bussi ei oo linjalla.",
+                "regional": null,
+                "gloss": "This bus is not in service."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.kavelymatkan-paassa",
+      "kind": "phrase",
+      "lemma": "kävelymatkan päässä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "within walking distance",
+      "detail": {
+        "nuance": "*Päässä* with a genitive measures a distance: *kilometrin päässä*, a kilometre away.",
+        "spoken": "kävelymatkan päässä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asema on kävelymatkan päässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The station is within walking distance."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kävelymatkan päässä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "within walking distance",
+            "accept": [
+              "within walking distance"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asema on kävelymatkan päässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The station is within walking distance."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asema on kilometrin ___.",
+            "cue": "pää",
+            "gloss": "The station is a kilometre away."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päässä",
+            "accept": [
+              "päässä"
+            ],
+            "reject": [
+              {
+                "text": "päällä",
+                "reason": "This is ‘on top of’. Distance is measured with *päässä*, ‘at the end of’."
+              }
+            ],
+            "lemma": "pää",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pää*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asema on kilometrin päässä.",
+                "spoken": "Asema on kilsan päässä.",
+                "regional": null,
+                "gloss": "The station is a kilometre away."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.vyohyke",
+      "kind": "word",
+      "lemma": "vyöhyke",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "zone",
+      "detail": {
+        "nuance": "In many city regions the price of a ticket depends on the zones you travel in. A time zone is *aikavyöhyke*.",
+        "spoken": "vyöhyke",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vyöhykkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "vyöhykettä"
+          },
+          {
+            "label": "illative",
+            "form": "vyöhykkeeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lentokenttä on eri vyöhykkeellä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The airport is in a different zone."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lentokenttä on eri ___.",
+            "cue": "vyöhyke",
+            "gloss": "The airport is in a different zone."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vyöhykkeellä",
+            "accept": [
+              "vyöhykkeellä"
+            ],
+            "reject": [
+              {
+                "text": "vyöhykeellä",
+                "reason": "Before most endings the word is *vyöhykkee-*, with a long *kk*."
+              },
+              {
+                "text": "vyöhykkeessä",
+                "reason": "You are ‘on’ a zone in Finnish: *-llä*."
+              }
+            ],
+            "lemma": "vyöhyke",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*vyöhyke*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lentokenttä on eri vyöhykkeellä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The airport is in a different zone."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vyöhyke",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "zone",
+            "accept": [
+              "zone"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lentokenttä on eri vyöhykkeellä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The airport is in a different zone."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.vuorovali",
+      "kind": "word",
+      "lemma": "vuoroväli",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "interval between departures",
+      "detail": {
+        "nuance": "*Vuoro* is one departure and *väli* a gap. In conversation people ask *kuinka usein se kulkee?*",
+        "spoken": "vuoroväli",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuorovälin"
+          },
+          {
+            "label": "partitive",
+            "form": "vuoroväliä"
+          },
+          {
+            "label": "illative",
+            "form": "vuoroväliin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kesällä vuoroväli on pidempi.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "In summer the service is less frequent."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuoroväli",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "interval between departures",
+            "accept": [
+              "interval between departures"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kesällä vuoroväli on pidempi.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "In summer the service is less frequent."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Bussit kulkevat kymmenen minuutin ___.",
+            "cue": "väli",
+            "gloss": "The buses run every ten minutes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "välein",
+            "accept": [
+              "välein"
+            ],
+            "reject": [
+              {
+                "text": "välillä",
+                "reason": "This is ‘between’, or ‘at times’. For ‘every ten minutes’ the word is *välein*."
+              }
+            ],
+            "lemma": "väli",
+            "features": {
+              "SIJAMUOTO": "keinonto",
+              "NUMBER": "plural"
+            },
+            "form": "*väli*, instructive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussit kulkevat kymmenen minuutin välein.",
+                "spoken": "Bussit kulkee kymmenen minuutin välein.",
+                "regional": null,
+                "gloss": "The buses run every ten minutes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.transport.poikkeusreitti",
+      "kind": "word",
+      "lemma": "poikkeusreitti",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "diversion, temporary route",
+      "detail": {
+        "nuance": "*Poikkeus* is an exception. A notice at the stop tells which stops are not in use.",
+        "spoken": "poikkeusreitti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "poikkeusreitin"
+          },
+          {
+            "label": "partitive",
+            "form": "poikkeusreittiä"
+          },
+          {
+            "label": "illative",
+            "form": "poikkeusreittiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Bussi ajaa poikkeusreittiä tietyön takia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bus is on a diversion because of roadworks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "poikkeusreitti",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "diversion, temporary route",
+            "accept": [
+              "diversion, temporary route"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussi ajaa poikkeusreittiä tietyön takia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The bus is on a diversion because of roadworks."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Bussi ajaa poikkeusreittiä ___ takia.",
+            "cue": "tietyö",
+            "gloss": "The bus is on a diversion because of roadworks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tietyön",
+            "accept": [
+              "tietyön",
+              "tietöiden"
+            ],
+            "reject": [
+              {
+                "text": "tietyötä",
+                "reason": "*Takia* takes the genitive."
+              }
+            ],
+            "lemma": "tietyö",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tietyö*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussi ajaa poikkeusreittiä tietyön takia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The bus is on a diversion because of roadworks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

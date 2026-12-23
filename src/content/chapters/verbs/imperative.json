@@ -1,0 +1,1103 @@
+{
+  "key": "fi.verbs.imperative",
+  "domain": "verbs",
+  "title": "The imperative",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "A command to one person is a bare stem: the *minä* form without its *-n*. A command to several people, or to someone you address politely as *te*, is built from the basic form and ends in *-kaa* or *-kää*. ‘Don’t’ is the verb of denial in its command form, *älä* or *älkää*.",
+    "sections": [
+      {
+        "heading": "One person, or several",
+        "text": "For one person, take the *minä* form and leave out the *-n*: *otan*, *ota*; *tulen*, *tule*. It is the same form as after *ei*. The *te* form is built on the basic form instead. In types 2 and 3 take off the last two letters, *juo-*, *tul-*. In the other types take off only the last vowel, *otta-*, *avat-*. Then add *-kaa* or *-kää*. The two forms can therefore differ in grade. Type 1 has *ota*, *ottakaa*; types 3, 4 and 6 go the other way: *kuuntele*, *kuunnelkaa*; *tapaa*, *tavatkaa*.",
+        "examples": [
+          {
+            "standard": "Soita minulle huomenna.",
+            "spoken": "Soita mulle huomenna.",
+            "regional": null,
+            "gloss": "Call me tomorrow."
+          },
+          {
+            "standard": "Sulkekaa ovi, kiitos.",
+            "spoken": "Laittakaa ovi kiinni, kiitos.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Please close the door."
+          }
+        ],
+        "table": {
+          "caption": "Commands",
+          "columns": [
+            {
+              "title": "Type",
+              "lang": "fi"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "sinä",
+              "lang": "fi"
+            },
+            {
+              "title": "te",
+              "lang": "fi"
+            },
+            {
+              "title": "sinä, denied",
+              "lang": "fi"
+            },
+            {
+              "title": "te, denied",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "puhua",
+              "puhu",
+              "puhu|kaa",
+              "älä puhu",
+              "älkää puhu|ko"
+            ],
+            [
+              "1",
+              "ottaa",
+              "ota",
+              "otta|kaa",
+              "älä ota",
+              "älkää otta|ko"
+            ],
+            [
+              "2",
+              "juoda",
+              "juo",
+              "juo|kaa",
+              "älä juo",
+              "älkää juo|ko"
+            ],
+            [
+              "2",
+              "tehdä",
+              "tee",
+              "teh|kää",
+              "älä tee",
+              "älkää teh|kö"
+            ],
+            [
+              "3",
+              "tulla",
+              "tule",
+              "tul|kaa",
+              "älä tule",
+              "älkää tul|ko"
+            ],
+            [
+              "3",
+              "mennä",
+              "mene",
+              "men|kää",
+              "älä mene",
+              "älkää men|kö"
+            ],
+            [
+              "4",
+              "avata",
+              "avaa",
+              "avat|kaa",
+              "älä avaa",
+              "älkää avat|ko"
+            ],
+            [
+              "5",
+              "valita",
+              "valitse",
+              "valit|kaa",
+              "älä valitse",
+              "älkää valit|ko"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Don’t",
+        "text": "With *älä* the main verb has the same form as in a command to one person. With *älkää* it ends in *-ko* or *-kö*, which here is not a question ending.",
+        "examples": [
+          {
+            "standard": "Älä koske siihen, se on kuuma.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t touch it, it’s hot."
+          },
+          {
+            "standard": "Älkää jättäkö laukkuja käytävälle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t leave bags in the corridor."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Let’s, and let him",
+        "text": "For ‘let’s’ everyday Finnish uses the passive: *syödään*, *lähdetään*. The older form in *-kaamme*, as in *menkäämme*, sounds solemn. There is also a third person, in *-koon* or *-köön* for one and *-koot* or *-kööt* for several: *tulkoon*, *tulkoot*. It lives on in wishes, in set phrases and in letting somebody do as they please.",
+        "examples": [
+          {
+            "standard": "Eläköön nuoripari!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Long live the newlyweds!"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Being polite",
+        "text": "Finnish has no one word for ‘please’. *Kiitos* at the end, *ole hyvä ja*, or a question in the conditional does the work. A bare command is normal between people who know each other, and is not rude in itself.",
+        "examples": [
+          {
+            "standard": "Olkaa hyvä ja odottakaa hetki.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Please wait a moment."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.negative",
+        "why": "*Älä* tells someone not to do something. *Et* states that they don’t: *et tule*, ‘you aren’t coming’."
+      },
+      {
+        "key": "fi.verbs.passive",
+        "why": "*Mennään!*, ‘let’s go’, is the passive form."
+      },
+      {
+        "key": "fi.object.total-forms",
+        "why": "A singular total object has no *-n* after a command: *avaa ikkuna*."
+      },
+      {
+        "key": "fi.verbs.conditional",
+        "why": "A request is often a question in the conditional: *voisitko auttaa?*"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.imperative.one-person",
+      "kind": "concept",
+      "lemma": "odottaa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "A command to one person",
+      "detail": {
+        "nuance": "Same form as after *ei*: *en odota*, *odota*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Odota tässä hetki.",
+            "spoken": "Oota tässä hetki.",
+            "regional": null,
+            "gloss": "Wait here a moment."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tässä hetki.",
+            "cue": "odottaa, sinä",
+            "gloss": "Wait here a moment."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "odota",
+            "accept": [
+              "odota"
+            ],
+            "reject": [
+              {
+                "text": "odotta",
+                "reason": "The form comes from *odotan*, with the weak *t*."
+              },
+              {
+                "text": "odottaa",
+                "reason": "This is the basic form, or the *hän* form."
+              },
+              {
+                "text": "oota",
+                "reason": "The spoken form of *odota*. This sentence is standard."
+              }
+            ],
+            "lemma": "odottaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*odottaa*, you, present, imperative",
+            "note": {
+              "text": "Take *odotan* and leave out the *-n*. Type 1 therefore has the weak grade here.",
+              "contrast": {
+                "a": "Odota!",
+                "aGloss": "Wait: one person",
+                "b": "Odottakaa!",
+                "bGloss": "Wait: several, or *te*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Odota tässä hetki.",
+                "spoken": "Oota tässä hetki.",
+                "regional": null,
+                "gloss": "Wait here a moment."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ikkuna, täällä on kuuma.",
+            "cue": "avata, sinä",
+            "gloss": "Open the window, it’s hot in here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avaa",
+            "accept": [
+              "avaa"
+            ],
+            "reject": [
+              {
+                "text": "avata",
+                "reason": "This is the basic form, ‘to open’."
+              },
+              {
+                "text": "avaan",
+                "reason": "This is ‘I open’. Without the *-n* it becomes a command."
+              }
+            ],
+            "lemma": "avata",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*avata*, command to *sinä*",
+            "note": {
+              "text": "In type 4 the command ends in the long vowel of *avaan*. The object *ikkuna* has no *-n* after a command.",
+              "contrast": {
+                "a": "Avaa ikkuna.",
+                "aGloss": "Open the window.",
+                "b": "Avaan ikkunan.",
+                "bGloss": "I’ll open the window."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avaa ikkuna, täällä on kuuma.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Open the window, it’s hot in here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.tule",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Type 3 commands",
+      "detail": {
+        "nuance": "In speech *tule* is *tuu* and *mene* is *mee*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tule tänne!",
+            "spoken": "Tuu tänne!",
+            "regional": null,
+            "gloss": "Come here!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tänne!",
+            "cue": "tulla, sinä",
+            "gloss": "Come here!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tule",
+            "accept": [
+              "tule"
+            ],
+            "reject": [
+              {
+                "text": "tulla",
+                "reason": "This is the basic form, ‘to come’."
+              },
+              {
+                "text": "tulee",
+                "reason": "This is the *hän* form."
+              },
+              {
+                "text": "tuu",
+                "reason": "The spoken form of *tule*. This sentence is standard."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*tulla*, you, present, imperative",
+            "note": {
+              "text": "*Tulen* without the *-n*. The *e* of the stem stays short.",
+              "contrast": {
+                "a": "Tule tänne!",
+                "aGloss": "Come here!",
+                "b": "Mene pois!",
+                "bGloss": "Go away!"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule tänne!",
+                "spoken": "Tuu tänne!",
+                "regional": null,
+                "gloss": "Come here!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.several",
+      "kind": "concept",
+      "lemma": "lukea",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "A command to several, or to te",
+      "detail": {
+        "nuance": "Also the polite form to one person addressed as *te*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulkaa sisään!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Come in!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sisään!",
+            "cue": "tulla, te",
+            "gloss": "Come in!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulkaa",
+            "accept": [
+              "tulkaa"
+            ],
+            "reject": [
+              {
+                "text": "tulekaa",
+                "reason": "There is no *e* here. *-Kaa* is added straight to *tul-*."
+              },
+              {
+                "text": "tule",
+                "reason": "This is for one person you call *sinä*."
+              },
+              {
+                "text": "tulette",
+                "reason": "This is the statement, ‘you come’."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*tulla*, you, plural, present, imperative",
+            "note": {
+              "text": "Take *-la* off *tulla* and add *-kaa*. After front vowels it is *-kää*: *menkää*.",
+              "contrast": {
+                "a": "Tule sisään!",
+                "aGloss": "Come in: one person",
+                "b": "Tulkaa sisään!",
+                "bGloss": "Come in: several, or *te*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulkaa sisään!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Come in!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ohjeet huolellisesti.",
+            "cue": "lukea, te",
+            "gloss": "Read the instructions carefully."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukekaa",
+            "accept": [
+              "lukekaa"
+            ],
+            "reject": [
+              {
+                "text": "luekaa",
+                "reason": "The *te* form is built on the basic form, so the *k* stays."
+              },
+              {
+                "text": "lue",
+                "reason": "This is for one person you call *sinä*."
+              },
+              {
+                "text": "luette",
+                "reason": "This is the statement, ‘you read’."
+              }
+            ],
+            "lemma": "lukea",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*lukea*, you, plural, present, imperative",
+            "note": {
+              "text": "In type 1 the *te* form keeps the strong grade of the basic form: *luke-*. The *sinä* form is weak: *lue*.",
+              "contrast": {
+                "a": "lue",
+                "aGloss": "read: one person, weak",
+                "b": "lukekaa",
+                "bGloss": "read: several, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lukekaa ohjeet huolellisesti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Read the instructions carefully."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.ala",
+      "kind": "word",
+      "lemma": "älä",
+      "pos": "verb of denial",
+      "cefr": "A2.1",
+      "gloss": "don’t (to one person)",
+      "detail": {
+        "nuance": "Part of the verb of denial. The plural is *älkää*.",
+        "spoken": "älä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Älä huoli!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t worry!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ huoli!",
+            "cue": null,
+            "gloss": "Don’t worry!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "älä",
+            "accept": [
+              "älä"
+            ],
+            "reject": [
+              {
+                "text": "ei",
+                "reason": "*Ei huoli* is a statement about somebody else. A command has its own form."
+              },
+              {
+                "text": "et",
+                "reason": "*Et* makes a statement, not a command. *Et huoli* would mean ‘you won’t accept it’."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "MOOD": "imperative"
+            },
+            "form": "verb of denial, command, *sinä*",
+            "note": {
+              "text": "The verb of denial has a command form of its own, *älä*, and the main verb looks as it does after *ei*.",
+              "contrast": {
+                "a": "Älä huoli!",
+                "aGloss": "Don’t worry!",
+                "b": "En ole huolissani.",
+                "bGloss": "I’m not worried."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Älä huoli!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t worry!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Älä ___ avaimia.",
+            "cue": "unohtaa",
+            "gloss": "Don’t forget the keys."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "unohda",
+            "accept": [
+              "unohda"
+            ],
+            "reject": [
+              {
+                "text": "unohta",
+                "reason": "The form comes from *unohdan*, with the weak *hd*."
+              },
+              {
+                "text": "unohdat",
+                "reason": "After *älä* there is no personal ending."
+              }
+            ],
+            "lemma": "unohtaa",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*unohtaa*, stem after *älä*, *ht→hd*",
+            "note": {
+              "text": "The same stem as in *unohdan* and *en unohda*. A denied command takes its object in the partitive: *avaimia*.",
+              "contrast": {
+                "a": "Älä unohda avaimia.",
+                "aGloss": "Don’t forget the keys.",
+                "b": "Ota avaimet mukaan.",
+                "bGloss": "Take the keys with you."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Älä unohda avaimia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t forget the keys."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.alkaa",
+      "kind": "word",
+      "lemma": "älkää",
+      "pos": "verb of denial",
+      "cefr": "A2.1",
+      "gloss": "don’t (to several, or to te)",
+      "detail": {
+        "nuance": "The verb that follows ends in *-ko* or *-kö*.",
+        "spoken": "älkää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Älkää menkö vielä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t go yet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Älkää ___ vielä.",
+            "cue": "mennä",
+            "gloss": "Don’t go yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "menkö",
+            "accept": [
+              "menkö"
+            ],
+            "reject": [
+              {
+                "text": "mene",
+                "reason": "This follows *älä*, to one person."
+              },
+              {
+                "text": "menkää",
+                "reason": "This is the positive command. After *älkää* the ending is *-kö*."
+              }
+            ],
+            "lemma": "mennä",
+            "features": {
+              "MOOD": "imperative",
+              "TENSE": "present_simple",
+              "NEGATIVE": "true"
+            },
+            "form": "*mennä*, form after *älkää*",
+            "note": {
+              "text": "Take *menkää* and change *-kää* into *-kö*. It is not a question.",
+              "contrast": {
+                "a": "Älä mene vielä.",
+                "aGloss": "Don’t go yet: one person",
+                "b": "Älkää menkö vielä.",
+                "bGloss": "Don’t go yet: several, or *te*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Älkää menkö vielä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t go yet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ puhuko yhtä aikaa.",
+            "cue": null,
+            "gloss": "Don’t all speak at once."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "älkää",
+            "accept": [
+              "älkää"
+            ],
+            "reject": [
+              {
+                "text": "älä",
+                "reason": "After *älä* the verb would be *puhu*."
+              },
+              {
+                "text": "ette",
+                "reason": "*Ette* makes a statement, and the verb would be *puhu*."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "MOOD": "imperative"
+            },
+            "form": "verb of denial, command, *te*",
+            "note": {
+              "text": "The *-ko* of *puhuko* shows that several people are being spoken to, or one as *te*.",
+              "contrast": {
+                "a": "älä puhu",
+                "aGloss": "don’t speak: one person",
+                "b": "älkää puhuko",
+                "bGloss": "don’t speak: several, or *te*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Älkää puhuko yhtä aikaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t all speak at once."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.ole-hyva",
+      "kind": "phrase",
+      "lemma": "ole hyvä ja",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "please (do something)",
+      "detail": {
+        "nuance": "Friendly in service situations, but it can sound sharp if you are annoyed. *Ole hyvä* on its own is ‘here you are’ or ‘you’re welcome’.",
+        "spoken": "ole hyvä ja",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ole hyvä ja istu.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Please sit down."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hyvä ja istukaa.",
+            "cue": "olla",
+            "gloss": "Please sit down."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "olkaa",
+            "accept": [
+              "olkaa"
+            ],
+            "reject": [
+              {
+                "text": "ole",
+                "reason": "This is for one person you call *sinä*. *Istukaa* shows that it is *te*."
+              },
+              {
+                "text": "olette",
+                "reason": "This is a statement, ‘you are’."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*olla*, you, plural, present, imperative",
+            "note": {
+              "text": "Both verbs are commands and both agree: *ole hyvä ja istu*, *olkaa hyvä ja istukaa*.",
+              "contrast": {
+                "a": "Ole hyvä ja istu.",
+                "aGloss": "to *sinä*",
+                "b": "Olkaa hyvä ja istukaa.",
+                "bGloss": "to *te*",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olkaa hyvä ja istukaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Please sit down."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ole hyvä!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Here you are! You’re welcome!",
+            "accept": [
+              "Here you are! You’re welcome!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Literally ‘be good’. To one person as *te* it is *olkaa hyvä*, and to several people *olkaa hyvä* or *olkaa hyvät*.",
+              "contrast": {
+                "a": "Ole hyvä!",
+                "aGloss": "when giving something, or after thanks",
+                "b": "Ole hyvä ja istu.",
+                "bGloss": "when asking for something",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tässä on kahvisi, ole hyvä!",
+                "spoken": "Tässä on sun kahvi, ole hyvä!",
+                "regional": null,
+                "gloss": "Here’s your coffee."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.lets",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Let’s",
+      "detail": {
+        "nuance": "In grammar this is the passive, in use a proposal.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mennään kotiin!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Let’s go home!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kotiin!",
+            "cue": "mennä",
+            "gloss": "Let’s go home!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mennään",
+            "accept": [
+              "mennään"
+            ],
+            "reject": [
+              {
+                "text": "menkäämme",
+                "reason": "The true first person plural command. It is right, but sounds solemn or biblical."
+              },
+              {
+                "text": "menemme",
+                "reason": "This is a statement, ‘we’re going’."
+              },
+              {
+                "text": "menkää",
+                "reason": "This tells others to go, without you."
+              }
+            ],
+            "lemma": "mennä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*mennä*, passive, present",
+            "note": {
+              "text": "‘Let’s’ is the passive form with no subject.",
+              "contrast": {
+                "a": "Mennään!",
+                "aGloss": "Let’s go!",
+                "b": "Menkää!",
+                "bGloss": "Go: several, or *te*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennään kotiin!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s go home!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.imperative.third-person",
+      "kind": "concept",
+      "lemma": "tehdä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Let him, let her",
+      "detail": {
+        "nuance": "The third person command ends in *-koon* or *-köön*. Here a singular total object keeps its *-n*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tehköön niin kuin haluaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Let him or her do as he or she likes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tehköön niin kuin haluaa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let him or her do as he or she likes.",
+            "accept": [
+              "Let him or her do as he or she likes."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tehdä*, third person command",
+            "note": {
+              "text": "Someone who is not being spoken to is allowed to go ahead, often with a shrug.",
+              "contrast": {
+                "a": "Tehkää niin kuin haluatte.",
+                "aGloss": "Do as you like.",
+                "b": "Tehköön niin kuin haluaa.",
+                "bGloss": "Let him or her do as he or she likes."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tehköön niin kuin haluaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let him or her do as he or she likes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

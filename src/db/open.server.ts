@@ -1,0 +1,166 @@
+/** Opening the database: one folder, one instance, one write queue, checked before use. */
+import { existsSync, statSync } from 'node:fs'
+import { join } from 'node:path'
+import type { Client } from '@libsql/client'
+import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
+import { backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind } from './backup.server'
+import { syncContent } from './content.server'
+import { modeFromEnv, resolveDataDir, type Mode } from './datadir.server'
+import { DataError, restoreCommands } from './errors.server'
+import { acquireLock } from './lock.server'
+import { connect, migrateAndCheck, migrationsFolder, pendingMigrations } from './migrate.server'
+
+export { DataError }
+
+/** `problem`, followed by what to do about it. */
+async function withAdvice(problem: string, dir: string, mode: Mode): Promise<DataError> {
+  const { list, restore } = restoreCommands(mode)
+  const copy = await newestCopy(dir)
+  const found = copy
+    ? `The newest copy is ${copy.name}, with ${copy.reviews} ${copy.reviews === 1 ? 'review' : 'reviews'}.`
+    : 'No copy that can be read was found.'
+  return new DataError(`${problem} ${found} Run \`${list}\` to see the copies, then \`${restore}\`.`)
+}
+
+const isDamage = (error: unknown): boolean =>
+  error instanceof Error && /SQLITE_(CORRUPT|NOTADB)/.test(`${(error as { code?: string }).code ?? ''} ${error.message}`)
+
+/** `contentDir` overrides the folder of supplied content, as VIRE_CONTENT_DIR does. */
+export type OpenOptions = { mode?: Mode; dir?: string; now?: number; contentDir?: string }
+
+export type Db = {
+  readonly mode: Mode
+  readonly dir: string
+  readonly client: Client
+  readonly orm: LibSQLDatabase
+  /** Runs writes one at a time. Makes the study day's backup before the first one. */
+  write<T>(now: number, work: () => Promise<T>): Promise<T>
+  backup(what: BackupKind, now: number): Promise<string>
+  restore(file: string, now: number): Promise<void>
+  /** Refreshes the start copy if anything was written since the last copy, then closes. */
+  close(now?: number): Promise<void>
+}
+
+export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
+  const mode = options.mode ?? modeFromEnv()
+  const dir = resolveDataDir(mode, options.dir)
+  const now = options.now ?? Date.now()
+  const release = acquireLock(dir)
+  const folder = migrationsFolder()
+
+  const start = async (): Promise<Client> => {
+    recoverRestore(dir)
+    const file = join(dir, DB_FILE)
+    const existed = existsSync(file) && statSync(file).size > 0
+    const missing = `There is no database in ${dir}, but there are copies of one. Vire will not start empty.`
+    // Before connecting, which would create the file.
+    if (!existed && hasCopies(dir)) throw await withAdvice(missing, dir, mode)
+    const damaged = `The database in ${dir} is damaged.`
+    let client: Client | undefined
+    try {
+      client = connect(file)
+      if (existed) {
+        const check = (await client.execute('PRAGMA quick_check')).rows
+        if (check.length !== 1 || check[0]?.quick_check !== 'ok') throw await withAdvice(damaged, dir, mode)
+      }
+      const { pending, hasData } = await pendingMigrations(client, folder)
+      if (!hasData && hasCopies(dir)) throw new DataError(missing)
+      await client.execute('PRAGMA journal_mode = WAL')
+      if (pending > 0 && hasData) await makeBackup(dir, { kind: 'change', reason: 'migration' }, now)
+      await migrateAndCheck(client, folder)
+      if (!hasDailyBackup(dir, now)) await makeBackup(dir, { kind: 'daily' }, now)
+      await makeBackup(dir, { kind: 'start' }, now)
+      return client
+    } catch (error) {
+      client?.close()
+      if (isDamage(error)) throw await withAdvice(damaged, dir, mode)
+      // The checks know what is wrong; only here is it known what to do about it.
+      if (error instanceof DataError && !error.message.includes(restoreCommands(mode).list)) throw await withAdvice(error.message, dir, mode)
+      throw error
+    }
+  }
+
+  let client: Client
+  try {
+    client = await start()
+  } catch (error) {
+    release()
+    throw error
+  }
+  let orm = drizzle(client)
+  let tail: Promise<unknown> = Promise.resolve()
+  let closed = false
+  /** Whether anything was written since the last copy. */
+  let unsaved = false
+
+  const copy = async (what: BackupKind, at: number): Promise<string> => {
+    const path = await makeBackup(dir, what, at)
+    unsaved = false
+    return path
+  }
+
+  /** The one queue through which every write and every copy goes. */
+  const queued = <T>(work: () => Promise<T>): Promise<T> => {
+    const run = tail.then(() => {
+      if (closed) throw new Error('The database is closed.')
+      return work()
+    })
+    tail = run.catch(() => undefined)
+    return run
+  }
+
+  let closing: Promise<void> | undefined
+
+  const db: Db = {
+    mode,
+    dir,
+    get client() {
+      return client
+    },
+    get orm() {
+      return orm
+    },
+    write: (at, work) =>
+      queued(async () => {
+        if (!hasDailyBackup(dir, at)) await copy({ kind: 'daily' }, at)
+        unsaved = true
+        return work()
+      }),
+    backup: (what, at) => queued(() => copy(what, at)),
+    restore: (file, at) =>
+      queued(async () => {
+        const source = backupPath(dir, file)
+        client.close()
+        try {
+          await restoreFiles(dir, source, folder, at)
+        } finally {
+          client = connect(join(dir, DB_FILE))
+          orm = drizzle(client)
+          unsaved = true
+        }
+      }),
+    close: (at = Date.now()) => (closing ??= shut(at)),
+  }
+
+  try {
+    await syncContent(db, now, options.contentDir)
+  } catch (error) {
+    // The sync is one transaction, so nothing is half done. Studying what is there beats not starting.
+    console.error('content: the supplied content could not be loaded:', error instanceof Error ? error.name : 'unknown error')
+  }
+  return db
+
+  async function shut(at: number): Promise<void> {
+    await queued(async () => {
+      try {
+        if (unsaved) await copy({ kind: 'start' }, at)
+      } catch (error) {
+        // The data is safe in the database itself, so closing goes on.
+        console.error('copy at close failed:', error instanceof Error ? error.name : 'unknown error')
+      }
+    })
+    closed = true
+    client.close()
+    release()
+  }
+}

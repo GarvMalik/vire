@@ -1,0 +1,518 @@
+key: fi.pack.food
+prefix: fi.food
+read: yes
+intro: Words for the kitchen, the recipe, the lunch queue and the restaurant table, with what you need to ask when something must not be in the food.
+
+# leipa | leipä | word | noun | A1.1 | bread
+nuance: The everyday kind is often dark rye bread, *ruisleipä*. One slice, with something on it, is also *leipä*: *söin kaksi leipää*.
+forms: genitive = leivän; partitive = leipää; illative = leipään; gradation = p : v
+ex: Syön aamulla leipää. | Mä syön aamulla leipää. | I eat bread in the morning.
+> typed | Syön aamulla ___. | leipää | leipä
+no: leivän = Good Finnish for one whole piece, ‘a sandwich’. Bread as a kind of food is in the partitive.
+no: leipä = The object of *syön* needs an ending.
+
+# maito | maito | word | noun | A1.1 | milk
+nuance: In the shop it comes as *rasvaton maito*, fat-free, *kevytmaito*, semi-skimmed, and *täysmaito*, whole.
+forms: genitive = maidon; partitive = maitoa; illative = maitoon; gradation = t : d
+ex: Otan kahviin maitoa. | Mä otan kahviin maitoa. | I take milk in my coffee.
+> typed | Otan kahviin ___. | maitoa | maito
+no: maidon = This would be the whole of some milk. An amount poured from more is in the partitive.
+no: maitoo = Right in speech, where the last two vowels run together. In the standard language it is *maitoa*.
+
+# juusto | juusto | word | noun | A1.2 | cheese
+forms: genitive = juuston; partitive = juustoa; illative = juustoon
+ex: Pidätkö juustosta? | ~ Tykkäätsä juustosta? | Do you like cheese?
+> typed | Pidätkö ___? | juustosta | juusto
+no: juustoa = *Pitää* in the sense ‘to like’ takes *-sta*.
+
+# voi | voi | word | noun | A1.2 | butter
+nuance: The same letters are ‘can’ in *hän voi*, and a sigh: *voi ei*, oh no. The sentence tells which.
+forms: genitive = voin; partitive = voita; illative = voihin
+ex: Laita leivän päälle voita. | - | Put some butter on the bread.
+> typed | Laita leivän päälle ___. | voita | voi
+is: singular
+no: voin = As a noun this is the genitive, and as a verb ‘I can’. Some butter is in the partitive.
+no: voia = The partitive of a one-syllable word has a *t*: *voita*, like *maata* and *työtä*.
+
+# kananmuna | kananmuna | word | noun | A1.2 | egg
+nuance: Literally ‘hen’s egg’. In speech and in many recipes simply *muna*.
+spoken: muna
+forms: genitive = kananmunan; partitive = kananmunaa; illative = kananmunaan
+ex: Keitä kaksi kananmunaa. | Keitä kaks munaa. | Boil two eggs.
+> typed | Keitä kaksi ___. | kananmunaa / munaa | kananmuna
+lemma: kananmuna
+no: kananmunat = After *kaksi* the noun is in the partitive singular.
+no: kananmunia = This is the partitive plural. After a number the noun is singular.
+
+# liha | liha | word | noun | A1.2 | meat
+nuance: Beef is *naudanliha* and pork *sianliha*. Chicken is *kana*, the same word as the bird.
+forms: genitive = lihan; partitive = lihaa; illative = lihaan
+ex: En syö lihaa. | Mä en syö lihaa. | I don’t eat meat.
+> typed | En syö ___. | lihaa | liha
+no: lihan = In a negative sentence the object is in the partitive.
+
+# jauheliha | jauheliha | word | noun | A2.2 | mince, minced meat
+nuance: From *jauhaa*, to grind. The label tells the animal: *naudan jauheliha* is beef, and with *sika* in the name there is pork in it.
+forms: genitive = jauhelihan; partitive = jauhelihaa; illative = jauhelihaan
+ex: Ostin puoli kiloa jauhelihaa. | Mä ostin puol kiloo jauhelihaa. | I bought half a kilo of mince.
+> typed | Ostin puoli kiloa ___. | jauhelihaa | jauheliha
+no: jauhelihan = After a measure such as *kiloa* the stuff is in the partitive.
+> flip
+
+# peruna | peruna | word | noun | A1.2 | potato
+nuance: The first new potatoes, *uudet perunat*, belong to midsummer. Mashed potato is *perunamuusi*.
+forms: genitive = perunan; partitive = perunaa; illative = perunaan
+ex: Syömme usein perunoita. | Me syödään usein perunoita. | We often eat potatoes.
+> typed | Syömme usein ___. | perunoita / perunaa | peruna
+no: perunia = Heard as well, but the usual form is *perunoita*.
+no: perunat = This would be all of certain potatoes. Potatoes in general are in the partitive plural.
+
+# vihannes | vihannes | word | noun | A2.1 | vegetable
+nuance: Above all what goes into a salad. Root vegetables are *juurekset*, and *kasvikset* covers them all, fruit and berries included.
+forms: genitive = vihanneksen; partitive = vihannesta; illative = vihannekseen
+ex: Syö paljon vihanneksia. | - | Eat a lot of vegetables.
+> typed | Syö paljon ___. | vihanneksia | vihannes
+no: vihannekset = After *paljon* the noun is in the partitive.
+no: vihanneita = The stem is *vihannekse-*, so the partitive plural is *vihanneksia*.
+
+# hedelma | hedelmä | word | noun | A1.2 | fruit
+nuance: Finnish counts fruit piece by piece, so ‘some fruit’ is plural.
+forms: genitive = hedelmän; partitive = hedelmää; illative = hedelmään
+ex: Pöydällä on hedelmiä. | - | There is some fruit on the table.
+> typed | Pöydällä on ___. | hedelmiä | hedelmä
+no: hedelmää = Said of fruit as a kind of food: *tarjolla on hedelmää*. For several pieces on a table the plural is usual.
+no: hedelmät = This would mean that the fruit is all there on the table, as a known set. ‘Some fruit’ is in the partitive.
+
+# marja | marja | word | noun | A2.1 | berry
+nuance: As a rule anyone may pick wild berries in the forest, whoever owns it, away from people’s yards. The commonest are *mustikka*, bilberry, and *puolukka*, lingonberry.
+forms: genitive = marjan; partitive = marjaa; illative = marjaan
+ex: Poimimme metsässä marjoja. | Me poimittiin metsässä marjoja. | We picked berries in the forest.
+> typed | Poimimme metsässä ___. | marjoja | marja
+no: marjat = This would be all the berries there were. An open amount is in the partitive plural.
+> flip | Kävimme eilen marjassa. | We went berry picking yesterday.
+instruction: What does this mean, and how is it used?
+ex: Kävimme eilen marjassa. | Me käytiin eilen marjassa. | We went berry picking yesterday.
+
+# sokeri | sokeri | word | noun | A1.2 | sugar
+forms: genitive = sokerin; partitive = sokeria; illative = sokeriin
+ex: Kahvissa on liikaa sokeria. | - | There is too much sugar in the coffee.
+> typed | Kahvissa on liikaa ___. | sokeria | sokeri
+no: sokeri = Words of amount such as *liikaa* take the partitive.
+
+# suola | suola | word | noun | A2.1 | salt
+nuance: The adjective is *suolainen*, salty. *Suolaista* on a café counter means savoury things, as against *makeaa*, sweet.
+forms: genitive = suolan; partitive = suolaa; illative = suolaan
+ex: Keitossa on vähän suolaa. | - | There is a little salt in the soup.
+> typed | Keitossa on vähän ___. | suolaa | suola
+no: suola = Words of amount such as *vähän* take the partitive.
+> flip | jotain suolaista | something savoury
+ex: Haluatko jotakin suolaista? | Haluutsä jotain suolasta? | Would you like something savoury?
+
+# jauho | jauho | word | noun | A2.2 | flour
+nuance: Mostly plural, *jauhot*. Wheat flour is *vehnäjauho* and rye flour *ruisjauho*.
+forms: genitive = jauhon; partitive = jauhoa; illative = jauhoon
+ex: Lisää jauhot vähitellen. | - | Add the flour gradually.
+> typed | Taikinaan tarvitaan lisää ___. | jauhoja / jauhoa | jauho
+no: jauhot = *Lisää*, more, takes the partitive.
+ex: Taikinaan tarvitaan lisää jauhoja. | - | The dough needs more flour.
+
+# kahvi | kahvi | word | noun | A1.1 | coffee
+nuance: *Mennä kahville* is to go for a coffee, and *olla kahvilla* to be having one. One cup in a café can be counted: *kaksi kahvia*.
+forms: genitive = kahvin; partitive = kahvia; illative = kahviin
+ex: Haluatko kupin kahvia? | Haluutsä kupin kahvii? | Would you like a cup of coffee?
+> typed | Haluatko kupin ___? | kahvia | kahvi
+no: kahvin = What the cup holds is in the partitive.
+> flip | Mennäänkö kahville? | Shall we go for a coffee?
+ex: Mennäänkö kahville? | Mennäänks kahville? | Shall we go for a coffee?
+
+# puuro | puuro | word | noun | A1.2 | porridge
+nuance: Usually of oats, *kaurapuuro*. Rice porridge, *riisipuuro*, belongs to Christmas.
+forms: genitive = puuron; partitive = puuroa; illative = puuroon
+ex: Lapset syövät puuroa marjojen kanssa. | Lapset syö puuroa marjojen kanssa. | The children eat porridge with berries.
+> typed | Lapset syövät ___ marjojen kanssa. | puuroa | puuro
+no: puuron = Good Finnish for eating up a certain bowl of porridge. A habit is in the partitive.
+
+# keitto | keitto | word | noun | A2.1 | soup
+nuance: Many lunch places serve pea soup, *hernekeitto*, on Thursdays, with a pancake after it. A broth is *liemi*, and a puréed soup is *sosekeitto*.
+forms: genitive = keiton; partitive = keittoa; illative = keittoon; gradation = tt : t
+ex: Haluatko lisää keittoa? | Haluutsä lisää keittoa? | Would you like some more soup?
+> typed | Haluatko lisää ___? | keittoa | keitto
+no: keiton = *Lisää*, more, takes the partitive.
+
+# mustamakkara | mustamakkara | word | noun | A2.2 | black sausage, a blood sausage from Tampere
+nuance: The city’s own dish, sold hot at market stalls and eaten with lingonberry jam. Both halves of the name usually take the ending: *mustaamakkaraa*.
+forms: genitive = mustanmakkaran; partitive = mustaamakkaraa; illative = mustaanmakkaraan
+ex: Mustaamakkaraa syödään puolukkahillon kanssa. | - | Black sausage is eaten with lingonberry jam.
+> typed | Mustaamakkaraa syödään ___ kanssa. | puolukkahillon | puolukkahillo
+no: puolukkahilloa = *Kanssa* takes the genitive.
+> flip
+
+# pahkina | pähkinä | word | noun | A2.2 | nut
+nuance: A peanut is *maapähkinä*, and an almond is *manteli*.
+forms: genitive = pähkinän; partitive = pähkinää; illative = pähkinään
+ex: Onko kakussa pähkinöitä? | Onks kakussa pähkinöitä? | Are there nuts in the cake?
+> typed | Onko kakussa ___? | pähkinöitä / pähkinää | pähkinä
+no: pähkinät = This would be certain nuts you both know of. Asking whether there are any, you use the partitive.
+
+# tuore | tuore | word | adjective | A2.2 | fresh
+nuance: Of food, and also of news. Juice squeezed from fruit is *tuoremehu*.
+forms: genitive = tuoreen; partitive = tuoretta
+ex: Ostin tuoretta leipää. | Mä ostin tuoretta leipää. | I bought some fresh bread.
+> typed | Ostin ___ leipää. | tuoretta | tuore
+no: tuore = The adjective takes the same case as its noun, *leipää*.
+no: tuorea = Adjectives in *-e* have *-tta* in the partitive: *tuoretta*.
+
+# raaka | raaka | word | adjective | B1.1 | raw; unripe
+nuance: The opposite of both is *kypsä*: cooked through, or ripe. The genitive is written with an apostrophe where the *k* was: *raa’an*.
+forms: genitive = raa’an; partitive = raakaa; gradation = k : ’
+ex: Älä syö raakaa kanaa. | - | Don’t eat raw chicken.
+> typed | Älä syö ___ kanaa. | raakaa | raaka
+no: raa’an = The adjective takes the same case as its noun, *kanaa*.
+> flip | Onko liha kypsää? | Is the meat cooked through?
+ex: Onko liha kypsää? | Onks liha kypsää? | Is the meat cooked through?
+
+# desilitra | desilitra | word | noun | A2.2 | decilitre, a tenth of a litre
+nuance: Finnish recipes measure flour, sugar and milk by volume, in *dl*. In speech *desi*.
+spoken: desi
+forms: genitive = desilitran; partitive = desilitraa; illative = desilitraan
+ex: Lisää kaksi desilitraa vettä. | Lisää kaks desiä vettä. | Add two decilitres of water.
+> typed | Lisää kaksi ___ vettä. | desilitraa | dl
+lemma: desilitra
+no: desilitrat = After *kaksi* the noun is in the partitive singular.
+no: desiä = Good spoken Finnish. The card asks for the full word.
+
+# ruokalusikka | ruokalusikka | word | noun | A2.2 | tablespoon
+nuance: In recipes *rkl*. A teaspoon, *teelusikka*, is *tl*. What the spoon holds is *ruokalusikallinen*, a spoonful.
+forms: genitive = ruokalusikan; partitive = ruokalusikkaa; illative = ruokalusikkaan; gradation = kk : k
+ex: Lisää kaksi ruokalusikallista öljyä. | Lisää kaks ruokalusikallista öljyä. | Add two tablespoonfuls of oil.
+> typed | Lisää kaksi ___ öljyä. | ruokalusikallista | ruokalusikallinen
+no: ruokalusikkaa = This is the spoons themselves, though many people say it of the amount too.
+> flip | 2 rkl sokeria | two tablespoonfuls of sugar
+
+# ripaus | ripaus | word | noun | B2.1 | a pinch
+nuance: As much as you can take between finger and thumb. Also figuratively: *ripaus huumoria*, a touch of humour.
+forms: genitive = ripauksen; partitive = ripausta; illative = ripaukseen
+ex: Lisää ripaus suolaa. | - | Add a pinch of salt.
+> typed | Lisää ripaus ___. | sokeria | sokeri
+no: sokerin = After a measure the stuff is in the partitive.
+ex: Lisää ripaus sokeria. | - | Add a pinch of sugar.
+> flip
+
+# pala | pala | word | noun | A2.1 | piece, bit
+nuance: A slice is *viipale* or, more informally, *siivu*.
+forms: genitive = palan; partitive = palaa; illative = palaan
+ex: Haluatko palan kakkua? | Haluutsä palan kakkua? | Would you like a piece of cake?
+> typed | Haluatko ___ kakkua? | palan | pala
+no: pala = One whole piece is a total object, and here it needs *-n*.
+no: palaa = This is the partitive, or the verb ‘burns’. One whole piece is a total object.
+> typed | Haluatko palan ___? | kakkua | kakku
+no: kakun = After a measure or a piece the stuff is in the partitive.
+
+# uuni | uuni | word | noun | A2.1 | oven
+nuance: The microwave is *mikroaaltouuni*, in speech *mikro*.
+forms: genitive = uunin; partitive = uunia; illative = uuniin
+ex: Laita vuoka uuniin. | - | Put the dish in the oven.
+> typed | Laita vuoka ___. | uuniin | uuni
+no: uunissa = This is where the dish already is. *Laittaa* asks *mihin*.
+
+# kattila | kattila | word | noun | A2.2 | saucepan, pot
+nuance: A frying pan is *paistinpannu*. Pots, pans and dishes together are *astiat*.
+forms: genitive = kattilan; partitive = kattilaa; illative = kattilaan
+ex: Kaada vesi kattilaan. | - | Pour the water into the saucepan.
+> typed | Kaada vesi ___. | kattilaan | kattila
+no: kattilalle = This would be onto the saucepan. The water goes inside: *mihin*.
+> flip
+
+# haarukka | haarukka | word | noun | A2.1 | fork
+nuance: Knives, forks and spoons together are *aterimet* or *ruokailuvälineet*.
+forms: genitive = haarukan; partitive = haarukkaa; illative = haarukkaan; gradation = kk : k
+ex: Saisinko toisen haarukan? | Saisinks mä toisen haarukan? | Could I have another fork?
+> typed | Saisinko toisen ___? | haarukan | haarukka
+no: haarukkan = *-n* closes the syllable, so *kk* weakens to *k*.
+
+# jaakaappi | jääkaappi | word | noun | A2.1 | fridge
+nuance: Literally ‘ice cupboard’. The freezer is *pakastin*.
+forms: genitive = jääkaapin; partitive = jääkaappia; illative = jääkaappiin; gradation = pp : p
+ex: Maito on jääkaapissa. | - | The milk is in the fridge.
+> typed | Laita maito ___. | jääkaappiin | jääkaappi
+no: jääkaapiin = The illative keeps the long *pp*.
+no: jääkaapissa = This is where the milk already is. *Laittaa* asks *mihin*.
+ex: Laita maito jääkaappiin. | - | Put the milk in the fridge.
+
+# aamupala | aamupala | word | noun | A2.1 | breakfast
+nuance: Literally ‘morning bite’. *Aamiainen* is the same meal, and the usual word in hotels.
+forms: genitive = aamupalan; partitive = aamupalaa; illative = aamupalaan
+ex: Syön aamupalan seitsemältä. | Mä syön aamupalan seittemältä. | I have breakfast at seven.
+> typed | Syön ___ puuroa. | aamupalaksi | aamupala
+no: aamupalana = This is ‘as breakfast’. What a food is eaten for is usually in *-ksi*.
+no: aamupalalle = This is where you go: *mennä aamupalalle*.
+ex: Syön aamupalaksi puuroa. | Mä syön aamupalaks puuroa. | I have porridge for breakfast.
+
+# tulinen | tulinen | word | adjective | B1.1 | hot, spicy
+nuance: From *tuli*, fire. *Kuuma* is hot to the touch, and *mausteinen* is spiced without necessarily burning.
+forms: genitive = tulisen; partitive = tulista
+ex: Ruoka on liian tulista. | - | The food is too spicy.
+> typed | Ruoka on liian ___. | tulista | tulinen
+no: tulinen = Possible, but less usual with *ruoka*. It suits one whole dish: *tämä pizza on tulinen*. Food as a stuff mostly takes the partitive, and the card asks for that.
+no: kuumaa = This is about temperature. The gloss is about spice.
+
+# keittaa | keittää | word | verb, type 1 | A2.1 | to boil, to cook in water; to make (coffee, tea)
+nuance: A person does it. What the water does is *kiehua*.
+forms: I, present = keitän; I, past = keitin; gradation = tt : t
+ex: Keitän perunoita. | Mä keitän perunoita. | I’m boiling some potatoes.
+> typed | ___ perunoita. | keitän | keittää, minä
+no: kiehun = This is from *kiehua*, to be boiling. That is what the water does.
+no: keittän = *-n* closes the syllable, so *tt* weakens to *t*.
+> flip | Vesi kiehuu. | The water is boiling.
+ex: Vesi kiehuu. | - | The water is boiling.
+
+# paistaa | paistaa | word | verb, type 1 | A2.1 | to fry; to bake, to roast; to shine
+nuance: In a pan it is frying and in the oven baking or roasting. The sun does it too: *aurinko paistaa*.
+forms: I, present = paistan; I, past = paistoin
+ex: Paistoin kalaa voissa. | Mä paistoin kalaa voissa. | I fried some fish in butter.
+> typed | ___ kalaa voissa. | paistoin | paistaa, minä
+no: paistin = This is a noun form, from *paisti*, a roast. The past has *-oi-*, as in *maksoin*.
+no: paistan = This is the present. The gloss is in the past.
+> flip | Paista uunissa puoli tuntia. | Bake in the oven for half an hour.
+ex: Paista uunissa puoli tuntia. | Paista uunissa puol tuntia. | Bake in the oven for half an hour.
+
+# leipoa | leipoa | word | verb, type 1 | A2.2 | to bake
+nuance: Of bread, buns and cakes, from mixing the dough on. *Pulla* is a sweet bun, often spiced with cardamom.
+forms: I, present = leivon; I, past = leivoin; gradation = p : v
+ex: Leivoin eilen pullaa. | Mä leivoin eilen pullaa. | I baked some buns yesterday.
+> typed | ___ eilen pullaa. | leivoin | leipoa, minä
+no: leipoin = *-in* closes the syllable, so *p* becomes *v*.
+no: leivon = This is the present. *Eilen* needs the past.
+
+# leikata | leikata | word | verb, type 4 | A2.2 | to cut
+nuance: With a knife or scissors. Also used of hair, grass, budgets and, in hospital, of operating on somebody.
+forms: I, present = leikkaan; I, past = leikkasin; gradation = k : kk
+ex: Leikkaa sipuli pieniksi paloiksi. | Leikkaa sipuli pieniks paloiks. | Cut the onion into small pieces.
+> typed | ___ sipuli pieniksi paloiksi. | leikkaa | leikata, sinä
+form: *leikata*, imperative, *k→kk*
+lemma: leikata
+features: PERSON=2 NUMBER=singular TENSE=present_simple MOOD=imperative
+no: leikaa = The basic form has the weak *k*. The personal forms and the imperative have the long *kk*.
+no: leikkaat = This tells what you do. A recipe uses the imperative, without *-t*.
+> typed | Leikkaa sipuli pieniksi ___. | paloiksi | pala
+no: palasiksi = Good Finnish, from *palanen*, a little piece. The card asks for *pala*.
+no: palat = What it is cut into is the result: *-ksi*.
+
+# sekoittaa | sekoittaa | word | verb, type 1 | A2.2 | to mix, to stir
+nuance: Also to mix things up: *sekoitan heidät aina*, I always confuse the two of them.
+spoken: sekottaa
+forms: I, present = sekoitan; I, past = sekoitin; gradation = tt : t
+ex: Sekoita jauhot ja sokeri. | Sekota jauhot ja sokeri. | Mix the flour and the sugar.
+> typed | ___ jauhot ja sokeri. | sekoita | sekoittaa, sinä
+no: sekoitta = The imperative has the weak grade: one *t*.
+no: sekota = Good spoken Finnish. In the standard language the *i* stays.
+
+# maistaa | maistaa | word | verb, type 1 | A2.2 | to taste, to try
+nuance: A person does it. The food itself *maistuu*: *keitto maistuu hyvältä*.
+forms: I, present = maistan; I, past = maistoin
+ex: Maistoin keittoa, mutta se oli liian kuumaa. | Mä maistoin keittoa, mut se oli liian kuumaa. | I tasted the soup, but it was too hot.
+> typed | ___ keittoa, mutta se oli liian kuumaa. | maistoin | maistaa, minä
+no: maistuin = This is from *maistua*, which is what the food does.
+no: maistan = This is the present. The gloss is in the past.
+
+# kuoria | kuoria | word | verb, type 1 | B1.1 | to peel
+nuance: *Kuori* alone is also the noun: a peel, a shell, a crust, or an envelope.
+forms: I, present = kuorin; I, past = kuorin
+ex: Kuori perunat ja keitä ne. | - | Peel the potatoes and boil them.
+> typed | Kuori ___ ja keitä ne. | perunat | peruna
+no: perunoita = This is ‘some potatoes’. *Ne* points back to the whole set: *-t*.
+no: peruna = This is one potato, and *ne* is plural.
+> flip
+
+# lisata | lisätä | word | verb, type 4 | A2.2 | to add
+nuance: In a recipe *lisää* is the imperative, ‘add’. The same form also means ‘more’: *lisää kahvia*.
+forms: I, present = lisään; I, past = lisäsin
+ex: Lisäsin lopuksi kerman. | Mä lisäsin lopuks kerman. | At the end I added the cream.
+> typed | ___ lopuksi kerman. | lisäsin | lisätä, minä
+no: lisätin = Type 4 verbs have *-si-* in the past: *lisäsin*.
+no: lisään = This is the present. The gloss is in the past.
+> flip | Saanko lisää? | Can I have some more?
+ex: Saanko lisää? | Saanks mä lisää? | Can I have some more?
+
+# lammittaa | lämmittää | word | verb, type 1 | A2.2 | to heat, to warm up
+nuance: You heat food, a house or the sauna. To become warm by itself is *lämmetä*.
+forms: I, present = lämmitän; I, past = lämmitin; gradation = tt : t
+ex: Lämmitin keiton mikrossa. | Mä lämmitin keiton mikrossa. | I heated the soup in the microwave.
+> typed | ___ keiton mikrossa. | lämmitin | lämmittää, minä
+no: lämpenin = This is from *lämmetä*, to get warm yourself. It cannot have the soup as its object.
+no: lämmitän = This is the present. The gloss is in the past.
+> flip | Lämmitetäänkö sauna? | Shall we heat the sauna?
+ex: Lämmitetäänkö sauna? | Lämmitetäänks sauna? | Shall we heat the sauna?
+
+# lounas | lounas | word | noun | A2.1 | lunch
+nuance: Eaten early by British habits, often around eleven. The board outside a restaurant says *lounas* with the hours. The same word is ‘south-west’.
+forms: genitive = lounaan; partitive = lounasta; illative = lounaaseen
+ex: Syön lounaan yhdeltätoista. | Mä syön lounaan yheltätoista. | I have lunch at eleven.
+> typed | Mennään ___. | lounaalle | lounas
+no: lounaaseen = A meal or a party that you go to is in *-lle*: *kahville*, *lounaalle*, *syntymäpäiville*.
+no: lounaalla = This is being at lunch. *Mennä* asks where to: *-lle*.
+ex: Mennään lounaalle. | - | Let’s go for lunch.
+
+# ruokalista | ruokalista | word | noun | A2.1 | menu
+nuance: *Lista* is a list. *Menu* is also used, often for a set of courses at one price.
+forms: genitive = ruokalistan; partitive = ruokalistaa; illative = ruokalistaan
+ex: Mitä ruokalistalla on tänään? | - | What’s on the menu today?
+> typed | Mitä ___ on tänään? | ruokalistalla | ruokalista
+no: ruokalistassa = Things are ‘on’ a list in Finnish too: *-lla*.
+
+# noutopoyta | noutopöytä | word | noun | B1.1 | buffet
+nuance: Literally ‘fetch table’. At lunch places you usually pay first and then take your own food, with salad, bread and something to drink.
+forms: genitive = noutopöydän; partitive = noutopöytää; illative = noutopöytään; gradation = t : d
+ex: Lounas haetaan noutopöydästä. | - | You get your lunch from the buffet.
+> typed | Lounas haetaan ___. | noutopöydästä / noutopöydältä | noutopöytä
+no: noutopöytästä = The ending closes the syllable, so *t* becomes *d*.
+> flip
+
+# annos | annos | word | noun | B1.1 | portion, dish; dose
+nuance: One plateful, or one dish on the menu. Of medicine it is a dose.
+forms: genitive = annoksen; partitive = annosta; illative = annokseen
+ex: Annokset ovat täällä isoja. | Annokset on täällä isoja. | The portions are big here.
+> typed | Otan tämän ___. | annoksen | annos
+no: annosen = The stem of *annos* is *annokse-*.
+no: annosta = *Tämän* shows that the object is total, and the noun has the same ending.
+ex: Otan tämän annoksen. | Mä otan tän annoksen. | I’ll have this dish.
+
+# kasvisruoka | kasvisruoka | word | noun | A2.2 | vegetarian food
+nuance: A person who eats it is *kasvissyöjä*. Without anything from animals it is *vegaaninen*, in speech *vegaani*.
+forms: genitive = kasvisruoan; partitive = kasvisruokaa; illative = kasvisruokaan; gradation = k : –
+ex: Onko teillä kasvisruokaa? | Onks teillä kasvisruokaa? | Do you have vegetarian food?
+> typed | Onko teillä ___? | kasvisruokaa | kasvisruoka
+no: kasvisruoan = This is the genitive. Asking whether there is any, you use the partitive.
+> flip | Olen kasvissyöjä. | I’m a vegetarian.
+ex: Olen kasvissyöjä. | Mä oon kasvissyöjä. | I’m a vegetarian.
+
+# laktoositon | laktoositon | word | adjective | A2.2 | lactose-free
+nuance: Marked *L* on menus. *VL* is *vähälaktoosinen*, low in lactose. Neither is safe for a milk allergy: for that the word is *maidoton*, milk-free, *M*.
+forms: genitive = laktoosittoman; partitive = laktoositonta
+ex: Ostin laktoositonta maitoa. | Mä ostin laktoositonta maitoa. | I bought some lactose-free milk.
+> typed | Ostin ___ maitoa. | laktoositonta | laktoositon
+no: laktoositon = The adjective takes the same case as its noun, *maitoa*.
+no: laktoosittoman = This is the genitive. It would go with *maidon*.
+> flip | Onko tämä maidoton? | Is this milk-free?
+ex: Onko tämä maidoton? | Onks tää maidoton? | Is this milk-free?
+
+# gluteeniton | gluteeniton | word | adjective | A2.2 | gluten-free
+nuance: Marked *G* on menus. The illness that makes it necessary is *keliakia*, coeliac disease.
+forms: genitive = gluteenittoman; partitive = gluteenitonta
+ex: Otan yhden gluteenittoman pullan. | Mä otan yhen gluteenittoman pullan. | I’ll have one gluten-free bun.
+> typed | Otan yhden ___ pullan. | gluteenittoman | gluteeniton
+no: gluteenitonin = Before most endings *-ton* becomes *-ttoma-*: *-ttoman*.
+no: gluteeniton = The adjective takes the same case as its noun, *pullan*.
+
+# sisaltaa | sisältää | word | verb, type 1 | B1.1 | to contain, to include
+nuance: The word of labels. In speech people ask *onko tässä maitoa?*
+forms: it = sisältää; it, past = sisälsi; gradation = lt : ll
+ex: Tuote ei sisällä pähkinää. | ~ Tässä ei oo pähkinää. | The product contains no nuts.
+> typed | Tuote ei ___ pähkinää. | sisällä | sisältää
+no: sisältää = After *ei* the verb loses its personal ending, and *lt* weakens to *ll*.
+no: sisältä = This is ‘from inside’. The verb after *ei* has *ll*.
+> flip | Saattaa sisältää pieniä määriä pähkinää. | May contain small amounts of nuts.
+ex: Saattaa sisältää pieniä määriä pähkinää. | - | May contain small amounts of nuts.
+
+# ainesosa | ainesosa | word | noun | B1.2 | ingredient, constituent
+nuance: The word on packages, where those that commonly cause allergies stand out from the rest, for example in bold. What you need for a recipe is *ainekset*.
+forms: genitive = ainesosan; partitive = ainesosaa; illative = ainesosaan
+ex: Tarkista ainesosat pakkauksesta. | ~ Kato ainesosat paketista. | Check the ingredients on the package.
+> typed | Tarkista ___ pakkauksesta. | ainesosat | ainesosa
+no: ainekset = Good Finnish, above all for what you need when you cook. The card asks for the word on labels.
+no: ainesosa = This is a single one. The gloss has the plural.
+> flip
+
+# nalka | nälkä | word | noun | A1.2 | hunger
+nuance: Finnish has hunger rather than being hungry: *minulla on nälkä*. Thirst works in the same way: *minulla on jano*.
+forms: genitive = nälän; partitive = nälkää; illative = nälkään; gradation = k : –
+ex: Minulla on nälkä. | Mulla on nälkä. | I’m hungry.
+> flip | Minulla on nälkä. | I’m hungry.
+> typed | Kuolen ___. | nälkään | nälkä
+no: nälästä = What somebody dies of is in the illative: *kuolla nälkään*.
+no: nälkä = The verb needs an ending on the cause: *mihin*.
+ex: Kuolen nälkään. | Mä kuolen nälkään. | I’m starving.
+
+# hyvaa-ruokahalua | Hyvää ruokahalua | phrase | - | A1.2 | Enjoy your meal
+nuance: Said when people start eating, also by the waiter. The answer is *kiitos*, or *kiitos samoin* to somebody who is eating too.
+ex: Hyvää ruokahalua! | - | Enjoy your meal!
+> typed | ___ ruokahalua! | hyvää | hyvä
+no: hyvä = Wishes such as this and *hyvää iltaa* are in the partitive.
+> flip
+
+# mita-saisi-olla | Mitä saisi olla? | phrase | - | A2.1 | What would you like?
+nuance: What the person behind a counter asks. You can answer *ottaisin* or *saisinko*, or just name the thing and add *kiitos*.
+ex: Mitä saisi olla? | - | What would you like?
+> flip
+> typed | ___ kahvin, kiitos. | ottaisin | ottaa, minä
+no: otan = Good Finnish and quite usual. The gloss says ‘I’d like’, so it is the conditional.
+no: ottaisi = This is ‘he or she would take’. The form for *minä* ends in *-n*.
+ex: Ottaisin kahvin, kiitos. | Mä ottasin kahvin, kiitos. | I’d like a coffee, please.
+
+# saisimmeko-laskun | Saisimmeko laskun? | phrase | - | A2.1 | Could we have the bill?
+nuance: Alone you say *saisinko laskun?* You may be asked back whether you pay together or separately: *yhdessä vai erikseen?*
+spoken: Saataisko me lasku?
+ex: Saisimmeko laskun? | Saataisko me lasku? | Could we have the bill?
+> typed | ___ laskun? | saisimmeko | saada, me
+no: saammeko = Good Finnish, and more direct, ‘can we have’. The gloss says ‘could’, so it is the conditional.
+no: saisinko = This is what you say when you are alone: ‘could I have’.
+> flip | Maksatteko yhdessä vai erikseen? | Are you paying together or separately?
+ex: Maksatteko yhdessä vai erikseen? | Maksatteks te yhessä vai erikseen? | Are you paying together or separately?
+
+# taalla-vai-mukaan | Syöttekö täällä vai otatteko mukaan? | phrase | - | A2.2 | Eat in or take away?
+nuance: Often cut down to *tähän vai mukaan?* The answers are *syön täällä* and *otan mukaan*.
+spoken: Syötteks te täällä vai otatteks te mukaan?
+ex: Syöttekö täällä vai otatteko mukaan? | Syötteks te täällä vai otatteks te mukaan? | Are you eating here or taking it away?
+> flip
+> typed | Syöttekö täällä vai ___ mukaan? | otatteko | ottaa, te
+no: ottatteko = *-tte* closes the syllable, so *tt* weakens to *t*.
+no: otatko = This is to one person, as *sinä*. *Syöttekö* is the form for *te*.
+
+# onko-maitoa | Onko tässä maitoa? | phrase | - | A2.1 | Is there milk in this?
+nuance: The quickest way to ask about anything you must avoid. For a dish on a list you can say *siinä*: *onko siinä pähkinää?*
+spoken: Onks tässä maitoa?
+ex: Onko tässä maitoa? | Onks tässä maitoa? | Is there milk in this?
+> typed | Onko ___ maitoa? | tässä | tämä
+no: tällä = What a food has inside it is in *-ssa*.
+no: tämä = This would ask whether the thing is milk: *onko tämä maitoa?* ‘In this’ is *tässä*.
+
+# allerginen-pahkinoille | Olen allerginen pähkinöille | phrase | - | A2.2 | I’m allergic to nuts
+nuance: The thing is in *-lle*. An allergy is *allergia*, and in speech one can say *en voi syödä pähkinää*, I can’t eat nuts.
+spoken: Mä oon allerginen pähkinöille
+ex: Olen allerginen pähkinöille. | Mä oon allerginen pähkinöille. | I’m allergic to nuts.
+> typed | Olen allerginen ___. | kalalle / kaloille | kala
+no: kalaan = English says ‘to’, but *allerginen* takes *-lle*.
+no: kalasta = *Allerginen* takes *-lle*. The cause of being ill can be in *-sta*: *tulin kipeäksi kalasta*.
+ex: Olen allerginen kalalle. | Mä oon allerginen kalalle. | I’m allergic to fish.
+> flip
+
+# parasta-ennen | parasta ennen | phrase | - | B1.1 | best before
+nuance: A date for quality: the food is often good after it. *Viimeinen käyttöpäivä*, on fresh meat and fish for example, is about safety, and after it the food should not be eaten.
+ex: Parasta ennen: katso kannesta. | - | Best before: see the lid.
+> flip
+> flip | viimeinen käyttöpäivä | use-by date
+ex: Kalan viimeinen käyttöpäivä on tänään. | - | The use-by date of the fish is today.
+
+# ojentaa-suolan | Voisitko ojentaa suolan? | phrase | - | B1.1 | Could you pass the salt?
+nuance: Finnish needs no separate ‘please’: the conditional is polite enough.
+spoken: Voisitsä ojentaa suolan?
+ex: Voisitko ojentaa suolan? | Voisitsä ojentaa suolan? | Could you pass the salt?
+> typed | Voisitko ojentaa ___? | suolan | suola
+no: suola = The salt is the object of *ojentaa*, and here it needs *-n*.
+no: suolaa = Good Finnish for ‘some salt’. The gloss is about the whole salt cellar.
+
+# minulle-riittaa | Minulle riittää, kiitos | phrase | - | A2.2 | That’s enough for me, thanks
+nuance: For stopping somebody who is filling your plate or cup.
+spoken: Mulle riittää, kiitos
+ex: Minulle riittää, kiitos. | Mulle riittää, kiitos. | That’s enough for me, thanks.
+> typed | ___ riittää, kiitos. | minulle | minä
+no: minulla = This is for having: *minulla on*. The person for whom something is enough is in *-lle*.
+> flip
+
+# kuuluuko-hintaan | Kuuluuko kahvi hintaan? | phrase | - | B1.1 | Is coffee included in the price?
+nuance: *Sisältyykö* is the more formal verb. A thing that is included *kuuluu hintaan*.
+spoken: Kuuluuks kahvi hintaan?
+ex: Kuuluuko kahvi hintaan? | Kuuluuks kahvi hintaan? | Is coffee included in the price?
+> typed | Kuuluuko kahvi ___? | hintaan | hinta
+no: hinnassa = English says ‘in’, but *kuulua* asks *mihin*.
+no: hintaa = This is the partitive. The illative has a long vowel and *-n*.

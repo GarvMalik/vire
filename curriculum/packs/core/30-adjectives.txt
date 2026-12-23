@@ -1,0 +1,494 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+
+# vanha | vanha | word | adjective | A1.1 | old
+nuance: Of people and of things. Also ‘former’, as in English: *vanha työpaikkani*, ‘my old job’.
+forms: genitive = vanhan; partitive = vanhaa
+ex: Asun vanhassa talossa. | Mä asun vanhassa talossa. | I live in an old house.
+> typed | Asun ___ talossa. | vanhassa | vanha
+no: vanha = An adjective takes the case of its noun. *Talossa* has *-ssa*, so *vanha* does too.
+> flip
+
+# nuori | nuori | word | adjective | A1.1 | young
+nuance: As a noun it is a teenager or a young adult, and *nuoret* is ‘young people’.
+forms: genitive = nuoren; partitive = nuorta
+ex: Veljeni on kolme vuotta nuorempi kuin minä. | Mun veli on kolme vuotta nuorempi ku mä. | My brother is three years younger than me.
+> typed | Veljeni on kolme vuotta ___ kuin minä. | nuorempi | nuori
+no: nuorimpi = The final *i* of *nuori* is *e* in the stem: *nuoren*, *nuorempi*.
+no: nuorin = This is ‘youngest’.
+
+# iso | iso | word | adjective | A1.1 | big
+nuance: The everyday word for size. *Suuri* belongs more to writing, and to abstract things such as *suuri ilo*, ‘a great joy’.
+forms: genitive = ison; partitive = isoa
+ex: Tampere on Pirkanmaan isoin kaupunki. | - | Tampere is the biggest city in Pirkanmaa.
+> typed | Tampere on Pirkanmaan ___ kaupunki. | isoin | iso
+is: superlative
+no: isompi = This is ‘bigger’, for one of two.
+no: suurin = Good Finnish, from *suuri*. The card asks for the form of *iso*.
+> flip
+
+# suuri | suuri | word | adjective | A1.2 | big, great
+nuance: Common in writing, and in set phrases also in speech. *Suurin osa* is ‘most’, with the rest in the elative: *suurin osa vieraista*.
+forms: genitive = suuren; partitive = suurta
+ex: Asumme suuressa kaupungissa. | ~ Me asutaan isossa kaupungissa. | We live in a big city.
+ex: Suurin osa vieraista tuli junalla. | - | Most of the guests came by train.
+> typed | Asumme ___ kaupungissa. | suuressa | suuri
+no: suurissa = This is plural and goes with *kaupungeissa*.
+no: isossa = Good Finnish, from *iso*. The card asks for the form of *suuri*.
+> flip | Suurin osa vieraista tuli junalla. | Most of the guests came by train.
+
+# pieni | pieni | word | adjective | A1.1 | small, little
+forms: genitive = pienen; partitive = pientä
+ex: Heillä on kaksi pientä lasta. | Niillä on kaks pientä lasta. | They have two small children.
+> typed | Heillä on kaksi ___ lasta. | pientä | pieni
+no: pienet = After *kaksi* the noun and its adjective are in the partitive singular.
+no: pieniä = This is the partitive plural. After a number the partitive is singular, like *lasta*.
+
+# pitka | pitkä | word | adjective | A1.2 | long; of a person, tall
+nuance: A tall person is *pitkä*, but a tall building is *korkea*. A tree can be either.
+forms: genitive = pitkän; partitive = pitkää
+ex: Jono on tänään pidempi kuin eilen. | Jono on tänään pidempi ku eilen. | The queue is longer today than yesterday.
+ex: Hän on pitkä ja laiha. | Se on pitkä ja laiha. | He or she is tall and thin.
+> typed | Jono on tänään ___ kuin eilen. | pidempi / pitempi | pitkä
+no: pitkempi = The comparative is irregular: *pidempi* or *pitempi*.
+no: pisin = This is ‘longest’.
+> flip | Hän on pitkä ja laiha. | He or she is tall and thin.
+
+# lyhyt | lyhyt | word | adjective | A1.2 | short
+nuance: Of length, of time and of a person’s height.
+forms: genitive = lyhyen; partitive = lyhyttä
+ex: Minulla on lyhyet hiukset. | Mulla on lyhyet hiukset. | I have short hair.
+> typed | Minulla on ___ hiukset. | lyhyet | lyhyt
+no: lyhyt = *Hiukset* is plural in Finnish, so the adjective is plural too.
+no: lyhyitä = This is the partitive plural. *Hiukset* is in the basic plural.
+
+# korkea | korkea | word | adjective | A1.2 | high, tall
+nuance: Of buildings, hills, prices and voices: *korkea hinta*, *korkea ääni*.
+spoken: korkee
+forms: genitive = korkean; partitive = korkeaa
+ex: Kiipesimme korkeaan torniin. | Me kiivettiin korkeeseen torniin. | We climbed up a high tower.
+> typed | Kiipesimme ___ torniin. | korkeaan | korkea
+no: korkeaa = This is the partitive. *Torniin* is illative, so the adjective needs the final *-n*.
+no: korkeassa = This is ‘in’, with no movement. *Torniin* is ‘into’.
+> flip
+
+# matala | matala | word | adjective | A2.1 | low; of water, shallow
+nuance: The opposite is *korkea*, but of water it is *syvä*, ‘deep’.
+forms: genitive = matalan; partitive = matalaa
+ex: Lapset uivat matalassa vedessä. | Lapset ui matalassa vedessä. | The children are swimming in shallow water.
+> typed | Lapset uivat ___ vedessä. | matalassa | matala
+no: matalalla = This is ‘low down’, as in *lentää matalalla*, ‘to fly low’. Here the ending follows *vedessä*.
+> flip
+
+# levea | leveä | word | adjective | A2.1 | wide, broad
+spoken: levee
+forms: genitive = leveän; partitive = leveää
+ex: Joki on täällä leveämpi kuin kaupungissa. | Joki on täällä leveempi ku kaupungissa. | The river is wider here than in the city.
+> typed | Joki on täällä ___ kuin kaupungissa. | leveämpi | leveä
+no: levempi = *Leveä* has three syllables and keeps its *ä*: *leveämpi*.
+no: leveempi = This is how it is said. Standard writing keeps both vowels: *leveä*, *leveämpi*.
+
+# kapea | kapea | word | adjective | A2.1 | narrow
+nuance: The opposite is *leveä*.
+spoken: kapee
+forms: genitive = kapean; partitive = kapeaa
+ex: Keskustassa on kapeita katuja. | - | There are narrow streets in the centre.
+> typed | Keskustassa on ___ katuja. | kapeita | kapea
+no: kapeat = This goes with *kadut*. *Katuja* is the partitive plural.
+no: kapeaa = This is singular and goes with *katua*.
+> flip
+
+# kylma | kylmä | word | adjective | A1.1 | cold
+nuance: For how a person feels, the pattern is *minulla on kylmä*. *Olen kylmä* describes a person with a cold nature.
+forms: genitive = kylmän; partitive = kylmää
+ex: Minulla on kylmä. | Mulla on kylmä. | I’m cold.
+ex: Helmikuu on usein vuoden kylmin kuukausi. | - | February is often the coldest month of the year.
+> flip | Minulla on kylmä. | I’m cold.
+rule: The person who feels cold or warm is in the adessive, as with *olla* for ‘have’.
+vs: Minulla on kylmä. | I’m cold. | Kahvi on kylmää. | The coffee is cold.
+> typed | Helmikuu on usein vuoden ___ kuukausi. | kylmin | kylmä
+is: superlative
+no: kylmempi = This is ‘colder’. Among all the months of the year it is the superlative.
+
+# kuuma | kuuma | word | adjective | A1.1 | hot
+nuance: Of weather, food and things. Hot in the sense of spicy is *tulinen*.
+forms: genitive = kuuman; partitive = kuumaa
+ex: Haluaisin kupin kuumaa teetä. | Mä haluisin kupin kuumaa teetä. | I’d like a cup of hot tea.
+> typed | Haluaisin kupin ___ teetä. | kuumaa | kuuma
+no: kuuman = This is the genitive, like *kupin*. The adjective belongs to *teetä*, which is partitive.
+> flip
+
+# lammin | lämmin | word | adjective | A1.2 | warm
+nuance: Of a person who feels warm: *minulla on lämmin*. The stem is *lämpimä-*.
+forms: genitive = lämpimän; partitive = lämmintä; gradation = mm : mp
+ex: Ota mukaan lämpimät vaatteet. | - | Take warm clothes with you.
+> typed | Ota mukaan ___ vaatteet. | lämpimät | lämmin
+no: lämpimiä = This is the partitive plural and goes with *vaatteita*.
+no: lämmimät = The basic form has *mm*, but the stem of the other cases has *mp*: *lämpimä-*.
+> flip
+
+# viilea | viileä | word | adjective | A2.1 | cool
+nuance: *Säilytä viileässä* is a common line on food packages.
+spoken: viilee
+forms: genitive = viileän; partitive = viileää
+ex: Nukun paremmin viileässä huoneessa. | Mä nukun paremmin viileessä huoneessa. | I sleep better in a cool room.
+> flip | Säilytä viileässä. | Keep in a cool place.
+ex: Säilytä viileässä. | - | Keep in a cool place.
+
+# huono | huono | word | adjective | A1.2 | bad, poor
+nuance: Of quality and of condition. The adverb is *huonosti*: *voin huonosti*, ‘I feel ill’.
+forms: genitive = huonon; partitive = huonoa
+ex: Hän on tänään huonolla tuulella. | Se on tänään huonolla tuulella. | He or she is in a bad mood today.
+> typed | Hän on tänään ___ tuulella. | huonolla | huono
+no: huonossa = *Tuulella* has *-lla*, so the adjective has it too.
+no: pahalla = Good Finnish, and it means the same. The card asks for the form of *huono*.
+> flip
+
+# kaunis | kaunis | word | adjective | A1.2 | beautiful
+forms: genitive = kauniin; partitive = kaunista
+ex: Löysin kirpputorilta kauniin maljakon. | Mä löysin kirppikseltä kauniin maljakon. | I found a beautiful vase at the flea market.
+> typed | Löysin kirpputorilta ___ maljakon. | kauniin | kaunis
+is: omanto
+no: kauniksen = The stem ends in a long vowel: *kaunii-*.
+no: kaunista = This is the partitive and goes with *maljakkoa*. Here one whole vase was found.
+
+# ruma | ruma | word | adjective | A2.1 | ugly
+forms: genitive = ruman; partitive = rumaa
+ex: En halua noin rumaa sohvaa. | Mä en haluu noin rumaa sohvaa. | I don’t want a sofa as ugly as that.
+> typed | En halua noin ___ sohvaa. | rumaa | ruma
+no: ruman = After a negative verb the object is partitive, and its adjective with it.
+> flip
+
+# helppo | helppo | word | adjective | A1.2 | easy
+nuance: The adverb is *helposti*, ‘easily’.
+forms: genitive = helpon; partitive = helppoa; gradation = pp : p
+ex: Tämä on helpoin tapa. | Tää on helpoin tapa. | This is the easiest way.
+> typed | Tämä on ___ tapa. | helpoin | helppo
+is: superlative
+no: helppoin = The ending *-in* closes the syllable, so *pp* weakens, as in *helpon*.
+no: helpompi = This is ‘easier’.
+> flip
+
+# vaikea | vaikea | word | adjective | A1.2 | difficult, hard
+nuance: With a verb: *häntä on vaikea ymmärtää*, ‘he or she is hard to understand’.
+spoken: vaikee
+forms: genitive = vaikean; partitive = vaikeaa
+ex: Nämä tehtävät ovat liian vaikeita. | Nää tehtävät on liian vaikeita. | These exercises are too difficult.
+> typed | Nämä tehtävät ovat liian ___. | vaikeita | vaikea
+no: vaikea = The subject is plural, so the adjective is plural too.
+no: vaikeat = Good Finnish, but less usual: it sums the exercises up as one set. After *olla* an ordinary plural subject mostly has the partitive plural.
+> flip | Häntä on vaikea ymmärtää. | He or she is hard to understand.
+ex: Häntä on vaikea ymmärtää. | Sitä on vaikee ymmärtää. | He or she is hard to understand.
+
+# kallis | kallis | word | adjective | A1.2 | expensive
+nuance: The opposite is *halpa*.
+forms: genitive = kalliin; partitive = kallista
+ex: Juna oli kalliimpi kuin bussi. | Juna oli kalliimpi ku bussi. | The train was more expensive than the bus.
+> typed | Juna oli ___ kuin bussi. | kalliimpi | kallis
+no: kallimpi = The stem has a long vowel: *kalliin*, *kalliimpi*.
+no: kallein = This is ‘the most expensive’.
+> flip
+
+# halpa | halpa | word | adjective | A1.2 | cheap
+nuance: Shops and advertisements prefer *edullinen*, ‘good value’, since *halpa* can also hint at poor quality.
+forms: genitive = halvan; partitive = halpaa; gradation = p : v
+ex: Löysin halvat lennot Riikaan. | Mä löysin halvat lennot Riikaan. | I found cheap flights to Riga.
+> typed | Löysin ___ lennot Riikaan. | halvat | halpa
+no: halpat = The plural *-t* closes the syllable, so *p* weakens to *v*.
+no: halpoja = This is the partitive plural and goes with *lentoja*.
+
+# nopea | nopea | word | adjective | A1.2 | fast, quick
+nuance: The adverb is *nopeasti*, ‘quickly’.
+spoken: nopee
+forms: genitive = nopean; partitive = nopeaa
+ex: Mikä on nopein reitti asemalle? | - | What is the quickest route to the station?
+> typed | Mikä on ___ reitti asemalle? | nopein | nopea
+is: superlative
+no: nopeain = The final *a* goes away before the *-in* of the superlative.
+no: nopeampi = This is ‘quicker’.
+> flip
+
+# hidas | hidas | word | adjective | A2.1 | slow
+nuance: The adverb is *hitaasti*, ‘slowly’.
+forms: genitive = hitaan; partitive = hidasta; gradation = d : t
+ex: En kestä näin hidasta nettiyhteyttä. | Mä en kestä näin hidasta nettiyhteyttä. | I can’t stand an internet connection as slow as this.
+> typed | En kestä näin ___ nettiyhteyttä. | hidasta | hidas
+no: hitaata = The partitive singular is made from the basic form: *hidas*, *hidasta*. The stem *hitaa-* is for the other cases.
+no: hitaan = This is the genitive. *Yhteyttä* is partitive.
+
+# vahva | vahva | word | adjective | A2.1 | strong
+forms: genitive = vahvan; partitive = vahvaa
+ex: Pidän vahvasta teestä. | Mä tykkään vahvasta teestä. | I like strong tea.
+> typed | Pidän ___ teestä. | vahvasta | vahva
+no: vahvaa = This is the partitive. *Pitää* in the sense ‘to like’ takes the elative, *-sta*, and the adjective follows its noun.
+> flip
+
+# heikko | heikko | word | adjective | A2.2 | weak
+nuance: Of ice it means ‘thin’, too weak to walk on. *Heikko jää* is a sign seen by lakes.
+forms: genitive = heikon; partitive = heikkoa; gradation = kk : k
+ex: Varokaa heikkoa jäätä! | - | Beware of thin ice!
+> typed | Varokaa ___ jäätä! | heikkoa | heikko
+no: heikon = This is the genitive. *Varoa* takes the partitive, as *jäätä* shows.
+> flip
+
+# raskas | raskas | word | adjective | A2.2 | heavy; hard, tiring
+nuance: Of work, a day or a meal as well as of weight. For weight alone *painava* is just as common. *Raskaana* is ‘pregnant’.
+forms: genitive = raskaan; partitive = raskasta
+ex: Autoin naapuria kantamaan raskaat kassit ylös. | Mä autoin naapuria kantaan raskaat kassit ylös. | I helped a neighbour carry the heavy bags upstairs.
+ex: Viikko oli raskas. | - | It was a hard week.
+> typed | Autoin naapuria kantamaan ___ kassit ylös. | raskaat | raskas
+no: raskat = The stem has a long vowel: *raskaan*, *raskaat*.
+> flip | Viikko oli raskas. | It was a hard week.
+
+# kevyt | kevyt | word | adjective | A2.1 | light, not heavy
+nuance: Not of colours or daylight: a light colour is *vaalea*, and a light room is *valoisa*.
+forms: genitive = kevyen; partitive = kevyttä
+ex: Syön yleensä kevyen lounaan. | Mä syön yleensä kevyen lounaan. | I usually have a light lunch.
+> typed | Syön yleensä ___ lounaan. | kevyen | kevyt
+no: kevyt = *Lounaan* has *-n*, so the adjective needs it too.
+no: kevyttä = This is the partitive and goes with *lounasta*.
+
+# taysi | täysi | word | adjective | A1.3 | full
+nuance: It declines like *uusi*: *täyden*, *täyttä*. After *olla* people mostly say *täynnä*, which never changes.
+forms: genitive = täyden; partitive = täyttä; gradation = t : d
+ex: Sain kokeesta täydet pisteet. | Mä sain kokeesta täydet pisteet. | I got full marks in the exam.
+> typed | Sain kokeesta ___ pisteet. | täydet | täysi
+no: täysit = *Täysi* goes like *uusi*, *uudet*: the plural is *täydet*.
+> flip | Bussi oli täynnä. | The bus was full.
+rule: *Täysi* mostly stands before a noun. For a bus, a glass or a room that has no space left, the usual word after *olla* is *täynnä*.
+vs: täysi lasi | a full glass | Lasi on täynnä. | The glass is full.
+ex: Bussi oli täynnä. | - | The bus was full.
+
+# tyhja | tyhjä | word | adjective | A1.3 | empty
+nuance: An empty seat that you may take is *vapaa*, ‘free’.
+forms: genitive = tyhjän; partitive = tyhjää
+ex: Vie tyhjät pullot kauppaan. | - | Take the empty bottles to the shop.
+> typed | Vie ___ pullot kauppaan. | tyhjät | tyhjä
+no: tyhjiä = This is the partitive plural and goes with *pulloja*.
+no: tyhjä = *Pullot* is plural, so the adjective is too.
+
+# puhdas | puhdas | word | adjective | A2.1 | clean
+forms: genitive = puhtaan; partitive = puhdasta; gradation = d : t
+ex: Onko meillä puhtaita pyyhkeitä? | Onks meillä puhtaita pyyhkeitä? | Do we have any clean towels?
+> typed | Onko meillä ___ pyyhkeitä? | puhtaita | puhdas
+no: puhdaita = The stem is *puhtaa-*, with a strong *t*.
+no: puhtaat = This goes with *pyyhkeet*. *Pyyhkeitä* is the partitive plural.
+> flip
+
+# likainen | likainen | word | adjective | A2.1 | dirty
+nuance: The opposite is *puhdas*.
+spoken: likanen
+forms: genitive = likaisen; partitive = likaista
+ex: Laita likaiset vaatteet pyykkikoriin. | Laita likaset vaatteet pyykkikoriin. | Put the dirty clothes in the laundry basket.
+> typed | Laita ___ vaatteet pyykkikoriin. | likaiset | likainen
+no: likainet = Words in *-nen* have *-se-* before the endings: *likaisen*, *likaiset*.
+no: likaisia = This is the partitive plural and goes with *vaatteita*.
+
+# marka | märkä | word | adjective | A2.1 | wet
+forms: genitive = märän; partitive = märkää; gradation = k : –
+ex: Älä istu märälle penkille! | - | Don’t sit on the wet bench!
+> typed | Älä istu ___ penkille! | märälle | märkä
+no: märkälle = The ending *-lle* closes the syllable, so *k* drops, as in *märän*.
+no: märällä = This is ‘on’, with no movement. *Penkille* is ‘onto’.
+> flip
+
+# kuiva | kuiva | word | adjective | A2.1 | dry
+forms: genitive = kuivan; partitive = kuivaa
+ex: Tämä pyyhe on kuivempi kuin tuo. | Tää pyyhe on kuivempi ku toi. | This towel is drier than that one.
+> typed | Tämä pyyhe on ___ kuin tuo. | kuivempi | kuiva
+no: kuivampi = In a word of two syllables the final *a* becomes *e* before *-mpi*, as in *vanhempi*.
+
+# valoisa | valoisa | word | adjective | A2.2 | light, bright, full of light
+nuance: Of rooms and of daylight. A lamp, a colour or the sun is *kirkas*.
+spoken: valosa
+forms: genitive = valoisan; partitive = valoisaa
+ex: Olohuone on asunnon valoisin huone. | Olohuone on asunnon valosin huone. | The living room is the brightest room in the flat.
+ex: Kesäkuussa on valoisaa melkein koko yön. | Kesäkuussa on valosaa melkein koko yön. | In June it’s light nearly all night.
+> typed | Olohuone on asunnon ___ huone. | valoisin | valoisa
+is: superlative
+no: valoisampi = This is ‘brighter’, for one of two.
+no: valoisain = The final *a* goes away before the *-in* of the superlative.
+> flip | Kesäkuussa on valoisaa melkein koko yön. | In June it’s light nearly all night.
+
+# pimea | pimeä | word | adjective | A1.3 | dark
+nuance: Of a lack of light. A dark colour is *tumma*. As a noun it is ‘the dark’.
+spoken: pimee
+forms: genitive = pimeän; partitive = pimeää
+ex: Lapsi pelkää pimeää. | Lapsi pelkää pimeetä. | The child is afraid of the dark.
+ex: Talvella tulee aikaisin pimeä. | Talvella tulee aikasin pimee. | It gets dark early in winter.
+> typed | Lapsi pelkää ___. | pimeää | pimeä
+no: pimeästä = English has ‘afraid of’. *Pelätä* takes the partitive.
+no: pimeä = *Pelätä* takes the partitive, so the word needs one more *ä*.
+> flip | Talvella tulee aikaisin pimeä. | It gets dark early in winter.
+
+# hiljainen | hiljainen | word | adjective | A2.1 | quiet
+nuance: The adverb *hiljaa* is used for keeping quiet: *ole hiljaa!*
+spoken: hiljanen
+forms: genitive = hiljaisen; partitive = hiljaista
+ex: Asumme hiljaisella kadulla. | Me asutaan hiljasella kadulla. | We live on a quiet street.
+> typed | Asumme ___ kadulla. | hiljaisella | hiljainen
+no: hiljaisessa = *Kadulla* has *-lla*, so the adjective has it too.
+> flip
+
+# aanekas | äänekäs | word | adjective | B1.1 | loud, noisy
+nuance: Of someone or something that makes a lot of noise. A loud voice is *kova ääni*, and a noisy place is *meluisa*.
+forms: genitive = äänekkään; partitive = äänekästä; gradation = k : kk
+ex: Meillä on äänekkäät naapurit. | - | We have noisy neighbours.
+> typed | Meillä on ___ naapurit. | äänekkäät | äänekäs
+no: äänekäät = The basic form has one *k*, but the stem is *äänekkää-*, with two.
+no: äänekkäitä = This is the partitive plural and goes with *naapureita*.
+
+# iloinen | iloinen | word | adjective | A1.3 | glad, cheerful
+near: onnellinen = Happy in a deeper and more lasting way. *Iloinen* is glad about something, or cheerful by nature.
+spoken: ilonen
+forms: genitive = iloisen; partitive = iloista
+ex: Hän näyttää iloiselta. | Se näyttää iloselta. | He or she looks cheerful.
+ex: Olen iloinen, että tulit. | Mä oon ilonen, että sä tulit. | I’m glad you came.
+> typed | Hän näyttää ___. | iloiselta | iloinen
+no: iloinen = English has a plain adjective after ‘look’. *Näyttää* needs *-lta*.
+no: iloisesti = This is the adverb ‘cheerfully’.
+> flip | Olen iloinen, että tulit. | I’m glad you came.
+
+# surullinen | surullinen | word | adjective | A2.1 | sad
+forms: genitive = surullisen; partitive = surullista
+ex: Kuulin eilen surullisen uutisen. | Mä kuulin eilen surullisen uutisen. | I heard a sad piece of news yesterday.
+> typed | Kuulin eilen ___ uutisen. | surullisen | surullinen
+no: surullista = This is the partitive and goes with *uutista*.
+> flip
+
+# vihainen | vihainen | word | adjective | A2.1 | angry
+nuance: The person you are angry with is in the allative: *vihainen minulle*.
+spoken: vihanen
+forms: genitive = vihaisen; partitive = vihaista
+ex: Miksi olet minulle vihainen? | Miks sä oot mulle vihanen? | Why are you angry with me?
+> typed | Miksi olet ___ vihainen? | minulle | minä
+no: minua = The partitive goes with the verb *vihata*, ‘to hate’. *Vihainen* takes *-lle*.
+no: minun = This is ‘my’. The person someone is angry with takes *-lle*.
+> flip
+
+# vasynyt | väsynyt | word | adjective | A1.3 | tired
+nuance: By origin the past participle of *väsyä*, ‘to get tired’, so the stem is *väsynee-*.
+spoken: väsyny
+forms: genitive = väsyneen; partitive = väsynyttä
+ex: Matkan jälkeen olimme kaikki väsyneitä. | Matkan jälkeen me oltiin kaikki väsyneitä. | After the journey we were all tired.
+> typed | Matkan jälkeen olimme kaikki ___. | väsyneitä | väsynyt
+no: väsynyt = This describes one person. *Olimme* is plural.
+no: väsyneet = Possible, but less usual: it describes the group as one. With *olimme* it can also be the verb, ‘we had got tired’. The usual form is the partitive plural.
+> flip
+
+# onnellinen | onnellinen | word | adjective | A2.1 | happy
+near: iloinen = Glad or cheerful at the moment. *Onnellinen* is said of being happy with one’s life.
+forms: genitive = onnellisen; partitive = onnellista
+ex: En ole koskaan ollut onnellisempi. | Mä en oo koskaan ollu onnellisempi. | I have never been happier.
+> typed | En ole koskaan ollut ___. | onnellisempi | onnellinen
+no: onnellinen = This is ‘happy’, with no comparison.
+no: onnellisin = This is ‘the happiest’.
+> flip
+
+# ystavallinen | ystävällinen | word | adjective | A2.1 | friendly, kind
+nuance: *Olisitko ystävällinen ja…* opens a very polite request, and it can also sound irritated.
+forms: genitive = ystävällisen; partitive = ystävällistä
+ex: Kiitos ystävällisestä palvelusta! | - | Thank you for the friendly service!
+> typed | Kiitos ___ palvelusta! | ystävällisestä | ystävällinen
+no: ystävällisen = What you give thanks for is in the elative, and the adjective agrees with *palvelusta*.
+no: ystävällisesti = This is the adverb ‘kindly’.
+
+# tarkea | tärkeä | word | adjective | A1.3 | important
+spoken: tärkee
+forms: genitive = tärkeän; partitive = tärkeää
+ex: Ota mukaan tärkeimmät paperit. | - | Take the most important papers with you.
+> typed | Ota mukaan ___ paperit. | tärkeimmät | tärkeä
+no: tärkeimpät = The plural *-t* closes the syllable, so *mp* weakens to *mm*.
+no: tärkeät = This is ‘the important papers’, with no superlative.
+> flip
+
+# tarpeellinen | tarpeellinen | word | adjective | B1.1 | necessary, needed
+near: välttämätön = Stronger: something that cannot be left out. *Tarpeellinen* is useful and needed.
+forms: genitive = tarpeellisen; partitive = tarpeellista
+ex: Täytä kaikki tarpeelliset tiedot. | - | Fill in all the necessary details.
+> typed | Täytä kaikki ___ tiedot. | tarpeelliset | tarpeellinen
+no: tarpeellisia = This is the partitive plural and goes with *tietoja*.
+no: tarpeellinen = *Tiedot* is plural, so the adjective is too.
+
+# mahdollinen | mahdollinen | word | adjective | B1.1 | possible
+nuance: *Mahdollisimman* before an adjective or adverb is ‘as … as possible’.
+forms: genitive = mahdollisen; partitive = mahdollista
+ex: Onko mahdollista maksaa myöhemmin? | Onks mahdollista maksaa myöhemmin? | Is it possible to pay later?
+> typed | Onko ___ maksaa myöhemmin? | mahdollista | mahdollinen
+no: mahdollinen = What is possible here is a verb, *maksaa*. In that pattern *mahdollinen* is in the partitive.
+no: mahdollisesti = This is the adverb ‘possibly’.
+> flip | Vastaa mahdollisimman pian. | Reply as soon as possible.
+ex: Vastaa mahdollisimman pian. | - | Reply as soon as possible.
+
+# varma | varma | word | adjective | A2.1 | sure, certain
+nuance: What you are sure of is in the elative: *varma siitä*. The adverbs differ: *varmasti* is ‘certainly’, *varmaan* only ‘probably’.
+forms: genitive = varman; partitive = varmaa
+ex: En ole siitä ihan varma. | Mä en oo siitä ihan varma. | I’m not quite sure about that.
+> typed | En ole ___ ihan varma. | siitä | se
+no: sitä = This is the partitive. *Varma* takes the elative, *-sta*.
+no: sen = This is the genitive. *Varma* takes the elative, *-sta*.
+> flip
+
+# selva | selvä | word | adjective | A1.3 | clear
+nuance: Alone, *selvä!* is ‘right’ or ‘got it’, the usual way to show that you have understood. Of a person it is also ‘sober’.
+forms: genitive = selvän; partitive = selvää
+ex: Selvä, nähdään kuudelta! | Selvä, nähään kuudelta! | Right, see you at six!
+ex: Sain heti selvän vastauksen. | Mä sain heti selvän vastauksen. | I got a clear answer at once.
+> flip | Selvä, nähdään kuudelta! | Right, see you at six!
+> typed | Sain heti ___ vastauksen. | selvän | selvä
+no: selvää = This is the partitive and goes with *vastausta*.
+no: selvästi = This is the adverb ‘clearly’.
+
+# tuttu | tuttu | word | adjective | A2.1 | familiar; as a noun, someone you know
+nuance: As a noun it is less close than *kaveri* and much less than *ystävä*.
+forms: genitive = tutun; partitive = tuttua; gradation = tt : t
+ex: Juhlissa oli paljon tuttuja. | - | There were a lot of people I knew at the party.
+> typed | Juhlissa oli paljon ___. | tuttuja | tuttu
+no: tuttua = This is singular. People can be counted, so *paljon* takes the plural.
+no: tutut = After *paljon* the word is in the partitive.
+> flip
+
+# outo | outo | word | adjective | A2.2 | strange, odd
+forms: genitive = oudon; partitive = outoa; gradation = t : d
+ex: Näin viime yönä oudon unen. | Mä näin viime yönä oudon unen. | I had a strange dream last night.
+> typed | Näin viime yönä ___ unen. | oudon | outo
+no: outon = The *-n* closes the syllable, so *t* weakens to *d*.
+no: outoa = This is the partitive and goes with *unta*.
+> flip
+
+# tavallinen | tavallinen | word | adjective | A2.1 | ordinary, usual
+nuance: The partitive before a comparative is ‘than usual’: *tavallista pidempi*. The adverb *tavallisesti* is ‘usually’.
+forms: genitive = tavallisen; partitive = tavallista
+ex: Kotimatka kesti tavallista kauemmin. | - | The journey home took longer than usual.
+> typed | Kotimatka kesti ___ kauemmin. | tavallista | tavallinen
+no: tavallisesti = This is ‘usually’.
+no: tavallinen = What you compare with stands in the partitive before the comparative.
+
+# erilainen | erilainen | word | adjective | A2.2 | different, not alike
+near: eri = ‘Another, separate’, and it never takes an ending: *eri huoneessa*. *Erilainen* says that two things are not alike.
+forms: genitive = erilaisen; partitive = erilaista
+ex: Siskoni ja minä olemme aika erilaisia. | Mun sisko ja mä ollaan aika erilaisia. | My sister and I are quite different.
+> typed | Siskoni ja minä olemme aika ___. | erilaisia / erilaiset | erilainen
+no: erilainen = Two people are described, so the adjective is plural.
+no: eri = This is ‘separate, not the same’, and stands before a noun: *eri talossa*.
+> flip | Asumme eri kaupungeissa. | We live in different cities.
+rule: *Eri* counts: not one city but two. *Erilainen* compares what things are like.
+vs: eri kaupungeissa | in different cities, not in the same one | erilaisissa kaupungeissa | in cities of different kinds
+ex: Asumme eri kaupungeissa. | Me asutaan eri kaupungeissa. | We live in different cities.
+
+# sama | sama | word | adjective | A1.2 | same
+nuance: *Sama kuin* is ‘the same as’. *Samanlainen* is ‘of the same kind, alike’.
+forms: genitive = saman; partitive = samaa
+ex: Olemme syntyneet samana vuonna. | Me ollaan synnytty samana vuonna. | We were born in the same year.
+> typed | Olemme syntyneet ___ vuonna. | samana | sama
+no: samassa = *Vuosi* has the essive here: *vuonna*. The adjective follows it.
+> flip
+
+# oma | oma | word | adjective | A1.2 | own
+nuance: With an owner in the genitive the standard noun has its suffix as usual: *minun oma huoneeni*.
+forms: genitive = oman; partitive = omaa
+ex: Lapsilla on omat huoneet. | - | The children have their own rooms.
+> typed | Lapsilla on ___ huoneet. | omat | oma
+no: oma = *Huoneet* is plural, so the adjective is too.
+> flip

@@ -1,0 +1,140 @@
+key: fi.verbs.future
+read: yes
+idea: Finnish has no future tense. The present covers now and later, and the rest of the sentence says which: a word such as *huomenna*, the situation, or an object that shows a finished result. Separate expressions exist for an intention, *aikoa*, and for a firm prediction, *tulla* with *-maan*, but most sentences about the future need neither.
+confused: fi.object.aspect | That chapter is about what the object’s case says. Here it is used only as a clue to the time.
+confused: fi.verbs.ma-infinitive | The form in *-maan* has many other uses, such as *mennä uimaan*.
+confused: fi.verbs.conditional | *Tulisin* is ‘I would come’, and *tulen* can be ‘I will come’.
+confused: fi.rections.infinitive | That chapter sorts out which verbs take *tehdä* and which *tekemään*.
+
+== The present is enough
+Use the present for plans, promises, timetables and offers. A time word is usual but not needed when the situation is clear: *soitan sinulle*, ‘I’ll call you’. The denied future is also the plain present: *en tule*.
+ex: Ensi viikolla matkustan Vaasaan. | Ens viikolla mä matkustan Vaasaan. | Next week I’m travelling to Vaasa.
+ex: Autan sinua, jos haluat. | Mä autan sua, jos sä haluut. | I’ll help you if you like.
+
+== The object can show the time
+A total object means that the whole thing gets done. With a verb in the present that has not happened yet, so the sentence usually points ahead. A partitive object leaves the time open: with nothing else in the sentence, it is most easily heard as ‘now’.
+table: One verb, two readings
+| Sentence | Object (en) | Usual reading (en)
+| Maksan laskun. | total | I’ll pay the bill.
+| Maksan laskua. | partitive | I’m paying the bill.
+| Korjaan pyörän. | total | I’ll repair the bike.
+| Korjaan pyörää. | partitive | I’m repairing the bike.
+ex: Siivoan ensin keittiön ja lepään sitten. | Mä siivoon ensin keittiön ja lepään sit. | First I’ll clean the kitchen, and then I’ll rest.
+
+== Intentions and predictions
+Choose one of these when the intention or the prediction is the point. *Tulla* with *-maan* or *-mään* states what will be the case, whatever anyone plans. It is common in news and forecasts, and is best avoided where the present will do.
+table: Beyond the present
+| Expression | Used for (en) | Example
+| aikoa tehdä | an intention | Aion levätä viikonloppuna.
+| meinata tehdä | an intention, everyday speech | Meinaan lähteä ajoissa.
+| on tarkoitus tehdä | a plan or an arrangement | On tarkoitus tavata kuudelta.
+| tulla tekemään | a firm prediction | Hinnat tulevat nousemaan.
+ex: Hinnat tulevat nousemaan ensi vuonna. | Hinnat tulee nousemaan ens vuonna. | Prices are going to rise next year.
+
+# plan | olla | concept | - | A2.2 | The present for a plan
+nuance: With *kohta* or *pian* the present is ‘in a moment’, ‘soon’.
+ex: Huomenna olen töissä. | Huomenna mä oon töissä. | I’ll be at work tomorrow.
+> typed | Huomenna ___ töissä. | olen | olla, minä
+no: olisin = This is ‘I would be’.
+no: tulen olemaan = Possible, but heavy for an ordinary working day. The present is enough.
+rule: *Huomenna* already places the sentence in the future, so the verb stays in the present.
+vs: Olen töissä. | I’m at work. | Huomenna olen töissä. | I’ll be at work tomorrow.
+> flip | Tulen kohta. | I’ll be there in a minute.
+rule: *Kohta* is ‘soon, in a moment’, and turns the present into the near future.
+vs: Tulen kohta. | I’ll be there in a minute. | Tulin juuri. | I just came.
+ex: Tulen kohta. | Mä tuun kohta. | I’ll be there in a minute.
+
+# question | tulla | concept | - | A2.2 | Asking about the future
+nuance: The question form is that of the present.
+ex: Milloin te tulette takaisin? | Millon te tuutte takas? | When will you be back?
+> typed | Milloin te ___ takaisin? | tulette | tulla
+no: tulitte = This is the past, ‘did you come’.
+no: tulisitte = This is ‘would you come’.
+rule: Finnish has no word for ‘will’. *Milloin* and the present ask about the future.
+vs: Milloin te tulette? | When will you come? | Milloin te tulitte? | When did you come?
+> flip | Soitatko minulle illalla? | Will you ring me this evening?
+rule: The present with *-ko* covers ‘will you’, ‘are you going to’ and ‘do you’.
+vs: Soitatko illalla? | Will you ring this evening? | Soititko eilen? | Did you ring yesterday?
+form: *soittaa*, you, present, question
+ex: Soitatko minulle illalla? | Soitatsä mulle illalla? | Will you ring me this evening?
+
+# total-object | lasku | concept | - | A2.2 | A total object points ahead
+nuance: Nothing in the verb changes. The object does the work.
+ex: Maksan laskun huomenna. | Mä maksan laskun huomenna. | I’ll pay the bill tomorrow.
+> typed | Maksan ___ huomenna. | laskun | lasku
+no: laskua = The partitive would mean that the bill does not get paid off, only that some paying goes on.
+no: lasku = With *maksan* a singular total object takes *-n*.
+no: laskuni = Good Finnish for ‘my bill’. The gloss says ‘the bill’.
+rule: The whole bill will get paid, so the object is total. Together with the present that means later than now.
+vs: Maksan laskun. | I’ll pay the bill. | Maksan laskua. | I’m paying the bill.
+form: *lasku*, total object *-n*
+> flip | Juon kahvin ja lähden. | I’ll drink my coffee and go.
+rule: *Kahvin* is the whole cup, so the sentence is about what comes next.
+vs: Juon kahvin. | I’ll drink my coffee. | Juon kahvia. | I’m drinking coffee.
+ex: Juon kahvin ja lähden. | Mä juon kahvin ja lähen. | I’ll drink my coffee and go.
+
+# aikoa | aikoa | word | verb, type 1 | A2.2 | to intend to, to be going to
+nuance: For something you have decided yourself. In speech *meinata* is at least as common. That verb also means ‘to nearly do’: *meinasin kaatua*, ‘I nearly fell’.
+forms: I, present = aion; he or she = aikoo; I, past = aioin
+ex: Aion opetella uimaan. | Mä aion opetella uimaan. | I’m going to learn to swim.
+> typed | ___ opetella uimaan. | aion | aikoa, minä
+no: aikon = The *-n* closes the syllable, and the weak grade of this *k* is nothing.
+no: aijon = This is how it sounds, but the standard spelling has no *j*.
+rule: *Aikoa* is type 1: *aion*, *aiot*, but *hän aikoo*. The other verb is in the basic form.
+vs: aion | I’m going to: weak | hän aikoo | he or she is going to: strong
+form: *aikoa*, I, present, *k* drops
+> typed | Mitä sinä ___ tehdä kesällä? | aiot | aikoa
+no: aikot = The *-t* closes the syllable, so the *k* disappears.
+no: aijot = This is how it sounds, but the standard spelling has no *j*.
+rule: The verb agrees with the person, and the action stays in the basic form: *aiot tehdä*.
+vs: Mitä aiot tehdä? | What are you going to do? | Mitä teet? | What are you doing? What will you do?
+form: *aikoa*, you, present, *k* drops
+ex: Mitä sinä aiot tehdä kesällä? | Mitä sä aiot tehä kesällä? | What are you going to do in the summer?
+
+# prediction | tulla tekemään | phrase | - | B1.1 | will, is going to (prediction)
+nuance: Not a tense to use everywhere. In everyday plans the present is better.
+ex: Se tulee olemaan vaikeaa. | Se tulee olemaan vaikeeta. | It’s going to be difficult.
+> typed | Se tulee ___ vaikeaa. | olemaan | olla
+no: olla = After *tulla* in this meaning the verb is in the *-maan* form.
+no: olemassa = This belongs to *olla olemassa*, ‘to exist’.
+rule: *Tulla* and the form in *-maan* or *-mään* make a prediction. With *olla* it helps, because *se on vaikeaa* would be heard as the present.
+vs: Se on vaikeaa. | It’s difficult. | Se tulee olemaan vaikeaa. | It’s going to be difficult.
+form: *olla*, form in *-maan*
+> flip | Tulen kaipaamaan sinua. | I’m going to miss you.
+rule: *Kaipaan sinua* would mean that you are away already.
+vs: Kaipaan sinua. | I miss you. | Tulen kaipaamaan sinua. | I’m going to miss you.
+form: *tulla* with *-maan*
+ex: Tulen kaipaamaan sinua. | Mä tuun kaipaamaan sua. | I’m going to miss you.
+
+# on-tarkoitus | on tarkoitus | phrase | - | A2.2 | the plan is to
+nuance: *Tarkoitus* is an aim or a meaning. The person is in the genitive, *meidän on tarkoitus*, or in the *-lla* form, *meillä on tarkoitus*.
+spoken: on tarkotus
+ex: Meidän on tarkoitus muuttaa keväällä. | Meiän on tarkotus muuttaa keväällä. | We’re planning to move in the spring.
+> typed | Meidän on ___ muuttaa keväällä. | tarkoitus | t…
+no: tarkotus = The spoken form of *tarkoitus*. This sentence is standard.
+rule: *On tarkoitus* and the basic form tell what has been planned, without promising that it will happen.
+vs: Meidän on tarkoitus muuttaa. | We’re planning to move. | Meidän on pakko muuttaa. | We have to move.
+instruction: Type the missing word
+form: *on tarkoitus* + A infinitive
+lemma: tarkoitus
+
+# denied-future | unohtaa | concept | - | A2.2 | I won’t
+nuance: ‘Won’t’ is the denied present.
+ex: En unohda sitä koskaan. | En mä unoha sitä koskaan. | I’ll never forget it.
+> typed | En ___ sitä koskaan. | unohda | unohtaa
+no: unohtaa = This is the basic form, or the *hän* form.
+no: unohta = The stem comes from *unohdan*, with the weak *hd*.
+no: unohtanut = This would be the past, ‘I never forgot it’.
+rule: *En unohda* is both ‘I don’t forget’ and ‘I won’t forget’. *Koskaan* makes it a promise.
+vs: En unohda. | I won’t forget. | En unohtanut. | I didn’t forget.
+form: *unohtaa*, stem after *en*, *ht→hd*
+features: NEGATIVE=both TENSE=present_simple
+
+# when-clause | päästä | concept | - | A2.2 | After kun and jos
+nuance: As in English, the *kun* and *jos* halves have the present. In Finnish so does the other half.
+ex: Soitan, kun pääsen perille. | Mä soitan, ku mä pääsen perille. | I’ll ring when I get there.
+> typed | Soitan, kun ___ perille. | pääsen | päästä, minä
+no: pääsin = This is the past, ‘I got’.
+no: päästän = This is from *päästää*, ‘to let go’.
+rule: *Soitan* and *pääsen* are both in the present, and both are about later. *Päästä* is type 3, ‘to get somewhere’.
+vs: Soitan, kun pääsen perille. | I’ll ring when I get there. | Soitin, kun pääsin perille. | I rang when I got there.

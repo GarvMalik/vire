@@ -1,0 +1,81 @@
+key: fi.pack.housing
+prefix: fi.housing
+read: yes
+intro: Finding a flat, the agreement, the rent and getting things repaired. Levels are editorial estimates.
+
+# asunto | asunto | word | noun | A2.1 | flat, dwelling
+nuance: The neutral word in advertisements and contracts. *Kämppä* is the spoken one, and *koti* is home.
+forms: genitive = asunnon; partitive = asuntoa; illative = asuntoon
+ex: Etsin asuntoa Tampereelta. | Mä etin kämppää Tampereelta. | I’m looking for a flat in Tampere.
+> typed | Etsin ___ Tampereelta. | asuntoa | asunto
+no: asunnon = Looking for something does not yet reach it, so *etsiä* takes the partitive.
+> flip | asunto | a flat, a dwelling
+
+# vuokra | vuokra | word | noun | A2.1 | rent
+nuance: *Asua vuokralla* is to live in rented housing.
+forms: genitive = vuokran; partitive = vuokraa; illative = vuokraan
+ex: Vuokra maksetaan kuun alussa. | - | The rent is paid at the start of the month.
+> typed | Asun ___. | vuokralla | vuokra
+no: vuokrassa = The fixed expression is *vuokralla*.
+ex: Asun vuokralla. | Mä asun vuokralla. | I live in rented housing.
+> flip | Vuokra on 700 euroa kuussa. | The rent is 700 euros a month.
+instruction: What does this mean, and how is it used?
+ex: Vuokra on 700 euroa kuussa. | Vuokra on seittemänsataa kuussa. | The rent is 700 euros a month.
+
+# vuokrasopimus | vuokrasopimus | word | noun | B1.1 | tenancy agreement
+nuance: *Vuokra* and *sopimus*. It is *toistaiseksi voimassa oleva*, open-ended, or *määräaikainen*, fixed-term.
+forms: genitive = vuokrasopimuksen; partitive = vuokrasopimusta; illative = vuokrasopimukseen
+ex: Allekirjoitimme vuokrasopimuksen. | Me allekirjotettiin vuokrasopimus. | We signed the tenancy agreement.
+> typed | Allekirjoitimme ___. | vuokrasopimuksen / vuokrasopimuksemme | vuokrasopimus
+no: vuokrasopimusta = The signing is complete, so the object is total.
+form: *vuokrasopimus*, total object, *-ukse-*
+
+# takuuvuokra | takuuvuokra | word | noun | B1.2 | rent deposit
+nuance: Literally ‘guarantee rent’. Contracts also say *vakuus*.
+forms: genitive = takuuvuokran; partitive = takuuvuokraa; illative = takuuvuokraan
+ex: Takuuvuokra on kahden kuukauden vuokra. | Takuuvuokra on kahen kuukauden vuokra. | The deposit is two months’ rent.
+> flip | takuuvuokra | a rent deposit
+form: *takuu* + *vuokra*
+> typed | Maksoin ___ eilen. | takuuvuokran / takuuvuokrani | takuuvuokra
+form: *takuuvuokra*, total object
+ex: Maksoin takuuvuokran eilen. | Mä maksoin takuuvuokran eilen. | I paid the deposit yesterday.
+
+# vuokranantaja | vuokranantaja | word | noun | B1.1 | landlord
+nuance: The one who gives a home out on rent. The tenant is *vuokralainen*.
+forms: genitive = vuokranantajan; partitive = vuokranantajaa; illative = vuokranantajaan
+ex: Vuokranantaja asuu samassa talossa. | - | The landlord lives in the same building.
+> flip | vuokranantaja | landlord, the one who lets
+> typed | Soitin ___. | vuokranantajalle / vuokranantajalleni | vuokranantaja
+no: vuokranantajaa = *Soittaa* a person takes *-lle*.
+ex: Soitin vuokranantajalle. | Mä soitin vuokranantajalle. | I rang the landlord.
+
+# muuttaa | muuttaa | word | verb, type 1 | A2.2 | to move (house); to change
+nuance: On its own or with a destination it is moving house: *muuttaa Helsinkiin*. With an object it is changing something.
+forms: I, present = muutan; I, past = muutin; gradation = tt : t
+ex: Muutamme ensi kuussa. | Me muutetaan ens kuussa. | We’re moving next month.
+> typed | Muutamme Helsinkiin ensi ___. | kuussa | kuu
+lemma: kuu
+ex: Muutamme Helsinkiin ensi kuussa. | Me muutetaan Helsinkiin ens kuussa. | We’re moving to Helsinki next month.
+> typed | ___ ensi viikolla. | muutan | muuttaa, minä
+no: muuttan = *-n* closes the syllable, so *tt* weakens.
+form: *muuttaa*, I, present, *tt→t*
+ex: Muutan ensi viikolla. | Mä muutan ens viikolla. | I’m moving next week.
+
+# huoltomies | huoltomies | word | noun | B1.1 | maintenance man, caretaker
+nuance: The housing company’s service is *huoltoyhtiö*. In speech often just *huolto*.
+forms: genitive = huoltomiehen; partitive = huoltomiestä; illative = huoltomieheen
+ex: Huoltomies tulee huomenna. | - | The maintenance man is coming tomorrow.
+> flip | huoltomies | maintenance man
+form: *huolto* + *mies*
+> typed | Odotan ___. | huoltomiestä | huoltomies
+no: huoltomiehen = *Odottaa* takes the partitive.
+ex: Odotan huoltomiestä. | Mä ootan huoltomiestä. | I’m waiting for the maintenance man.
+
+# vikailmoitus | vikailmoitus | word | noun | B1.2 | fault report, repair request
+nuance: *Vika* is a fault and *ilmoitus* a notice. You *tehdä* one.
+spoken: vikailmotus
+forms: genitive = vikailmoituksen; partitive = vikailmoitusta; illative = vikailmoitukseen
+ex: Tein vikailmoituksen netissä. | Mä tein vikailmotuksen netissä. | I reported the fault online.
+> typed | Tein ___ netissä. | vikailmoituksen | vikailmoitus
+no: vikailmoitusta = The report was made, so the object is total.
+form: *vikailmoitus*, total object

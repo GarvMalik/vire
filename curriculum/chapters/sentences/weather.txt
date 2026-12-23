@@ -1,0 +1,139 @@
+key: fi.sentences.weather
+read: yes
+idea: English needs an ‘it’ in ‘it is raining’ and ‘it is late’. Finnish puts no word there: *sataa* is a whole sentence. The verb stands in the third person singular with nothing before it, or with a word for the time or place, as in *ulkona sataa*. Weather and temperature work this way, and so does *on myöhä*, ‘it is late’. For the hour there is a word to start with: *kello*.
+confused: fi.sentences.on-hauskaa | *On hauskaa* also has no subject, but its adjective is in the partitive, and what is nice is told by a verb.
+confused: fi.sentences.possession | *Minulla on kylmä* is about a person who feels cold. *On kylmä* is about the air.
+confused: fi.sentences.existential | *Pihalla on lunta* tells what there is in a place, and has a noun for it.
+
+== Weather verbs
+The verb alone is enough. A time or a place often comes first, and it does not change the verb. What falls from the sky is in the partitive, since it is some amount: *sataa lunta*. When the sun or the wind is named, it is an ordinary subject: *aurinko paistaa*.
+table: The weather in verbs
+| Sentence | Not | Yesterday | Meaning (en)
+| sataa | ei sada | satoi | it rains
+| sataa lun|ta | ei sada lun|ta | satoi lun|ta | it snows
+| tuulee | ei tuule | tuuli | it is windy
+| ukkostaa | ei ukkosta | ukkosti | there is thunder
+| aurinko paistaa | aurinko ei paista | aurinko paistoi | the sun shines
+ex: Ulkona sataa. | - | It’s raining outside.
+ex: Eilen satoi lunta. | ~ Eilen tuli lunta. | It snowed yesterday.
+
+== On with an adjective
+With *kylmä* and *kuuma* use *on* and the basic form: *on kylmä*, *on kuuma*. *Lämmin* and *pimeä*, ‘dark’, are used both ways: *on lämmin*, *on lämmintä*. Most other adjectives take the partitive here, such as *on viileää*, ‘it is cool’, and *on liukasta*, ‘it is slippery’. To say that a person feels cold or hot, add the person: *minulla on kylmä*.
+ex: Täällä on kuuma. | - | It’s hot in here.
+ex: Onko sinulla kylmä? | Onks sulla kylmä? | Are you cold?
+
+== The clock and the calendar
+*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. Days, months and seasons need only *on*.
+table: What time it is
+| Clock (en) | Kello on
+| 3.00 | kolme
+| 3.15 | vartin yli kolme / viisitoista yli kolme
+| 3.30 | puoli neljä
+| 3.45 | varttia vaille neljä / viittätoista vaille neljä
+ex: Kello on kahdeksan. | - | It’s eight o’clock.
+ex: Tänään on maanantai. | - | Today is Monday.
+
+# sataa | sataa | word | verb, type 1 | A1.2 | to rain
+nuance: In this meaning only in the third person. With a noun it can also be snow or hail. *Sata* with one *a* at the end is ‘a hundred’.
+forms: it, present = sataa; it, past = satoi
+ex: Tänään sataa. | - | It’s raining today.
+> typed | Tänään ___. | sataa | - | It’s raining today.
+form: *sataa*, third person, present
+no: se sataa = There is no word for ‘it’ here. *Se* would point at some thing.
+rule: The verb is the whole statement. A word for the time or the place may come before it.
+vs: Tänään sataa. | It’s raining today. | Täällä sataa. | It’s raining here.
+instruction: Type the missing word
+lemma: sataa
+is: 3
+> typed | Enää ei ___. | sada | sataa
+form: *sataa*, negative stem, *t→d*
+no: sataa = After *ei* the verb loses its ending and *t* weakens to *d*.
+rule: The negative is *ei* with the bare stem, as for any verb in the third person.
+vs: Nyt sataa. | It’s raining now. | Enää ei sada. | It’s not raining any more.
+ex: Enää ei sada. | - | It’s not raining any more.
+> typed | Eilen ___ koko päivän. | satoi | sataa
+form: *sataa*, third person, past
+no: sataa = This is the present. The sentence is about yesterday.
+rule: In the past *a* and *i* give *oi* here: *sataa*, *satoi*, like *antaa*, *antoi*.
+vs: Eilen satoi. | It rained yesterday. | Tänään sataa. | It’s raining today.
+ex: Eilen satoi koko päivän. | - | It rained all day yesterday.
+
+# sataa-lunta | sataa lunta | phrase | - | A1.2 | to snow
+nuance: Speech often says *tulee lunta*, ‘snow is coming’. *Lumi* on the ground is a noun like any other: *pihalla on lunta*.
+ex: Ulkona sataa lunta. | ~ Ulkona tulee lunta. | It’s snowing outside.
+> typed | Ulkona sataa ___. | lunta | lumi
+no: lumi = What falls is some amount of snow, so it needs the partitive.
+no: lumia = This is the partitive plural. Falling snow is one substance.
+rule: *Lumi* has the stem *lume-*, and its partitive is *lunta*. ‘Rain’ is said the same way when it has to be made clear: *sataa vettä*.
+vs: Sataa lunta. | It’s snowing. | Sataa vettä. | It’s raining.
+
+# tuulla | tuulla | word | verb, type 3 | A1.2 | to be windy, to blow
+nuance: *Tuuli* is both the noun ‘wind’ and the past, ‘it was windy’.
+forms: it, present = tuulee; it, past = tuuli
+ex: Tänään tuulee kovaa. | - | It’s very windy today.
+> typed | Tänään ___ kovaa. | tuulee | tuulla
+form: *tuulla*, third person, present
+no: tuuli = This is the past, ‘it was windy’, or the noun ‘wind’.
+no: on tuuli = Finnish uses the verb. It does not say ‘is wind’.
+rule: *Tuulla* is type 3, so the stem has an *e*: *tuule-*, *tuulee*.
+vs: Tänään tuulee. | It’s windy today. | Eilen tuuli. | It was windy yesterday.
+
+# aurinko | aurinko | word | noun | A1.2 | the sun
+nuance: *Paistaa* is ‘to shine’ here. In the kitchen the same verb is ‘to fry’ or ‘to bake’.
+forms: genitive = auringon; partitive = aurinkoa; illative = aurinkoon
+ex: Aurinko paistaa. | - | The sun is shining.
+> typed | ___ paistaa. | aurinko | -
+no: auringon = This is the genitive. The sun is the subject, so it has the basic form.
+rule: When the sentence names the sun, it has a subject after all.
+vs: Aurinko paistaa. | The sun is shining. | Sataa. | It’s raining.
+instruction: Type the missing word
+lemma: aurinko
+
+# on-kylma | on kylmä | phrase | - | A1.2 | it is cold
+nuance: Said of the air or the room. *Kuuma*, hot, works the same way. *Lämmin*, warm, is used in both forms, *on lämmin* and *on lämmintä*, and *viileä*, cool, is usually in the partitive: *on viileää*.
+ex: Täällä on kylmä. | - | It’s cold here.
+> typed | Täällä ___ kylmä. | on | olla
+form: *olla*, third person singular
+no: se on = There is no ‘it’. The place comes first and *on* follows at once.
+no: olen = This would mean that I am cold to the touch.
+rule: *On* and an adjective say what the temperature is like. *Kylmä* and *kuuma* stay in the basic form.
+vs: Täällä on kylmä. | It’s cold here. | Kahvi on kylmää. | The coffee is cold.
+> flip | Minulla on kylmä. | I’m cold.
+rule: The person who feels it takes *-lla*. *Minun on kylmä* means the same.
+vs: Minulla on kylmä. | I’m cold. | On kylmä. | It’s cold.
+ex: Minulla on kylmä. | Mulla on kylmä. | I’m cold.
+
+# pakkanen | pakkanen | word | noun | A1.2 | frost, temperature below zero
+nuance: The cold itself, not the white frost you see on grass, which is *kuura*. Degrees above zero are *lämmintä* or *plussaa*.
+forms: genitive = pakkasen; partitive = pakkasta; illative = pakkaseen
+ex: Ulkona on kymmenen astetta pakkasta. | - | It’s ten below zero outside.
+> typed | Ulkona on kymmenen astetta ___. | pakkasta | pakkanen
+no: pakkanen = After a measure the word is in the partitive: ten degrees of frost.
+rule: *Kymmenen astetta* is a measure, and what is measured is in the partitive.
+vs: kymmenen astetta pakkasta | ten below zero | kymmenen astetta lämmintä | ten above zero
+
+# kello-on | kello on | phrase | - | A1.2 | it is … o’clock
+nuance: The question is *paljonko kello on?*, or *mitä kello on?*. ‘At eight’ is *kello kahdeksan* or *kahdeksalta*.
+ex: Kello on puoli neljä. | - | It’s half past three.
+> typed | Kello on ___. | puoli neljä / kolme kolmekymmentä | 3.30 | It’s half past three.
+no: puoli kolme = This is 2.30. *Puoli* counts towards the next hour.
+rule: *Puoli* and an hour is the time thirty minutes before that hour.
+vs: puoli neljä | half past three | puoli viisi | half past four
+instruction: Type the time in words
+form: *puoli* and the next hour
+> flip | Paljonko kello on? | What time is it?
+rule: Literally ‘how much is the clock?’. *Mitä kello on?* asks the same.
+vs: Paljonko kello on? | What time is it? | Paljonko se maksaa? | How much does it cost?
+ex: Paljonko kello on? | Paljon kello on? | What time is it?
+
+# on-myoha | on myöhä | phrase | - | A1.2 | it is late
+nuance: About the hour. The opposite is *on vielä aikaista*, ‘it is still early’.
+ex: On jo myöhä. | - | It’s already late.
+> typed | On jo ___. | myöhä | - | It’s already late.
+no: myöhään = This is ‘late’ with a verb: *tulen kotiin myöhään*, ‘I get home late’.
+no: myöhässä = This is ‘late for something’: *bussi on myöhässä*.
+no: myöhäistä = This is ‘too late’ to do something.
+rule: *On myöhä* says that the hour is late. It has no subject.
+vs: On jo myöhä. | It’s already late. | Bussi on myöhässä. | The bus is late.
+instruction: Type the missing word
+lemma: myöhä

@@ -1,0 +1,969 @@
+{
+  "key": "fi.sentences.generic",
+  "domain": "sentences",
+  "title": "The generic person",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "English says ‘you never know’ or ‘one gets used to it’ about people in general. Finnish does it by leaving the person out: *siihen tottuu*, a verb in the third person singular with no subject. The empty place can be filled by anyone, usually with the speaker included. The passive also leaves the doer unnamed, but it points to people who do something, often as a group: *täällä puhutaan suomea*.",
+    "sections": [
+      {
+        "heading": "The empty place",
+        "text": "Something else usually comes first, such as a place, a time or a *jos* clause. Otherwise the listener may look for a missing *hän*. A question can start with the verb, and so can some verbs of necessity and permission: *täytyy odottaa*, *saa ottaa*. The pattern is most at home with what one can, may or must do, with what happens to one, and with what one notices: *voi*, *saa*, *ehtii*, *joutuu*, *oppii*, *tottuu*, *näkee*, *kuulee*.",
+        "examples": [
+          {
+            "standard": "Täällä voi uida.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You can swim here."
+          },
+          {
+            "standard": "Jos syö liikaa, tulee huono olo.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "If you eat too much, you feel sick."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Zero person or passive",
+        "text": "Ask who is behind the verb. If the sentence would be true of any single person who came along, use the zero person. If it tells what certain people do, or what is done at a place, use the passive. Often both are possible and the view changes: *täällä voi uida* is an opportunity, and *täällä uidaan* a habit or a rule.",
+        "examples": [
+          {
+            "standard": "Suomessa juodaan paljon kahvia.",
+            "spoken": "Suomessa juodaan paljon kahvii.",
+            "regional": null,
+            "gloss": "People drink a lot of coffee in Finland."
+          }
+        ],
+        "table": {
+          "caption": "The same place, two views",
+          "columns": [
+            {
+              "title": "Zero person",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "Passive",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Täällä voi uida.",
+              "You can swim here.",
+              "Täällä uidaan.",
+              "People swim here."
+            ],
+            [
+              "Täältä saa lippuja.",
+              "You can get tickets here.",
+              "Täällä myydään lippuja.",
+              "Tickets are sold here."
+            ],
+            [
+              "Siellä oppii nopeasti.",
+              "You learn fast there.",
+              "Siellä opetetaan suomea.",
+              "Finnish is taught there."
+            ],
+            [
+              "Siellä väsyy.",
+              "It makes you tired there.",
+              "Siellä tehdään työtä.",
+              "People work there."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The object, and what speech does",
+        "text": "The unnamed person still counts as a subject, so a single total object keeps its *-n*: *täältä näkee koko kaupungin*. The passive and *täytyy* leave it bare. Speech likes to add *sitä*, which means nothing by itself: *ei sitä koskaan tiedä*. It also uses *sä* like English ‘you’, a habit that some people dislike and that does not belong in formal writing.",
+        "examples": [
+          {
+            "standard": "Täältä näkee koko kaupungin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You can see the whole town from here."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.passive",
+        "why": "The passive has its own verb form and means that people do it. The zero person is the plain form of *hän* with nobody named."
+      },
+      {
+        "key": "fi.sentences.weather",
+        "why": "*Sataa* has no subject because nobody is involved at all."
+      },
+      {
+        "key": "fi.sentences.necessity",
+        "why": "*Täytyy odottaa* is the same idea with a verb that takes a genitive person."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.generic.taalla-voi",
+      "kind": "phrase",
+      "lemma": "täällä voi",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "you can … here",
+      "detail": {
+        "nuance": null,
+        "spoken": "täällä voi",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä voi uida.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You can swim here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ___ uida.",
+            "cue": "voida, no person",
+            "gloss": "You can swim here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "voi",
+            "accept": [
+              "voi"
+            ],
+            "reject": [
+              {
+                "text": "voit",
+                "reason": "This speaks to one listener: ‘you, yourself, can’. For people in general leave the person out."
+              },
+              {
+                "text": "voidaan",
+                "reason": "Good Finnish, but it is the passive, which is more formal here. The card asks for the zero person."
+              }
+            ],
+            "lemma": "voida",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*voida*, zero person",
+            "note": {
+              "text": "The third person singular with no subject is true of anyone who happens to be there.",
+              "contrast": {
+                "a": "Täällä voi uida.",
+                "aGloss": "You can swim here.",
+                "b": "Täällä uidaan.",
+                "bGloss": "People swim here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä voi uida.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You can swim here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.saako",
+      "kind": "concept",
+      "lemma": "saako",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Asking whether something is allowed",
+      "detail": {
+        "nuance": "Politer than *saanko*, because it does not push the speaker forward.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Saako tähän istua?",
+            "spoken": "Saaks tähän istua?",
+            "regional": null,
+            "gloss": "Is it all right to sit here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tähän istua?",
+            "cue": "saada, no person",
+            "gloss": "Is it all right to sit here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saako",
+            "accept": [
+              "saako"
+            ],
+            "reject": [
+              {
+                "text": "saanko",
+                "reason": "Good Finnish for ‘may I?’. The card asks for the form that names nobody."
+              },
+              {
+                "text": "saaks",
+                "reason": "The spoken form of *saako*. This sentence is standard."
+              }
+            ],
+            "lemma": "saada",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*saada*, zero person, *-ko*",
+            "note": {
+              "text": "A question can begin with the verb, so nothing has to come before it.",
+              "contrast": {
+                "a": "Saako tähän istua?",
+                "aGloss": "Is it all right to sit here?",
+                "b": "Saanko istua tähän?",
+                "bGloss": "May I sit here?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Saako tähän istua?",
+                "spoken": "Saaks tähän istua?",
+                "regional": null,
+                "gloss": "Is it all right to sit here?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Voiko kortilla maksaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can you pay by card?",
+            "accept": [
+              "Can you pay by card?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Nobody is named, so it means customers in general.",
+              "contrast": {
+                "a": "Voiko kortilla maksaa?",
+                "aGloss": "Can you pay by card?",
+                "b": "Voitko maksaa kortilla?",
+                "bGloss": "Can you, yourself, pay by card?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voiko kortilla maksaa?",
+                "spoken": "Voiks kortilla maksaa?",
+                "regional": null,
+                "gloss": "Can you pay by card?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.jos-syo",
+      "kind": "concept",
+      "lemma": "jos",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "In jos and kun clauses",
+      "detail": {
+        "nuance": "Both halves can lack a person: *jos ei nuku, väsyy*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Jos syö liikaa, tulee huono olo.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "If you eat too much, you feel sick."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Jos ___ liikaa, tulee huono olo.",
+            "cue": "syödä, no person",
+            "gloss": "If you eat too much, you feel sick."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syö",
+            "accept": [
+              "syö"
+            ],
+            "reject": [
+              {
+                "text": "syöt",
+                "reason": "This is a warning to the listener. The sentence is about anyone."
+              },
+              {
+                "text": "syödään",
+                "reason": "The passive would be about some group’s eating, not about what happens to a person."
+              }
+            ],
+            "lemma": "syödä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*syödä*, zero person",
+            "note": {
+              "text": "*Jos* opens the clause, so no other word is needed before the verb.",
+              "contrast": {
+                "a": "Jos syö liikaa, tulee huono olo.",
+                "aGloss": "If you eat too much, you feel sick.",
+                "b": "Jos hän syö liikaa, hänelle tulee huono olo.",
+                "bGloss": "If he or she eats too much, he or she feels sick."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Jos syö liikaa, tulee huono olo.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "If you eat too much, you feel sick."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Siihen tottuu.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You get used to it.",
+            "accept": [
+              "You get used to it."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Getting used to something happens to a person, which suits the zero person. *Siihen* comes first.",
+              "contrast": {
+                "a": "Siihen tottuu.",
+                "aGloss": "You get used to it.",
+                "b": "Hän tottuu siihen.",
+                "bGloss": "He or she gets used to it."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siihen tottuu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You get used to it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.siella-oppii",
+      "kind": "concept",
+      "lemma": "oppia",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "What happens to one",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Siellä oppii nopeasti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You learn fast there."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Siellä ___ nopeasti.",
+            "cue": "oppia, no person",
+            "gloss": "You learn fast there."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oppii",
+            "accept": [
+              "oppii"
+            ],
+            "reject": [
+              {
+                "text": "opit",
+                "reason": "This is said to one listener. The sentence is about anyone."
+              },
+              {
+                "text": "opitaan",
+                "reason": "Correct, but it makes the learners a group: ‘people learn fast there’."
+              }
+            ],
+            "lemma": "oppia",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*oppia*, zero person",
+            "note": {
+              "text": "Learning, tiring and noticing happen to one person at a time, and the zero person tells what to expect.",
+              "contrast": {
+                "a": "Siellä oppii nopeasti.",
+                "aGloss": "You learn fast there.",
+                "b": "Siellä opetetaan suomea.",
+                "bGloss": "Finnish is taught there."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siellä oppii nopeasti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You learn fast there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.nakee-koko",
+      "kind": "concept",
+      "lemma": "nähdä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "The object keeps its -n",
+      "detail": {
+        "nuance": "*Koko* does not bend. The noun after it carries the case.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täältä näkee koko kaupungin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You can see the whole town from here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täältä näkee koko ___.",
+            "cue": "kaupunki",
+            "gloss": "You can see the whole town from here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaupungin",
+            "accept": [
+              "kaupungin"
+            ],
+            "reject": [
+              {
+                "text": "kaupunki",
+                "reason": "This would follow a passive or *täytyy*. The zero person counts as a subject."
+              },
+              {
+                "text": "kaupunkia",
+                "reason": "This would mean that you do not get to see all of it, which *koko* denies."
+              }
+            ],
+            "lemma": "kaupunki",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kaupunki*, total object *-n*",
+            "note": {
+              "text": "The person is unnamed but understood, so a single total object takes *-n*, as after *hän näkee*.",
+              "contrast": {
+                "a": "Täältä näkee koko kaupungin.",
+                "aGloss": "You can see the whole town from here.",
+                "b": "Koko kaupunki rakennettiin uudelleen.",
+                "bGloss": "The whole town was rebuilt."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täältä näkee koko kaupungin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You can see the whole town from here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tästä saa hyvän kuvan.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You can get a good picture from here.",
+            "accept": [
+              "You can get a good picture from here."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Saada* here is ‘to manage to get’. *Hyvän kuvan* is a total object.",
+              "contrast": {
+                "a": "Tästä saa hyvän kuvan.",
+                "aGloss": "You can get a good picture from here.",
+                "b": "Ota hyvä kuva!",
+                "bGloss": "Take a good picture."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tästä saa hyvän kuvan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You can get a good picture from here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.puhutaan",
+      "kind": "concept",
+      "lemma": "puhua",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The passive: what people do",
+      "detail": {
+        "nuance": "Signs in shop windows say *täällä puhutaan suomea*, or name another language.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä puhutaan suomea.",
+            "spoken": "Täällä puhutaan suomee.",
+            "regional": null,
+            "gloss": "Finnish is spoken here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ___ suomea.",
+            "cue": "puhua",
+            "gloss": "Finnish is spoken here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhutaan",
+            "accept": [
+              "puhutaan"
+            ],
+            "reject": [
+              {
+                "text": "puhuu",
+                "reason": "With no subject this sounds as if *hän* were missing. A habit of people at a place needs the passive."
+              },
+              {
+                "text": "puhuvat",
+                "reason": "This needs a subject that has been named, such as *he*."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*puhua*, passive, present",
+            "note": {
+              "text": "The passive points to people who do something, without saying who they are.",
+              "contrast": {
+                "a": "Täällä puhutaan suomea.",
+                "aGloss": "Finnish is spoken here.",
+                "b": "Täällä voi puhua suomea.",
+                "bGloss": "You can speak Finnish here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä puhutaan suomea.",
+                "spoken": "Täällä puhutaan suomee.",
+                "regional": null,
+                "gloss": "Finnish is spoken here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Suomessa juodaan paljon kahvia.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "People drink a lot of coffee in Finland.",
+            "accept": [
+              "People drink a lot of coffee in Finland."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The passive is often best translated with ‘people’ or ‘they’.",
+              "contrast": {
+                "a": "Suomessa juodaan kahvia.",
+                "aGloss": "People drink coffee in Finland.",
+                "b": "Suomessa voi juoda vettä hanasta.",
+                "bGloss": "You can drink water from the tap in Finland."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suomessa juodaan paljon kahvia.",
+                "spoken": "Suomessa juodaan paljon kahvii.",
+                "regional": null,
+                "gloss": "People drink a lot of coffee in Finland."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.koskaan-ei-tieda",
+      "kind": "phrase",
+      "lemma": "koskaan ei tiedä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "you never know",
+      "detail": {
+        "nuance": "Speech prefers *ei sitä koskaan tiedä*. The *sitä* has no meaning of its own there. It only marks that people in general are meant.",
+        "spoken": "ei sitä koskaan tiiä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Koskaan ei tiedä, mitä tapahtuu.",
+            "spoken": "Ei sitä koskaan tiiä, mitä tapahtuu.",
+            "regional": null,
+            "gloss": "You never know what will happen."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Koskaan ei ___, mitä tapahtuu.",
+            "cue": "tietää, no person",
+            "gloss": "You never know what will happen."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiedä",
+            "accept": [
+              "tiedä"
+            ],
+            "reject": [
+              {
+                "text": "tiedetä",
+                "reason": "This is the passive, ‘people never know’. The card asks for the zero person."
+              },
+              {
+                "text": "tietää",
+                "reason": "After *ei* the verb is a bare stem in the weak grade."
+              },
+              {
+                "text": "tiedät",
+                "reason": "*Et koskaan tiedä* would speak to one listener. With *ei* there is no *-t*."
+              }
+            ],
+            "lemma": "tietää",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*tietää*, negative stem, *t→d*",
+            "note": {
+              "text": "The zero person has the ordinary negative of the third person: *ei* and the bare stem.",
+              "contrast": {
+                "a": "Koskaan ei tiedä.",
+                "aGloss": "You never know.",
+                "b": "En tiedä.",
+                "bGloss": "I don’t know."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Koskaan ei tiedä, mitä tapahtuu.",
+                "spoken": "Ei sitä koskaan tiiä, mitä tapahtuu.",
+                "regional": null,
+                "gloss": "You never know what will happen."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.generic.taytyy-ilman",
+      "kind": "concept",
+      "lemma": "täytyy",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "One has to: no person and a bare object",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ensin täytyy täyttää lomake.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "First you have to fill in a form."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Ensin täytyy täyttää ___.",
+            "cue": null,
+            "gloss": "First you have to fill in a form."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lomake",
+            "accept": [
+              "lomake"
+            ],
+            "reject": [
+              {
+                "text": "lomakkeen",
+                "reason": "After *täytyy* a single total object is bare, whether or not a person is named."
+              },
+              {
+                "text": "lomaketta",
+                "reason": "This would be about being busy with it, not about getting it filled in."
+              }
+            ],
+            "lemma": "lomake",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*lomake*, total object after *täytyy*",
+            "note": {
+              "text": "The zero person keeps the *-n* of the object, but the verbs of necessity never have it.",
+              "contrast": {
+                "a": "Ensin täytyy täyttää lomake.",
+                "aGloss": "First you have to fill in a form.",
+                "b": "Täältä saa lomakkeen.",
+                "bGloss": "You can get a form here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ensin täytyy täyttää lomake.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "First you have to fill in a form."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Täällä pitää ottaa kengät pois.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You have to take your shoes off here.",
+            "accept": [
+              "You have to take your shoes off here."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Without a genitive person *pitää* is about everyone who comes in.",
+              "contrast": {
+                "a": "Täällä pitää ottaa kengät pois.",
+                "aGloss": "You have to take your shoes off here.",
+                "b": "Sinun pitää ottaa kengät pois.",
+                "bGloss": "You, yourself, have to take your shoes off."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä pitää ottaa kengät pois.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You have to take your shoes off here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,125 @@
+key: fi.sentences.existential
+read: yes
+idea: Finnish has no word for ‘there is’ and no articles, so word order does the work. Start with the place, and what follows is news: *kadulla on auto*, ‘there is a car in the street’. Start with the thing, and it is something already known: *auto on kadulla*, ‘the car is in the street’. In the first kind the verb stays singular, and the thing found there is often in the partitive.
+confused: fi.sentences.possession | *Minulla on* is the same pattern with a person where the place would be.
+confused: fi.nouns.partitive | That chapter shows how the partitive is formed. This one is a place where you need it.
+confused: fi.sentences.weather | *Pihalla on kylmä* has an adjective and names nothing. *Pihalla on auto* names a thing.
+
+== News or known
+Ask what the listener knows already. If the thing is new, the place comes first and *on* follows. If the thing is known, it comes first as an ordinary subject. The negative shows the difference best: *kadulla ei ole autoa* says that the street is empty, *auto ei ole kadulla* that the car is somewhere else.
+table: Two sentences from the same words
+| What is there | Meaning (en) | Where it is | Meaning (en)
+| Kadulla on auto. | There’s a car in the street. | Auto on kadulla. | The car is in the street.
+| Kadulla ei ole autoa. | There’s no car in the street. | Auto ei ole kadulla. | The car isn’t in the street.
+| Pihalla on lapsia. | There are children in the yard. | Lapset ovat pihalla. | The children are in the yard.
+| Kupissa on teetä. | There’s tea in the cup. | Tee on kupissa. | The tea is in the cup.
+ex: Pöydällä on kirje. | - | There’s a letter on the table.
+ex: Kirje on pöydällä. | - | The letter is on the table.
+
+== The verb and the thing
+The verb is singular however many things there are: *pihalla on lapsia*. One thing is in the basic form. Some of a substance and an open number of things are in the partitive, and so is whatever is absent. After a number the usual rule holds: *kaksi autoa*. A few things that come as a set take the plural in *-t* and still have *on*: *talossa on portaat*, ‘the house has stairs’.
+table: The form of the thing
+| What it is (en) | There is | There is not
+| one thing | Täällä on hissi. | Täällä ei ole hissi|ä.
+| a substance | Kupissa on tee|tä. | Kupissa ei ole tee|tä.
+| several things | Puistossa on pu|ita. | Puistossa ei ole pu|ita.
+| a number | Pihalla on kaksi auto|a. | Pihalla ei ole kah|ta auto|a.
+ex: Jääkaapissa on maitoa. | - | There’s milk in the fridge.
+ex: Täällä ei ole hissiä. | Täällä ei oo hissii. | There’s no lift here.
+
+== Other verbs than on
+Verbs of being somewhere, coming and growing can stand in the place of *on*: *asua*, *seisoa*, *tulla*, *kasvaa*. The verb is singular here too.
+ex: Ovella seisoo mies. | - | There’s a man standing at the door.
+
+# kadulla-on | katu | concept | - | A1.3 | The place comes first
+nuance: The place answers *missä*: *kadulla*, *talossa*, *täällä*.
+ex: Kadulla on auto. | - | There’s a car in the street.
+ex: Auto on kadulla. | - | The car is in the street.
+> typed | ___ on auto. | kadulla | katu | There’s a car in the street.
+no: katu = The place needs its ending. *Katu* would be the subject.
+no: kadussa = This is ‘in’ the surface itself, such as a hole in the road.
+rule: The place opens the sentence and the new thing closes it. English needs ‘there is’ for this.
+vs: Kadulla on auto. | There’s a car in the street. | Auto on kadulla. | The car is in the street.
+> flip | Auto on kadulla. | The car is in the street.
+rule: The car comes first, so it is one that both speakers know.
+vs: Auto on kadulla. | The car is in the street. | Kadulla on auto. | There’s a car in the street.
+
+# yksi-asia | kirje | concept | - | A1.3 | One new thing: the basic form
+ex: Pöydällä on kirje. | - | There’s a letter on the table.
+> typed | Pöydällä on ___. | kirje | - | There’s a letter on the table.
+no: kirjettä = The partitive would fit *ei ole*. One thing that is there keeps the basic form.
+no: kirjeen = This is the genitive. The thing found in a place does not take *-n*.
+rule: One whole thing found in a place is in the basic form.
+vs: Pöydällä on kirje. | There’s a letter on the table. | Pöydällä ei ole kirjettä. | There’s no letter on the table.
+instruction: Type the missing word
+lemma: kirje
+
+# ainetta | maito | concept | - | A1.3 | Some of a substance: the partitive
+ex: Jääkaapissa on maitoa. | - | There’s milk in the fridge.
+> typed | Jääkaapissa on ___. | maitoa | maito
+no: maito = Some milk is the partitive. The basic form would be heard as one carton.
+no: maidon = This is the genitive. Nothing here asks for it.
+rule: A substance with no fixed amount is in the partitive, in this sentence as elsewhere.
+vs: Jääkaapissa on maitoa. | There’s milk in the fridge. | Maito on jääkaapissa. | The milk is in the fridge.
+
+# monta | puu | concept | - | A1.3 | Several things: the partitive plural
+nuance: English adds ‘some’ or nothing at all. Finnish marks it with the case.
+ex: Puistossa on puita. | - | There are trees in the park.
+> typed | Puistossa on ___. | puita | puu
+no: puut = This would be a certain set of trees that you both know.
+no: puuta = This is the singular partitive: wood as a material.
+rule: An open number of things is in the partitive plural.
+vs: Puistossa on puita. | There are trees in the park. | Puistossa on puu. | There’s a tree in the park.
+> typed | Pihalla ___ lapsia. | on | olla | There are children in the yard.
+form: *olla*, third person singular
+no: ovat = The verb does not follow the children. *Ovat* belongs to *lapset ovat pihalla*.
+rule: In a sentence that says what there is, the verb stays in the singular.
+vs: Pihalla on lapsia. | There are children in the yard. | Lapset ovat pihalla. | The children are in the yard.
+ex: Pihalla on lapsia. | - | There are children in the yard.
+
+# tavallinen | olla | concept | - | A1.3 | The known thing is an ordinary subject
+nuance: In speech *lapset on pihalla* is usual: a plural subject with a singular verb. In writing the verb is plural.
+ex: Lapset ovat pihalla. | Lapset on pihalla. | The children are in the yard.
+> typed | Lapset ___ pihalla. | ovat | olla
+no: on = This is how it is said in speech. In the standard language a plural subject has a plural verb.
+rule: When the known thing starts the sentence, it is a true subject, and the verb agrees with it.
+vs: Lapset ovat pihalla. | The children are in the yard. | Pihalla on lapsia. | There are children in the yard.
+
+# ei-ole-siella | hissi | concept | - | A1.3 | What is absent: the partitive
+ex: Täällä ei ole hissiä. | Täällä ei oo hissii. | There’s no lift here.
+> typed | Täällä ei ole ___. | hissiä | hissi
+no: hissi = What is said not to be there is in the partitive.
+rule: *Ei ole* with a place first means that there is none, and what is lacking is in the partitive.
+vs: Täällä ei ole hissiä. | There’s no lift here. | Täällä on hissi. | There’s a lift here.
+> flip | Auto ei ole kadulla. | The car isn’t in the street.
+rule: *Auto* is a known car and the subject, so it keeps the basic form even in the negative. *Kadulla ei ole autoa* says that there is no car at all.
+vs: Auto ei ole kadulla. | The car isn’t in the street. | Kadulla ei ole autoa. | There’s no car in the street.
+ex: Auto ei ole kadulla. | Auto ei oo kadulla. | The car isn’t in the street.
+
+# onko-taalla | onko täällä | phrase | - | A1.3 | is there … here?
+nuance: A question can have either form: *onko täällä vessa?* asks plainly, and *onko täällä vessaa?* leaves more room for a no.
+spoken: onks täällä
+ex: Onko täällä vessaa? | Onks täällä vessaa? | Is there a toilet here?
+> typed | ___ täällä vessaa? | onko | olla
+form: *olla*, third person singular, *-ko*
+no: on = Without *-ko* this is not marked as a question.
+no: onks = The spoken form of *onko*. This sentence is standard.
+rule: The verb comes first with *-ko*, then the place, then the thing.
+vs: Onko täällä vessaa? | Is there a toilet here? | Missä vessa on? | Where is the toilet?
+> flip | Onko täällä ketään? | Is anyone here?
+rule: *Ketään* is ‘anyone’, the partitive that goes with questions and negatives.
+vs: Onko täällä ketään? | Is anyone here? | Täällä ei ole ketään. | There’s no one here.
+ex: Onko täällä ketään? | Onks täällä ketään? | Is anyone here?
+
+# muut-verbit | leikkiä | concept | - | A1.3 | Other verbs in the place of on
+nuance: English often says it with ‘there’ and an ‘-ing’ form.
+ex: Ovella seisoo mies. | - | There’s a man standing at the door.
+> typed | Puistossa ___ lapsia. | leikkii | leikkiä
+form: *leikkiä*, third person singular
+no: leikkivät = This goes with a known subject: *lapset leikkivät puistossa*.
+rule: *Lapsia* is in the partitive, so it is not a subject that the verb follows. The verb stays singular.
+vs: Puistossa leikkii lapsia. | There are children playing in the park. | Lapset leikkivät puistossa. | The children are playing in the park.
+ex: Puistossa leikkii lapsia. | - | There are children playing in the park.
+> flip | Ovella seisoo mies. | There’s a man standing at the door.
+rule: The man is new, so he comes last. *Mies seisoo ovella* would be about a man already mentioned.
+vs: Ovella seisoo mies. | There’s a man standing at the door. | Mies seisoo ovella. | The man is standing at the door.

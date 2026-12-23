@@ -1,0 +1,1053 @@
+{
+  "key": "fi.sounds.harmony",
+  "domain": "sounds",
+  "title": "Vowel harmony",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "The vowels *a*, *o*, *u* are made at the back of the mouth and *ä*, *ö*, *y* at the front, and a simple Finnish word uses only one of the two sets. *E* and *i* go with either. Endings follow the word they join: this is why there is both *-ssa* and *-ssä*. You never choose an ending by meaning here, only by looking at the vowels.",
+    "sections": [
+      {
+        "heading": "Three groups of vowels",
+        "text": "Look for an *a*, *o* or *u* in the word. If there is one, the ending has a back vowel. If there is none, it has a front one, even when the word has only *e* and *i*.",
+        "examples": [
+          {
+            "standard": "Lapsi on hississä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The child is in the lift."
+          },
+          {
+            "standard": "Olemme kahvilassa.",
+            "spoken": "Me ollaan kahvilassa.",
+            "regional": null,
+            "gloss": "We’re in a café."
+          }
+        ],
+        "table": {
+          "caption": "Which ending the word takes",
+          "columns": [
+            {
+              "title": "The word has",
+              "lang": "en"
+            },
+            {
+              "title": "Word",
+              "lang": "fi"
+            },
+            {
+              "title": "With the ending",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "a, o or u",
+              "talo",
+              "talo|ssa",
+              "in a house"
+            ],
+            [
+              "a, o or u, with e or i",
+              "kahvila",
+              "kahvila|ssa",
+              "in a café"
+            ],
+            [
+              "ä, ö or y",
+              "kylä",
+              "kylä|ssä",
+              "in a village"
+            ],
+            [
+              "only e and i",
+              "hissi",
+              "hissi|ssä",
+              "in a lift"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Endings with two shapes and with one",
+        "text": "Every ending that contains an *a*, *o* or *u* has a partner with *ä*, *ö* or *y*. Endings with only *e* or *i*, such as *-lle*, *-ksi* and *-mme*, and endings with no vowel, such as *-n* and *-t*, have one shape.",
+        "examples": [
+          {
+            "standard": "Syövätkö he täällä?",
+            "spoken": "Syöks ne täällä?",
+            "regional": null,
+            "gloss": "Do they eat here?"
+          }
+        ],
+        "table": {
+          "caption": "Pairs of endings",
+          "columns": [
+            {
+              "title": "Ending",
+              "lang": "en"
+            },
+            {
+              "title": "After back vowels",
+              "lang": "fi"
+            },
+            {
+              "title": "After the others",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "in",
+              "talo|ssa",
+              "kylä|ssä"
+            ],
+            [
+              "from",
+              "talo|sta",
+              "kylä|stä"
+            ],
+            [
+              "on, at",
+              "kato|lla",
+              "pöydä|llä"
+            ],
+            [
+              "question",
+              "asut|ko",
+              "syöt|kö"
+            ],
+            [
+              "they",
+              "he puhu|vat",
+              "he syö|vät"
+            ],
+            [
+              "to, no pair",
+              "talo|lle",
+              "kylä|lle"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Compounds and the exceptions",
+        "text": "A compound is two words, so it may have both sets, and the last part decides: *jääkaappi* has *kaappi* at the end, so *jääkaapissa*. Newer loans may mix the sets as well. Two short words break the rule in one form: *meri*, sea, and *veri*, blood, have the partitive *merta* and *verta*, but otherwise *merellä*, *veressä*.",
+        "examples": [
+          {
+            "standard": "Maito on jääkaapissa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The milk is in the fridge."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.letters",
+        "why": "That chapter is about how *a* and *ä* sound. This one is about which of them may stand in the same word."
+      },
+      {
+        "key": "fi.nouns.inner-cases",
+        "why": "What *-ssa* means is explained there. Whether it is *-ssa* or *-ssä* is decided here."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.harmony.espoo",
+      "kind": "word",
+      "lemma": "Espoo",
+      "pos": "proper noun",
+      "cefr": "A1.2",
+      "gloss": "Espoo, a city beside Helsinki",
+      "detail": {
+        "nuance": null,
+        "spoken": "Espoo",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "Espoon"
+          },
+          {
+            "label": "illative",
+            "form": "Espooseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asun Espoossa.",
+            "spoken": "Mä asun Espoossa.",
+            "regional": null,
+            "gloss": "I live in Espoo."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asun ___.",
+            "cue": "Espoo",
+            "gloss": "I live in Espoo."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Espoossa",
+            "accept": [
+              "Espoossa"
+            ],
+            "reject": [
+              {
+                "text": "Espoossä",
+                "reason": "The word has *o*, a back vowel, so the ending has *a*."
+              },
+              {
+                "text": "Espoon",
+                "reason": "This is ‘of Espoo’. Living somewhere needs ‘in’."
+              }
+            ],
+            "lemma": "Espoo",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*Espoo*, inessive",
+            "note": {
+              "text": "The *e* does not count when the word also has a back vowel. The *oo* decides, and the ending is *-ssa*.",
+              "contrast": {
+                "a": "Espoossa",
+                "aGloss": "back vowel in the word",
+                "b": "Kemissä",
+                "bGloss": "only e and i",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asun Espoossa.",
+                "spoken": "Mä asun Espoossa.",
+                "regional": null,
+                "gloss": "I live in Espoo."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.kemi",
+      "kind": "word",
+      "lemma": "Kemi",
+      "pos": "proper noun",
+      "cefr": "A1.2",
+      "gloss": "Kemi, a town in the north",
+      "detail": {
+        "nuance": null,
+        "spoken": "Kemi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "Kemin"
+          },
+          {
+            "label": "illative",
+            "form": "Kemiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän asuu Kemissä.",
+            "spoken": "Se asuu Kemissä.",
+            "regional": null,
+            "gloss": "He or she lives in Kemi."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän asuu ___.",
+            "cue": "Kemi",
+            "gloss": "He or she lives in Kemi."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kemissä",
+            "accept": [
+              "Kemissä"
+            ],
+            "reject": [
+              {
+                "text": "Kemissa",
+                "reason": "With only *e* and *i* in the word, the ending has a front vowel."
+              }
+            ],
+            "lemma": "Kemi",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*Kemi*, inessive",
+            "note": {
+              "text": "*E* and *i* mix with everything, but alone they take the front ending: *Kemissä*, *Helsingissä*.",
+              "contrast": {
+                "a": "Kemissä",
+                "aGloss": "only e and i",
+                "b": "Oulussa",
+                "bGloss": "back vowels",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän asuu Kemissä.",
+                "spoken": "Se asuu Kemissä.",
+                "regional": null,
+                "gloss": "He or she lives in Kemi."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.kyla",
+      "kind": "word",
+      "lemma": "kylä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "village",
+      "detail": {
+        "nuance": "*Olla kylässä* also means to be on a visit at someone’s home.",
+        "spoken": "kylä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kylän"
+          },
+          {
+            "label": "partitive",
+            "form": "kylää"
+          },
+          {
+            "label": "illative",
+            "form": "kylään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kylässä on yksi kauppa.",
+            "spoken": "Kylässä on yks kauppa.",
+            "regional": null,
+            "gloss": "There is one shop in the village."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on yksi kauppa.",
+            "cue": "kylä",
+            "gloss": "There is one shop in the village."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kylässä",
+            "accept": [
+              "kylässä"
+            ],
+            "reject": [
+              {
+                "text": "kylassa",
+                "reason": "The dots matter in every syllable: *kylä*."
+              },
+              {
+                "text": "kylässa",
+                "reason": "*Y* and *ä* are front vowels, so the ending has *ä* as well."
+              }
+            ],
+            "lemma": "kylä",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kylä*, inessive",
+            "note": {
+              "text": "Front vowels in the word, front vowel in the ending.",
+              "contrast": {
+                "a": "kylässä",
+                "aGloss": "in the village",
+                "b": "talossa",
+                "bGloss": "in the house"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kylässä on yksi kauppa.",
+                "spoken": "Kylässä on yks kauppa.",
+                "regional": null,
+                "gloss": "There is one shop in the village."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.jaakaappi",
+      "kind": "word",
+      "lemma": "jääkaappi",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "fridge",
+      "detail": {
+        "nuance": "*Jää* is ice and *kaappi* a cupboard.",
+        "spoken": "jääkaappi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jääkaapin"
+          },
+          {
+            "label": "partitive",
+            "form": "jääkaappia"
+          },
+          {
+            "label": "illative",
+            "form": "jääkaappiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maito on jääkaapissa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The milk is in the fridge."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maito on ___.",
+            "cue": "jääkaappi",
+            "gloss": "The milk is in the fridge."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jääkaapissa",
+            "accept": [
+              "jääkaapissa"
+            ],
+            "reject": [
+              {
+                "text": "jääkaapissä",
+                "reason": "The ending looks only at the last part, *kaappi*, and that has *a*."
+              }
+            ],
+            "lemma": "jääkaappi",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*jääkaappi*, inessive",
+            "note": {
+              "text": "In a compound the last part decides, because the ending is attached to it.",
+              "contrast": {
+                "a": "jääkaapissa",
+                "aGloss": "last part *kaappi*",
+                "b": "jäässä",
+                "bGloss": "*jää* alone: frozen",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maito on jääkaapissa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The milk is in the fridge."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.syotko",
+      "kind": "concept",
+      "lemma": "syödä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "-ko or -kö",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Syötkö lihaa?",
+            "spoken": "Syötsä lihaa?",
+            "regional": null,
+            "gloss": "Do you eat meat?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sinä lihaa?",
+            "cue": "syödä",
+            "gloss": "Do you eat meat?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syötkö",
+            "accept": [
+              "syötkö"
+            ],
+            "reject": [
+              {
+                "text": "syötko",
+                "reason": "*Y* and *ö* are front vowels, so the question ending is *-kö*."
+              },
+              {
+                "text": "syökö",
+                "reason": "This goes with *hän*. With *sinä* the verb is *syöt*."
+              }
+            ],
+            "lemma": "syödä",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*syödä*, you, present",
+            "note": {
+              "text": "The question ending is *-ko* or *-kö*, by the vowels of the verb.",
+              "contrast": {
+                "a": "Syötkö?",
+                "aGloss": "Do you eat?",
+                "b": "Asutko?",
+                "bGloss": "Do you live?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syötkö sinä lihaa?",
+                "spoken": "Syötsä lihaa?",
+                "regional": null,
+                "gloss": "Do you eat meat?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sinä täällä?",
+            "cue": "asua",
+            "gloss": "Do you live here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asutko",
+            "accept": [
+              "asutko"
+            ],
+            "reject": [
+              {
+                "text": "asutkö",
+                "reason": "The word has *a* and *u*, so the ending is *-ko*."
+              },
+              {
+                "text": "asuuko",
+                "reason": "This goes with *hän*. With *sinä* the verb is *asut*."
+              }
+            ],
+            "lemma": "asua",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*asua*, you, present",
+            "note": {
+              "text": "Back vowels in the verb, *-ko* on the end.",
+              "contrast": {
+                "a": "Asutko täällä?",
+                "aGloss": "Do you live here?",
+                "b": "Syötkö täällä?",
+                "bGloss": "Do you eat here?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asutko sinä täällä?",
+                "spoken": "Asutsä täällä?",
+                "regional": null,
+                "gloss": "Do you live here?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.meri",
+      "kind": "word",
+      "lemma": "meri",
+      "pos": "noun",
+      "cefr": "A1.3",
+      "gloss": "sea",
+      "detail": {
+        "nuance": "The exception to remember, with *veri : verta*, blood.",
+        "spoken": "meri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "meren"
+          },
+          {
+            "label": "partitive",
+            "form": "merta"
+          },
+          {
+            "label": "illative",
+            "form": "mereen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Katson merta.",
+            "spoken": "Mä katon merta.",
+            "regional": null,
+            "gloss": "I’m looking at the sea."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Katson ___.",
+            "cue": "meri",
+            "gloss": "I’m looking at the sea."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "merta",
+            "accept": [
+              "merta"
+            ],
+            "reject": [
+              {
+                "text": "mertä",
+                "reason": "This is what the rule predicts, but *meri* is one of two exceptions."
+              },
+              {
+                "text": "meriä",
+                "reason": "This would be several seas."
+              }
+            ],
+            "lemma": "meri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*meri*, partitive",
+            "note": {
+              "text": "*Meri* and *veri* take *-ta* in the partitive singular and front endings elsewhere: *merellä*, *merestä*.",
+              "contrast": {
+                "a": "merta",
+                "aGloss": "partitive, back vowel",
+                "b": "merellä",
+                "bGloss": "adessive, front vowel",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Katson merta.",
+                "spoken": "Mä katon merta.",
+                "regional": null,
+                "gloss": "I’m looking at the sea."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Laiva on merellä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The ship is at sea.",
+            "accept": [
+              "The ship is at sea."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Here the word follows the rule again: only *e*, so *-llä*.",
+              "contrast": {
+                "a": "merellä",
+                "aGloss": "at sea",
+                "b": "merta",
+                "bGloss": "sea, as an object",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Laiva on merellä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The ship is at sea."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.saari",
+      "kind": "word",
+      "lemma": "saari",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "island",
+      "detail": {
+        "nuance": "*Sääri* is the lower leg, a shin. The whole word changes its set of vowels, not one letter.",
+        "spoken": "saari",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "saaren"
+          },
+          {
+            "label": "partitive",
+            "form": "saarta"
+          },
+          {
+            "label": "illative",
+            "form": "saareen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Saari on pieni.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The island is small."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "saari",
+              "sääri"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saari",
+            "accept": [
+              "saari"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In *saari* the long vowel is made at the back of the mouth.",
+              "contrast": {
+                "a": "saari",
+                "aGloss": "island",
+                "b": "sääri",
+                "bGloss": "shin"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Saari on pieni.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The island is small."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mökki on ___.",
+            "cue": "saari",
+            "gloss": "The cottage is on an island."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saaressa",
+            "accept": [
+              "saaressa",
+              "saarella"
+            ],
+            "reject": [
+              {
+                "text": "saaressä",
+                "reason": "The word has *a*, so the ending has *a* too."
+              }
+            ],
+            "lemma": "saari",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*saari*, inessive",
+            "note": {
+              "text": "The *i* at the end changes to *e* before endings, but it is the *aa* that decides between *-ssa* and *-ssä*.",
+              "contrast": {
+                "a": "saaressa",
+                "aGloss": "on the island",
+                "b": "säären",
+                "bGloss": "of the shin"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mökki on saaressa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The cottage is on an island."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.harmony.one-shape",
+      "kind": "concept",
+      "lemma": "äiti",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "endings that never change",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitan äidille.",
+            "spoken": "Mä soitan äidille.",
+            "regional": null,
+            "gloss": "I’ll ring Mum."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the ending",
+            "text": "Which ending has only one shape?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "-ssa",
+              "-lle",
+              "-ko"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "-lle",
+            "accept": [
+              "-lle"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*-lle* has only *e*, which goes with any word. *-ssa* has the partner *-ssä*, and *-ko* has *-kö*.",
+              "contrast": {
+                "a": "talolle, kylälle",
+                "aGloss": "one shape",
+                "b": "talossa, kylässä",
+                "bGloss": "two shapes",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan äidille.",
+                "spoken": "Mä soitan äidille.",
+                "regional": null,
+                "gloss": "I’ll ring Mum."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitan ___.",
+            "cue": "äiti",
+            "gloss": "I’ll ring Mum."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "äidille",
+            "accept": [
+              "äidille",
+              "äidilleni"
+            ],
+            "reject": [
+              {
+                "text": "äidillä",
+                "reason": "This is ‘at Mum’s’, or the one who has something."
+              }
+            ],
+            "lemma": "äiti",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*äiti*, allative, *t→d*",
+            "note": {
+              "text": "‘To’ a person is *-lle*, with the same shape after every vowel.",
+              "contrast": {
+                "a": "äidille",
+                "aGloss": "to Mum",
+                "b": "isälle",
+                "bGloss": "to Dad"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan äidille.",
+                "spoken": "Mä soitan äidille.",
+                "regional": null,
+                "gloss": "I’ll ring Mum."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,283 @@
+# Vire architecture
+
+Status: approved at Gate 1 on 2026-12-23. Library facts come from `docs/research-notes.md`; facts marked *measured* come from running the packages on this machine on 2026-12-23.
+
+## 1. Shape
+
+One Node process on the user's Mac serves the interface and owns the data. The browser holds no data of record.
+
+```
+Browser (127.0.0.1)                     Node 24, one process
+┌───────────────────────┐   server     ┌──────────────────────────────────────────┐
+│ routes, components    │   functions  │ src/server    validate, authorise, call   │
+│ TanStack Query cache  │ ───────────▶ │   ├ src/lib/srs    pure scheduling        │
+│ keyboard layer        │              │   ├ src/db         Drizzle, SQLite file   │
+│ audio player          │ ◀─────────── │   ├ src/lib/nlp    Voikko WASM            │
+└───────────────────────┘   /audio/    │   ├ src/lib/ai     model provider ──────▶ internet
+                                       │   └ src/lib/audio  cache, voices ───────▶ internet
+                                       └──────────────────────────────────────────┘
+                                         worker thread: optimiser, load simulation
+```
+
+Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `backups/`, `audio/`), or in `VIRE_DATA_DIR`. It is outside the repository, so no git command can touch it. Only `pnpm start` and the restore command may open that folder. `pnpm dev` and `pnpm db:migrate` use `./.data-dev`, tests use temporary folders, and opening the real folder from either throws an error. A lock file allows one running instance per folder. This matters because you will be studying while later phases are being built.
+
+"Offline" therefore means that the Mac has no internet. Study is unaffected, because the server is local.
+
+**Using it on a phone.** The layout works at 390px, but a server that listens only on the Mac cannot be reached from a phone. See decision D9.
+
+## 2. Directories and owners
+
+| Path | Contents | Owner |
+|---|---|---|
+| `src/lib/srs/` | scheduler, `s90`, queue, sessions, remediation, leeches, statistics | srs |
+| `src/db/` | schema, migrations, repositories, backup, export and import | srs |
+| `src/lib/nlp/` | `finnish-analyzer.ts`, answer checking, spoken rules, comparison | ai |
+| `src/lib/ai/`, `src/lib/audio/` | capture and enrichment; voices and cache | ai |
+| `src/server/` | server functions, request guard, link fetching | ai |
+| `curriculum/` | the course as it is written, in a compact text format | ling |
+| `src/content/` | the same as JSON, made by `pnpm content:compose`, with the manifest, confusion sets and exceptions | ling |
+| `src/styles/`, `src/components/`, `src/routes/` | interface | ui |
+| `src/lib/shared/` | types and Zod schemas used by more than one owner | orch |
+| `scripts/audit-ui.ts`, configuration, `specs/` | | orch |
+
+`src/lib/srs` imports nothing from the database, server or interface. `src/components` imports only from `src/lib/shared` and server function references. ESLint import rules enforce both.
+
+## 3. Data model
+
+SQLite through Drizzle. Times are UTC milliseconds. Ids are UUIDv7 text. JSON columns are validated with Zod on every read and write.
+
+| Table | Purpose and main columns |
+|---|---|
+| `collections` | Chapters and decks alike: `kind`, `track`, `domain`, `title`, `cefr`, `position`, `body` JSON (`ChapterBody`, or a pack's `intro`), `origin` (supplied, user), `content_key`, `content_hash`, `started_at`, `edited_at` |
+| `notes` | One thing to learn: `track`, `kind` (word, phrase, sentence, concept), `lemma`, `pos`, `cefr`, `data` JSON, `origin`, `source`, `licence`, `review_status`, `author_doubt`, `doubt_note`, `content_key`, `content_hash`, `pending_update` JSON (a newer supplied version of an edited item), `edited_at`, `deleted_at` |
+| `collection_notes` | Many to many, with `position` |
+| `cards` | One way to test a note: `note_id`, `mode`, `prompt` JSON, `answer` JSON (`accept`, `reject`, `lemma`, `features`), `suspended_at`, `leech_at`, `misses`, `reformulated_at`, `success_days` and `first_rating` (worked out from the log at every grade and undo), `version`, `deleted_at`, and the scheduler state below |
+| `review_logs` | `card_id`, `session_id`, `attempt_id` unique, `rating`, `slip`, the complete state before the review with `misses` and `leech_at`, `reviewed_at`, `study_day`, `duration_ms`, `answer_text`, `weights_id`, `settings` JSON, `rolled_back_at` |
+| `sessions` | `kind`, `study_day`, `queue` JSON, `position`, `started_at`, `last_active_at`, `pinned_card_id` (the card an undo brought back), `ended_at`; an interrupted session can be resumed |
+| `remediations` | `review_log_id`, `cause` (slip, gap), `error_kind`, `retry_text`, `retry_ok`, `skipped` |
+| `confusion_sets`, `confusion_members` | What is mixed with what |
+| `weight_sets` | `model`, `weights`, metrics before and after, `active` |
+| `captures` | Raw text, link, recognised kind, status, draft result. Keeps typed text safe if enrichment fails |
+| `audio_assets` | `hash`, `provider`, `voice`, `rate`, `bytes`, `created_at` |
+| `settings` | `key`, `value` JSON |
+| `search_words`, `search_parts` | FTS5 indexes, section 7 |
+
+Scheduler state on `cards`, one column for each field ts-fsrs returns: `state`, `schedule_status`, `stability`, `stability_fast`, `difficulty`, `due_at`, `last_review_at`, `reps`, `lapses`, `scheduled_days`, `learning_step`. *Measured:* ts-fsrs rejects ISO strings where it expects dates ("Expected valid Date fields"), so one mapper turns rows into cards and back, and is the only place that does.
+
+Guards for the review history:
+
+- A trigger refuses `DELETE` on `review_logs`, and any `UPDATE` except setting or clearing `rolled_back_at`.
+- A `BEFORE INSERT` trigger refuses an `id` or `attempt_id` that exists. *Measured:* without it, `INSERT OR REPLACE` gets past the other two triggers.
+- After every migration and restore, the app checks that all triggers are there and that no log rows have gone, and otherwise refuses to start. *Measured:* rebuilding a table, as SQLite migrations often do, drops its triggers.
+- `attempt_id` is unique, so a grade sent twice counts once. It is checked before `version`, so a retry gets the first result back.
+- A grade carries the card's `version`. If another tab has changed the card since, it is refused and the card reloaded. An undo names the attempt it takes back: repeating it changes nothing, and it is refused if that attempt is no longer the session's newest grade. Replaying the history raises `version` too.
+- All writes go through one queue in the process, with `createClient({ timeout: 5000 })`. *Measured:* the default wait is 0, so a second write during a transaction fails at once. Nothing relies on a `PRAGMA` set for one connection. A grade that fails stays on screen and is sent again.
+- Notes and cards are marked deleted, not removed, so their logs still have an owner.
+
+**Backup:** `VACUUM INTO` a temporary name, open the copy, check it as REQ-020 says, then rename it. Never copy the file directly. *Measured:* a plain copy of a live database held 1 of 501 rows and still passed the integrity check.
+
+**Restore:** back up the current state, close every connection, move `vire.db`, `-wal` and `-shm` aside together, put the copy in place, migrate, check, reopen. *Measured:* with the old `-wal` file left behind, the restore had no effect and gave no error.
+
+**Resuming a session** drops cards that have since been graded, suspended or deleted, or are not due. After the study day ends, the old session is closed once it has been idle for 60 minutes, and a new queue is built.
+
+**Supplied content** is written in `curriculum/` (format in `docs/content-guide.md`) and turned into JSON by `scripts/compose-content.ts`, which takes the grammar of each answer from the analyser. A fifth of the text to write and to read means fewer mistakes and a second reading that covers everything. `content:check` fails if the two differ. The app loads only the JSON in `src/content`: one file per chapter and per pack, the manifest and the confusion sets. The format is `src/lib/shared/content.ts`, and `readContent` is the only reader. `pnpm build` copies the folder beside the server, as it does the migrations. When the database opens, the sync compares each item's hash with the stored one and, in one transaction:
+
+- adds what is new;
+- replaces an item the user has not edited, matching its cards by mode and place, so that schedules and logs stay with the card;
+- keeps an edited item, and stores the new version in `pending_update`;
+- never deletes: an item that is no longer supplied stays, and a card that is no longer supplied is suspended if it has been reviewed, and otherwise marked deleted.
+
+Only modes in `STUDY_MODES` reach a queue or a count.
+
+## 4. Scheduling
+
+```ts
+DefaultScheduler({
+  version: 'FSRS-7', desiredRetention, weights,
+  enableShortTerm: true, learningSteps: ['1m', '10m', '1d'], relearningSteps: ['10m'],
+  allowModelOverride: false,   // D3
+  enableFuzz: true,            // seeded with cardId + reps
+  maximumInterval: 365,        // D4
+})
+```
+
+`src/lib/srs/scheduler.ts` wraps this as `preview(card, now)`, `review(card, grade, now)`, `rollback(card, log)` and `s90(card)`.
+
+What was *measured* with default weights:
+
+| Grades | raw `stability` | `stabilityFast` | `S90` | Next interval, override on | Next interval, override off |
+|---|---|---|---|---|---|
+| Good | 3.92 | 3.14 | 4.8 d | 4.8 d | 10 min |
+| Good, Good | 10.94 | 175 | 26.2 d | 26.2 d | 10.1 d |
+| Good, Good, Good | 30.59 | 602 | 92.4 d | 92.4 d | 42.6 d |
+| Again, Good, Good | 0.90 | 35.7 | 0.18 d | 1 d | 1 d |
+
+(The first four columns are with the override on. The last column was measured with steps of 1 and 10 minutes.)
+
+With those two steps, a card graded Good twice in its first session would not return for 10 days, too long for something just learned. Adding a 1-day step gives, for Good every time: 10 minutes, 1 day, 23 days, 83 days. `rollback()` returned exactly the previous card, and fuzz gave the same result for the same card id every time.
+
+**Building the queue** (pure function of cards, settings and time):
+
+1. Take cards that are due (as defined in requirements.md: review cards count for the whole study day) and neither suspended nor deleted.
+2. Drop every card whose note has another card graded this study day, going by log rows that are not rolled back.
+3. Split the rest into Acquisition and Settled. Across both, keep one card per note: the one with the lowest predicted recall.
+4. Add new cards from started collections up to the daily limits, unless the backlog is larger than two days' usual load. The backlog is the cards due before today; the usual load is the average over days with reviews in the last 14, and at least 20. The rule of one card per note applies here too.
+5. Acquisition and new cards come first, in blocks of up to 8 from one chapter. Settled cards follow, mixed, lowest predicted recall first.
+6. Contrast drills are offered separately, as REQ-005 describes.
+
+**Leech:** `misses >= (reformulated_at ? 3 : 5) && s90 < 21`. Reformulating sets `misses` to 0. The rule is ours, since the brief's condition also looks at stability.
+
+**Optimising** runs in a worker thread. Logs are sorted by time and split at 80%. Weights are fitted on the earlier part, and `FSRSBinding(w).evaluate()` scores both the current and the fitted weights on the later part. *Measured* on 480 synthetic reviews: held-out log loss 0.703 before and 0.588 after, in about half a second. If accepted, weights are fitted once more on everything, and each card's state is rebuilt from its log.
+
+## 5. Checking Finnish
+
+Voikko runs in the server at study time. It is 4 MB, comes inside the npm package, starts in 64 ms and does 5,000 analyses in 0.36 s (*measured*).
+
+`checkAnswer(card, typed)` goes through these steps in order:
+
+1. Normalise to NFC, trim, lower-case, drop final punctuation, turn runs of spaces into one, and treat `’` as `'`.
+2. In `reject`: not accepted, with that entry's own explanation.
+3. In `accept`: accepted.
+4. For standard forms: accepted if one analysis has the card's lemma **and** all its features.
+5. For spoken forms: accepted if a curated rule derives it from an accepted form.
+6. Otherwise not accepted, and `compare()` names the difference.
+
+Being a valid word proves little. *Measured:* Voikko accepts `ovia` and `mettä` (as the partitive of `mesi`), and reads `tavaan` as the first person of `tavata`. Hence the features in step 4 and the list in step 2.
+
+Voikko analyses but cannot produce forms. UralicNLP can, but its Finnish model is a 144 MB download, uses about 270 MB of memory, is GPL, and offers forms that are not modern standard Finnish (`kaunsta`, `osoittehessa`, `pöytäin`). So UralicNLP is a **development tool** for `content:check`, as a second opinion on written forms. It is not part of the app, and its output is never used as an answer key unread.
+
+## 6. Capture
+
+`recognise → find duplicates → enrich → check → draft → user accepts → save`
+
+- **Recognise** and **find duplicates** are local. Duplicates are found by exact text, by lemma, and by trigram similarity.
+- **Enrich** is one call: `generateText` with `Output.object({ schema })`, and no tools. There is a root `z.object` schema for each kind of input. `instructions` holds only our text. The captured text goes in the user message as a JSON string inside a marked block.
+- **Check** runs Finnish forms through section 5, caps lengths and removes control characters.
+- **Draft** is stored in `captures`, and nothing reaches `notes` until the user accepts. One capture can give several notes. All that are kept are saved together, in one transaction, and accepting again returns the same notes.
+
+What an attack in pasted text can achieve is bad card text in a draft. It cannot reach tools, files, keys or other notes.
+
+**Fetching links:** resolve the host, refuse private, loopback, link-local and reserved addresses for IPv4 and IPv6, connect to the address that was checked, repeat for each redirect (at most 3), and accept only text types, up to 2 MB after decompression in 10 seconds, on ports 80 and 443 only.
+
+## 7. Search
+
+Two FTS5 tables, because one cannot do both jobs (*measured*):
+
+- `search_words`: `unicode61 remove_diacritics 0`, with prefix search. The usual setting folds `ä` into `a`, which are different letters in Finnish. If nothing is found, the search repeats with folding and says so.
+- `search_parts`: `trigram`, which finds `turbiini` inside a long compound where word search does not.
+
+User text is always quoted as a string before it goes into `MATCH`. Triggers on `notes` keep the indexes current.
+
+## 8. Audio
+
+`speak(text, lang, rate)` hashes provider, voice, rate and text with SHA-256 and looks for `audio/<first two characters>/<hash>.<ext>`. The browser asks for `/audio/<hash>`, and the server accepts only 64 hexadecimal characters, so no text from outside ever becomes part of a path.
+
+If there is no saved file, the first available voice makes one:
+
+| Order | Voice | Needs | Notes |
+|---|---|---|---|
+| 1 | Azure Neural: Noora, Harri, Selma; one en-GB or en-US voice | key | Slow speed through SSML `prosody rate`. The free tier is 0.5M characters a month |
+| 1b | ElevenLabs `eleven_flash_v2_5` | its key, and no Azure key | |
+| 2 | Piper `fi_FI-harri-medium` | installed by the user | Run as a separate program, because it is GPL. Text goes through standard input, never through a shell |
+| 3 | macOS voice Satu through `say` | nothing | *Measured:* writes AAC files offline at both speeds |
+| 4 | The browser's voice | nothing | Not saved, and labelled as such |
+
+Voice 3 is an addition to the brief. It gives offline sound from the first minute, before any key or installation.
+
+For every local voice: a fixed argument list with no shell, text through standard input only, voice and rate from a fixed list, a length limit and a time limit. *Measured:* text that begins with `-o`, given to `say` as an argument, writes to a file of the text's choosing. `say` also obeys `[[slnc 5000]]` and `<break time="20s"/>` in the text it reads, even from standard input, so square brackets, angle brackets and backslashes are removed before any voice. Text for Azure is escaped as XML. A recording is written under a temporary name and renamed when complete.
+
+Spoken Finnish is always synthesised from the spoken spelling. OpenAI voices are not supported. The terms of Azure and ElevenLabs on keeping generated audio could not be confirmed, so read them before you add a key.
+
+## 9. Server and security
+
+TanStack Start 1.x with Nitro. *Measured* on a throwaway production build:
+
+| Check | Result | Consequence |
+|---|---|---|
+| `HOST=127.0.0.1` | Listens on loopback only; refused through the LAN address | `pnpm start` sets it, and a test checks it |
+| Server function called from another origin | 403 | Built-in protection works |
+| Same call with a forged `Host` that matches its `Origin` | **Passes the origin check** | A hostile page could reach the app by DNS rebinding |
+| Server route with a foreign `Origin` | **200** | Built-in protection does not cover routes |
+| Server code or key in the client files | None found | `*.server.ts` works; the build test looks for it every time |
+| Voikko after bundling | **Fails: WASM file not found** | Fixed with `nitro({ traceDeps: ['@yongsk0066/voikko*'] })`, which copies the whole package |
+
+So one request guard in `src/start.ts` runs before everything else, for functions and routes. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
+
+The guard does not cover Vite's own endpoints, so `pnpm dev` sets `server.host` to `127.0.0.1` with `strictPort`, and leaves `allowedHosts` and `cors` at their strict defaults.
+
+**Content security policy:** `default-src 'self'`, scripts only with a nonce made for each request (Start's own scripts and the theme script), `connect-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`. Never `unsafe-inline` for scripts.
+
+Also: `pnpm dev`, `demo` and `start` load `.env` (names in `.env.example`), and keys are read only in `*.server.ts`; notes rendered as text or through a Markdown renderer with HTML and remote images turned off and only `http`, `https` and in-app links; import files limited in size and read as data; logs hold an error's name, status and provider, never the error object, which can contain captured text.
+
+## 10. Tests
+
+| Level | Tool | Covers |
+|---|---|---|
+| Unit and property | Vitest | scheduling, queue, answer checking, schemas, comparison |
+| Integration | Vitest with a temporary database file | transactions, triggers, migrations, restore, request guard |
+| Content | `pnpm content:check` | every written form, schema, references, licences |
+| End to end | Playwright, on the production build with a temporary data folder | the six journeys, offline, keyboard |
+| Accessibility | axe, plus key sequences, 320px and 200% zoom | REQ-025 |
+| Static | `pnpm audit:ui` | S01 to S13 |
+
+No test calls a paid service. Time is always passed in or faked.
+
+## 11. Versions
+
+Exact versions, checked against npm on 2026-12-23.
+
+| Package | Version | Note |
+|---|---|---|
+| Node | 24 LTS (24.24.0) | Your installed 25.8.1 is past its end of life and outside Vitest's supported range. pnpm fetches 24 for this project only, through `devEngines.runtime`; your own Node stays |
+| pnpm | 12.30.1 | Installed for this user in `~/.local`. Its rule against packages under a day old stays on, so pins may trail npm by a version |
+| `@tanstack/react-start`, `react-router`, `react-query` | 1.170.1, 1.171.0, 5.108.9 | |
+| `nitro` | 3.0.261221-rc | npm's `latest`, but a release candidate |
+| `react`, `vite`, `@vitejs/plugin-react` | 19.3.1, 8.4.5, 6.3.1 | |
+| `typescript`, `typescript-eslint`, `eslint` | **6.0.3**, 8.77.0, 10.17.0 | TypeScript 7 is not yet supported by typescript-eslint |
+| `eslint-plugin-jsx-a11y-x` | 0.2.1 | The original does not support ESLint 10 |
+| `drizzle-orm`, `drizzle-kit`, `@libsql/client` | 0.45.4, 0.31.11, 0.18.0 | 1.0 is still a release candidate |
+| `ts-fsrs`, `@open-spaced-repetition/binding` | 6.0.1, 0.6.3 | The second is a public beta |
+| `ai`, `@ai-sdk/anthropic`, `openai`, `google` | 7.1.18, 4.0.127, 4.0.143, 4.0.148 | |
+| `zod` | 4.6.7 | |
+| `tailwindcss`, `@tailwindcss/vite` | 4.3.5 | |
+| `@yongsk0066/voikko`; `uralicnlp` (development) | 0.4.0; 1.0.2 | |
+| `vitest`, `@playwright/test`, `@axe-core/playwright` | 5.1.2, 1.66.1, 4.14.1 | |
+
+## 12. Decisions
+
+| Id | Decision | Why | Differs from the brief |
+|---|---|---|---|
+| D1 | `S90` replaces "stability" in every rule given in days | Raw FSRS-7 stability is not days to 90% recall | Yes, in wording |
+| D2 | Leech rule is our own; the ts-fsrs leech middleware is not used | The middleware counts lapses only and suspends the card by itself, but REQ-008 also looks at stability and lets the user choose | Yes |
+| D3 | `allowModelOverride: false`, with steps of 1 minute, 10 minutes and 1 day | With the override on, a new card graded Good skips its steps and returns in 5 days. New grammar needs a second try the same day and another the next. Cost: a few more early reviews | Setting not mentioned |
+| D4 | Longest interval 365 days | At 0.75 retention, the third interval is otherwise 6,521 days | Added |
+| D5 | Voikko at run time, UralicNLP only for content checks | 4 MB and offline, against a 144 MB download; section 5 | Brief allows either |
+| D6 | `@libsql/client` on a local file | Same speed here, and keeps a hosted copy possible later. Hosted sync itself is not built | No |
+| D7 | TypeScript 6.0.3 and Node 24 | Section 11 | No |
+| D8 | Installable through a web manifest, with no service worker | The server is on the same machine, so there is nothing to be offline from. The usual plugin also fails with Start's production build | Yes, the brief says PWA |
+| D9 | Version 1 is used on the Mac only | A phone needs the server opened to the network, with a login and encryption. That is a feature of its own, not a setting | Clarifies |
+| D10 | CEFR levels on words are our estimates, helped by word frequency (Leipzig corpora, CC BY 4.0) | The Kotus list has headword, homonym, word class and inflection type only. No open Finnish CEFR list was found | Yes |
+| D11 | English glosses are written by us, not taken from Wiktionary | Avoids share-alike terms on the content | No |
+| D12 | Enrichment uses a low-cost model, and grammar packs a mid-tier one. Defaults: `claude-haiku-5-5` and `claude-sonnet-5-6`, both changeable in `.env` | Grammar explanations are where a weak model does most harm | No |
+| D13 | Version 1 imports Anki decks as text, not `.apkg` | An `.apkg` is an archive with someone else's database inside. Anki exports any deck as text | Yes |
+
+**Corrections to the grammar in the brief,** applied in the content:
+
+- `missä: onnistaa` becomes `onnistua` (`onnistua kokeessa`). `onnistaa` is a different, impersonal verb.
+- `unohtaa` takes the illative only for leaving something somewhere (`unohdin avaimet autoon`). Otherwise it takes an object or an infinitive.
+- `väsyä` takes the illative for being fed up with something, and the elative for the cause of tiredness.
+- The bare total object goes with the first and second person imperative. The third person keeps `-n` (`syököön omenan`).
+- Chapters use the names of the reference grammar (VISK): A, E and MA infinitives. "First to fifth infinitive" appear as older names.
+- `nuari`, `rotvalli` and `nysse` had no reliable source, so they stay `needs-review` until one is found.
+
+## 13. Known risks
+
+| Risk | What we do |
+|---|---|
+| Generated Finnish is grammatical but unnatural | Second reader, `needs-review`, a sample for you before the bulk is written, marking during study. Not fully solved without a native speaker |
+| The optimiser is a beta | Exact version, held-out comparison, backup first. The app works without it |
+| Voikko's package is young, with one maintainer | Behind our own interface. Listed answers work without it |
+| Nitro is a release candidate | Exact version. The build test covers loopback, WASM and client files |
+| The first weeks use average weights | Expected. The calibration figure shows how far off they are |
+| Reviews pile up from two tracks at once | Daily limits, and new cards stop during a backlog |
+| A cloud voice forbids keeping recordings | Local voices need no permission. Saved files can be deleted per provider |

@@ -1,0 +1,58 @@
+key: fi.pack.spoken
+prefix: fi.spoken-words
+read: yes
+intro: Words of conversation: short everyday nouns and the small words that hold talk together. Most have a standard counterpart, though careful writing leaves out fillers such as *tota* and *niinku*. Levels are editorial estimates.
+
+# kamppa | kämppä | word | noun | A2.1 | flat, place (informal)
+nuance: Informal for *asunto*. Also a cabin in the woods, which is the older sense.
+ex: Tule käymään meillä. | Tuu käymään meiän kämpillä. | Come round to our place.
+> flip | kämppä | a flat, one’s place (informal)
+> typed | Meillä on kiva ___. | kämppä | asunto, k…
+no: asunto = Good Finnish, and the neutral word. The card asks for the spoken one.
+reg: spoken
+instruction: Type the spoken word
+form: spoken word for *asunto*
+features: SIJAMUOTO=nimento NUMBER=singular
+ex: Meillä on kiva asunto. | Meillä on kiva kämppä. | We have a nice place.
+
+# duuni | duuni | word | noun | A2.2 | work, a job (slang)
+nuance: Slang for *työ*, widely understood. It is at home between friends rather than in an application.
+ex: Olen töissä. | Mä oon duunissa. | I’m at work.
+> flip
+> typed | Mä oon ___. | duunissa / duunis | duuni
+no: töissä = Good Finnish, and the neutral word. The card asks for *duuni*.
+no: töis = A spoken form of *töissä*. The card asks for *duuni*.
+reg: spoken
+instruction: Type the missing form
+form: *duuni*, inessive
+
+# tota | tota | word | particle | B1.1 | um, well (filler)
+nuance: Fills a pause while the speaker thinks, like ‘um’. It is the partitive of *tuo* worn into a particle.
+ex: No, se on vähän vaikea kysymys. | No tota, se on vähän vaikee kysymys. | Well, um, that’s a bit of a hard question.
+> flip | Tota, mä en oo ihan varma. | Um, I’m not entirely sure.
+ex: En ole aivan varma. | Tota, mä en oo ihan varma. | I’m not entirely sure.
+
+# niinku | niinku | word | particle | B1.1 | like (filler)
+nuance: From *niin kuin*. It softens or holds the floor, as English ‘like’ does, and can also mean plain ‘as, like’.
+ex: Se oli jotenkin outoa. | Se oli niinku jotenki outoo. | It was, like, somehow strange.
+> flip | Se on niinku tosi iso. | It’s, like, really big.
+ex: Se on todella iso. | Se on niinku tosi iso. | It’s really big.
+
+# roskis | roskis | word | noun | A2.1 | bin
+nuance: Short for *roskakori* or *roska-astia*. One of many spoken words in *-is*.
+ex: Heitä se roskakoriin. | Heitä se roskikseen. | Throw it in the bin.
+> flip | roskis | a bin
+> typed | Heitä se ___. | roskikseen | roskis
+no: roskiin = Good Finnish, ‘into the rubbish’, from *roska*. The card asks for the form of *roskis*.
+reg: spoken
+instruction: Type the missing form
+features: SIJAMUOTO=sisatulento NUMBER=singular
+
+# jalkkari | jälkkäri | word | noun | A2.2 | dessert, pudding (informal)
+nuance: Short for *jälkiruoka*. One of many spoken words in *-ari* and *-äri*.
+ex: Mitä on jälkiruoaksi? | Mitä on jälkkäriks? | What’s for dessert?
+> flip | jälkkäri | dessert (informal)
+> typed | Mitä on ___? | jälkkäriksi / jälkkäriks / jälkkärinä | jälkkäri
+reg: spoken
+instruction: Type the missing form
+form: *jälkkäri*, translative or essive

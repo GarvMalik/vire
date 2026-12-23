@@ -1,0 +1,163 @@
+key: fi.verbs.gradation
+read: yes
+idea: The changes themselves are the same in every verb type: *kk* and *k*, *t* and *d*, *p* and *v*. What differs is the direction. In type 1 the basic form is strong and some persons weaken. In types 3, 4 and 6 the basic form is the weak one, and every person in the present is strong. Know the type, and you know which way to go.
+confused: fi.verbs.type-1 | That chapter shows the weakening type step by step. Here it is set against the other types.
+confused: fi.verbs.types-4-6 | That chapter is about how the stem is built. This one is about its consonants.
+confused: fi.nouns.gradation | Nouns have the same two directions: *pöytä*, *pöydän* weakens and *osoite*, *osoitteen* strengthens.
+confused: fi.verbs.passive | The passive has the weak grade in every type: *nukutaan*, *tavataan*.
+
+== One change, two directions
+In type 1 the endings decide. *-N*, *-t*, *-mme* and *-tte* close the syllable and weaken the consonant, while the *hän* and *he* forms stay strong. In types 3, 4 and 6 the endings do not matter: the basic form is weak, and all six persons are strong. The form after *ei* follows the *minä* form, so it is weak in type 1 and strong in the others.
+table: The same question in four types
+| Form (en) | Type 1 | Type 3 | Type 4 | Type 6
+| basic form | nukkua | ajatella | hypätä | lämmetä
+| I | nuku|n | ajattele|n | hyppää|n | lämpene|n
+| he or she | nukku|u | ajattele|e | hyppää | lämpene|e
+| they | nukku|vat | ajattele|vat | hyppää|vät | lämpene|vät
+| after *ei* | nuku | ajattele | hyppää | lämpene
+ex: Lapset hyppäävät veteen, mutta minä en hyppää. | Lapset hyppää veteen, mut mä en hyppää. | The children jump into the water, but I don’t.
+
+== From weak to strong
+Read this table from the basic form to the *minä* form. A *k* that comes back from nothing is the hardest to guess, so *pelätä*, *pelkään* is best learned as a pair.
+table: Changes met in types 3, 4 and 6
+| Change | Basic form | I | Meaning (en)
+| k : kk | pakata | pakkaa|n | to pack
+| p : pp | hypätä | hyppää|n | to jump
+| t : tt | ajatella | ajattele|n | to think
+| – : k | pelätä | pelkää|n | to fear
+| v : p | levätä | lepää|n | to rest
+| d : t | riidellä | riitele|n | to quarrel
+| nn : nt | kuunnella | kuuntele|n | to listen
+| mm : mp | ommella | ompele|n | to sew
+| rr : rt | kerrata | kertaa|n | to revise, to go over
+ex: Pakkaamme tavarat huomenna. | Me pakataan kamat huomenna. | We’ll pack our things tomorrow.
+
+== Verbs where nothing moves
+Types 2 and 5 do not have this pattern, apart from *tehdä* and *nähdä* with their own *k*. Many verbs of the other types have nothing that can change, such as *tulla*, *opiskella* and *haluta*. A *v* is not always a weak *p* either: *avata*, *avaan* and *siivota*, *siivoan* keep their *v*. In type 1, *st* and *tk* stay as they are: *muistan*, *itken*.
+ex: Osaatko uida? | Osaatsä uida? | Can you swim?
+
+# kuunnella | kuunnella | word | verb, type 3 | A1.3 | to listen
+nuance: What you listen to is in the partitive. To hear is *kuulla*, *kuulen*.
+forms: I, present = kuuntelen; he or she = kuuntelee; I, past = kuuntelin
+ex: Kuuntelen musiikkia töissä. | Mä kuuntelen musiikkii töissä. | I listen to music at work.
+> typed | ___ musiikkia töissä. | kuuntelen | kuunnella, minä
+no: kuunnelen = *Nn* is the weak grade. The personal forms have *nt*.
+no: kuulen = This is from *kuulla*, ‘I hear’.
+rule: Type 3 has a weak basic form. Take away *-la*, add *e*, and *nn* turns back into *nt*.
+vs: kuunnella : kuuntelen | weak, then strong | antaa : annan | strong, then weak | remark
+form: *kuunnella*, I, present, *nn→nt*
+
+# ajatella | ajatella | word | verb, type 3 | A1.3 | to think
+nuance: To have something in mind, or to intend. Holding an opinion is often *olla sitä mieltä*. Speech shortens it to *aatella*.
+spoken: aatella
+forms: I, present = ajattelen; he or she = ajattelee; I, past = ajattelin
+ex: Mitä sinä ajattelet? | Mitä sä aattelet? | What are you thinking?
+> typed | Mitä sinä ___? | ajattelet | ajatella
+no: ajatelet = One *t* is the weak grade of the basic form. The persons have *tt*.
+no: aattelet = The spoken form of *ajattelet*. This sentence is standard.
+rule: All six persons have *tt*. In type 3 the ending makes no difference to the grade.
+vs: ajatella : ajattelet | weak, then strong | ottaa : otat | strong, then weak | remark
+form: *ajatella*, you, present, *t→tt*
+> typed | En ___ sitä nyt. | ajattele | ajatella
+no: ajatele = The form after *en* has the same consonant as *ajattelen*: *tt*.
+rule: Take *ajattelen* and leave out the *-n*. In type 3 the form after *en* is strong.
+vs: en ajattele | I don’t think | en ota | I don’t take
+form: *ajatella*, stem after *en*, strong
+features: NEGATIVE=both TENSE=present_simple
+ex: En ajattele sitä nyt. | En mä aattele sitä nyt. | I’m not thinking about it now.
+
+# pelata | pelätä | word | verb, type 4 | A1.3 | to be afraid of
+nuance: Takes the partitive. Only the vowels keep it apart from *pelata*, to play a game.
+forms: I, present = pelkään; he or she = pelkää; I, past = pelkäsin
+ex: Lapsi pelkää pimeää. | Lapsi pelkää pimeetä. | The child is afraid of the dark.
+> typed | Lapsi ___ pimeää. | pelkää | pelätä
+no: pelää = The *k* that is missing from *pelätä* comes back in every person.
+no: pelaa = This is from *pelata*, ‘plays’.
+rule: The weak grade of a single *k* is usually nothing, so the *k* is not visible in the basic form. It returns in *pelkää-*.
+vs: pelätä : pelkää | weak, then strong | lukea : luen | strong, then weak | remark
+form: *pelätä*, he or she, present, *k* returns
+> flip | En pelkää koiria. | I’m not afraid of dogs.
+rule: The form after *en* is strong as well: *pelkää*.
+vs: En pelkää koiria. | I’m not afraid of dogs. | En pelaa tennistä. | I don’t play tennis.
+form: *pelätä*, negative
+ex: En pelkää koiria. | En mä pelkää koiria. | I’m not afraid of dogs.
+
+# levata | levätä | word | verb, type 4 | A1.3 | to rest
+nuance: The noun is *lepo*, ‘rest’, with the same strong *p*.
+forms: I, present = lepään; he or she = lepää; I, past = lepäsin
+ex: Lepään hetken. | Mä lepään hetken. | I’ll rest for a moment.
+> typed | ___ hetken. | lepään | levätä, minä
+no: levään = *V* is the weak grade of *p*. The personal forms have the *p*.
+rule: Leave out the *t* and strengthen: *levätä*, *lepää-*.
+vs: levätä : lepään | weak, then strong | sopia : sovin | strong, then weak | remark
+form: *levätä*, I, present, *v→p*
+
+# luvata | luvata | word | verb, type 4 | A1.3 | to promise
+nuance: The person you promise something to is in the allative, *-lle*.
+forms: I, present = lupaan; he or she = lupaa; I, past = lupasin
+ex: Lupaan auttaa sinua. | Mä lupaan auttaa sua. | I promise to help you.
+> typed | ___ auttaa sinua. | lupaan | luvata, minä
+no: luvaan = *V* is the weak grade. The personal forms have *p*.
+no: luvan = This is the genitive of the noun *lupa*, ‘permission’.
+rule: *Luvata* and *lupa*, ‘permission’, share one stem. The verb is weak in its basic form, the noun is strong.
+vs: luvata : lupaan | verb: weak, then strong | lupa : luvan | noun: strong, then weak | remark
+form: *luvata*, I, present, *v→p*
+
+# lahtea | lähteä | word | verb, type 1 | A1.3 | to leave, to set off
+nuance: A type 1 verb with *ht : hd*. In speech the *d* is usually dropped: *lähen*.
+spoken: lähtee
+forms: I, present = lähden; he or she = lähtee; I, past = lähdin
+ex: Lähden kotiin. | Mä lähen kotiin. | I’m going home.
+> typed | ___ kotiin. | lähden | lähteä, minä
+no: lähten = The *-n* closes the syllable, and in type 1 that weakens *ht* to *hd*.
+no: lähen = The spoken form of *lähden*. This sentence is standard.
+rule: Type 1 weakens. The basic form has *ht*, and *-n* brings out *hd*.
+vs: lähden | I leave: weak | lähtee | he or she leaves: strong | remark
+form: *lähteä*, I, present, *ht→hd*
+> typed | Bussi ___ kohta. | lähtee | lähteä
+no: lähdee = The *hän* form has an open syllable, so type 1 keeps the strong *ht*.
+rule: In type 1 the forms for *hän* and *he* keep the grade of the basic form.
+vs: bussi lähtee | the bus leaves | bussi ei lähde | the bus doesn’t leave
+form: *lähteä*, third person, present, strong
+ex: Bussi lähtee kohta. | - | The bus is leaving soon.
+
+# after-ei | lämmetä | concept | - | A1.3 | After ei, look at the minä form
+nuance: Weak after *ei* in type 1, strong in types 3, 4 and 6.
+ex: Vesi ei lämpene. | - | The water isn’t getting warm.
+> typed | Vesi ei ___. | lämpene | lämmetä
+no: lämmene = *Mm* is the weak grade of the basic form. The stem *lämpene-* is strong.
+no: lämpenee = After *ei* there is no personal ending, so the *e* is short.
+rule: Leave the *-n* out of *lämpenen*. Type 6 is strong in every person, and so is the form after *ei*.
+vs: ei lämpene | type 6, strong | ei nuku | type 1, weak | remark
+form: *lämmetä*, stem after *ei*, strong
+features: NEGATIVE=both TENSE=present_simple
+
+# basic-form | hypätä | concept | - | A1.3 | Back to the dictionary form
+nuance: To look a verb up you have to undo the change. If the ending is *-aan* or *-ään*, try a weak basic form in *-ata* or *-ätä*.
+ex: Hyppään veteen. | Mä hyppään veteen. | I’m jumping into the water.
+> typed | hyppään | hypätä | - | I jump
+no: hyppätä = The basic form of type 4 is the weak one, with a single *p*.
+no: hyppää = This is the *hän* form.
+rule: A long vowel before *-n* suggests type 4, so the strong *pp* has to weaken on the way back.
+vs: hyppään : hypätä | type 4 | opin : oppia | type 1 | remark
+instruction: Type the basic form
+form: *hypätä*, basic form
+is: A-infinitive
+> typed | kerromme | kertoa | - | we tell
+no: kerroa = *Rr* is the weak grade. In type 1 the basic form is strong, with *rt*.
+no: kerrata = This is a different verb, ‘to revise’: *kertaamme*.
+rule: A single vowel other than *e* before *-mme*, here *o*, points to type 1. Its basic form is strong, so *rr* goes back to *rt*.
+vs: kerromme : kertoa | type 1, to tell | kertaamme : kerrata | type 4, to revise | remark
+instruction: Type the basic form
+form: *kertoa*, basic form
+lemma: kertoa
+ex: Kerromme sen heille. | Me kerrotaan se niille. | We’ll tell them.
+
+# no-change | muistaa | concept | - | A1.3 | Clusters that never change
+nuance: *St*, *sk* and *tk* stay the same in every form: *ostan*, *lasken*, *itken*.
+ex: Muistan hänen nimensä. | Mä muistan sen nimen. | I remember his or her name.
+> typed | ___ hänen nimensä. | muistan | muistaa, minä
+no: muisdan = After *s* a *t* does not weaken.
+rule: The *-n* closes the syllable as always, but *st* has no weak grade.
+vs: muistaa : muistan | no change | tietää : tiedän | *t* weakens | remark
+form: *muistaa*, I, present

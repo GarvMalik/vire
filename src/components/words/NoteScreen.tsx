@@ -1,0 +1,291 @@
+import { Link } from '@tanstack/react-router'
+import { useState, type ReactNode } from 'react'
+import { STUDY_MODES, type Track } from '~/lib/shared/card'
+import type { NoteCard, NoteDetail } from '~/lib/shared/content'
+import type { NoteView } from '~/lib/shared/library'
+import { PlayButtons, PlayerProvider } from '../audio/Play'
+import { call } from '../call'
+import { libraryApi } from '../library-client'
+import { Registers } from '../Registers'
+import { EditDialog } from '../review/EditDialog'
+import { Forms, Gloss } from '../review/Forms'
+import { useSettings } from '../shell/settings'
+import { Page } from '../shell/Page'
+import { Button } from '../ui/Button'
+import { Failed } from '../ui/Failed'
+import { Skeleton } from '../ui/Loading'
+import { useLoad, useTitle } from '../useLoad'
+import { Doubt } from './Doubt'
+import { MODE_LABELS, statusWords } from './format'
+
+export function NoteScreen({ id }: { id: string }) {
+  const { state, retry, reload, set } = useLoad(id, () => libraryApi.getNote({ data: { id } }))
+  const note = state.status === 'ready' ? state.data : null
+  useTitle(note?.lemma ?? null)
+
+  return (
+    <PlayerProvider>
+      {/* The word itself is the page's heading. */}
+      <Page title={note ? <span lang={note.track}>{note.lemma}</span> : 'Item'}>
+        {state.status === 'loading' && <Skeleton />}
+        {state.status === 'error' && (
+          <>
+            <Failed message={state.message} onRetry={retry} />
+            <Link to="/words" className="mt-4 block type-ui underline underline-offset-4">
+              All words
+            </Link>
+          </>
+        )}
+        {note && <Note note={note} onChange={set} onEdited={reload} />}
+      </Page>
+    </PlayerProvider>
+  )
+}
+
+function Section({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="mt-10">
+      <h2 className="border-b border-border-strong pb-2 type-heading">{title}</h2>
+      <div className="mt-3">{children}</div>
+    </section>
+  )
+}
+
+/** What is read about an item, apart from its cards. Also used to set two versions side by side. */
+function Detail({ detail, lang, lemma, play }: { detail: NoteDetail; lang: Track; lemma: string; play: boolean }) {
+  const { regionalNotes } = useSettings()
+  const facts = [
+    ['Strength', detail.strength],
+    ['Register', detail.register],
+  ] as const
+  return (
+    <>
+      {detail.spoken && (
+        <div className="mt-3">
+          <Registers
+            example={{ standard: lemma, spoken: detail.spoken, regional: null, gloss: null }}
+            lang={lang}
+            {...(play ? { tools: (text: string, register: string) => <PlayButtons text={text} lang={lang} name={`the ${register} word`} /> } : {})}
+          />
+        </div>
+      )}
+      {detail.nuance && (
+        <p className="mt-3 max-w-measure type-body">
+          <Forms text={detail.nuance} lang={lang} />
+        </p>
+      )}
+      {facts.map(
+        ([label, value]) =>
+          value && (
+            <p key={label} className="mt-2 type-body">
+              <span className="text-ink-muted">{label}: </span>
+              <Forms text={value} lang={lang} />
+            </p>
+          ),
+      )}
+      {detail.forms.length > 0 && (
+        <dl className="mt-4 grid grid-cols-answer items-baseline gap-x-6">
+          {detail.forms.map((f) => (
+            <div key={f.label} className="contents">
+              <dt className="type-data text-ink-muted">{f.label}</dt>
+              <dd lang={lang} className="type-reading">
+                {f.form}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {detail.collocations.length > 0 && (
+        <>
+          <p className="mt-4 type-data text-ink-muted">Goes with</p>
+          <ul>
+            {detail.collocations.map((c) => (
+              <li key={c} lang={lang} className="type-reading">
+                {c}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+      {detail.near.length > 0 && (
+        <>
+          <p className="mt-4 type-data text-ink-muted">Close to, but not the same</p>
+          <dl>
+            {detail.near.map((n) => (
+              <div key={n.text} className="mt-2">
+                <dt lang={lang} className="type-reading">
+                  {n.text}
+                </dt>
+                <dd className="max-w-measure type-body text-ink-muted">
+                  <Forms text={n.difference} lang={lang} />
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </>
+      )}
+      {detail.examples.map((example) => (
+        <div key={example.standard} className="mt-4 border-t border-border pt-3">
+          <Registers
+            example={example}
+            lang={lang}
+            {...(play ? { tools: (text: string, _register: string, name: string) => <PlayButtons text={text} lang={lang} name={name} /> } : {})}
+          />
+          {example.gloss && (
+            <p className="mt-1 type-body text-ink-muted">
+              <Gloss text={example.gloss} lang={lang} />
+            </p>
+          )}
+          {regionalNotes && example.regional && (
+            <p className="mt-2 type-body text-ink-muted">
+              Heard around Tampere, for listening: <span lang="fi">{example.regional}</span>
+            </p>
+          )}
+        </div>
+      ))}
+    </>
+  )
+}
+
+function CardText({ card, lang }: { card: NoteCard; lang: Track }) {
+  return (
+    <>
+      <p className="type-data text-ink-muted">
+        {MODE_LABELS[card.mode]}
+        {!STUDY_MODES.includes(card.mode) && ' · Used later'}
+      </p>
+      <p className="type-body text-ink-muted">{card.prompt.instruction}</p>
+      <p lang={card.prompt.lang} className="type-reading">
+        <Forms text={card.prompt.text} lang={lang} />
+        {card.prompt.cue && <span className="text-ink-muted"> ({card.prompt.cue})</span>}
+      </p>
+      <p className="type-body">
+        <span className="text-ink-muted">Answer: </span>
+        <span lang={card.answer.lang}>{card.answer.display}</span>
+      </p>
+    </>
+  )
+}
+
+function Note({ note, onChange, onEdited }: { note: NoteView; onChange: (note: NoteView) => void; onEdited: () => void }) {
+  const [editing, setEditing] = useState<NoteView['cards'][number] | null>(null)
+  const concept = note.kind === 'concept'
+  return (
+    <>
+      <p className="flex flex-wrap gap-x-4 type-data text-ink-muted">
+        {note.pos && <span>{note.pos}</span>}
+        {note.cefr && <span>Level {note.cefr}, an estimate</span>}
+      </p>
+      {note.gloss && <p className="mt-2 type-reading">{concept ? note.gloss : <Gloss text={note.gloss} lang={note.track} />}</p>}
+      {/* With a spoken form, the pair below has a button for each register. */}
+      {!concept && !note.detail.spoken && (
+        <div data-say-scope className="mt-2">
+          <PlayButtons text={note.lemma} lang={note.track} name="the word" />
+        </div>
+      )}
+      <p className="mt-3 max-w-measure type-body">{statusWords(note)}</p>
+      {note.authorDoubt && <p className="mt-1 max-w-measure type-body">The author was not sure: <Forms text={note.authorDoubt} lang={note.track} /></p>}
+      {note.doubtNote && <p className="mt-1 max-w-measure type-body">Your reason for doubting it: {note.doubtNote}</p>}
+      <div className="mt-2">
+        <Doubt noteId={note.id} note={note} onSaved={onChange} />
+      </div>
+
+      {note.update && <Update note={note} onChange={onChange} />}
+
+      {/* With a newer version waiting, "Yours" above already shows this. */}
+      {!note.update && <Detail detail={note.detail} lang={note.track} lemma={note.lemma} play />}
+
+      <Section title="Cards">
+        {note.cards.length === 0 && <p className="type-body text-ink-muted">No cards.</p>}
+        <ul>
+          {note.cards.map((card, i) => (
+            <li key={card.id} className="border-b border-border py-3">
+              <CardText card={card} lang={note.track} />
+              {card.suspended && <p className="type-data text-ink-muted">Set aside: not reviewed.</p>}
+              <Button className="-ml-2" onClick={() => setEditing(card)}>
+                Edit<span className="sr-only"> card {i + 1}</span>
+              </Button>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      <Section title="Where it is from">
+        <dl className="grid grid-cols-answer items-baseline gap-x-6 gap-y-1">
+          {note.collections.length > 0 && (
+            <>
+              <dt className="type-data text-ink-muted">Part of</dt>
+              <dd className="type-body">{note.collections.map((c) => c.title).join(', ')}</dd>
+            </>
+          )}
+          <dt className="type-data text-ink-muted">Source</dt>
+          <dd className="type-body">{note.source}</dd>
+          <dt className="type-data text-ink-muted">Licence</dt>
+          <dd className="type-body">{note.licence}</dd>
+          {note.edited && (
+            <>
+              <dt className="type-data text-ink-muted">Changes</dt>
+              <dd className="type-body">You have edited it.</dd>
+            </>
+          )}
+        </dl>
+      </Section>
+
+      {editing && <EditDialog card={editing} onClose={() => setEditing(null)} onSaved={onEdited} />}
+    </>
+  )
+}
+
+/** An item both edited and updated: the two versions, and the choice (REQ-012). */
+function Update({ note, onChange }: { note: NoteView; onChange: (note: NoteView) => void }) {
+  const [error, setError] = useState('')
+  const [busy, setBusy] = useState(false)
+  const { update } = note
+  if (!update) return null
+  const choose = async (keep: 'mine' | 'supplied') => {
+    if (busy) return
+    setBusy(true)
+    const result = await call(() => libraryApi.chooseVersion({ data: { id: note.id, keep } }))
+    setBusy(false)
+    if (!result.ok) return setError(result.error.message)
+    onChange(result.data)
+    document.getElementById('content')?.focus()
+  }
+  const versions = [
+    { title: 'Yours', lemma: note.lemma, gloss: note.gloss, detail: note.detail, cards: note.cards as NoteCard[] },
+    { title: 'New version', ...update },
+  ]
+  return (
+    <Section title="There is a newer version">
+      <p className="max-w-measure type-body">You edited this item, and it has since been updated. Your review history is kept either way.</p>
+      <div className="mt-4 grid gap-6 sm:grid-cols-2">
+        {versions.map((v) => (
+          <section key={v.title} aria-label={v.title} className="border-t-2 border-border-strong pt-2">
+            <h3 className="type-ui">{v.title}</h3>
+            <p lang={note.track} className="type-reading">
+              {v.lemma}
+            </p>
+            {v.gloss && <p className="type-body">{v.gloss}</p>}
+            <Detail detail={v.detail} lang={note.track} lemma={v.lemma} play={false} />
+            {v.cards.map((card, i) => (
+              <div key={i} className="mt-3 border-t border-border pt-2">
+                <CardText card={card} lang={note.track} />
+              </div>
+            ))}
+          </section>
+        ))}
+      </div>
+      <div className="mt-4 flex flex-wrap gap-4">
+        <Button variant="secondary" aria-disabled={busy} onClick={() => void choose('mine')}>
+          Keep mine
+        </Button>
+        <Button variant="secondary" aria-disabled={busy} onClick={() => void choose('supplied')}>
+          Use the new one
+        </Button>
+      </div>
+      <p role="alert" className="type-body text-terracotta">
+        {error}
+      </p>
+    </Section>
+  )
+}

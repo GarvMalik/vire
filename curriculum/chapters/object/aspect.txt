@@ -1,0 +1,130 @@
+key: fi.object.aspect
+read: yes
+idea: English changes the verb to show whether an action is going on or complete: ‘I was cleaning’, ‘I cleaned’. Finnish leaves the verb alone and changes the object. The partitive says that the action is under way, stops short or only touches the thing. The total object says that it reaches its end. In the present that end is still ahead, so *siivoan keittiön* usually means ‘I’ll clean the kitchen’.
+confused: fi.object.decision | This chapter is step 3 seen from the side of meaning. A negative and a partitive verb still come first.
+confused: fi.object.partitive-verbs | With *odottaa* or *rakastaa* the case says nothing about progress, because it is always partitive unless a result is added.
+confused: fi.verbs.future | There is no future tense. The total object is one of the signs that the future is meant.
+
+== Under way or complete
+Take a verb whose action has an end built into it, such as cleaning, eating, writing or building, and either case is possible. Repeating the action changes nothing by itself: if the whole thing is dealt with every time, the object is total, as in *luen lehden joka aamu*.
+table: One verb, two cases
+| Partitive | Meaning (en) | Total | Meaning (en)
+| Siivosin keittiö|tä. | I was cleaning the kitchen. | Siivosin keittiö|n. | I cleaned the kitchen.
+| Kirjoitan viesti|ä. | I’m writing a message. | Kirjoitan viesti|n. | I’ll write a message.
+| Söin keitto|a. | I ate some soup. | Söin keito|n. | I ate up the soup.
+| He rakensivat talo|a. | They were building a house. | He rakensivat talo|n. | They built a house.
+ex: Siivoan juuri keittiötä. | Mä siivoon just keittiötä. | I’m cleaning the kitchen right now.
+
+== Clues in the sentence
+Time is the best clue. A length of time in *-n* fits the partitive and tells how long it went on: *maalasin seinää tunnin*. The same time in *-ssa* fits the total object and tells how soon it was done: *maalasin seinän tunnissa*. *Parhaillaan*, and *juuri* with the present, mean ‘right now’ and point to the partitive. With the past *juuri* can also be ‘a moment ago’, and then the object is often total: *siivosin juuri keittiön*, ‘I’ve just cleaned the kitchen’. *Loppuun*, *valmiiksi* and *kokonaan* point to the total object, and so does any word for the state the thing ends up in: *maalasin oven valkoiseksi*.
+ex: Maalasin seinää tunnin. | Mä maalasin seinää tunnin. | I spent an hour painting the wall.
+ex: Maalasin seinän tunnissa. | Mä maalasin seinän tunnissa. | I painted the wall in an hour.
+
+== A little, or at
+With verbs of moving and changing, the partitive can mean ‘a bit’: *siirsin tuolia*. With *ampua* it separates shooting at something from bringing it down.
+ex: Voitko siirtää tuolia vähän? | Voitsä siirtää tuolia vähän? | Could you move the chair a bit?
+
+== Where the idea of an end does not help
+Some verbs take a total object although nothing is finished: *tietää*, *tuntea*, *muistaa*, *omistaa*. They grasp the thing as a whole. It is easiest to remember them as the opposite of the partitive verbs.
+ex: Muistan hänet hyvin. | Mä muistan sen hyvin. | I remember him or her well.
+
+# kesken | siivota | concept | - | B1.1 | Under way: partitive
+ex: Siivoan juuri keittiötä. | Mä siivoon just keittiötä. | I’m cleaning the kitchen right now.
+> typed | Siivoan juuri ___. | keittiötä | keittiö
+no: keittiön = This would promise a clean kitchen. *Juuri* says that you are in the middle of it.
+rule: The cleaning has not reached its end, so the object is in the partitive.
+vs: Siivoan keittiötä. | I’m cleaning the kitchen. | Siivoan keittiön. | I’ll clean the kitchen.
+> flip | Siivosin keittiön. | I cleaned the kitchen (and it is done).
+rule: The total object carries the result. *Siivosin keittiötä* leaves open whether it ever got clean.
+vs: Siivosin keittiön. | I cleaned the kitchen. | Siivosin keittiötä. | I was cleaning the kitchen.
+ex: Siivosin keittiön. | Mä siivosin keittiön. | I cleaned the kitchen.
+
+# tuleva | raportti | concept | - | B1.2 | Present and total object: the end is ahead
+nuance: With no time word at all, *kirjoitan raportin* is heard as a plan or a promise.
+ex: Kirjoitan raportin huomenna. | Mä kirjotan raportin huomenna. | I’ll get the report written tomorrow.
+> typed | Kirjoitan ___ huomenna. | raportin | raportti
+form: *raportti*, total object *-n*
+no: raporttia = Good Finnish for ‘I’ll be working on the report’. The gloss promises that it gets written.
+rule: The present tense with a total object looks forward to the finished thing.
+vs: Kirjoitan raportin. | I’ll write the report. | Kirjoitan raporttia. | I’m writing the report.
+> flip | Syön keiton loppuun. | I’ll finish the soup.
+rule: *Loppuun* names the end, so the object is total and the sentence looks ahead.
+vs: Syön keiton loppuun. | I’ll finish the soup. | Syön keittoa. | I’m having soup.
+ex: Syön keiton loppuun. | Mä syön keiton loppuun. | I’ll finish the soup.
+
+# tunnin-tunnissa | tunnin, tunnissa | concept | - | B1.2 | For an hour, in an hour
+nuance: The same pair works with every measure of time: *viikon* and *viikossa*, *vuoden* and *vuodessa*.
+ex: Maalasin seinää tunnin. | Mä maalasin seinää tunnin. | I spent an hour painting the wall.
+ex: Maalasin seinän tunnissa. | Mä maalasin seinän tunnissa. | I painted the wall in an hour.
+> typed | Maalasin ___ tunnin. | seinää | seinä
+no: seinän = This goes with *tunnissa*: the whole wall was done within the hour.
+rule: *Tunnin* tells how long the painting went on, not how far it got, so the wall is in the partitive.
+vs: Maalasin seinää tunnin. | I spent an hour painting the wall. | Maalasin seinän tunnissa. | I painted the wall in an hour.
+> typed | Maalasin seinän ___. | tunnissa | tunti | I painted the wall in an hour.
+no: tunnin = This tells how long you went on, and goes with *seinää*.
+no: tunniksi = This would set a time planned in advance, as in *lähden tunniksi*, ‘I’m going out for an hour’.
+rule: The time within which something gets done takes *-ssa* or *-ssä*.
+vs: tunnissa | in an hour, done | tunnin | for an hour, going on
+
+# loppuun | loppuun | word | adverb | B1.2 | to the end, up
+nuance: The illative of *loppu*, ‘end’. *Kahvi on loppu* means that the coffee has run out.
+ex: Katsoimme elokuvan loppuun. | Me katottiin leffa loppuun. | We watched the film to the end.
+> typed | Katsoimme ___ loppuun. | elokuvan | elokuva
+form: *elokuva*, total object *-n*
+no: elokuvaa = *Loppuun* says that the end was reached, so in a positive sentence the object is total.
+rule: A word that names the end point makes the object total, even with a verb such as *katsoa*. A negative still takes the partitive: *emme katsoneet elokuvaa loppuun*.
+vs: Katsoimme elokuvan loppuun. | We watched the film to the end. | Katsoimme elokuvaa. | We were watching a film.
+
+# valkoiseksi | valkoinen | concept | - | B1.2 | The state it ends up in
+ex: Maalasin oven valkoiseksi. | Mä maalasin oven valkoseks. | I painted the door white.
+> typed | Maalasin ___ valkoiseksi. | oven | ovi
+form: *ovi*, total object *-n*
+no: ovea = The door ends up white. With the result named, the object is total.
+no: ovi = The verb has a subject, so the bare form does not fit. It would after *maalaa!*
+rule: *-Ksi* tells what the door turned into, so the action reached its end.
+vs: Maalasin oven valkoiseksi. | I painted the door white. | Maalasin ovea. | I was painting the door.
+
+# vahan | siirtää | concept | - | B1.2 | A bit: partitive of degree
+nuance: The same with *nostaa*, *lyhentää*, *avata* and other verbs of moving or changing.
+ex: Voitko siirtää tuolia vähän? | Voitsä siirtää tuolia vähän? | Could you move the chair a bit?
+> typed | Voitko siirtää ___ vähän? | tuolia | tuoli
+no: tuolin = This suits a move to a new place: *siirrä tuoli ikkunan viereen*. With *vähän* the partitive is the usual choice.
+rule: A small change could always be continued, so it counts as open, and the object is in the partitive.
+vs: Siirsin tuolia vähän. | I moved the chair a bit. | Siirsin tuolin keittiöön. | I moved the chair to the kitchen.
+
+# muistaa | muistaa | word | verb, type 1 | A2.2 | to remember
+nuance: ‘Don’t forget to’ is *muista* with the A infinitive: *muista ostaa maitoa*.
+forms: I, present = muistan; I, past = muistin
+ex: Muistan hänet hyvin. | Mä muistan sen hyvin. | I remember him or her well.
+> typed | Muistan ___ hyvin. | hänet | hän
+form: *hän*, accusative *-t*
+no: häntä = Remembering is not measured by an end. This verb takes the total object.
+no: hänen = This is ‘his’ or ‘her’. A person as a total object has *-t*.
+rule: *Muistaa*, *tietää*, *tuntea* and *omistaa* take the total object although they name states.
+vs: Muistan hänet. | I remember him or her. | Ajattelen häntä. | I’m thinking about him or her.
+> flip | Tunnetko hänet? | Do you know him or her?
+rule: *Tuntea* with a total object is knowing a person.
+vs: Tunnetko hänet? | Do you know him or her? | Tiedätkö vastauksen? | Do you know the answer?
+ex: Tunnetko hänet? | Tunnetsä sen? | Do you know him or her?
+
+# joka-aamu | lehti | concept | - | B1.2 | Repeated, but whole each time
+ex: Luen koko lehden joka aamu. | Mä luen koko lehden joka aamu. | I read the whole paper every morning.
+> typed | Luen koko ___ joka aamu. | lehden | lehti
+form: *lehti*, total object *-n*
+no: lehteä = Without *koko* this is good Finnish for reading some of it. *Koko* says that nothing is left out.
+no: lehti = The verb has a subject, so the total object takes *-n*.
+rule: What counts is whether each reading is complete, not how many there are.
+vs: Luen koko lehden joka aamu. | I read the whole paper every morning. | Luen lehteä joka aamu. | I read the paper for a while every morning.
+
+# ampua | ampua | word | verb, type 1 | B1.2 | to shoot
+nuance: The classic pair in Finnish grammars. The case decides the fate of the bear.
+forms: he or she = ampuu; he or she, past = ampui
+ex: Metsästäjä ampui karhua. | - | The hunter shot at the bear.
+> typed | Metsästäjä ampui ___, mutta ei osunut. | karhua | karhu | The hunter shot at the bear but missed.
+no: karhun = This would mean that the bear was shot dead, which the rest of the sentence denies.
+rule: The shot did not reach its result, so the bear is in the partitive.
+vs: ampui karhua | shot at the bear | ampui karhun | shot the bear dead
+ex: Metsästäjä ampui karhua, mutta ei osunut. | - | The hunter shot at the bear but missed.
+> flip | Metsästäjä ampui karhua. | The hunter shot at the bear.
+rule: The partitive says that the shot was aimed at the bear, not that it brought the bear down.
+vs: Metsästäjä ampui karhua. | The hunter shot at the bear. | Metsästäjä ampui karhun. | The hunter shot the bear dead.

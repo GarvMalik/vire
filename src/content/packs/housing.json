@@ -1,0 +1,6170 @@
+{
+  "key": "fi.pack.housing",
+  "track": "fi",
+  "title": "Housing, renting and repairs",
+  "intro": "Finding a flat, the agreement, the rent and getting things repaired. Levels are editorial estimates.",
+  "notes": [
+    {
+      "key": "fi.housing.asunto",
+      "kind": "word",
+      "lemma": "asunto",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "flat, dwelling",
+      "detail": {
+        "nuance": "The neutral word in advertisements and contracts. *Kämppä* is the spoken one, and *koti* is home.",
+        "spoken": "asunto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "asunnon"
+          },
+          {
+            "label": "partitive",
+            "form": "asuntoa"
+          },
+          {
+            "label": "illative",
+            "form": "asuntoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Etsin asuntoa Tampereelta.",
+            "spoken": "Mä etin kämppää Tampereelta.",
+            "regional": null,
+            "gloss": "I’m looking for a flat in Tampere."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Etsin ___ Tampereelta.",
+            "cue": "asunto",
+            "gloss": "I’m looking for a flat in Tampere."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asuntoa",
+            "accept": [
+              "asuntoa"
+            ],
+            "reject": [
+              {
+                "text": "asunnon",
+                "reason": "Looking for something does not yet reach it, so *etsiä* takes the partitive."
+              }
+            ],
+            "lemma": "asunto",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*asunto*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Etsin asuntoa Tampereelta.",
+                "spoken": "Mä etin kämppää Tampereelta.",
+                "regional": null,
+                "gloss": "I’m looking for a flat in Tampere."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "asunto",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a flat, a dwelling",
+            "accept": [
+              "a flat, a dwelling"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Etsin asuntoa Tampereelta.",
+                "spoken": "Mä etin kämppää Tampereelta.",
+                "regional": null,
+                "gloss": "I’m looking for a flat in Tampere."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuokra",
+      "kind": "word",
+      "lemma": "vuokra",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "rent",
+      "detail": {
+        "nuance": "*Asua vuokralla* is to live in rented housing.",
+        "spoken": "vuokra",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuokran"
+          },
+          {
+            "label": "partitive",
+            "form": "vuokraa"
+          },
+          {
+            "label": "illative",
+            "form": "vuokraan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vuokra maksetaan kuun alussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The rent is paid at the start of the month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asun ___.",
+            "cue": "vuokra",
+            "gloss": "I live in rented housing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokralla",
+            "accept": [
+              "vuokralla"
+            ],
+            "reject": [
+              {
+                "text": "vuokrassa",
+                "reason": "The fixed expression is *vuokralla*."
+              }
+            ],
+            "lemma": "vuokra",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokra*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asun vuokralla.",
+                "spoken": "Mä asun vuokralla.",
+                "regional": null,
+                "gloss": "I live in rented housing."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Vuokra on 700 euroa kuussa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The rent is 700 euros a month.",
+            "accept": [
+              "The rent is 700 euros a month."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokra on 700 euroa kuussa.",
+                "spoken": "Vuokra on seittemänsataa kuussa.",
+                "regional": null,
+                "gloss": "The rent is 700 euros a month."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kerrostalo",
+      "kind": "word",
+      "lemma": "kerrostalo",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "block of flats",
+      "detail": {
+        "nuance": "*Kerros* is a floor and *talo* a house. A detached house is *omakotitalo*, a terraced house *rivitalo*.",
+        "spoken": "kerrostalo",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kerrostalon"
+          },
+          {
+            "label": "partitive",
+            "form": "kerrostaloa"
+          },
+          {
+            "label": "illative",
+            "form": "kerrostaloon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asumme kerrostalossa Hervannassa.",
+            "spoken": "Me asutaan kerrostalossa Hervannassa.",
+            "regional": null,
+            "gloss": "We live in a block of flats in Hervanta."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asumme ___ Hervannassa.",
+            "cue": "kerrostalo",
+            "gloss": "We live in a block of flats in Hervanta."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kerrostalossa",
+            "accept": [
+              "kerrostalossa"
+            ],
+            "reject": [
+              {
+                "text": "kerrostalolla",
+                "reason": "This would be at the building, as a place to meet. Living in one is *-ssa*."
+              }
+            ],
+            "lemma": "kerrostalo",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kerrostalo*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asumme kerrostalossa Hervannassa.",
+                "spoken": "Me asutaan kerrostalossa Hervannassa.",
+                "regional": null,
+                "gloss": "We live in a block of flats in Hervanta."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kerros",
+      "kind": "word",
+      "lemma": "kerros",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "floor, storey; layer",
+      "detail": {
+        "nuance": "The floor at street level is usually number one, *ensimmäinen kerros*, so *toinen kerros* is the British first floor.",
+        "spoken": "kerros",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kerroksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kerrosta"
+          },
+          {
+            "label": "illative",
+            "form": "kerrokseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asun ylimmässä kerroksessa.",
+            "spoken": "Mä asun ylimmässä kerroksessa.",
+            "regional": null,
+            "gloss": "I live on the top floor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nousimme portaita viidenteen ___.",
+            "cue": "kerros",
+            "gloss": "We climbed the stairs to the fifth floor (the British fourth)."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kerrokseen",
+            "accept": [
+              "kerrokseen"
+            ],
+            "reject": [
+              {
+                "text": "kerroseen",
+                "reason": "The stem of *kerros* is *kerrokse-*."
+              }
+            ],
+            "lemma": "kerros",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kerros*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nousimme portaita viidenteen kerrokseen.",
+                "spoken": "Me noustiin portaita viidenteen kerrokseen.",
+                "regional": null,
+                "gloss": "We climbed the stairs to the fifth floor (the British fourth)."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Toimisto on toisessa kerroksessa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The office is one floor up from the street (the British first floor).",
+            "accept": [
+              "The office is one floor up from the street (the British first floor)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Toimisto on toisessa kerroksessa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The office is on the second floor, counting the street level as the first."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.yksio",
+      "kind": "word",
+      "lemma": "yksiö",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "one-room flat, studio",
+      "detail": {
+        "nuance": "Flats are named by their rooms, not counting the kitchen: *yksiö*, *kaksio*, *kolmio*. In advertisements *h* is a room, *k* a kitchen and *kk* a kitchenette.",
+        "spoken": "yksiö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yksiön"
+          },
+          {
+            "label": "partitive",
+            "form": "yksiötä"
+          },
+          {
+            "label": "illative",
+            "form": "yksiöön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Muutimme yksiöstä kaksioon.",
+            "spoken": "Me muutettiin yksiöstä kaksioon.",
+            "regional": null,
+            "gloss": "We moved from a one-room flat to a two-room one."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutimme ___ kaksioon.",
+            "cue": "yksiö",
+            "gloss": "We moved from a one-room flat to a two-room one."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yksiöstä",
+            "accept": [
+              "yksiöstä"
+            ],
+            "reject": [
+              {
+                "text": "yksiöltä",
+                "reason": "You move out from inside a flat, so it is *-stä*."
+              }
+            ],
+            "lemma": "yksiö",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*yksiö*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutimme yksiöstä kaksioon.",
+                "spoken": "Me muutettiin yksiöstä kaksioon.",
+                "regional": null,
+                "gloss": "We moved from a one-room flat to a two-room one."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "yksiö",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "one-room flat, studio",
+            "accept": [
+              "one-room flat, studio"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutimme yksiöstä kaksioon.",
+                "spoken": "Me muutettiin yksiöstä kaksioon.",
+                "regional": null,
+                "gloss": "We moved from a one-room flat to a two-room one."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.hissi",
+      "kind": "word",
+      "lemma": "hissi",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "lift",
+      "detail": {
+        "nuance": null,
+        "spoken": "hissi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hissin"
+          },
+          {
+            "label": "partitive",
+            "form": "hissiä"
+          },
+          {
+            "label": "illative",
+            "form": "hissiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mennään hissillä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Let’s take the lift."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mennään ___.",
+            "cue": "hissi",
+            "gloss": "Let’s take the lift."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hissillä",
+            "accept": [
+              "hissillä"
+            ],
+            "reject": [
+              {
+                "text": "hissiin",
+                "reason": "Good Finnish for stepping into the lift. As a way of getting somewhere it is *-llä*, like *bussilla*."
+              }
+            ],
+            "lemma": "hissi",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*hissi*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mennään hissillä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s take the lift."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.parveke",
+      "kind": "word",
+      "lemma": "parveke",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "balcony",
+      "detail": {
+        "nuance": "You are on it with *-lla*, and you go out onto it with *-lle*.",
+        "spoken": "parveke",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "parvekkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "parveketta"
+          },
+          {
+            "label": "illative",
+            "form": "parvekkeeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kasvatan tomaatteja parvekkeella.",
+            "spoken": "Mä kasvatan tomaatteja parvekkeella.",
+            "regional": null,
+            "gloss": "I grow tomatoes on the balcony."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kasvatan tomaatteja ___.",
+            "cue": "parveke",
+            "gloss": "I grow tomatoes on the balcony."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "parvekkeella",
+            "accept": [
+              "parvekkeella",
+              "parvekkeellani"
+            ],
+            "reject": [
+              {
+                "text": "parvekeella",
+                "reason": "Before most endings the word is *parvekkee-*, with a long *kk*."
+              }
+            ],
+            "lemma": "parveke",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*parveke*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kasvatan tomaatteja parvekkeella.",
+                "spoken": "Mä kasvatan tomaatteja parvekkeella.",
+                "regional": null,
+                "gloss": "I grow tomatoes on the balcony."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kylpyhuone",
+      "kind": "word",
+      "lemma": "kylpyhuone",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "bathroom",
+      "detail": {
+        "nuance": "Literally ‘bath room’, though most have only a shower. In speech *kylppäri*. The toilet is *vessa* or, on signs, *WC*.",
+        "spoken": "kylppäri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kylpyhuoneen"
+          },
+          {
+            "label": "partitive",
+            "form": "kylpyhuonetta"
+          },
+          {
+            "label": "illative",
+            "form": "kylpyhuoneeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pesukone on kylpyhuoneessa.",
+            "spoken": "Pesukone on kylppärissä.",
+            "regional": null,
+            "gloss": "The washing machine is in the bathroom."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pesukone on ___.",
+            "cue": "kylpyhuone",
+            "gloss": "The washing machine is in the bathroom."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kylpyhuoneessa",
+            "accept": [
+              "kylpyhuoneessa"
+            ],
+            "reject": [
+              {
+                "text": "kylpyhuonessa",
+                "reason": "*Huone* has a long vowel before most endings: *huonee-*."
+              }
+            ],
+            "lemma": "kylpyhuone",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kylpyhuone*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pesukone on kylpyhuoneessa.",
+                "spoken": "Pesukone on kylppärissä.",
+                "regional": null,
+                "gloss": "The washing machine is in the bathroom."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Missä kylppäri on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Where’s the bathroom? (informal)",
+            "accept": [
+              "Where’s the bathroom? (informal)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Missä kylpyhuone on?",
+                "spoken": "Missä kylppäri on?",
+                "regional": null,
+                "gloss": "Where is the bathroom?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.piha",
+      "kind": "word",
+      "lemma": "piha",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "yard, courtyard",
+      "detail": {
+        "nuance": "The space around or behind the building, shared in a block of flats. *Pihalla* can also mean simply ‘outdoors’.",
+        "spoken": "piha",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pihan"
+          },
+          {
+            "label": "partitive",
+            "form": "pihaa"
+          },
+          {
+            "label": "illative",
+            "form": "pihaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapset leikkivät pihalla.",
+            "spoken": "Lapset leikkii pihalla.",
+            "regional": null,
+            "gloss": "The children are playing in the yard."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapset leikkivät ___.",
+            "cue": "piha",
+            "gloss": "The children are playing in the yard."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pihalla",
+            "accept": [
+              "pihalla",
+              "pihassa"
+            ],
+            "reject": [
+              {
+                "text": "pihaan",
+                "reason": "This is the direction, ‘into the yard’, as when a car drives in."
+              }
+            ],
+            "lemma": "piha",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*piha*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lapset leikkivät pihalla.",
+                "spoken": "Lapset leikkii pihalla.",
+                "regional": null,
+                "gloss": "The children are playing in the yard."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olen ihan pihalla.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m completely lost, I have no idea what’s going on (informal).",
+            "accept": [
+              "I’m completely lost, I have no idea what’s going on (informal)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen ihan pihalla.",
+                "spoken": "Mä oon ihan pihalla.",
+                "regional": null,
+                "gloss": "I’m completely lost."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.pyykki",
+      "kind": "word",
+      "lemma": "pyykki",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "laundry, washing",
+      "detail": {
+        "nuance": "Laundry is a mass, so the singular is normal: *pestä pyykkiä*.",
+        "spoken": "pyykki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pyykin"
+          },
+          {
+            "label": "partitive",
+            "form": "pyykkiä"
+          },
+          {
+            "label": "illative",
+            "form": "pyykkiin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pesen pyykkiä sunnuntaisin.",
+            "spoken": "Mä pesen pyykkiä sunnuntaisin.",
+            "regional": null,
+            "gloss": "I do the washing on Sundays."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on paljon ___.",
+            "cue": "pyykki",
+            "gloss": "I have a lot of washing to do."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pyykkiä",
+            "accept": [
+              "pyykkiä"
+            ],
+            "reject": [
+              {
+                "text": "pyykkejä",
+                "reason": "The plural is also heard, for several loads or items. As a mass the word is singular."
+              }
+            ],
+            "lemma": "pyykki",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pyykki*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on paljon pyykkiä.",
+                "spoken": "Mulla on paljon pyykkiä.",
+                "regional": null,
+                "gloss": "I have a lot of washing to do."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.rikki",
+      "kind": "word",
+      "lemma": "rikki",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "broken",
+      "detail": {
+        "nuance": "Goes with a verb and never changes: *olla rikki*, *mennä rikki*. Before a noun the adjective is *rikkinäinen*.",
+        "spoken": "rikki",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pesukone meni rikki.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The washing machine broke."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "rikki",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "broken",
+            "accept": [
+              "broken"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pesukone meni rikki.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The washing machine broke."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Keittiössä on ___ tuoli.",
+            "cue": "rikki",
+            "gloss": "There is a broken chair in the kitchen."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rikkinäinen",
+            "accept": [
+              "rikkinäinen"
+            ],
+            "reject": [
+              {
+                "text": "rikki",
+                "reason": "*Rikki* stands with the verb: *tuoli on rikki*. Before a noun you need the adjective."
+              }
+            ],
+            "lemma": "rikkinäinen",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*rikkinäinen*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keittiössä on rikkinäinen tuoli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a broken chair in the kitchen."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.ei-toimi",
+      "kind": "phrase",
+      "lemma": "ei toimi",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "doesn’t work",
+      "detail": {
+        "nuance": "The verb is *toimia*, to function. A sign on a machine or a lift says *epäkunnossa*, out of order.",
+        "spoken": "ei toimi",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avain ei toimi.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The key doesn’t work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avain ei ___.",
+            "cue": "toimia",
+            "gloss": "The key doesn’t work."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toimi",
+            "accept": [
+              "toimi"
+            ],
+            "reject": [
+              {
+                "text": "toimii",
+                "reason": "After *ei* the verb loses its personal ending."
+              }
+            ],
+            "lemma": "toimia",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*toimia*, negative form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Avain ei toimi.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The key doesn’t work."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hissi on epäkunnossa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The lift is out of order.",
+            "accept": [
+              "The lift is out of order."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hissi on epäkunnossa.",
+                "spoken": "Hissi on rikki.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The lift is out of order."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.muuttaa",
+      "kind": "word",
+      "lemma": "muuttaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to move (house); to change",
+      "detail": {
+        "nuance": "On its own or with a destination it is moving house: *muuttaa Helsinkiin*. With an object it is changing something.",
+        "spoken": "muuttaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "muutan"
+          },
+          {
+            "label": "I, past",
+            "form": "muutin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Muutamme ensi kuussa.",
+            "spoken": "Me muutetaan ens kuussa.",
+            "regional": null,
+            "gloss": "We’re moving next month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutamme Helsinkiin ensi ___.",
+            "cue": "kuu",
+            "gloss": "We’re moving to Helsinki next month."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuussa",
+            "accept": [
+              "kuussa"
+            ],
+            "reject": [],
+            "lemma": "kuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutamme Helsinkiin ensi kuussa.",
+                "spoken": "Me muutetaan Helsinkiin ens kuussa.",
+                "regional": null,
+                "gloss": "We’re moving to Helsinki next month."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ensi viikolla.",
+            "cue": "muuttaa, minä",
+            "gloss": "I’m moving next week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muutan",
+            "accept": [
+              "muutan"
+            ],
+            "reject": [
+              {
+                "text": "muuttan",
+                "reason": "*-n* closes the syllable, so *tt* weakens."
+              }
+            ],
+            "lemma": "muuttaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*muuttaa*, I, present, *tt→t*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutan ensi viikolla.",
+                "spoken": "Mä muutan ens viikolla.",
+                "regional": null,
+                "gloss": "I’m moving next week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.varasto",
+      "kind": "word",
+      "lemma": "varasto",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "storeroom, storage",
+      "detail": {
+        "nuance": "In a block of flats often in the basement or the attic. *Varastaa*, to steal, comes from another word, *varas*, a thief.",
+        "spoken": "varasto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "varaston"
+          },
+          {
+            "label": "partitive",
+            "form": "varastoa"
+          },
+          {
+            "label": "illative",
+            "form": "varastoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pyörät ovat varastossa.",
+            "spoken": "Pyörät on varastossa.",
+            "regional": null,
+            "gloss": "The bicycles are in the storeroom."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vien sukset ___.",
+            "cue": "varasto",
+            "gloss": "I’ll take the skis to the storeroom."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "varastoon",
+            "accept": [
+              "varastoon"
+            ],
+            "reject": [
+              {
+                "text": "varastossa",
+                "reason": "This is where they are already. *Viedä* asks *mihin*."
+              }
+            ],
+            "lemma": "varasto",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*varasto*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vien sukset varastoon.",
+                "spoken": "Mä vien sukset varastoon.",
+                "regional": null,
+                "gloss": "I’ll take the skis to the storeroom."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "varasto",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "storeroom, storage",
+            "accept": [
+              "storeroom, storage"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pyörät ovat varastossa.",
+                "spoken": "Pyörät on varastossa.",
+                "regional": null,
+                "gloss": "The bicycles are in the storeroom."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.saunavuoro",
+      "kind": "word",
+      "lemma": "saunavuoro",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "sauna turn",
+      "detail": {
+        "nuance": "Many buildings have one sauna, and a household can book an hour of its own each week. *Lenkkisauna* is a turn open to all the residents.",
+        "spoken": "saunavuoro",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "saunavuoron"
+          },
+          {
+            "label": "partitive",
+            "form": "saunavuoroa"
+          },
+          {
+            "label": "illative",
+            "form": "saunavuoroon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Meidän saunavuoromme on perjantaisin seitsemältä.",
+            "spoken": "Meiän saunavuoro on perjantaisin seittemältä.",
+            "regional": null,
+            "gloss": "Our sauna turn is at seven on Fridays."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluaisin varata ___.",
+            "cue": "saunavuoro",
+            "gloss": "I’d like to book a sauna turn."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saunavuoron",
+            "accept": [
+              "saunavuoron"
+            ],
+            "reject": [
+              {
+                "text": "saunavuoroa",
+                "reason": "You book the whole turn, so the object is total."
+              }
+            ],
+            "lemma": "saunavuoro",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*saunavuoro*, total object",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluaisin varata saunavuoron.",
+                "spoken": "Mä haluisin varata saunavuoron.",
+                "regional": null,
+                "gloss": "I’d like to book a sauna turn."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "saunavuoro",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "sauna turn",
+            "accept": [
+              "sauna turn"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meidän saunavuoromme on perjantaisin seitsemältä.",
+                "spoken": "Meiän saunavuoro on perjantaisin seittemältä.",
+                "regional": null,
+                "gloss": "Our sauna turn is at seven on Fridays."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuokralainen",
+      "kind": "word",
+      "lemma": "vuokralainen",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "tenant",
+      "detail": {
+        "nuance": "The other party is *vuokranantaja*. A subtenant or lodger is *alivuokralainen*.",
+        "spoken": "vuokralanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuokralaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "vuokralaista"
+          },
+          {
+            "label": "illative",
+            "form": "vuokralaiseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Olen vuokralainen, en omistaja.",
+            "spoken": "Mä oon vuokralanen, en omistaja.",
+            "regional": null,
+            "gloss": "I’m a tenant, not an owner."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ täytyy pitää asunto kunnossa.",
+            "cue": "vuokralainen",
+            "gloss": "The tenant has to keep the flat in good order."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokralaisen",
+            "accept": [
+              "vuokralaisen"
+            ],
+            "reject": [
+              {
+                "text": "vuokralainen",
+                "reason": "With *täytyy* the person is in the genitive."
+              },
+              {
+                "text": "vuokralaisten",
+                "reason": "The plural, ‘tenants’. The gloss has one."
+              }
+            ],
+            "lemma": "vuokralainen",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokralainen*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokralaisen täytyy pitää asunto kunnossa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The tenant has to keep the flat in good order."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.patteri",
+      "kind": "word",
+      "lemma": "patteri",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "radiator; battery",
+      "detail": {
+        "nuance": "Context tells which. The precise word for a small battery is *paristo*, and a rechargeable one is *akku*.",
+        "spoken": "patteri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "patterin"
+          },
+          {
+            "label": "partitive",
+            "form": "patteria"
+          },
+          {
+            "label": "illative",
+            "form": "patteriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Patteri on ihan kylmä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The radiator is completely cold."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voisitko laittaa ___ päälle?",
+            "cue": "patteri",
+            "gloss": "Could you turn the radiator on?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "patterin",
+            "accept": [
+              "patterin"
+            ],
+            "reject": [
+              {
+                "text": "patteria",
+                "reason": "Turning it on is one complete act, so the object is total."
+              }
+            ],
+            "lemma": "patteri",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*patteri*, total object",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voisitko laittaa patterin päälle?",
+                "spoken": "Voisitsä laittaa patterin päälle?",
+                "regional": null,
+                "gloss": "Could you turn the radiator on?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "patteri",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "radiator; battery",
+            "accept": [
+              "radiator; battery"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Patteri on ihan kylmä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The radiator is completely cold."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.hana",
+      "kind": "word",
+      "lemma": "hana",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "tap",
+      "detail": {
+        "nuance": "Tap water is *hanavesi* or, more formally, *vesijohtovesi*.",
+        "spoken": "hana",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hanan"
+          },
+          {
+            "label": "partitive",
+            "form": "hanaa"
+          },
+          {
+            "label": "illative",
+            "form": "hanaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hana tippuu.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The tap is dripping."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tulee vain kylmää vettä.",
+            "cue": "hana",
+            "gloss": "Only cold water comes out of the tap."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hanasta",
+            "accept": [
+              "hanasta"
+            ],
+            "reject": [
+              {
+                "text": "hanalta",
+                "reason": "The water comes from inside the tap, so it is *-sta*."
+              }
+            ],
+            "lemma": "hana",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*hana*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hanasta tulee vain kylmää vettä.",
+                "spoken": "Hanasta tulee vaan kylmää vettä.",
+                "regional": null,
+                "gloss": "Only cold water comes out of the tap."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hana tippuu.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The tap is dripping.",
+            "accept": [
+              "The tap is dripping."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hana tippuu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The tap is dripping."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.remontti",
+      "kind": "word",
+      "lemma": "remontti",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "renovation, repair work",
+      "detail": {
+        "nuance": "Anything from painting a room to a full rebuild. In speech *remppa*.",
+        "spoken": "remppa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "remontin"
+          },
+          {
+            "label": "partitive",
+            "form": "remonttia"
+          },
+          {
+            "label": "illative",
+            "form": "remonttiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Naapurissa on remontti.",
+            "spoken": "Naapurissa on remppa.",
+            "regional": null,
+            "gloss": "They’re having work done next door."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "remontti",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "renovation, repair work",
+            "accept": [
+              "renovation, repair work"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Naapurissa on remontti.",
+                "spoken": "Naapurissa on remppa.",
+                "regional": null,
+                "gloss": "They’re having work done next door."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olemme tehneet ___ koko kesän.",
+            "cue": "remontti",
+            "gloss": "We’ve been renovating all summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "remonttia",
+            "accept": [
+              "remonttia"
+            ],
+            "reject": [
+              {
+                "text": "remontin",
+                "reason": "This would be a finished job. Something done *koko kesän*, all summer, is not presented as finished."
+              }
+            ],
+            "lemma": "remontti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*remontti*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olemme tehneet remonttia koko kesän.",
+                "spoken": "Me ollaan tehty remppaa koko kesän.",
+                "regional": null,
+                "gloss": "We’ve been renovating all summer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.rappukaytava",
+      "kind": "word",
+      "lemma": "rappukäytävä",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "stairwell",
+      "detail": {
+        "nuance": "In speech simply *rappu*, which is also the lettered entrance in an address: *B-rappu*. Official notices say *porrashuone*.",
+        "spoken": "rappu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rappukäytävän"
+          },
+          {
+            "label": "partitive",
+            "form": "rappukäytävää"
+          },
+          {
+            "label": "illative",
+            "form": "rappukäytävään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Rappukäytävässä ei saa tupakoida.",
+            "spoken": "Rapussa ei saa polttaa.",
+            "regional": null,
+            "gloss": "Smoking is not allowed in the stairwell."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ei saa tupakoida.",
+            "cue": "rappukäytävä",
+            "gloss": "Smoking is not allowed in the stairwell."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rappukäytävässä",
+            "accept": [
+              "rappukäytävässä"
+            ],
+            "reject": [
+              {
+                "text": "rappukäytävään",
+                "reason": "This is the direction, ‘into the stairwell’."
+              }
+            ],
+            "lemma": "rappukäytävä",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*rappukäytävä*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Rappukäytävässä ei saa tupakoida.",
+                "spoken": "Rapussa ei saa polttaa.",
+                "regional": null,
+                "gloss": "Smoking is not allowed in the stairwell."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Asumme B-rapussa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We live in staircase B, through entrance B.",
+            "accept": [
+              "We live in staircase B, through entrance B."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asumme B-rapussa.",
+                "spoken": "Me asutaan B-rapussa.",
+                "regional": null,
+                "gloss": "We live in staircase B."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.melu",
+      "kind": "word",
+      "lemma": "melu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "noise",
+      "detail": {
+        "nuance": "Loud and unwelcome. A sound of any kind is *ääni*, and a racket is *meteli*.",
+        "spoken": "melu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "melun"
+          },
+          {
+            "label": "partitive",
+            "form": "melua"
+          },
+          {
+            "label": "illative",
+            "form": "meluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Yläkerrasta kuuluu melua.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s noise coming from upstairs."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Yläkerrasta kuuluu ___.",
+            "cue": "melu",
+            "gloss": "There’s noise coming from upstairs."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "melua",
+            "accept": [
+              "melua"
+            ],
+            "reject": [
+              {
+                "text": "melu",
+                "reason": "With a description, *kova melu* is possible. Noise as such, an amount of it, is in the partitive."
+              }
+            ],
+            "lemma": "melu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*melu*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Yläkerrasta kuuluu melua.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There’s noise coming from upstairs."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.avaimet-jaivat",
+      "kind": "phrase",
+      "lemma": "Avaimet jäivät sisälle",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "I’ve locked myself out",
+      "detail": {
+        "nuance": "Literally ‘the keys stayed inside’. The keys are the subject, so nobody is blamed. The maintenance company can usually open the door.",
+        "spoken": "Avaimet jäi sisälle",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avaimet jäivät sisälle.",
+            "spoken": "Avaimet jäi sisälle.",
+            "regional": null,
+            "gloss": "The keys got left inside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Avaimet jäivät sisälle",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ve locked myself out",
+            "accept": [
+              "I’ve locked myself out"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Avaimet jäivät sisälle.",
+                "spoken": "Avaimet jäi sisälle.",
+                "regional": null,
+                "gloss": "The keys got left inside."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avaimet ___ sisälle.",
+            "cue": "jäädä",
+            "gloss": "The keys got left inside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jäivät",
+            "accept": [
+              "jäivät"
+            ],
+            "reject": [
+              {
+                "text": "jäi",
+                "reason": "Right in speech. In the standard language a plural subject takes *-vät*."
+              },
+              {
+                "text": "jättivät",
+                "reason": "This is from *jättää*, to leave something behind. The keys themselves stayed: *jäädä*."
+              }
+            ],
+            "lemma": "jäädä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*jäädä*, they, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Avaimet jäivät sisälle.",
+                "spoken": "Avaimet jäi sisälle.",
+                "regional": null,
+                "gloss": "The keys got left inside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.ei-mainoksia",
+      "kind": "phrase",
+      "lemma": "Ei mainoksia",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "No junk mail",
+      "detail": {
+        "nuance": "The usual note on a letterbox or a door. It is short for something like ‘advertisements are not wanted’, hence the partitive.",
+        "spoken": "Ei mainoksia",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ei mainoksia, kiitos.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "No junk mail, please."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ei ___, kiitos.",
+            "cue": "mainos",
+            "gloss": "No junk mail, please."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mainoksia",
+            "accept": [
+              "mainoksia"
+            ],
+            "reject": [
+              {
+                "text": "mainosta",
+                "reason": "This is a single advertisement. The note is about all of them, so it is plural."
+              },
+              {
+                "text": "mainokset",
+                "reason": "After *ei* the thing is in the partitive."
+              }
+            ],
+            "lemma": "mainos",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*mainos*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ei mainoksia, kiitos.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "No junk mail, please."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Ei mainoksia",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "No junk mail",
+            "accept": [
+              "No junk mail"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ei mainoksia, kiitos.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "No junk mail, please."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.voinko-katsoa",
+      "kind": "phrase",
+      "lemma": "Voinko tulla katsomaan asuntoa?",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Can I come and see the flat?",
+      "detail": {
+        "nuance": "For a message to a landlord. *Voisinko* is a little softer.",
+        "spoken": "Voinks mä tulla kattoon kämppää?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voinko tulla katsomaan asuntoa?",
+            "spoken": "Voinks mä tulla kattoon kämppää?",
+            "regional": null,
+            "gloss": "Can I come and see the flat?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voinko tulla ___ asuntoa?",
+            "cue": "katsoa",
+            "gloss": "Can I come and see the flat?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "katsomaan",
+            "accept": [
+              "katsomaan"
+            ],
+            "reject": [
+              {
+                "text": "katsoa",
+                "reason": "*Tulla* and *mennä* take the *-maan* form for what you come or go to do."
+              }
+            ],
+            "lemma": "katsoa",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*katsoa*, MA-infinitive, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voinko tulla katsomaan asuntoa?",
+                "spoken": "Voinks mä tulla kattoon kämppää?",
+                "regional": null,
+                "gloss": "Can I come and see the flat?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuokrasopimus",
+      "kind": "word",
+      "lemma": "vuokrasopimus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "tenancy agreement",
+      "detail": {
+        "nuance": "*Vuokra* and *sopimus*. It is *toistaiseksi voimassa oleva*, open-ended, or *määräaikainen*, fixed-term.",
+        "spoken": "vuokrasopimus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuokrasopimuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "vuokrasopimusta"
+          },
+          {
+            "label": "illative",
+            "form": "vuokrasopimukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Allekirjoitimme vuokrasopimuksen.",
+            "spoken": "Me allekirjotettiin vuokrasopimus.",
+            "regional": null,
+            "gloss": "We signed the tenancy agreement."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Allekirjoitimme ___.",
+            "cue": "vuokrasopimus",
+            "gloss": "We signed the tenancy agreement."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokrasopimuksen",
+            "accept": [
+              "vuokrasopimuksen",
+              "vuokrasopimuksemme"
+            ],
+            "reject": [
+              {
+                "text": "vuokrasopimusta",
+                "reason": "The signing is complete, so the object is total."
+              }
+            ],
+            "lemma": "vuokrasopimus",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokrasopimus*, total object, *-ukse-*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Allekirjoitimme vuokrasopimuksen.",
+                "spoken": "Me allekirjotettiin vuokrasopimus.",
+                "regional": null,
+                "gloss": "We signed the tenancy agreement."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuokranantaja",
+      "kind": "word",
+      "lemma": "vuokranantaja",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "landlord",
+      "detail": {
+        "nuance": "The one who gives a home out on rent. The tenant is *vuokralainen*.",
+        "spoken": "vuokranantaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuokranantajan"
+          },
+          {
+            "label": "partitive",
+            "form": "vuokranantajaa"
+          },
+          {
+            "label": "illative",
+            "form": "vuokranantajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vuokranantaja asuu samassa talossa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The landlord lives in the same building."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuokranantaja",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "landlord, the one who lets",
+            "accept": [
+              "landlord, the one who lets"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokranantaja asuu samassa talossa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The landlord lives in the same building."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitin ___.",
+            "cue": "vuokranantaja",
+            "gloss": "I rang the landlord."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokranantajalle",
+            "accept": [
+              "vuokranantajalle",
+              "vuokranantajalleni"
+            ],
+            "reject": [
+              {
+                "text": "vuokranantajaa",
+                "reason": "*Soittaa* a person takes *-lle*."
+              }
+            ],
+            "lemma": "vuokranantaja",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokranantaja*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitin vuokranantajalle.",
+                "spoken": "Mä soitin vuokranantajalle.",
+                "regional": null,
+                "gloss": "I rang the landlord."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.huoltomies",
+      "kind": "word",
+      "lemma": "huoltomies",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "maintenance man, caretaker",
+      "detail": {
+        "nuance": "The housing company’s service is *huoltoyhtiö*. In speech often just *huolto*.",
+        "spoken": "huoltomies",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "huoltomiehen"
+          },
+          {
+            "label": "partitive",
+            "form": "huoltomiestä"
+          },
+          {
+            "label": "illative",
+            "form": "huoltomieheen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Huoltomies tulee huomenna.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The maintenance man is coming tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "huoltomies",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "maintenance man",
+            "accept": [
+              "maintenance man"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*huolto* + *mies*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Huoltomies tulee huomenna.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The maintenance man is coming tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odotan ___.",
+            "cue": "huoltomies",
+            "gloss": "I’m waiting for the maintenance man."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huoltomiestä",
+            "accept": [
+              "huoltomiestä"
+            ],
+            "reject": [
+              {
+                "text": "huoltomiehen",
+                "reason": "*Odottaa* takes the partitive."
+              }
+            ],
+            "lemma": "huoltomies",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*huoltomies*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Odotan huoltomiestä.",
+                "spoken": "Mä ootan huoltomiestä.",
+                "regional": null,
+                "gloss": "I’m waiting for the maintenance man."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.pyykkitupa",
+      "kind": "word",
+      "lemma": "pyykkitupa",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "laundry room",
+      "detail": {
+        "nuance": "Shared by the building. You book a turn, *vuoro*, on a list or online. A *tupa* is the main room of an old farmhouse.",
+        "spoken": "pyykkitupa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pyykkituvan"
+          },
+          {
+            "label": "partitive",
+            "form": "pyykkitupaa"
+          },
+          {
+            "label": "illative",
+            "form": "pyykkitupaan"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Varasin pyykkituvan lauantaiksi.",
+            "spoken": "Mä varasin pyykkituvan lauantaiks.",
+            "regional": null,
+            "gloss": "I booked the laundry room for Saturday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Varasin pyykkituvan ___.",
+            "cue": "lauantai",
+            "gloss": "I booked the laundry room for Saturday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lauantaiksi",
+            "accept": [
+              "lauantaiksi",
+              "lauantaille"
+            ],
+            "reject": [
+              {
+                "text": "lauantaina",
+                "reason": "This is the day on which you made the booking. The day it is booked for is *-ksi*."
+              }
+            ],
+            "lemma": "lauantai",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*lauantai*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Varasin pyykkituvan lauantaiksi.",
+                "spoken": "Mä varasin pyykkituvan lauantaiks.",
+                "regional": null,
+                "gloss": "I booked the laundry room for Saturday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "pyykkitupa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "laundry room",
+            "accept": [
+              "laundry room"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Varasin pyykkituvan lauantaiksi.",
+                "spoken": "Mä varasin pyykkituvan lauantaiks.",
+                "regional": null,
+                "gloss": "I booked the laundry room for Saturday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.taloyhtio",
+      "kind": "word",
+      "lemma": "taloyhtiö",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "housing company",
+      "detail": {
+        "nuance": "The company that owns the building. Those who own a flat hold its shares, and its rules bind tenants as well. In official names it is *asunto-osakeyhtiö*, shortened to *As. Oy*.",
+        "spoken": "taloyhtiö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "taloyhtiön"
+          },
+          {
+            "label": "partitive",
+            "form": "taloyhtiötä"
+          },
+          {
+            "label": "illative",
+            "form": "taloyhtiöön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Taloyhtiö maksaa remontin.",
+            "spoken": "Taloyhtiö maksaa rempan.",
+            "regional": null,
+            "gloss": "The housing company will pay for the renovation."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kysy siitä ___.",
+            "cue": "taloyhtiö",
+            "gloss": "Ask the housing company about it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "taloyhtiöltä",
+            "accept": [
+              "taloyhtiöltä",
+              "taloyhtiöstä"
+            ],
+            "reject": [
+              {
+                "text": "taloyhtiötä",
+                "reason": "The one you ask is where the answer comes from: *-ltä*."
+              }
+            ],
+            "lemma": "taloyhtiö",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*taloyhtiö*, ablative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kysy siitä taloyhtiöltä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Ask the housing company about it."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "taloyhtiö",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "housing company",
+            "accept": [
+              "housing company"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Taloyhtiö maksaa remontin.",
+                "spoken": "Taloyhtiö maksaa rempan.",
+                "regional": null,
+                "gloss": "The housing company will pay for the renovation."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.muuttoilmoitus",
+      "kind": "word",
+      "lemma": "muuttoilmoitus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "notification of a move",
+      "detail": {
+        "nuance": "You tell the population register (*Digi- ja väestötietovirasto*, DVV) and the post where you now live. One online form does both.",
+        "spoken": "muuttoilmotus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "muuttoilmoituksen"
+          },
+          {
+            "label": "partitive",
+            "form": "muuttoilmoitusta"
+          },
+          {
+            "label": "illative",
+            "form": "muuttoilmoitukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Muista tehdä muuttoilmoitus.",
+            "spoken": "Muista tehä muuttoilmotus.",
+            "regional": null,
+            "gloss": "Remember to report your move."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muista tehdä ___.",
+            "cue": "muutto, ilmoitus",
+            "gloss": "Remember to report your move."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muuttoilmoitus",
+            "accept": [
+              "muuttoilmoitus"
+            ],
+            "reject": [
+              {
+                "text": "muuttoilmoituksen",
+                "reason": "After an imperative such as *muista* the total object stays in the basic form."
+              }
+            ],
+            "lemma": "muuttoilmoitus",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*muuttoilmoitus*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muista tehdä muuttoilmoitus.",
+                "spoken": "Muista tehä muuttoilmotus.",
+                "regional": null,
+                "gloss": "Remember to report your move."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.sahkosopimus",
+      "kind": "word",
+      "lemma": "sähkösopimus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "electricity contract",
+      "detail": {
+        "nuance": "A tenant often makes this contract and is free to choose the seller. The transfer of electricity, *sähkönsiirto*, comes from the local network company and is charged separately.",
+        "spoken": "sähkösopimus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sähkösopimuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "sähkösopimusta"
+          },
+          {
+            "label": "illative",
+            "form": "sähkösopimukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tee sähkösopimus ennen muuttoa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Make an electricity contract before you move."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tee sähkösopimus ennen ___.",
+            "cue": "muutto",
+            "gloss": "Make an electricity contract before you move."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muuttoa",
+            "accept": [
+              "muuttoa"
+            ],
+            "reject": [
+              {
+                "text": "muuton",
+                "reason": "*Ennen* takes the partitive. The genitive goes with *jälkeen*: *muuton jälkeen*."
+              }
+            ],
+            "lemma": "muutto",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*muutto*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tee sähkösopimus ennen muuttoa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Make an electricity contract before you move."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kotivakuutus",
+      "kind": "word",
+      "lemma": "kotivakuutus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "home insurance",
+      "detail": {
+        "nuance": "Many tenancy agreements require it. *Vakuutus* is any insurance.",
+        "spoken": "kotivakuutus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kotivakuutuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kotivakuutusta"
+          },
+          {
+            "label": "illative",
+            "form": "kotivakuutukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko sinulla kotivakuutus?",
+            "spoken": "Onks sulla kotivakuutus?",
+            "regional": null,
+            "gloss": "Do you have home insurance?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ei ole ___.",
+            "cue": "kotivakuutus",
+            "gloss": "I don’t have home insurance."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kotivakuutusta",
+            "accept": [
+              "kotivakuutusta"
+            ],
+            "reject": [
+              {
+                "text": "kotivakuutus",
+                "reason": "After *ei ole* the thing you lack is in the partitive."
+              }
+            ],
+            "lemma": "kotivakuutus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kotivakuutus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla ei ole kotivakuutusta.",
+                "spoken": "Mulla ei oo kotivakuutusta.",
+                "regional": null,
+                "gloss": "I don’t have home insurance."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuotaa",
+      "kind": "word",
+      "lemma": "vuotaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to leak",
+      "detail": {
+        "nuance": "Of pipes, roofs and shoes, and also of the body: *nenä vuotaa*, the nose is running, and *haava vuotaa verta*, the wound is bleeding.",
+        "spoken": "vuotaa",
+        "forms": [
+          {
+            "label": "it",
+            "form": "vuotaa"
+          },
+          {
+            "label": "it, past",
+            "form": "vuoti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Keittiön hana vuotaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The kitchen tap leaks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Katto ___ viime talvena.",
+            "cue": "vuotaa",
+            "gloss": "The roof leaked last winter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuoti",
+            "accept": [
+              "vuoti"
+            ],
+            "reject": [
+              {
+                "text": "vuosi",
+                "reason": "This is ‘year’. The verb keeps its *t* in the past."
+              }
+            ],
+            "lemma": "vuotaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*vuotaa*, it, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Katto vuoti viime talvena.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The roof leaked last winter."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuotaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to leak",
+            "accept": [
+              "to leak"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keittiön hana vuotaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The kitchen tap leaks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.viemari",
+      "kind": "word",
+      "lemma": "viemäri",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "drain, sewer",
+      "detail": {
+        "nuance": null,
+        "spoken": "viemäri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "viemärin"
+          },
+          {
+            "label": "partitive",
+            "form": "viemäriä"
+          },
+          {
+            "label": "illative",
+            "form": "viemäriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Älä kaada rasvaa viemäriin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t pour fat down the drain."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Keittiön viemäri on tukossa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The kitchen drain is blocked.",
+            "accept": [
+              "The kitchen drain is blocked."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keittiön viemäri on tukossa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The kitchen drain is blocked."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Älä kaada rasvaa ___.",
+            "cue": "viemäri",
+            "gloss": "Don’t pour fat down the drain."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viemäriin",
+            "accept": [
+              "viemäriin"
+            ],
+            "reject": [
+              {
+                "text": "viemärissä",
+                "reason": "This is where the fat already is. *Kaataa* here asks *mihin*."
+              }
+            ],
+            "lemma": "viemäri",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*viemäri*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Älä kaada rasvaa viemäriin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t pour fat down the drain."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.palovaroitin",
+      "kind": "word",
+      "lemma": "palovaroitin",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "smoke alarm",
+      "detail": {
+        "nuance": "Literally ‘fire warner’. Every home must have at least one, and a larger home more. Since 2026 the owner of the building, usually the housing company, has to provide them. Residents should still test them.",
+        "spoken": "palovarotin",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "palovaroittimen"
+          },
+          {
+            "label": "partitive",
+            "form": "palovaroitinta"
+          },
+          {
+            "label": "illative",
+            "form": "palovaroittimeen"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Testaa palovaroitin kerran kuussa.",
+            "spoken": "Testaa palovarotin kerran kuussa.",
+            "regional": null,
+            "gloss": "Test the smoke alarm once a month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laitoin ___ uuden pariston.",
+            "cue": "palovaroitin",
+            "gloss": "I put a new battery in the smoke alarm."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palovaroittimeen",
+            "accept": [
+              "palovaroittimeen"
+            ],
+            "reject": [
+              {
+                "text": "palovaroitimeen",
+                "reason": "The stem is *varoittime-*, with a long *tt*."
+              }
+            ],
+            "lemma": "palovaroitin",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*palovaroitin*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laitoin palovaroittimeen uuden pariston.",
+                "spoken": "Mä laitoin palovarottimeen uuden patterin.",
+                "regional": null,
+                "gloss": "I put a new battery in the smoke alarm."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "palovaroitin",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "smoke alarm",
+            "accept": [
+              "smoke alarm"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Testaa palovaroitin kerran kuussa.",
+                "spoken": "Testaa palovarotin kerran kuussa.",
+                "regional": null,
+                "gloss": "Test the smoke alarm once a month."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.hairita",
+      "kind": "word",
+      "lemma": "häiritä",
+      "pos": "verb, type 5",
+      "cefr": "B1.1",
+      "gloss": "to disturb, to bother",
+      "detail": {
+        "nuance": null,
+        "spoken": "häiritä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "häiritsen"
+          },
+          {
+            "label": "I, past",
+            "form": "häiritsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Musiikki häiritsee naapureita.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The music disturbs the neighbours."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Musiikki häiritsee ___.",
+            "cue": "naapuri",
+            "gloss": "The music disturbs the neighbours."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "naapureita",
+            "accept": [
+              "naapureita"
+            ],
+            "reject": [
+              {
+                "text": "naapurit",
+                "reason": "*Häiritä* takes the partitive."
+              },
+              {
+                "text": "naapuria",
+                "reason": "This is one neighbour. The gloss has several."
+              }
+            ],
+            "lemma": "naapuri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*naapuri*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Musiikki häiritsee naapureita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The music disturbs the neighbours."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Anteeksi, häiritsenkö?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Sorry, am I disturbing you?",
+            "accept": [
+              "Sorry, am I disturbing you?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Anteeksi, häiritsenkö?",
+                "spoken": "Anteeks, häiritsenks mä?",
+                "regional": null,
+                "gloss": "Sorry, am I disturbing you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.sekajate",
+      "kind": "word",
+      "lemma": "sekajäte",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "mixed waste",
+      "detail": {
+        "nuance": "What is left when the rest has been sorted. The other containers are typically for *biojäte*, *kartonki*, *lasi*, *metalli* and *muovi*.",
+        "spoken": "sekajäte",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sekajätteen"
+          },
+          {
+            "label": "partitive",
+            "form": "sekajätettä"
+          },
+          {
+            "label": "illative",
+            "form": "sekajätteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä kuuluu sekajätteeseen.",
+            "spoken": "Tää kuuluu sekajätteeseen.",
+            "regional": null,
+            "gloss": "This goes in the mixed waste."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tämä kuuluu ___.",
+            "cue": "sekajäte",
+            "gloss": "This goes in the mixed waste."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sekajätteeseen",
+            "accept": [
+              "sekajätteeseen",
+              "sekajätteisiin"
+            ],
+            "reject": [
+              {
+                "text": "sekajätteelle",
+                "reason": "*Kuulua* with *-lle* is about people: a task or a right is somebody’s. The right place for a thing is *mihin*."
+              }
+            ],
+            "lemma": "sekajäte",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sekajäte*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä kuuluu sekajätteeseen.",
+                "spoken": "Tää kuuluu sekajätteeseen.",
+                "regional": null,
+                "gloss": "This goes in the mixed waste."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "sekajäte",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "mixed waste",
+            "accept": [
+              "mixed waste"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä kuuluu sekajätteeseen.",
+                "spoken": "Tää kuuluu sekajätteeseen.",
+                "regional": null,
+                "gloss": "This goes in the mixed waste."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.biojate",
+      "kind": "word",
+      "lemma": "biojäte",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "organic waste, food waste",
+      "detail": {
+        "nuance": "Peelings, leftovers, coffee grounds. An ordinary plastic bag does not belong with it.",
+        "spoken": "biojäte",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "biojätteen"
+          },
+          {
+            "label": "partitive",
+            "form": "biojätettä"
+          },
+          {
+            "label": "illative",
+            "form": "biojätteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kahvinporot ovat biojätettä.",
+            "spoken": "Kahvinporot on biojätettä.",
+            "regional": null,
+            "gloss": "Coffee grounds are organic waste."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kahvinporot ovat ___.",
+            "cue": "biojäte",
+            "gloss": "Coffee grounds are organic waste."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "biojätettä",
+            "accept": [
+              "biojätettä"
+            ],
+            "reject": [
+              {
+                "text": "biojäte",
+                "reason": "To say what kind of stuff something is, Finnish uses the partitive."
+              },
+              {
+                "text": "biojätteitä",
+                "reason": "The plural partitive. Waste as a kind of stuff is singular."
+              }
+            ],
+            "lemma": "biojäte",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*biojäte*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kahvinporot ovat biojätettä.",
+                "spoken": "Kahvinporot on biojätettä.",
+                "regional": null,
+                "gloss": "Coffee grounds are organic waste."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.lajitella",
+      "kind": "word",
+      "lemma": "lajitella",
+      "pos": "verb, type 3",
+      "cefr": "B1.1",
+      "gloss": "to sort",
+      "detail": {
+        "nuance": "From *laji*, a kind. To recycle is *kierrättää*.",
+        "spoken": "lajitella",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lajittelen"
+          },
+          {
+            "label": "I, past",
+            "form": "lajittelin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lajittelemme jätteet kotona.",
+            "spoken": "Me lajitellaan jätteet kotona.",
+            "regional": null,
+            "gloss": "We sort our waste at home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ jätteet kotona.",
+            "cue": "lajitella, me",
+            "gloss": "We sort our waste at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lajittelemme",
+            "accept": [
+              "lajittelemme"
+            ],
+            "reject": [
+              {
+                "text": "lajitelemme",
+                "reason": "The basic form has the weak *t*. The personal forms have the long *tt*."
+              },
+              {
+                "text": "lajitellaan",
+                "reason": "In speech this goes with *me*. The standard form ends in *-mme*."
+              }
+            ],
+            "lemma": "lajitella",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*lajitella*, we, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lajittelemme jätteet kotona.",
+                "spoken": "Me lajitellaan jätteet kotona.",
+                "regional": null,
+                "gloss": "We sort our waste at home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.loppusiivous",
+      "kind": "word",
+      "lemma": "loppusiivous",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "final clean",
+      "detail": {
+        "nuance": "The thorough cleaning when you move out. If it is not done, its cost can be taken from the deposit. Rented cottages have one too.",
+        "spoken": "loppusiivous",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "loppusiivouksen"
+          },
+          {
+            "label": "partitive",
+            "form": "loppusiivousta"
+          },
+          {
+            "label": "illative",
+            "form": "loppusiivoukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Loppusiivous kuuluu vuokralaiselle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The final clean is the tenant’s job."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Loppusiivous kuuluu ___.",
+            "cue": "vuokralainen",
+            "gloss": "The final clean is the tenant’s job."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokralaiselle",
+            "accept": [
+              "vuokralaiselle"
+            ],
+            "reject": [
+              {
+                "text": "vuokralaiseen",
+                "reason": "A duty belongs to a person in *-lle*. The illative is for the place where a thing belongs."
+              }
+            ],
+            "lemma": "vuokralainen",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokralainen*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Loppusiivous kuuluu vuokralaiselle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The final clean is the tenant’s job."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.sisaltya",
+      "kind": "word",
+      "lemma": "sisältyä",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to be included",
+      "detail": {
+        "nuance": "The part is the subject. Turned round, with the whole as the subject, the verb is *sisältää*: *vuokra sisältää veden*. In speech *kuulua* is usual.",
+        "spoken": "sisältyä",
+        "forms": [
+          {
+            "label": "it",
+            "form": "sisältyy"
+          },
+          {
+            "label": "it, past",
+            "form": "sisältyi"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vesi sisältyy vuokraan.",
+            "spoken": "Vesi kuuluu vuokraan.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Water is included in the rent."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vesi sisältyy ___.",
+            "cue": "vuokra",
+            "gloss": "Water is included in the rent."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokraan",
+            "accept": [
+              "vuokraan"
+            ],
+            "reject": [
+              {
+                "text": "vuokrassa",
+                "reason": "English says ‘in’, but *sisältyä* asks *mihin*."
+              }
+            ],
+            "lemma": "vuokra",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokra*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vesi sisältyy vuokraan.",
+                "spoken": "Vesi kuuluu vuokraan.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Water is included in the rent."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Sisältyykö sähkö vuokraan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is electricity included in the rent?",
+            "accept": [
+              "Is electricity included in the rent?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sisältyykö sähkö vuokraan?",
+                "spoken": "Kuuluuks sähkö vuokraan?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Is electricity included in the rent?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.asuntonaytto",
+      "kind": "word",
+      "lemma": "asuntonäyttö",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "flat viewing",
+      "detail": {
+        "nuance": "Often only *näyttö*. The same word is a computer screen.",
+        "spoken": "asuntonäyttö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "asuntonäytön"
+          },
+          {
+            "label": "partitive",
+            "form": "asuntonäyttöä"
+          },
+          {
+            "label": "illative",
+            "form": "asuntonäyttöön"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Menemme tiistaina asuntonäyttöön.",
+            "spoken": "Me mennään tiistaina asuntonäyttöön.",
+            "regional": null,
+            "gloss": "We’re going to a flat viewing on Tuesday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menemme tiistaina ___.",
+            "cue": "asuntonäyttö",
+            "gloss": "We’re going to a flat viewing on Tuesday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asuntonäyttöön",
+            "accept": [
+              "asuntonäyttöön"
+            ],
+            "reject": [
+              {
+                "text": "asuntonäytöön",
+                "reason": "The illative keeps the long *tt*."
+              }
+            ],
+            "lemma": "asuntonäyttö",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*asuntonäyttö*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menemme tiistaina asuntonäyttöön.",
+                "spoken": "Me mennään tiistaina asuntonäyttöön.",
+                "regional": null,
+                "gloss": "We’re going to a flat viewing on Tuesday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.lemmikkeja",
+      "kind": "phrase",
+      "lemma": "Saako asunnossa pitää lemmikkejä?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Are pets allowed in the flat?",
+      "detail": {
+        "nuance": "*Saako* with no person asks whether something is allowed at all.",
+        "spoken": "Saaks asunnossa pitää lemmikkejä?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Saako asunnossa pitää lemmikkejä?",
+            "spoken": "Saaks asunnossa pitää lemmikkejä?",
+            "regional": null,
+            "gloss": "Are pets allowed in the flat?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Saako asunnossa pitää ___?",
+            "cue": "lemmikki",
+            "gloss": "Are pets allowed in the flat?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lemmikkejä",
+            "accept": [
+              "lemmikkejä"
+            ],
+            "reject": [
+              {
+                "text": "lemmikit",
+                "reason": "*Pitää*, to keep animals, takes the partitive."
+              },
+              {
+                "text": "lemmikkiä",
+                "reason": "This is one pet. The gloss has the plural."
+              }
+            ],
+            "lemma": "lemmikki",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*lemmikki*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saako asunnossa pitää lemmikkejä?",
+                "spoken": "Saaks asunnossa pitää lemmikkejä?",
+                "regional": null,
+                "gloss": "Are pets allowed in the flat?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Saako asunnossa pitää lemmikkejä?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Are pets allowed in the flat?",
+            "accept": [
+              "Are pets allowed in the flat?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saako asunnossa pitää lemmikkejä?",
+                "spoken": "Saaks asunnossa pitää lemmikkejä?",
+                "regional": null,
+                "gloss": "Are pets allowed in the flat?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.ilmoittaa-viasta",
+      "kind": "phrase",
+      "lemma": "ilmoittaa viasta",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "to report a fault",
+      "detail": {
+        "nuance": "What it is about takes *-sta*, and the one you tell takes *-lle*. *Vika* loses its *k*: *vian*, *viasta*.",
+        "spoken": "ilmottaa viasta",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ilmoitin viasta huoltoyhtiölle.",
+            "spoken": "Mä ilmotin viasta huoltoyhtiölle.",
+            "regional": null,
+            "gloss": "I reported the fault to the maintenance company."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ilmoitin viasta ___.",
+            "cue": "huoltoyhtiö",
+            "gloss": "I reported the fault to the maintenance company."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huoltoyhtiölle",
+            "accept": [
+              "huoltoyhtiölle",
+              "huoltoyhtiöön"
+            ],
+            "reject": [
+              {
+                "text": "huoltoyhtiön",
+                "reason": "The one you tell is not an object. A person or firm you inform takes *-lle*."
+              }
+            ],
+            "lemma": "huoltoyhtiö",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*huoltoyhtiö*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmoitin viasta huoltoyhtiölle.",
+                "spoken": "Mä ilmotin viasta huoltoyhtiölle.",
+                "regional": null,
+                "gloss": "I reported the fault to the maintenance company."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ilmoittaa viasta",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to report a fault",
+            "accept": [
+              "to report a fault"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmoitin viasta huoltoyhtiölle.",
+                "spoken": "Mä ilmotin viasta huoltoyhtiölle.",
+                "regional": null,
+                "gloss": "I reported the fault to the maintenance company."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kuun-loppuun",
+      "kind": "phrase",
+      "lemma": "kuun loppuun mennessä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "by the end of the month",
+      "detail": {
+        "nuance": "*Mennessä* after the illative gives the latest time. A bill says *eräpäivään mennessä*, by the due date.",
+        "spoken": "kuun loppuun mennessä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maksa vuokra kuun loppuun mennessä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Pay the rent by the end of the month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksa vuokra kuun ___ mennessä.",
+            "cue": "loppu",
+            "gloss": "Pay the rent by the end of the month."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "loppuun",
+            "accept": [
+              "loppuun"
+            ],
+            "reject": [
+              {
+                "text": "lopussa",
+                "reason": "This is ‘at the end’. With *mennessä* the time is in the illative."
+              }
+            ],
+            "lemma": "loppu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*loppu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksa vuokra kuun loppuun mennessä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pay the rent by the end of the month."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kuun loppuun mennessä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "by the end of the month",
+            "accept": [
+              "by the end of the month"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksa vuokra kuun loppuun mennessä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pay the rent by the end of the month."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.musiikki-pienemmalle",
+      "kind": "phrase",
+      "lemma": "Voisitko laittaa musiikin pienemmälle?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Could you turn the music down?",
+      "detail": {
+        "nuance": "Volume and heat go ‘onto smaller’: *pienemmälle*. Up is *kovemmalle*.",
+        "spoken": "Voisitsä laittaa musiikin pienemmälle?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voisitko laittaa musiikin pienemmälle?",
+            "spoken": "Voisitsä laittaa musiikin pienemmälle?",
+            "regional": null,
+            "gloss": "Could you turn the music down?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voisitko laittaa musiikin ___?",
+            "cue": "pieni",
+            "gloss": "Could you turn the music down?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pienemmälle",
+            "accept": [
+              "pienemmälle"
+            ],
+            "reject": [
+              {
+                "text": "pienemmäksi",
+                "reason": "Good Finnish too, above all with *säätää* and *ääni*. The card asks for the everyday phrase, *pienemmälle*."
+              },
+              {
+                "text": "pienelle",
+                "reason": "This sets it low. The request is for lower than now, so the comparative is needed."
+              }
+            ],
+            "lemma": "pieni",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular",
+              "COMPARISON": "comparative"
+            },
+            "form": "*pieni*, allative, comparative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voisitko laittaa musiikin pienemmälle?",
+                "spoken": "Voisitsä laittaa musiikin pienemmälle?",
+                "regional": null,
+                "gloss": "Could you turn the music down?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Voisitko laittaa musiikin pienemmälle?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Could you turn the music down?",
+            "accept": [
+              "Could you turn the music down?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voisitko laittaa musiikin pienemmälle?",
+                "spoken": "Voisitsä laittaa musiikin pienemmälle?",
+                "regional": null,
+                "gloss": "Could you turn the music down?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.takuuvuokra",
+      "kind": "word",
+      "lemma": "takuuvuokra",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "rent deposit",
+      "detail": {
+        "nuance": "Literally ‘guarantee rent’. Contracts also say *vakuus*.",
+        "spoken": "takuuvuokra",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "takuuvuokran"
+          },
+          {
+            "label": "partitive",
+            "form": "takuuvuokraa"
+          },
+          {
+            "label": "illative",
+            "form": "takuuvuokraan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Takuuvuokra on kahden kuukauden vuokra.",
+            "spoken": "Takuuvuokra on kahen kuukauden vuokra.",
+            "regional": null,
+            "gloss": "The deposit is two months’ rent."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "takuuvuokra",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a rent deposit",
+            "accept": [
+              "a rent deposit"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*takuu* + *vuokra*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Takuuvuokra on kahden kuukauden vuokra.",
+                "spoken": "Takuuvuokra on kahen kuukauden vuokra.",
+                "regional": null,
+                "gloss": "The deposit is two months’ rent."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksoin ___ eilen.",
+            "cue": "takuuvuokra",
+            "gloss": "I paid the deposit yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "takuuvuokran",
+            "accept": [
+              "takuuvuokran",
+              "takuuvuokrani"
+            ],
+            "reject": [],
+            "lemma": "takuuvuokra",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*takuuvuokra*, total object",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksoin takuuvuokran eilen.",
+                "spoken": "Mä maksoin takuuvuokran eilen.",
+                "regional": null,
+                "gloss": "I paid the deposit yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vikailmoitus",
+      "kind": "word",
+      "lemma": "vikailmoitus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "fault report, repair request",
+      "detail": {
+        "nuance": "*Vika* is a fault and *ilmoitus* a notice. You *tehdä* one.",
+        "spoken": "vikailmotus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vikailmoituksen"
+          },
+          {
+            "label": "partitive",
+            "form": "vikailmoitusta"
+          },
+          {
+            "label": "illative",
+            "form": "vikailmoitukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tein vikailmoituksen netissä.",
+            "spoken": "Mä tein vikailmotuksen netissä.",
+            "regional": null,
+            "gloss": "I reported the fault online."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tein ___ netissä.",
+            "cue": "vikailmoitus",
+            "gloss": "I reported the fault online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vikailmoituksen",
+            "accept": [
+              "vikailmoituksen"
+            ],
+            "reject": [
+              {
+                "text": "vikailmoitusta",
+                "reason": "The report was made, so the object is total."
+              }
+            ],
+            "lemma": "vikailmoitus",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vikailmoitus*, total object",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tein vikailmoituksen netissä.",
+                "spoken": "Mä tein vikailmotuksen netissä.",
+                "regional": null,
+                "gloss": "I reported the fault online."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.isannoitsija",
+      "kind": "word",
+      "lemma": "isännöitsijä",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "property manager",
+      "detail": {
+        "nuance": "The person or firm that runs the housing company’s affairs, from *isäntä*, master or host. This is not your landlord.",
+        "spoken": "isännöitsijä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "isännöitsijän"
+          },
+          {
+            "label": "partitive",
+            "form": "isännöitsijää"
+          },
+          {
+            "label": "illative",
+            "form": "isännöitsijään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Isännöitsijä lähetti kirjeen kaikille asukkaille.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The property manager sent a letter to all the residents."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "isännöitsijä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "property manager",
+            "accept": [
+              "property manager"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Isännöitsijä lähetti kirjeen kaikille asukkaille.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The property manager sent a letter to all the residents."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Isännöitsijä lähetti kirjeen kaikille ___.",
+            "cue": "asukas",
+            "gloss": "The property manager sent a letter to all the residents."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asukkaille",
+            "accept": [
+              "asukkaille"
+            ],
+            "reject": [
+              {
+                "text": "asukaille",
+                "reason": "Before most endings *asukas* is *asukkaa-*, in the plural *asukkai-*, with a long *kk*."
+              }
+            ],
+            "lemma": "asukas",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "plural"
+            },
+            "form": "*asukas*, allative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Isännöitsijä lähetti kirjeen kaikille asukkaille.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The property manager sent a letter to all the residents."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.irtisanoa",
+      "kind": "word",
+      "lemma": "irtisanoa",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to give notice on, to terminate; to dismiss",
+      "detail": {
+        "nuance": "The object is an agreement or a person: an employee, or a tenant who has to leave. The two parts can also stand apart, above all in speech: *sanoa irti*.",
+        "spoken": "sanoa irti",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "irtisanon"
+          },
+          {
+            "label": "I, past",
+            "form": "irtisanoin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Irtisanoin vuokrasopimuksen kirjallisesti.",
+            "spoken": "Mä sanoin vuokrasopimuksen irti kirjallisesti.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I gave written notice on the tenancy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vuokrasopimuksen kirjallisesti.",
+            "cue": "irtisanoa, minä",
+            "gloss": "I gave written notice on the tenancy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "irtisanoin",
+            "accept": [
+              "irtisanoin"
+            ],
+            "reject": [
+              {
+                "text": "irtisanon",
+                "reason": "This is the present. The notice has already been given."
+              },
+              {
+                "text": "sanoin irti",
+                "reason": "Good Finnish for the same thing. The card asks for the verb as one word."
+              }
+            ],
+            "lemma": "irtisanoa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*irtisanoa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Irtisanoin vuokrasopimuksen kirjallisesti.",
+                "spoken": "Mä sanoin vuokrasopimuksen irti kirjallisesti.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I gave written notice on the tenancy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "irtisanoa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to give notice on, to terminate; to dismiss",
+            "accept": [
+              "to give notice on, to terminate; to dismiss"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Irtisanoin vuokrasopimuksen kirjallisesti.",
+                "spoken": "Mä sanoin vuokrasopimuksen irti kirjallisesti.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I gave written notice on the tenancy."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.irtisanomisaika",
+      "kind": "word",
+      "lemma": "irtisanomisaika",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "notice period",
+      "detail": {
+        "nuance": "The time an agreement still runs after notice has been given. The same word is used for a home and for a job.",
+        "spoken": "irtisanomisaika",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "irtisanomisajan"
+          },
+          {
+            "label": "partitive",
+            "form": "irtisanomisaikaa"
+          },
+          {
+            "label": "illative",
+            "form": "irtisanomisaikaan"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuinka pitkä irtisanomisaika on?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "How long is the notice period?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "irtisanomisaika",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a notice period",
+            "accept": [
+              "a notice period"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuinka pitkä irtisanomisaika on?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "How long is the notice period?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksan vuokraa ___ loppuun asti.",
+            "cue": "irtisanomisaika",
+            "gloss": "I’ll pay rent until the end of the notice period."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "irtisanomisajan",
+            "accept": [
+              "irtisanomisajan"
+            ],
+            "reject": [
+              {
+                "text": "irtisanomisaikan",
+                "reason": "In a closed syllable the *k* of *aika* drops, and the *i* is then written *j*: *ajan*."
+              }
+            ],
+            "lemma": "irtisanomisaika",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*irtisanomisaika*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksan vuokraa irtisanomisajan loppuun asti.",
+                "spoken": "Mä maksan vuokraa irtisanomisajan loppuun asti.",
+                "regional": null,
+                "gloss": "I’ll pay rent until the end of the notice period."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vuokrankorotus",
+      "kind": "word",
+      "lemma": "vuokrankorotus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "rent increase",
+      "detail": {
+        "nuance": "The verb is *korottaa*, to raise. Before *korotus* the word *vuokra* is in the genitive, as part of the compound.",
+        "spoken": "vuokrankorotus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuokrankorotuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "vuokrankorotusta"
+          },
+          {
+            "label": "illative",
+            "form": "vuokrankorotukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sain kirjeen vuokrankorotuksesta.",
+            "spoken": "Mä sain kirjeen vuokrankorotuksesta.",
+            "regional": null,
+            "gloss": "I got a letter about a rent increase."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain kirjeen ___.",
+            "cue": "vuokrankorotus",
+            "gloss": "I got a letter about a rent increase."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuokrankorotuksesta",
+            "accept": [
+              "vuokrankorotuksesta"
+            ],
+            "reject": [
+              {
+                "text": "vuokrankorotusta",
+                "reason": "What a letter is about is in *-sta*."
+              }
+            ],
+            "lemma": "vuokrankorotus",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*vuokrankorotus*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain kirjeen vuokrankorotuksesta.",
+                "spoken": "Mä sain kirjeen vuokrankorotuksesta.",
+                "regional": null,
+                "gloss": "I got a letter about a rent increase."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vuokraa korotetaan keväällä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The rent will be raised in the spring.",
+            "accept": [
+              "The rent will be raised in the spring."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokraa korotetaan keväällä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The rent will be raised in the spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.putkiremontti",
+      "kind": "word",
+      "lemma": "putkiremontti",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "pipe renovation",
+      "detail": {
+        "nuance": "The great event in the life of an older block of flats: water pipes and drains are renewed, and the residents often move out for the time. In speech *putkiremppa*.",
+        "spoken": "putkiremppa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "putkiremontin"
+          },
+          {
+            "label": "partitive",
+            "form": "putkiremonttia"
+          },
+          {
+            "label": "illative",
+            "form": "putkiremonttiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Putkiremontti alkaa syksyllä.",
+            "spoken": "Putkiremppa alkaa syksyllä.",
+            "regional": null,
+            "gloss": "The pipe renovation starts in the autumn."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "putkiremontti",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "pipe renovation",
+            "accept": [
+              "pipe renovation"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Putkiremontti alkaa syksyllä.",
+                "spoken": "Putkiremppa alkaa syksyllä.",
+                "regional": null,
+                "gloss": "The pipe renovation starts in the autumn."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutimme pois ___ ajaksi.",
+            "cue": "putkiremontti",
+            "gloss": "We moved out for the duration of the pipe renovation."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "putkiremontin",
+            "accept": [
+              "putkiremontin"
+            ],
+            "reject": [
+              {
+                "text": "putkiremontti",
+                "reason": "*Ajaksi* is ‘for the time of’, so the word before it is in the genitive."
+              }
+            ],
+            "lemma": "putkiremontti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*putkiremontti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutimme pois putkiremontin ajaksi.",
+                "spoken": "Me muutettiin pois putkirempan ajaks.",
+                "regional": null,
+                "gloss": "We moved out for the duration of the pipe renovation."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.yleisavain",
+      "kind": "word",
+      "lemma": "yleisavain",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "master key",
+      "detail": {
+        "nuance": "A repair request asks whether the maintenance company may let itself in while you are out.",
+        "spoken": "yleisavain",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yleisavaimen"
+          },
+          {
+            "label": "partitive",
+            "form": "yleisavainta"
+          },
+          {
+            "label": "illative",
+            "form": "yleisavaimeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Saako asuntoon tulla yleisavaimella?",
+            "spoken": "Saaks asuntoon tulla yleisavaimella?",
+            "regional": null,
+            "gloss": "May we enter the flat with the master key?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Saako asuntoon tulla yleisavaimella?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "May we enter the flat with the master key?",
+            "accept": [
+              "May we enter the flat with the master key?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saako asuntoon tulla yleisavaimella?",
+                "spoken": "Saaks asuntoon tulla yleisavaimella?",
+                "regional": null,
+                "gloss": "May we enter the flat with the master key?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Saako asuntoon tulla ___?",
+            "cue": "yleisavain",
+            "gloss": "May we enter the flat with the master key?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yleisavaimella",
+            "accept": [
+              "yleisavaimella"
+            ],
+            "reject": [
+              {
+                "text": "yleisavaimen kanssa",
+                "reason": "*Kanssa* is for company. What you use to do something is in *-lla*."
+              }
+            ],
+            "lemma": "yleisavain",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*yleisavain*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saako asuntoon tulla yleisavaimella?",
+                "spoken": "Saaks asuntoon tulla yleisavaimella?",
+                "regional": null,
+                "gloss": "May we enter the flat with the master key?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.jarjestyssaannot",
+      "kind": "word",
+      "lemma": "järjestyssäännöt",
+      "pos": "noun, plural",
+      "cefr": "B1.2",
+      "gloss": "house rules",
+      "detail": {
+        "nuance": "The rules of the building, about quiet at night, pets, parking and the like. One rule is *sääntö*.",
+        "spoken": "järjestyssäännöt",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "järjestyssääntöjen"
+          },
+          {
+            "label": "partitive",
+            "form": "järjestyssääntöjä"
+          },
+          {
+            "label": "illative",
+            "form": "järjestyssääntöihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Järjestyssäännöt ovat ilmoitustaululla.",
+            "spoken": "Järjestyssäännöt on ilmotustaululla.",
+            "regional": null,
+            "gloss": "The house rules are on the noticeboard."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaikkien täytyy noudattaa ___.",
+            "cue": "järjestyssäännöt",
+            "gloss": "Everyone has to follow the house rules."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "järjestyssääntöjä",
+            "accept": [
+              "järjestyssääntöjä"
+            ],
+            "reject": [
+              {
+                "text": "järjestyssäännöt",
+                "reason": "*Noudattaa*, to follow, takes the partitive."
+              }
+            ],
+            "lemma": "järjestyssääntö",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*järjestyssääntö*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaikkien täytyy noudattaa järjestyssääntöjä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Everyone has to follow the house rules."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "järjestyssäännöt",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "house rules",
+            "accept": [
+              "house rules"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Järjestyssäännöt ovat ilmoitustaululla.",
+                "spoken": "Järjestyssäännöt on ilmotustaululla.",
+                "regional": null,
+                "gloss": "The house rules are on the noticeboard."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.jatekatos",
+      "kind": "word",
+      "lemma": "jätekatos",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "bin shelter",
+      "detail": {
+        "nuance": "The roofed place in the yard where the containers stand. The containers are labelled by type of waste.",
+        "spoken": "jätekatos",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jätekatoksen"
+          },
+          {
+            "label": "partitive",
+            "form": "jätekatosta"
+          },
+          {
+            "label": "illative",
+            "form": "jätekatokseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vie roskat jätekatokseen.",
+            "spoken": "Vie roskat roskikseen.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Take the rubbish to the bin shelter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vie roskat ___.",
+            "cue": "jätekatos",
+            "gloss": "Take the rubbish to the bin shelter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jätekatokseen",
+            "accept": [
+              "jätekatokseen"
+            ],
+            "reject": [
+              {
+                "text": "jätekatokselle",
+                "reason": "This takes them up to the shelter, but not into it."
+              }
+            ],
+            "lemma": "jätekatos",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*jätekatos*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vie roskat jätekatokseen.",
+                "spoken": "Vie roskat roskikseen.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Take the rubbish to the bin shelter."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vapautua",
+      "kind": "word",
+      "lemma": "vapautua",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to become free, to become available",
+      "detail": {
+        "nuance": "From *vapaa*, free. Used of flats, seats, tables and jobs, and of people who are released.",
+        "spoken": "vapautua",
+        "forms": [
+          {
+            "label": "it",
+            "form": "vapautuu"
+          },
+          {
+            "label": "it, past",
+            "form": "vapautui"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asunto vapautuu kesäkuun alussa.",
+            "spoken": "Kämppä vapautuu kesäkuun alussa.",
+            "regional": null,
+            "gloss": "The flat becomes available at the beginning of June."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asunto vapautuu kesäkuun ___.",
+            "cue": "alku",
+            "gloss": "The flat becomes available at the beginning of June."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "alussa",
+            "accept": [
+              "alussa"
+            ],
+            "reject": [
+              {
+                "text": "alkussa",
+                "reason": "The *k* of *alku* disappears in a closed syllable."
+              },
+              {
+                "text": "alusta",
+                "reason": "Good Finnish, ‘from the beginning of June on’. The gloss says at the beginning."
+              }
+            ],
+            "lemma": "alku",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*alku*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asunto vapautuu kesäkuun alussa.",
+                "spoken": "Kämppä vapautuu kesäkuun alussa.",
+                "regional": null,
+                "gloss": "The flat becomes available at the beginning of June."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vapautua",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to become free, to become available",
+            "accept": [
+              "to become free, to become available"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asunto vapautuu kesäkuun alussa.",
+                "spoken": "Kämppä vapautuu kesäkuun alussa.",
+                "regional": null,
+                "gloss": "The flat becomes available at the beginning of June."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.vesikatko",
+      "kind": "word",
+      "lemma": "vesikatko",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "water cut",
+      "detail": {
+        "nuance": "Usually announced by a note on the door downstairs. A power cut is *sähkökatko*.",
+        "spoken": "vesikatko",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vesikatkon"
+          },
+          {
+            "label": "partitive",
+            "form": "vesikatkoa"
+          },
+          {
+            "label": "illative",
+            "form": "vesikatkoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Talossa on tänään vesikatko.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The water is off in the building today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vesikatko",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "water cut",
+            "accept": [
+              "water cut"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talossa on tänään vesikatko.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The water is off in the building today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ota vettä talteen ___ varten.",
+            "cue": "vesikatko",
+            "gloss": "Put some water aside for the water cut."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vesikatkoa",
+            "accept": [
+              "vesikatkoa"
+            ],
+            "reject": [
+              {
+                "text": "vesikatkon",
+                "reason": "*Varten* takes the partitive. The genitive goes with *takia* and *vuoksi*, because of."
+              }
+            ],
+            "lemma": "vesikatko",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vesikatko*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ota vettä talteen vesikatkoa varten.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Put some water aside for the water cut."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.toistaiseksi-voimassa",
+      "kind": "phrase",
+      "lemma": "toistaiseksi voimassa oleva",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "open-ended, valid until further notice",
+      "detail": {
+        "nuance": "Of agreements, for a home as well as a job. *Toistaiseksi* alone is ‘for the time being’. The opposite is *määräaikainen*.",
+        "spoken": "toistaseks voimassa oleva",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vuokrasopimus on voimassa toistaiseksi.",
+            "spoken": "Vuokrasopimus on voimassa toistaseks.",
+            "regional": null,
+            "gloss": "The tenancy agreement is open-ended."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vuokrasopimus on ___ toistaiseksi.",
+            "cue": "voima",
+            "gloss": "The tenancy agreement is open-ended."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "voimassa",
+            "accept": [
+              "voimassa"
+            ],
+            "reject": [
+              {
+                "text": "voimissa",
+                "reason": "This is about strength, as in *hyvissä voimissa*, in good shape. An agreement is *voimassa*."
+              }
+            ],
+            "lemma": "voima",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*voima*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokrasopimus on voimassa toistaiseksi.",
+                "spoken": "Vuokrasopimus on voimassa toistaseks.",
+                "regional": null,
+                "gloss": "The tenancy agreement is open-ended."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "toistaiseksi voimassa oleva",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "open-ended, valid until further notice",
+            "accept": [
+              "open-ended, valid until further notice"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokrasopimus on voimassa toistaiseksi.",
+                "spoken": "Vuokrasopimus on voimassa toistaseks.",
+                "regional": null,
+                "gloss": "The tenancy agreement is open-ended."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.housing.kosteusvaurio",
+      "kind": "word",
+      "lemma": "kosteusvaurio",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "moisture damage",
+      "detail": {
+        "nuance": "A word of inspection reports and sale advertisements. The mould that can follow is *home*.",
+        "spoken": "kosteusvaurio",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kosteusvaurion"
+          },
+          {
+            "label": "partitive",
+            "form": "kosteusvauriota"
+          },
+          {
+            "label": "illative",
+            "form": "kosteusvaurioon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kylpyhuoneen seinässä on kosteusvaurio.",
+            "spoken": "Kylppärin seinässä on kosteusvaurio.",
+            "regional": null,
+            "gloss": "There is moisture damage in the bathroom wall."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kosteusvaurio",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "moisture damage",
+            "accept": [
+              "moisture damage"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kylpyhuoneen seinässä on kosteusvaurio.",
+                "spoken": "Kylppärin seinässä on kosteusvaurio.",
+                "regional": null,
+                "gloss": "There is moisture damage in the bathroom wall."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Talosta löytyi ___.",
+            "cue": "kosteusvaurio",
+            "gloss": "Moisture damage was found in several places in the building."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kosteusvaurioita",
+            "accept": [
+              "kosteusvaurioita"
+            ],
+            "reject": [
+              {
+                "text": "kosteusvauriot",
+                "reason": "This would be all of some known damage. An open number of cases is in the partitive plural."
+              },
+              {
+                "text": "kosteusvaurio",
+                "reason": "This would be one case. The gloss has several."
+              }
+            ],
+            "lemma": "kosteusvaurio",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*kosteusvaurio*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talosta löytyi kosteusvaurioita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Moisture damage was found in several places in the building."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

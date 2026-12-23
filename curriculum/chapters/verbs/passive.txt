@@ -1,0 +1,137 @@
+key: fi.verbs.passive
+read: yes
+idea: The Finnish passive says that some person or people do something, and leaves out who. It is closer to ‘one does’ or ‘people do’ than to the English passive: nothing changes places, and the thing acted on is still the object. There is one form for each tense, with no persons to learn.
+confused: fi.spoken.pronouns | The same form with *me* is the everyday spoken ‘we’: *me mennään*.
+confused: fi.verbs.passive-compound | The perfect, the conditional and the other moods of the passive are in that chapter.
+confused: fi.sentences.generic | The generic person, *täällä voi uida*, also leaves people out, but its verb is in the *hän* form.
+confused: fi.object.total-forms | A singular total object has no *-n* in the passive: *talo myytiin*.
+
+== When it is used
+It is the normal choice when the doers are people in general, are not known or do not matter: *Suomessa juodaan kahvia*, *talo myytiin*. Signs and instructions use it too. If it matters who did it, Finnish usually names the person and uses an ordinary active sentence. The passive implies a human doer, so a tree that falls by itself is not in the passive.
+ex: Tässä talossa puhutaan kolmea kieltä. | Tässä talossa puhutaan kolmee kieltä. | Three languages are spoken in this house.
+ex: Tie korjataan kesällä. | - | The road will be repaired in the summer.
+
+== Building it
+In types 2 to 6 the present is made from the basic form: lengthen the last vowel and add *-n*. *Syödä* gives *syödään*, and *tavata* gives *tavataan*. In type 1 take the stem of the *minä* form and add *-taan* or *-tään*; if that stem ends in *a* or *ä*, the vowel becomes *e*: *annan*, *annetaan*. In the past the ending is *-ttiin* after a short vowel, and *-tiin* in types 2 and 3. The grade is weak in all these forms.
+table: The passive in the present and past
+| Type | Basic form | Present | Past | Present, denied | Past, denied
+| 1 | puhua | puhu|taan | puhu|ttiin | ei puhuta | ei puhuttu
+| 1 | antaa | anne|taan | anne|ttiin | ei anneta | ei annettu
+| 2 | syödä | syö|dään | syö|tiin | ei syödä | ei syöty
+| 3 | mennä | men|nään | men|tiin | ei mennä | ei menty
+| 3 | nousta | nous|taan | nous|tiin | ei nousta | ei noustu
+| 4 | tavata | tava|taan | tava|ttiin | ei tavata | ei tavattu
+| 5 | valita | vali|taan | vali|ttiin | ei valita | ei valittu
+| 6 | vanheta | vanhe|taan | vanhe|ttiin | ei vanheta | ei vanhettu
+ex: Koulussa opetetaan myös ruotsia. | Koulussa opetetaan myös ruotsii. | Swedish is taught at school too.
+
+== Denying it
+The verb of denial is always *ei*. In the present the main verb loses the lengthened vowel and the *-n*: *puhutaan*, *ei puhuta*. In types 2 to 6 the result looks like the basic form: *ei syödä*, *ei tavata*. In the past it is the passive participle in *-ttu* or *-tu*, with *-tty* or *-ty* after front vowels.
+ex: Sunnuntaina ei tehdä töitä. | Sunnuntaina ei tehä töitä. | People don’t work on Sundays.
+
+# people | juoda | concept | - | A2.1 | People in general
+nuance: Where English says ‘people’, ‘they’, ‘you’ or ‘one’, Finnish often has the passive.
+ex: Suomessa juodaan paljon kahvia. | Suomessa juodaan paljon kahvii. | People drink a lot of coffee in Finland.
+> typed | Suomessa ___ paljon kahvia. | juodaan | juoda
+no: juovat = This is the form for *he*, some particular people. The sentence is about everyone.
+no: juo = This is the *hän* form, and there is no *hän* here.
+rule: Type 2: lengthen the last vowel of *juoda* and add *-n*. No subject is named.
+vs: Suomessa juodaan kahvia. | People drink coffee in Finland. | He juovat kahvia. | They are drinking coffee.
+
+# type-one | puhua | concept | - | A2.1 | Type 1: -taan and -ttiin
+nuance: The stem is that of the *minä* form, so it is weak: *nukun*, *nukutaan*.
+ex: Täällä puhutaan suomea. | Täällä puhutaan suomee. | Finnish is spoken here.
+> typed | Täällä ___ suomea. | puhutaan | puhua
+no: puhuu = This is the *hän* form. The passive ends in *-taan*.
+no: puhuttiin = This is the past, ‘was spoken’.
+rule: *Puhun* without *-n* is *puhu-*. Add *-taan*.
+vs: täällä puhutaan | people speak here | hän puhuu | he or she speaks
+> typed | Kokouksessa ___ rahasta. | puhuttiin | puhua
+no: puhutiin = After a short vowel the past has two *t*s: *-ttiin*.
+no: puhutaan = This is the present.
+rule: *Puhu-* ends in a short vowel, so the past ending is *-ttiin*.
+vs: puhuttiin | type 1, short vowel | juotiin | type 2, two vowels | remark
+ex: Kokouksessa puhuttiin rahasta. | - | Money was discussed at the meeting.
+
+# a-to-e | ostaa | concept | - | A2.1 | Type 1: a and ä become e
+nuance: *Ostan*, *ostetaan*; *annan*, *annetaan*; *tiedän*, *tiedetään*.
+ex: Liput ostetaan verkosta. | Liput ostetaan netistä. | The tickets are bought online.
+> typed | Liput ___ verkosta. | ostetaan | ostaa
+no: ostataan = The last *a* of the stem becomes *e* in the passive.
+no: ostavat = The tickets do not buy anything. They are the object here.
+rule: *Ostan* gives *osta-*, and before *-taan* its *a* turns into *e*.
+vs: ostetaan | are bought | ostamme | we buy
+> typed | Mitä sinulle ___? | annettiin | antaa
+no: antettiin = The stem comes from *annan*, with the weak *nn*.
+no: annetaan = This is the present, ‘are you given’.
+no: annoin = This is ‘I gave’.
+rule: The past has the same stem as the present, *anne-*, and the ending *-ttiin*.
+vs: annetaan | is given | annettiin | was given
+ex: Mitä sinulle annettiin? | Mitä sulle annettiin? | What were you given?
+
+# type-two | myydä | concept | - | A2.1 | Type 2: -dään and -tiin
+nuance: *Myydään* on a sign means ‘for sale’.
+ex: Talo myytiin viime viikolla. | - | The house was sold last week.
+> typed | Talo ___ viime viikolla. | myytiin | myydä
+no: myydiin = The *d* belongs to the present. The past ending is *-tiin*.
+no: myi = This would mean that the house sold something.
+no: myydään = This is the present, ‘is sold’ or ‘for sale’.
+rule: The stem is *myy-*, and after a long vowel or two vowels the past ending has a single *t*.
+vs: talo myydään | the house is sold | talo myytiin | the house was sold
+> flip | Täällä ei myydä olutta. | Beer isn’t sold here.
+rule: After *ei* the form looks like the basic form. Nobody is named, so it cannot be ‘he doesn’t sell’, which is *ei myy*.
+vs: ei myydä | isn’t sold | ei myy | he or she doesn’t sell
+form: *myydä*, passive, denied
+ex: Täällä ei myydä olutta. | - | Beer isn’t sold here.
+
+# type-three | ajatella | concept | - | A2.1 | Type 3: like the basic form
+nuance: The consonants are those of the basic form: *ajatellaan*, *kuunnellaan*, *noustaan*.
+ex: Usein ajatellaan, että suomi on vaikeaa. | Usein aatellaan, et suomi on vaikeeta. | People often think that Finnish is difficult.
+> typed | Usein ___, että suomi on vaikeaa. | ajatellaan | ajatella
+no: ajattellaan = The passive has the weak grade of the basic form, one *t*.
+no: ajattelee = This is the *hän* form, which needs a subject here.
+rule: Lengthen the last vowel of *ajatella* and add *-n*. The strong *tt* belongs to the six persons.
+vs: ajatellaan | people think, weak | he ajattelevat | they think, strong
+
+# types-four-to-six | valita | concept | - | A2.1 | Types 4, 5 and 6
+nuance: There is no *-tse-* and no *-ne-* in the passive: *valitaan*, *vanhetaan*.
+ex: Uusi johtaja valittiin eilen. | - | The new director was chosen yesterday.
+doubt: How far careful Finnish accepts *kauppa avaa yhdeksältä* is unsure.
+> typed | Uusi johtaja ___ eilen. | valittiin | valita
+no: valitsi = This would mean that the director chose something.
+no: valitiin = After the short *i* the past ending has two *t*s: *-ttiin*.
+rule: Take *vali-* and add *-ttiin*. The stem with *-tse-* is only for the persons.
+vs: valittiin | was chosen | hän valitsi | he or she chose
+> typed | Kauppa ___ yhdeksältä. | avataan | avata
+no: avaa = Common in everyday use: *kauppa avaa yhdeksältä*, ‘the shop opens at nine’. The card asks for the passive, ‘is opened’.
+no: avattiin = This is the past, ‘was opened’.
+rule: Lengthen the last vowel of *avata* and add *-n*. The weak grade stays, as in *tavata*, *tavataan*.
+vs: tavataan | people meet, weak | tapaan | I meet, strong
+ex: Kauppa avataan yhdeksältä. | - | The shop is opened at nine.
+instruction: Type the passive form
+
+# denied | pitää | concept | - | A2.1 | The passive denied
+nuance: *Ei* never changes here, because there is no person to agree with.
+ex: Sisällä ei pidetä kenkiä. | Sisällä ei pidetä kenkii. | People don’t wear shoes indoors.
+> typed | Sisällä ei ___ kenkiä. | pidetä | pitää
+no: pidä = This is what follows *hän ei*. The passive has *-tä* after the stem *pide-*.
+no: pidetään = The lengthened vowel and the *-n* are only for positive sentences.
+rule: *Pidetään* gives *ei pidetä*: the last vowel is short again and the *-n* is gone.
+vs: ei pidetä | people don’t wear | hän ei pidä | he or she doesn’t wear
+> typed | Siitä ei ___. | puhuttu | puhua | It wasn’t talked about.
+no: puhunut = This is active: he or she didn’t talk.
+no: puhuttiin = The form in *-ttiin* is only for positive sentences.
+no: puhuta = This is the present, ‘isn’t talked about’.
+rule: The denied past takes the passive participle, *puhuttu*.
+vs: ei puhuttu | wasn’t talked about | hän ei puhunut | he or she didn’t talk
+form: *puhua*, passive participle
+lemma: puhuttu
+ex: Siitä ei puhuttu. | - | It wasn’t talked about.
+
+# suggestion | lähteä | concept | - | A2.1 | Let’s, shall we?
+nuance: The passive present on its own is an invitation that includes the speaker. It is the everyday way to say ‘let’s’.
+ex: Lähdetäänkö? | Lähetäänks? | Shall we go?
+> flip | Lähdetäänkö? | Shall we go?
+rule: With *-ko* or *-kö* it asks, and without it it proposes: *lähdetään*, ‘let’s go’.
+vs: Lähdetäänkö? | Shall we go? | Lähdemmekö? | Are we leaving?
+form: *lähteä*, passive present, question

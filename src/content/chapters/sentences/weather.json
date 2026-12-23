@@ -1,0 +1,1023 @@
+{
+  "key": "fi.sentences.weather",
+  "domain": "sentences",
+  "title": "Weather, time and sentences with no subject",
+  "cefr": "A1.2",
+  "body": {
+    "idea": "English needs an ‘it’ in ‘it is raining’ and ‘it is late’. Finnish puts no word there: *sataa* is a whole sentence. The verb stands in the third person singular with nothing before it, or with a word for the time or place, as in *ulkona sataa*. Weather and temperature work this way, and so does *on myöhä*, ‘it is late’. For the hour there is a word to start with: *kello*.",
+    "sections": [
+      {
+        "heading": "Weather verbs",
+        "text": "The verb alone is enough. A time or a place often comes first, and it does not change the verb. What falls from the sky is in the partitive, since it is some amount: *sataa lunta*. When the sun or the wind is named, it is an ordinary subject: *aurinko paistaa*.",
+        "examples": [
+          {
+            "standard": "Ulkona sataa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s raining outside."
+          },
+          {
+            "standard": "Eilen satoi lunta.",
+            "spoken": "Eilen tuli lunta.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "It snowed yesterday."
+          }
+        ],
+        "table": {
+          "caption": "The weather in verbs",
+          "columns": [
+            {
+              "title": "Sentence",
+              "lang": "fi"
+            },
+            {
+              "title": "Not",
+              "lang": "fi"
+            },
+            {
+              "title": "Yesterday",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "sataa",
+              "ei sada",
+              "satoi",
+              "it rains"
+            ],
+            [
+              "sataa lun|ta",
+              "ei sada lun|ta",
+              "satoi lun|ta",
+              "it snows"
+            ],
+            [
+              "tuulee",
+              "ei tuule",
+              "tuuli",
+              "it is windy"
+            ],
+            [
+              "ukkostaa",
+              "ei ukkosta",
+              "ukkosti",
+              "there is thunder"
+            ],
+            [
+              "aurinko paistaa",
+              "aurinko ei paista",
+              "aurinko paistoi",
+              "the sun shines"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "On with an adjective",
+        "text": "With *kylmä* and *kuuma* use *on* and the basic form: *on kylmä*, *on kuuma*. *Lämmin* and *pimeä*, ‘dark’, are used both ways: *on lämmin*, *on lämmintä*. Most other adjectives take the partitive here, such as *on viileää*, ‘it is cool’, and *on liukasta*, ‘it is slippery’. To say that a person feels cold or hot, add the person: *minulla on kylmä*.",
+        "examples": [
+          {
+            "standard": "Täällä on kuuma.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s hot in here."
+          },
+          {
+            "standard": "Onko sinulla kylmä?",
+            "spoken": "Onks sulla kylmä?",
+            "regional": null,
+            "gloss": "Are you cold?"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "The clock and the calendar",
+        "text": "*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. Days, months and seasons need only *on*.",
+        "examples": [
+          {
+            "standard": "Kello on kahdeksan.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s eight o’clock."
+          },
+          {
+            "standard": "Tänään on maanantai.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Today is Monday."
+          }
+        ],
+        "table": {
+          "caption": "What time it is",
+          "columns": [
+            {
+              "title": "Clock",
+              "lang": "en"
+            },
+            {
+              "title": "Kello on",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "3.00",
+              "kolme"
+            ],
+            [
+              "3.15",
+              "vartin yli kolme / viisitoista yli kolme"
+            ],
+            [
+              "3.30",
+              "puoli neljä"
+            ],
+            [
+              "3.45",
+              "varttia vaille neljä / viittätoista vaille neljä"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.on-hauskaa",
+        "why": "*On hauskaa* also has no subject, but its adjective is in the partitive, and what is nice is told by a verb."
+      },
+      {
+        "key": "fi.sentences.possession",
+        "why": "*Minulla on kylmä* is about a person who feels cold. *On kylmä* is about the air."
+      },
+      {
+        "key": "fi.sentences.existential",
+        "why": "*Pihalla on lunta* tells what there is in a place, and has a noun for it."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.weather.sataa",
+      "kind": "word",
+      "lemma": "sataa",
+      "pos": "verb, type 1",
+      "cefr": "A1.2",
+      "gloss": "to rain",
+      "detail": {
+        "nuance": "In this meaning only in the third person. With a noun it can also be snow or hail. *Sata* with one *a* at the end is ‘a hundred’.",
+        "spoken": "sataa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "sataa"
+          },
+          {
+            "label": "it, past",
+            "form": "satoi"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tänään sataa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s raining today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Tänään ___.",
+            "cue": null,
+            "gloss": "It’s raining today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sataa",
+            "accept": [
+              "sataa"
+            ],
+            "reject": [
+              {
+                "text": "se sataa",
+                "reason": "There is no word for ‘it’ here. *Se* would point at some thing."
+              }
+            ],
+            "lemma": "sataa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*sataa*, third person, present",
+            "note": {
+              "text": "The verb is the whole statement. A word for the time or the place may come before it.",
+              "contrast": {
+                "a": "Tänään sataa.",
+                "aGloss": "It’s raining today.",
+                "b": "Täällä sataa.",
+                "bGloss": "It’s raining here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tänään sataa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s raining today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Enää ei ___.",
+            "cue": "sataa",
+            "gloss": "It’s not raining any more."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sada",
+            "accept": [
+              "sada"
+            ],
+            "reject": [
+              {
+                "text": "sataa",
+                "reason": "After *ei* the verb loses its ending and *t* weakens to *d*."
+              }
+            ],
+            "lemma": "sataa",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*sataa*, negative stem, *t→d*",
+            "note": {
+              "text": "The negative is *ei* with the bare stem, as for any verb in the third person.",
+              "contrast": {
+                "a": "Nyt sataa.",
+                "aGloss": "It’s raining now.",
+                "b": "Enää ei sada.",
+                "bGloss": "It’s not raining any more."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Enää ei sada.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s not raining any more."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Eilen ___ koko päivän.",
+            "cue": "sataa",
+            "gloss": "It rained all day yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "satoi",
+            "accept": [
+              "satoi"
+            ],
+            "reject": [
+              {
+                "text": "sataa",
+                "reason": "This is the present. The sentence is about yesterday."
+              }
+            ],
+            "lemma": "sataa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*sataa*, third person, past",
+            "note": {
+              "text": "In the past *a* and *i* give *oi* here: *sataa*, *satoi*, like *antaa*, *antoi*.",
+              "contrast": {
+                "a": "Eilen satoi.",
+                "aGloss": "It rained yesterday.",
+                "b": "Tänään sataa.",
+                "bGloss": "It’s raining today."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Eilen satoi koko päivän.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It rained all day yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.sataa-lunta",
+      "kind": "phrase",
+      "lemma": "sataa lunta",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "to snow",
+      "detail": {
+        "nuance": "Speech often says *tulee lunta*, ‘snow is coming’. *Lumi* on the ground is a noun like any other: *pihalla on lunta*.",
+        "spoken": "sataa lunta",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ulkona sataa lunta.",
+            "spoken": "Ulkona tulee lunta.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "It’s snowing outside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ulkona sataa ___.",
+            "cue": "lumi",
+            "gloss": "It’s snowing outside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lunta",
+            "accept": [
+              "lunta"
+            ],
+            "reject": [
+              {
+                "text": "lumi",
+                "reason": "What falls is some amount of snow, so it needs the partitive."
+              },
+              {
+                "text": "lumia",
+                "reason": "This is the partitive plural. Falling snow is one substance."
+              }
+            ],
+            "lemma": "lumi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lumi*, partitive",
+            "note": {
+              "text": "*Lumi* has the stem *lume-*, and its partitive is *lunta*. ‘Rain’ is said the same way when it has to be made clear: *sataa vettä*.",
+              "contrast": {
+                "a": "Sataa lunta.",
+                "aGloss": "It’s snowing.",
+                "b": "Sataa vettä.",
+                "bGloss": "It’s raining."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ulkona sataa lunta.",
+                "spoken": "Ulkona tulee lunta.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "It’s snowing outside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.tuulla",
+      "kind": "word",
+      "lemma": "tuulla",
+      "pos": "verb, type 3",
+      "cefr": "A1.2",
+      "gloss": "to be windy, to blow",
+      "detail": {
+        "nuance": "*Tuuli* is both the noun ‘wind’ and the past, ‘it was windy’.",
+        "spoken": "tuulla",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "tuulee"
+          },
+          {
+            "label": "it, past",
+            "form": "tuuli"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tänään tuulee kovaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s very windy today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tänään ___ kovaa.",
+            "cue": "tuulla",
+            "gloss": "It’s very windy today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuulee",
+            "accept": [
+              "tuulee"
+            ],
+            "reject": [
+              {
+                "text": "tuuli",
+                "reason": "This is the past, ‘it was windy’, or the noun ‘wind’."
+              },
+              {
+                "text": "on tuuli",
+                "reason": "Finnish uses the verb. It does not say ‘is wind’."
+              }
+            ],
+            "lemma": "tuulla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tuulla*, third person, present",
+            "note": {
+              "text": "*Tuulla* is type 3, so the stem has an *e*: *tuule-*, *tuulee*.",
+              "contrast": {
+                "a": "Tänään tuulee.",
+                "aGloss": "It’s windy today.",
+                "b": "Eilen tuuli.",
+                "bGloss": "It was windy yesterday."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tänään tuulee kovaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s very windy today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.aurinko",
+      "kind": "word",
+      "lemma": "aurinko",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "the sun",
+      "detail": {
+        "nuance": "*Paistaa* is ‘to shine’ here. In the kitchen the same verb is ‘to fry’ or ‘to bake’.",
+        "spoken": "aurinko",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "auringon"
+          },
+          {
+            "label": "partitive",
+            "form": "aurinkoa"
+          },
+          {
+            "label": "illative",
+            "form": "aurinkoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Aurinko paistaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The sun is shining."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ paistaa.",
+            "cue": null,
+            "gloss": "The sun is shining."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aurinko",
+            "accept": [
+              "aurinko"
+            ],
+            "reject": [
+              {
+                "text": "auringon",
+                "reason": "This is the genitive. The sun is the subject, so it has the basic form."
+              }
+            ],
+            "lemma": "aurinko",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*aurinko*, basic form",
+            "note": {
+              "text": "When the sentence names the sun, it has a subject after all.",
+              "contrast": {
+                "a": "Aurinko paistaa.",
+                "aGloss": "The sun is shining.",
+                "b": "Sataa.",
+                "bGloss": "It’s raining."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Aurinko paistaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The sun is shining."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.on-kylma",
+      "kind": "phrase",
+      "lemma": "on kylmä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "it is cold",
+      "detail": {
+        "nuance": "Said of the air or the room. *Kuuma*, hot, works the same way. *Lämmin*, warm, is used in both forms, *on lämmin* and *on lämmintä*, and *viileä*, cool, is usually in the partitive: *on viileää*.",
+        "spoken": "on kylmä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä on kylmä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s cold here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ___ kylmä.",
+            "cue": "olla",
+            "gloss": "It’s cold here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "on",
+            "accept": [
+              "on"
+            ],
+            "reject": [
+              {
+                "text": "se on",
+                "reason": "There is no ‘it’. The place comes first and *on* follows at once."
+              },
+              {
+                "text": "olen",
+                "reason": "This would mean that I am cold to the touch."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, third person singular",
+            "note": {
+              "text": "*On* and an adjective say what the temperature is like. *Kylmä* and *kuuma* stay in the basic form.",
+              "contrast": {
+                "a": "Täällä on kylmä.",
+                "aGloss": "It’s cold here.",
+                "b": "Kahvi on kylmää.",
+                "bGloss": "The coffee is cold."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä on kylmä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s cold here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Minulla on kylmä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m cold.",
+            "accept": [
+              "I’m cold."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The person who feels it takes *-lla*. *Minun on kylmä* means the same.",
+              "contrast": {
+                "a": "Minulla on kylmä.",
+                "aGloss": "I’m cold.",
+                "b": "On kylmä.",
+                "bGloss": "It’s cold."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kylmä.",
+                "spoken": "Mulla on kylmä.",
+                "regional": null,
+                "gloss": "I’m cold."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.pakkanen",
+      "kind": "word",
+      "lemma": "pakkanen",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "frost, temperature below zero",
+      "detail": {
+        "nuance": "The cold itself, not the white frost you see on grass, which is *kuura*. Degrees above zero are *lämmintä* or *plussaa*.",
+        "spoken": "pakkanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pakkasen"
+          },
+          {
+            "label": "partitive",
+            "form": "pakkasta"
+          },
+          {
+            "label": "illative",
+            "form": "pakkaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ulkona on kymmenen astetta pakkasta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s ten below zero outside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ulkona on kymmenen astetta ___.",
+            "cue": "pakkanen",
+            "gloss": "It’s ten below zero outside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pakkasta",
+            "accept": [
+              "pakkasta"
+            ],
+            "reject": [
+              {
+                "text": "pakkanen",
+                "reason": "After a measure the word is in the partitive: ten degrees of frost."
+              }
+            ],
+            "lemma": "pakkanen",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pakkanen*, partitive",
+            "note": {
+              "text": "*Kymmenen astetta* is a measure, and what is measured is in the partitive.",
+              "contrast": {
+                "a": "kymmenen astetta pakkasta",
+                "aGloss": "ten below zero",
+                "b": "kymmenen astetta lämmintä",
+                "bGloss": "ten above zero"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ulkona on kymmenen astetta pakkasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s ten below zero outside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.kello-on",
+      "kind": "phrase",
+      "lemma": "kello on",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "it is … o’clock",
+      "detail": {
+        "nuance": "The question is *paljonko kello on?*, or *mitä kello on?*. ‘At eight’ is *kello kahdeksan* or *kahdeksalta*.",
+        "spoken": "kello on",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on puoli neljä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s half past three."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the time in words",
+            "text": "Kello on ___.",
+            "cue": "3.30",
+            "gloss": "It’s half past three."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puoli neljä",
+            "accept": [
+              "puoli neljä",
+              "kolme kolmekymmentä"
+            ],
+            "reject": [
+              {
+                "text": "puoli kolme",
+                "reason": "This is 2.30. *Puoli* counts towards the next hour."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*puoli* and the next hour",
+            "note": {
+              "text": "*Puoli* and an hour is the time thirty minutes before that hour.",
+              "contrast": {
+                "a": "puoli neljä",
+                "aGloss": "half past three",
+                "b": "puoli viisi",
+                "bGloss": "half past four"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on puoli neljä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s half past three."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Paljonko kello on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What time is it?",
+            "accept": [
+              "What time is it?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Literally ‘how much is the clock?’. *Mitä kello on?* asks the same.",
+              "contrast": {
+                "a": "Paljonko kello on?",
+                "aGloss": "What time is it?",
+                "b": "Paljonko se maksaa?",
+                "bGloss": "How much does it cost?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Paljonko kello on?",
+                "spoken": "Paljon kello on?",
+                "regional": null,
+                "gloss": "What time is it?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.on-myoha",
+      "kind": "phrase",
+      "lemma": "on myöhä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "it is late",
+      "detail": {
+        "nuance": "About the hour. The opposite is *on vielä aikaista*, ‘it is still early’.",
+        "spoken": "on myöhä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "On jo myöhä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s already late."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "On jo ___.",
+            "cue": null,
+            "gloss": "It’s already late."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "myöhä",
+            "accept": [
+              "myöhä"
+            ],
+            "reject": [
+              {
+                "text": "myöhään",
+                "reason": "This is ‘late’ with a verb: *tulen kotiin myöhään*, ‘I get home late’."
+              },
+              {
+                "text": "myöhässä",
+                "reason": "This is ‘late for something’: *bussi on myöhässä*."
+              },
+              {
+                "text": "myöhäistä",
+                "reason": "This is ‘too late’ to do something."
+              }
+            ],
+            "lemma": "myöhä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*myöhä*, basic form",
+            "note": {
+              "text": "*On myöhä* says that the hour is late. It has no subject.",
+              "contrast": {
+                "a": "On jo myöhä.",
+                "aGloss": "It’s already late.",
+                "b": "Bussi on myöhässä.",
+                "bGloss": "The bus is late."
+              }
+            },
+            "examples": [
+              {
+                "standard": "On jo myöhä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s already late."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

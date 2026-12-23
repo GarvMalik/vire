@@ -1,0 +1,242 @@
+# Vire requirements
+
+Status: approved at Gate 1 on 2026-12-23.
+
+Written in EARS form. REQ-001 to REQ-017 carry the brief's intent, tightened until each can be tested. REQ-018 onwards were added because the brief implies them or research showed a gap. Lines marked **Changed** differ from the brief and need your agreement.
+
+## Definitions
+
+| Term | Meaning |
+|---|---|
+| `S90` | Days until predicted recall falls to 90%: `model.nextInterval(state, 0.9)`. The one measure used wherever the brief says "stability" with a number of days. |
+| Successful recall | A grade of Hard, Good or Easy, except a Hard that replaced Again because the user called it a slip. |
+| Study day | 04:00 to 04:00 local time. A session keeps the study day it started on, and every log row stores its study day, so neither a late session nor a change of time zone splits it. |
+| Due | A card in a learning or relearning step is due at its exact time. A card in the review state is due from the start of the study day its due time falls in, so an evening review does not push the next one to the following evening. |
+| Note, card | A note is one thing to learn. A card is one way of testing it. Cards of one note are siblings. |
+| Acquisition | A card with `S90` under 3 days, or with successful recalls on fewer than 2 study days. A card graded Easy the first time it is seen counts as already known, so it is settled. |
+| Settled | A card that has left Acquisition. |
+| Confusion set | A named group of notes or chapters that learners mix up, such as partitive and total object. |
+| Lapse | Again on a card that was in the review state, as counted by ts-fsrs. |
+| Miss | A lapse, or a slip on a card in the review state. Leeches are counted in misses. |
+
+**Changed: why `S90`.** The brief sets limits at 3 and 21 days of "stability". FSRS-7 keeps two memory traces, and its raw `stability` no longer means days to 90% recall. Measured with default weights: after Good, Good the raw value is 10.9 but 90% recall is 26.2 days away. After Again, Good, Good it is 0.90 against 0.18.
+
+**Changed: why "2 study days".** The brief says 2 successful recalls. With a 10-minute learning step, both can happen in one sitting, which would end blocked practice after ten minutes.
+
+## Memory
+
+### REQ-001 Scheduling engine (ubiquitous)
+The scheduler SHALL compute difficulty, both stability traces, retrievability and the next due time with ts-fsrs v6 and the FSRS-7 model, without mutating its input, and SHALL append one row to `review_logs` for every grade.
+
+- A card stored and loaded again gives the same preview and review results as the original.
+- The card update and its log row are saved together or not at all.
+- The log keeps the state before the review, the grade, the time, the answer time and the versions of the weights and settings used.
+- No interval is longer than the maximum, 365 days by default. **Changed:** added, because at a desired retention of 0.75 the third Good gives an interval of 6,521 days.
+
+### REQ-002 Undo (event)
+WHEN the user presses `Z` outside a text field, or `Cmd/Ctrl+Z` outside a text field or in an answer field nothing has been typed into, in a study session, the scheduler SHALL restore the card's exact previous state with `rollback()`, mark the log row as rolled back, and show that card again.
+
+- Repeating it steps back to the start of the session.
+- Leaving or reloading while a grade or undo is unsaved never drops it without a word: leaving waits for the save, and a failed one stays on screen. After a failure the user can still leave, once they have confirmed that it may not be saved.
+- The newest grade is the last one saved, whatever the clock says.
+- Undo applies only to the card's newest grade. If the card has been graded elsewhere since, it is refused and the card reloaded.
+- If personal weights changed after that grade, the state is rebuilt from the log instead of restored.
+- Rolled-back rows remain in the table and are left out of statistics and optimisation.
+- Undo also reverses a leech tag caused by that grade. Siblings need no special handling, because holds are worked out from log rows that are not rolled back.
+
+### REQ-003 Desired retention (event)
+WHEN the user changes desired retention, the settings SHALL limit it to 0.75 to 0.96 (0.90 by default), show a simulated number of reviews per day for the next 90 days before saving, and show a warning above 0.92.
+
+- The simulation uses the user's real cards, new-card limit and current weights.
+- Below 0.80 it says how long the resulting intervals become. **Changed:** added, for the reason under REQ-001.
+- The new value applies from each card's next review. Existing due dates move only if the user asks for that.
+
+### REQ-004 Siblings and dispersion (state)
+WHILE building a day's queue, the queue builder SHALL skip any card whose note already has another card in the queue or graded that study day, and use fuzzing that gives the same result for the same card and review count.
+
+- The rule is the same for due cards, new cards and contrast drills.
+- Repeats of the same card within its learning steps are allowed.
+- If several siblings are due, the one with the lowest predicted recall is chosen.
+
+### REQ-005 Blocked, then interleaved (event)
+WHEN a chapter has cards in Acquisition, the study engine SHALL present them, due or new, in blocks of up to 8 cards from that chapter alone, before any mixed review.
+WHEN at least 2 chapters in a confusion set each have at least 3 settled cards, the engine SHALL offer contrast drills that mix them, with no two cards in a row from the same chapter where the set allows it.
+
+- A drill is made of settled cards from the set whose note has not been graded that study day, due cards first. It needs at least 6 cards. Its grades are ordinary reviews and do reschedule, which FSRS allows because it uses the time that actually passed.
+- A drill never says which chapter a card comes from until it is revealed.
+- If settled cards lapse until the condition no longer holds, the drill stays available and blocked practice of the lapsed cards returns.
+
+### REQ-007 Remediation (event)
+WHEN the user presses Again or submits a wrong typed answer, the study view SHALL open the remediation drawer with: the choice between slip and rule gap; a character and morpheme comparison that names the error where it can (gradation, case, ending, vowel harmony, length, collocation); a rule note of 2 to 3 sentences with one contrasting pair; and a field for a corrected answer.
+
+- The grade saved is Again. **Changed:** if the user chooses "slip" on a typed answer, it is replaced by Hard, using the same mechanism as undo. A slip does not count towards settling a card, and does count towards a leech, so calling everything a slip hides nothing.
+- The corrected answer is recorded but is not a review and does not change scheduling.
+- The step can be skipped, and the skip is recorded. **Changed:** the brief makes it compulsory; without a way out, a faulty card would block the session.
+- With no rule note on the card, the drawer shows the chapter's note, or only the comparison. It never calls a model during study.
+
+### REQ-008 Leeches (event)
+WHEN a card has at least 5 misses and an `S90` under 21 days, the scheduler SHALL tag it as a leech, and the app SHALL offer the reformulation wizard at the end of the session or from Memory.
+
+- Choices: split into simpler cards, add a contrasting cue, attach a personal example, suspend.
+- All four work by hand without an AI key. AI suggestions are drafts to edit.
+- Reformulating sets the count back to zero, and from then on the card is flagged after 3 misses.
+
+### REQ-013 Personal optimisation (event)
+WHEN there are at least 300 usable reviews, again at 1,000, and then after each further 1,000, Memory settings SHALL offer to fit personal weights, and SHALL show log loss and RMSE for the current and the fitted weights before anything is saved.
+
+- Usable means not rolled back, and belonging to a card reviewed on at least 2 study days.
+- **Changed:** both sets are measured on the latest 20% of reviews, which are not used for fitting. Measured on its own training data, a fit always looks better.
+- If the fitted weights are not better, the app says so and recommends keeping the current ones.
+- Saving rebuilds each card's memory state by replaying its log without the rolled-back rows, in one transaction, after a backup. A card graded while this was being worked out is computed again. Due dates move only if the user asks, as in REQ-003. Earlier weights can be restored.
+
+## Studying
+
+### REQ-006 Answers held back; six modes (event)
+WHEN a card is shown in any mode, the study view SHALL keep the answer and explanation out of the page, including the accessibility tree, until the user submits an answer or reveals it.
+
+Modes: (1) flip card, (2) typed cloze or inflection, (3) register switch between standard and spoken, (4) minimal pairs by ear, (5) decision tree or rection, (6) English sentence upgrade and collocation.
+
+- The answer may already be in memory, so that revealing it is instant. It must not be rendered, hidden with CSS, or present in a label.
+- In mode 6, where many answers can be right, the user compares with model answers and grades themself.
+- Mode 4 without playable audio falls back to another mode for that note.
+
+### REQ-010 Checking Finnish answers (event)
+WHEN a typed Finnish answer is checked, or generated Finnish is validated, the language service SHALL accept the card's listed answers and any form the local analyser reads as the same lemma with the same grammatical features, and SHALL use curated rules for spoken forms.
+
+- A card can list forms to reject. These win over the analyser. Example: `tavaan` is a real first person form of `tavata` in the sense 'spell out', but a card about 'meet' needs `tapaan`.
+- Existing as a word is not enough. `ovia` is a word, but the wrong answer when the partitive singular `ovea` is asked for.
+- `ä` and `a`, and `ö` and `o`, are different letters. If they are the only difference, the drawer says so.
+- Case, outer spaces and final punctuation are ignored. Unicode is normalised to NFC.
+- If the analyser cannot load, listed answers still work.
+
+### REQ-011 Registers and audio (event)
+WHEN a Finnish card or example is on screen, the app SHALL switch between standard and spoken with `R`, and play audio with `A` at normal speed and `Shift+A` at 0.80.
+
+- The Tampere and Häme notes appear only when turned on in settings, and are marked as for listening.
+- Spoken audio is always made from the spoken spelling.
+- Before reveal, `R` and `A` do nothing if they would give the answer away.
+- "Slow" is a separately generated recording where the voice supports it, and otherwise slowed playback that keeps the pitch.
+
+### REQ-017 Keyboard (ubiquitous)
+Every main action SHALL work from the keyboard alone, with the keys in `DESIGN.md` section 7 and a visible focus indicator.
+
+### REQ-018 Shortcuts that do not misfire (state) — added
+WHILE focus is in a text field or an input method is composing, single-character shortcuts SHALL do nothing. The user SHALL be able to turn single-character shortcuts off (WCAG 2.1.4, level A).
+
+## Content and capture
+
+### REQ-009 Capture (event)
+WHEN the user submits a phrase, sentence, Finnish word, grammar concept or link in Quick Capture, the capture service SHALL look for duplicates first, then return checked linguistic detail and 2 to 5 editable cards, which are saved only when the user accepts them.
+
+- A Finnish word gets: lemma, part of speech, estimated level, inflection forms, a standard and a spoken sentence, and an English gloss with its nuance.
+- An English item gets: meaning and nuance, how strong or certain it is, register, 2 to 4 natural collocations, and at least one near-synonym with the difference explained. Its cards include a sentence upgrade or a controlled variation.
+- A concept gets: a note of at most 150 words, 2 contrasting pairs, and its likely confusion set.
+- At least 2 cards ask the user to produce language, not only recognise it.
+- Duplicate search works offline: exact, by lemma, and by similarity of text. **Changed:** meaning-based search through embeddings is used only when a provider that offers it is set up.
+- The user sees what kind of input was recognised and can change it.
+- Finnish forms from a model go through the analyser. Those that fail are marked and not selected by default.
+- A failed or cancelled request keeps the typed text.
+- With no AI key, the same panel offers manual entry.
+
+### REQ-012 Own chapters and decks (event)
+WHEN the user creates a chapter, concept or deck, the app SHALL store it in the same tables as the supplied content and make its cards available to scheduling, contrast drills and search at once.
+
+- Supplied content can be edited. A later content update never overwrites the user's edits; it offers them side by side.
+
+### REQ-016 Hostile text (unwanted behaviour)
+IF captured or fetched text contains instructions aimed at a model, THEN the extraction service SHALL still treat it only as text to analyse.
+
+- The text goes in a delimited data block, never in the instructions, and the call has no tools.
+- Output is validated against its schema, length limits apply, and it is shown as plain text, never as HTML.
+- Delimiting lowers the risk but does not remove it. The protection that holds is that the call cannot do anything and the user approves every card.
+
+### REQ-021 Importing from a link (event) — added
+WHEN the user gives a link, the server SHALL fetch only `http` and `https` addresses that resolve to public hosts, check every redirect the same way, and stop at 2 MB or 10 seconds.
+
+### REQ-022 Honest content (ubiquitous) — added
+Every supplied item SHALL carry its source, its licence and a review status, and the app SHALL let the user mark an item as doubtful during study.
+
+- CEFR levels on vocabulary are editorial estimates and are labelled that way in the item's details.
+- Marked items are listed in one place, and can be exported.
+
+### REQ-026 Supplied curriculum (ubiquitous) — added
+The app SHALL come with the chapters, vocabulary packs and English set listed in the content manifest in `specs/tasks.md`, covering all seven Finnish grammar domains and the levels stated there.
+
+- `content:check` fails if a domain, pack or count in the manifest is missing.
+- Every Finnish word, and every chapter example where the registers differ, has a standard and a spoken form.
+- Each chapter has at least 6 notes, so that a block can be filled although siblings are held back.
+- Supplied vocabulary stops at B2 (C1 for spoken Finnish), as in the brief's list of packs. Grammar goes to C2. Words above that come from the user's own capture.
+
+## Data and operation
+
+### REQ-014 Export and import (ubiquitous)
+The app SHALL export everything the user has made or done as JSON, notes and chapters as Markdown, and cards in a form Anki can import, and SHALL import CSV files and decks exported from Anki as text.
+
+- **Changed:** `.apkg` files are not read in version 1. They are archives holding a stranger's database, and Anki can export any deck as text.
+
+- The JSON export holds every table except the search indexes and the audio cache, which can be rebuilt. Imported into an empty database, it gives the same rows back, including schedules, logs, weights and settings.
+- Text that a spreadsheet would run as a formula is escaped in CSV.
+- An import only adds. Items that already exist are skipped, never updated. Replacing everything is what Restore is for.
+- An import checks the whole file first, shows what it will add and skip, and then runs in one transaction.
+
+### REQ-015 Offline and without keys (unwanted behaviour)
+IF there is no API key, or no network, THEN the app SHALL keep study, manual editing, supplied content, search, answer checking and saved audio working, with no error shown for things the user did not ask for.
+
+- Playback tries the saved recording, then the local voice, then the browser's voice, and says when it is using the last.
+
+### REQ-019 Private by default (ubiquitous) — added
+The server SHALL listen on `127.0.0.1` only, SHALL refuse requests whose `Host` or `Origin` is not its own or that come from another site or local app, and SHALL never send an API key to the browser.
+
+- Exception: the app's own scripts, styles and fonts under `/assets/` are served without the check. They hold no data and no keys.
+- Keys and captured text appear in no log and no export. Tests look for a dummy key in client files, logs and exports.
+- Only `pnpm start` and the restore command open the real data folder. Development and tests use their own, and fail if pointed at it.
+
+### REQ-020 Backups (event) — added
+WHEN the app starts or first writes on a new study day, and before any migration, import, change of weights or restore, it SHALL save a verified copy of the database, keeping the last 14 daily copies and every pre-change copy from the last 90 days.
+
+- A copy counts as verified when it opens, passes the integrity check, and has the same number of log rows and the same newest review as the live database.
+- A copy is also refreshed when the app closes normally. No copy is ever replaced by one with fewer reviews.
+- IF the database is missing but copies or replaced files exist, THEN the app SHALL NOT start empty. It says so and gives the restore command. The same goes for a damaged database.
+- Restoring is possible from settings and with a command (`pnpm backups`, `pnpm restore <file>`). It first shows how many reviews are newer than the chosen copy.
+
+### REQ-023 Speed (ubiquitous) — added
+With 10,000 cards and 100,000 log rows, on the user's machine, 95% of reveals SHALL appear within 50 ms and 95% of grades SHALL show the next card within 100 ms.
+
+### REQ-024 Daily load (state) — added
+WHILE building a day's queue, the queue builder SHALL respect a limit on new cards (10 Finnish and 5 English by default), and Today SHALL show the same number the review would start with, including cards that come back within 10 minutes, and WHEN there is a backlog it SHALL show the cards with the lowest predicted recall first and hold new cards back.
+
+- New cards come only from chapters and packs the user has started, in the order of the manifest. Chapters the user makes and captured items count as started. Stopping a chapter holds back its new cards and keeps the rest in review. **Added in Phase 3,** because otherwise about 1,500 supplied cards would arrive in an order nobody chose.
+
+### REQ-025 Accessibility and themes (ubiquitous) — added
+Every view and layer SHALL meet WCAG 2.2 AA in both themes at 390px and 1440px, and work at 320px and at 200% zoom.
+
+- Automated checks find only part of the problems. The keyboard, focus order, zoom and screen reader names are checked separately.
+
+## Not in scope
+
+Accounts, billing, social features, streaks and points, live voice tutoring, native apps, and syncing reviews between devices that are both offline.
+
+## Coverage
+
+| Requirement | Built in | Proved by |
+|---|---|---|
+| REQ-001, 002, 004 | T2.3, T2.4 | unit, property tests |
+| REQ-003, 013 | T4.5, T4.6 | unit, e2e |
+| REQ-005 | T4.1 | unit, e2e (b) |
+| REQ-006 | T2.6, T4.2 | unit, e2e: answer absent from page and accessibility tree |
+| REQ-007 | T4.3 | unit, e2e (c) |
+| REQ-008 | T2.4, T4.4 | unit, e2e (c) |
+| REQ-009, 016 | T3.6 | unit with mock model, e2e (a), hostile text fixtures |
+| REQ-010 | T3.1 | unit, content check |
+| REQ-011 | T3.7, T4.2 | unit, e2e (b) |
+| REQ-012 | T3.10, T4.7 | e2e (d); an edited item survives a content update |
+| REQ-014 | T4.8 | round-trip test, e2e (e) |
+| REQ-015 | T3.8 | e2e (f) with the network blocked |
+| REQ-017, 018 | T2.6 | e2e key sequences |
+| REQ-019 | T2.2 | integration test with foreign `Host` and `Origin` |
+| REQ-020 | T2.3, T4.8 | integration test: back up, damage, restore |
+| REQ-021 | T3.6 | unit with private addresses and redirects |
+| REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |
+| REQ-023 | T2.4, T5.1 | benchmark |
+| REQ-024 | T2.4 | unit |
+| REQ-025 | T2.6, T5.1 | axe, key sequences, screenshots |

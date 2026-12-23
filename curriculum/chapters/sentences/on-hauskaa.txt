@@ -1,0 +1,149 @@
+key: fi.sentences.on-hauskaa
+read: yes
+idea: To judge an action, Finnish starts with *on* and an adjective and then names the action in the A infinitive: *on hauskaa matkustaa*, ‘it is fun to travel’. There is no word for ‘it’. The adjective is usually in the partitive, because it describes an activity and not a thing with edges. Some very common ones, *hyvä* above all, stay in the basic form, and others, such as *hauska* and *helppo*, are used both ways.
+confused: fi.sentences.necessity | *On pakko* also takes the A infinitive, and its person is in the genitive too: *minun on pakko lähteä*.
+confused: fi.sentences.weather | For the temperature the adjective is in the basic form: *on kylmä*.
+confused: fi.sentences.possession | *Meillä on hauskaa* means that we are having fun. *Meistä on hauskaa* means that we find it fun.
+
+== The judgement and the action
+The order is *on*, adjective, action. If the action comes first, it is normally a noun in *-minen*: *matkustaminen on hauskaa*. A singular total object of the infinitive stays in the basic form: *on helppo ostaa lippu*.
+ex: On hauskaa uida meressä. | - | It’s fun to swim in the sea.
+ex: On tylsää odottaa bussia. | On tylsää oottaa bussii. | It’s boring to wait for a bus.
+
+== Partitive or basic form
+With most adjectives, and with all in *-nen*, the partitive is the safe choice: *on tärkeää*, *on mielenkiintoista*. *Hyvä*, *paha* and *sama* keep the basic form before a verb or a clause, and *on hyvää* says that something tastes good. A group of common ones is used both ways: *hauska*, *kiva*, *mukava*, *ihana*, *helppo*, *vaikea*, *turha*. *Helppo* and *vaikea* prefer the basic form when a person is named, and greetings always have it: *hauska tavata*.
+table: The usual choice before a verb
+| Adjective | Usual | Example | Meaning (en)
+| hauska | hauska / hauska|a | On hauska|a laulaa. | It’s fun to sing.
+| tylsä | tylsä|ä | On tylsä|ä siivota. | Cleaning is boring.
+| tärkeä | tärkeä|ä | On tärkeä|ä nukkua. | It’s important to sleep.
+| hyvä | hyvä | On hyvä tietää. | It’s good to know.
+| vaikea | vaikea / vaikea|a | On vaikea sanoa. | It’s hard to say.
+| helppo | helppo / helppo|a | On helppo unohtaa. | It’s easy to forget.
+ex: On hyvä, että tulit. | - | It’s good that you came.
+
+== Where the person goes
+There are three places, and each says something different. An opinion takes *-sta*: *minusta on hauskaa*, ‘I think it is fun’. The one who finds the action easy or hard is in the genitive: *minun on vaikea nukkua*. Having a good or a bad time takes *-lla*: *meillä oli hauskaa*.
+table: Three persons
+| Sentence | Meaning (en) | What the case says (en)
+| Minu|sta on tylsä|ä siivota. | I think cleaning is boring. | whose opinion
+| Minu|n on vaikea herätä. | It’s hard for me to wake up. | who does it
+| Minu|lla on hauska|a. | I’m having fun. | who has it
+ex: Minusta on hauskaa laulaa. | Musta on hauskaa laulaa. | I think it’s fun to sing.
+
+# on-tylsaa | on tylsää | phrase | - | A2.1 | it is boring
+nuance: The same frame serves for *on kivaa*, *on mukavaa*, *on ihanaa*, *on vaarallista* and most others.
+ex: On tylsää odottaa bussia. | On tylsää oottaa bussii. | It’s boring to wait for a bus.
+> typed | On ___ odottaa bussia. | tylsää | tylsä
+no: tylsä = The basic form is at home with a few adjectives such as *hyvä* and *vaikea*. With *tylsä* the partitive is the usual one.
+no: tylsästi = This is the adverb, ‘in a boring way’.
+rule: An adjective that judges an action is usually in the partitive.
+vs: On tylsää odottaa. | It’s boring to wait. | Elokuva on tylsä. | The film is boring.
+
+# uida-verbi | uida | concept | - | A2.1 | The action in the A infinitive
+nuance: The A infinitive is the form you find in a dictionary.
+ex: On hauskaa uida meressä. | - | It’s fun to swim in the sea.
+> typed | On hauskaa ___ meressä. | uida | uin
+no: uimaan = This goes with movement: *menen uimaan*.
+no: uiminen = This is the noun, and it would come first: *uiminen on hauskaa*.
+no: uin = This is the form for *minä*. Here the action has no person.
+rule: The action after *on hauskaa* is in the A infinitive.
+vs: On hauskaa uida. | It’s fun to swim. | Uiminen on hauskaa. | Swimming is fun.
+lemma: uida
+is: A-infinitive
+> flip | Matkustaminen on hauskaa. | Travelling is fun.
+rule: When the action comes first, it is normally a noun in *-minen*. The adjective is still in the partitive.
+vs: Matkustaminen on hauskaa. | Travelling is fun. | On hauskaa matkustaa. | It’s fun to travel.
+ex: Matkustaminen on hauskaa. | - | Travelling is fun.
+
+# on-hyva | on hyvä | phrase | - | A2.1 | it is good (to)
+nuance: Also soft advice: *sinun on hyvä tietää*, ‘you ought to know’.
+ex: On hyvä tietää. | - | It’s good to know.
+ex: On hyvä, että tulit. | - | It’s good that you came.
+> typed | On ___, että tulit. | hyvä | - | It’s good that you came.
+no: hyvää = *On hyvää* says that something tastes good: *keitto on hyvää*.
+no: hyvin = This is the adverb, ‘well’.
+rule: *Hyvä* stays in the basic form before *että* and before an infinitive.
+vs: On hyvä, että tulit. | It’s good that you came. | Keitto on hyvää. | The soup is good.
+instruction: Type the missing word
+lemma: hyvä
+
+# minusta | minusta | word | pronoun | A2.1 | in my opinion
+nuance: Lighter than *minun mielestäni*, which means the same.
+spoken: musta
+ex: Minusta on hauskaa laulaa. | Musta on hauskaa laulaa. | I think it’s fun to sing.
+> typed | ___ on hauskaa laulaa. | minusta | minä
+no: minulla = *Minulla on hauskaa* is ‘I’m having fun’. This sentence gives an opinion.
+no: minun = The genitive would tell who does the singing, as in *minun on vaikea laulaa*.
+no: musta = The spoken form of *minusta*. This sentence is standard.
+rule: The one who thinks so takes *-sta*: the opinion comes out of the person.
+vs: Minusta on hauskaa laulaa. | I think it’s fun to sing. | Minulla on hauskaa. | I’m having fun.
+lemma: minä
+> flip | Mikä sinusta on tärkeää? | What do you think is important?
+rule: *Sinusta* asks for your opinion.
+vs: Mikä sinusta on tärkeää? | What do you think is important? | Mitä sinulla on? | What do you have?
+ex: Mikä sinusta on tärkeää? | Mikä susta on tärkeetä? | What do you think is important?
+
+# minun-on-vaikea | minun on vaikea | phrase | - | A2.1 | I find it hard to
+nuance: The person in the genitive is the one who does the action. *Helppo*, *hyvä*, *turha* and *mahdoton* are used the same way.
+spoken: mun on vaikee
+ex: Minun on vaikea nukkua. | Mun on vaikee nukkua. | I find it hard to sleep.
+> typed | ___ on vaikea nukkua. | minun | minä
+no: minä = The person is not the subject here. It takes the genitive.
+no: minulla = *Minulla on vaikeaa* means that I am having a hard time. Before a verb the person is in the genitive.
+no: minusta = This would be a general opinion: ‘I think sleeping is hard’.
+no: mun = The spoken form of *minun*. This sentence is standard.
+rule: The one for whom the action is easy or hard is in the genitive, as with *täytyy*.
+vs: Minun on vaikea nukkua. | I find it hard to sleep. | Minun täytyy nukkua. | I have to sleep.
+lemma: minä
+> flip | Onko sinun helppo herätä aamulla? | Is it easy for you to wake up in the morning?
+rule: *Sinun* belongs to *herätä*: it is you who wakes up.
+vs: Onko sinun helppo herätä? | Is it easy for you to wake up? | Onko sinulla kiire? | Are you in a hurry?
+ex: Onko sinun helppo herätä aamulla? | Onks sun helppo herätä aamulla? | Is it easy for you to wake up in the morning?
+
+# on-tarkeaa | on tärkeää, että | phrase | - | A2.1 | it is important that
+nuance: The same pattern gives *on totta, että*, ‘it is true that’, and *on hienoa, että*, ‘it is great that’.
+spoken: on tärkeetä et
+ex: On tärkeää, että tulet ajoissa. | On tärkeetä, että tuut ajoissa. | It’s important that you come on time.
+> typed | On ___, että tulet ajoissa. | tärkeää | tärkeä
+no: tärkeä = The basic form needs a thing to describe: *tämä asia on tärkeä*.
+rule: A whole clause with *että* is usually judged in the partitive too. *Hyvä* is the commonest exception, and *kiva* is another: *on kiva, että tulit*.
+vs: On tärkeää, että tulet. | It’s important that you come. | On hyvä, että tulet. | It’s good that you’re coming.
+> flip | Onko totta, että muutat Turkuun? | Is it true that you’re moving to Turku?
+rule: *Totta* is the partitive of *tosi*, ‘true’.
+vs: Onko totta, että muutat? | Is it true that you’re moving? | Totta kai! | Of course!
+ex: Onko totta, että muutat Turkuun? | Onks totta, että sä muutat Turkuun? | Is it true that you’re moving to Turku?
+
+# oli-hauskaa | meillä oli hauskaa | phrase | - | A2.1 | we had fun
+nuance: A wish for someone: *pidä hauskaa*, ‘have fun’.
+ex: Meillä oli hauskaa. | - | We had fun.
+> typed | Meillä oli ___. | hauskaa | hauska
+no: hauska = The basic form needs a noun after it: *meillä oli hauska ilta*.
+rule: What you had was ‘fun’, some amount of it, so the adjective alone is in the partitive.
+vs: Meillä oli hauskaa. | We had fun. | Meillä oli hauska ilta. | We had a fun evening.
+
+# ikava | minun on ikävä | phrase | - | A2.1 | I miss
+nuance: States of the body and mind take the genitive or *-lla*: *minun on kylmä* and *minulla on kylmä*, *minun on ikävä* and *minulla on ikävä*. What is missed is in the partitive.
+spoken: mulla on ikävä
+ex: Minun on ikävä sinua. | Mulla on ikävä sua. | I miss you.
+> typed | Minun on ikävä ___. | sinua | sinä
+no: sinut = The accusative would need a verb that reaches a result.
+no: sinulle = Finnish does not miss ‘to’ someone.
+no: sinun = The genitive is taken: it marks the one who misses.
+rule: The person who feels it is in the genitive, and the one missed is in the partitive.
+vs: Minun on ikävä sinua. | I miss you. | Sinun on ikävä minua. | You miss me.
+lemma: sinä
+
+# hauska-tavata | hauska tavata | phrase | - | A2.1 | nice to meet you
+nuance: Said when meeting for the first time. *Hauska tutustua* is just as common, and *kiva tavata* is lighter. The basic form is fixed here, and *on* is left out.
+ex: Hauska tavata! | - | Nice to meet you!
+> typed | Hauska ___! | tavata | tapaan | Nice to meet you!
+no: tapaan = This is the form for *minä*. The fixed phrase has the A infinitive.
+no: tavataan = This is ‘we’ll meet’ or ‘let’s meet’.
+rule: The phrase is *on hauska tavata* without *on*, so the action is in the A infinitive.
+vs: Hauska tavata! | Nice to meet you! | Tavataan huomenna! | Let’s meet tomorrow!
+lemma: tavata
+is: A-infinitive
+> flip
+rule: A shortened *on hauska tavata*.
+vs: Hauska tavata! | Nice to meet you! | Kiva nähdä! | Nice to see you!

@@ -1,0 +1,179 @@
+key: fi.spoken.pronouns
+read: yes
+idea: Puhekieli is the register of conversation, with its own regular patterns. The first patterns you will hear are the pronouns: *mä* and *sä*, *se* and *ne* for people, and ‘we’ built with the passive. Kirjakieli, the written standard, does each of these differently, and both are worth knowing.
+confused: fi.verbs.passive | The same verb form without *me* is the passive of the standard register: *mennään* can mean that people in general go.
+confused: fi.spoken.short-verbs | That chapter is about the verbs themselves getting shorter, as in *oon* and *meen*.
+
+== The pronouns
+Spoken Finnish has its own set of everyday pronouns. They are the normal choice in conversation, at home, with friends and often at work, while writing and formal speech use the standard set. Both are correct in their place. Forms differ by region; the set below is the widely shared one, and *mä*, *sä* are typical of the south.
+table: Standard and spoken pronouns
+| Standard | Spoken | Tampere and the southwest | English (en)
+| minä | mä | mää | I
+| sinä | sä | sää | you
+| hän | se | se | he, she
+| me | me | me | we
+| te | te | te | you, plural
+| he | ne | ne | they
+| tämä | tää | tää | this
+| tuo | toi | toi | that
+ex: Minä ja sinä olemme samaa mieltä. | Mä ja sä ollaan samaa mieltä. | You and I agree.
+
+== The verb follows
+With *mä* and *sä* the ordinary personal endings stay, though the verb itself may be short, as in *mä oon*. With *ne* the verb is singular. With *me* it is the passive form, in every tense.
+table: One verb with every spoken pronoun
+| Pronoun | Spoken | Standard
+| mä | oon | olen
+| sä | oot | olet
+| se | on | on
+| me | ollaan | olemme
+| te | ootte | olette
+| ne | on | ovat
+ex: He ovat jo lähteneet. | Ne on jo lähteny. | They have already left.
+ex: Me olemme valmiita. | Me ollaan valmiita. | We’re ready.
+
+== Owning without a suffix
+Speech marks the owner with the pronoun and leaves the noun plain. Writing marks it on the noun.
+ex: Onko tämä sinun puhelimesi? | Onks tää sun puhelin? | Is this your phone?
+
+# ma | minä | word | pronoun | A1.2 | I
+nuance: The form in Tampere and the southwest is *mää*; you will also meet *mie* further north and east. Recognise these; *mä* is understood everywhere.
+spoken: mä
+ex: Minä asun täällä. | Mä asun täällä. | I live here. | Mää asun täälä.
+> typed | ___ asun täällä. | mä / mää | minä
+no: minä = This is the standard form. The sentence is in the spoken register.
+no: mie = *Mie* is how ‘I’ is said in parts of the east and north. The card asks for the general form.
+rule: In everyday speech across much of the country *minä* is *mä*, and its forms shorten with it: *mun*, *mua*, *mulla*, *mulle*.
+vs: Minä tulen. | standard | Mä tuun. | spoken | remark
+reg: spoken
+form: *minä*, spoken
+> flip | Onks sulla mun avain? | Onko sinulla (minun) avaimeni?
+rule: Spoken forms of *sinulla* and *minun*.
+vs: sulla | at you | mun | my | remark
+instruction: Say this in standard Finnish
+to: fi
+ex: Onko sinulla avaimeni? | Onks sulla mun avain? | Do you have my key?
+
+# sa | sinä | word | pronoun | A1.2 | you (one person)
+nuance: Addressing one person, and the default in Finland, with strangers too. The polite *te* stays as it is.
+spoken: sä
+ex: Miten sinä voit? | Miten sä voit? | How are you feeling? | Miten sää voit?
+> typed | Miten ___ voit? | sä / sää | sinä
+no: sinä = That is the standard form.
+no: sie = *Sie* is how ‘you’ is said in parts of the east and north. The card asks for the general form.
+rule: *Sinä* is *sä*, with *sun*, *sua*, *sulla*, *sulle*. The form in Tampere and the southwest is *sää*.
+vs: Sinä olet. | standard | Sä oot. | spoken | remark
+reg: spoken
+form: *sinä*, spoken
+> typed | Mä soitan ___ illalla. | sulle | sinä
+no: sinulle = The standard form. This sentence is spoken.
+rule: The short forms cover the other cases too.
+vs: sinulle | standard | sulle | spoken | remark
+reg: spoken
+form: *sinä*, allative, spoken
+ex: Minä soitan sinulle illalla. | Mä soitan sulle illalla. | I’ll ring you this evening.
+
+# se | se | word | pronoun | A1.2 | he, she (spoken); it
+nuance: *Hän* also occurs in speech, for instance about pets as a joke, or when reporting someone’s words. In standard written Finnish use *hän* for a person.
+ex: Hän tulee huomenna. | Se tulee huomenna. | He or she is coming tomorrow.
+> typed | ___ tulee huomenna. | se | hän
+no: hän = That is the standard choice. This sentence is spoken.
+rule: *Se* is the ordinary spoken word for one person, and carries no disrespect. In writing *se* is for things and animals and *hän* for people.
+vs: Hän tulee huomenna. | standard | Se tulee huomenna. | spoken | remark
+reg: spoken
+form: *se* for a person
+features: SIJAMUOTO=nimento NUMBER=singular
+> flip | Mä näin sen eilen. | Minä näin hänet eilen. | I saw him or her yesterday.
+rule: A person as object: *hänet* in writing, *sen* in speech.
+vs: sen | spoken | hänet | standard | remark
+instruction: Say this in standard Finnish
+to: fi
+ex: Minä näin hänet eilen. | Mä näin sen eilen. | I saw him or her yesterday.
+
+# ne | ne | word | pronoun | A1.2 | they (spoken)
+nuance: In writing *ne* is for things and animals. In speech it covers people too.
+ex: He asuvat Turussa. | Ne asuu Turussa. | They live in Turku.
+> typed | ___ asuu Turussa. | ne | he
+no: he = That goes with *asuvat* in the standard register.
+rule: *Ne* stands for *he*, and the verb is in the singular.
+vs: He asuvat Turussa. | standard | Ne asuu Turussa. | spoken | remark
+reg: spoken
+form: *ne* for people
+features: SIJAMUOTO=nimento NUMBER=plural
+> typed | Ne ___ Turussa. | asuu | asua
+no: asuvat = *Ne asuvat* is standard when *ne* means animals or things. In speech about people the singular verb is usual.
+rule: With *ne* the verb takes the same form as with *se*.
+vs: ne asuu | spoken | he asuvat | standard | remark
+reg: spoken
+form: singular verb with *ne*
+lemma: asua
+features: PERSON=3 NUMBER=singular TENSE=present_simple
+
+# me-passive | mennä | concept | - | A1.2 | we + passive
+nuance: *Mennään!* on its own also means ‘let’s go’.
+ex: Me menemme nyt. | Me mennään nyt. | We’re going now.
+> typed | Me ___ nyt. | mennään | mennä
+no: menemme = That is the standard form for *me*.
+no: menee = *Menee* goes with *se* and *ne*.
+rule: ‘We’ uses the passive form of the verb. *Me* stays, and the verb ends in *-taan*, *-daan*, *-laan*, *-naan* or *-raan*, or with front vowels *-tään*, *-dään*, *-lään*, *-nään* or *-rään*.
+vs: Me menemme. | standard | Me mennään. | spoken | remark
+reg: spoken
+form: *mennä*, passive with *me*
+features: PERSON=4 TENSE=present_simple
+> flip | Mennään kahville! | Let’s go for coffee!
+rule: Without *me* the same form is a suggestion, also in everyday writing.
+vs: Mennään! | Let’s go! | Me mennään. | We’re going.
+form: passive as a suggestion
+ex: Mennään kahville! | - | Let’s go for coffee!
+
+# me-past | käydä | concept | - | A2.1 | we + passive, past and negative
+nuance: In the negative the verb of negation is *ei*, not *emme*.
+ex: Me kävimme siellä. | Me käytiin siellä. | We went there. | Me käytiin siälä.
+ex: Me emme tienneet. | Me ei tiedetty. | We didn’t know.
+> typed | Me ___ siellä eilen. | käytiin | käydä
+no: kävimme = That is the standard form.
+rule: The same holds in the past, *me käytiin*, and in the negative: *me ei mennä* in the present, *me ei menty* in the past.
+vs: Me emme menneet. | standard | Me ei menty. | spoken | remark
+reg: spoken
+form: *käydä*, passive past with *me*
+features: PERSON=4 TENSE=past_imperfective
+ex: Me kävimme siellä eilen. | Me käytiin siellä eilen. | We were there yesterday.
+> typed | Me ___ tiedetty. | ei | -
+no: emme = Standard *emme* goes with *tienneet*, not with the passive.
+rule: The negative verb no longer shows the person.
+vs: me emme tienneet | standard | me ei tiedetty | spoken | remark
+reg: spoken
+form: *ei* with *me*
+
+# mun | minä | concept | - | A1.2 | owner without a suffix
+nuance: Both the suffix and its absence are regular in their own register.
+ex: Tämä on minun kirjani. | Tää on mun kirja. | This is my book.
+> typed | Tää on ___ kirja. | mun | minun
+no: minun = That is the standard form.
+rule: In speech the owner is shown by *mun* or *sun* alone, and the possessive suffix on the noun is usually left off. Standard Finnish has the suffix, with or without the pronoun.
+vs: minun kirjani | standard | mun kirja | spoken | remark
+reg: spoken
+form: *minun*, spoken
+> flip | Missä sun koira on? | Missä (sinun) koirasi on?
+rule: The standard form adds *-si* to the noun.
+vs: sun koira | spoken | sinun koirasi | standard | remark
+instruction: Say this in standard Finnish
+to: fi
+ex: Missä koirasi on? | Missä sun koira on? | Where is your dog?
+
+# taa-toi | tämä | word | pronoun | A1.2 | this, that (spoken: tää, toi)
+nuance: *Toi* also looks like the past of *tuoda*, ‘brought’. Context separates them.
+spoken: tää
+ex: Mikä tämä on? | Mikä tää on? | What is this?
+ex: Tuo on hyvä. | Toi on hyvä. | That’s good.
+> typed | Mikä ___ on? | tää | tämä
+no: tämä = That is the standard form.
+rule: *Tämä* is *tää* and *tuo* is *toi* in the basic form. Other forms shorten too: *tän*, *tota*, *tossa*.
+vs: tämä ja tuo | standard | tää ja toi | spoken | remark
+reg: spoken
+form: *tämä*, spoken
+> typed | ___ on hyvä. | toi | tuo
+no: tuo = That is the standard form.
+rule: *Tämä* is *tää* and *tuo* is *toi* in the basic form. Other forms shorten too: *tän*, *tota*, *tossa*.
+vs: tämä ja tuo | standard | tää ja toi | spoken | remark
+reg: spoken
+form: *tuo*, spoken

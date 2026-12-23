@@ -1,0 +1,529 @@
+key: fi.pack.shopping
+prefix: fi.shopping
+read: yes
+intro: Words for the till, the fitting room, the post, the bank, the library and public offices. Many of them are first met on a sign, a receipt or a screen.
+
+# kauppa | kauppa | word | noun | A1.2 | shop; trade
+nuance: Doing the shopping is *käydä kaupassa*, and you go *kauppaan*. As a deal between two people the word is mostly plural: *tehdä kaupat*.
+forms: genitive = kaupan; partitive = kauppaa; illative = kauppaan; gradation = pp : p
+ex: Käyn kaupassa työpäivän jälkeen. | Mä käyn kaupassa työpäivän jälkeen. | I’ll go to the shop after work.
+> typed | Menen ___ ostamaan maitoa. | kauppaan | kauppa
+no: kaupalle = Good Finnish for going as far as the building, to meet somebody there for example. For doing your shopping it is *kauppaan*.
+no: kaupaan = The illative keeps the long *pp*.
+ex: Menen kauppaan ostamaan maitoa. | Mä meen kauppaan ostaan maitoa. | I’m going to the shop to buy some milk.
+
+# hinta | hinta | word | noun | A2.1 | price
+nuance: *Hintalappu* is a price tag. What something costs is asked with *maksaa*.
+forms: genitive = hinnan; partitive = hintaa; illative = hintaan; gradation = nt : nn
+ex: Hinnat ovat nousseet. | Hinnat on noussu. | Prices have gone up.
+> typed | ___ ovat nousseet. | hinnat | hinta
+no: hintat = The *-t* closes the syllable, so *nt* becomes *nn*.
+no: hinta = This is one price. The verb *ovat* needs a plural.
+
+# kassa | kassa | word | noun | A2.1 | till, checkout
+nuance: The counter and the person behind it: *kassa* can be either. A *kassi* is a bag.
+forms: genitive = kassan; partitive = kassaa; illative = kassaan
+ex: Maksa kassalla. | - | Pay at the till.
+> typed | Maksa ___. | kassalla / kassaan | kassa
+no: kassassa = This is inside the till, where the money lies.
+no: kassalle = Good Finnish, ‘to the till’. The gloss says ‘at’, which is *-lla*.
+
+# kuitti | kuitti | word | noun | A2.1 | receipt
+nuance: You need it for returning something. At the till you may be asked *otatko kuitin?*
+forms: genitive = kuitin; partitive = kuittia; illative = kuittiin; gradation = tt : t
+ex: Kenkiä ei voi palauttaa ilman kuittia. | - | Shoes can’t be returned without a receipt.
+> typed | Kenkiä ei voi palauttaa ilman ___. | kuittia | kuitti
+no: kuitin = *Ilman* takes the partitive.
+
+# asiakas | asiakas | word | noun | A2.1 | customer, client
+nuance: Also the word for a client of a public office. Customer service is *asiakaspalvelu*.
+forms: genitive = asiakkaan; partitive = asiakasta; illative = asiakkaaseen; gradation = k : kk
+ex: Kassalla on monta asiakasta. | - | There are many customers at the till.
+> typed | Pysäköinti vain ___. | asiakkaille | asiakas
+no: asiakaille = Before most endings *asiakas* is *asiakkaa-*, in the plural *asiakkai-*, with a long *kk*.
+no: asiakkaalle = This is one customer. The sign speaks to all of them.
+ex: Pysäköinti vain asiakkaille. | - | Parking for customers only.
+
+# myyja | myyjä | word | noun | A2.1 | shop assistant; seller
+nuance: From *myydä*, to sell. The person who sells you a flat or a used bicycle is also *myyjä*. The buyer is *ostaja*.
+forms: genitive = myyjän; partitive = myyjää; illative = myyjään
+ex: Kysy myyjältä. | - | Ask the shop assistant.
+> typed | Kysy ___. | myyjältä | myyjä
+no: myyjää = The person you ask is where the answer comes from: *-ltä*.
+no: myyjälle = English ‘ask’ has no preposition, and *kysyä* does not take ‘to’. The person is in *-ltä*.
+
+# jono | jono | word | noun | A2.1 | queue
+nuance: The verb is *jonottaa*, which phone services also use of waiting on the line.
+forms: genitive = jonon; partitive = jonoa; illative = jonoon
+ex: Onko tämä jono kassalle? | Onks tää jono kassalle? | Is this the queue for the till?
+> typed | Seisoimme ___ puoli tuntia. | jonossa | jono
+no: jonolla = You stand inside a queue, so it is *-ssa*.
+no: jonoon = This is joining it: *mennä jonoon*. *Seisoa* asks *missä*.
+ex: Seisoimme jonossa puoli tuntia. | Me seisottiin jonossa puol tuntia. | We stood in the queue for half an hour.
+
+# aukioloaika | aukioloaika | word | noun | A2.2 | opening time
+nuance: Mostly plural, *aukioloajat*, opening hours. The door itself says *auki* or *avoinna*, open, and *kiinni* or *suljettu*, closed.
+forms: genitive = aukioloajan; partitive = aukioloaikaa; illative = aukioloaikaan; gradation = k : –
+ex: Tarkista aukioloajat verkosta. | Tarkista aukioloajat netistä. | Check the opening hours online.
+> typed | Tarkista ___ verkosta. | aukioloajat | aukioloaika
+no: aukioloaikat = In a closed syllable the *k* of *aika* drops, and the *i* is then written *j*: *ajat*.
+no: aukioloaika = This is one opening time. The gloss has the plural.
+> flip | Avoinna arkisin. | Open on weekdays.
+ex: Avoinna arkisin. | - | Open on weekdays.
+
+# tarjous | tarjous | word | noun | A2.2 | offer, special offer
+nuance: A thing on offer is *tarjouksessa*. The word is also used for a quote or a bid: *pyytää tarjous*.
+forms: genitive = tarjouksen; partitive = tarjousta; illative = tarjoukseen
+ex: Kahvi on tarjouksessa. | - | Coffee is on offer.
+> typed | Kahvi on ___. | tarjouksessa | tarjous
+no: tarjousessa = The stem of *tarjous* is *tarjoukse-*.
+
+# alennus | alennus | word | noun | A2.2 | discount, reduction
+nuance: How much is taken off. A sale is *alennusmyynti*, in shop windows and in speech *ale*.
+forms: genitive = alennuksen; partitive = alennusta; illative = alennukseen
+ex: Opiskelijat saavat alennusta. | Opiskelijat saa alennusta. | Students get a discount.
+> typed | Opiskelijat saavat ___. | alennusta / alennuksen | alennus
+no: alennus = What you get is the object, and here it needs an ending.
+> flip | Kaupassa on ale. | The shop has a sale on.
+ex: Kaupassa on alennusmyynti. | Kaupassa on ale. | The shop has a sale on.
+
+# tuote | tuote | word | noun | A2.2 | product, item
+forms: genitive = tuotteen; partitive = tuotetta; illative = tuotteeseen; gradation = t : tt
+ex: Onko tämä tuote kotimainen? | Onks tää tuote kotimainen? | Is this product made in Finland?
+> typed | Kaupassa on paljon uusia ___. | tuotteita | tuote
+no: tuoteita = Before most endings the word is *tuottee-*, in the plural *tuottei-*, with a long *tt*.
+no: tuotteet = *Uusia* is partitive plural, so the noun must be too.
+ex: Kaupassa on paljon uusia tuotteita. | - | The shop has a lot of new products.
+
+# valikoima | valikoima | word | noun | B1.1 | selection, range
+nuance: From *valikoida*, to pick out. What is chosen from is in the partitive plural: *valikoima juustoja*.
+forms: genitive = valikoiman; partitive = valikoimaa; illative = valikoimaan
+ex: Kaupassa on hyvä valikoima juustoja. | - | The shop has a good selection of cheeses.
+> typed | Tuote on poistunut ___. | valikoimasta / valikoimista / valikoimastamme / valikoimistamme | valikoima
+features: SIJAMUOTO=sisaeronto NUMBER=singular
+no: valikoimassa = This is where the product was. *Poistua* asks *mistä*.
+ex: Tuote on poistunut valikoimasta. | ~ Tätä ei enää myydä. | The product is no longer stocked.
+> flip
+
+# muovikassi | muovikassi | word | noun | A2.1 | plastic carrier bag
+nuance: A *kassi* has handles. A *pussi* is a plain bag, such as the thin ones for fruit, though many people call the carrier bag *muovipussi* too.
+forms: genitive = muovikassin; partitive = muovikassia; illative = muovikassiin
+ex: Otan yhden muovikassin. | Mä otan yhen muovikassin. | I’ll take one plastic bag.
+> typed | Otan yhden ___. | muovikassin | muovikassi
+no: muovikassia = The partitive goes with *kaksi* and the numbers above it. After *yhden* the noun has the same *-n*.
+
+# sovittaa | sovittaa | word | verb, type 1 | A2.2 | to try on; to fit together
+nuance: What you try on is in the partitive. *Kokeilla* is used for clothes too.
+forms: I, present = sovitan; I, past = sovitin; gradation = tt : t
+ex: Sovitin kenkiä, mutta ne olivat liian pieniä. | Mä sovitin kenkiä, mut ne oli liian pieniä. | I tried on some shoes, but they were too small.
+> typed | ___ kenkiä, mutta ne olivat liian pieniä. | sovitin | sovittaa, minä
+no: sovittin = *-n* closes the syllable, so *tt* weakens to *t*.
+no: sovitan = This is the present. The gloss is in the past.
+no: sovin = This is from *sopia*, to suit or to agree.
+
+# sovituskoppi | sovituskoppi | word | noun | B1.1 | fitting room
+nuance: *Koppi* is a small booth. A sign may also say *sovitushuone* or *sovitustilat*.
+forms: genitive = sovituskopin; partitive = sovituskoppia; illative = sovituskoppiin; gradation = pp : p
+ex: Missä sovituskopit ovat? | Missä sovituskopit on? | Where are the fitting rooms?
+> typed | Vein housut ___. | sovituskoppiin | sovituskoppi
+no: sovituskopiin = The illative keeps the long *pp*.
+ex: Vein housut sovituskoppiin. | Mä vein housut sovituskoppiin. | I took the trousers into the fitting room.
+> flip
+
+# sopia | sopia | word | verb, type 1 | A2.2 | to suit, to fit; to agree
+nuance: The person it suits is in *-lle*. What two people agree on is in *-sta*: *sovimme ajasta*. *Sopii!* alone means ‘that’s fine by me’.
+forms: I, present = sovin; I, past = sovin; gradation = p : v
+ex: Punainen sopii sinulle. | Punanen sopii sulle. | Red suits you.
+> typed | Punainen sopii ___. | sinulle | sinä
+no: sinua = The partitive goes with another verb for the same thing, *pukea*: *punainen pukee sinua*. *Sopia* takes *-lle*.
+> flip | Sopiiko huomenna? | Is tomorrow all right for you?
+ex: Sopiiko huomenna? | Sopiiks huomenna? | Is tomorrow all right for you?
+
+# sukka | sukka | word | noun | A2.1 | sock
+nuance: Shoes usually come off at the door of a Finnish home, so guests are in their socks: *sukkasillaan*. Tights are *sukkahousut*.
+forms: genitive = sukan; partitive = sukkaa; illative = sukkaan; gradation = kk : k
+ex: Ostin kolme paria sukkia. | Mä ostin kolme paria sukkia. | I bought three pairs of socks.
+> typed | Ostin kolme paria ___. | sukkia | sukka
+no: sukat = What the pairs consist of is in the partitive.
+no: sukkaa = This is the singular. In a pair there are two, so it is plural.
+
+# pipo | pipo | word | noun | A2.1 | knitted hat, beanie
+nuance: The everyday winter hat. A hat with a brim is *hattu*, and a cap is *lippis* in speech.
+forms: genitive = pipon; partitive = pipoa; illative = pipoon
+ex: Laita pipo päähän. | - | Put your hat on.
+> typed | Laita pipo ___. | päähän / päähäsi | pää
+is: sisatulento
+no: päälle = This is for clothes in general: *takki päälle*. A hat goes *päähän*, and shoes *jalkaan*.
+
+# farkut | farkut | word | noun, plural | A2.1 | jeans
+nuance: Always plural for one pair, like *housut*. Two pairs are *kahdet farkut*.
+forms: genitive = farkkujen; partitive = farkkuja; illative = farkkuihin; gradation = kk : k
+ex: Nämä farkut ovat liian pitkät. | Nää farkut on liian pitkät. | These jeans are too long.
+> typed | Nämä farkut ovat liian ___. | pitkät | pitkä
+no: pitkiä = The partitive plural is for several things: *kadut ovat pitkiä*. One pair of jeans is a single thing, so it is *pitkät*.
+no: pitkä = *Farkut* is plural in form, so the adjective is too.
+
+# kaytetty | käytetty | word | adjective | A2.2 | used, second-hand
+nuance: The passive participle of *käyttää*, to use. The opposite is *uusi* or *käyttämätön*, unused.
+forms: genitive = käytetyn; partitive = käytettyä; gradation = tt : t
+ex: Ostin käytetyn pyörän. | Mä ostin käytetyn pyörän. | I bought a second-hand bicycle.
+> typed | Ostin ___ pyörän. | käytetyn | käytetty
+no: käytetty = The adjective takes the same case as its noun, *pyörän*.
+no: käytettyn = *-n* closes the syllable, so *tt* weakens to *t*.
+
+# kirpputori | kirpputori | word | noun | A2.2 | flea market, second-hand shop
+nuance: Literally ‘flea market’, but often an indoor shop where people rent a shelf and the shop sells for them. In speech *kirppis*.
+spoken: kirppis
+forms: genitive = kirpputorin; partitive = kirpputoria; illative = kirpputoriin
+ex: Löysin takin kirpputorilta. | Mä löysin takin kirppikseltä. | I found the coat at a flea market.
+> typed | Löysin takin ___. | kirpputorilta | kirpputori
+no: kirpputorista = Markets are treated as open places, like *tori*: *torilla*, *torilta*.
+no: kirpputorilla = English says ‘at’, but *löytää* asks *mistä*.
+
+# palauttaa | palauttaa | word | verb, type 1 | A2.2 | to return, to give back
+nuance: Used of goods, library books and bottles. Most drink cans and bottles carry a deposit, *pantti*, which you get back through a machine in the shop. To come back yourself is *palata*.
+forms: I, present = palautan; I, past = palautin; gradation = tt : t
+ex: Palautin kengät kauppaan. | Mä palautin kengät kauppaan. | I took the shoes back to the shop.
+> typed | ___ kengät kauppaan. | palautin | palauttaa, minä | I took the shoes back to the shop.
+no: palasin = This is from *palata*, to come back yourself. It cannot have the shoes as its object.
+no: palauttin = *-n* closes the syllable, so *tt* weakens to *t*.
+no: palautan = This is the present. The gloss is in the past.
+> flip | Mihin pullot voi palauttaa? | Where can you return the bottles?
+ex: Mihin pullot voi palauttaa? | Mihin pullot voi palauttaa? | Where can you return the bottles?
+
+# takuu | takuu | word | noun | B1.1 | guarantee, warranty
+nuance: Given by the seller or the maker for a set time. The same word begins *takuuvuokra*, a rent deposit.
+forms: genitive = takuun; partitive = takuuta; illative = takuuseen
+ex: Onko puhelimessa vielä takuu? | Onks puhelimessa vielä takuu? | Is the phone still under guarantee?
+> typed | Kuuluuko korjaus ___? | takuuseen | takuu
+no: takuuhun = This ending is for words of one syllable, such as *puu*: *puuhun*, and for compounds that end in one. Other words that end in a long vowel usually take *-seen*.
+ex: Kuuluuko korjaus takuuseen? | Kuuluuks korjaus takuuseen? | Is the repair covered by the guarantee?
+> flip
+
+# viallinen | viallinen | word | adjective | B1.2 | faulty, defective
+nuance: From *vika*, a fault, whose *k* drops: *vian*. A machine that is out of order has the sign *epäkunnossa*.
+forms: genitive = viallisen; partitive = viallista
+ex: Laturi oli viallinen. | Laturi oli viallinen. | The charger was faulty.
+> typed | Sain rahat takaisin ___ laturista. | viallisesta | viallinen
+no: viallisen = The adjective takes the same case as its noun, *laturista*.
+ex: Sain rahat takaisin viallisesta laturista. | Mä sain rahat takas viallisesta laturista. | I got my money back for a faulty charger.
+
+# tilata | tilata | word | verb, type 4 | A2.2 | to order; to subscribe to
+nuance: Food, a taxi, shoes online, a newspaper. The noun is *tilaus*, an order.
+forms: I, present = tilaan; I, past = tilasin
+ex: Tilasin kengät verkosta. | Mä tilasin kengät netistä. | I ordered the shoes online.
+> typed | ___ kengät verkosta. | tilasin | tilata, minä
+no: tilaan = This is the present. The gloss is in the past.
+no: tilatin = Type 4 verbs have *-si-* in the past: *tilasin*.
+> typed | Tilasin kengät ___. | verkosta | verkko
+no: verkossa = Said too, of the place where you do the ordering. The usual question with *tilata* is *mistä*: *tilata verkosta*, *tilata kaupasta*.
+
+# kirje | kirje | word | noun | A2.1 | letter
+nuance: The kind you post. A letter of the alphabet is *kirjain*, and an envelope is *kirjekuori*.
+forms: genitive = kirjeen; partitive = kirjettä; illative = kirjeeseen
+ex: Sain kirjeen pankista. | Mä sain kirjeen pankista. | I got a letter from the bank.
+> typed | Sain ___ pankista. | kirjeen | kirje
+no: kirjen = Words like *kirje* have a long vowel before most endings: *kirjee-*.
+no: kirjettä = A whole letter came, so the object is total.
+no: kirjan = This is from *kirja*, a book.
+
+# postimerkki | postimerkki | word | noun | A2.2 | postage stamp
+forms: genitive = postimerkin; partitive = postimerkkiä; illative = postimerkkiin; gradation = kk : k
+ex: Tarvitsen kaksi postimerkkiä. | Mä tarviin kaks postimerkkiä. | I need two stamps.
+> typed | Tarvitsen kaksi ___. | postimerkkiä | postimerkki
+no: postimerkkejä = After a number the noun is singular: partitive singular.
+no: postimerkit = After a number from two up, the noun is in the partitive singular.
+
+# paketti | paketti | word | noun | A2.1 | parcel, package
+nuance: Many parcels are left in a locker, *pakettiautomaatti*, which opens with a code.
+forms: genitive = paketin; partitive = pakettia; illative = pakettiin; gradation = tt : t
+ex: Lähetin paketin ulkomaille. | Mä lähetin paketin ulkomaille. | I sent a parcel abroad.
+> typed | Lähetin ___ ulkomaille. | paketin | paketti
+no: pakettin = *-n* closes the syllable, so *tt* weakens to *t*.
+> flip | Tulin hakemaan pakettia. | I’ve come to pick up a parcel.
+ex: Tulin hakemaan pakettia. | Mä tulin hakeen pakettia. | I’ve come to pick up a parcel.
+
+# noutaa | noutaa | word | verb, type 1 | B1.1 | to collect, to pick up
+nuance: The word of messages and signs: *nouto* is collection. People say *hakea*.
+forms: I, present = noudan; I, past = noudin; gradation = t : d
+ex: Paketin voi noutaa huomenna. | ~ Paketin voi hakea huomenna. | The parcel can be collected tomorrow.
+> typed | ___ paketti viimeistään perjantaina. | nouda | noutaa, sinä
+no: nouta = The imperative has the weak grade: *t* becomes *d*.
+no: noudat = This tells what you do. A request in a message is the imperative, without *-t*.
+ex: Nouda paketti viimeistään perjantaina. | ~ Hae paketti viimeistään perjantaina. | Collect the parcel by Friday at the latest.
+> flip
+
+# saapumisilmoitus | saapumisilmoitus | word | noun | B1.2 | notice of arrival
+nuance: The message that a parcel has come: where it is, how long it is kept, and the code for collecting it.
+spoken: saapumisilmotus
+forms: genitive = saapumisilmoituksen; partitive = saapumisilmoitusta; illative = saapumisilmoitukseen
+ex: Sain saapumisilmoituksen tekstiviestillä. | Mä sain saapumisilmotuksen tekstarilla. | I got the notice of arrival as a text message.
+> flip
+> typed | Sain saapumisilmoituksen ___. | tekstiviestillä / tekstiviestinä | tekstiviesti
+no: tekstiviestissä = Good Finnish, ‘in a text message’. The gloss is about the means, which is *-llä*.
+
+# pankki | pankki | word | noun | A2.1 | bank
+nuance: Online banking is *verkkopankki*, and a cash machine is *pankkiautomaatti*.
+forms: genitive = pankin; partitive = pankkia; illative = pankkiin; gradation = kk : k
+ex: Minun pitää käydä pankissa. | Mun pitää käydä pankissa. | I need to go to the bank.
+> typed | Minun pitää käydä ___. | pankissa | pankki
+no: pankkiin = English says ‘go to’, but *käydä* asks *missä*. With *mennä* it would be *pankkiin*.
+
+# tili | tili | word | noun | A2.2 | account
+nuance: Money is on it, *tilillä*, and comes onto it, *tilille*. *Tilinumero* is the account number. In speech *tili* can also mean the pay itself.
+forms: genitive = tilin; partitive = tiliä; illative = tiliin
+ex: Palkka tulee tilille kuun lopussa. | - | The pay comes into the account at the end of the month.
+> typed | Palkka tulee ___ kuun lopussa. | tilille / tililleni | tili
+no: tiliin = Money goes ‘onto’ an account in Finnish: *-lle*.
+no: tilillä = This is where the money is afterwards. *Tulla* asks *mihin* or *mille*.
+
+# pankkitunnukset | pankkitunnukset | word | noun, plural | B1.1 | online banking codes
+nuance: They open the online bank, and many public services accept them as proof of who you are. A bank never asks for them by phone or in a message.
+forms: genitive = pankkitunnusten; partitive = pankkitunnuksia; illative = pankkitunnuksiin
+ex: Kirjaudu sisään pankkitunnuksilla. | - | Log in with your online banking codes.
+> typed | Kirjaudu sisään ___. | pankkitunnuksilla / pankkitunnuksillasi | pankkitunnukset
+lemma: pankkitunnus
+no: pankkitunnuksissa = What you use to do something is in *-lla*.
+
+# tunnistautua | tunnistautua | word | verb, type 1 | B1.2 | to identify oneself, to prove one’s identity
+nuance: The word on the login page of an official service. *Tunnistaa* is to recognise somebody else.
+forms: I, present = tunnistaudun; I, past = tunnistauduin; gradation = t : d
+ex: Tunnistauduin pankkitunnuksilla. | Mä tunnistauduin pankkitunnuksilla. | I identified myself with my banking codes.
+> typed | ___ pankkitunnuksilla. | tunnistauduin | tunnistautua, minä
+no: tunnistautuin = *-in* closes the syllable, so *t* becomes *d*.
+no: tunnistaudun = This is the present. The gloss is in the past.
+no: tunnistin = This is from *tunnistaa*, to recognise somebody or something.
+> flip
+
+# lasku | lasku | word | noun | A2.2 | bill, invoice
+nuance: Also the bill in a restaurant. The same word is a calculation, and a fall or descent.
+forms: genitive = laskun; partitive = laskua; illative = laskuun
+ex: Maksoin kaikki laskut kerralla. | Mä maksoin kaikki laskut kerralla. | I paid all the bills at once.
+> typed | Maksoin kaikki ___ kerralla. | laskut / laskuni | lasku
+no: laskuja = With *kaikki* the whole set is paid, so the object is total: *-t*.
+no: lasku = This is one bill. *Kaikki* and the gloss need the plural.
+> flip
+
+# viitenumero | viitenumero | word | noun | B1.1 | reference number
+nuance: The row of figures on a bill that tells the receiver what the payment is for. You type it in instead of a message, *viesti*.
+forms: genitive = viitenumeron; partitive = viitenumeroa; illative = viitenumeroon
+ex: Laskussa ei ole viitenumeroa. | Laskussa ei oo viitenumeroa. | There’s no reference number on the bill.
+> typed | Laskussa ei ole ___. | viitenumeroa | viitenumero
+no: viitenumero = After *ei ole* the thing that is missing is in the partitive.
+
+# erapaiva | eräpäivä | word | noun | B1.1 | due date
+nuance: The last day for paying a bill or returning a library book.
+forms: genitive = eräpäivän; partitive = eräpäivää; illative = eräpäivään
+ex: Maksa lasku viimeistään eräpäivänä. | Maksa lasku viimestään eräpäivänä. | Pay the bill on the due date at the latest.
+> typed | Maksa lasku viimeistään ___. | eräpäivänä | eräpäivä
+no: eräpäivällä = Days take *-nä*, as in *perjantaina* and *tänä päivänä*.
+no: eräpäivään = Good Finnish with another word: *eräpäivään mennessä*, by the due date.
+
+# lahimaksu | lähimaksu | word | noun | A2.2 | contactless payment
+nuance: Literally ‘near payment’: the card or phone is held close to the reader. Now and then the reader asks for the PIN as well.
+forms: genitive = lähimaksun; partitive = lähimaksua; illative = lähimaksuun
+ex: Käykö lähimaksu? | Käyks lähimaksu? | Can I pay contactless?
+> flip | Käykö lähimaksu? | Can I pay contactless?
+> typed | Maksoin ostokset ___. | lähimaksulla / lähimaksuna | lähimaksu
+no: lähimaksussa = The way you pay is in *-lla*, like *kortilla*.
+ex: Maksoin ostokset lähimaksulla. | Mä maksoin ostokset lähimaksulla. | I paid for the shopping by contactless.
+
+# tunnusluku | tunnusluku | word | noun | B1.1 | PIN
+nuance: The word on card readers and cash machines. In speech also *pin-koodi*.
+forms: genitive = tunnusluvun; partitive = tunnuslukua; illative = tunnuslukuun; gradation = k : v
+ex: Unohdin korttini tunnusluvun. | Mä unohdin mun kortin tunnusluvun. | I forgot the PIN of my card.
+> typed | Unohdin korttini ___. | tunnusluvun | tunnusluku
+no: tunnuslukun = In *luku* the *k* turns into *v* in a closed syllable: *luvun*.
+no: tunnuslukua = Forgetting is complete here, so the object is total.
+> flip
+
+# kateinen | käteinen | word | noun | A2.2 | cash
+nuance: From *käsi*, hand. Coins are *kolikot* and notes *setelit*.
+forms: genitive = käteisen; partitive = käteistä; illative = käteiseen
+ex: Maksan käteisellä. | Mä maksan käteisellä. | I’ll pay in cash.
+> typed | Maksan ___. | käteisellä | käteinen
+no: käteisessä = The way you pay is in *-llä*, like *kortilla*.
+> flip | Emme ota vastaan käteistä. | We don’t accept cash.
+ex: Emme ota vastaan käteistä. | Me ei oteta käteistä. | We don’t accept cash.
+
+# nostaa | nostaa | word | verb, type 1 | A2.2 | to withdraw (money); to lift
+nuance: Money can be ‘lifted’ from an account or a cash machine. In speech it also comes out of the wall: *nostaa rahaa seinästä*.
+forms: I, present = nostan; I, past = nostin
+ex: Nostin rahaa automaatista. | Mä nostin rahaa automaatista. | I withdrew some money from the cash machine.
+> typed | ___ rahaa automaatista. | nostin | nostaa, minä
+no: nousin = This is from *nousta*, to rise or to get up.
+no: nostan = This is the present. The gloss is in the past.
+
+# saastaa | säästää | word | verb, type 1 | A2.2 | to save (money, time, energy)
+nuance: To rescue is *pelastaa*, and to save a file is *tallentaa*.
+forms: I, present = säästän; I, past = säästin
+ex: Säästämme rahaa matkaa varten. | Me säästetään rahaa matkaa varten. | We’re saving money for a trip.
+> typed | ___ rahaa matkaa varten. | säästämme | säästää, me
+no: säästetään = In speech this goes with *me*. The standard form ends in *-mme*.
+no: säästymme = This is from *säästyä*, to be saved or spared.
+
+# kirjasto | kirjasto | word | noun | A2.1 | library
+nuance: Public libraries are free of charge and open to everybody. The card is *kirjastokortti*.
+forms: genitive = kirjaston; partitive = kirjastoa; illative = kirjastoon
+ex: Lainasin kirjan kirjastosta. | Mä lainasin kirjan kirjastosta. | I borrowed a book from the library.
+> typed | Lainasin kirjan ___. | kirjastosta | kirjasto
+no: kirjastolta = This ending goes with people: *lainasin kirjan ystävältä*. From inside a place it is *-sta*.
+
+# lainata | lainata | word | verb, type 4 | A2.2 | to borrow; to lend
+nuance: One verb for both directions. The other person’s ending tells which: *-lta* for borrowing, *-lle* for lending. A bank loan is *laina*.
+forms: I, present = lainaan; I, past = lainasin
+ex: Voinko lainata kynää? | Voinks mä lainata kynää? | Could I borrow a pen?
+> typed | Lainasin pyörän ___. | naapurille / naapurilleni | naapuri | I lent the bicycle to a neighbour.
+no: naapurilta = Good Finnish, but then you were the borrower: ‘from a neighbour’.
+ex: Lainasin pyörän naapurille. | Mä lainasin pyörän naapurille. | I lent the bicycle to a neighbour.
+> flip | Lainasin pyörän naapurilta. | I borrowed the bicycle from a neighbour.
+ex: Lainasin pyörän naapurilta. | Mä lainasin pyörän naapurilta. | I borrowed the bicycle from a neighbour.
+
+# uusia | uusia | word | verb, type 1 | B1.1 | to renew
+nuance: Loans, a passport, a prescription, a season ticket. It looks the same as the partitive plural of *uusi*: *uusia kirjoja*, new books.
+forms: I, present = uusin; I, past = uusin
+ex: Uusin lainat eilen. | Mä uusin lainat eilen. | I renewed my loans yesterday.
+> typed | ___ lainat eilen. | uusin | uusia, minä
+is: past_imperfective
+no: uudistin = This is from *uudistaa*, to reform or to modernise.
+> flip | Voiko lainat uusia verkossa? | Can the loans be renewed online?
+ex: Voiko lainat uusia verkossa? | Voiks lainat uusia netissä? | Can the loans be renewed online?
+
+# vuoronumero | vuoronumero | word | noun | A2.2 | queue number
+nuance: Pharmacies, banks and public offices often have a machine by the door that gives you one. Your turn comes when the number is on the screen.
+forms: genitive = vuoronumeron; partitive = vuoronumeroa; illative = vuoronumeroon
+ex: Ota vuoronumero. | - | Take a queue number.
+> typed | Ota ___. | vuoronumero | vuoro, numero
+lemma: vuoronumero
+no: vuoronumeron = After an imperative such as *ota* the total object stays in the basic form.
+> flip
+
+# virasto | virasto | word | noun | B1.1 | public office, government agency
+nuance: The place where officials work. The person who serves you is *virkailija*. *Viranomainen* is an authority: the office itself, or an official with the power to decide. An ordinary office is *toimisto*.
+forms: genitive = viraston; partitive = virastoa; illative = virastoon
+ex: Soitin virastoon aamulla. | Mä soitin virastoon aamulla. | I rang the office in the morning.
+> typed | Soitin ___ aamulla. | virastoon | virasto
+no: virastolle = A person you ring is in *-lle*. A place or an office is usually in the illative: *soitin virastoon*.
+no: virastossa = This would be where you were when you rang.
+> flip
+
+# lomake | lomake | word | noun | A2.2 | form (to fill in)
+nuance: You fill it in, *täyttää*, and hand it in, *jättää* or *palauttaa*. An application is *hakemus*.
+forms: genitive = lomakkeen; partitive = lomaketta; illative = lomakkeeseen; gradation = k : kk
+ex: Täytin lomakkeen verkossa. | Mä täytin lomakkeen netissä. | I filled in the form online.
+> typed | Täytin ___ verkossa. | lomakkeen | lomake
+no: lomakeen = Before most endings the word is *lomakkee-*, with a long *kk*.
+no: lomaketta = The partitive would leave it unfinished: ‘I was filling in the form’.
+> flip | Täytä lomake. | Fill in the form.
+ex: Täytä lomake. | - | Fill in the form.
+
+# henkilollisyystodistus | henkilöllisyystodistus | word | noun | B1.2 | proof of identity, ID
+nuance: A passport or an identity card, for instance. In speech nearly everybody says *henkkarit*, in the plural.
+spoken: henkkarit
+forms: genitive = henkilöllisyystodistuksen; partitive = henkilöllisyystodistusta; illative = henkilöllisyystodistukseen
+ex: Onko sinulla henkilöllisyystodistus mukana? | Onks sulla henkkarit mukana? | Do you have your ID with you?
+> flip
+> typed | Minulla ei ole ___ mukana. | henkilöllisyystodistusta / henkilöllisyystodistustani | henkilöllisyystodistus
+no: henkilöllisyystodistus = After *ei ole* the thing you lack is in the partitive.
+no: henkkareita = Good spoken Finnish. The card asks for the official word.
+ex: Minulla ei ole henkilöllisyystodistusta mukana. | Mulla ei oo henkkareita mukana. | I don’t have my ID with me.
+
+# asioida | asioida | word | verb, type 2 | B1.2 | to do business, to deal with an office or a shop
+nuance: From *asia*, a matter. For everything you do as a customer: asking, paying, handing in papers.
+forms: I, present = asioin; I, past = asioin
+ex: Voiko täällä asioida englanniksi? | Voiks täällä asioida englanniks? | Can I be served in English here?
+> typed | Voiko täällä ___ englanniksi? | asioida | asia, verbi
+lemma: asioida
+is: A-infinitive
+no: puhua = Good Finnish, ‘to speak’. The card asks for the verb made from *asia*.
+> flip
+
+# paljonko-maksaa | Paljonko tämä maksaa? | phrase | - | A1.2 | How much does this cost?
+nuance: *Mitä tämä maksaa?* is just as common.
+spoken: Paljonks tää maksaa?
+ex: Paljonko tämä maksaa? | Paljonks tää maksaa? | How much does this cost?
+> flip
+> typed | Paljonko nämä ___? | maksavat | maksaa
+no: maksaa = Right in speech: *paljonks nää maksaa?* In the standard language the plural *nämä* takes *-vat*.
+ex: Paljonko nämä maksavat? | Paljonks nää maksaa? | How much do these cost?
+
+# saisinko-kuitin | Saisinko kuitin? | phrase | - | A2.1 | Could I have the receipt?
+nuance: *Saisinko* is the polite opening for asking for things at a counter. It needs no word for ‘please’.
+spoken: Saisinks mä kuitin?
+ex: Saisinko kuitin? | Saisinks mä kuitin? | Could I have the receipt?
+> typed | ___ kuitin? | saisinko | saada, minä
+no: saanko = Good Finnish, and a little more direct, ‘can I have’. The gloss says ‘could’, so it is the conditional.
+no: saisitko = This is the form for *sinä*.
+
+# tuleeko-muuta | Tuleeko muuta? | phrase | - | A2.1 | Anything else?
+nuance: What you hear at a counter when one thing has been handed over. *Siinä kaikki* means ‘that’s all’.
+spoken: Tuleeks muuta?
+ex: Tuleeko muuta? | Tuleeks muuta? | Anything else?
+> flip
+> typed | Ei ___, kiitos. | muuta | muu
+no: muu = With *ei* the thing that is not wanted is in the partitive.
+ex: Ei muuta, kiitos. | - | Nothing else, thank you.
+
+# katselen-vain | Katselen vain | phrase | - | A2.1 | I’m just looking
+nuance: The answer to *voinko auttaa?* in a shop. *Katsella* is to look around without hurry, from *katsoa*.
+spoken: Mä vaan kattelen
+ex: Katselen vain, kiitos. | Mä vaan kattelen, kiitos. | I’m just looking, thanks.
+> flip
+> typed | ___ vain, kiitos. | katselen | katsella, minä
+no: katson = Good Finnish, and heard in shops too. It comes from *katsoa*, and the card asks for *katsella*.
+no: katsellen = This means ‘looking, by looking’. The form for *minä* has one *l*.
+
+# voinko-sovittaa | Voinko sovittaa tätä? | phrase | - | A2.1 | Can I try this on?
+nuance: For several things or a pair of shoes, *näitä*.
+spoken: Voinks mä sovittaa tätä?
+ex: Voinko sovittaa tätä? | Voinks mä sovittaa tätä? | Can I try this on?
+> typed | Voinko sovittaa ___? | tätä | tämä
+no: tämän = Trying something on only tests it, so the object is in the partitive.
+no: tässä = This is ‘here, in this’: *voinko sovittaa tässä?* would ask about the place.
+> flip | Voinko sovittaa näitä? | Can I try these on?
+ex: Voinko sovittaa näitä? | Voinks mä sovittaa näitä? | Can I try these on?
+
+# onko-isompana | Onko tätä isompana? | phrase | - | B1.1 | Do you have this in a bigger size?
+nuance: Size and colour stand in *-na*: *pienempänä*, smaller, *mustana*, in black. The thing itself is in the partitive.
+spoken: Onks tätä isompana?
+ex: Onko tätä isompana? | Onks tätä isompana? | Do you have this in a bigger size?
+> flip
+> typed | Onko tätä ___? | mustana | musta
+no: mustassa = English says ‘in black’, but the form in which a thing is sold is in *-na*.
+no: mustaa = This agrees with *tätä* and would ask whether there is any of ‘this black’. ‘In black’ is *-na*.
+ex: Onko tätä mustana? | Onks tätä mustana? | Do you have this in black?
+
+# haluaisin-palauttaa | Haluaisin palauttaa tämän | phrase | - | A2.2 | I’d like to return this
+nuance: You can add the reason: *se on väärää kokoa*, it is the wrong size. For most things ordered online the law gives a right to cancel. If a thing bought in a shop has no fault, it is up to the shop to take it back.
+spoken: Mä haluisin palauttaa tän
+ex: Haluaisin palauttaa tämän. | Mä haluisin palauttaa tän. | I’d like to return this.
+> typed | Haluaisin palauttaa ___. | tämän | tämä
+no: tätä = The whole thing goes back, so the object is total: *-n*.
+> flip | Se on väärää kokoa. | It’s the wrong size.
+ex: Se on väärää kokoa. | - | It’s the wrong size.
+
+# tilapaisesti-loppu | tilapäisesti loppu | phrase | - | B1.1 | temporarily out of stock
+nuance: A note on an empty shelf or a web page. *Loppu* here means that there is none left. *Loppuunmyyty*, sold out, is also said of concerts.
+ex: Tuote on tilapäisesti loppu. | ~ Tää on just nyt loppu. | The product is temporarily out of stock.
+> flip
+> typed | Tuote on ___ loppu. | tilapäisesti | tilapäinen
+no: tilapäinen = This is the adjective, for a noun: *tilapäinen osoite*, a temporary address. Here you need the adverb in *-sti*.
+
+# kenen-vuoro | Kenen vuoro on? | phrase | - | A2.1 | Whose turn is it?
+nuance: The answer is *minun*, in speech *mun*. At a counter without queue numbers you may hear *kuka on seuraava?*, who’s next?
+ex: Kenen vuoro on? | - | Whose turn is it?
+> typed | ___ vuoro on? | kenen | kuka
+lemma: ken
+form: *kuka*, genitive
+no: kenellä = Good Finnish the other way round, *kenellä on vuoro?* Before *vuoro on* it is the genitive.
+no: kuka = The turn belongs to somebody, so the person is in the genitive.
+> flip
+
+# tyonna | Työnnä | phrase | - | A2.1 | Push (on a door)
+nuance: The other side says *vedä*, pull. The verbs are *työntää* and *vetää*.
+ex: Työnnä ovea. | - | Push the door.
+> flip | Vedä | Pull (on a door)
+ex: Vedä ovea. | - | Pull the door.
+> typed | ___ ovea. | työnnä | työntää, sinä
+no: työntä = The imperative has the weak grade: *nt* becomes *nn*.
+no: vedä = This is ‘pull’, on the other side of the door.

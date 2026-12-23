@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit",
+        "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PROJECT_DIR}/.claude/hooks/scope-guard.mjs\"", "timeout": 10 }]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PROJECT_DIR}/.claude/hooks/verify.mjs\" edit", "timeout": 120 }]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "srs-engine-engineer|ai-capture-engineer|ui-craft-engineer|finnish-linguist-architect",
+        "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PROJECT_DIR}/.claude/hooks/verify.mjs\" full", "timeout": 300 }]
+      }
+    ]
+  }
+}

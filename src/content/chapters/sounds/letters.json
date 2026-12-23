@@ -1,0 +1,1102 @@
+{
+  "key": "fi.sounds.letters",
+  "domain": "sounds",
+  "title": "Letters, stress and syllables",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "Finnish spelling follows the sound closely. A letter has nearly the same value wherever it stands, so once you know the values you can read any word aloud, even one you have never seen. The stress adds nothing to learn: it falls on the first syllable. Most of the work is in a few vowels that English does not have.",
+    "sections": [
+      {
+        "heading": "The letters that need attention",
+        "text": "Most letters are close to what an English reader expects. The ones below are not. *Ä* and *ö* are letters of their own and not *a* and *o* with an accent, and they stand at the end of the alphabet, after *z* and *å*. *K*, *p* and *t* have no puff of air after them.",
+        "examples": [
+          {
+            "standard": "Hyvää yötä!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Good night!"
+          }
+        ],
+        "table": {
+          "caption": "Letters to learn first",
+          "columns": [
+            {
+              "title": "Letter",
+              "lang": "fi"
+            },
+            {
+              "title": "Sound",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "a",
+              "as in ‘father’, but short",
+              "kala",
+              "fish"
+            ],
+            [
+              "ä",
+              "as in ‘cat’",
+              "pää",
+              "head"
+            ],
+            [
+              "ö",
+              "as in ‘bird’, with rounded lips",
+              "yö",
+              "night"
+            ],
+            [
+              "y",
+              "say ‘ee’ and round your lips",
+              "kyllä",
+              "yes"
+            ],
+            [
+              "u",
+              "as in ‘put’, lips well rounded",
+              "suu",
+              "mouth"
+            ],
+            [
+              "j",
+              "as in ‘yes’",
+              "joulu",
+              "Christmas"
+            ],
+            [
+              "r",
+              "rolled with the tip of the tongue",
+              "ruoka",
+              "food"
+            ],
+            [
+              "h",
+              "heard before a consonant too",
+              "lahti",
+              "bay"
+            ],
+            [
+              "å",
+              "as in ‘or’, only in Swedish names",
+              "Åbo",
+              "Turku in Swedish"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Stress and syllables",
+        "text": "Stress is on the first syllable, in loans too: *banaani*, *hotelli*, *Helsinki*. In a longer word every second syllable or so gets a lighter beat. A compound keeps a beat at the start of each part: *rautatieasema* is said as *rautatie* and *asema*. A new syllable begins before a consonant that has a vowel right after it, so two consonants in the middle of a word are divided between two syllables.",
+        "examples": [
+          {
+            "standard": "Missä hotelli on?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Where is the hotel?"
+          }
+        ],
+        "table": {
+          "caption": "Words cut into syllables",
+          "columns": [
+            {
+              "title": "Word",
+              "lang": "fi"
+            },
+            {
+              "title": "Syllables",
+              "lang": "en"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "kala",
+              "ka-la",
+              "fish"
+            ],
+            [
+              "kukka",
+              "kuk-ka",
+              "flower"
+            ],
+            [
+              "talvi",
+              "tal-vi",
+              "winter"
+            ],
+            [
+              "elokuva",
+              "e-lo-ku-va",
+              "film"
+            ],
+            [
+              "banaani",
+              "ba-naa-ni",
+              "banana"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Letters from other languages",
+        "text": "*B*, *f*, *g*, *c*, *w*, *x* and *z* appear in loans and names. *B* and *g* are often said close to *p* and *k*, so *bussi* can sound like *pussi*, a bag. *D* belongs to Finnish words too, but only inside them: *lehdet*, *pöydällä*.",
+        "examples": [
+          {
+            "standard": "Bussi tulee.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bus is coming."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.length",
+        "why": "Here the question is which sound a letter is. There it is how long the sound lasts."
+      },
+      {
+        "key": "fi.sounds.harmony",
+        "why": "*Ä*, *ö* and *y* are separate letters. That chapter shows which vowels may share a word."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.letters.vaara",
+      "kind": "word",
+      "lemma": "väärä",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "wrong",
+      "detail": {
+        "nuance": "*Vaara* is danger. Both vowels change, because *a* and *ä* do not mix in one word.",
+        "spoken": "väärä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "väärän"
+          },
+          {
+            "label": "partitive",
+            "form": "väärää"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä on väärä bussi.",
+            "spoken": "Tää on väärä bussi.",
+            "regional": null,
+            "gloss": "This is the wrong bus."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Tämä on ___ bussi.",
+            "cue": null,
+            "gloss": "This is the wrong bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väärä",
+            "accept": [
+              "väärä"
+            ],
+            "reject": [
+              {
+                "text": "vaara",
+                "reason": "With the dots left out this is a noun: danger."
+              }
+            ],
+            "lemma": "väärä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*väärä*, basic form",
+            "note": {
+              "text": "*Ä* is said at the front of the mouth, like the vowel of ‘cat’. *A* is further back. The dots change the word.",
+              "contrast": {
+                "a": "väärä",
+                "aGloss": "wrong",
+                "b": "vaara",
+                "bGloss": "danger"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä on väärä bussi.",
+                "spoken": "Tää on väärä bussi.",
+                "regional": null,
+                "gloss": "This is the wrong bus."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "vaara",
+              "väärä"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaara",
+            "accept": [
+              "vaara"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Vaara* has the back vowel *a*, twice.",
+              "contrast": {
+                "a": "vaara",
+                "aGloss": "danger",
+                "b": "väärä",
+                "bGloss": "wrong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Metsässä on vaara.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is danger in the forest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.syy",
+      "kind": "word",
+      "lemma": "syy",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "reason",
+      "detail": {
+        "nuance": "*Suu* is a mouth. In both words the lips are rounded, but for *y* the tongue is in front.",
+        "spoken": "syy",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "syyn"
+          },
+          {
+            "label": "partitive",
+            "form": "syytä"
+          },
+          {
+            "label": "illative",
+            "form": "syyhyn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä on syy?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What is the reason?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Mikä on ___?",
+            "cue": null,
+            "gloss": "What is the reason?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syy",
+            "accept": [
+              "syy"
+            ],
+            "reject": [
+              {
+                "text": "suu",
+                "reason": "With *u* this is a mouth."
+              }
+            ],
+            "lemma": "syy",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*syy*, basic form",
+            "note": {
+              "text": "Say a long ‘ee’ and round your lips without moving the tongue. That is *yy*.",
+              "contrast": {
+                "a": "syy",
+                "aGloss": "reason",
+                "b": "suu",
+                "bGloss": "mouth"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä on syy?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What is the reason?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "suu",
+              "syy"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suu",
+            "accept": [
+              "suu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The long *uu* is made at the back of the mouth, *yy* at the front.",
+              "contrast": {
+                "a": "suu",
+                "aGloss": "mouth",
+                "b": "syy",
+                "bGloss": "reason"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suu on kiinni.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The mouth is closed."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.yo",
+      "kind": "word",
+      "lemma": "yö",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "night",
+      "detail": {
+        "nuance": "*Yö* holds two of the new vowels, and they glide into each other in one syllable.",
+        "spoken": "yö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yön"
+          },
+          {
+            "label": "partitive",
+            "form": "yötä"
+          },
+          {
+            "label": "illative",
+            "form": "yöhön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hyvää yötä!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Good night!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hyvää ___!",
+            "cue": "yö",
+            "gloss": "Good night!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yötä",
+            "accept": [
+              "yötä"
+            ],
+            "reject": [
+              {
+                "text": "yö",
+                "reason": "Greetings with *hyvää* have the noun in the partitive, *yötä*."
+              },
+              {
+                "text": "työtä",
+                "reason": "With a *t* in front this is work."
+              }
+            ],
+            "lemma": "yö",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*yö*, partitive",
+            "note": {
+              "text": "*Yö* is one syllable. Start with *y* and open towards *ö*.",
+              "contrast": {
+                "a": "yö",
+                "aGloss": "night",
+                "b": "työ",
+                "bGloss": "work"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hyvää yötä!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Good night!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "työ",
+              "tuo"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "työ",
+            "accept": [
+              "työ"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The *-yö-* of *työ* and the *-uo-* of *tuo* are the same movement, one in the front of the mouth and one in the back.",
+              "contrast": {
+                "a": "työ",
+                "aGloss": "work",
+                "b": "tuo",
+                "bGloss": "that"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Työ on kivaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Work is fun."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.joulu",
+      "kind": "word",
+      "lemma": "joulu",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Christmas",
+      "detail": {
+        "nuance": "*J* is the first sound of ‘yes’, never of ‘jam’.",
+        "spoken": "joulu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "joulun"
+          },
+          {
+            "label": "partitive",
+            "form": "joulua"
+          },
+          {
+            "label": "illative",
+            "form": "jouluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hyvää joulua!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Merry Christmas!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hyvää ___!",
+            "cue": "joulu",
+            "gloss": "Merry Christmas!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "joulua",
+            "accept": [
+              "joulua"
+            ],
+            "reject": [
+              {
+                "text": "joulu",
+                "reason": "Greetings with *hyvää* have the noun in the partitive, *joulua*."
+              },
+              {
+                "text": "youlua",
+                "reason": "The letter for this sound is *j*. *Y* is a vowel in Finnish."
+              }
+            ],
+            "lemma": "joulu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*joulu*, partitive",
+            "note": {
+              "text": "*J* is said like the *y* of ‘yes’, and *-ou-* as two short vowels in one beat.",
+              "contrast": {
+                "a": "joulu",
+                "aGloss": "Christmas",
+                "b": "jo",
+                "bGloss": "already"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hyvää joulua!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Merry Christmas!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.lehti",
+      "kind": "word",
+      "lemma": "lehti",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "newspaper, magazine; leaf",
+      "detail": {
+        "nuance": "The *h* is breathed out clearly before the *t*. *Letti*, without it, is a plait.",
+        "spoken": "lehti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lehden"
+          },
+          {
+            "label": "partitive",
+            "form": "lehteä"
+          },
+          {
+            "label": "illative",
+            "form": "lehteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Luen lehteä.",
+            "spoken": "Mä luen lehtee.",
+            "regional": null,
+            "gloss": "I’m reading a newspaper."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "lehti",
+              "letti"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lehti",
+            "accept": [
+              "lehti"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*H* before a consonant is a real sound and has to be heard: *lehti*, *lahti*, *kahvi*.",
+              "contrast": {
+                "a": "lehti",
+                "aGloss": "newspaper",
+                "b": "letti",
+                "bGloss": "plait"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lehti on pöydällä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The newspaper is on the table."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Luen ___.",
+            "cue": "lehti",
+            "gloss": "I’m reading a newspaper."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lehteä",
+            "accept": [
+              "lehteä"
+            ],
+            "reject": [
+              {
+                "text": "lettiä",
+                "reason": "Without the *h* this is a plait."
+              },
+              {
+                "text": "lehden",
+                "reason": "This would be reading the whole paper through. The reading is still going on."
+              }
+            ],
+            "lemma": "lehti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lehti*, partitive",
+            "note": {
+              "text": "The word has *h* and one *t*. Reading that is still going on takes the partitive, *lehteä*.",
+              "contrast": {
+                "a": "Luen lehteä.",
+                "aGloss": "I’m reading a newspaper.",
+                "b": "Luen lehden.",
+                "bGloss": "I’ll read the newspaper."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luen lehteä.",
+                "spoken": "Mä luen lehtee.",
+                "regional": null,
+                "gloss": "I’m reading a newspaper."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.banaani",
+      "kind": "word",
+      "lemma": "banaani",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "banana",
+      "detail": {
+        "nuance": null,
+        "spoken": "banaani",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "banaanin"
+          },
+          {
+            "label": "partitive",
+            "form": "banaania"
+          },
+          {
+            "label": "illative",
+            "form": "banaaniin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syön banaanin.",
+            "spoken": "Mä syön banaanin.",
+            "regional": null,
+            "gloss": "I’ll eat a banana."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the syllable",
+            "text": "Which syllable of *banaani* has the stress?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ba",
+              "naa",
+              "ni"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "ba",
+            "accept": [
+              "ba"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The first, as in Finnish words generally. The second syllable is longer, but length is not stress.",
+              "contrast": {
+                "a": "banaani",
+                "aGloss": "stress on the first of three",
+                "b": "hotelli",
+                "bGloss": "stress on the first of three",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syön banaanin.",
+                "spoken": "Mä syön banaanin.",
+                "regional": null,
+                "gloss": "I’ll eat a banana."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "banaani",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "banana",
+            "accept": [
+              "banana"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The first syllable is stressed, and the *aa* after it is long.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Syön banaanin.",
+                "spoken": "Mä syön banaanin.",
+                "regional": null,
+                "gloss": "I’ll eat a banana."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.elokuva",
+      "kind": "word",
+      "lemma": "elokuva",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "film",
+      "detail": {
+        "nuance": "A compound of *elo*, ‘life’, and *kuva*, ‘picture’.",
+        "spoken": "leffa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "elokuvan"
+          },
+          {
+            "label": "partitive",
+            "form": "elokuvaa"
+          },
+          {
+            "label": "illative",
+            "form": "elokuvaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Elokuva alkaa nyt.",
+            "spoken": "Leffa alkaa nyt.",
+            "regional": null,
+            "gloss": "The film is starting now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the right division",
+            "text": "How is *elokuva* cut into syllables?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "e-lo-ku-va",
+              "el-ok-uv-a",
+              "elo-ku-va"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "e-lo-ku-va",
+            "accept": [
+              "e-lo-ku-va"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A single consonant goes with the vowel after it, so each of *l*, *k* and *v* starts a syllable.",
+              "contrast": {
+                "a": "elokuva",
+                "aGloss": "four syllables",
+                "b": "kukka",
+                "bGloss": "two syllables",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Elokuva alkaa nyt.",
+                "spoken": "Leffa alkaa nyt.",
+                "regional": null,
+                "gloss": "The film is starting now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.letters.rautatieasema",
+      "kind": "word",
+      "lemma": "rautatieasema",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "railway station",
+      "detail": {
+        "nuance": "*Rauta* is iron, *tie* a road and *asema* a station. In speech *asema* alone is usual when the meaning is clear.",
+        "spoken": "asema",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rautatieaseman"
+          },
+          {
+            "label": "partitive",
+            "form": "rautatieasemaa"
+          },
+          {
+            "label": "illative",
+            "form": "rautatieasemaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Missä on rautatieasema?",
+            "spoken": "Missä asema on?",
+            "regional": null,
+            "gloss": "Where is the railway station?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "rautatieasema",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "railway station",
+            "accept": [
+              "railway station"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The main stress is on *rau-*. Each part, *rauta*, *tie* and *asema*, begins with a beat of its own.",
+              "contrast": {
+                "a": "rautatie",
+                "aGloss": "railway",
+                "b": "asema",
+                "bGloss": "station"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Missä on rautatieasema?",
+                "spoken": "Missä asema on?",
+                "regional": null,
+                "gloss": "Where is the railway station?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

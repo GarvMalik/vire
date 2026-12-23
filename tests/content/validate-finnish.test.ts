@@ -1,0 +1,161 @@
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+import { describe as line, validateContent, variants, words } from '../../scripts/validate-finnish'
+import { loadAnalyzer, type FinnishAnalyzer } from '../../src/lib/nlp/finnish-analyzer'
+import type { Chapter, ContentNote, Manifest, Pack } from '../../src/lib/shared/content'
+
+let analyzer: FinnishAnalyzer
+const made: string[] = []
+beforeAll(async () => {
+  analyzer = await loadAnalyzer()
+})
+afterAll(() => made.forEach((dir) => rmSync(dir, { recursive: true, force: true })))
+
+const supplied = { source: 'test', licence: 'test', reviewStatus: 'reviewed' as const, doubt: null }
+const example = { standard: 'Kirja on pöydällä.', spoken: 'Kirja on pöydäl.', regional: 'Kirja on pöyrällä.', gloss: null }
+
+const note = (key: string): ContentNote => ({
+  key,
+  kind: 'word',
+  lemma: 'pöytä',
+  pos: 'noun',
+  cefr: 'A1.1',
+  gloss: 'table',
+  detail: { nuance: 'The adessive *-lla* takes *t→d*.', spoken: 'pöytä', forms: [{ label: 'genitive', form: 'pöydän' }], examples: [example], strength: null, register: null, collocations: [], near: [] },
+  cards: [
+    {
+      mode: 'typed',
+      prompt: { lang: 'fi', instruction: 'Type the missing form', text: 'Kirja on ___.', cue: 'pöytä', gloss: 'The book is on the table.' },
+      answer: {
+        lang: 'fi', display: 'pöydällä', accept: ['pöydällä'], reject: [{ text: 'pöytällä', reason: 'The syllable is closed.' }],
+        lemma: 'pöytä', features: { SIJAMUOTO: 'ulkoolento', NUMBER: 'singular' }, form: '*pöytä*, adessive', note: null, examples: [example],
+      },
+    },
+  ],
+  ...supplied,
+})
+
+type Fixture = { manifest: Manifest; chapter: Chapter; pack: Pack; extra: Record<string, unknown> }
+const fixture = (): Fixture => ({
+  manifest: {
+    chapters: [{ key: 'fi.nouns.test', domain: 'nouns', title: 'Test', cefr: 'A1.1' }],
+    packs: [{ key: 'fi.pack.test', track: 'fi', title: 'Test pack', items: 1 }],
+  },
+  chapter: {
+    key: 'fi.nouns.test', domain: 'nouns', title: 'Test', cefr: 'A1.1',
+    body: { idea: 'An idea about *pöytä*.', sections: [{ heading: 'One', text: 'Text.', examples: [example], table: { caption: 'T', columns: [{ title: 'Form', lang: 'fi' }, { title: 'Case', lang: 'en' }], rows: [['pöydä|llä', 'adessive']] } }], confusedWith: [] },
+    notes: [1, 2, 3, 4, 5, 6].map((n) => note(`fi.nouns.test.n${n}`)),
+    ...supplied,
+  },
+  pack: { key: 'fi.pack.test', track: 'fi', title: 'Test pack', intro: 'Intro.', notes: [note('fi.test.one')] },
+  extra: {},
+})
+
+function run(change: (f: Fixture) => void = () => {}, complete = false) {
+  const f = fixture()
+  change(f)
+  const dir = mkdtempSync(join(tmpdir(), 'vire-content-'))
+  made.push(dir)
+  mkdirSync(join(dir, 'chapters/nouns'), { recursive: true })
+  mkdirSync(join(dir, 'packs'))
+  const files = { 'manifest.json': f.manifest, 'confusion.json': [], 'chapters/nouns/test.json': f.chapter, 'packs/test.json': f.pack, ...f.extra }
+  for (const [name, value] of Object.entries(files)) writeFileSync(join(dir, name), JSON.stringify(value))
+  const report = validateContent(dir, analyzer, { complete })
+  return { ...report, text: report.problems.map(line).join('\n') }
+}
+const first = (f: Fixture) => f.chapter.notes[0] as ContentNote
+const card = (f: Fixture) => first(f).cards[0] as ContentNote['cards'][number]
+
+describe('the content check', () => {
+  it('REQ-026 passes good content', () => {
+    expect(run().text).toBe('')
+  })
+
+  it('REQ-010 names the file, the place and the word it does not know', () => {
+    const { text } = run((f) => {
+      first(f).detail.examples = [{ ...example, standard: 'Kirja on pöytällä.', spoken: null, regional: null }]
+    })
+    expect(text).toContain('chapters/nouns/test.json notes.0 (fi.nouns.test.n1).detail.examples.0.standard: “pöytällä”')
+  })
+
+  it.each<[string, (f: Fixture) => void, string]>([
+    ['marks in an example', (f) => void (first(f).detail.examples = [{ ...example, standard: 'Kirja on *pöydällä*.' }]), 'shown as it is'],
+    ['marks in an answer', (f) => void (card(f).answer.display = '*pöydällä*'), 'shown as it is'],
+    ['a table cell', (f) => void (f.chapter.body.sections[0]!.table!.rows = [['pöytä|llä', 'x']]), '“pöytällä”'],
+    ['a marked form', (f) => void (f.chapter.body.idea = 'See *pöytällä*.'), '“pöytällä”'],
+    ['a principal part', (f) => void (first(f).detail.forms = [{ label: 'genitive', form: 'pöytän' }]), '“pöytän”'],
+    ['wrong features', (f) => void (card(f).answer.features = { SIJAMUOTO: 'sisaolento' }), 'does not read this as pöytä'],
+    ['no lemma', (f) => void (card(f).answer.lemma = null), 'needs the lemma and features'],
+    ['a gap not in the examples', (f) => void (card(f).prompt.text = 'Lasi on ___.'), 'not among the card’s examples'],
+    ['a reject that is accepted', (f) => void card(f).answer.reject.push({ text: 'Pöydällä', reason: 'x' }), 'rejected and also accepted'],
+    ['an answer in the gloss', (f) => void (card(f).prompt.gloss = 'It is pöydällä.'), 'the answer is visible'],
+    ['an unexplained spoken form', (f) => void (first(f).detail.examples = [{ ...example, spoken: 'Kirja on tuolilla.' }]), '“tuolilla”: no spoken rule'],
+    ['an unexplained regional form', (f) => void (first(f).detail.examples = [{ ...example, regional: 'Kirja on lauralla.' }]), 'no regional rule'],
+    ['no spoken form', (f) => void (first(f).detail.spoken = null), 'needs its spoken form'],
+    ['a doubt missing', (f) => void (first(f).reviewStatus = 'needs-review'), 'needs-review without a doubt'],
+    ['no licence', (f) => void (first(f).licence = ''), 'licence'],
+    ['too few notes', (f) => void f.chapter.notes.splice(0, 1), 'notes'],
+    ['a duplicate key', (f) => void (f.pack.notes = [note('fi.nouns.test.n1')]), 'duplicate key'],
+    ['the same word twice in the packs', (f) => void (f.pack.notes = [note('fi.pack.a'), note('fi.pack.b')]), 'already in the packs'],
+    ['a title unlike the manifest', (f) => void (f.chapter.title = 'Other'), 'differs from the manifest'],
+    ['an unknown chapter', (f) => void f.chapter.body.confusedWith.push({ key: 'fi.nouns.none', why: 'x' }), 'unknown chapter key'],
+  ])('REQ-022 fails on %s', (_name, change, message) => {
+    expect(run(change).text).toContain(message)
+  })
+
+  it('REQ-010 a reworded spoken line is checked word by word, not against the standard line', () => {
+    const line = (reworded: boolean, spoken = 'Se on varmaan kotona.') =>
+      run((f) => void (first(f).detail.examples = [{ standard: 'Hän lienee talossa.', spoken, regional: null, gloss: null, ...(reworded ? { reworded } : {}) }])).text
+    expect(line(false)).toContain('varmaan')
+    expect(line(true)).not.toContain('varmaan')
+    expect(line(true, 'Se on blorf.')).toContain('blorf')
+  })
+
+  it('REQ-010 takes a reviewed exception and a listed spoken form', () => {
+    const report = run((f) => {
+      first(f).detail.examples = [{ standard: 'Minä näen blorbin.', spoken: 'Mä näen blorbin.', regional: null, gloss: null }]
+      f.extra['exceptions.json'] = [{ word: 'blorbin', reason: 'test', source: 'test' }, { word: 'unneeded', reason: 'test', source: 'test' }]
+      f.extra['spoken-forms.json'] = [{ form: 'mä', standard: 'minä', reason: 'pronoun' }]
+    })
+    expect(report.text).toBe('')
+    expect(report.unused).toEqual(['unneeded'])
+  })
+
+  it('REQ-010 lets speech leave out the lemma, and show a shorter accepted form in the gap', () => {
+    const report = run((f) => {
+      const answer = card(f).answer
+      Object.assign(answer, { register: 'spoken', accept: ['pöydällä', 'pöydäl'], lemma: null, features: null, examples: [{ ...example, regional: null }] })
+      f.extra['spoken-forms.json'] = [{ form: 'pöydäl', standard: 'pöydällä', reason: 'final vowel' }]
+    })
+    expect(report.text).toBe('')
+  })
+
+  it('REQ-026 lists what is missing, and fails on it only when asked to be complete', () => {
+    const more = (f: Fixture) => {
+      f.manifest.chapters.push({ key: 'fi.nouns.later', domain: 'nouns', title: 'Later', cefr: 'A2.1' })
+      f.manifest.packs[0]!.items = 5
+    }
+    const listed = run(more)
+    expect(listed.problems).toEqual([])
+    expect(listed.pending).toEqual(['chapter not written: fi.nouns.later', 'pack fi.pack.test: 1 of 5 items'])
+    expect(run(more, true).problems).toHaveLength(2)
+  })
+
+  it('REQ-026 passes on the supplied content', () => {
+    expect(validateContent('src/content', analyzer).problems.map(line)).toEqual([])
+  })
+
+  it('REQ-010 leaves endings, changes and sounds out of the word check', () => {
+    expect(words('-lla, t→d, kk : k, nuku- and pöydällä')).toEqual(['and', 'pöydällä'])
+  })
+
+  it('REQ-010 derives common spoken forms by rule, and regional ones only when asked', () => {
+    expect(variants('punainen').has('punanen')).toBe(true)
+    expect(variants('vikailmoituksen').has('vikailmotuksen')).toBe(true)
+    expect(variants('talossa').has('talos')).toBe(true)
+    expect(variants('pöydällä').has('pöyrällä')).toBe(false)
+    expect(variants('pöydällä', true).has('pöyrällä')).toBe(true)
+  })
+})

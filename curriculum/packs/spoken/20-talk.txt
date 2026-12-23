@@ -1,0 +1,435 @@
+key: fi.pack.spoken
+prefix: fi.spoken-words
+read: yes
+
+# joo | joo | word | particle | A1.3 | yes, yeah
+nuance: The ordinary yes in speech and in messages between people who know each other. Often the verb is said again after it. Said twice, *joo joo*, it is often impatient.
+ex: – Tuletko mukaan? – Tulen. | ~ – Tuutsä mukaan? – Joo, tuun. | – Are you coming along? – Yes, I am.
+> typed | – Tuutsä mukaan? – ___, tuun. | joo / juu / jep | j… | – Are you coming along? – Yes, I am.
+no: kyllä = Good Finnish, but firmer or more formal. The card asks for the everyday yes.
+reg: spoken
+form: everyday yes
+> flip | Joo joo, mä tuun ihan kohta. | Yeah, yeah, I’m coming in a minute. (a little impatient)
+ex: Tulen aivan kohta. | ~ Joo joo, mä tuun ihan kohta. | I’m coming in a minute.
+
+# okei | okei | word | particle | A1.3 | okay
+nuance: Accepts what was said or moves on to the next thing. *Selvä* does the same and is neutral.
+ex: Selvä, nähdään huomenna. | Okei, nähään huomenna. | Okay, see you tomorrow.
+> flip | Okei, nähään huomenna. | Okay, see you tomorrow.
+
+# ai-niin | ai niin | phrase | - | A2.2 | oh, that’s right (I’ve just remembered)
+nuance: The speaker has suddenly remembered something. In quick speech *ai nii*.
+ex: Ai niin, unohdin avaimet. | Ai nii, mä unohdin avaimet. | Oh, that’s right, I forgot the keys.
+> typed | ___, mä unohdin avaimet. | ai niin / ai nii | a… n…
+no: ai jaa = This receives news from someone else. Here the speaker remembers something.
+no: no niin = This starts or ends something. It does not say that you have remembered.
+reg: spoken
+form: phrase for remembering
+> flip
+
+# ai-jaa | ai jaa | phrase | - | B1.1 | oh, really; oh, I see
+nuance: Receives a piece of news. With a lively tone it shows interest, with a flat one it can sound as if you do not care. Also written *aijaa*.
+ex: – Hän muutti Ouluun. – Ai jaa, en tiennyt. | – Se muutti Ouluun. – Ai jaa, en tienny. | – He or she moved to Oulu. – Oh, really? I didn’t know.
+> flip | – Se muutti Ouluun. – Ai jaa, en tienny. | – He or she moved to Oulu. – Oh, really? I didn’t know.
+
+# ahaa | ahaa | word | interjection | B1.1 | ah, I see
+nuance: Something has become clear. *Ai jaa* only receives the news, while *ahaa* says that you now understand.
+ex: Ahaa, nyt ymmärrän. | Ahaa, nyt mä tajuun. | Ah, now I get it.
+> flip | Ahaa, nyt mä tajuun. | Ah, now I get it.
+
+# just | just | word | adverb | B1.1 | just, exactly
+nuance: Spoken for *juuri*, of time and of exactness: *just nyt*, right now, and *just niin*, exactly so. *Just joo* usually means the opposite of what it says.
+ex: Olin juuri lähdössä. | Mä olin just lähössä. | I was about to leave at that very moment.
+> typed | Mä olin ___ lähössä. | just | juuri, j…
+no: juuri = Good Finnish, and the neutral word. The card asks for the spoken one.
+no: justiin = Good spoken Finnish, a longer form of the same word. The card asks for *just*.
+reg: spoken
+form: spoken word for *juuri*
+> flip | Just joo. | Yeah, right. (I don’t believe you)
+ex: Enpä usko. | ~ Just joo. | Yeah, right.
+
+# tosi | tosi | word | adverb | A2.1 | really, very
+nuance: The common strengthener in speech, before an adjective or an adverb. The neutral word is *todella*. It is also a noun and adjective, ‘true’: *onko se totta?*
+ex: Elokuva oli todella hyvä. | Leffa oli tosi hyvä. | The film was really good.
+> typed | Leffa oli ___ hyvä. | tosi | todella, t…
+no: todella = Good Finnish, and the neutral word. The card asks for the spoken one.
+no: totta = This is ‘true’, as in *se on totta*. Before an adjective the word is *tosi*.
+reg: spoken
+form: spoken word for *todella*
+
+# ihan | ihan | word | adverb | A2.1 | quite, fairly; completely
+nuance: The next word decides. With mild praise it holds back: *ihan hyvä*, ‘quite good’. With a strong word it means ‘completely’: *ihan mahdoton*. The neutral word for the second sense is *aivan*.
+ex: Ruoka oli ihan hyvää. | - | The food was quite good.
+> flip | Ruoka oli ihan hyvää. | The food was quite good.
+> flip | Se on ihan mahdotonta. | It’s completely impossible.
+ex: Se on aivan mahdotonta. | Se on ihan mahdotonta. | It’s completely impossible.
+
+# ihan-sama | ihan sama | phrase | - | B1.1 | all the same; whatever
+nuance: With *mulle* it is a neutral ‘I don’t mind’. Alone, as an answer, it can sound like a rude ‘whatever’.
+ex: Minulle on aivan sama, mitä syömme. | Mulle on ihan sama, mitä me syödään. | I don’t mind what we eat.
+> flip | Mulle on ihan sama, mitä me syödään. | I don’t mind what we eat.
+> flip | Ihan sama. | Whatever. I don’t care.
+ex: Aivan sama. | Ihan sama. | Whatever.
+
+# vaan | vaan | word | adverb | B1.1 | only, just
+nuance: Speech says *vaan* where the standard language writes *vain*. In writing the two are kept apart, and people often mix them up.
+ex: Minulla on vain viisi euroa. | Mulla on vaan viis euroo. | I only have five euros.
+> typed | Mulla on ___ viis euroo. | vaan / vaa | vain
+no: vain = This is the standard form. The card asks for the spoken one.
+reg: spoken
+form: *vain*, spoken
+rule: In the standard language *vaan* means ‘but’ after a negative: not this but that. In speech the same form is also ‘only’.
+vs: Mulla on vaan viis euroo. | I only have five euros. | Ei tänään vaan huomenna. | Not today but tomorrow.
+
+# kai | kai | word | adverb | B1.1 | probably, I suppose
+nuance: A guess, and a less certain one than *varmaan*. It also makes a question hopeful: *Et kai sä oo kipee?*, ‘You’re not ill, are you?’
+ex: Hän on kai kotona. | Se on kai kotona. | I suppose he or she is at home.
+> flip | Se on kai kotona. | I suppose he or she is at home.
+> flip | Et kai sä oo kipee? | You’re not ill, are you?
+ex: Et kai ole kipeä? | Et kai sä oo kipee? | You’re not ill, are you?
+
+# varmaan | varmaan | word | adverb | A2.2 | probably
+nuance: It looks like *varma*, certain, but it is a guess. *Varmaankin* means the same. *Varmaan joo* is a lukewarm ‘probably, yes’.
+ex: Hän tulee luultavasti myöhemmin. | Se tulee varmaan myöhemmin. | He or she will probably come later.
+> typed | Se tulee ___ myöhemmin. | varmaan / varmaankin / varmaanki | v…
+no: varmasti = Of a plan this is ‘certainly’. The gloss has ‘probably’.
+no: vissiin = Good spoken Finnish with nearly the same meaning. The card asks for *varmaan*.
+reg: spoken
+form: ‘probably’
+rule: Of a plan or a promise, *varmasti* is certain and *varmaan* is a guess. *Varmasti* can also be a strong guess, ‘surely’: *hän on varmasti jo kotona*.
+vs: Se tulee varmaan. | He or she will probably come. | Se tulee varmasti. | He or she will certainly come.
+
+# kato | kato | word | particle | B1.1 | look; you see
+nuance: The spoken imperative of *katsoa*. Besides pointing at something, it starts an explanation, often with *ku*.
+ex: Katso, ulkona sataa lunta. | Kato, ulkona sataa lunta. | Look, it’s snowing outside.
+> flip | Kato, ulkona sataa lunta. | Look, it’s snowing outside.
+> flip | Kato ku mä en ehi tänään. | The thing is, I don’t have time today.
+ex: En nimittäin ehdi tänään. | ~ Kato ku mä en ehi tänään. | The thing is, I don’t have time today.
+
+# kuule | kuule | word | particle | B1.1 | listen, hey
+nuance: The imperative of *kuulla*, used to get the attention of one person you know before you say something. To several people, or politely, *kuulkaa*. The tone can be warm or stern.
+ex: Kuule, minulla on idea. | Kuule, mulla on idea. | Listen, I have an idea.
+> flip | Kuule, mulla on idea. | Listen, I have an idea.
+
+# oikeesti | oikeesti | word | adverb | A2.2 | really, seriously
+nuance: The spoken form of *oikeasti*. As a question on its own it shows surprise. It says that something is true and not a joke or a pretence.
+ex: Haluatko oikeasti lähteä? | Haluutsä oikeesti lähtee? | Do you really want to leave?
+> typed | Haluutsä ___ lähtee? | oikeesti | oikeasti
+no: oikeasti = This is the standard form. The card asks for the spoken one.
+no: oikein = This is ‘correctly’ or, before an adjective, ‘very’.
+reg: spoken
+form: *oikeasti*, spoken
+> flip | Oikeesti? | Really? Seriously?
+ex: Oikeasti? | Oikeesti? | Really?
+
+# oikeestaan | oikeestaan | word | adverb | B1.1 | actually, as a matter of fact
+nuance: The spoken form of *oikeastaan*. It corrects what the other person may expect, gently.
+ex: Oikeastaan minulla ei ole nälkä. | Oikeestaan mulla ei oo nälkä. | Actually, I’m not hungry.
+> typed | ___ mulla ei oo nälkä. | oikeestaan | oikeastaan
+no: oikeesti = This is ‘really, seriously’. It stresses that something is true, while the gloss corrects what was expected.
+no: oikeastaan = This is the standard form. The card asks for the spoken one.
+reg: spoken
+form: *oikeastaan*, spoken
+
+# periaatteessa | periaatteessa | word | adverb | B1.2 | in principle
+nuance: From *periaate*, a principle. In talk it often warns that a ‘but’ is coming.
+ex: Periaatteessa se on mahdollista. | - | In principle it’s possible.
+> flip | Periaatteessa se on mahdollista. | In principle it’s possible. (A ‘but’ may follow.)
+
+# tavallaan | tavallaan | word | adverb | B1.2 | in a way, sort of
+nuance: From *tapa*, a way. It says that something is true from one side only.
+ex: Ymmärrän sinua tavallaan. | Mä ymmärrän sua tavallaan. | In a way I understand you.
+> flip | Mä ymmärrän sua tavallaan. | In a way I understand you.
+
+# muuten | muuten | word | adverb | B1.1 | by the way; otherwise
+nuance: At the start of a turn it brings up something new. Between two clauses it is ‘or else’. Both are at home in writing too.
+ex: Muuten, soititko jo hänelle? | Muuten, soititsä jo sille? | By the way, have you rung him or her yet?
+> flip | Muuten, soititsä jo sille? | By the way, have you rung him or her yet?
+> flip | Pidä kiirettä, muuten sä myöhästyt. | Hurry up, or else you’ll be late.
+ex: Pidä kiirettä, muuten myöhästyt. | Pidä kiirettä, muuten sä myöhästyt. | Hurry up, or else you’ll be late.
+
+# meinaan | meinaan | word | particle | B1.2 | you see, I mean
+nuance: Gives a reason for what was just said, like the standard *nimittäin*. It comes from *meinata*. It often stands after the verb, and it can also end the sentence: *mä oon kipee meinaan*.
+ex: En tule, olen nimittäin kipeä. | Mä en tuu, mä oon meinaan kipee. | I’m not coming. I’m ill, you see.
+> flip | Mä en tuu, mä oon meinaan kipee. | I’m not coming. I’m ill, you see.
+
+# eka | eka | word | number | A2.2 | first
+nuance: Short for *ensimmäinen*. As an adverb it is ‘first of all’: *syödään eka*, ‘let’s eat first’.
+forms: genitive = ekan; partitive = ekaa; illative = ekaan
+ex: Tämä on ensimmäinen päiväni täällä. | Tää on mun eka päivä täällä. | This is my first day here.
+> typed | Tää on mun ___ päivä täällä. | eka | ensimmäinen
+no: ensimmäinen = Good Finnish, and the full word. The card asks for the short one.
+no: yks = This is ‘one’, for counting. The gloss has ‘first’.
+reg: spoken
+form: short for *ensimmäinen*
+
+# toka | toka | word | number | A2.2 | second
+nuance: Short for *toinen* when it means ‘second’. For ‘another’ or ‘the other’, speech usually keeps *toinen*. The next ones are *kolmas* and *neljäs*, as in writing.
+forms: genitive = tokan; partitive = tokaa; illative = tokaan
+ex: Asumme toisessa kerroksessa. | Me asutaan tokassa kerroksessa. | We live on the second floor (one up from the street).
+> typed | Me asutaan ___ kerroksessa. | tokassa | toka
+no: toisessa = Good Finnish, and the full word. The card asks for *toka*.
+no: toka = It takes the case of its noun, *kerroksessa*.
+reg: spoken
+form: *toka*, inessive
+
+# tai-jotain | tai jotain | phrase | - | B1.1 | or something
+nuance: Leaves the list open. *Tai jotakin* is the longer form. Both are standard, and speech has the short one. After a guess it also makes the whole thing vague: *se on insinööri tai jotain*.
+ex: Haluatko kahvia tai jotakin? | Haluutsä kahvii tai jotain? | Would you like some coffee or something?
+> typed | Haluutsä kahvii tai ___? | jotain | j…
+no: jotakin = Good Finnish, and the longer form. The card asks for the short one.
+no: joku = This is ‘someone’ or ‘some’. Here you offer ‘something’.
+reg: spoken
+form: short for *jotakin*
+
+# ei-se-mitaan | ei se mitään | phrase | - | A2.2 | never mind, that’s all right
+nuance: The usual answer to an apology. No verb is said.
+ex: – Anteeksi, olen myöhässä. – Ei se mitään. | – Sori, mä oon myöhässä. – Ei se mitään. | – Sorry I’m late. – That’s all right.
+> typed | – Sori, mä oon myöhässä. – Ei se ___. | mitään | m…
+no: mikään = This is the basic form. The fixed phrase has the partitive.
+no: mitä = This is the question word, ‘what’.
+reg: spoken
+form: *mikään*, partitive
+> flip
+
+# ei-haittaa | ei haittaa | phrase | - | A2.2 | it doesn’t matter, I don’t mind
+nuance: From *haitata*, to be a problem. With *se* it is a full sentence: *se ei haittaa*. The one who does not mind is in the partitive: *mua se ei haittaa*.
+ex: Ei haittaa, vaikka sataa. | - | It doesn’t matter if it rains.
+> typed | Ei ___, vaikka sataa. | haittaa | haitata
+no: haitata = After *ei* you need the stem of the present: *haittaa*, from *haitata*.
+no: haitaa = The basic form has one *t* here, but the present has two: *haittaa*.
+> flip
+
+# ei-voi-olla-totta | ei voi olla totta | phrase | - | B1.1 | I can’t believe it, no way
+nuance: Surprise, good or bad. In speech also *ei oo totta*.
+ex: Ei voi olla totta, taas sataa. | - | I can’t believe it, it’s raining again.
+> flip
+
+# ala-viitsi | älä viitsi | phrase | - | B1.2 | oh, come on; don’t
+nuance: A mild protest against what someone says or does, from *viitsiä*, to feel like doing. Between people who know each other.
+spoken: älä viitti
+ex: Älä viitsi, se oli vain vitsi. | Älä viitti, se oli vaan vitsi. | Oh, come on, it was only a joke.
+> typed | Älä ___, se oli vaan vitsi. | viitti / viiti / viitsi | viitsiä
+reg: spoken
+form: *viitsiä*, after *älä*, spoken
+> flip
+
+# no-joo | no joo | phrase | - | B1.2 | well, yes, I suppose
+nuance: Gives in without much enthusiasm, or closes a subject before the next one.
+ex: No joo, olet ehkä oikeassa. | No joo, sä oot ehkä oikeessa. | Well, yes, maybe you’re right.
+> flip | No joo, sä oot ehkä oikeessa. | Well, yes, maybe you’re right.
+
+# totta-kai | totta kai | phrase | - | A2.2 | of course
+nuance: A warm yes to a request. *Kai* alone is ‘probably’, but in this phrase there is no doubt.
+ex: – Voitko auttaa? – Totta kai. | – Voitsä auttaa? – Totta kai. | – Can you help? – Of course.
+> typed | – Voitsä auttaa? – Totta ___. | kai | k…
+reg: spoken
+form: second word of a fixed phrase
+> flip
+
+# tietty | tietty | word | adverb | B1.1 | of course
+nuance: Casual for *tietysti*, which is also everyday. As an adjective, in both registers, *tietty* means ‘a certain’: *tietty päivä*.
+ex: Tulen tietysti mukaan. | Mä tuun tietty mukaan. | Of course I’m coming along.
+> typed | Mä tuun ___ mukaan. | tietty | tietysti, t…
+no: tietysti = Good Finnish, and the neutral word. The card asks for the casual one.
+no: tietenkin = Good Finnish, and as neutral as *tietysti*. The card asks for the short casual word.
+no: tietenki = Good spoken Finnish, from *tietenkin*. The card asks for the short casual word.
+no: tiettävästi = This is ‘as far as is known’, from news language.
+reg: spoken
+form: spoken word for *tietysti*
+
+# jep | jep | word | particle | A2.2 | yep
+nuance: Short and casual. It suits a quick ‘yes, done’ among friends or colleagues.
+ex: – Oletko valmis? – Olen. | ~ – Ootsä valmis? – Jep. | – Are you ready? – Yep.
+> flip | – Ootsä valmis? – Jep. | – Are you ready? – Yep.
+
+# sori | sori | word | interjection | A2.1 | sorry
+nuance: For small things and among people you know. *Anteeksi* fits everywhere, and is the word for a real apology and for stopping a stranger.
+ex: Anteeksi, en kuullut. | Sori, mä en kuullu. | Sorry, I didn’t hear.
+> typed | ___, en kuullut. | anteeksi | sori
+lemma: anteeksi
+instruction: Type the standard word
+> flip
+
+# kiitti | kiitti | word | interjection | A2.1 | thanks
+nuance: Casual for *kiitos*. To a stranger or in a shop *kiitos* is the safer choice.
+ex: Kiitos avusta. | Kiitti avusta. | Thanks for the help.
+> typed | ___ avusta. | kiitti | kiitos, k…
+no: kiitos = Good Finnish, and the neutral word. The card asks for the casual one.
+no: kiitoksia = Good Finnish, and neutral. The card asks for the casual one.
+reg: spoken
+form: spoken word for *kiitos*
+
+# oho | oho | word | interjection | A2.1 | oops; oh
+nuance: A small surprise or a small mishap, one’s own or someone else’s. It is not an apology.
+ex: Oho, unohdin puhelimen kotiin. | Oho, mä unohdin puhelimen kotiin. | Oops, I left my phone at home.
+> flip | Oho, mä unohdin puhelimen kotiin. | Oops, I left my phone at home.
+
+# hitto | hitto | word | interjection | B1.2 | damn (mild swear word)
+nuance: A mild swear word, all right among friends but not with customers. *Helvetti* and *perkele* are much stronger. *Mitä hittoa* is ‘what the heck’.
+ex: Voi ei, bussi meni jo. | ~ Hitto, bussi meni jo. | Damn, the bus has already gone.
+> flip | Hitto, bussi meni jo. | Damn, the bus has already gone. (mild swear word)
+
+# hyi | hyi | word | interjection | A2.2 | yuck, ugh
+nuance: Disgust at a smell, a taste or a sight. It is also said to a dog or a small child, for ‘don’t touch’ or ‘shame on you’.
+ex: Hyi, maito on hapanta. | - | Yuck, the milk is sour.
+> flip | Hyi, maito on hapanta. | Yuck, the milk is sour.
+
+# mita-ihmetta | mitä ihmettä | phrase | - | B1.1 | what on earth
+nuance: *Ihme* is a wonder. With *mikä* and *missä* it takes the same case: *missä ihmeessä*, ‘where on earth’. With *miten* and *miksi* it is *ihmeessä*: *miksi ihmeessä*, ‘why on earth’.
+ex: Mitä ihmettä täällä tapahtuu? | - | What on earth is going on here?
+> typed | Mitä ___ täällä tapahtuu? | ihmettä | ihme
+no: ihme = The word takes the case of the question word, and *mitä* is in the partitive.
+no: ihmeessä = This goes with *missä*, *miten* and *miksi*: *miksi ihmeessä*.
+> flip
+
+# ei-hataa | ei hätää | phrase | - | A2.2 | no need to worry
+nuance: *Hätä* is distress or an emergency, as in *hätänumero*. The phrase calms someone down, or says that there is no hurry.
+ex: Ei hätää, meillä on aikaa. | - | No need to worry, we have time.
+> typed | Ei ___, meillä on aikaa. | hätää | hätä
+no: hätä = After *ei* the thing that does not exist is in the partitive.
+no: hätiä = This is a plural form. The phrase has the singular.
+> flip
+
+# tommonen | tommonen | word | pronoun | A2.2 | that kind of, like that
+nuance: Spoken for *tuollainen*. *Tollanen* means the same. For ‘this kind of’ speech has *tämmönen* or *tällanen*.
+forms: genitive = tommosen; partitive = tommosta
+ex: Haluan tuollaisen takin. | Mä haluun tommosen takin. | I want a coat like that.
+> typed | Mä haluun ___ takin. | tommosen / tollasen | tuollainen
+no: tuollaisen = This is the standard form. The card asks for the spoken one.
+no: tommonen = The coat is a total object, so this word takes *-n* like *takin*.
+reg: spoken
+form: *tuollainen*, spoken, total object
+
+# vai | vai | word | particle | B1.2 | then?, or what?
+nuance: *Vai* is ‘or’ in a question with two choices. In speech it can end the sentence: the other choice is left unsaid, and a statement becomes a question.
+ex: Etkö tule? | ~ Sä et tuu vai? | You’re not coming, then?
+> flip | Sä et tuu vai? | You’re not coming, then?
+
+# kans | kans | word | adverb | B1.1 | too, as well
+nuance: A short form of *kanssa*, which in speech is not only ‘with’ but also ‘too’. It comes after the word it adds, often at the end. The standard language has *myös* or the ending *-kin*.
+ex: Minäkin tulen. | ~ Mä tuun kans. | I’m coming too.
+> typed | Mä tuun ___. | kans / kanssa | myös, k… | I’m coming too.
+no: myös = Good Finnish, and right here too. The card asks for the casual word with *k*.
+reg: spoken
+form: spoken word for *myös*
+
+# takas | takas | word | adverb | A2.2 | back
+nuance: Short for *takaisin*, for coming back and giving back. *Takasin* is also heard.
+ex: Milloin tulet takaisin? | Millon sä tuut takas? | When are you coming back?
+> typed | Millon sä tuut ___? | takas / takasin | takaisin
+no: takaisin = This is the standard form. The card asks for the spoken one.
+no: takana = This is ‘behind’, where something is.
+reg: spoken
+form: *takaisin*, spoken
+
+# ens | ens | word | adjective | A2.2 | next
+nuance: Short for *ensi*. It does not bend: *ens viikolla*, *ens vuonna*, *ens kerralla*.
+ex: Nähdään ensi viikolla. | Nähään ens viikolla. | See you next week.
+> typed | Nähään ___ viikolla. | ens | ensi
+no: ensi = This is the standard form. The card asks for the spoken one.
+no: viime = This is ‘last’, the opposite.
+reg: spoken
+form: *ensi*, spoken
+
+# emma | emmä | word | verb | B1.1 | I don’t, not me
+nuance: *En* and *mä* said as one word. In messages also written *en mä*. *Emmä tiiä* is a very common answer. In Tampere you will also hear *emmää*.
+ex: En minä tiedä. | Emmä tiiä. | I don’t know.
+> typed | ___ tiiä. | emmä / en mä / mä en / emmää / en mää / mää en | en minä
+no: en = Good Finnish too. The card asks for the verb with ‘I’.
+no: en minä = This is the standard form. The card asks for the spoken one.
+reg: spoken
+form: *en minä*, spoken
+
+# moikka | moikka | word | interjection | A1.2 | hi; bye
+nuance: For meeting and for parting, like *moi* and *hei*. Friendly, and fine with neighbours and colleagues.
+ex: Hei hei, nähdään huomenna. | Moikka, nähään huomenna. | Bye, see you tomorrow.
+> flip
+> flip | Moikka, nähään huomenna. | Bye, see you tomorrow.
+
+# nahdaan | nähdään | word | verb | A2.1 | see you
+nuance: The passive used for ‘we’, as in *mennään*. A time can follow, or it can stand alone.
+spoken: nähään
+ex: Nähdään perjantaina. | Nähään perjantaina. | See you on Friday.
+> typed | ___ perjantaina. | nähään / nähdään | nähdä
+no: nähtiin = This is the past, ‘we saw each other’.
+reg: spoken
+form: *nähdä*, passive, spoken
+
+# mites | mites | word | adverb | B1.1 | how, how about
+nuance: *Miten* with *-s*, which makes a question friendlier. *Mites sä?* turns the question back: ‘how about you?’
+ex: Miten koe meni? | Mites koe meni? | So how did the exam go?
+> typed | ___ koe meni? | mites | miten, + s
+no: miten = Good Finnish, and the neutral question. The card asks for the friendlier form.
+reg: spoken
+form: *miten* with *-s*
+> flip | Mites sä? | How about you?
+ex: Entä sinä? | ~ Mites sä? | How about you?
+
+# hirveesti | hirveesti | word | adverb | B1.1 | an awful lot; terribly
+nuance: The spoken form of *hirveästi*, from *hirveä*, terrible. For an amount it works like *paljon*, with the partitive. Nothing bad is meant by it.
+ex: Minulla on todella paljon töitä. | ~ Mulla on hirveesti töitä. | I have an awful lot of work.
+> typed | Mulla on hirveesti ___. | töitä / työtä | työ
+no: työt = After a word for an amount the noun is in the partitive.
+reg: spoken
+form: *työ*, partitive
+
+# ihan-kiva | ihan kiva | phrase | - | B1.1 | quite nice, all right
+nuance: The tone decides. Often it is faint praise: not bad, but nothing special. To show that you really liked something, say *tosi kiva*.
+ex: Elokuva oli ihan mukava. | Leffa oli ihan kiva. | The film was all right.
+> flip | Leffa oli ihan kiva. | The film was all right. (often faint praise)
+
+# eiku | eiku | word | particle | B1.1 | no, I mean
+nuance: Corrects what you have just said yourself. Also written *eikun*. The standard language has *ei vaan* or *siis*.
+ex: Nähdään tiistaina, ei vaan keskiviikkona. | ~ Nähään tiistaina, eiku keskiviikkona. | See you on Tuesday, no, I mean Wednesday.
+> typed | Nähään tiistaina, ___ keskiviikkona. | eiku / eikun / ei ku / ei kun | e… | See you on Tuesday, no, I mean Wednesday.
+no: eikä = This is ‘and not’. The speaker means Wednesday.
+no: ei vaan = Good Finnish, in speech and in writing. The card asks for the short spoken word.
+no: eli = This says the same thing in other words. Tuesday is not Wednesday, so this is a correction.
+reg: spoken
+form: particle of correction
+
+# sopii | sopii mulle | phrase | - | A2.2 | that suits me, fine by me
+nuance: Accepts a time or a plan. *Käy mulle* means the same. *Sopii* can also stand alone.
+ex: – Käykö perjantai? – Sopii minulle. | – Käyks perjantai? – Sopii mulle. | – Is Friday all right? – That suits me.
+> typed | – Käyks perjantai? – Sopii ___. | mulle / minulle | minä
+no: mua = The one whom something suits is in *-lle*.
+no: mulla = This is ‘at me’, as in ‘I have’. *Sopia* takes *-lle*.
+reg: spoken
+form: *minä*, allative, spoken
+> flip
+
+# anna-olla | anna olla | phrase | - | B1.2 | leave it, never mind
+nuance: Literally ‘let it be’. Kindly said, it is ‘don’t bother’. Sharply said, it is ‘forget it’.
+ex: Anna olla, teen sen itse. | Anna olla, mä teen sen ite. | Leave it, I’ll do it myself.
+> flip
+
+# voi-ei | voi ei | phrase | - | A2.1 | oh no
+nuance: *Voi* here is not the verb ‘can’ but a sigh. It also shows sympathy: *voi harmi*, ‘oh, what a shame’.
+ex: Voi ei, avain jäi sisälle. | - | Oh no, the key got left inside.
+> flip | Voi ei, avain jäi sisälle. | Oh no, the key got left inside.
+
+# mun-puolesta | mun puolesta | phrase | - | B1.2 | as far as I’m concerned
+nuance: Gives permission or agreement for your own part. The standard form is *minun puolestani*.
+ex: Minun puolestani voimme lähteä. | Mun puolesta voidaan lähtee. | As far as I’m concerned, we can go.
+> typed | Mun ___ voidaan lähtee. | puolesta | p…
+no: puolestani = After *mun* speech leaves out the ending *-ni*. The standard form is *minun puolestani*.
+no: puolelta = This is ‘from someone’s side’. Agreement for your own part is *puolesta*.
+reg: spoken
+form: *puolesta* without *-ni*
+> flip
+
+# mikas-siina | mikäs siinä | phrase | - | B2.1 | why not, fine by me
+nuance: Agrees to a suggestion in a relaxed way: nothing speaks against it. It is a yes, though not an eager one.
+ex: – Lähdetäänkö kävelylle? – Mikä ettei. | ~ – Lähetäänks kävelylle? – Mikäs siinä. | – Shall we go for a walk? – Why not.
+> flip | – Lähetäänks kävelylle? – Mikäs siinä. | – Shall we go for a walk? – Why not.
+
+# vai-mita | vai mitä | phrase | - | B1.1 | right?, don’t you think?
+nuance: At the end of a statement, it asks the other person to agree.
+ex: Mukava paikka, vai mitä? | Kiva paikka, vai mitä? | Nice place, don’t you think?
+> flip | Kiva paikka, vai mitä? | Nice place, don’t you think?
+
+# aivan | aivan | word | adverb | B1.1 | exactly, quite so; completely
+nuance: Alone it agrees with what was said. It is calm and a little formal, and works in a meeting. Before an adjective it is ‘completely’: *aivan uusi*, ‘brand new’.
+ex: – Meidän pitäisi lähteä ajoissa. – Aivan. | – Meiän pitäis lähtee ajoissa. – Aivan. | – We ought to leave in good time. – Exactly.
+> flip | – Meiän pitäis lähtee ajoissa. – Aivan. | – We ought to leave in good time. – Exactly.

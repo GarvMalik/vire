@@ -1,0 +1,122 @@
+key: fi.sounds.boundary
+read: yes
+idea: *Tule tänne* sounds as if it were written *tulet tänne* with one long *t* across the gap. After certain words the first consonant of the next word is said long, and the spelling never shows it. This is boundary gemination, *rajageminaatio*. It follows from the form of the first word, so you can learn where to expect it. Nobody will misunderstand you without it, but it explains much of what you seem to hear wrongly.
+confused: fi.sounds.length | There a long consonant is written with two letters and separates words. Here it is not written and separates nothing.
+confused: fi.sounds.grammatical-length | That length is an ending and is always written.
+confused: fi.verbs.imperative | The command to one person, *tule*, *mene*, is the clearest place to hear it.
+
+== Where it happens
+These forms once ended in a consonant, mostly *k* or *h*. The consonant is gone, but its place is still filled: by the first consonant of whatever comes next. If the next word begins with a vowel, many speakers make a small catch in the throat instead.
+table: Words that cause it
+| First word (en) | Example | What you hear (en) | Meaning (en)
+| command to one person | Tule tänne! | long t | Come here!
+| verb after ei | En mene sinne. | long s | I’m not going there.
+| basic form of the verb | Haluan nähdä sen. | long s | I want to see it.
+| noun or adjective in -e | Perhe tulee. | long t | The family is coming.
+| form in -lle | Kerro minulle kaikki. | long k | Tell me everything.
+ex: Ota kahvia! | Ota kahvii! | Have some coffee!
+
+== Where it does not
+Most words leave the next one alone: a noun such as *talo*, a form such as *hän tulee*, a question word such as *mikä*. So *tule tänne* has a long *t* and *hän tulee tänne* a short one. Some words in *-e* go their own way: *itse* can cause it, *kolme* varies from speaker to speaker, and *nalle*, a teddy bear, has no effect.
+ex: Hän tulee tänne. | Se tulee tänne. | He or she is coming here.
+
+== Inside one written word
+Compounds and particles are two pieces in one word, and the same thing happens at the seam. *Tervetuloa* is said with a long *t* and *tulepa* with a long *p*. Finns themselves sometimes misspell such words with two letters.
+ex: Tervetuloa meille! | - | Welcome to our home!
+
+== How far you can rely on it
+It is strong and regular in much of the country, but not everywhere, and after *-lle* and some other forms people vary. Speakers do it without thinking about it. Learn to expect it when you listen. In your own speech, begin with commands and with *en ole*, *en mene*.
+ex: Mene kotiin! | Mee kotiin! | Go home!
+
+# tule-tanne | tulla | concept | - | B1.1 | after a command
+nuance: In negative commands it comes after the last part: *älä mene sinne* has a long *s*.
+ex: Tule tänne! | Tuu tänne! | Come here!
+> typed | ___ tänne! | tule | tulla, sinä
+no: tulet = This is how it may sound, but *tulet* is ‘you come’. The long *t* belongs to the next word and is not written.
+no: tulee = This is ‘he or she comes’. A command has a short *e*.
+rule: After a command to one person the next consonant is long. You hear a *t* before the gap, and you write only *tule*.
+vs: Tule tänne! | Come here! | Sinä tulet tänne. | You’re coming here.
+features: PERSON=2 NUMBER=singular MOOD=imperative
+> decide | In *Hän tulee tänne*, how is the first *t* of *tänne* said? | Short
+options: Long; Short
+lang: en
+to: en
+instruction: Choose the length
+rule: *Tulee* is not a command. It ends in a vowel and always has, so nothing carries over.
+vs: Tule tänne! | long t | Hän tulee tänne. | short t | remark
+ex: Hän tulee tänne. | Se tulee tänne. | He or she is coming here.
+
+# en-mene | mennä | concept | - | B1.1 | after the verb with ei
+nuance: *En ole* followed by a consonant works the same way: *en ole siellä* has a long *s*.
+ex: En mene sinne. | Mä en mee sinne. | I’m not going there.
+> typed | En ___ sinne. | mene | mennä
+no: menes = The *s* you hear belongs to *sinne*. The verb is *mene*.
+no: menen = This is ‘I go’. After *en* the verb has no ending of its own.
+rule: The verb after *ei* has the same form as the command and the same effect on the next word.
+vs: En mene sinne. | I’m not going there. | Menen sinne. | I’m going there.
+form: *mennä*, after the negative verb
+
+# haluan-nahda | nähdä | concept | - | B1.1 | after the basic form of a verb
+ex: Haluan nähdä sen. | Mä haluun nähä sen. | I want to see it.
+> typed | Haluan ___ sen. | nähdä | n…
+no: näen = After *haluan* the verb is in the basic form.
+rule: The basic form of every verb type has this effect: *nähdä sen* has a long *s*.
+vs: nähdä sen | long s | näen sen | short s | remark
+is: A-infinitive
+> decide | In *Haluan mennä kotiin*, how is the *k* of *kotiin* said? | Long
+options: Long; Short
+lang: en
+to: en
+instruction: Choose the length
+rule: *Mennä* is a basic form, so the *k* after it is held. The spelling shows only one.
+vs: mennä kotiin | long k | menen kotiin | short k | remark
+ex: Haluan mennä kotiin. | Mä haluun mennä kotiin. | I want to go home.
+
+# perhe | perhe | word | noun | A2.1 | family
+nuance: Words in *-e* of this type have the genitive in *-een*: *perheen*. *Nalle* and *kolme* are of other types.
+forms: genitive = perheen; partitive = perhettä; illative = perheeseen
+ex: Koko perhe tulee juhliin. | - | The whole family is coming to the party.
+> typed | Koko ___ tulee juhliin. | perhe | -
+no: perhet = There is no such form. The *t* you hear is the beginning of *tulee*, said long.
+rule: *Perhe* once had a consonant after the *-e*. The lengthening in *perhe tulee* is what remains of it.
+vs: perhe tulee | long t | isä tulee | short t | remark
+instruction: Type the missing word
+> flip | Huone on varattu. | The room is booked.
+rule: Before a vowel there is nothing to lengthen. Many speakers put a small catch in the throat between *huone* and *on*.
+ex: Huone on varattu. | - | The room is booked.
+
+# tervetuloa | tervetuloa | word | interjection | A1.1 | welcome
+nuance: Made of *terve*, healthy, and *tuloa*, a form of *tulo*, coming.
+ex: Tervetuloa Suomeen! | - | Welcome to Finland!
+> typed | ___ Suomeen! | tervetuloa | -
+no: tervettuloa = This is just how it is said, but it is written with one *t*.
+no: terve tuloa = It is one word.
+rule: *Terve* ends in the kind of *-e* that lengthens what follows, also inside a compound.
+vs: tervetuloa | said with a long t | tuloa | short t | remark
+instruction: Type the missing word
+
+# tulepa | tulla | concept | - | B1.2 | a command with -pa
+nuance: *-pa* makes a command friendlier or more coaxing. It is written with one *p*.
+ex: Tulepa katsomaan! | Tuuppa kattoon! | Come and have a look!
+> typed | ___ katsomaan! | tulepa | tulla, sinä, -pa
+no: tuleppa = This is how it sounds, and many Finns write it so by mistake. The ending is *-pa*.
+no: tulepas = Good Finnish, with one more particle, *-s*. The card asks for *-pa* alone.
+rule: The command lengthens the first sound of the particle, just as it does the first sound of a new word.
+vs: tulepa | said with a long p | onpa | no lengthening | remark
+
+# ala-tulla | ala tulla | phrase | - | B1.2 | come on, get moving
+nuance: *Ala* is a command, from *alkaa*. The noun *ala*, a field of work, looks the same but has no effect on the next word.
+ex: Ala tulla, meillä on kiire! | - | Come on, we’re in a hurry!
+> flip | Ala tulla! | Come on, let’s get going!
+rule: *Ala* is ‘begin’, so the *t* of *tulla* is long.
+vs: Ala tulla! | long t | Ala tuntuu oikealta. | short t: ‘the field feels right’ | remark
+ex: Ala tulla, meillä on kiire! | - | Come on, we’re in a hurry!
+
+# minulle | minä | concept | - | B1.1 | after -lle
+nuance: Here speakers differ more than after commands.
+ex: Anna minulle se kirje. | Anna mulle se kirje. | Give me that letter.
+> typed | Anna ___ se kirje. | minulle | minä
+no: minulles = The *s* you may hear is the beginning of *se*.
+no: minulla = This is ‘at me’. Giving goes ‘to’ someone.
+rule: *-lle* often lengthens the next consonant, though not for everybody. Nothing in the spelling tells you.
+vs: minulle se | often a long s | minulla se | short s | remark

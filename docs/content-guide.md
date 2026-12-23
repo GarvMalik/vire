@@ -1,0 +1,86 @@
+# Writing content for Vire
+
+What the first seven chapters taught, for everything that follows. The course is written in `curriculum/`, in the format at the end of this page. `pnpm content:compose` turns it into `src/content`, which is what the app loads and is never edited by hand. `pnpm content:check` proves that a form exists. It cannot see a false rule, an unnatural sentence or a missing answer.
+
+## Rules and explanations
+
+1. Hold every rule against the chapter's own table and examples. "Only", "every", "never" and "one rule" are claims to be proved.
+2. Name the exception the learner meets that same week, even in half a sentence: *auto : auton*, *ostan*, *yhden lipun*.
+3. Glosses obey the object chapter. An English "-ing" beside a total object teaches the opposite of the rule.
+
+## Cards
+
+4. For each typed card, list what else a Finn could put in the gap: possessive forms, the other local case, the zero person, the fuller or shorter spoken form. Accept it, or change the cue so that it no longer fits.
+5. A rejection says what the form really is. If it is good Finnish, it says so.
+6. The prompt does not show the case it asks about.
+7. A note explains its own card. It is not reused on a sibling that asks something else.
+8. A typed answer in speech has `register: "spoken"`, which also lets the usual variants through.
+
+## Spoken lines
+
+9. The default line is general spoken Finnish, not the speech of Helsinki. Keep the full endings of the local cases: *talossa*, *täällä*, *mulla*, *siitä*, *mistä*, *vielä*. Use *mä*, *sä*, *mun*, *oon*, *meen*, *tuun*, *se*, *ne*, *me* with the passive, *-ks*, *tää*, *toi*, *punanen*, *vaikee*, *kahvii*, *meiän*, *tiiä*, *mut*. The short forms *talos*, *tääl*, *mul* belong to the chapter about them, and are accepted when typed.
+10. Write the line from scratch. Do not make it by deleting letters: speech often uses another word (*tykätä*, *polttaa*, *missä* for *jossa*).
+11. The standard line is truly standard, with its possessive suffixes.
+12. *Mää*, *sää* are accepted where *mä*, *sä* are asked for. Other regional forms are for recognition.
+
+## Status
+
+`reviewed` means that a second AI reader has read the item and its corrections and had no open objection. It never means that a Finnish speaker has. Everything else is `needs-review` with a `doubt` that says what is unsure.
+
+## The format
+
+One thing to a line. Fields are separated by ` | ` with a space on both sides, and `-` is an empty field. `*form*` marks a cited word form. Lines that start with `//` are skipped. `curriculum/chapters/verbs/type-1.txt` and `curriculum/packs/core/00-sample.txt` are good examples.
+
+**A chapter** is one file, `curriculum/chapters/<domain>/<name>.txt`. Title, level and domain come from `src/content/manifest.json`.
+
+```
+key: fi.verbs.type-1
+idea: One paragraph: what to understand before memorising.
+confused: fi.nouns.gradation | How to tell them apart, or what they share.
+
+== Heading of a section
+Running text, on one line or several.
+table: Caption
+| Person | puhua | Meaning (en)
+| minä | puhu|n | I speak
+ex: Standard sentence. | Spoken sentence. | English. | Regional, only where documented.
+```
+
+A table column holds Finnish unless its title ends in ` (en)`. In a Finnish cell a bar with no spaces, `puhu|n`, marks an ending. At most 6 columns, 24 rows, 8 sections, 8 examples in a section, 4 `confused`. Text is at most 1200 characters, one line of any other kind 600, and a `rule` 900.
+
+**A pack** is a folder, `curriculum/packs/<name>/`, of files that each start with `key: fi.pack.<name>`, `prefix: fi.<name>` and, in the first file, `intro:`. Items are ordered by level when they are put together.
+
+**A note**, in both:
+
+```
+# slug | lemma | word, phrase, sentence or concept | part of speech, or - | A1.1 | gloss
+nuance: How it is used, and what the gloss does not say.
+spoken: tehä
+forms: I, present = teen; I, past = tein
+ex: Mitä sinä teet? | Mitä sä teet? | What are you doing?
+doubt: Only if something is uncertain, and what.
+```
+
+`spoken` is needed only when speech differs from the lemma. English notes also have `strength:`, `register:`, `collocations: a; b; c` and one or more `near: word = difference`.
+
+**A card** follows its note:
+
+```
+> flip
+> flip | text shown | answer
+> typed | Mitä sinä ___? | teet / another right answer | tehdä | gloss, if the example's does not serve
+no: teette = This is the form for *te*.
+rule: What makes this the right form.
+vs: teen | I do | tekee | he or she does
+```
+
+- `> flip` alone asks for the meaning of the lemma.
+- A typed card's sentence with the answer filled in must be an `ex` of the note or of the card. Its gloss and spoken version then come from there.
+- The analyser works out the grammar of the first answer from the cue's first word, or from `lemma: x`. If the form can be read in several ways, it lists them: choose with `is: omanto` or `is: plural`. `features: none` is for spoken forms and other answers the analyser cannot read; a standard one-word answer needs its grammar, so list an unknown word in `exceptions` or choose another.
+- `ex: Hän lienee kotona. | ~ Se on varmaan kotona. | …`: a `~` before a spoken line says that it is worded differently, as when speech has no such form. Then only the words are checked, not the pairing, so use it only where word by word is impossible.
+- `reg: spoken` for an answer in speech. `form:` overrides the short grammar line, which is otherwise written for you. `instruction:` overrides the usual wording. `vs` can end in ` | remark` when the lines comment on the forms and do not translate them.
+- `> decide | question sentence | answer` and `> listen | Which word is it? | answer` need `options: a; b; c`. A `listen` card also needs `lang: en`.
+
+`read: yes` at the top of a file means that a second reader has passed it. Only the orchestrator writes it. Without it everything in the file is `needs-review`.
+
+Words the analyser does not know go in `src/content/exceptions.<name>.json`, spoken forms that no rule explains in `src/content/spoken-forms.<name>.json`, one file for each writer, each entry with its reason. An entry holds in every file, so it is for the same word in another form or its everyday synonym (*leffa* for *elokuva*), never for a sentence built differently.

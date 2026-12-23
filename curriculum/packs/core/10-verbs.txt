@@ -1,0 +1,1216 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+
+# saada | saada | word | verb, type 2 | A1.2 | to get, to receive; to be allowed to
+nuance: The giver is in *-lta*: *sain sen ystävältä*. With the basic form of another verb *saada* is about permission: *saat tulla*.
+forms: I, present = saan; I, past = sain
+ex: Sain viestin lääkäriltä. | Mä sain viestin lääkäriltä. | I got a message from the doctor.
+ex: Saanko avata ikkunan? | Saanks mä avata ikkunan? | May I open the window?
+> typed | Sain viestin ___. | lääkäriltä | lääkäri
+no: lääkäristä = This would be a message about the doctor. The one it comes from is in *-lta*.
+no: lääkärille = This is ‘to the doctor’, with *lähettää*.
+> flip | Saanko avata ikkunan? | May I open the window?
+form: *saada*, I, question, with the basic form
+
+# antaa | antaa | word | verb, type 1 | A1.1 | to give
+nuance: The receiver is in *-lle*. With a person in the genitive and a basic form it means ‘to let’: *anna hänen nukkua*.
+forms: I, present = annan; I, past = annoin; gradation = nt : nn
+ex: Annoin avaimen naapurille. | Mä annoin avaimen naapurille. | I gave the key to the neighbour.
+ex: Anna minun auttaa. | Anna mun auttaa. | Let me help.
+> typed | ___ avaimen naapurille. | annoin | antaa, minä
+no: annan = This is the present, ‘I give’ or ‘I’ll give’.
+no: antoin = The *-n* closes the syllable in the past too, so *nt* weakens to *nn*.
+> flip | Anna minun auttaa. | Let me help.
+form: *antaa*, person in the genitive, basic form
+
+# ottaa | ottaa | word | verb, type 1 | A1.1 | to take
+nuance: Also for ordering, *otan keiton*, for medicine and for photographs, *ottaa kuva*. To take something along is *ottaa mukaan*.
+forms: I, present = otan; I, past = otin; gradation = tt : t
+ex: Ota sateenvarjo mukaan. | - | Take an umbrella with you.
+ex: Otetaan bussi. | - | Let’s take the bus.
+> typed | ___ sateenvarjo mukaan. | ota | ottaa, sinä
+no: otta = The command to one person has the weak grade, *t*.
+no: otat = This is the statement ‘you take’, not a command.
+> flip | Otetaan bussi. | Let’s take the bus.
+form: *ottaa*, passive, used for ‘let’s’
+
+# pitaa | pitää | word | verb, type 1 | A1.3 | to like; to hold, to keep; to have to
+nuance: The case tells the meanings apart. Liking takes *-sta*, holding takes an object, and ‘have to’ has the person in the genitive. In speech liking is usually *tykätä*.
+forms: I, present = pidän; I, past = pidin; gradation = t : d
+ex: Pidätkö talvesta? | Tykkäätsä talvesta? | Do you like winter?
+ex: Minun pitää lähteä. | Mun pitää lähtee. | I have to go.
+> typed | Pidätkö ___? | talvesta | talvi
+no: talvea = With the partitive, *pitää* means holding or keeping.
+> flip | Minun pitää lähteä. | I have to go.
+form: person in the genitive, *pitää*, basic form
+
+# tietaa | tietää | word | verb, type 1 | A1.1 | to know (a fact)
+nuance: Knowing a person or a place is *tuntea*, and a skill is *osata*. What you know about something is in *-sta*: *tiedän siitä paljon*.
+forms: I, present = tiedän; I, past = tiesin; gradation = t : d
+ex: En tiennyt sitä. | Mä en tienny sitä. | I didn’t know that.
+ex: Mistä tiedät? | Mistä sä tiiät? | How do you know?
+> typed | En ___ sitä. | tiennyt / tietänyt | tietää
+lemma: tiennyt
+form: *tietää*, past after *en*
+no: tiesin = After *en* the past is the form in *-nyt*, without a personal ending.
+no: tiedä = This is the present, ‘I don’t know’.
+> flip | Mistä tiedät? | How do you know?
+form: literally ‘from where do you know’
+
+# tuntea | tuntea | word | verb, type 1 | A1.3 | to know (a person); to feel
+nuance: For people and places, and for feelings: *tunsin pelkoa*. A fact is *tietää*.
+spoken: tuntee
+forms: I, present = tunnen; I, past = tunsin; gradation = nt : nn
+ex: Tunnetko hänet? | Tunnetsä sen? | Do you know him or her?
+> typed | Tunnetko ___? | hänet | hän
+form: *hän*, total object
+no: häntä = The partitive follows a negative: *en tunne häntä*.
+no: hänen = This is ‘his’ or ‘her’. As a total object the personal pronouns end in *-t*.
+> flip
+
+# nahda | nähdä | word | verb, type 2 | A1.1 | to see
+nuance: Seeing reaches its object at once, so one whole thing is a total object: *näin elokuvan*. To look at something is *katsoa*.
+spoken: nähä
+forms: I, present = näen; I, past = näin; gradation = k : –
+ex: Näin hänet kaupassa. | Mä näin sen kaupassa. | I saw him or her in the shop.
+ex: Oletko nähnyt avaimiani? | Ooks sä nähny mun avaimia? | Have you seen my keys?
+> typed | ___ hänet kaupassa. | näin | nähdä, minä
+no: näen = This is the present, ‘I see’.
+
+# katsoa | katsoa | word | verb, type 1 | A1.1 | to look, to watch
+nuance: What you look at is a plain object in the partitive. Watched to the end, it is total: *katsoimme elokuvan*.
+spoken: kattoo
+forms: I, present = katson; I, past = katsoin
+ex: Katsomme televisiota iltaisin. | Me katotaan telkkaria iltasin. | We watch television in the evenings.
+ex: Katsotaan. | Katotaan. | We’ll see.
+> typed | Katsomme ___ iltaisin. | televisiota | televisio
+no: television = This is the genitive. The watching reaches no end here, so the object is in the partitive.
+no: televisioon = English looks ‘at’ something. With *katsoa* the thing watched is a plain object.
+> flip | Katsotaan. | We’ll see.
+instruction: What does this mean, and how is it used?
+form: *katsoa*, passive
+
+# kuulla | kuulla | word | verb, type 3 | A1.2 | to hear
+nuance: The person you hear something from is in *-lta*, and what it is about in *-sta*. To listen is *kuunnella*.
+forms: I, present = kuulen; I, past = kuulin
+ex: En kuullut mitään. | Mä en kuullu mitään. | I didn’t hear anything.
+ex: Kuulin uutisen Liisalta. | Mä kuulin uutisen Liisalta. | I heard the news from Liisa.
+> typed | En ___ mitään. | kuullut | kuulla
+lemma: kuullut
+form: *kuulla*, past after *en*
+no: kuulin = After *en* the past is the form in *-lut*, without a personal ending.
+no: kuulut = With one *l* this is from *kuulua*, ‘to belong’ or ‘to be heard’.
+
+# kuunnella | kuunnella | word | verb, type 3 | A1.2 | to listen to
+nuance: There is no word for ‘to’. What you listen to is a plain object in the partitive.
+forms: I, present = kuuntelen; I, past = kuuntelin; gradation = nt : nn
+ex: Hän kuuntelee musiikkia bussissa. | Se kuuntelee musiikkia bussissa. | He or she listens to music on the bus.
+ex: Kuuntele minua. | Kuuntele mua. | Listen to me.
+> typed | Hän ___ musiikkia bussissa. | kuuntelee | kuunnella
+no: kuunnelee = The basic form has the weak *nn*, but the personal forms are built on *kuuntele-*.
+no: kuulee = This is from *kuulla*, ‘to hear’.
+
+# sanoa | sanoa | word | verb, type 1 | A1.1 | to say
+nuance: The person you say it to is in *-lle*, and the words come with *että*. To tell a story or news is *kertoa*.
+spoken: sanoo
+forms: I, present = sanon; I, past = sanoin
+ex: Mitä hän sanoi sinulle? | Mitä se sano sulle? | What did he or she say to you?
+ex: Miten tämä sanotaan suomeksi? | Miten tää sanotaan suomeks? | How do you say this in Finnish?
+> typed | Mitä hän sanoi ___? | sinulle | sinä
+no: sinua = This is the partitive. What is said is the object, and the person is in *-lle*.
+> flip | Miten tämä sanotaan suomeksi? | How do you say this in Finnish?
+form: *sanoa*, passive
+
+# puhua | puhua | word | verb, type 1 | A1.1 | to speak, to talk
+nuance: A language is in the partitive, a topic in *-sta*, and the person you speak to in *-lle*. To talk with someone is *puhua jonkun kanssa*.
+forms: I, present = puhun; I, past = puhuin
+ex: Puhuimme lomasta. | Me puhuttiin lomasta. | We talked about the holiday.
+ex: Puhutteko englantia? | Puhutteks te englantii? | Do you speak English?
+> typed | Puhuimme ___. | lomasta / lomastamme | loma
+no: lomaa = The partitive is for the language you speak. A topic is in *-sta*.
+no: lomalla = This is ‘on holiday’. It says when you talked, not what about.
+
+# kertoa | kertoa | word | verb, type 1 | A1.3 | to tell
+nuance: Whom you tell is in *-lle*, and what about in *-sta*. The story itself is an object: *kerroin tarinan*.
+spoken: kertoo
+forms: I, present = kerron; I, past = kerroin; gradation = rt : rr
+ex: Hän kertoi meille matkasta. | Se kerto meille matkasta. | He or she told us about the trip.
+ex: Voisitko kertoa, missä asema on? | Voisitsä kertoo, missä asema on? | Could you tell me where the station is?
+> typed | Hän kertoi meille ___. | matkasta / matkastaan | matka
+no: matkan = The object of *kertoa* is the story: *kertoi tarinan*. What it is about is in *-sta*.
+
+# kysya | kysyä | word | verb, type 1 | A1.2 | to ask (a question)
+nuance: Finnish asks ‘from’ a person: *-lta*. To ask someone to do something, or for a thing, is *pyytää*.
+forms: I, present = kysyn; I, past = kysyin
+ex: Kysyimme tietä poliisilta. | Me kysyttiin tietä poliisilta. | We asked a police officer the way.
+ex: Saanko kysyä jotakin? | Saanks mä kysyä jotain? | May I ask something?
+> typed | Kysyimme tietä ___. | poliisilta | poliisi
+no: poliisia = English asks a person, as an object. In Finnish the person is in *-lta*.
+no: poliisille = The answer comes from the person, so the ending is *-lta*, not *-lle*.
+
+# vastata | vastata | word | verb, type 4 | A1.3 | to answer
+nuance: You answer ‘into’ a question or the phone, and to a person in *-lle*. With *-sta* the verb means to be responsible for something.
+forms: I, present = vastaan; I, past = vastasin
+ex: Hän vastasi puhelimeen. | Se vastas puhelimeen. | He or she answered the phone.
+ex: Kuka vastaa tästä? | - | Who is responsible for this?
+> typed | Hän vastasi ___. | puhelimeen / puhelimeensa | puhelin
+no: puhelinta = *Vastata* does not take the phone as an object.
+no: puhelimelle = The ending *-lle* is for a person: *vastasi opettajalle*.
+> flip | Kuka vastaa tästä? | Who is responsible for this?
+form: *vastata* with *-sta*
+
+# lukea | lukea | word | verb, type 1 | A1.1 | to read; to study
+nuance: Information is read ‘out of’ its source, in *-sta*. Of a sign or a paper, *siinä lukee* means ‘it says there’.
+spoken: lukee
+forms: I, present = luen; I, past = luin; gradation = k : –
+ex: Luin sen lehdestä. | Mä luin sen lehdestä. | I read it in the paper.
+ex: Mitä tässä lukee? | - | What does it say here?
+> typed | Luin sen ___. | lehdestä | lehti
+no: lehdessä = English reads ‘in’ the paper. In Finnish the information comes out of it: *mistä*.
+> flip | Mitä tässä lukee? | What does it say here?
+form: *lukea* without a person, of written text
+
+# kirjoittaa | kirjoittaa | word | verb, type 1 | A1.2 | to write
+nuance: You write ‘into’ a place, *mihin*, and to a person in *-lle*.
+spoken: kirjottaa
+forms: I, present = kirjoitan; I, past = kirjoitin; gradation = tt : t
+ex: Kirjoita nimesi tähän. | Kirjota sun nimi tähän. | Write your name here.
+ex: Miten nimesi kirjoitetaan? | Miten sun nimi kirjotetaan? | How is your name spelt?
+> typed | Kirjoita nimesi ___. | tähän | tämä
+no: tässä = This says where something is. The name ends up on the paper, so the question is *mihin*.
+> flip | Miten nimesi kirjoitetaan? | How is your name spelt?
+form: *kirjoittaa*, passive
+
+# oppia | oppia | word | verb, type 1 | A1.2 | to learn
+nuance: Learning to do something takes the form in *-maan*. *Oppia* is the result, and *opiskella* is the work.
+forms: I, present = opin; I, past = opin; gradation = pp : p
+ex: Hän oppi uimaan viime kesänä. | Se oppi uimaan viime kesänä. | He or she learned to swim last summer.
+> typed | Hän oppi ___ viime kesänä. | uimaan | uida
+no: uida = After *oppia* the second verb is not in the basic form but in *-maan*.
+no: uimassa = This goes with *käydä* and *olla*: *kävin uimassa*.
+> flip
+
+# opiskella | opiskella | word | verb, type 3 | A1.2 | to study
+nuance: What you study is in the partitive, *opiskelen historiaa*, and the profession you aim at in *-ksi*.
+forms: I, present = opiskelen; I, past = opiskelin
+ex: Hän opiskelee lääkäriksi. | Se opiskelee lääkäriks. | He or she is studying to be a doctor.
+> typed | Hän opiskelee ___. | lääkäriksi | lääkäri
+no: lääkäriä = The partitive is for the subject studied, such as *historiaa*, not for the profession.
+no: lääkärinä = This is ‘as a doctor’, of someone who is one already.
+> flip
+
+# opettaa | opettaa | word | verb, type 1 | A1.3 | to teach
+nuance: What you teach is an object, *opetan suomea*, and the learners are in *-lle*. Teaching someone to do something makes the person the object and puts the verb in *-maan*.
+forms: I, present = opetan; I, past = opetin; gradation = tt : t
+ex: Hän opettaa suomea aikuisille. | Se opettaa suomee aikuisille. | He or she teaches Finnish to adults.
+ex: Kuka opetti sinut ajamaan? | Kuka opetti sut ajamaan? | Who taught you to drive?
+> typed | Hän opettaa suomea ___. | aikuisille | aikuiset
+lemma: aikuinen
+no: aikuisia = Right when nothing is said about what is taught: *opettaa aikuisia*. Beside *suomea* the learners are in *-lle*.
+no: aikuiselle = This is one adult.
+> flip | Kuka opetti sinut ajamaan? | Who taught you to drive?
+form: *opettaa*, person as object, verb in *-maan*
+
+# ymmartaa | ymmärtää | word | verb, type 1 | A1.1 | to understand
+nuance: One whole thing understood is a total object: *ymmärsin kysymyksen*. After a negative it is in the partitive.
+forms: I, present = ymmärrän; I, past = ymmärsin; gradation = rt : rr
+ex: En ymmärrä tätä sanaa. | Mä en ymmärrä tätä sanaa. | I don’t understand this word.
+ex: Ymmärsitkö kaiken? | Ymmärsitsä kaiken? | Did you understand everything?
+> typed | En ___ tätä sanaa. | ymmärrä | ymmärtää
+features: NEGATIVE=both TENSE=present_simple
+form: *ymmärtää*, present after *en*
+no: ymmärtä = The negative uses the weak stem, where *rt* is *rr*.
+no: ymmärrän = After *en* the verb has no personal ending. *En* already carries it.
+
+# muistaa | muistaa | word | verb, type 1 | A1.2 | to remember
+nuance: Remembering to do something takes the basic form: *muista soittaa*. To remind someone is *muistuttaa*.
+forms: I, present = muistan; I, past = muistin
+ex: En muista numeroa. | Mä en muista numeroo. | I don’t remember the number.
+ex: Muista ostaa maitoa. | Muista ostaa maitoo. | Remember to buy milk.
+> typed | En muista ___. | numeroa | numero
+no: numeron = Right in a positive sentence: *muistan numeron*. A negative puts the object in the partitive.
+
+# unohtaa | unohtaa | word | verb, type 1 | A1.3 | to forget; to leave behind
+nuance: The place where a thing is left behind is *mihin*. Forgetting to do something takes the basic form: *unohdin soittaa*.
+forms: I, present = unohdan; I, past = unohdin; gradation = t : d
+ex: Unohdin lompakon kotiin. | Mä unohdin lompakon kotiin. | I left my wallet at home.
+ex: Älä unohda avaimia. | - | Don’t forget the keys.
+> typed | Unohdin lompakon ___. | kotiin | koti
+no: kotona = English says ‘at home’. For Finnish the wallet ended up there, so the question is *mihin*.
+> typed | Älä ___ avaimia. | unohda | unohtaa
+no: unohta = The negative command uses the weak stem, with *d*.
+no: unohtaa = This is the basic form. After *älä* comes the bare stem.
+
+# ajatella | ajatella | word | verb, type 3 | A2.1 | to think (about)
+nuance: What is on your mind is in the partitive. With the basic form it is a plan: *ajattelin lähteä*. An opinion about something is in *-sta*.
+spoken: aatella
+forms: I, present = ajattelen; I, past = ajattelin; gradation = tt : t
+ex: Ajattelin sinua eilen. | Mä aattelin sua eilen. | I was thinking of you yesterday.
+ex: Mitä ajattelit tehdä tänään? | Mitä sä aattelit tehä tänään? | What were you thinking of doing today?
+> typed | Ajattelin ___ eilen. | sinua | sinä
+no: sinut = Thinking of someone reaches no result, so the object is not total.
+no: sinusta = With *-sta* the verb is about an opinion, as in *mitä ajattelet tästä?*
+> flip | Mitä ajattelit tehdä tänään? | What were you thinking of doing today?
+form: *ajatella* with the basic form, a plan
+
+# luulla | luulla | word | verb, type 3 | A2.1 | to think, to suppose
+nuance: A belief that may be wrong, and in the past usually was. To take someone for something is *luulla* with the person in the partitive and the rest in *-ksi*.
+forms: I, present = luulen; I, past = luulin
+ex: Luulin häntä opettajaksi. | Mä luulin sitä opettajaks. | I took him or her for a teacher.
+ex: Luulin, että tänään on lauantai. | Mä luulin, et tänään on lauantai. | I thought it was Saturday today.
+> typed | Luulin häntä ___. | opettajaksi | opettaja
+no: opettaja = What you take the person for needs an ending of its own, *-ksi*.
+no: opettajana = This is ‘as a teacher’, of someone who really is one.
+> flip | Luulin, että tänään on lauantai. | I thought it was Saturday today.
+
+# uskoa | uskoa | word | verb, type 1 | A2.1 | to believe
+nuance: Believing in something is *mihin*. Believing a person or what is said is an object in the partitive: *uskon sinua*.
+spoken: uskoo
+forms: I, present = uskon; I, past = uskoin
+ex: Uskotko onneen? | Uskotsä onneen? | Do you believe in luck?
+ex: En usko sitä. | Mä en usko sitä. | I don’t believe it.
+> typed | Uskotko ___? | onneen | onni
+no: onnea = The partitive is for a person or a claim you hold to be true. Believing in something is *mihin*.
+no: onnessa = English has ‘in’, but the case is the illative, not *-ssa*.
+
+# toivoa | toivoa | word | verb, type 1 | A2.1 | to hope, to wish for
+nuance: What you hope for is in the partitive, and a whole clause comes with *että*. Wishing something to someone is *toivottaa*: *toivotan onnea*.
+spoken: toivoo
+forms: I, present = toivon; I, past = toivoin
+ex: Mitä toivot lahjaksi? | Mitä sä toivot lahjaks? | What are you hoping to get as a present?
+ex: Toivottavasti nähdään pian. | Toivottavasti nähään pian. | Hopefully we’ll see each other soon.
+> typed | Mitä ___ lahjaksi? | toivot | toivoa, sinä
+no: toivotat = This is from *toivottaa*, to wish something to someone.
+no: toivoisit = Good Finnish, and a softer way to ask. The gloss asks for the plain present.
+> flip | Toivottavasti nähdään pian. | Hopefully we’ll see each other soon.
+form: *toivottavasti*, ‘hopefully’
+
+# tarvita | tarvita | word | verb, type 5 | A1.2 | to need
+nuance: *Ei tarvitse* with a basic form means ‘does not have to’, and the person is then in the genitive.
+forms: I, present = tarvitsen; I, past = tarvitsin
+ex: Tarvitsetko apua? | Tarviitsä apua? | Do you need help?
+ex: Sinun ei tarvitse odottaa. | Sun ei tarvii oottaa. | You don’t have to wait.
+> typed | ___ apua? | tarvitsetko | tarvita, sinä
+form: *tarvita*, you, question
+no: tarvitko = A short form heard in speech. The standard form has *-tse-* before the ending: *tarvitse-*.
+> flip | Sinun ei tarvitse odottaa. | You don’t have to wait.
+form: person in the genitive, *ei tarvitse*, basic form
+
+# taytya | täytyä | word | verb, type 1 | A1.3 | must, to have to
+nuance: The person is in the genitive and the verb stays in the *hän* form, *täytyy*. ‘Does not have to’ is *ei tarvitse*. *Pitää* is a little milder and very common in speech.
+forms: present = täytyy; past = täytyi
+ex: Meidän täytyy lähteä nyt. | Meiän täytyy lähtee nyt. | We must go now.
+> typed | ___ täytyy lähteä nyt. | meidän | me
+no: me = The one who must do something is in the genitive, not in the basic form.
+no: meillä = This goes with having: *meillä on*.
+> flip
+
+# osata | osata | word | verb, type 4 | A1.2 | can, to know how to
+nuance: A skill you have learned. A language is a plain object: *osaan suomea*. For what is possible or allowed use *voida*.
+forms: I, present = osaan; I, past = osasin
+ex: Osaatko uida? | Osaatsä uida? | Can you swim?
+ex: Hän osaa ruotsia. | Se osaa ruotsii. | He or she knows Swedish.
+> typed | ___ uida? | osaatko | osata, sinä
+form: *osata*, you, question
+no: voitko = This asks whether it is possible for you just now. A learned skill is *osata*.
+no: tiedätkö = *Tietää* is for facts. Knowing how to do something is *osata*.
+
+# saattaa | saattaa | word | verb, type 1 | A2.2 | may, might; to walk someone (home), to see someone off
+nuance: With a basic form it is a possibility. With a person as the object it is to go along with them: *saattaa kotiin*. In speech the possibility is often *voida*.
+forms: I, present = saatan; I, past = saatoin; gradation = tt : t
+ex: Saatan myöhästyä vähän. | Mä saatan myöhästyä vähän. | I might be a little late.
+ex: Saatatko minut asemalle? | Saatatsä mut asemalle? | Will you walk me to the station?
+> typed | ___ myöhästyä vähän. | saatan | saattaa, minä
+no: saattan = The *-n* closes the syllable, so *tt* weakens to *t*.
+no: saan = This is from *saada*, ‘I am allowed to’.
+> flip | Saatatko minut asemalle? | Will you walk me to the station?
+form: *saattaa*, person as object, *mihin*
+
+# aikoa | aikoa | word | verb, type 1 | A2.1 | to intend to, to be going to
+nuance: A plan of your own, followed by the basic form. In speech *meinata* is common too.
+spoken: aikoo
+forms: I, present = aion; I, past = aioin; gradation = k : –
+ex: Mitä aiot tehdä kesällä? | Mitä sä aiot tehä kesällä? | What are you going to do in the summer?
+ex: Hän aikoo muuttaa ulkomaille. | Se aikoo muuttaa ulkomaille. | He or she intends to move abroad.
+> typed | Mitä ___ tehdä kesällä? | aiot | aikoa, sinä
+no: aikot = The *-t* closes the syllable, and the weak grade of this *k* is nothing at all.
+> flip | Hän aikoo muuttaa ulkomaille. | He or she intends to move abroad.
+
+# yrittaa | yrittää | word | verb, type 1 | A1.3 | to try
+nuance: Followed by the basic form. To try something out, such as clothes or a new food, is *kokeilla*.
+forms: I, present = yritän; I, past = yritin; gradation = tt : t
+ex: Yritin soittaa sinulle. | Mä yritin soittaa sulle. | I tried to ring you.
+ex: Yritetään uudestaan. | - | Let’s try again.
+> typed | ___ soittaa sinulle. | yritin | yrittää, minä
+no: yrittin = The *-n* closes the syllable, so *tt* weakens to *t*.
+no: yritän = This is the present, ‘I’m trying’.
+
+# alkaa | alkaa | word | verb, type 1 | A1.2 | to begin, to start
+nuance: Something begins by itself. A second verb is in the basic form, *alkaa sataa*, or in *-maan*, which is also accepted in standard Finnish today.
+forms: I, present = alan; I, past = aloin; gradation = k : –
+ex: Illalla alkoi sataa. | Illalla alko sataa. | In the evening it started to rain.
+ex: Elokuva alkaa kahdeksalta. | Leffa alkaa kaheksalta. | The film starts at eight.
+> typed | Illalla ___ sataa. | alkoi | alkaa
+form: *alkaa*, it, past
+no: aloitti = This is from *aloittaa*, for someone who starts something. Rain begins by itself.
+no: alki = The *a* of the stem becomes *o* before the past *-i-*.
+rule: Finnish has pairs of verbs where English has one. *Alkaa* is what happens, and *aloittaa* is what someone does to an object.
+vs: Kurssi alkaa. | The course begins. | Opettaja aloittaa kurssin. | The teacher begins the course.
+
+# aloittaa | aloittaa | word | verb, type 1 | A1.3 | to start (something)
+nuance: Someone starts something, and that is the object. A thing that starts by itself is *alkaa*.
+spoken: alottaa
+forms: I, present = aloitan; I, past = aloitin; gradation = tt : t
+ex: Aloitin uuden työn maanantaina. | Mä alotin uuden työn maanantaina. | I started a new job on Monday.
+ex: Aloitetaan! | Alotetaan! | Let’s begin!
+> typed | ___ uuden työn maanantaina. | aloitin | aloittaa, minä
+no: aloin = This is from *alkaa*, which goes with a second verb: *aloin nauraa*. Here there is an object.
+no: aloitan = This is the present, ‘I’ll start’.
+
+# lopettaa | lopettaa | word | verb, type 1 | A2.1 | to stop, to finish (something)
+nuance: What you stop doing is a noun, often one in *-minen*: *lopeta valittaminen*. What ends by itself is *loppua*.
+forms: I, present = lopetan; I, past = lopetin; gradation = tt : t
+ex: Lopetin tupakoinnin vuosi sitten. | Mä lopetin tupakoinnin vuosi sitten. | I stopped smoking a year ago.
+> typed | Lopetin ___ vuosi sitten. | tupakoinnin | tupakointi
+form: *tupakointi*, total object
+no: tupakoida = English has a verb here. *Lopettaa* takes a noun as its object, not the basic form of a verb.
+no: tupakointia = The stopping is complete, so the object is total.
+> flip
+
+# loppua | loppua | word | verb, type 1 | A2.1 | to end; to run out
+nuance: Something ends or runs out by itself. The one who runs out of it is in *-lta*. To end something is *lopettaa*.
+forms: it, present = loppuu; it, past = loppui; gradation = pp : p
+ex: Meiltä loppui maito. | Meiltä loppu maito. | We’ve run out of milk.
+ex: Kokous loppuu kolmelta. | - | The meeting ends at three.
+> typed | ___ loppui maito. | meiltä | me
+no: meillä = Also said, with *meillä* as ‘at our place’. The pattern to learn is *-lta*: the milk runs out ‘from’ the one who had it.
+no: me = The milk is the subject here, not the people.
+rule: Having is *meillä*, and running out is *meiltä*. The outer cases follow the thing as it comes and goes.
+vs: Meillä on maitoa. | We have milk. | Meiltä loppui maito. | We’ve run out of milk.
+
+# jatkaa | jatkaa | word | verb, type 1 | A2.1 | to continue (something)
+nuance: Someone goes on with something, which is in the partitive. What goes on by itself is *jatkua*.
+forms: I, present = jatkan; I, past = jatkoin
+ex: Jatkoimme matkaa lounaan jälkeen. | Me jatkettiin matkaa lounaan jälkeen. | We continued our journey after lunch.
+ex: Jatketaan huomenna. | - | Let’s continue tomorrow.
+> typed | Jatkoimme ___ lounaan jälkeen. | matkaa / matkaamme | matka
+no: matkan = Going on with a journey does not bring it to its end, so the object is in the partitive.
+
+# jatkua | jatkua | word | verb, type 1 | A2.2 | to go on, to continue
+nuance: Something goes on by itself, with no object. How long it goes on is often in the form in *-n*: *koko yön*.
+forms: it, present = jatkuu; it, past = jatkui
+ex: Kurssi jatkuu tammikuussa. | - | The course continues in January.
+ex: Sade jatkui koko yön. | Sade jatku koko yön. | The rain went on all night.
+> typed | Kurssi ___ tammikuussa. | jatkuu | jatkua
+form: *jatkua*, it, present
+no: jatkaa = *Jatkaa* needs someone who goes on with something. A course goes on by itself.
+
+# jaada | jäädä | word | verb, type 2 | A1.3 | to stay, to remain; to be left
+nuance: The place is *mihin*, where English has ‘at’ or ‘on’. Staying to do something is *jäädä* with *-maan*.
+forms: I, present = jään; I, past = jäin
+ex: Sateenvarjoni jäi junaan. | Mun sateenvarjo jäi junaan. | My umbrella got left on the train.
+ex: Jäätkö syömään? | Jäätsä syömään? | Will you stay and eat?
+> typed | Sateenvarjoni jäi ___. | junaan | juna
+no: junassa = English says ‘on the train’. *Jäädä* asks *mihin*, where the thing ended up.
+> flip | Jäätkö syömään? | Will you stay and eat?
+form: *jäädä*, you, question, with *-maan*
+
+# lahtea | lähteä | word | verb, type 1 | A1.2 | to leave, to go
+nuance: You leave ‘from’ a place, *mistä*. Going off to do something takes the form in *-maan*: *lähden uimaan*.
+spoken: lähtee
+forms: I, present = lähden; I, past = lähdin; gradation = t : d
+ex: Lähden töistä viideltä. | Mä lähen töistä viideltä. | I leave work at five.
+ex: Lähdetkö syömään? | Lähetsä syömään? | Do you want to come and get something to eat?
+> typed | Lähden ___ viideltä. | töistä | työ
+no: työt = English leaves work as an object. In Finnish you leave ‘from’ it.
+no: töissä = This is ‘at work’, with *olla*.
+no: työstä = Understood, but going to work and leaving it is in the plural: *töihin*, *töissä*, *töistä*.
+> flip | Lähdetkö syömään? | Do you want to come and get something to eat?
+form: *lähteä*, you, question, with *-maan*
+
+# saapua | saapua | word | verb, type 1 | A2.1 | to arrive
+nuance: The word of timetables, announcements and letters. In speech the usual verb is *tulla*. The place is *mihin*, and for some towns *mille*: *saapuu Tampereelle*.
+forms: I, present = saavun; I, past = saavuin; gradation = p : v
+ex: Juna saapuu Helsinkiin kuudelta. | ~ Juna tulee Helsinkiin kuudelta. | The train arrives in Helsinki at six.
+> typed | Juna saapuu ___ kuudelta. | Helsinkiin | Helsinki
+no: Helsingissä = English arrives ‘in’ a place. In Finnish arriving is a movement, so the question is *mihin*.
+> flip
+
+# palata | palata | word | verb, type 4 | A2.1 | to return, to come back
+nuance: Back from is *mistä*, and back to is *mihin*. In speech *tulla takaisin* is more usual.
+forms: I, present = palaan; I, past = palasin
+ex: Palaamme lomalta sunnuntaina. | ~ Me tullaan lomalta sunnuntaina. | We’ll be back from our holiday on Sunday.
+ex: Palaan asiaan pian. | Mä palaan asiaan pian. | I’ll get back to you about this soon.
+> typed | ___ lomalta sunnuntaina. | palaamme | palata, me
+no: palamme = This is from *palaa*, ‘to burn’. *Palata* is type 4 and has a long vowel, *palaa-*.
+no: palasimme = This is the past, ‘we came back’.
+> flip | Palaan asiaan pian. | I’ll get back to you about this soon.
+form: a set phrase, common in emails
+
+# kayda | käydä | word | verb, type 2 | A1.2 | to go (and come back), to visit
+nuance: The place is where you are for a while, *missä*, and an activity is in *-massa*: *käyn uimassa*. *Käydä* also means ‘to suit’.
+forms: I, present = käyn; I, past = kävin
+ex: Kävitkö jo kaupassa? | Kävitsä jo kaupassa? | Have you been to the shop yet?
+ex: Käykö perjantai? | Käyks perjantai? | Is Friday all right?
+> typed | Kävitkö jo ___? | kaupassa | kauppa
+no: kauppaan = This goes with *mennä*, which looks at the way there. *Käydä* asks *missä*.
+rule: *Mennä* looks towards the place. *Käydä* looks at the whole visit, with the coming back, so the place is where you are.
+vs: Menen kauppaan. | I’m going to the shop. | Käyn kaupassa. | I’ll pop to the shop.
+> flip | Käykö perjantai? | Is Friday all right?
+form: *käydä*, ‘to suit’
+
+# kavella | kävellä | word | verb, type 3 | A1.2 | to walk
+nuance: ‘On foot’ is *kävellen* or *jalan*. To go for a walk is *käydä kävelyllä*.
+forms: I, present = kävelen; I, past = kävelin
+ex: Kävelemme usein järven ympäri. | Me kävellään usein järven ympäri. | We often walk round the lake.
+ex: Sinne kävelee kymmenessä minuutissa. | - | You can walk there in ten minutes.
+> typed | ___ usein järven ympäri. | kävelemme | kävellä, me
+no: kävelämme = Type 3 adds *e* before the personal ending: *kävele-*.
+no: kävelimme = This is the past, ‘we walked’.
+> flip | Sinne kävelee kymmenessä minuutissa. | You can walk there in ten minutes.
+form: *kävellä* without a person, ‘anyone can’
+
+# juosta | juosta | word | verb, type 3 | A1.3 | to run
+nuance: The basic form is *juosta*, but every personal form is built on *juokse-*. Only a few rare verbs do the same.
+forms: I, present = juoksen; I, past = juoksin
+ex: Juoksin bussiin. | Mä juoksin bussiin. | I ran to catch the bus.
+> typed | ___ bussiin. | juoksin | juosta, minä
+no: juosin = The personal forms have *ks*, from the stem *juokse-*.
+no: juoksen = This is the present, ‘I run’.
+
+# ajaa | ajaa | word | verb, type 1 | A1.3 | to drive, to ride
+nuance: What you drive is in the partitive, *ajaa autoa*, and a bicycle is usually in *-lla*: *ajaa pyörällä*. *Ajaa parta* is to shave.
+forms: I, present = ajan; I, past = ajoin
+ex: Hän ajaa bussia. | Se ajaa bussia. | He or she drives a bus.
+ex: Aja varovasti. | - | Drive carefully.
+> typed | Hän ajaa ___. | bussia | bussi | He or she drives a bus, as a job.
+no: bussilla = This is ‘by bus’, for the way someone travels. What the driver drives is in the partitive.
+no: bussin = With a total object the bus is driven somewhere: *ajaa bussin varikolle*.
+
+# matkustaa | matkustaa | word | verb, type 1 | A1.3 | to travel
+nuance: The vehicle is in *-lla* and the destination is *mihin*. For ordinary trips speech often uses *mennä* or *lähteä*.
+forms: I, present = matkustan; I, past = matkustin
+ex: Matkustamme junalla Lappiin. | ~ Me mennään junalla Lappiin. | We’re travelling to Lapland by train.
+> typed | Matkustamme ___ Lappiin. | junalla | juna
+no: junassa = This is being on the train, inside it. The means of travel is in *-lla*.
+no: junan = A vehicle needs an ending that says ‘by’, and that is *-lla*.
+
+# tuoda | tuoda | word | verb, type 2 | A1.2 | to bring
+nuance: Towards the speaker or the place in mind. The person is in *-lle* and the place is *mihin*.
+forms: I, present = tuon; I, past = toin
+ex: Tuotko minulle lasin vettä? | Tuotsä mulle lasin vettä? | Will you bring me a glass of water?
+ex: Toin tämän sinulle. | Mä toin tän sulle. | I brought this for you.
+> typed | ___ minulle lasin vettä? | tuotko | tuoda, sinä
+form: *tuoda*, you, question
+no: vietkö = *Viedä* is to take something away from here. *Tuoda* brings it.
+no: toisitko = Good Finnish, and a softer way to ask: ‘would you bring’. The card asks for the plain present.
+rule: *Tuoda* is to *tulla* what *viedä* is to *mennä*: one comes this way with the thing, the other goes away with it.
+vs: Tuo se tänne. | Bring it here. | Vie se pois. | Take it away.
+
+# vieda | viedä | word | verb, type 2 | A1.3 | to take (somewhere); to lead
+nuance: Away from here, to a place in *mihin* or a person in *-lle*. Taking something for yourself is *ottaa*. Of time it means ‘to take up’.
+forms: I, present = vien; I, past = vein
+ex: Vein roskat ulos. | Mä vein roskat ulos. | I took the rubbish out.
+ex: Se vie aikaa. | - | It takes time.
+> typed | ___ roskat ulos. | vein | viedä, minä
+no: viein = Before the past *-i-* the stem *vie-* is shortened to *ve-*.
+no: otin = This is from *ottaa*, to take for yourself. Carrying something somewhere is *viedä*.
+> flip | Se vie aikaa. | It takes time.
+
+# hakea | hakea | word | verb, type 1 | A2.1 | to fetch, to pick up; to apply for
+nuance: Fetching gets the thing, so the object is total. Applying does not yet get it, so the object is in the partitive.
+spoken: hakee
+forms: I, present = haen; I, past = hain; gradation = k : –
+ex: Hän haki työpaikkaa sairaalasta. | Se haki työpaikkaa sairaalasta. | He or she applied for a job at the hospital.
+ex: Haen lapset neljältä. | Mä haen lapset neljältä. | I’ll pick up the children at four.
+> typed | Hän haki ___ sairaalasta. | työpaikkaa | työpaikka
+no: työpaikan = This goes with *saada*, when the job is yours. An application is still only a try.
+rule: The case of the object says whether you come back with the thing.
+vs: Haen lapset. | I’ll pick up the children. | Haen työtä. | I’m applying for work.
+> flip | Haen lapset neljältä. | I’ll pick up the children at four.
+
+# lahettaa | lähettää | word | verb, type 1 | A1.3 | to send
+nuance: The person is in *-lle*, never a second object as in English ‘send me’. The means is in *-lla*: *sähköpostilla*.
+forms: I, present = lähetän; I, past = lähetin; gradation = tt : t
+ex: Lähetä minulle osoitteesi. | Lähetä mulle sun osote. | Send me your address.
+ex: Voisitko lähettää laskun sähköpostilla? | Voisitsä lähettää laskun sähköpostilla? | Could you send the bill by email?
+> typed | ___ minulle osoitteesi. | lähetä | lähettää, sinä
+no: lähettä = The command to one person has the weak grade, *t*.
+no: lähetät = This is the statement ‘you send’, not a request.
+
+# laittaa | laittaa | word | verb, type 1 | A1.3 | to put; to make, to prepare
+nuance: The everyday word for putting, and for cooking: *laittaa ruokaa*. The place is where the thing ends up, *mihin* or *mille*.
+forms: I, present = laitan; I, past = laitoin; gradation = tt : t
+ex: Laita maito jääkaappiin. | - | Put the milk in the fridge.
+ex: Kuka laittaa ruokaa tänään? | - | Who’s cooking today?
+> typed | Laita maito ___. | jääkaappiin | jääkaappi
+no: jääkaapissa = This says where the milk is. Putting moves it there, so the question is *mihin*.
+> flip | Kuka laittaa ruokaa tänään? | Who’s cooking today?
+form: *laittaa ruokaa*, ‘to cook’
+
+# panna | panna | word | verb, type 3 | A2.2 | to put
+nuance: For putting something somewhere it means the same as *laittaa*, and it is neutral there. With only a person as its object it is vulgar, to have sex with someone, and partly for that reason many people prefer *laittaa*. Some set phrases always have *panna*: *panna merkille*, ‘to notice’.
+forms: I, present = panen; I, past = panin
+ex: Pane takki päälle. | Laita takki päälle. | Put your coat on.
+> typed | ___ takki päälle. | pane | panna, sinä
+no: panna = This is the basic form. The command to one person is the bare stem, *pane*.
+no: laita = Good Finnish, and commoner in speech. The card asks for *panna*.
+
+# avata | avata | word | verb, type 4 | A1.2 | to open (something)
+nuance: Someone opens something, and that is the object. What opens by itself is *avautua* or *aueta*. A door that is open is *auki*.
+forms: I, present = avaan; I, past = avasin
+ex: Voitko avata tämän purkin? | Voitsä avata tän purkin? | Can you open this jar?
+ex: Hän avasi oven. | Se avas oven. | He or she opened the door.
+> typed | Hän ___ oven. | avasi | avata
+no: avaa = This is the present, ‘opens’.
+no: avai = Type 4 has *-si-* in the past: *avasi*.
+
+# sulkea | sulkea | word | verb, type 1 | A1.3 | to close, to shut; to switch off
+nuance: The word of signs and opening hours. In speech closing a door is *laittaa kiinni*, and a shop *menee kiinni*.
+spoken: sulkee
+forms: I, present = suljen; I, past = suljin; gradation = k : j
+ex: Sulje ovi. | ~ Laita ovi kiinni. | Close the door.
+ex: Kauppa suljetaan yhdeksältä. | ~ Kauppa menee kiinni yheksältä. | The shop closes at nine.
+> typed | ___ ovi. | sulje | sulkea, sinä
+no: sulke = The command has the weak grade. Between *l* and *e* this *k* becomes *j*.
+no: suljet = This is the statement ‘you close’, not a command.
+> flip | Kauppa suljetaan yhdeksältä. | The shop closes at nine.
+form: *sulkea*, passive
+
+# loytaa | löytää | word | verb, type 1 | A1.3 | to find
+nuance: A thing is found ‘out of’ its place, *mistä*, and as it is then found, one whole thing is a total object. Looking for it is *etsiä*.
+forms: I, present = löydän; I, past = löysin; gradation = t : d
+ex: Löysin puhelimen laukusta. | Mä löysin puhelimen laukusta. | I found the phone in the bag.
+> typed | Löysin puhelimen ___. | laukusta / laukustani | laukku
+no: laukussa = English finds a thing ‘in’ a place. Finnish finds it ‘out of’ the place: *mistä*.
+rule: Finding, looking for and buying all ask *mistä*, because the thing comes out of the place to you.
+vs: Puhelin on laukussa. | The phone is in the bag. | Löysin sen laukusta. | I found it in the bag.
+
+# etsia | etsiä | word | verb, type 1 | A1.3 | to look for
+nuance: There is no word for ‘for’. The thing is in the partitive while you look, and the place you search is *mistä*.
+spoken: ettii
+forms: I, present = etsin; I, past = etsin
+ex: Etsimme parkkipaikkaa. | Me etitään parkkipaikkaa. | We’re looking for a parking space.
+ex: Mitä etsit? | Mitä sä etit? | What are you looking for?
+> typed | Etsimme ___. | parkkipaikkaa | parkkipaikka
+no: parkkipaikan = This goes with *löytää*. While you are still looking, the object is in the partitive.
+
+# kadottaa | kadottaa | word | verb, type 1 | A2.1 | to lose (a thing)
+nuance: To lose so that you cannot find it. In speech *hukata* is more usual. Losing a game is *hävitä*, and losing a job is *menettää*.
+forms: I, present = kadotan; I, past = kadotin; gradation = tt : t
+ex: Kadotin pankkikorttini. | Mä hukkasin mun pankkikortin. | I lost my bank card.
+> typed | ___ pankkikorttini. | kadotin | kadottaa, minä
+no: kadottin = The *-n* closes the syllable, so *tt* weakens to *t*.
+no: hävisin = This is from *hävitä*, which is for losing a game or for disappearing.
+no: hukkasin = Good Finnish, and usual in speech. The card asks for *kadottaa*.
+> flip
+
+# kayttaa | käyttää | word | verb, type 1 | A1.3 | to use; to wear
+nuance: The object is in the partitive, also for the clothes and glasses you wear. Used up, it is total: *käytin rahat*.
+forms: I, present = käytän; I, past = käytin; gradation = tt : t
+ex: Hän käyttää tietokonetta joka päivä. | Se käyttää tietokonetta joka päivä. | He or she uses a computer every day.
+ex: Käytätkö silmälaseja? | Käytätsä silmälaseja? | Do you wear glasses?
+> typed | Hän käyttää ___ joka päivä. | tietokonetta / tietokonettaan | tietokone
+no: tietokoneen = A total object would mean that it is used up. Using a thing, once or every day, takes the partitive.
+no: tietokoneella = This is ‘on a computer’, how something is done. *Käyttää* has the thing itself as its object.
+> flip | Käytätkö silmälaseja? | Do you wear glasses?
+
+# maksaa | maksaa | word | verb, type 1 | A1.1 | to cost; to pay
+nuance: The one who is paid is in *-lle*, the means in *-lla*, and what you get for it in *-sta*: *maksoin lipusta viisi euroa*.
+forms: I, present = maksan; I, past = maksoin
+ex: Paljonko tämä maksaa? | Paljonks tää maksaa? | How much is this?
+ex: Kuka maksoi laskun? | Kuka makso laskun? | Who paid the bill?
+> typed | Kuka ___ laskun? | maksoi | maksaa
+no: maksi = The *a* of the stem becomes *o* before the past *-i-*.
+no: maksaa = This is the present, ‘pays’ or ‘will pay’.
+> flip | Paljonko tämä maksaa? | How much is this?
+
+# myyda | myydä | word | verb, type 2 | A1.3 | to sell
+nuance: The buyer is in *-lle*. When you buy, the seller is in *-lta*. Advertisements begin with *Myydään*, ‘for sale’.
+forms: I, present = myyn; I, past = myin
+ex: Myin vanhan sohvan työkaverille. | Mä myin vanhan sohvan työkaverille. | I sold the old sofa to a colleague.
+ex: Myydään polkupyörä. | - | For sale: a bicycle.
+> typed | Myin vanhan sohvan ___. | työkaverille / työkaverilleni | työkaveri
+no: työkaverilta = This goes with *ostaa*: you buy ‘from’ a colleague.
+> flip | Myydään polkupyörä. | For sale: a bicycle.
+form: *myydä*, passive, in advertisements
+
+# syoda | syödä | word | verb, type 2 | A1.1 | to eat
+nuance: Some of the food is in the partitive, *syön leipää*, and all of it is total: *söin leivän*. Taking medicine is *ottaa* or *syödä lääkettä*.
+forms: I, present = syön; I, past = söin
+ex: Mitä söit aamulla? | Mitä sä söit aamulla? | What did you eat in the morning?
+ex: Mennään syömään. | - | Let’s go and eat.
+> typed | Mitä ___ aamulla? | söit | syödä, sinä
+no: syöit = Before the past *-i-* the vowels *yö* become *ö*: *söit*.
+no: syöt = This is the present, ‘you eat’.
+
+# juoda | juoda | word | verb, type 2 | A1.1 | to drink
+nuance: An amount left open is in the partitive, *juon vettä*, and a whole cup is total: *juon kupin teetä*.
+forms: I, present = juon; I, past = join
+ex: Hän ei juo alkoholia. | Se ei juo alkoholia. | He or she doesn’t drink alcohol.
+ex: Juotko kahvia vai teetä? | Juotsä kahvii vai teetä? | Do you drink coffee or tea?
+> typed | Hän ei juo ___. | alkoholia | alkoholi
+no: alkoholin = After a negative the object is in the partitive.
+
+# nukkua | nukkua | word | verb, type 1 | A1.1 | to sleep
+nuance: Going to bed is *mennä nukkumaan*, and falling asleep is *nukahtaa*.
+forms: I, present = nukun; I, past = nukuin; gradation = kk : k
+ex: Nukuitko hyvin? | Nukuitsä hyvin? | Did you sleep well?
+ex: Menen nukkumaan. | Mä meen nukkuun. | I’m going to bed.
+> typed | ___ hyvin? | nukuitko | nukkua, sinä
+form: *nukkua*, you, past, question
+no: nukkuitko = The *-t* closes the syllable, so *kk* weakens to *k*.
+no: nukutko = This is the present, ‘do you sleep’.
+> flip | Menen nukkumaan. | I’m going to bed.
+
+# herata | herätä | word | verb, type 4 | A1.3 | to wake up
+nuance: You wake ‘into’ the sound that wakes you, *mihin*. To wake another person is *herättää*.
+forms: I, present = herään; I, past = heräsin
+ex: Heräsin meluun. | Mä heräsin meluun. | The noise woke me up.
+ex: Mihin aikaan heräät? | Mihin aikaan sä heräät? | What time do you wake up?
+> typed | Heräsin ___. | meluun | melu
+no: melusta = The noise is the cause, but with *herätä* it is not in *-sta*. You wake ‘into’ it.
+no: melulla = This is ‘with noise’, as a means of doing something. What wakes you is *mihin*.
+
+# nousta | nousta | word | verb, type 3 | A1.3 | to get up, to rise; to get on
+nuance: Out of bed is *mistä*, onto a bus or train is *mihin*, and prices rise too. To raise or lift something is *nostaa*.
+forms: I, present = nousen; I, past = nousin
+ex: Hinnat nousevat taas. | Hinnat nousee taas. | Prices are going up again.
+ex: Nousen seitsemältä. | Mä nousen seittemältä. | I get up at seven.
+> typed | Hinnat ___ taas. | nousevat | nousta
+no: nousee = Speech says *hinnat nousee*. Standard Finnish has the plural verb with a plural subject.
+no: nostavat = This is from *nostaa*, to raise something. Prices rise by themselves here.
+> flip | Nousen seitsemältä. | I get up at seven.
+
+# istua | istua | word | verb, type 1 | A1.2 | to sit
+nuance: Being seated is *missä*, and sitting down somewhere is *mihin*. The careful word for sitting down is *istuutua*.
+forms: I, present = istun; I, past = istuin
+ex: Istuimme puistossa koko päivän. | Me istuttiin puistossa koko päivä. | We sat in the park all day.
+ex: Istummeko tähän? | Istutaanks me tähän? | Shall we sit here?
+> typed | ___ puistossa koko päivän. | istuimme | istua, me
+no: istumme = This is the present, ‘we sit’.
+no: istutimme = This is from *istuttaa*, ‘to plant’.
+> flip | Istummeko tähän? | Shall we sit here?
+form: *istua*, we, question, *mihin*
+
+# seisoa | seisoa | word | verb, type 1 | A2.1 | to stand
+nuance: To stand up is *nousta seisomaan*. Of a machine or traffic, *seisoa* means to be at a standstill.
+spoken: seisoo
+forms: I, present = seison; I, past = seisoin
+ex: Miksi kaikki seisovat? | Miks kaikki seisoo? | Why is everyone standing?
+ex: Seisoimme koko matkan. | Me seisottiin koko matka. | We stood the whole way.
+> typed | Miksi kaikki ___? | seisovat | seisoa
+no: seisoo = Usual in speech. In standard Finnish *kaikki*, ‘everyone’, takes the plural verb.
+
+# maata | maata | word | verb, type 4 | A2.1 | to lie, to be lying down
+nuance: To lie down is *mennä makuulle*. The basic form looks like the partitive of *maa*, but the stem is *makaa-*.
+forms: I, present = makaan; I, past = makasin; gradation = k : –
+ex: Koira makaa lattialla. | - | The dog is lying on the floor.
+ex: Makasin sohvalla koko illan. | Mä makasin sohvalla koko illan. | I lay on the sofa all evening.
+> typed | Koira ___ lattialla. | makaa | maata
+no: maa = This is the noun, ‘earth’ or ‘country’. The personal forms have a *k*: *makaa-*.
+
+# asua | asua | word | verb, type 1 | A1.1 | to live (somewhere)
+nuance: For the place where your home is, *missä*. Being alive is *elää*.
+forms: I, present = asun; I, past = asuin
+ex: Asuimme ennen maalla. | Me asuttiin ennen maalla. | We used to live in the country.
+ex: Missä vanhempasi asuvat? | Missä sun vanhemmat asuu? | Where do your parents live?
+> typed | Asuimme ennen ___. | maalla | maa | We used to live in the countryside.
+no: maassa = This is ‘in the country’ in the sense of a state, or ‘on the ground’. The countryside is *maalla*.
+
+# elaa | elää | word | verb, type 1 | A2.1 | to live, to be alive
+nuance: Being alive, and the way you live: *elää terveellisesti*. The place of your home goes with *asua*. What you live on is in *-lla*.
+forms: I, present = elän; I, past = elin
+ex: Hän eli vanhaksi. | Se eli vanhaks. | He or she lived to be old.
+ex: Isoäitini elää vielä. | Mun isoäiti elää vielä. | My grandmother is still alive.
+> typed | Hän eli ___. | vanhaksi | vanha
+no: vanhana = This is ‘when old’. The age someone reached is in *-ksi*.
+no: vanha = The age someone reached needs an ending, *-ksi*.
+> flip | Isoäitini elää vielä. | My grandmother is still alive.
+
+# syntya | syntyä | word | verb, type 1 | A1.3 | to be born; to come about
+nuance: Active in Finnish, where English has ‘was born’. For a person who is alive the perfect is just as usual: *olen syntynyt Turussa*.
+forms: I, present = synnyn; I, past = synnyin; gradation = nt : nn
+ex: Synnyin Turussa. | Mä synnyin Turussa. | I was born in Turku.
+ex: Missä olet syntynyt? | Missä sä oot syntyny? | Where were you born?
+> typed | ___ Turussa. | synnyin / olen syntynyt | syntyä, minä
+no: syntyin = The *-n* closes the syllable, so *nt* weakens to *nn*.
+
+# kuolla | kuolla | word | verb, type 3 | A2.1 | to die
+nuance: You die ‘into’ an illness, *mihin*. The news often says *menehtyä*, and a gentle expression is *nukkua pois*.
+forms: he or she, present = kuolee; he or she, past = kuoli
+ex: Hän kuoli syöpään. | Se kuoli syöpään. | He or she died of cancer.
+ex: Isoisäni on kuollut. | Mun isoisä on kuollu. | My grandfather is dead.
+> typed | Hän kuoli ___. | syöpään | syöpä
+no: syövästä = English dies ‘of’ an illness. In Finnish the illness is *mihin*.
+no: syövän = The illness is not an object in Finnish. The question is *mihin*.
+
+# kasvaa | kasvaa | word | verb, type 1 | A2.1 | to grow; to grow up
+nuance: Growing by itself. To raise children or to grow plants is *kasvattaa*.
+forms: I, present = kasvan; I, past = kasvoin
+ex: Kasvoin pienessä kylässä. | Mä kasvoin pienessä kylässä. | I grew up in a small village.
+ex: Lapset kasvavat nopeasti. | Lapset kasvaa nopeesti. | Children grow fast.
+> typed | ___ pienessä kylässä. | kasvoin | kasvaa, minä
+no: kasvin = This is ‘of the plant’, from *kasvi*. In the past of *kasvaa* the *a* becomes *o* before *-i-*.
+no: kasvatin = This is from *kasvattaa*, to raise or grow something.
+
+# auttaa | auttaa | word | verb, type 1 | A1.3 | to help
+nuance: The person is in the partitive. What you help with is in *-ssa*, or a verb in *-maan*: *auta minua siivoamaan*.
+forms: I, present = autan; I, past = autoin; gradation = tt : t
+ex: Autoin häntä muutossa. | Mä autoin sitä muutossa. | I helped him or her with the move.
+ex: Miten voin auttaa? | Miten mä voin auttaa? | How can I help?
+> typed | Autoin häntä ___. | muutossa | muutto
+no: muuton = The person is already the object. What you help with is in *-ssa*.
+no: muutolla = English helps ‘with’ a thing, but here Finnish does not use *-lla*. The question is *missä*.
+
+# odottaa | odottaa | word | verb, type 1 | A1.2 | to wait for; to expect
+nuance: What you wait for is in the partitive, with no word for ‘for’. Looking forward to something is *odottaa innolla*.
+spoken: oottaa
+forms: I, present = odotan; I, past = odotin; gradation = tt : t
+ex: Odottakaa hetki. | Oottakaa hetki. | Wait a moment, please.
+ex: Kauanko olet odottanut? | Kauanko sä oot oottanu? | How long have you been waiting?
+> typed | ___ hetki. | odottakaa | odottaa, te
+no: odota = This is said to one person you call *sinä*. The cue asks for *te*.
+no: odotatte = This is the statement ‘you are waiting’, not a request.
+no: odotakaa = The ending *-kaa* goes with the strong grade, *tt*.
+
+# tavata | tavata | word | verb, type 4 | A1.3 | to meet
+nuance: A person you meet is a total object: *tapasin hänet*. In speech *nähdä* is common for seeing friends. To agree on a meeting is *sopia tapaaminen*.
+forms: I, present = tapaan; I, past = tapasin; gradation = p : v
+ex: Tapasimme viime vuonna. | Me tavattiin viime vuonna. | We met last year.
+ex: Hauska tavata. | - | Nice to meet you.
+> typed | ___ viime vuonna. | tapasimme | tavata, me
+no: tavasimme = This is from another *tavata*, to read syllable by syllable. In *tavata*, ‘to meet’, the personal forms are strong, with *p*.
+no: tapoimme = This is from *tappaa*, ‘to kill’.
+> flip | Hauska tavata. | Nice to meet you.
+instruction: What does this mean, and how is it used?
+form: said on meeting someone for the first time
+
+# soittaa | soittaa | word | verb, type 1 | A1.3 | to ring, to call; to play (an instrument)
+nuance: The person you ring is in *-lle*. An instrument is an object in the partitive.
+forms: I, present = soitan; I, past = soitin; gradation = tt : t
+ex: Hän soittaa viulua. | Se soittaa viulua. | He or she plays the violin.
+ex: Soitan sinulle illalla. | Mä soitan sulle illalla. | I’ll ring you this evening.
+> typed | Hän soittaa ___. | viulua | viulu
+no: viulun = Playing goes on without a result, so the instrument is in the partitive.
+no: viululle = The ending *-lle* is for a person you ring.
+> flip | Soitan sinulle illalla. | I’ll ring you this evening.
+
+# pyytaa | pyytää | word | verb, type 1 | A2.1 | to ask for, to request
+nuance: A thing is asked ‘from’ a person, *-lta*. Asking someone to do something makes the person a partitive object and puts the verb in *-maan*. A question is *kysyä*.
+forms: I, present = pyydän; I, past = pyysin; gradation = t : d
+ex: Pyysin häntä odottamaan. | Mä pyysin sitä oottaan. | I asked him or her to wait.
+ex: Pyysin tarjoilijalta laskun. | Mä pyysin tarjoilijalta laskun. | I asked the waiter for the bill.
+> typed | Pyysin häntä ___. | odottamaan | odottaa
+no: odottaa = English has a plain ‘to wait’. After *pyytää* and a person the verb is in *-maan*.
+rule: *Kysyä* gets you an answer, *pyytää* gets you a thing or a deed. Both take *-lta* when something is to come ‘from’ the person.
+vs: Kysyin häneltä. | I asked him or her (a question). | Pyysin häneltä apua. | I asked him or her for help.
+> flip | Pyysin tarjoilijalta laskun. | I asked the waiter for the bill.
+
+# kiittaa | kiittää | word | verb, type 1 | A1.3 | to thank
+nuance: The person is an object in the partitive and the reason is in *-sta*. The word *kiitos* is different: its person is in *-lle*.
+forms: I, present = kiitän; I, past = kiitin; gradation = tt : t
+ex: Unohdin kiittää häntä. | Mä unohdin kiittää sitä. | I forgot to thank him or her.
+> typed | Unohdin kiittää ___. | häntä | hän
+no: hänelle = This goes with the word *kiitos*. The verb has the person as its object.
+no: hänet = Thanking a person takes the partitive, as helping does.
+
+# luvata | luvata | word | verb, type 4 | A2.1 | to promise
+nuance: Promising to do something takes the basic form, and the person is in *-lle*. A promise is *lupaus*, and permission is *lupa*.
+forms: I, present = lupaan; I, past = lupasin; gradation = p : v
+ex: Lupaatko tulla ajoissa? | Lupaatsä tulla ajoissa? | Do you promise to come on time?
+ex: Hän lupasi minulle työpaikan. | Se lupas mulle työpaikan. | He or she promised me a job.
+> typed | ___ tulla ajoissa? | lupaatko | luvata, sinä
+form: *luvata*, you, question
+no: luvaatko = In type 4 the basic form is weak and the personal forms are strong, with *p*.
+> flip | Hän lupasi minulle työpaikan. | He or she promised me a job.
+
+# ehdottaa | ehdottaa | word | verb, type 1 | B1.1 | to suggest, to propose
+nuance: What you suggest is in the partitive, since it has not happened yet. A whole idea comes with *että*.
+forms: I, present = ehdotan; I, past = ehdotin; gradation = tt : t
+ex: Ehdottaisin toista päivää. | Mä ehdottaisin toista päivää. | I’d suggest another day.
+ex: Mitä ehdotat? | Mitä sä ehdotat? | What do you suggest?
+> typed | ___ toista päivää. | ehdottaisin | ehdottaa, minä
+no: ehdotaisin = Before the conditional *-isi-* the grade is strong, *tt*.
+no: ehdotan = This is the plain present, ‘I suggest’.
+
+# paattaa | päättää | word | verb, type 1 | A2.1 | to decide
+nuance: Deciding to do something takes the basic form. The matter you decide about is in *-sta*.
+forms: I, present = päätän; I, past = päätin; gradation = tt : t
+ex: Kuka päättää tästä? | - | Who decides about this?
+ex: Päätimme lähteä aikaisin. | Me päätettiin lähtee aikasin. | We decided to leave early.
+> typed | Kuka päättää ___? | tästä | tämä
+no: tässä = This is ‘here’, ‘in this’. The matter decided about is in *-sta*.
+no: tämän = Good Finnish for settling the thing itself, ‘who decides this’. The gloss has ‘about’.
+
+# valita | valita | word | verb, type 5 | A2.1 | to choose; to elect
+nuance: Choosing gets a result, so one whole thing is a total object. With *-ksi* it is electing: *hänet valittiin johtajaksi*.
+forms: I, present = valitsen; I, past = valitsin
+ex: Valitse yksi vastaus. | - | Choose one answer.
+ex: Valitsin halvemman. | Mä valitsin halvemman. | I chose the cheaper one.
+> typed | ___ yksi vastaus. | valitse | valita, sinä
+no: valita = This is the basic form. The command is the stem of the personal forms, with *-tse*.
+no: valitset = This is the statement ‘you choose’, not an instruction.
+
+# vaihtaa | vaihtaa | word | verb, type 1 | A2.1 | to change, to swap
+nuance: Someone changes one thing for another, and the new thing is *mihin*. Changing by itself, as the weather does, is *muuttua*.
+forms: I, present = vaihdan; I, past = vaihdoin; gradation = t : d
+ex: Vaihdoimme junaa Riihimäellä. | Me vaihdettiin junaa Riihimäellä. | We changed trains in Riihimäki.
+ex: Voinko vaihtaa tämän isompaan? | Voinks mä vaihtaa tän isompaan? | Can I change this for a bigger one?
+> typed | Vaihdoimme ___ Riihimäellä. | junaa | juna
+no: junia = English has the plural here. Finnish changes *junaa*, in the singular.
+no: junassa = This is ‘on the train’. The train you change is the object.
+> flip | Voinko vaihtaa tämän isompaan? | Can I change this for a bigger one?
+form: *vaihtaa* with *mihin*, the new thing
+
+# muuttua | muuttua | word | verb, type 1 | A2.2 | to change, to become different
+nuance: Something changes by itself, and what it turns into is in *-ksi*. Someone changes a thing with *muuttaa*.
+forms: I, present = muutun; I, past = muutuin; gradation = tt : t
+ex: Sää muuttui kylmäksi. | Sää muuttu kylmäks. | The weather turned cold.
+ex: Mikään ei ole muuttunut. | Mikään ei oo muuttunu. | Nothing has changed.
+> typed | Sää muuttui ___. | kylmäksi | kylmä
+no: kylmä = English has a plain adjective. What something turns into is in *-ksi*.
+no: kylmään = Turning into something is not *mihin* in Finnish. The ending is *-ksi*.
+> flip | Mikään ei ole muuttunut. | Nothing has changed.
+
+# korjata | korjata | word | verb, type 4 | A2.1 | to repair; to correct
+nuance: For machines, clothes and mistakes. A big repair of a building is *remontoida*.
+forms: I, present = korjaan; I, past = korjasin
+ex: Hissiä ei ole vielä korjattu. | Hissiä ei oo vielä korjattu. | The lift hasn’t been repaired yet.
+ex: Tämä pyörä pitää korjata. | Tää pyörä pitää korjata. | This bike needs repairing.
+> typed | Hissiä ei ole vielä ___. | korjattu | korjata
+lemma: korjattu
+form: *korjata*, passive, after *ei ole*
+no: korjannut = This is for someone who has not repaired it. The lift does not do the repairing.
+no: korjata = This is the basic form. After *ei ole* the perfect needs a participle.
+> flip | Tämä pyörä pitää korjata. | This bike needs repairing.
+form: *pitää* with the basic form, no person named
+
+# rakentaa | rakentaa | word | verb, type 1 | A2.1 | to build
+nuance: What a thing is built of is in *-sta*: *rakentaa puusta*. A building is *rakennus*.
+forms: I, present = rakennan; I, past = rakensin; gradation = nt : nn
+ex: He rakensivat talon itse. | Ne rakensi talon itte. | They built the house themselves.
+ex: Tänne rakennetaan uusi koulu. | - | A new school will be built here.
+> typed | He ___ talon itse. | rakensivat | rakentaa | They built the house themselves.
+no: rakentivat = Before the past *-i-* this *nt* becomes *ns*: *rakensi-*.
+no: rakentavat = This is the present, ‘they build’.
+no: rakensi = Speech says *ne rakensi*. With *he* the standard form ends in *-vat*.
+> flip | Tänne rakennetaan uusi koulu. | A new school will be built here.
+form: *rakentaa*, passive
+
+# siivota | siivota | word | verb, type 4 | A1.3 | to clean, to tidy up
+nuance: For rooms and homes. Washing something with water is *pestä*. Cleaning as an activity is *siivous*.
+forms: I, present = siivoan; I, past = siivosin
+ex: Siivosin keittiön tunnissa. | Mä siivosin keittiön tunnissa. | I cleaned the kitchen in an hour.
+ex: Kenen vuoro on siivota? | - | Whose turn is it to clean?
+> typed | Siivosin ___ tunnissa. | keittiön | keittiö
+form: *keittiö*, total object
+no: keittiötä = This would be cleaning that was still going on. Done in an hour, it was finished, so the object is total.
+
+# pesta | pestä | word | verb, type 3 | A1.3 | to wash
+nuance: Your own hands or teeth need no word for ‘my’: *pesen hampaat*. Washing yourself is *peseytyä*, and in speech people say *käydä suihkussa*.
+forms: I, present = pesen; I, past = pesin
+ex: Pese kädet ennen ruokaa. | - | Wash your hands before eating.
+> typed | ___ kädet ennen ruokaa. | pese | pestä, sinä
+no: pestä = This is the basic form. The command to one person is the stem, *pese*.
+no: peset = This is the statement ‘you wash’, not a command.
+
+# nayttaa | näyttää | word | verb, type 1 | A1.3 | to show; to look, to seem
+nuance: Showing has an object and a person in *-lle*. Looking has the quality in *-lta*.
+forms: I, present = näytän; I, past = näytin; gradation = tt : t
+ex: Hän näyttää iloiselta. | Se näyttää iloselta. | He or she looks happy.
+ex: Näytä minulle, miten se toimii. | Näytä mulle, miten se toimii. | Show me how it works.
+> typed | Hän näyttää ___. | iloiselta | iloinen
+no: iloinen = English has a plain adjective. After *näyttää* the quality is in *-lta*.
+no: iloisesti = This is ‘happily’, for how something is done.
+> flip | Näytä minulle, miten se toimii. | Show me how it works.
+
+# tuntua | tuntua | word | verb, type 1 | A2.1 | to feel, to seem
+nuance: The thing is the subject, the quality is in *-lta*, and the person who feels it is in *-sta*. A person who feels something is the subject of *tuntea*.
+forms: it, present = tuntuu; it, past = tuntui; gradation = nt : nn
+ex: Vesi tuntuu kylmältä. | - | The water feels cold.
+ex: Miltä sinusta tuntuu? | Miltä susta tuntuu? | How do you feel?
+> typed | Vesi ___ kylmältä. | tuntuu | tuntua
+form: *tuntua*, it, present
+no: tuntee = This is from *tuntea*, for a person who feels or knows something. What the water does is *tuntua*.
+> flip | Miltä sinusta tuntuu? | How do you feel?
+form: the person in *-sta*, the question *miltä*
+
+# kuulostaa | kuulostaa | word | verb, type 1 | A2.1 | to sound
+nuance: The quality is in *-lta*, as with *näyttää* and *tuntua*. To be heard is *kuulua*.
+forms: I, present = kuulostan; I, past = kuulostin
+ex: Nimi kuulostaa tutulta. | - | The name sounds familiar.
+ex: Se kuulosti kalliilta. | - | It sounded expensive.
+> typed | Nimi kuulostaa ___. | tutulta | tuttu
+no: tuttu = English has a plain adjective. After *kuulostaa* the quality is in *-lta*.
+no: tuttulta = The ending closes the syllable, so *tt* weakens to *t*.
+
+# rakastaa | rakastaa | word | verb, type 1 | A1.3 | to love
+nuance: The one you love is in the partitive. It is a strong word in Finnish: for food and hobbies people mostly say *tykätä* or *pitää*.
+forms: I, present = rakastan; I, past = rakastin
+ex: Lapset rakastavat eläimiä. | Lapset rakastaa eläimiä. | Children love animals.
+ex: Minä rakastan sinua. | Mä rakastan sua. | I love you.
+> typed | Lapset rakastavat ___. | eläimiä | eläimet
+lemma: eläin
+no: eläimet = This is the basic form of the plural. *Rakastaa* takes the partitive.
+no: eläimistä = This goes with *pitää*: *lapset pitävät eläimistä*.
+no: eläintä = This is one animal.
+
+# pitaa-huolta | pitää huolta | phrase | - | A2.1 | to take care of, to look after
+nuance: The one you take care of is in *-sta*. *Huolehtia* means the same and takes the same case.
+forms: I, present = pidän huolta; I, past = pidin huolta
+ex: Pidä huolta itsestäsi. | Pidä huolta ittestäs. | Take care of yourself.
+ex: Kuka pitää huolta koirasta? | - | Who’s looking after the dog?
+> typed | Pidä huolta ___. | itsestäsi | itse
+no: itseäsi = The object of *pitää* here is already *huolta*. The one cared for is in *-sta*.
+no: itsesi = This is a total object or a genitive. The one cared for is in *-sta*.
+> flip | Kuka pitää huolta koirasta? | Who’s looking after the dog?
+
+# vihata | vihata | word | verb, type 4 | A2.2 | to hate
+nuance: A strong word. For everyday dislike people say *en pidä siitä*, and in speech *en tykkää siitä*. The object is in the partitive.
+forms: I, present = vihaan; I, past = vihasin
+ex: Vihaan kiirettä. | Mä vihaan kiirettä. | I hate being in a rush.
+> typed | Vihaan ___. | kiirettä | kiire
+no: kiireen = Verbs of feeling take the partitive, not the total object.
+no: kiireestä = This goes with *pitää*: *en pidä kiireestä*.
+
+# pelkaan | pelätä | word | verb, type 4 | A2.1 | to be afraid of, to fear
+nuance: What you fear is in the partitive, with no word for ‘of’. In the basic form only the dots keep it apart from *pelata*, ‘to play’.
+forms: I, present = pelkään; I, past = pelkäsin; gradation = k : –
+ex: Älä pelkää. | - | Don’t be afraid.
+ex: Lapsi pelkää pimeää. | Lapsi pelkää pimeetä. | The child is afraid of the dark.
+> typed | Älä ___. | pelkää | pelätä
+features: NEGATIVE=both TENSE=present_simple
+form: *pelätä*, command, after *älä*
+no: pelaa = This is from *pelata*, ‘to play’.
+no: pelätä = This is the basic form. After *älä* comes the stem of the personal forms, which has a *k*.
+rule: *Pelätä* is type 4 with the grades the other way round: no *k* in the basic form, *k* in the personal forms.
+vs: Pelkään. | I’m afraid. | Pelaan. | I’m playing.
+
+# nauraa | nauraa | word | verb, type 1 | A1.3 | to laugh
+nuance: What or whom you laugh at is in *-lle*. The partitive is also right: *mitä sinä naurat?* ‘It makes me laugh’ is *minua naurattaa*.
+forms: I, present = nauran; I, past = nauroin
+ex: Mille sinä naurat? | Mille sä naurat? | What are you laughing at?
+> typed | ___ sinä naurat? | mille / mitä | mikä
+no: mistä = With *-sta* it is the feeling behind the laughter: *nauraa ilosta*. What you laugh at is in *-lle* or in the partitive.
+
+# itkea | itkeä | word | verb, type 1 | A1.3 | to cry, to weep
+nuance: The feeling behind the tears is in *-sta*: *itkeä ilosta*. What you cry over is an object in the partitive: *mitä sinä itket?*
+spoken: itkee
+forms: I, present = itken; I, past = itkin
+ex: Vauva itki koko yön. | - | The baby cried all night.
+ex: Hän itki ilosta. | Se itki ilosta. | He or she cried for joy.
+> typed | Vauva ___ koko yön. | itki | itkeä
+no: itkei = The *e* of the stem drops before the past *-i-*.
+no: itkee = This is the present, ‘cries’.
+> flip | Hän itki ilosta. | He or she cried for joy.
+
+# hymyilla | hymyillä | word | verb, type 3 | A2.1 | to smile
+nuance: The person you smile at is in *-lle*. A smile is *hymy*.
+forms: I, present = hymyilen; I, past = hymyilin
+ex: Miksi sinä hymyilet? | Miks sä hymyilet? | Why are you smiling?
+ex: Hän hymyili minulle. | Se hymyili mulle. | He or she smiled at me.
+> typed | Miksi sinä ___? | hymyilet | hymyillä
+no: hymyilit = This is the past, ‘did you smile’.
+no: hymyilät = Type 3 adds *e* before the personal ending: *hymyile-*.
+
+# levata | levätä | word | verb, type 4 | A2.1 | to rest
+nuance: For a tired person or a tired part of the body. To take it easy is *ottaa rennosti*.
+forms: I, present = lepään; I, past = lepäsin; gradation = p : v
+ex: Lepäsimme koko viikonlopun. | Me levättiin koko viikonloppu. | We rested all weekend.
+ex: Nyt sinun täytyy levätä. | Nyt sun täytyy levätä. | You need to rest now.
+> typed | ___ koko viikonlopun. | lepäsimme | levätä, me
+no: leväsimme = In type 4 the basic form is weak and the personal forms are strong, with *p*.
+no: lepäämme = This is the present, ‘we rest’.
+
+# leikkia | leikkiä | word | verb, type 1 | A1.3 | to play (as children do)
+nuance: Free play, with toys in *-lla*: *leikkiä autoilla*. Games with rules and sports are *pelata*, and instruments are *soittaa*.
+forms: I, present = leikin; I, past = leikin; gradation = kk : k
+ex: Lapset leikkivät pihalla. | Lapset leikkii pihalla. | The children are playing in the yard.
+> typed | Lapset ___ pihalla. | leikkivät | leikkiä | The children are playing in the yard.
+is: present_simple
+no: pelaavat = This is from *pelata*, for games with rules, cards and sports.
+no: soittavat = This is playing an instrument, or ringing someone.
+no: leikivät = The ending *-vät* begins a syllable of its own and does not close the one before it, so *kk* stays.
+rule: English ‘play’ is three verbs. The kind of play decides.
+vs: Lapset leikkivät. | The children are playing (with toys). | Lapset pelaavat jalkapalloa. | The children are playing football.
+> flip
+
+# pelata | pelata | word | verb, type 4 | A1.2 | to play (a game, a sport)
+nuance: The game is in the partitive. Children’s free play is *leikkiä*, and an instrument is *soittaa*.
+forms: I, present = pelaan; I, past = pelasin
+ex: Pelaatko jalkapalloa? | Pelaatsä futista? | Do you play football?
+ex: Pelataan korttia. | - | Let’s play cards.
+> typed | Pelaatko ___? | jalkapalloa | jalkapallo
+no: jalkapallon = Playing is an activity without a result, so the game is in the partitive.
+no: jalkapallolla = This is the ball you play with, not the game.
+
+# harrastaa | harrastaa | word | verb, type 1 | A2.1 | to do as a hobby
+nuance: One verb for all hobbies, with a noun in the partitive. A hobby is *harrastus*.
+forms: I, present = harrastan; I, past = harrastin
+ex: Hän harrastaa valokuvausta. | Se harrastaa valokuvausta. | His or her hobby is photography.
+ex: Mitä harrastat? | Mitä sä harrastat? | What are your hobbies?
+> typed | Hän harrastaa ___. | valokuvausta | valokuvaus
+no: valokuvata = *Harrastaa* takes a noun, not the basic form of a verb.
+no: valokuvauksen = A hobby is never finished, so the object is in the partitive.
+> flip | Mitä harrastat? | What are your hobbies?
+
+# laulaa | laulaa | word | verb, type 1 | A1.2 | to sing
+nuance: A whole song is a total object: *lauloimme laulun*. Singing in a choir is *laulaa kuorossa*.
+forms: I, present = laulan; I, past = lauloin
+ex: Lauloimme yhdessä. | Me laulettiin yhessä. | We sang together.
+> typed | ___ yhdessä. | lauloimme | laulaa, me
+no: laulimme = The *a* of the stem becomes *o* before the past *-i-*.
+no: laulamme = This is the present, ‘we sing’.
+
+# tanssia | tanssia | word | verb, type 1 | A1.3 | to dance
+nuance: A dance is an object in the partitive: *tanssia tangoa*. The noun is *tanssi*.
+forms: I, present = tanssin; I, past = tanssin
+ex: Emme koskaan tanssi. | Me ei koskaan tanssita. | We never dance.
+ex: Haluaisitko tanssia? | Haluisitsä tanssii? | Would you like to dance?
+> typed | Emme koskaan ___. | tanssi | tanssia
+features: NEGATIVE=both TENSE=present_simple
+lemma: tanssia
+form: *tanssia*, present after *emme*
+no: tanssimme = The person is already in *emme*. The main verb has no ending of its own.
+no: tanssia = This is the basic form. After *emme* comes the bare stem.
+
+# uida | uida | word | verb, type 2 | A1.2 | to swim
+nuance: Going for a swim is *mennä uimaan*, and having been for one is *käydä uimassa*.
+forms: I, present = uin; I, past = uin
+ex: Uisitko kylmässä vedessä? | Uisitsä kylmässä vedessä? | Would you swim in cold water?
+ex: Kävimme eilen uimassa. | Me käytiin eilen uimassa. | We went swimming yesterday.
+> typed | ___ kylmässä vedessä? | uisitko | uida, sinä
+form: *uida*, you, conditional, question
+no: uitko = This is ‘do you swim’ or ‘did you swim’. ‘Would’ is the conditional, with *-isi-*.
+
+# voittaa | voittaa | word | verb, type 1 | A2.1 | to win; to beat
+nuance: The one you beat and the thing you win are both objects, and total: *voitin pelin*. A win is *voitto*.
+forms: I, present = voitan; I, past = voitin; gradation = tt : t
+ex: Suomi voitti Ruotsin. | - | Finland beat Sweden.
+ex: Kuka voitti? | - | Who won?
+> typed | Suomi voitti ___. | Ruotsin | Ruotsi
+form: *Ruotsi*, total object
+no: Ruotsia = Beating someone is a result, so the object is total. After a negative it is *Ruotsia*.
+no: Ruotsille = This goes with losing: *hävitä Ruotsille*.
+rule: You beat someone as an object, and lose ‘to’ someone in *-lle*.
+vs: Suomi voitti Ruotsin. | Finland beat Sweden. | Ruotsi hävisi Suomelle. | Sweden lost to Finland.
+
+# havita | hävitä | word | verb, type 4 | A2.2 | to lose (a game); to disappear
+nuance: The one you lose to is in *-lle*. Losing a thing is *kadottaa* or *hukata*, and *hävittää* is to destroy or get rid of.
+forms: I, present = häviän; I, past = hävisin
+ex: Hävisimme heille. | Me hävittiin niille. | We lost to them.
+> typed | ___ heille. | hävisimme | hävitä, me
+no: häviämme = This is the present, ‘we lose’ or ‘we’re losing’.
+no: hävitimme = This is from *hävittää*, to destroy or get rid of something.
+> flip
+
+# onnistua | onnistua | word | verb, type 1 | A2.2 | to succeed, to manage; to be possible
+nuance: Managing to do something takes the form in *-maan*. A thing can be the subject too, and then the question is whether it works.
+forms: I, present = onnistun; I, past = onnistuin
+ex: Onnistuin löytämään halvan lennon. | Mä onnistuin löytään halvan lennon. | I managed to find a cheap flight.
+ex: Onnistuuko huomenna? | Onnistuuks huomenna? | Would tomorrow work?
+> typed | Onnistuin ___ halvan lennon. | löytämään | löytää
+no: löytää = English has a plain ‘to find’. After *onnistua* the verb is in *-maan* or *-mään*.
+no: löytämässä = This is being in the middle of doing something. *Onnistua* takes *-maan* or *-mään*.
+> flip | Onnistuuko huomenna? | Would tomorrow work?
+form: *onnistua*, ‘to be possible’
+
+# epaonnistua | epäonnistua | word | verb, type 1 | B1.1 | to fail
+nuance: What you fail in is *missä*. In speech people often say that something *meni huonosti* or *pieleen*.
+forms: I, present = epäonnistun; I, past = epäonnistuin
+ex: Hän epäonnistui haastattelussa. | ~ Sillä meni haastattelu huonosti. | He or she did badly in the interview.
+ex: Yritys epäonnistui. | - | The attempt failed.
+> typed | Hän epäonnistui ___. | haastattelussa | haastattelu
+no: haastattelun = *Epäonnistua* takes no object. The question is *missä*.
+no: haastatteluun = Failing is not a movement. The question is *missä*, not *mihin*.
+> flip | Yritys epäonnistui. | The attempt failed.
+
+# ehtia | ehtiä | word | verb, type 1 | A2.1 | to have time to; to make it (in time)
+nuance: Having time to do something takes the basic form. Catching a train or a bus is *mihin*: *ehdin junaan*.
+forms: I, present = ehdin; I, past = ehdin; gradation = t : d
+ex: En ehtinyt syödä aamiaista. | Mä en ehtiny syödä aamiaista. | I didn’t have time to eat breakfast.
+ex: En ehdi tänään. | Mä en ehdi tänään. | I haven’t got time today.
+> typed | En ___ syödä aamiaista. | ehtinyt | ehtiä
+lemma: ehtinyt
+form: *ehtiä*, past after *en*
+no: ehdi = This is the present, ‘I don’t have time’.
+no: ehdin = After *en* the past is the form in *-nyt*, without a personal ending.
+> flip | En ehdi tänään. | I haven’t got time today.
+
+# jaksaa | jaksaa | word | verb, type 1 | A2.1 | to have the energy or strength to
+nuance: English has no single word for it. It covers muscles, tiredness and patience, and takes the basic form of a verb.
+forms: I, present = jaksan; I, past = jaksoin
+ex: Jaksatko kantaa tämän? | Jaksatsä kantaa tän? | Are you strong enough to carry this?
+ex: En jaksa enää. | Mä en jaksa enää. | I can’t go on any longer.
+> typed | ___ kantaa tämän? | jaksatko | jaksaa, sinä
+form: *jaksaa*, you, question
+no: osaatko = This asks about a skill. Strength is *jaksaa*.
+no: ehditkö = This asks whether you have time.
+> flip | En jaksa enää. | I can’t go on any longer.
+form: *jaksaa*, I, negative
+
+# viitsia | viitsiä | word | verb, type 1 | B1.1 | to feel like, to be bothered to
+nuance: Mostly in negatives and questions, with the basic form. The conditional makes a friendly request between people who know each other.
+spoken: viittii
+forms: I, present = viitsin; I, past = viitsin
+ex: Viitsisitkö sulkea oven? | ~ Viittisitsä laittaa oven kiinni? | Would you mind closing the door?
+ex: En viitsinyt lähteä ulos. | Mä en viittiny lähtee ulos. | I couldn’t be bothered to go out.
+> typed | ___ sulkea oven? | viitsisitkö | viitsiä, sinä
+form: *viitsiä*, you, conditional, question
+no: viitsitkö = This is the plain present, and blunter. ‘Would’ is the conditional, with *-isi-*.
+> flip | En viitsinyt lähteä ulos. | I couldn’t be bothered to go out.
+
+# sattua | sattua | word | verb, type 1 | A2.1 | to hurt; to happen (by chance)
+nuance: The part of the body that hurts is *mihin*, and so is the person. Of events it adds chance to *tapahtua*.
+forms: it, present = sattuu; it, past = sattui; gradation = tt : t
+ex: Selkään sattuu. | - | My back hurts.
+ex: Sattuiko sinuun? | Sattuiks suhun? | Did you hurt yourself?
+> typed | ___ sattuu. | selkään / selkääni | selkä
+no: selkä = English has the back as the subject. With *sattua* the place of the pain is *mihin*.
+no: selässä = The pain is felt there, but *sattua* asks *mihin*, not *missä*.
+> flip | Sattuiko sinuun? | Did you hurt yourself?
+form: the person is *mihin*
+
+# tapahtua | tapahtua | word | verb, type 1 | A2.1 | to happen
+nuance: The person it happens to is in *-lle*. An event is *tapahtuma*.
+forms: it, present = tapahtuu; it, past = tapahtui; gradation = t : d
+ex: Mitä täällä on tapahtunut? | Mitä täällä on tapahtunu? | What has happened here?
+ex: Mitä hänelle tapahtui? | Mitä sille tapahtu? | What happened to him or her?
+> typed | Mitä täällä on ___? | tapahtunut | tapahtua
+lemma: tapahtunut
+form: *tapahtua*, perfect, after *on*
+no: tapahtui = This is the past, which stands without *on*: *mitä täällä tapahtui?*
+
+# kuulua | kuulua | word | verb, type 1 | A2.1 | to belong; to be included; to be heard
+nuance: Being part of something is *mihin*. Belonging to a person is in *-lle*. A sound that can be heard *kuuluu*.
+forms: I, present = kuulun; I, past = kuuluin
+ex: Kuuluuko aamiainen hintaan? | Kuuluuks aamiainen hintaan? | Is breakfast included in the price?
+ex: Mitä kuuluu? | - | How are you?
+> typed | Kuuluuko aamiainen ___? | hintaan | hinta
+no: hinnassa = English says ‘in the price’. *Kuulua* asks *mihin*.
+no: hinnalle = The ending *-lle* is for a person: *se kuuluu sinulle*.
+> flip | Mitä kuuluu? | How are you?
+instruction: What does this mean, and how is it used?
+form: literally ‘what is heard’, a real question between people who know each other
+
+# riittaa | riittää | word | verb, type 1 | A2.1 | to be enough
+nuance: What it is enough for is *mihin*, and the people who get some are in *-lle*.
+forms: it, present = riittää; it, past = riitti; gradation = tt : t
+ex: Aika ei riitä kaikkeen. | - | There isn’t enough time for everything.
+ex: Kiitos, se riittää. | Kiitti, se riittää. | Thanks, that’s enough.
+> typed | Aika ei riitä ___. | kaikkeen | kaikki
+no: kaikille = This is for people: ‘enough for everyone’. What the time is needed for is *mihin*.
+no: kaikkea = Time is not enough ‘for’ an object. The question is *mihin*.
+> flip | Kiitos, se riittää. | Thanks, that’s enough.
+
+# puuttua | puuttua | word | verb, type 1 | A2.2 | to be missing, to be lacking; to step in
+nuance: The missing thing is the subject, in the partitive when some of it is lacking: *keitosta puuttuu suolaa*. What it is missing from is in *-sta*, or in *-lta* for a person. With *mihin* it means to step in or interfere.
+forms: it, present = puuttuu; it, past = puuttui; gradation = tt : t
+ex: Keitosta puuttuu suola. | - | There’s no salt in the soup.
+ex: Kuka puuttuu? | - | Who’s missing?
+> typed | ___ puuttuu suola. | keitosta | keitto
+no: keitossa = This goes with *olla*: *keitossa on suolaa*. What lacks something is in *-sta*.
+no: keittoon = With *mihin* the verb means to step in or interfere.
+> flip | Kuka puuttuu? | Who’s missing?

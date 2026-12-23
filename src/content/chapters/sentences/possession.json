@@ -1,0 +1,1148 @@
+{
+  "key": "fi.sentences.possession",
+  "domain": "sentences",
+  "title": "Having: minulla on",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "Finnish has no everyday verb for ‘to have’. It says that something is at someone: *minulla on veli*, literally ‘at me is a brother’. The owner takes *-lla* or *-llä*, the verb is *on* whoever the owner is, and the thing owned comes last. What needs attention is the form of that last word.",
+    "sections": [
+      {
+        "heading": "The owner and the verb",
+        "text": "Put *-lla* or *-llä* on the owner. The verb does not follow the owner: it is *on* for one owner or many, *ei ole* in the negative and *oli* in the past. In a question *onko* comes first. Speech shortens the pronouns to *mulla* and *sulla*.",
+        "examples": [
+          {
+            "standard": "Minulla on veli.",
+            "spoken": "Mulla on veli.",
+            "regional": null,
+            "gloss": "I have a brother."
+          },
+          {
+            "standard": "Liisalla on uusi puhelin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Liisa has a new phone."
+          }
+        ],
+        "table": {
+          "caption": "Who has it",
+          "columns": [
+            {
+              "title": "Owner",
+              "lang": "fi"
+            },
+            {
+              "title": "Has",
+              "lang": "fi"
+            },
+            {
+              "title": "Has not",
+              "lang": "fi"
+            },
+            {
+              "title": "Has it?",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "minu|lla on",
+              "minu|lla ei ole",
+              "onko minu|lla?",
+              "I"
+            ],
+            [
+              "sinä",
+              "sinu|lla on",
+              "sinu|lla ei ole",
+              "onko sinu|lla?",
+              "you"
+            ],
+            [
+              "hän",
+              "häne|llä on",
+              "häne|llä ei ole",
+              "onko häne|llä?",
+              "he, she"
+            ],
+            [
+              "me",
+              "mei|llä on",
+              "mei|llä ei ole",
+              "onko mei|llä?",
+              "we"
+            ],
+            [
+              "te",
+              "tei|llä on",
+              "tei|llä ei ole",
+              "onko tei|llä?",
+              "you, plural"
+            ],
+            [
+              "he",
+              "hei|llä on",
+              "hei|llä ei ole",
+              "onko hei|llä?",
+              "they"
+            ],
+            [
+              "kuka",
+              "kene|llä on",
+              "kene|llä ei ole",
+              "–",
+              "who"
+            ],
+            [
+              "Liisa",
+              "Liisa|lla on",
+              "Liisa|lla ei ole",
+              "onko Liisa|lla?",
+              "Liisa"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The thing you have",
+        "text": "One thing stays in the basic form. The partitive is needed for some of a substance and for an open number of things, and in the negative for nearly everything. A known set of things ends in *-t*. States such as *nälkä*, ‘hunger’, and *kiire*, ‘hurry’, are the exception you meet at once: in the negative they often keep the basic form, *minulla ei ole nälkä*, though *nälkää* is right too.",
+        "examples": [
+          {
+            "standard": "Minulla ei ole pyörää.",
+            "spoken": "Mulla ei oo pyörää.",
+            "regional": null,
+            "gloss": "I don’t have a bike."
+          },
+          {
+            "standard": "Onko sinulla lapsia?",
+            "spoken": "Onks sulla lapsia?",
+            "regional": null,
+            "gloss": "Do you have children?"
+          }
+        ],
+        "table": {
+          "caption": "The form of what you have",
+          "columns": [
+            {
+              "title": "What it is",
+              "lang": "en"
+            },
+            {
+              "title": "Minulla on",
+              "lang": "fi"
+            },
+            {
+              "title": "Minulla ei ole",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "one thing",
+              "pyörä",
+              "pyörä|ä"
+            ],
+            [
+              "some of a substance",
+              "raha|a",
+              "raha|a"
+            ],
+            [
+              "things, number open",
+              "laps|ia",
+              "laps|ia"
+            ],
+            [
+              "a known set",
+              "avaime|t",
+              "avaim|ia"
+            ],
+            [
+              "a counted number",
+              "kaksi las|ta",
+              "kah|ta las|ta"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When the owner is a thing",
+        "text": "A house or a car does not take *-lla* for its parts. They are inside it, so it takes *-ssa* or *-ssä*.",
+        "examples": [
+          {
+            "standard": "Autossa on neljä ovea.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The car has four doors."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.existential",
+        "why": "The same pattern with a place instead of an owner: *pihalla on auto*, ‘there is a car in the yard’."
+      },
+      {
+        "key": "fi.sentences.necessity",
+        "why": "*Minun täytyy* means having to do something, and its person is in the genitive."
+      },
+      {
+        "key": "fi.nouns.outer-cases",
+        "why": "The ending *-lla* also says where something is: *pöydällä*, ‘on the table’."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.possession.minulla-on",
+      "kind": "phrase",
+      "lemma": "minulla on",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "I have",
+      "detail": {
+        "nuance": "For owning, for family and for what you have with you. A verb *omistaa*, ‘to own’, exists, but it is about property.",
+        "spoken": "mulla on",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on veli.",
+            "spoken": "Mulla on veli.",
+            "regional": null,
+            "gloss": "I have a brother."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on veli.",
+            "cue": "minä",
+            "gloss": "I have a brother."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minulla",
+            "accept": [
+              "minulla"
+            ],
+            "reject": [
+              {
+                "text": "minä",
+                "reason": "The basic form would need a verb that agrees: *minä olen*, ‘I am’."
+              },
+              {
+                "text": "minun",
+                "reason": "This means ‘my’. For having, the owner takes *-lla*."
+              },
+              {
+                "text": "minulle",
+                "reason": "This is ‘to me’, for giving and getting."
+              },
+              {
+                "text": "mulla",
+                "reason": "The spoken form of *minulla*. This sentence is standard."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, adessive",
+            "note": {
+              "text": "The owner takes *-lla* or *-llä*. The thing owned follows *on*.",
+              "contrast": {
+                "a": "Minulla on veli.",
+                "aGloss": "I have a brother.",
+                "b": "Minä olen veli.",
+                "bGloss": "I am a brother."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on veli.",
+                "spoken": "Mulla on veli.",
+                "regional": null,
+                "gloss": "I have a brother."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ___ kaksi siskoa.",
+            "cue": "olla",
+            "gloss": "I have two sisters."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "on",
+            "accept": [
+              "on"
+            ],
+            "reject": [
+              {
+                "text": "olen",
+                "reason": "This goes with *minä* as the subject. Here the verb does not follow the owner."
+              },
+              {
+                "text": "ovat",
+                "reason": "The number of things does not matter either. The verb stays singular."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, third person singular",
+            "note": {
+              "text": "The verb is in the third person singular for every owner and any number of things.",
+              "contrast": {
+                "a": "Minulla on siskoja.",
+                "aGloss": "I have sisters.",
+                "b": "Olen sisko.",
+                "bGloss": "I am a sister."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kaksi siskoa.",
+                "spoken": "Mulla on kaks siskoo.",
+                "regional": null,
+                "gloss": "I have two sisters."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.hanella-on",
+      "kind": "phrase",
+      "lemma": "hänellä on",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "he or she has",
+      "detail": {
+        "nuance": "The question ‘who has it?’ is *kenellä on?*, in speech often *kellä*.",
+        "spoken": "sillä on",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hänellä on koira.",
+            "spoken": "Sillä on koira.",
+            "regional": null,
+            "gloss": "He or she has a dog."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on koira.",
+            "cue": "hän",
+            "gloss": "He or she has a dog."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänellä",
+            "accept": [
+              "hänellä"
+            ],
+            "reject": [
+              {
+                "text": "hän",
+                "reason": "*Hän on koira* would say that he or she is a dog."
+              },
+              {
+                "text": "hänen",
+                "reason": "This means ‘his’ or ‘her’, as in *hänen koiransa*."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, adessive",
+            "note": {
+              "text": "The other persons work like *minulla*: *sinulla*, *hänellä*, *meillä*, *teillä*, *heillä*. A name takes the ending too: *Liisalla*.",
+              "contrast": {
+                "a": "Hänellä on koira.",
+                "aGloss": "He or she has a dog.",
+                "b": "Hän on kotona.",
+                "bGloss": "He or she is at home."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänellä on koira.",
+                "spoken": "Sillä on koira.",
+                "regional": null,
+                "gloss": "He or she has a dog."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kenellä on avain?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Who has the key?",
+            "accept": [
+              "Who has the key?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kenellä* is *kuka* with the ending *-lla*. The answer has the same ending: *minulla*.",
+              "contrast": {
+                "a": "Kenellä on avain?",
+                "aGloss": "Who has the key?",
+                "b": "Kuka on kotona?",
+                "bGloss": "Who is at home?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kenellä on avain?",
+                "spoken": "Kellä on avain?",
+                "regional": null,
+                "gloss": "Who has the key?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.ei-ole",
+      "kind": "phrase",
+      "lemma": "minulla ei ole",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "I don’t have",
+      "detail": {
+        "nuance": "Not having is the commonest place to meet the partitive.",
+        "spoken": "mulla ei oo",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla ei ole pyörää.",
+            "spoken": "Mulla ei oo pyörää.",
+            "regional": null,
+            "gloss": "I don’t have a bike."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ei ole ___.",
+            "cue": "pyörä",
+            "gloss": "I don’t have a bike."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pyörää",
+            "accept": [
+              "pyörää"
+            ],
+            "reject": [
+              {
+                "text": "pyörä",
+                "reason": "After *ei ole* the thing that is missing goes in the partitive."
+              },
+              {
+                "text": "pyörän",
+                "reason": "This is the genitive. What you have never takes *-n*."
+              }
+            ],
+            "lemma": "pyörä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pyörä*, partitive",
+            "note": {
+              "text": "What you do not have is in the partitive. A few states, such as *kiire*, can keep the basic form.",
+              "contrast": {
+                "a": "Minulla on pyörä.",
+                "aGloss": "I have a bike.",
+                "b": "Minulla ei ole pyörää.",
+                "bGloss": "I don’t have a bike."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole pyörää.",
+                "spoken": "Mulla ei oo pyörää.",
+                "regional": null,
+                "gloss": "I don’t have a bike."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Meillä ___ saunaa.",
+            "cue": "olla",
+            "gloss": "We don’t have a sauna."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ei ole",
+            "accept": [
+              "ei ole"
+            ],
+            "reject": [
+              {
+                "text": "emme ole",
+                "reason": "This is ‘we are not’, with *me* as the subject."
+              },
+              {
+                "text": "ei oo",
+                "reason": "The spoken form of *ei ole*. This sentence is standard."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*olla*, negative",
+            "note": {
+              "text": "The negative is *ei ole* for every owner, just as the positive is *on*.",
+              "contrast": {
+                "a": "Meillä ei ole saunaa.",
+                "aGloss": "We don’t have a sauna.",
+                "b": "Emme ole kotona.",
+                "bGloss": "We are not at home."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meillä ei ole saunaa.",
+                "spoken": "Meillä ei oo saunaa.",
+                "regional": null,
+                "gloss": "We don’t have a sauna."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.rahaa",
+      "kind": "word",
+      "lemma": "raha",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "money",
+      "detail": {
+        "nuance": "*Raha* in the basic form is money as a topic, or a coin. *Rahat* is a particular sum: *minulla on rahat*, ‘I have the money’.",
+        "spoken": "raha",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rahan"
+          },
+          {
+            "label": "partitive",
+            "form": "rahaa"
+          },
+          {
+            "label": "illative",
+            "form": "rahaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on rahaa.",
+            "spoken": "Mulla on rahaa.",
+            "regional": null,
+            "gloss": "I have some money."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on ___.",
+            "cue": "raha",
+            "gloss": "I have some money."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rahaa",
+            "accept": [
+              "rahaa"
+            ],
+            "reject": [
+              {
+                "text": "raha",
+                "reason": "Some amount of a substance is in the partitive, also in a positive sentence."
+              },
+              {
+                "text": "rahat",
+                "reason": "Good Finnish for ‘I have the money’, the sum that is needed."
+              }
+            ],
+            "lemma": "raha",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*raha*, partitive",
+            "note": {
+              "text": "Money, milk and time have no fixed amount, so ‘some’ of them is the partitive.",
+              "contrast": {
+                "a": "Minulla on rahaa.",
+                "aGloss": "I have some money.",
+                "b": "Minulla on pyörä.",
+                "bGloss": "I have a bike."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on rahaa.",
+                "spoken": "Mulla on rahaa.",
+                "regional": null,
+                "gloss": "I have some money."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onko sinulla aikaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do you have time?",
+            "accept": [
+              "Do you have time?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Aikaa* is the partitive of *aika*: some time, no fixed amount.",
+              "contrast": {
+                "a": "Onko sinulla aikaa?",
+                "aGloss": "Do you have time?",
+                "b": "Onko sinulla kello?",
+                "bGloss": "Do you have a watch?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko sinulla aikaa?",
+                "spoken": "Onks sulla aikaa?",
+                "regional": null,
+                "gloss": "Do you have time?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.lapsia",
+      "kind": "word",
+      "lemma": "lapsi",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "child",
+      "detail": {
+        "nuance": null,
+        "spoken": "lapsi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lapsen"
+          },
+          {
+            "label": "partitive",
+            "form": "lasta"
+          },
+          {
+            "label": "illative",
+            "form": "lapseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko sinulla lapsia?",
+            "spoken": "Onks sulla lapsia?",
+            "regional": null,
+            "gloss": "Do you have children?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko sinulla ___?",
+            "cue": "lapsi",
+            "gloss": "Do you have children?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lapsia",
+            "accept": [
+              "lapsia"
+            ],
+            "reject": [
+              {
+                "text": "lapsi",
+                "reason": "This would ask about one child."
+              },
+              {
+                "text": "lapset",
+                "reason": "This would ask whether certain children are with you now."
+              }
+            ],
+            "lemma": "lapsi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*lapsi*, partitive, plural",
+            "note": {
+              "text": "When the number is open, the things are in the partitive plural.",
+              "contrast": {
+                "a": "Onko sinulla lapsia?",
+                "aGloss": "Do you have children?",
+                "b": "Minulla on yksi lapsi.",
+                "bGloss": "I have one child."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko sinulla lapsia?",
+                "spoken": "Onks sulla lapsia?",
+                "regional": null,
+                "gloss": "Do you have children?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.avaimet",
+      "kind": "word",
+      "lemma": "avain",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "key",
+      "detail": {
+        "nuance": null,
+        "spoken": "avain",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "avaimen"
+          },
+          {
+            "label": "partitive",
+            "form": "avainta"
+          },
+          {
+            "label": "illative",
+            "form": "avaimeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on avaimet.",
+            "spoken": "Mulla on avaimet.",
+            "regional": null,
+            "gloss": "I have the keys."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on ___.",
+            "cue": "avain",
+            "gloss": "I have the keys."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avaimet",
+            "accept": [
+              "avaimet"
+            ],
+            "reject": [
+              {
+                "text": "avain",
+                "reason": "This is one key."
+              },
+              {
+                "text": "avaimia",
+                "reason": "This is ‘some keys’, not the ones you both know about."
+              }
+            ],
+            "lemma": "avain",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*avain*, basic form, plural",
+            "note": {
+              "text": "A set you both know about has the plural in *-t*. The verb is still *on*.",
+              "contrast": {
+                "a": "Minulla on avaimet.",
+                "aGloss": "I have the keys.",
+                "b": "Avaimet ovat minulla.",
+                "bGloss": "The keys are with me."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on avaimet.",
+                "spoken": "Mulla on avaimet.",
+                "regional": null,
+                "gloss": "I have the keys."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.nalka",
+      "kind": "phrase",
+      "lemma": "minulla on nälkä",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "I’m hungry",
+      "detail": {
+        "nuance": "Many states are things you have: *nälkä*, hunger; *jano*, thirst; *kiire*, hurry; *flunssa*, a cold.",
+        "spoken": "mulla on nälkä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on nälkä.",
+            "spoken": "Mulla on nälkä.",
+            "regional": null,
+            "gloss": "I’m hungry."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Minulla on ___.",
+            "cue": null,
+            "gloss": "I’m hungry."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nälkä",
+            "accept": [
+              "nälkä"
+            ],
+            "reject": [
+              {
+                "text": "nälkäinen",
+                "reason": "This is an adjective and goes with *olen*: *olen nälkäinen*."
+              },
+              {
+                "text": "nälkää",
+                "reason": "In a positive sentence *nälkä* keeps the basic form."
+              }
+            ],
+            "lemma": "nälkä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*nälkä*, basic form",
+            "note": {
+              "text": "Finnish has hunger where English is hungry. The word is a noun after *minulla on*.",
+              "contrast": {
+                "a": "Minulla on nälkä.",
+                "aGloss": "I’m hungry.",
+                "b": "Minulla on jano.",
+                "bGloss": "I’m thirsty."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on nälkä.",
+                "spoken": "Mulla on nälkä.",
+                "regional": null,
+                "gloss": "I’m hungry."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Minulla ei ole kiire.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m not in a hurry.",
+            "accept": [
+              "I’m not in a hurry."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kiire* is a noun, ‘hurry’. In the negative both *kiire* and *kiirettä* are used.",
+              "contrast": {
+                "a": "Minulla on kiire.",
+                "aGloss": "I’m in a hurry.",
+                "b": "Minulla on aikaa.",
+                "bGloss": "I have time."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole kiire.",
+                "spoken": "Mulla ei oo kiire.",
+                "regional": null,
+                "gloss": "I’m not in a hurry."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.talossa-on",
+      "kind": "concept",
+      "lemma": "talossa on",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "The house has: parts of a thing",
+      "detail": {
+        "nuance": "*-Lla* is for people and animals, and for groups such as a company.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Talossa on sauna.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The house has a sauna."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on sauna.",
+            "cue": "talo",
+            "gloss": "The house has a sauna."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "talossa",
+            "accept": [
+              "talossa"
+            ],
+            "reject": [
+              {
+                "text": "talolla",
+                "reason": "A thing takes *-lla* only for what is not part of it: *talolla on nimi*, ‘the house has a name’. Its rooms and parts are inside it."
+              }
+            ],
+            "lemma": "talo",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*talo*, inessive",
+            "note": {
+              "text": "The parts of a thing are ‘in’ it: *-ssa* or *-ssä*.",
+              "contrast": {
+                "a": "Talossa on sauna.",
+                "aGloss": "The house has a sauna.",
+                "b": "Liisalla on sauna.",
+                "bGloss": "Liisa has a sauna."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Talossa on sauna.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The house has a sauna."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Autossa on neljä ovea.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The car has four doors.",
+            "accept": [
+              "The car has four doors."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After a number the noun is in the partitive singular: *neljä ovea*.",
+              "contrast": {
+                "a": "neljä ovea",
+                "aGloss": "four doors",
+                "b": "yksi ovi",
+                "bGloss": "one door"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Autossa on neljä ovea.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The car has four doors."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,1094 @@
+{
+  "key": "fi.verbs.potential",
+  "domain": "verbs",
+  "title": "The potential mood",
+  "cefr": "C1",
+  "body": {
+    "idea": "The potential says that something is probably so, in one verb form where English needs ‘probably’ or ‘is likely to’. Its sign is *-ne-*. You will read it in the news and in official texts, and hardly ever hear it: speech says the same with *varmaan*, *kai* or *taitaa*. Learn to recognise it everywhere and to write it when you want a careful tone.",
+    "sections": [
+      {
+        "heading": "From the participle to the potential",
+        "text": "Take the participle in *-nut* or *-nyt*, leave out *-ut* or *-yt*, and add the ending: *puhunut*, *puhun-*, *puhunee*. The *n* of the sign has already taken the shape that the verb needs: *tullut*, *tullee*; *noussut*, *noussee*; *avannut*, *avannee*. The persons are regular, though the *hän* form is by far the most common.",
+        "examples": [
+          {
+            "standard": "Sää lämmennee viikonloppuna.",
+            "spoken": "Sää varmaan lämpenee viikonloppuna.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The weather will probably get warmer at the weekend."
+          }
+        ],
+        "table": {
+          "caption": "Four verbs in the potential",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "puhua",
+              "lang": "fi"
+            },
+            {
+              "title": "tulla",
+              "lang": "fi"
+            },
+            {
+              "title": "nousta",
+              "lang": "fi"
+            },
+            {
+              "title": "avata",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "puhune|n",
+              "tulle|n",
+              "nousse|n",
+              "avanne|n"
+            ],
+            [
+              "sinä",
+              "puhune|t",
+              "tulle|t",
+              "nousse|t",
+              "avanne|t"
+            ],
+            [
+              "hän",
+              "puhune|e",
+              "tulle|e",
+              "nousse|e",
+              "avanne|e"
+            ],
+            [
+              "me",
+              "puhune|mme",
+              "tulle|mme",
+              "nousse|mme",
+              "avanne|mme"
+            ],
+            [
+              "te",
+              "puhune|tte",
+              "tulle|tte",
+              "nousse|tte",
+              "avanne|tte"
+            ],
+            [
+              "he",
+              "puhune|vat",
+              "tulle|vat",
+              "nousse|vat",
+              "avanne|vat"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Lienee, the potential of olla",
+        "text": "*Olla* uses another stem, *lie-*: *lienen*, *lienet*, *lienee*, *lienemme*, *lienette*, *lienevät*. It also builds the perfect of the potential, for what has probably happened: *lienee tullut*. After the verb of denial the last vowel is short: *ei liene*, *ei tulle*.",
+        "examples": [
+          {
+            "standard": "Kyseessä lienee väärinkäsitys.",
+            "spoken": "Se on varmaan väärinkäsitys.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "It is probably a misunderstanding."
+          }
+        ],
+        "table": {
+          "caption": "The potential of tulla and tehdä",
+          "columns": [
+            {
+              "title": "Form",
+              "lang": "en"
+            },
+            {
+              "title": "Positive",
+              "lang": "fi"
+            },
+            {
+              "title": "Denied",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "active",
+              "tullee",
+              "ei tulle",
+              "will probably come"
+            ],
+            [
+              "active perfect",
+              "lienee tullut",
+              "ei liene tullut",
+              "has probably come"
+            ],
+            [
+              "passive",
+              "tehtäneen",
+              "ei tehtäne",
+              "will probably be done"
+            ],
+            [
+              "passive perfect",
+              "lienee tehty",
+              "ei liene tehty",
+              "has probably been done"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What speech does instead",
+        "text": "*Varmaan*, *kai* and *luultavasti* are adverbs, and the verb stays in its ordinary form. *Taitaa* is a verb: it agrees with the person and is followed by the A infinitive, as in *taidan lähteä*, ‘I think I’ll go’. *Varmaan* is only ‘probably’. For ‘certainly’ use *varmasti*.",
+        "examples": [
+          {
+            "standard": "Hän on luultavasti jo nukkumassa.",
+            "spoken": "Se on kai jo nukkumassa.",
+            "regional": null,
+            "gloss": "He or she is probably asleep already."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.conditional",
+        "why": "*Tulisi* is ‘would come’, under some condition. *Tullee* is ‘will probably come’."
+      },
+      {
+        "key": "fi.verbs.future",
+        "why": "A plain future is in the present. The potential adds that the writer is not certain."
+      },
+      {
+        "key": "fi.verbs.passive-compound",
+        "why": "The passive potential, *tehtäneen*, stands there among all the passive forms."
+      },
+      {
+        "key": "fi.sentences.clitics",
+        "why": "In speech wondering is done with *-han* or *-hän*: *mikähän se on?*"
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.potential.type-one",
+      "kind": "concept",
+      "lemma": "päättää",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Will probably: -nee",
+      "detail": {
+        "nuance": "Typical of news about what is expected to happen.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hallitus päättänee asiasta tänään.",
+            "spoken": "Hallitus varmaan päättää siitä tänään.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The government will probably decide on the matter today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "Hallitus ___ asiasta tänään.",
+            "cue": "päättää",
+            "gloss": "The government will probably decide on the matter today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päättänee",
+            "accept": [
+              "päättänee"
+            ],
+            "reject": [
+              {
+                "text": "päättää",
+                "reason": "This is the present and states it as certain."
+              },
+              {
+                "text": "päättäisi",
+                "reason": "This is the conditional, ‘would decide’."
+              },
+              {
+                "text": "päättäne",
+                "reason": "This is the form after *ei*."
+              }
+            ],
+            "lemma": "päättää",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*päättää*, third person, potential",
+            "note": {
+              "text": "*Päättänyt* without *-yt* and with a long *ee* gives *päättänee*. The writer expects it but does not promise it.",
+              "contrast": {
+                "a": "Hallitus päättää tänään.",
+                "aGloss": "The government will decide today.",
+                "b": "Hallitus päättänee tänään.",
+                "bGloss": "The government will probably decide today."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hallitus päättänee asiasta tänään.",
+                "spoken": "Hallitus varmaan päättää siitä tänään.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The government will probably decide on the matter today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.assimilation",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "One letter that matters",
+      "detail": {
+        "nuance": "In type 3 the *n* of the sign has become *l*, *r* or *s*, or stays *n* in *mennä*, *mennee*. A double consonant is all that marks the potential.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vastaus tullee ensi viikolla.",
+            "spoken": "Vastaus tulee varmaan ens viikolla.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The answer will probably come next week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "Vastaus ___ ensi viikolla.",
+            "cue": "tulla",
+            "gloss": "The answer will probably come next week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tullee",
+            "accept": [
+              "tullee"
+            ],
+            "reject": [
+              {
+                "text": "tulee",
+                "reason": "With one *l* this is the present, ‘will come’."
+              },
+              {
+                "text": "tulnee",
+                "reason": "The *n* takes the shape of the *l* before it, as in *tullut*."
+              },
+              {
+                "text": "tulisi",
+                "reason": "This is the conditional, ‘would come’."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*tulla*, third person, potential",
+            "note": {
+              "text": "*Tullut* without *-ut* and with *-ee* gives *tullee*.",
+              "contrast": {
+                "a": "tulee",
+                "aGloss": "comes, will come",
+                "b": "tullee",
+                "bGloss": "will probably come"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vastaus tullee ensi viikolla.",
+                "spoken": "Vastaus tulee varmaan ens viikolla.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The answer will probably come next week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hinta noussee syksyllä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The price will probably go up in the autumn.",
+            "accept": [
+              "The price will probably go up in the autumn."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*nousta*, third person, potential",
+            "note": {
+              "text": "*Nousee* with one *s* states it as a fact. *Noussee* with two only expects it.",
+              "contrast": {
+                "a": "Hinta nousee.",
+                "aGloss": "The price will go up.",
+                "b": "Hinta noussee.",
+                "bGloss": "The price will probably go up."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hinta noussee syksyllä.",
+                "spoken": "Hinta varmaan nousee syksyllä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The price will probably go up in the autumn."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.type-four",
+      "kind": "concept",
+      "lemma": "vastata",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Types 4, 5 and 6: -nnee",
+      "detail": {
+        "nuance": "The two *n*s are those of the participle: *vastannut*, *valinnut*, *vanhennut*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Yhtiö vastannee huomenna.",
+            "spoken": "Firma vastaa varmaan huomenna.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The company will probably reply tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "Yhtiö ___ huomenna.",
+            "cue": "vastata",
+            "gloss": "The company will probably reply tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vastannee",
+            "accept": [
+              "vastannee"
+            ],
+            "reject": [
+              {
+                "text": "vastaa",
+                "reason": "This is the present and states it as certain."
+              },
+              {
+                "text": "vastanee",
+                "reason": "These verbs have two *n*s, as in *vastannut*."
+              }
+            ],
+            "lemma": "vastata",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*vastata*, third person, potential",
+            "note": {
+              "text": "*Vastannut* without *-ut* and with *-ee* gives *vastannee*.",
+              "contrast": {
+                "a": "yhtiö on vastannut",
+                "aGloss": "the company has replied",
+                "b": "yhtiö vastannee",
+                "bGloss": "the company will probably reply"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Yhtiö vastannee huomenna.",
+                "spoken": "Firma vastaa varmaan huomenna.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The company will probably reply tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.lienee",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Lienee: is probably",
+      "detail": {
+        "nuance": "The one potential form that turns up often in ordinary written Finnish.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Syynä lienee huono sää.",
+            "spoken": "Syynä on varmaan huono sää.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The reason is probably the bad weather."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "Syynä ___ huono sää.",
+            "cue": "olla",
+            "gloss": "The reason is probably the bad weather."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lienee",
+            "accept": [
+              "lienee"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "This is the present and states it as certain."
+              },
+              {
+                "text": "olisi",
+                "reason": "This is the conditional, ‘would be’."
+              },
+              {
+                "text": "ollee",
+                "reason": "*Olla* does not follow the rule here. Its stem is *lie-*."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*olla*, third person, potential",
+            "note": {
+              "text": "*Olla* borrows the stem *lie-* for the potential.",
+              "contrast": {
+                "a": "Syynä on sää.",
+                "aGloss": "The reason is the weather.",
+                "b": "Syynä lienee sää.",
+                "bGloss": "The reason is probably the weather."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syynä lienee huono sää.",
+                "spoken": "Syynä on varmaan huono sää.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The reason is probably the bad weather."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "He ___ jo kotona.",
+            "cue": "olla",
+            "gloss": "They are probably at home already."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lienevät",
+            "accept": [
+              "lienevät"
+            ],
+            "reject": [
+              {
+                "text": "ovat",
+                "reason": "This is the present and states it as certain."
+              },
+              {
+                "text": "lienee",
+                "reason": "This is the singular."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*olla*, they, potential",
+            "note": {
+              "text": "The endings are the usual ones: *-vät* for *he*.",
+              "contrast": {
+                "a": "hän lienee kotona",
+                "aGloss": "he or she is probably at home",
+                "b": "he lienevät kotona",
+                "bGloss": "they are probably at home"
+              }
+            },
+            "examples": [
+              {
+                "standard": "He lienevät jo kotona.",
+                "spoken": "Ne on varmaan jo kotona.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "They are probably at home already."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.denied",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Probably not",
+      "detail": {
+        "nuance": "The verb of denial has the person, and the potential loses its ending.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Se ei liene mahdollista.",
+            "spoken": "Se ei varmaan oo mahdollista.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "It’s probably not possible."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the potential",
+            "text": "Se ei ___ mahdollista.",
+            "cue": "olla",
+            "gloss": "It’s probably not possible."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liene",
+            "accept": [
+              "liene"
+            ],
+            "reject": [
+              {
+                "text": "lienee",
+                "reason": "After *ei* the last vowel is short."
+              },
+              {
+                "text": "ole",
+                "reason": "This is the present and states it as certain."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "MOOD": "potential",
+              "TENSE": "present_simple",
+              "NEGATIVE": "true"
+            },
+            "form": "*olla*, potential after *ei*",
+            "note": {
+              "text": "After *ei* the *hän* form gives up its lengthened vowel, as in *puhuu*, *ei puhu*.",
+              "contrast": {
+                "a": "Se ei ole mahdollista.",
+                "aGloss": "It’s not possible.",
+                "b": "Se ei liene mahdollista.",
+                "bGloss": "It’s probably not possible."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se ei liene mahdollista.",
+                "spoken": "Se ei varmaan oo mahdollista.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "It’s probably not possible."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.perfect",
+      "kind": "concept",
+      "lemma": "kadota",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Has probably happened",
+      "detail": {
+        "nuance": "For a conclusion about the past.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirje lienee kadonnut matkalla.",
+            "spoken": "Kirje on varmaan kadonnu matkalla.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The letter has probably got lost on the way."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirje lienee ___ matkalla.",
+            "cue": "kadota",
+            "gloss": "The letter has probably got lost on the way."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kadonnut",
+            "accept": [
+              "kadonnut"
+            ],
+            "reject": [
+              {
+                "text": "kadonnee",
+                "reason": "*Lienee* is already in the potential. The main verb is a participle."
+              },
+              {
+                "text": "katosi",
+                "reason": "After *lienee* comes the participle, not the past."
+              }
+            ],
+            "lemma": "kadonnut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kadota*, NUT participle",
+            "note": {
+              "text": "The perfect *on kadonnut* with *on* changed to *lienee*.",
+              "contrast": {
+                "a": "Kirje on kadonnut.",
+                "aGloss": "The letter has got lost.",
+                "b": "Kirje lienee kadonnut.",
+                "bGloss": "The letter has probably got lost."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirje lienee kadonnut matkalla.",
+                "spoken": "Kirje on varmaan kadonnu matkalla.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The letter has probably got lost on the way."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.passive",
+      "kind": "concept",
+      "lemma": "tehdä",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Will probably be done",
+      "detail": {
+        "nuance": "Ends in *-taneen*, *-täneen*, *-ttaneen* or *-ttäneen*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Päätös tehtäneen ensi viikolla.",
+            "spoken": "Päätös tehdään varmaan ens viikolla.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The decision will probably be made next week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the passive potential",
+            "text": "Päätös ___ ensi viikolla.",
+            "cue": "tehdä",
+            "gloss": "The decision will probably be made next week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tehtäneen",
+            "accept": [
+              "tehtäneen"
+            ],
+            "reject": [
+              {
+                "text": "tehdään",
+                "reason": "This is the present and states it as certain."
+              },
+              {
+                "text": "tehnee",
+                "reason": "This is active, ‘will probably do’. The decision does not do anything."
+              },
+              {
+                "text": "tehtäisiin",
+                "reason": "This is the conditional, ‘would be made’."
+              }
+            ],
+            "lemma": "tehdä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple",
+              "MOOD": "potential"
+            },
+            "form": "*tehdä*, passive, potential",
+            "note": {
+              "text": "*Tehtiin* without *-iin* and with *-äneen* gives *tehtäneen*.",
+              "contrast": {
+                "a": "Päätös tehdään.",
+                "aGloss": "The decision will be made.",
+                "b": "Päätös tehtäneen.",
+                "bGloss": "The decision will probably be made."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Päätös tehtäneen ensi viikolla.",
+                "spoken": "Päätös tehdään varmaan ens viikolla.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The decision will probably be made next week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.taitaa",
+      "kind": "word",
+      "lemma": "taitaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to seem to, probably (everyday)",
+      "detail": {
+        "nuance": "The everyday way to be less than certain. In older use *taitaa* is ‘to master a skill’.",
+        "spoken": "taitaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "taidan"
+          },
+          {
+            "label": "he or she",
+            "form": "taitaa"
+          },
+          {
+            "label": "I, past",
+            "form": "taisin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sinä taidat olla väsynyt.",
+            "spoken": "Sä taidat olla väsyny.",
+            "regional": null,
+            "gloss": "I think you’re tired."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sinä ___ olla väsynyt.",
+            "cue": "taitaa",
+            "gloss": "I think you’re tired."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "taidat",
+            "accept": [
+              "taidat"
+            ],
+            "reject": [
+              {
+                "text": "taitat",
+                "reason": "This is from *taittaa*, ‘to fold, to break’."
+              },
+              {
+                "text": "taitaa",
+                "reason": "This goes with *hän* and *se*."
+              }
+            ],
+            "lemma": "taitaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*taitaa*, you, present",
+            "note": {
+              "text": "*Taitaa* agrees with the subject and is followed by the A infinitive. It is type 1, *t : d*.",
+              "contrast": {
+                "a": "Olet väsynyt.",
+                "aGloss": "You’re tired.",
+                "b": "Taidat olla väsynyt.",
+                "bGloss": "I think you’re tired."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinä taidat olla väsynyt.",
+                "spoken": "Sä taidat olla väsyny.",
+                "regional": null,
+                "gloss": "I think you’re tired."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Taidan lähteä nyt.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I think I’ll go now.",
+            "accept": [
+              "I think I’ll go now."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*taitaa*, I, present",
+            "note": {
+              "text": "With *minä* it is a soft way to announce a decision.",
+              "contrast": {
+                "a": "Lähden nyt.",
+                "aGloss": "I’m going now.",
+                "b": "Taidan lähteä nyt.",
+                "bGloss": "I think I’ll go now."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Taidan lähteä nyt.",
+                "spoken": "Mä taidan lähtee nyt.",
+                "regional": null,
+                "gloss": "I think I’ll go now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.potential.wondering",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "I wonder",
+      "detail": {
+        "nuance": "With a question word the potential does not guess but wonders.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mikä lienee syynä?",
+            "spoken": "Mikähän siihen on syynä?",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I wonder what the reason is."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mikä lienee syynä?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I wonder what the reason is.",
+            "accept": [
+              "I wonder what the reason is."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*olla*, potential in a question",
+            "note": {
+              "text": "Speech has *-hän* on the question word instead: *mikähän*, *kukahan*.",
+              "contrast": {
+                "a": "Mikä on syynä?",
+                "aGloss": "What is the reason?",
+                "b": "Mikä lienee syynä?",
+                "bGloss": "I wonder what the reason is."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä lienee syynä?",
+                "spoken": "Mikähän siihen on syynä?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I wonder what the reason is."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,155 @@
+key: fi.spoken.questions
+read: yes
+idea: A Finnish question shows itself in the first word: either a question word, such as *missä*, or a word, most often the verb, with the ending *-ko* or *-kö*. Speech keeps the order and wears down the ending. *-ko* becomes *-ks*, and together with *sä* it often melts into the verb. The voice does not have to rise, so the start of the sentence is what to listen for.
+confused: fi.spoken.short-verbs | There the verb itself gets shorter, *olet* to *oot*. Here the question ending does, and the two meet in *ooks sä*.
+confused: fi.spoken.endings | *Miks* loses its last vowel by the rule of that chapter. The *-ks* of *onks* is what is left of *-kos*, the question ending with the particle *-s*.
+confused: fi.sentences.clitics | *-ko* belongs to a larger family of particles that attach to the first word of a sentence.
+
+== From -ko to -ks
+The verb comes first and carries the ending. In speech *-ko* and *-kö* are often heard as *-ks*, above all before a pronoun or a short word such as *tää*. The full ending is common in speech too, on the short verb: *ootko*, *haluutko*.
+table: Verb and question ending
+| Standard | Spoken | Meaning (en)
+| onko | on|ks | is, is there
+| meneekö | menee|ks | does it go
+| voiko | voi|ks | can one
+| saako | saa|ks | may one
+| pitääkö | pitää|ks | does one have to
+| mennäänkö | mennään|ks | shall we go
+ex: Pitääkö tämä maksaa nyt? | Pitääks tää maksaa nyt? | Do I have to pay for this now?
+
+== With sä the verb and the pronoun run together
+The *-t* of the second person disappears before *-ks*: *haluut* and *-ks* give *haluuks sä*. The *-ko* can also vanish altogether, and then only the order of the words shows that it is a question: *haluut sä*. In quick speech either one sounds like a single word, and in messages people write *haluuksä* or *haluutsä*.
+table: Asking one person: the standard form, then speech with -ko, with -ks and with no ending
+| Standard | -ko | -ks | –
+| oletko | ootko | ooks sä | oot sä
+| haluatko | haluutko | haluuks sä | haluut sä
+| menetkö | meetkö | meeks sä | meet sä
+| tuletko | tuutko | tuuks sä | tuut sä
+ex: Menetkö huomenna töihin? | Meeks sä huomenna töihin? | Are you going to work tomorrow?
+ex: Tuletko vai et? | Tuut sä vai et? | Are you coming or not?
+
+== Negative questions and question words
+The negative verb takes the ending in the same way: *eikö* is *eiks*, and *etkö* is *eks* before *sä*. Of the question words, *miksi* and *milloin* change most, to *miks* and *millon*. *Mitä*, *missä*, *kuka* and *miten* mostly stay as they are.
+ex: Etkö halua tulla? | Eks sä haluu tulla? | Don’t you want to come?
+ex: Milloin se alkaa? | Millon se alkaa? | When does it start?
+
+# onks | onko | phrase | - | A1.3 | is it, is there
+spoken: onks
+ex: Onko tämä paikka vapaa? | Onks tää paikka vapaa? | Is this seat free?
+> typed | ___ tää paikka vapaa? | onks | onko
+no: onko = This is the full ending, right in both registers. The card asks for the short one.
+no: on = Without the ending this is no longer clearly a question.
+rule: *-ko* is reduced to *-ks*. It still sits on the first word.
+vs: onko | standard | onks | spoken | remark
+reg: spoken
+form: *olla*, question, spoken
+
+# ooks | olla | concept | - | A2.1 | asking one person
+nuance: *Ootko* is just as spoken as *ooks sä*. With *ootko* the pronoun can be left out.
+ex: Oletko jo valmis? | Ooks sä jo valmis? | Are you ready yet?
+> typed | ___ sä jo valmis? | ooks / oot / ootko | olla
+no: oletko = This is the standard form. The sentence is spoken.
+no: onks = *On* goes with *se*. With *sä* the verb is *oot*.
+rule: *Oot* loses its *-t* before *-ks*. *Oot sä* with no ending at all is a question too, because the verb comes before the pronoun.
+vs: Ooks sä valmis? | Are you ready? | Sä oot valmis. | You’re ready.
+reg: spoken
+form: *olla*, you, question, spoken
+> flip | Ootko sä kotona? | Oletko kotona?
+rule: *Ootko* is the short stem with the full ending. The standard form has the full stem and needs no pronoun.
+vs: ootko | spoken | oletko | standard | remark
+instruction: Say this in standard Finnish
+to: fi
+ex: Oletko kotona? | Ootko sä kotona? | Are you at home?
+
+# haluuks | haluta | concept | - | A2.1 | do you want, would you like
+nuance: Among friends this is the ordinary way to offer something. It is not blunt.
+ex: Haluatko teetä? | Haluuks sä teetä? | Do you want some tea?
+> typed | ___ sä teetä? | haluuks / haluut / haluutko | haluta
+no: haluatko = This is the standard form. The sentence is spoken.
+no: haluu = Without *-t* or *-ks* this goes with *se*.
+no: haluisitko = Good spoken Finnish, and softer: ‘would you like’. The card asks for the plain question.
+rule: *Haluta* has the short stem *haluu-* in speech. *Haluuks sä*, *haluut sä* and *haluutko* are all current.
+vs: haluatko | standard | haluuks sä | spoken | remark
+reg: spoken
+form: *haluta*, you, question, spoken
+
+# meneeks | mennä | concept | - | A2.1 | asking about it, him or her
+ex: Meneekö tämä bussi keskustaan? | Meneeks tää bussi keskustaan? | Does this bus go to the centre?
+> typed | ___ tää bussi keskustaan? | meneeks | mennä
+no: meneekö = This is the full ending, right in both registers. The card asks for the short one.
+no: meeks = *Meeks* goes with *sä*. The third person keeps its full stem.
+rule: The third person stays whole before *-ks*, as it does everywhere: *meneeks*, *tuleeks*, *onks*.
+vs: meeks sä | are you going | meneeks se | is it going
+reg: spoken
+form: *mennä*, it, question, spoken
+
+# saaks | saada | concept | - | A2.1 | may I, may one
+nuance: With no person named, the question is general, ‘is it allowed’, and in practice it is a polite way to ask for yourself.
+ex: Saako tähän istua? | Saaks tähän istua? | Is it all right to sit here?
+> typed | ___ tähän istua? | saaks / saanks | saada
+no: saako = This is the full ending, right in both registers. The card asks for the short one.
+no: saisko = This is the conditional, ‘could one’, which is a little politer.
+rule: *Saa* with *-ks*. *Saanks* is ‘may I’, from *saanko*.
+vs: Saaks tähän istua? | Is it all right to sit here? | Voiks täällä maksaa kortilla? | Can you pay by card here?
+reg: spoken
+form: *saada*, no person, question, spoken
+
+# eiks | eikö | word | verb | A2.1 | doesn’t it, isn’t it
+nuance: *Eiks niin?* asks the listener to agree, like ‘right?’ or ‘isn’t it?’.
+spoken: eiks
+ex: Eikö hän tule tänään? | Eiks se tuu tänään? | Isn’t he or she coming today?
+> typed | ___ se tuu tänään? | eiks | eikö
+no: eikö = This is the full ending, right in both registers. The card asks for the short one.
+no: ei = Without the ending this is a statement: he or she isn’t coming.
+rule: The negative verb comes first and takes the question ending like any other verb.
+vs: eikö | standard | eiks | spoken | remark
+reg: spoken
+form: negative verb, question, spoken
+> flip | Kiva paikka, eiks niin? | Nice place, isn’t it?
+rule: *Eiks niin* is one fixed phrase for every tense and person, unlike the English tags.
+vs: Eiks niin? | Right? | Eiks se tuu? | Isn’t he or she coming?
+ex: Kiva paikka, eikö niin? | Kiva paikka, eiks niin? | Nice place, isn’t it?
+
+# eks | etkö | word | verb | A2.1 | don’t you
+spoken: eks
+ex: Etkö tule mukaan? | Eks sä tuu mukaan? | Aren’t you coming along?
+> typed | ___ sä tuu mukaan? | eks / et / etkö | ei, sinä
+no: eiks = This goes with *se*. With *sä* the negative verb is *et*.
+rule: *Et* loses its *-t* before *-ks*, just as *oot* does in *ooks*.
+vs: Eks sä tuu? | Aren’t you coming? | Eiks se tuu? | Isn’t he or she coming?
+reg: spoken
+form: negative verb, you, question, spoken
+
+# miks | miksi | word | question word | A2.1 | why
+nuance: *Miks ei?* is ‘why not?’, also as a cheerful way to accept a suggestion.
+spoken: miks
+ex: Miksi olet noin hiljaa? | Miks sä oot noin hiljaa? | Why are you so quiet?
+> typed | ___ sä oot noin hiljaa? | miks | miksi
+no: miksi = This is the standard form.
+rule: The final *-i* goes after *s*. No question ending is added, because the question word does the job.
+vs: miksi | standard | miks | spoken | remark
+reg: spoken
+form: *miksi*, spoken
+
+# millon | milloin | word | question word | A2.1 | when
+nuance: *Koska* also asks ‘when’, in both registers.
+spoken: millon
+ex: Milloin tulet kotiin? | Millon sä tuut kotiin? | When are you coming home?
+> typed | ___ sä tuut kotiin? | millon / koska | milloin
+no: milloin = This is the standard form.
+no: kun = This is ‘when’ inside a statement, not in a question.
+rule: The *i* of the second syllable drops out, as in many longer words.
+vs: milloin | standard | millon | spoken | remark
+reg: spoken
+form: *milloin*, spoken
+
+# mennaanks | mennä | phrase | - | A2.1 | shall we go
+spoken: mennäänks
+ex: Mennäänkö ulos? | Mennäänks ulos? | Shall we go out?
+> typed | ___ ulos? | mennäänks | mennä
+no: mennäänkö = This is the full ending, right in both registers. The card asks for the short one.
+no: mennään = Without the ending this is ‘let’s go’, a suggestion rather than a question.
+rule: The passive form does the work of ‘we’, and with the question ending it asks for the other person’s opinion.
+vs: Mennään ulos! | Let’s go out! | Mennäänks ulos? | Shall we go out?
+reg: spoken
+form: *mennä*, passive, question, spoken

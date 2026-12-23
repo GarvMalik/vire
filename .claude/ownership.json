@@ -1,0 +1,42 @@
+{
+  "$comment": "Write scopes per subagent, enforced by .claude/hooks/scope-guard.mjs. A path belongs to exactly one agent. A pattern that starts with ! takes a path out of the scope. Anything not listed (package.json, configs, src/lib/shared, specs/, DESIGN.md, CLAUDE.md) belongs to the orchestrator. ** matches a whole tree; a single * matches within one path segment.",
+  "domain-researcher": [
+    "docs/research-notes.md"
+  ],
+  "finnish-linguist-architect": [
+    "curriculum/**",
+    "scripts/compose-content.*",
+    "src/content/**",
+    "scripts/validate-finnish.*",
+    "tests/content/**"
+  ],
+  "srs-engine-engineer": [
+    "src/lib/srs/**",
+    "src/db/**",
+    "tests/srs/**"
+  ],
+  "ai-capture-engineer": [
+    "src/lib/ai/**",
+    "src/lib/nlp/**",
+    "src/lib/audio/**",
+    "src/server/**",
+    "tests/ai/**",
+    "tests/nlp/**",
+    "tests/audio/**",
+    "src/start.ts",
+    "src/routes/audio.*",
+    "tests/server/**"
+  ],
+  "ui-craft-engineer": [
+    "src/styles/**",
+    "src/components/**",
+    "src/routes/**",
+    "tests/ui/**",
+    "!src/routes/audio.*"
+  ],
+  "qa-visual-accessibility-auditor": [
+    "tests/e2e/**",
+    "docs/qa-report.md"
+  ],
+  "security-code-reviewer": []
+}

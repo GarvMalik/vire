@@ -1,0 +1,1018 @@
+{
+  "key": "fi.verbs.participles",
+  "domain": "verbs",
+  "title": "The participles",
+  "cefr": "B2.1",
+  "body": {
+    "idea": "A participle is a verb used as an adjective. Two questions sort out four of them. Does the noun do the action, or is the action done to it? And is the action still going on or ahead, or is it complete? The fifth, the agent participle, answers one more question: who did it? In front of a noun all of them take its case and number.",
+    "sections": [
+      {
+        "heading": "Four and one",
+        "text": "The four are often named by their endings, VA, NUT, TAVA and TU. VISK calls the first two active and the next two passive. The agent participle ends in *-ma* or *-mä*, and its doer is in the genitive or shown by a possessive suffix. There is also a negative one in *-maton* or *-mätön*: *lukematon kirja*, ‘an unread book’.",
+        "examples": [
+          {
+            "standard": "Junassa oli paljon seisovia matkustajia.",
+            "spoken": "Junassa oli paljon porukkaa seisomassa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "There were a lot of passengers standing on the train."
+          }
+        ],
+        "table": {
+          "caption": "Lukea as five participles",
+          "columns": [
+            {
+              "title": "Participle",
+              "lang": "en"
+            },
+            {
+              "title": "Form",
+              "lang": "fi"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "VA: does it",
+              "lukeva",
+              "lukeva lapsi",
+              "a child who reads, a reading child"
+            ],
+            [
+              "NUT: has done it",
+              "lukenut",
+              "kirjan lukenut lapsi",
+              "a child who has read the book"
+            ],
+            [
+              "TAVA: is to be done",
+              "luettava",
+              "luettava kirja",
+              "a book to read"
+            ],
+            [
+              "TU: has been done",
+              "luettu",
+              "luettu kirja",
+              "a book that has been read"
+            ],
+            [
+              "MA: done by somebody",
+              "lukema",
+              "lapsen lukema kirja",
+              "a book read by the child"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How they are built",
+        "text": "VA is the *he* form without its *-t*: *lukevat*, *lukeva*. Only *olla* differs: *oleva*. NUT is the form in *en lukenut*. TU and TAVA come from the passive past: leave out *-iin* and add *-u* or *-ava*, with front vowels *-y* or *-ävä*: *luettiin*, *luettu*, *luettava*. MA is built like the MA infinitive: *lukevat*, *lukema*.",
+        "examples": [
+          {
+            "standard": "Tarvitsemme suomea puhuvan oppaan.",
+            "spoken": "Me tarvitaan opas, joka puhuu suomee.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "We need a guide who speaks Finnish."
+          }
+        ],
+        "table": {
+          "caption": "The five through the cases",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "VA",
+              "lang": "fi"
+            },
+            {
+              "title": "NUT",
+              "lang": "fi"
+            },
+            {
+              "title": "TAVA",
+              "lang": "fi"
+            },
+            {
+              "title": "TU",
+              "lang": "fi"
+            },
+            {
+              "title": "MA",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "lukeva",
+              "lukenut",
+              "luettava",
+              "luettu",
+              "lukema"
+            ],
+            [
+              "genitive",
+              "lukeva|n",
+              "lukenee|n",
+              "luettava|n",
+              "luetu|n",
+              "lukema|n"
+            ],
+            [
+              "partitive",
+              "lukeva|a",
+              "lukenut|ta",
+              "luettava|a",
+              "luettu|a",
+              "lukema|a"
+            ],
+            [
+              "t-plural",
+              "lukeva|t",
+              "lukenee|t",
+              "luettava|t",
+              "luetu|t",
+              "lukema|t"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "In place of a relative clause",
+        "text": "Everything that belongs to the participle goes in front of it, and the noun comes last: *eilen ostettu takki* is ‘the coat bought yesterday’. This is common in writing. Speech usually has a clause with *joka* or *mikä* instead, apart from short set expressions such as *käytetty auto*.",
+        "examples": [
+          {
+            "standard": "Pöydälle jätetyt avaimet ovat minun.",
+            "spoken": "Ne avaimet, jotka on jätetty pöydälle, on mun.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The keys left on the table are mine."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Two more uses of TAVA",
+        "text": "*Olla* with this participle states what must be done: *lomake on täytettävä*. That belongs to the chapter on necessity. As a noun the participle means ‘something to do’: *syötävää*, *juotavaa*, *tehtävää*.",
+        "examples": [
+          {
+            "standard": "Minulla on sinulle kerrottavaa.",
+            "spoken": "Mulla on sulle kerrottavaa.",
+            "regional": null,
+            "gloss": "I have something to tell you."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.perfect",
+        "why": "With *olla* the same form in *-nut* makes the perfect: *olen lukenut*."
+      },
+      {
+        "key": "fi.verbs.passive-compound",
+        "why": "With *on* the form in *-ttu* makes the passive perfect: *kirja on luettu*."
+      },
+      {
+        "key": "fi.verbs.ma-infinitive",
+        "why": "*Lukemaan*, *lukemassa* are the infinitive. The agent participle describes a noun and has a doer: *äidin lukema kirja*."
+      },
+      {
+        "key": "fi.sentences.relative",
+        "why": "A participle says in fewer words what a clause with *joka* says."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.participles.va",
+      "kind": "concept",
+      "lemma": "leikkiä",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "VA: doing it",
+      "detail": {
+        "nuance": "It covers the same time as the main verb, or a later one: *huomenna saapuva kirje*. Many are ordinary adjectives, such as *elävä*, ‘living’, and *seuraava*, ‘next’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pihalla leikkivät lapset huusivat kovaa.",
+            "spoken": "Ne lapset, jotka leikki pihalla, huusi kovaa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The children playing in the yard were shouting loudly."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pihalla ___ lapset huusivat kovaa.",
+            "cue": "leikkiä",
+            "gloss": "The children playing in the yard were shouting loudly."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leikkivät",
+            "accept": [
+              "leikkivät"
+            ],
+            "reject": [
+              {
+                "text": "leikkivä",
+                "reason": "The noun is plural, *lapset*, so the participle is too."
+              },
+              {
+                "text": "leikkineet",
+                "reason": "This would mean that the playing was over."
+              },
+              {
+                "text": "leikkimässä",
+                "reason": "This needs *olla*: *lapset olivat leikkimässä*."
+              }
+            ],
+            "lemma": "leikkivä",
+            "features": {
+              "PARTICIPLE": "present_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*leikkiä*, VA participle, plural",
+            "note": {
+              "text": "*Lapset* do the playing, and it was going on at that moment. The participle agrees with *lapset* in number and case.",
+              "contrast": {
+                "a": "leikkivä lapsi",
+                "aGloss": "a playing child",
+                "b": "leikkivät lapset",
+                "bGloss": "playing children"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pihalla leikkivät lapset huusivat kovaa.",
+                "spoken": "Ne lapset, jotka leikki pihalla, huusi kovaa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The children playing in the yard were shouting loudly."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hän on yrityksen tuleva johtaja.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she is the future director of the company.",
+            "accept": [
+              "He or she is the future director of the company."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tulla*, VA participle",
+            "note": {
+              "text": "*Tuleva* is ‘coming’, and in front of a noun often ‘future, to be’.",
+              "contrast": {
+                "a": "tuleva johtaja",
+                "aGloss": "the future director",
+                "b": "entinen johtaja",
+                "bGloss": "the former director"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän on yrityksen tuleva johtaja.",
+                "spoken": "Se on firman tuleva johtaja.",
+                "regional": null,
+                "gloss": "He or she is the future director of the company."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.participles.nut",
+      "kind": "concept",
+      "lemma": "väsyä",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "NUT: having done it",
+      "detail": {
+        "nuance": "The stem before most endings is in *-nee-*: *väsynyt*, *väsyneen*, *väsyneet*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Väsynyt lapsi nukahti heti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The tired child fell asleep at once."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lapsi nukahti heti.",
+            "cue": "väsyä",
+            "gloss": "The tired child fell asleep at once."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väsynyt",
+            "accept": [
+              "väsynyt"
+            ],
+            "reject": [
+              {
+                "text": "väsyvä",
+                "reason": "This is ‘one who gets tired’."
+              },
+              {
+                "text": "väsyttävä",
+                "reason": "This is ‘tiring’, from *väsyttää*."
+              }
+            ],
+            "lemma": "väsynyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*väsyä*, NUT participle",
+            "note": {
+              "text": "*Väsyä* is to get tired. One who has done so is *väsynyt*, ‘tired’.",
+              "contrast": {
+                "a": "väsynyt lapsi",
+                "aGloss": "a tired child",
+                "b": "väsyttävä matka",
+                "bGloss": "a tiring journey"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Väsynyt lapsi nukahti heti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The tired child fell asleep at once."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nostin lattialle ___ avaimen.",
+            "cue": "pudota",
+            "gloss": "I picked up the key that had fallen on the floor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pudonneen",
+            "accept": [
+              "pudonneen"
+            ],
+            "reject": [
+              {
+                "text": "pudonnut",
+                "reason": "*Avaimen* is the total object in *-n*, and the participle takes the same case."
+              },
+              {
+                "text": "pudotetun",
+                "reason": "This is ‘dropped’ by somebody, from *pudottaa*."
+              },
+              {
+                "text": "putoavan",
+                "reason": "This would mean that the key was still falling."
+              }
+            ],
+            "lemma": "pudonnut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pudota*, NUT participle, genitive",
+            "note": {
+              "text": "The *-nut* changes to *-nee-* before the ending: *pudonnut*, *pudonneen*.",
+              "contrast": {
+                "a": "pudonnut avain",
+                "aGloss": "a fallen key",
+                "b": "pudonneen avaimen",
+                "bGloss": "the fallen key, as an object in *-n*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Nostin lattialle pudonneen avaimen.",
+                "spoken": "Mä nostin avaimen, joka oli pudonnu lattialle.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I picked up the key that had fallen on the floor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.participles.tava",
+      "kind": "concept",
+      "lemma": "syödä",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "TAVA: to be done",
+      "detail": {
+        "nuance": "Depending on the noun it means that something must, can or is going to be done.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko täällä mitään syötävää?",
+            "spoken": "Onks täällä mitään syötävää?",
+            "regional": null,
+            "gloss": "Is there anything to eat here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko täällä mitään ___?",
+            "cue": "syödä",
+            "gloss": "Is there anything to eat here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syötävää",
+            "accept": [
+              "syötävää"
+            ],
+            "reject": [
+              {
+                "text": "syötyä",
+                "reason": "This is what has already been eaten."
+              },
+              {
+                "text": "syömistä",
+                "reason": "Good Finnish, and common in speech. The card asks for the participle."
+              },
+              {
+                "text": "syötävä",
+                "reason": "*Mitään* is in the partitive, and the participle follows it."
+              }
+            ],
+            "lemma": "syötävä",
+            "features": {
+              "PARTICIPLE": "present_passive",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*syödä*, TAVA participle, partitive",
+            "note": {
+              "text": "*Syötiin* without *-iin* and with *-ävä* gives *syötävä*. After *mitään* and *jotain* it is in the partitive.",
+              "contrast": {
+                "a": "jotain syötävää",
+                "aGloss": "something to eat",
+                "b": "jotain juotavaa",
+                "bGloss": "something to drink"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko täällä mitään syötävää?",
+                "spoken": "Onks täällä mitään syötävää?",
+                "regional": null,
+                "gloss": "Is there anything to eat here?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "vielä tarkistettavat laskut",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "the invoices that still have to be checked",
+            "accept": [
+              "the invoices that still have to be checked"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tarkistaa*, TAVA participle, plural",
+            "note": {
+              "text": "The action is ahead and somebody else does it, so the form is passive: *tarkistettiin*, *tarkistettava*.",
+              "contrast": {
+                "a": "tarkistettavat laskut",
+                "aGloss": "invoices to be checked",
+                "b": "tarkistetut laskut",
+                "bGloss": "checked invoices"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vielä tarkistettavat laskut ovat tässä.",
+                "spoken": "Tässä on ne laskut, jotka pitää vielä tarkistaa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The invoices that still have to be checked are here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.participles.tu",
+      "kind": "concept",
+      "lemma": "käyttää",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "TU: done",
+      "detail": {
+        "nuance": "This one changes grade: *käytetty*, *käytetyn*; *luettu*, *luetun*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ostin käytetyn auton.",
+            "spoken": "Mä ostin käytetyn auton.",
+            "regional": null,
+            "gloss": "I bought a used car."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ auton.",
+            "cue": "käyttää",
+            "gloss": "I bought a used car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käytetyn",
+            "accept": [
+              "käytetyn"
+            ],
+            "reject": [
+              {
+                "text": "käytetty",
+                "reason": "*Auton* is the object in *-n*, and the participle takes the same case."
+              },
+              {
+                "text": "käyttäneen",
+                "reason": "This is active: the car would have used something."
+              },
+              {
+                "text": "käytettävän",
+                "reason": "This is ‘to be used’."
+              }
+            ],
+            "lemma": "käytetty",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*käyttää*, TU participle, genitive",
+            "note": {
+              "text": "The car has been used by someone. The *-n* closes the syllable, so *tt* weakens to *t*.",
+              "contrast": {
+                "a": "käytetty auto",
+                "aGloss": "a used car",
+                "b": "käytetyn auton",
+                "bGloss": "a used car, as an object in *-n*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin käytetyn auton.",
+                "spoken": "Mä ostin käytetyn auton.",
+                "regional": null,
+                "gloss": "I bought a used car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the form in -tu",
+            "text": "Palautin ___ kirjat kirjastoon.",
+            "cue": "lukea",
+            "gloss": "I returned the books I had finished to the library."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luetut",
+            "accept": [
+              "luetut"
+            ],
+            "reject": [
+              {
+                "text": "luettu",
+                "reason": "*Kirjat* is plural, so the participle is plural too."
+              },
+              {
+                "text": "lukeneet",
+                "reason": "This is active: the books would have read something."
+              },
+              {
+                "text": "luettavat",
+                "reason": "These would be the books still to be read."
+              },
+              {
+                "text": "lukemani",
+                "reason": "Good Finnish, ‘the books I read’, with the agent participle. The card asks for the TU form."
+              }
+            ],
+            "lemma": "luettu",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*lukea*, TU participle, plural",
+            "note": {
+              "text": "The books have been read, and the form does not say by whom. Plural *-t* closes the syllable, so *luettu* weakens to *luetu-*.",
+              "contrast": {
+                "a": "luetut kirjat",
+                "aGloss": "the books that have been read",
+                "b": "luettavat kirjat",
+                "bGloss": "the books to be read"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Palautin luetut kirjat kirjastoon.",
+                "spoken": "Mä palautin luetut kirjat kirjastoon.",
+                "regional": null,
+                "gloss": "I returned the books I had finished to the library."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.participles.agent",
+      "kind": "concept",
+      "lemma": "leipoa",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "The agent participle: done by",
+      "detail": {
+        "nuance": "The doer is always there, as a genitive or as a suffix.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Söimme äidin leipomaa kakkua.",
+            "spoken": "Me syötiin kakkuu, minkä äiti oli leiponu.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "We ate some cake that Mum had baked."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Söimme äidin ___ kakkua.",
+            "cue": "leipoa",
+            "gloss": "We ate some cake that Mum had baked."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leipomaa",
+            "accept": [
+              "leipomaa"
+            ],
+            "reject": [
+              {
+                "text": "leivottua",
+                "reason": "The TU participle is passive and leaves the doer out. With *äidin* the agent participle is needed."
+              },
+              {
+                "text": "leipoma",
+                "reason": "*Kakkua* is in the partitive, and the participle follows it."
+              },
+              {
+                "text": "leiponutta",
+                "reason": "This is active: the cake would have baked something."
+              }
+            ],
+            "lemma": "leipoma",
+            "features": {
+              "PARTICIPLE": "agent",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*leipoa*, agent participle, partitive",
+            "note": {
+              "text": "*Leipovat* gives *leipoma*. The doer goes in the genitive in front of it, where English has ‘by’.",
+              "contrast": {
+                "a": "leivottu kakku",
+                "aGloss": "a baked cake",
+                "b": "äidin leipoma kakku",
+                "bGloss": "a cake baked by Mum"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Söimme äidin leipomaa kakkua.",
+                "spoken": "Me syötiin kakkuu, minkä äiti oli leiponu.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "We ate some cake that Mum had baked."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ostamani takki on liian pieni.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The coat I bought is too small.",
+            "accept": [
+              "The coat I bought is too small."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*ostaa*, agent participle, *-ni*",
+            "note": {
+              "text": "When the doer is ‘I’, the suffix *-ni* is enough: *(minun) ostamani*. For *hän* the pronoun is used with the suffix *-nsa* or *-nsä*, *hänen ostamansa*, unless *hän* is also the subject: *hän myi ostamansa takin*.",
+              "contrast": {
+                "a": "ostamani takki",
+                "aGloss": "the coat I bought",
+                "b": "hänen ostamansa takki",
+                "bGloss": "the coat he or she bought"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostamani takki on liian pieni.",
+                "spoken": "Se takki, minkä mä ostin, on liian pieni.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The coat I bought is too small."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": "Whether speech prefers *minkä* to *jonka* in these sentences is for a Finnish speaker to say."
+    },
+    {
+      "key": "fi.verbs.participles.ing-ed",
+      "kind": "concept",
+      "lemma": "jännittää",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "Exciting or excited",
+      "detail": {
+        "nuance": "*Kiinnostava* is ‘interesting’ and *kiinnostunut* ‘interested’; *yllättävä* is ‘surprising’ and *yllättynyt* ‘surprised’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Elokuva oli jännittävä.",
+            "spoken": "Se leffa oli jännittävä.",
+            "regional": null,
+            "gloss": "The film was exciting."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Elokuva oli ___.",
+            "cue": "jännittää",
+            "gloss": "The film was exciting."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jännittävä",
+            "accept": [
+              "jännittävä"
+            ],
+            "reject": [
+              {
+                "text": "jännittynyt",
+                "reason": "This is the person who feels it, ‘tense, nervous’, from *jännittyä*."
+              },
+              {
+                "text": "jännitetty",
+                "reason": "This is the passive, for something that has been pulled tight."
+              }
+            ],
+            "lemma": "jännittävä",
+            "features": {
+              "PARTICIPLE": "present_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*jännittää*, VA participle",
+            "note": {
+              "text": "What causes the feeling is in VA, like English ‘-ing’. The one who has come to feel it is in NUT, from a verb of its own such as *kiinnostua* or *jännittyä*.",
+              "contrast": {
+                "a": "jännittävä elokuva",
+                "aGloss": "an exciting film",
+                "b": "jännittynyt katsoja",
+                "bGloss": "a tense viewer"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Elokuva oli jännittävä.",
+                "spoken": "Se leffa oli jännittävä.",
+                "regional": null,
+                "gloss": "The film was exciting."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.participles.clause",
+      "kind": "concept",
+      "lemma": "saapua",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "Unpacking a participle",
+      "detail": {
+        "nuance": "Read from the noun backwards: *kirje*, which kind? one that arrived, when? yesterday.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Eilen saapunut kirje on pöydällä.",
+            "spoken": "Se kirje, joka tuli eilen, on pöydällä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The letter that arrived yesterday is on the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Eilen saapunut kirje on pöydällä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The letter that arrived yesterday is on the table.",
+            "accept": [
+              "The letter that arrived yesterday is on the table."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*saapua*, NUT participle",
+            "note": {
+              "text": "*Eilen* belongs to *saapunut* and not to *on*. With a clause: *kirje, joka saapui eilen*.",
+              "contrast": {
+                "a": "eilen saapunut kirje",
+                "aGloss": "the letter that arrived yesterday",
+                "b": "huomenna saapuva kirje",
+                "bGloss": "the letter that will arrive tomorrow"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Eilen saapunut kirje on pöydällä.",
+                "spoken": "Se kirje, joka tuli eilen, on pöydällä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The letter that arrived yesterday is on the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

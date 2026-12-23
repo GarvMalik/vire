@@ -1,0 +1,153 @@
+key: fi.verbs.imperative
+read: yes
+idea: A command to one person is a bare stem: the *minä* form without its *-n*. A command to several people, or to someone you address politely as *te*, is built from the basic form and ends in *-kaa* or *-kää*. ‘Don’t’ is the verb of denial in its command form, *älä* or *älkää*.
+confused: fi.verbs.negative | *Älä* tells someone not to do something. *Et* states that they don’t: *et tule*, ‘you aren’t coming’.
+confused: fi.verbs.passive | *Mennään!*, ‘let’s go’, is the passive form.
+confused: fi.object.total-forms | A singular total object has no *-n* after a command: *avaa ikkuna*.
+confused: fi.verbs.conditional | A request is often a question in the conditional: *voisitko auttaa?*
+
+== One person, or several
+For one person, take the *minä* form and leave out the *-n*: *otan*, *ota*; *tulen*, *tule*. It is the same form as after *ei*. The *te* form is built on the basic form instead. In types 2 and 3 take off the last two letters, *juo-*, *tul-*. In the other types take off only the last vowel, *otta-*, *avat-*. Then add *-kaa* or *-kää*. The two forms can therefore differ in grade. Type 1 has *ota*, *ottakaa*; types 3, 4 and 6 go the other way: *kuuntele*, *kuunnelkaa*; *tapaa*, *tavatkaa*.
+table: Commands
+| Type | Basic form | sinä | te | sinä, denied | te, denied
+| 1 | puhua | puhu | puhu|kaa | älä puhu | älkää puhu|ko
+| 1 | ottaa | ota | otta|kaa | älä ota | älkää otta|ko
+| 2 | juoda | juo | juo|kaa | älä juo | älkää juo|ko
+| 2 | tehdä | tee | teh|kää | älä tee | älkää teh|kö
+| 3 | tulla | tule | tul|kaa | älä tule | älkää tul|ko
+| 3 | mennä | mene | men|kää | älä mene | älkää men|kö
+| 4 | avata | avaa | avat|kaa | älä avaa | älkää avat|ko
+| 5 | valita | valitse | valit|kaa | älä valitse | älkää valit|ko
+ex: Soita minulle huomenna. | Soita mulle huomenna. | Call me tomorrow.
+ex: Sulkekaa ovi, kiitos. | ~ Laittakaa ovi kiinni, kiitos. | Please close the door.
+
+== Don’t
+With *älä* the main verb has the same form as in a command to one person. With *älkää* it ends in *-ko* or *-kö*, which here is not a question ending.
+ex: Älä koske siihen, se on kuuma. | - | Don’t touch it, it’s hot.
+ex: Älkää jättäkö laukkuja käytävälle. | - | Don’t leave bags in the corridor.
+
+== Let’s, and let him
+For ‘let’s’ everyday Finnish uses the passive: *syödään*, *lähdetään*. The older form in *-kaamme*, as in *menkäämme*, sounds solemn. There is also a third person, in *-koon* or *-köön* for one and *-koot* or *-kööt* for several: *tulkoon*, *tulkoot*. It lives on in wishes, in set phrases and in letting somebody do as they please.
+ex: Eläköön nuoripari! | - | Long live the newlyweds!
+
+== Being polite
+Finnish has no one word for ‘please’. *Kiitos* at the end, *ole hyvä ja*, or a question in the conditional does the work. A bare command is normal between people who know each other, and is not rude in itself.
+ex: Olkaa hyvä ja odottakaa hetki. | - | Please wait a moment.
+
+# one-person | odottaa | concept | - | A2.1 | A command to one person
+nuance: Same form as after *ei*: *en odota*, *odota*.
+ex: Odota tässä hetki. | Oota tässä hetki. | Wait here a moment.
+> typed | ___ tässä hetki. | odota | odottaa, sinä
+no: odotta = The form comes from *odotan*, with the weak *t*.
+no: odottaa = This is the basic form, or the *hän* form.
+no: oota = The spoken form of *odota*. This sentence is standard.
+rule: Take *odotan* and leave out the *-n*. Type 1 therefore has the weak grade here.
+vs: Odota! | Wait: one person | Odottakaa! | Wait: several, or *te*
+> typed | ___ ikkuna, täällä on kuuma. | avaa | avata, sinä
+no: avata = This is the basic form, ‘to open’.
+no: avaan = This is ‘I open’. Without the *-n* it becomes a command.
+rule: In type 4 the command ends in the long vowel of *avaan*. The object *ikkuna* has no *-n* after a command.
+vs: Avaa ikkuna. | Open the window. | Avaan ikkunan. | I’ll open the window.
+form: *avata*, command to *sinä*
+lemma: avata
+features: NEGATIVE=both TENSE=present_simple
+ex: Avaa ikkuna, täällä on kuuma. | - | Open the window, it’s hot in here.
+
+# tule | tulla | concept | - | A2.1 | Type 3 commands
+nuance: In speech *tule* is *tuu* and *mene* is *mee*.
+ex: Tule tänne! | Tuu tänne! | Come here!
+> typed | ___ tänne! | tule | tulla, sinä
+no: tulla = This is the basic form, ‘to come’.
+no: tulee = This is the *hän* form.
+no: tuu = The spoken form of *tule*. This sentence is standard.
+rule: *Tulen* without the *-n*. The *e* of the stem stays short.
+vs: Tule tänne! | Come here! | Mene pois! | Go away!
+
+# several | lukea | concept | - | A2.1 | A command to several, or to te
+nuance: Also the polite form to one person addressed as *te*.
+ex: Tulkaa sisään! | - | Come in!
+> typed | ___ sisään! | tulkaa | tulla, te
+no: tulekaa = There is no *e* here. *-Kaa* is added straight to *tul-*.
+no: tule = This is for one person you call *sinä*.
+no: tulette = This is the statement, ‘you come’.
+rule: Take *-la* off *tulla* and add *-kaa*. After front vowels it is *-kää*: *menkää*.
+vs: Tule sisään! | Come in: one person | Tulkaa sisään! | Come in: several, or *te*
+> typed | ___ ohjeet huolellisesti. | lukekaa | lukea, te
+no: luekaa = The *te* form is built on the basic form, so the *k* stays.
+no: lue = This is for one person you call *sinä*.
+no: luette = This is the statement, ‘you read’.
+rule: In type 1 the *te* form keeps the strong grade of the basic form: *luke-*. The *sinä* form is weak: *lue*.
+vs: lue | read: one person, weak | lukekaa | read: several, strong
+ex: Lukekaa ohjeet huolellisesti. | - | Read the instructions carefully.
+
+# ala | älä | word | verb of denial | A2.1 | don’t (to one person)
+nuance: Part of the verb of denial. The plural is *älkää*.
+ex: Älä huoli! | - | Don’t worry!
+> typed | ___ huoli! | älä | -
+no: ei = *Ei huoli* is a statement about somebody else. A command has its own form.
+no: et = *Et* makes a statement, not a command. *Et huoli* would mean ‘you won’t accept it’.
+rule: The verb of denial has a command form of its own, *älä*, and the main verb looks as it does after *ei*.
+vs: Älä huoli! | Don’t worry! | En ole huolissani. | I’m not worried.
+instruction: Type the missing word
+form: verb of denial, command, *sinä*
+lemma: ei
+> typed | Älä ___ avaimia. | unohda | unohtaa
+no: unohta = The form comes from *unohdan*, with the weak *hd*.
+no: unohdat = After *älä* there is no personal ending.
+rule: The same stem as in *unohdan* and *en unohda*. A denied command takes its object in the partitive: *avaimia*.
+vs: Älä unohda avaimia. | Don’t forget the keys. | Ota avaimet mukaan. | Take the keys with you.
+form: *unohtaa*, stem after *älä*, *ht→hd*
+lemma: unohtaa
+features: NEGATIVE=both TENSE=present_simple
+ex: Älä unohda avaimia. | - | Don’t forget the keys.
+
+# alkaa | älkää | word | verb of denial | A2.1 | don’t (to several, or to te)
+nuance: The verb that follows ends in *-ko* or *-kö*.
+ex: Älkää menkö vielä. | - | Don’t go yet.
+> typed | Älkää ___ vielä. | menkö | mennä
+no: mene = This follows *älä*, to one person.
+no: menkää = This is the positive command. After *älkää* the ending is *-kö*.
+rule: Take *menkää* and change *-kää* into *-kö*. It is not a question.
+vs: Älä mene vielä. | Don’t go yet: one person | Älkää menkö vielä. | Don’t go yet: several, or *te*
+form: *mennä*, form after *älkää*
+> typed | ___ puhuko yhtä aikaa. | älkää | -
+no: älä = After *älä* the verb would be *puhu*.
+no: ette = *Ette* makes a statement, and the verb would be *puhu*.
+rule: The *-ko* of *puhuko* shows that several people are being spoken to, or one as *te*.
+vs: älä puhu | don’t speak: one person | älkää puhuko | don’t speak: several, or *te*
+instruction: Type the missing word
+form: verb of denial, command, *te*
+lemma: ei
+ex: Älkää puhuko yhtä aikaa. | - | Don’t all speak at once.
+
+# ole-hyva | ole hyvä ja | phrase | - | A2.1 | please (do something)
+nuance: Friendly in service situations, but it can sound sharp if you are annoyed. *Ole hyvä* on its own is ‘here you are’ or ‘you’re welcome’.
+ex: Ole hyvä ja istu. | - | Please sit down.
+> typed | ___ hyvä ja istukaa. | olkaa | olla
+no: ole = This is for one person you call *sinä*. *Istukaa* shows that it is *te*.
+no: olette = This is a statement, ‘you are’.
+rule: Both verbs are commands and both agree: *ole hyvä ja istu*, *olkaa hyvä ja istukaa*.
+vs: Ole hyvä ja istu. | to *sinä* | Olkaa hyvä ja istukaa. | to *te* | remark
+ex: Olkaa hyvä ja istukaa. | - | Please sit down.
+> flip | Ole hyvä! | Here you are! You’re welcome!
+rule: Literally ‘be good’. To one person as *te* it is *olkaa hyvä*, and to several people *olkaa hyvä* or *olkaa hyvät*.
+vs: Ole hyvä! | when giving something, or after thanks | Ole hyvä ja istu. | when asking for something | remark
+ex: Tässä on kahvisi, ole hyvä! | Tässä on sun kahvi, ole hyvä! | Here’s your coffee.
+
+# lets | mennä | concept | - | A2.1 | Let’s
+nuance: In grammar this is the passive, in use a proposal.
+ex: Mennään kotiin! | - | Let’s go home!
+> typed | ___ kotiin! | mennään | mennä | Let’s go home!
+no: menkäämme = The true first person plural command. It is right, but sounds solemn or biblical.
+no: menemme = This is a statement, ‘we’re going’.
+no: menkää = This tells others to go, without you.
+rule: ‘Let’s’ is the passive form with no subject.
+vs: Mennään! | Let’s go! | Menkää! | Go: several, or *te*
+
+# third-person | tehdä | concept | - | B1.1 | Let him, let her
+nuance: The third person command ends in *-koon* or *-köön*. Here a singular total object keeps its *-n*.
+ex: Tehköön niin kuin haluaa. | - | Let him or her do as he or she likes.
+> flip | Tehköön niin kuin haluaa. | Let him or her do as he or she likes.
+rule: Someone who is not being spoken to is allowed to go ahead, often with a shrug.
+vs: Tehkää niin kuin haluatte. | Do as you like. | Tehköön niin kuin haluaa. | Let him or her do as he or she likes.
+form: *tehdä*, third person command

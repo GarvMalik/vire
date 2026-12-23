@@ -1,0 +1,1078 @@
+{
+  "key": "fi.spoken.vowels",
+  "domain": "spoken",
+  "title": "Spoken vowels: punanen, kauhee",
+  "cefr": "A2.2",
+  "body": {
+    "idea": "After the first syllable, speech simplifies vowels. A diphthong in *-i* can lose the *i*, so *punainen* is *punanen*, and two different vowels in a row can become one long vowel, so *kauhea* is *kauhee*. The first syllable, which carries the stress, does not take part. That one condition explains most of what stays unchanged.",
+    "sections": [
+      {
+        "heading": "The i that drops: punainen, punanen",
+        "text": "In an unstressed syllable *-ai-*, *-oi-*, *-äi-* and similar pairs often lose their *i*. Adjectives in *-ainen* and *-oinen*, words such as *sellainen*, and verbs in *-oittaa* are the everyday cases. The conditional can lose it too, *ottasin* for *ottaisin*, and so can the past, *makso* for *maksoi*. The *i* of the plural usually stays, as in *kouluissa*, and so does any *i* in the first syllable: *aina*, *laiva*, *poika*.",
+        "examples": [
+          {
+            "standard": "Tämä on viimeinen bussi.",
+            "spoken": "Tää on viimenen bussi.",
+            "regional": null,
+            "gloss": "This is the last bus."
+          }
+        ],
+        "table": {
+          "caption": "Words that lose an i",
+          "columns": [
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "punainen",
+              "punanen",
+              "red"
+            ],
+            [
+              "sellainen",
+              "sellanen",
+              "that kind of"
+            ],
+            [
+              "tällainen",
+              "tällanen",
+              "this kind of"
+            ],
+            [
+              "viimeinen",
+              "viimenen",
+              "last"
+            ],
+            [
+              "kirjoittaa",
+              "kirjottaa",
+              "to write"
+            ],
+            [
+              "ottaisin",
+              "ottasin",
+              "I would take"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Two vowels that merge: kauhea, kauhee",
+        "text": "A vowel followed by *a* or *ä* can turn into one long vowel. With *-ea* and *-eä* this is heard over most of the country. With *-ia* and *-oa* it is common but less even: some people say *kahvii* and *euroo*, others *kahvia* and *euroa*, and one person may do both. Not every word does it: the basic form *asia* stays as it is. In the first syllable nothing merges: *mua* and *sua* stay as they are.",
+        "examples": [
+          {
+            "standard": "Tämä on tärkeä asia.",
+            "spoken": "Tää on tärkee asia.",
+            "regional": null,
+            "gloss": "This is an important matter."
+          }
+        ],
+        "table": {
+          "caption": "Pairs that merge",
+          "columns": [
+            {
+              "title": "Change",
+              "lang": "fi"
+            },
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "ea→ee",
+              "kauhea",
+              "kauhee",
+              "awful"
+            ],
+            [
+              "eä→ee",
+              "tärkeä",
+              "tärkee",
+              "important"
+            ],
+            [
+              "ia→ii",
+              "kahvia",
+              "kahvii",
+              "some coffee"
+            ],
+            [
+              "oa→oo",
+              "euroa",
+              "euroo",
+              "euros"
+            ],
+            [
+              "ua→uu",
+              "puhua",
+              "puhuu",
+              "to speak"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Adjectives in -ee keep their own set of forms",
+        "text": "*Kauhee* and *vaikee* take their endings on the long vowel: *kauheen*, *vaikeeseen*. Their partitive adds *-ta*: *kauheeta*, *vaikeeta*, where writing has *kauheaa*, *vaikeaa*.",
+        "examples": [
+          {
+            "standard": "Se on kauhean vaikeaa.",
+            "spoken": "Se on kauheen vaikeeta.",
+            "regional": null,
+            "gloss": "It’s awfully difficult."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.endings",
+        "why": "There a sound is lost from the end of the word. Here a vowel weakens or merges with the one beside it."
+      },
+      {
+        "key": "fi.verbs.type-1",
+        "why": "*Lukee* is ‘he or she reads’ in both registers, and also the spoken form of *lukea*. The verb before it tells which."
+      },
+      {
+        "key": "fi.sounds.grammatical-length",
+        "why": "There a long vowel is an ending. Here it is two vowels that have merged."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.vowels.punanen",
+      "kind": "word",
+      "lemma": "punainen",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "red",
+      "detail": {
+        "nuance": "The other forms lose the *i* as well: *punasen*, *punasta*, *punaset*.",
+        "spoken": "punanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "punaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "punaista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on punainen takki.",
+            "spoken": "Mulla on punanen takki.",
+            "regional": null,
+            "gloss": "I have a red coat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mulla on ___ takki.",
+            "cue": "punainen",
+            "gloss": "I have a red coat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "punanen",
+            "register": "spoken",
+            "accept": [
+              "punanen"
+            ],
+            "reject": [
+              {
+                "text": "punainen",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*punainen*, spoken",
+            "note": {
+              "text": "*Ai* is in the second syllable, which has no stress, so its *i* goes. In *aina* the same pair is stressed and stays.",
+              "contrast": {
+                "a": "punainen",
+                "aGloss": "standard",
+                "b": "punanen",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on punainen takki.",
+                "spoken": "Mulla on punanen takki.",
+                "regional": null,
+                "gloss": "I have a red coat."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Missä mun ___ hanskat on?",
+            "cue": "punainen",
+            "gloss": "Where are my red gloves?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "punaset",
+            "register": "spoken",
+            "accept": [
+              "punaset"
+            ],
+            "reject": [
+              {
+                "text": "punaiset",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "punanen",
+                "reason": "This is one red thing. *Hanskat* is plural."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*punainen*, t-plural, spoken",
+            "note": {
+              "text": "The stem *punaise-* loses its *i* in every form: *punaset*, *punasia*.",
+              "contrast": {
+                "a": "punaiset",
+                "aGloss": "standard",
+                "b": "punaset",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Missä punaiset hanskani ovat?",
+                "spoken": "Missä mun punaset hanskat on?",
+                "regional": null,
+                "gloss": "Where are my red gloves?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.sellanen",
+      "kind": "word",
+      "lemma": "sellainen",
+      "pos": "pronoun",
+      "cefr": "A2.2",
+      "gloss": "that kind of, one like that",
+      "detail": {
+        "nuance": "*Semmonen* means the same and is at least as common. *Tällanen* and *tämmönen* are ‘this kind of’.",
+        "spoken": "sellanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sellaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "sellaista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minäkin haluan sellaisen.",
+            "spoken": "Mäkin haluun sellasen.",
+            "regional": null,
+            "gloss": "I want one like that too."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mäkin haluun ___.",
+            "cue": "sellainen",
+            "gloss": "I want one like that too."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sellasen",
+            "register": "spoken",
+            "accept": [
+              "sellasen",
+              "semmosen"
+            ],
+            "reject": [
+              {
+                "text": "sellaisen",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "sellanen",
+                "reason": "One whole thing as the object of ‘want’ needs the *-n*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*sellainen*, genitive form, spoken",
+            "note": {
+              "text": "The *i* goes from the stem *sellaise-*, and the case ending stays: *sellasen*.",
+              "contrast": {
+                "a": "sellaisen",
+                "aGloss": "standard",
+                "b": "sellasen",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minäkin haluan sellaisen.",
+                "spoken": "Mäkin haluun sellasen.",
+                "regional": null,
+                "gloss": "I want one like that too."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.kauhee",
+      "kind": "word",
+      "lemma": "kauhea",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "awful, terrible",
+      "detail": {
+        "nuance": "*Kauheen* before an adjective is simply ‘very’, also for good things: *kauheen kiva*.",
+        "spoken": "kauhee",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kauhean"
+          },
+          {
+            "label": "partitive",
+            "form": "kauheaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla oli kauhea päivä.",
+            "spoken": "Mulla oli kauhee päivä.",
+            "regional": null,
+            "gloss": "I had a terrible day."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mulla oli ___ päivä.",
+            "cue": "kauhea",
+            "gloss": "I had a terrible day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kauhee",
+            "register": "spoken",
+            "accept": [
+              "kauhee"
+            ],
+            "reject": [
+              {
+                "text": "kauhea",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kauhea*, spoken",
+            "note": {
+              "text": "*E* and *a* in an unstressed position become one long *ee*. *Vaikea*, *nopea*, *korkea* and *tärkeä* do the same.",
+              "contrast": {
+                "a": "kauhea",
+                "aGloss": "standard",
+                "b": "kauhee",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla oli kauhea päivä.",
+                "spoken": "Mulla oli kauhee päivä.",
+                "regional": null,
+                "gloss": "I had a terrible day."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Voi kauheeta!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "How awful!",
+            "accept": [
+              "How awful!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kauheeta* is the spoken partitive, for standard *kauheaa*.",
+              "contrast": {
+                "a": "kauheaa",
+                "aGloss": "standard",
+                "b": "kauheeta",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voi kauheaa!",
+                "spoken": "Voi kauheeta!",
+                "regional": null,
+                "gloss": "How awful!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.vaikee",
+      "kind": "word",
+      "lemma": "vaikea",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "difficult",
+      "detail": {
+        "nuance": null,
+        "spoken": "vaikee",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaikean"
+          },
+          {
+            "label": "partitive",
+            "form": "vaikeaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä kysymys on liian vaikea.",
+            "spoken": "Tää kysymys on liian vaikee.",
+            "regional": null,
+            "gloss": "This question is too difficult."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Tää kysymys on liian ___.",
+            "cue": "vaikea",
+            "gloss": "This question is too difficult."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaikee",
+            "register": "spoken",
+            "accept": [
+              "vaikee"
+            ],
+            "reject": [
+              {
+                "text": "vaikea",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "vaikeeta",
+                "reason": "This is the partitive, for something in general: *se on vaikeeta*. One question is *vaikee*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*vaikea*, spoken",
+            "note": {
+              "text": "*Vaikea* ends in *-ea*, which becomes *-ee*.",
+              "contrast": {
+                "a": "vaikea",
+                "aGloss": "standard",
+                "b": "vaikee",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä kysymys on liian vaikea.",
+                "spoken": "Tää kysymys on liian vaikee.",
+                "regional": null,
+                "gloss": "This question is too difficult."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.kahvii",
+      "kind": "concept",
+      "lemma": "kahvi",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the partitive -ia in speech",
+      "detail": {
+        "nuance": "The same happens in *tuntii*, *lasii* and in plurals such as *ihmisii*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko vielä kahvia?",
+            "spoken": "Onks vielä kahvii?",
+            "regional": null,
+            "gloss": "Is there any coffee left?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Onks vielä ___?",
+            "cue": "kahvi",
+            "gloss": "Is there any coffee left?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahvii",
+            "register": "spoken",
+            "accept": [
+              "kahvii",
+              "kahvia"
+            ],
+            "reject": [
+              {
+                "text": "kahvi",
+                "reason": "An open amount in a question like this is in the partitive."
+              },
+              {
+                "text": "kahviin",
+                "reason": "This is ‘into the coffee’, with *-n*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kahvi*, partitive, spoken",
+            "note": {
+              "text": "*-ia* can merge into *-ii*. The full *kahvia* is also heard in speech, so both are right here.",
+              "contrast": {
+                "a": "kahvii",
+                "aGloss": "some coffee",
+                "b": "kahviin",
+                "bGloss": "into the coffee"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko vielä kahvia?",
+                "spoken": "Onks vielä kahvii?",
+                "regional": null,
+                "gloss": "Is there any coffee left?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.istuu",
+      "kind": "concept",
+      "lemma": "istua",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the basic form of a verb in speech",
+      "detail": {
+        "nuance": "*Puhuu*, *lukee*, *sanoo* and *kysyy* can all be the basic form in speech. After *voida*, *haluta* or *saada* you know that it is.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voiko tässä istua?",
+            "spoken": "Voiks tässä istuu?",
+            "regional": null,
+            "gloss": "Can one sit here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Mä haluun lukee sen.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Haluan lukea sen.",
+            "accept": [
+              "Haluan lukea sen."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After *haluta* comes the basic form, so *lukee* here is *lukea*, although it looks like ‘he or she reads’.",
+              "contrast": {
+                "a": "Mä haluun lukee.",
+                "aGloss": "I want to read.",
+                "b": "Se lukee.",
+                "bGloss": "He or she is reading."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluan lukea sen.",
+                "spoken": "Mä haluun lukee sen.",
+                "regional": null,
+                "gloss": "I want to read it."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se istuu tossa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she is sitting there.",
+            "accept": [
+              "He or she is sitting there."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*istua*, he or she, present",
+            "note": {
+              "text": "Here *istuu* is the ordinary third person, the same in both registers.",
+              "contrast": {
+                "a": "Se istuu tossa.",
+                "aGloss": "He or she is sitting there.",
+                "b": "Voiks tossa istuu?",
+                "bGloss": "Can one sit there?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän istuu tuossa.",
+                "spoken": "Se istuu tossa.",
+                "regional": null,
+                "gloss": "He or she is sitting there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.kirjottaa",
+      "kind": "word",
+      "lemma": "kirjoittaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to write",
+      "detail": {
+        "nuance": "*Osottaa* and *tarkottaa* lose their *i* too. *Soittaa* has it in the stressed syllable and keeps it.",
+        "spoken": "kirjottaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kirjoitan"
+          },
+          {
+            "label": "I, past",
+            "form": "kirjoitin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voitko kirjoittaa sen tähän?",
+            "spoken": "Voitsä kirjottaa sen tähän?",
+            "regional": null,
+            "gloss": "Could you write it here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Voitsä ___ sen tähän?",
+            "cue": "kirjoittaa",
+            "gloss": "Could you write it here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjottaa",
+            "register": "spoken",
+            "accept": [
+              "kirjottaa"
+            ],
+            "reject": [
+              {
+                "text": "kirjoittaa",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kirjoittaa*, spoken",
+            "note": {
+              "text": "*Oi* is in the second syllable, so the *i* goes: *kirjottaa*, *mä kirjotan*.",
+              "contrast": {
+                "a": "kirjottaa",
+                "aGloss": "to write, i lost",
+                "b": "soittaa",
+                "bGloss": "to ring, i kept",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voitko kirjoittaa sen tähän?",
+                "spoken": "Voitsä kirjottaa sen tähän?",
+                "regional": null,
+                "gloss": "Could you write it here?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.ottasin",
+      "kind": "concept",
+      "lemma": "ottaa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the conditional in speech",
+      "detail": {
+        "nuance": "*Antasin* and *maksasin* are made the same way. *Menisin* and *tulisin* have only the one *i* and keep it. *Haluaisin* loses its *a* instead: *haluisin*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ottaisin yhden pullan.",
+            "spoken": "Mä ottasin yhden pullan.",
+            "regional": null,
+            "gloss": "I’d like one bun."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä ___ yhden pullan.",
+            "cue": "ottaa",
+            "gloss": "I’d like one bun."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ottasin",
+            "register": "spoken",
+            "accept": [
+              "ottasin"
+            ],
+            "reject": [
+              {
+                "text": "ottaisin",
+                "reason": "This is the standard form, also heard in speech. The card asks for the short one."
+              },
+              {
+                "text": "otin",
+                "reason": "This is the past: ‘I took’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*ottaa*, I, conditional, spoken",
+            "note": {
+              "text": "The *i* of *-isi-* goes after *a* in an unstressed syllable: *ottaisin*, *ottasin*. The second *i* is still there to mark the conditional.",
+              "contrast": {
+                "a": "Mä ottasin pullan.",
+                "aGloss": "I’d like a bun.",
+                "b": "Mä otin pullan.",
+                "bGloss": "I took a bun."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ottaisin yhden pullan.",
+                "spoken": "Mä ottasin yhden pullan.",
+                "regional": null,
+                "gloss": "I’d like one bun."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.vowels.aina",
+      "kind": "concept",
+      "lemma": "aina",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the first syllable stays",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olet aina myöhässä.",
+            "spoken": "Sä oot aina myöhässä.",
+            "regional": null,
+            "gloss": "You’re always late."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the word",
+            "text": "Which word keeps its *i* in speech?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "punainen",
+              "aina",
+              "sellainen"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aina",
+            "accept": [
+              "aina"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ai* in *aina* is in the first syllable, which has the stress. The other two have it later in the word.",
+              "contrast": {
+                "a": "aina",
+                "aGloss": "stays",
+                "b": "punainen : punanen",
+                "bGloss": "changes",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olet aina myöhässä.",
+                "spoken": "Sä oot aina myöhässä.",
+                "regional": null,
+                "gloss": "You’re always late."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Se soittaa ___ illalla.",
+            "cue": "minä",
+            "gloss": "He or she will ring me in the evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mulle",
+            "register": "spoken",
+            "accept": [
+              "mulle"
+            ],
+            "reject": [
+              {
+                "text": "minulle",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*minä*, allative, spoken",
+            "note": {
+              "text": "The *i* of *soittaa* is in the first syllable, so the verb is the same in both registers. It is the pronoun that changes.",
+              "contrast": {
+                "a": "Hän soittaa minulle.",
+                "aGloss": "standard",
+                "b": "Se soittaa mulle.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän soittaa minulle illalla.",
+                "spoken": "Se soittaa mulle illalla.",
+                "regional": null,
+                "gloss": "He or she will ring me in the evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

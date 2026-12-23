@@ -1,0 +1,20 @@
+node_modules/
+.output/
+.nitro/
+.tanstack/
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Keys and private data never go into git
+.env*
+!.env.example
+*.db
+*.db-*
+.data-dev/
+backups/
+
+.claude/settings.local.json
+.claude/agent-roles.local.json
+.DS_Store

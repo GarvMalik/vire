@@ -1,0 +1,1013 @@
+{
+  "key": "fi.verbs.perfect",
+  "domain": "verbs",
+  "title": "The perfect and pluperfect",
+  "cefr": "A2.2",
+  "body": {
+    "idea": "The perfect is *olla* in the present with the participle in *-nut* or *-nyt*: *olen syönyt*, ‘I have eaten’. It looks at something in the past from where you stand now. Move *olla* into the past and the point you look from moves too: *olin syönyt*, ‘I had eaten’, was already so at some earlier moment.",
+    "sections": [
+      {
+        "heading": "Olla and a participle",
+        "text": "*Olla* carries the person, the tense and the denial, and the participle shows only number: *-nut* or *-nyt* for one, *-neet* for several. The participle is the one in *en puhunut*, so its forms are those of the past chapter. If *te* is one person addressed politely, the participle is in the singular: *oletteko tilannut?*",
+        "examples": [
+          {
+            "standard": "Oletko varannut pöydän?",
+            "spoken": "Ootsä varannu pöydän?",
+            "regional": null,
+            "gloss": "Have you booked a table?"
+          }
+        ],
+        "table": {
+          "caption": "Puhua in the perfect and the pluperfect",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "Perfect",
+              "lang": "fi"
+            },
+            {
+              "title": "Perfect, denied",
+              "lang": "fi"
+            },
+            {
+              "title": "Pluperfect",
+              "lang": "fi"
+            },
+            {
+              "title": "Pluperfect, denied",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "olen puhunut",
+              "en ole puhunut",
+              "olin puhunut",
+              "en ollut puhunut"
+            ],
+            [
+              "sinä",
+              "olet puhunut",
+              "et ole puhunut",
+              "olit puhunut",
+              "et ollut puhunut"
+            ],
+            [
+              "hän",
+              "on puhunut",
+              "ei ole puhunut",
+              "oli puhunut",
+              "ei ollut puhunut"
+            ],
+            [
+              "me",
+              "olemme puhuneet",
+              "emme ole puhuneet",
+              "olimme puhuneet",
+              "emme olleet puhuneet"
+            ],
+            [
+              "te",
+              "olette puhuneet",
+              "ette ole puhuneet",
+              "olitte puhuneet",
+              "ette olleet puhuneet"
+            ],
+            [
+              "he",
+              "ovat puhuneet",
+              "eivät ole puhuneet",
+              "olivat puhuneet",
+              "eivät olleet puhuneet"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Perfect or past",
+        "text": "As in English, the perfect fits experience up to now, a result that matters now and something that began earlier and still goes on. Two uses go further than English. It can stand with a time in the past when the fact still holds, as in *olen syntynyt vuonna 1995*. And it is used for something you conclude from traces: *täällä on tupakoitu*, says someone who smells the smoke.",
+        "examples": [
+          {
+            "standard": "Olen opiskellut suomea kaksi vuotta.",
+            "spoken": "Mä oon opiskellu suomee kaks vuotta.",
+            "regional": null,
+            "gloss": "I have been studying Finnish for two years."
+          },
+          {
+            "standard": "Joku on syönyt minun eväni.",
+            "spoken": "Joku on syöny mun eväät.",
+            "regional": null,
+            "gloss": "Somebody has eaten my packed lunch."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "The earlier of two past events",
+        "text": "The pluperfect belongs in a story about the past, for what was already so before the point the story has reached.",
+        "examples": [
+          {
+            "standard": "Soitin hänelle, mutta hän oli jo mennyt nukkumaan.",
+            "spoken": "Mä soitin sille, mut se oli jo menny nukkuun.",
+            "regional": null,
+            "gloss": "I rang him or her, but he or she had already gone to bed."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.past",
+        "why": "The past tells what happened at a time that is over. The denied past uses the same participle without *olla*: *en syönyt*."
+      },
+      {
+        "key": "fi.verbs.passive-compound",
+        "why": "With nobody named, the participle is the passive one: *on syöty*."
+      },
+      {
+        "key": "fi.verbs.conditional",
+        "why": "*Olisin syönyt* is the perfect of the conditional, ‘I would have eaten’."
+      },
+      {
+        "key": "fi.verbs.participles",
+        "why": "The same participle also describes nouns: *väsynyt lapsi*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.perfect.perfect-one",
+      "kind": "concept",
+      "lemma": "syödä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The perfect with one person",
+      "detail": {
+        "nuance": "Not every past event with ‘already’ needs it: *söin jo* is also heard, but the perfect stresses that you are full now.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen jo syönyt.",
+            "spoken": "Mä oon jo syöny.",
+            "regional": null,
+            "gloss": "I have already eaten."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen jo ___.",
+            "cue": "syödä",
+            "gloss": "I have already eaten."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syönyt",
+            "accept": [
+              "syönyt"
+            ],
+            "reject": [
+              {
+                "text": "söin",
+                "reason": "The past goes without *olen*: *söin jo*. After *olen* comes the participle."
+              },
+              {
+                "text": "syöty",
+                "reason": "This is the passive participle, for what has been eaten."
+              },
+              {
+                "text": "syöny",
+                "reason": "The spoken form of *syönyt*. This sentence is standard."
+              }
+            ],
+            "lemma": "syönyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*syödä*, *-nut* participle",
+            "note": {
+              "text": "*Olen* and the participle together make the tense. The participle stays *syönyt* with *minä*, *sinä* and *hän*.",
+              "contrast": {
+                "a": "Söin aamulla.",
+                "aGloss": "I ate in the morning.",
+                "b": "Olen jo syönyt.",
+                "bGloss": "I have already eaten."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen jo syönyt.",
+                "spoken": "Mä oon jo syöny.",
+                "regional": null,
+                "gloss": "I have already eaten."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.perfect-several",
+      "kind": "concept",
+      "lemma": "muuttaa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The perfect with several people",
+      "detail": {
+        "nuance": "In speech ‘we’ takes the passive: *me ollaan muutettu*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olemme muuttaneet Ouluun.",
+            "spoken": "Me ollaan muutettu Ouluun.",
+            "regional": null,
+            "gloss": "We have moved to Oulu."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olemme ___ Ouluun.",
+            "cue": "muuttaa",
+            "gloss": "We have moved to Oulu."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muuttaneet",
+            "accept": [
+              "muuttaneet"
+            ],
+            "reject": [
+              {
+                "text": "muuttanut",
+                "reason": "The participle agrees in number. With *me* it ends in *-neet*."
+              },
+              {
+                "text": "muutettu",
+                "reason": "In speech this goes with *me ollaan*. After *olemme* the participle is *muuttaneet*."
+              }
+            ],
+            "lemma": "muuttanut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*muuttaa*, *-nut* participle, plural",
+            "note": {
+              "text": "*Me*, *te* and *he* take the plural participle in *-neet*.",
+              "contrast": {
+                "a": "olen muuttanut",
+                "aGloss": "I have moved",
+                "b": "olemme muuttaneet",
+                "bGloss": "we have moved"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olemme muuttaneet Ouluun.",
+                "spoken": "Me ollaan muutettu Ouluun.",
+                "regional": null,
+                "gloss": "We have moved to Oulu."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Oletteko jo tilannut?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Have you ordered yet? (to one person, politely)",
+            "accept": [
+              "Have you ordered yet? (to one person, politely)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tilata*, *te* as polite address",
+            "note": {
+              "text": "*Olette* is polite, but the person is one, so the participle is in the singular.",
+              "contrast": {
+                "a": "Oletteko jo tilannut?",
+                "aGloss": "to one person",
+                "b": "Oletteko jo tilanneet?",
+                "bGloss": "to several people",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oletteko jo tilannut?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Have you ordered yet?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.experience",
+      "kind": "concept",
+      "lemma": "käydä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Have you ever",
+      "detail": {
+        "nuance": "*Koskaan* means both ‘ever’ and, with a denial, ‘never’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Oletko koskaan käynyt Lapissa?",
+            "spoken": "Ootsä koskaan käyny Lapissa?",
+            "regional": null,
+            "gloss": "Have you ever been to Lapland?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Oletko koskaan ___ Lapissa?",
+            "cue": "käydä",
+            "gloss": "Have you ever been to Lapland?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käynyt",
+            "accept": [
+              "käynyt"
+            ],
+            "reject": [
+              {
+                "text": "kävit",
+                "reason": "After *oletko* comes the participle, not the past."
+              },
+              {
+                "text": "käynnyt",
+                "reason": "*Käy-* and *-nyt*: one *n*."
+              }
+            ],
+            "lemma": "käynyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*käydä*, *-nut* participle",
+            "note": {
+              "text": "Experience up to now, with no time given, is in the perfect.",
+              "contrast": {
+                "a": "Oletko käynyt Lapissa?",
+                "aGloss": "Have you been to Lapland?",
+                "b": "Milloin kävit Lapissa?",
+                "bGloss": "When did you go to Lapland?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oletko koskaan käynyt Lapissa?",
+                "spoken": "Ootsä koskaan käyny Lapissa?",
+                "regional": null,
+                "gloss": "Have you ever been to Lapland?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.born",
+      "kind": "concept",
+      "lemma": "syntyä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "A past fact that still holds",
+      "detail": {
+        "nuance": "Used when presenting yourself. In a life story the past is as good: *synnyin vuonna 1995*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen syntynyt vuonna 1995.",
+            "spoken": "Mä oon syntyny vuonna 1995.",
+            "regional": null,
+            "gloss": "I was born in 1995."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen ___ vuonna 1995.",
+            "cue": "syntyä",
+            "gloss": "I was born in 1995."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syntynyt",
+            "accept": [
+              "syntynyt"
+            ],
+            "reject": [
+              {
+                "text": "synnyin",
+                "reason": "Right without *olen*: *synnyin vuonna 1995*. After *olen* comes the participle."
+              }
+            ],
+            "lemma": "syntynyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*syntyä*, *-nut* participle",
+            "note": {
+              "text": "English cannot say ‘I have been born in 1995’. Finnish can put the perfect beside a date, because the fact still holds.",
+              "contrast": {
+                "a": "Olen syntynyt Oulussa.",
+                "aGloss": "I was born in Oulu: a fact about me",
+                "b": "Synnyin Oulussa.",
+                "bGloss": "I was born in Oulu: the event"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen syntynyt vuonna 1995.",
+                "spoken": "Mä oon syntyny vuonna 1995.",
+                "regional": null,
+                "gloss": "I was born in 1995."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.traces",
+      "kind": "concept",
+      "lemma": "sataa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Judging from the traces",
+      "detail": {
+        "nuance": "You did not see it happen, but the result is in front of you.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Yöllä on satanut lunta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It has snowed in the night."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Yöllä on satanut lunta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It has snowed in the night (I can see the snow).",
+            "accept": [
+              "It has snowed in the night (I can see the snow)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The perfect draws the conclusion from what is there now. The past simply reports the event.",
+              "contrast": {
+                "a": "Yöllä on satanut lunta.",
+                "aGloss": "It has snowed in the night.",
+                "b": "Yöllä satoi lunta.",
+                "bGloss": "It snowed in the night."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Yöllä on satanut lunta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It has snowed in the night."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.still-going",
+      "kind": "concept",
+      "lemma": "asua",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Begun earlier, still going on",
+      "detail": {
+        "nuance": "The length of time is in the form of an object: *kolme vuotta*, *vuoden*, *koko päivän*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen asunut täällä kolme vuotta.",
+            "spoken": "Mä oon asunu täällä kolme vuotta.",
+            "regional": null,
+            "gloss": "I have lived here for three years."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen ___ täällä kolme vuotta.",
+            "cue": "asua",
+            "gloss": "I have lived here for three years."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asunut",
+            "accept": [
+              "asunut"
+            ],
+            "reject": [
+              {
+                "text": "asuin",
+                "reason": "Without *olen* this would mean that you no longer live here."
+              }
+            ],
+            "lemma": "asunut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*asua*, *-nut* participle",
+            "note": {
+              "text": "The perfect reaches up to now. The past closes the period: *asuin siellä kolme vuotta*.",
+              "contrast": {
+                "a": "Olen asunut täällä vuoden.",
+                "aGloss": "I have lived here for a year.",
+                "b": "Asuin siellä vuoden.",
+                "bGloss": "I lived there for a year."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen asunut täällä kolme vuotta.",
+                "spoken": "Mä oon asunu täällä kolme vuotta.",
+                "regional": null,
+                "gloss": "I have lived here for three years."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.perfect-denied",
+      "kind": "concept",
+      "lemma": "nähdä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The perfect denied",
+      "detail": {
+        "nuance": "*Vielä* with a denied perfect is ‘not yet’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En ole nähnyt häntä tänään.",
+            "spoken": "En mä oo nähny sitä tänään.",
+            "regional": null,
+            "gloss": "I haven’t seen him or her today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ nähnyt häntä tänään.",
+            "cue": "olla",
+            "gloss": "I haven’t seen him or her today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ole",
+            "accept": [
+              "ole"
+            ],
+            "reject": [
+              {
+                "text": "olen",
+                "reason": "*En* already carries the person."
+              },
+              {
+                "text": "ollut",
+                "reason": "*En ollut nähnyt* is ‘I had not seen’."
+              },
+              {
+                "text": "oo",
+                "reason": "The spoken form of *ole*. This sentence is standard."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, stem after *en*",
+            "note": {
+              "text": "Deny *olla* in the present, and leave the participle as it is.",
+              "contrast": {
+                "a": "En nähnyt häntä.",
+                "aGloss": "I didn’t see him or her.",
+                "b": "En ole nähnyt häntä.",
+                "bGloss": "I haven’t seen him or her."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ole nähnyt häntä tänään.",
+                "spoken": "En mä oo nähny sitä tänään.",
+                "regional": null,
+                "gloss": "I haven’t seen him or her today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "He eivät ole vielä ___.",
+            "cue": "herätä",
+            "gloss": "They haven’t woken up yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "heränneet",
+            "accept": [
+              "heränneet"
+            ],
+            "reject": [
+              {
+                "text": "herännyt",
+                "reason": "This is the singular. In speech *ne ei oo heränny*, but with *he* the standard form is *heränneet*."
+              },
+              {
+                "text": "heräävät",
+                "reason": "After *eivät ole* comes the participle."
+              }
+            ],
+            "lemma": "herännyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*herätä*, *-nut* participle, plural",
+            "note": {
+              "text": "The denial does not change the agreement: *he* still takes *-neet*.",
+              "contrast": {
+                "a": "hän ei ole herännyt",
+                "aGloss": "he or she hasn’t woken up",
+                "b": "he eivät ole heränneet",
+                "bGloss": "they haven’t woken up"
+              }
+            },
+            "examples": [
+              {
+                "standard": "He eivät ole vielä heränneet.",
+                "spoken": "Ne ei oo vielä heränny.",
+                "regional": null,
+                "gloss": "They haven’t woken up yet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.pluperfect",
+      "kind": "concept",
+      "lemma": "lähteä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The pluperfect",
+      "detail": {
+        "nuance": "Often with *kun* or *jo*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Juna oli jo lähtenyt, kun tulin asemalle.",
+            "spoken": "Juna oli jo lähteny, ku mä tulin asemalle.",
+            "regional": null,
+            "gloss": "The train had already left when I got to the station."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juna ___ jo lähtenyt, kun tulin asemalle.",
+            "cue": "olla",
+            "gloss": "The train had already left when I got to the station."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oli",
+            "accept": [
+              "oli"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "*On lähtenyt* looks from now. *Tulin* puts the story in the past."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*olla*, third person, past",
+            "note": {
+              "text": "You arrived in the past, and the train had left before that. *Olla* is in the past.",
+              "contrast": {
+                "a": "Juna on lähtenyt.",
+                "aGloss": "The train has left.",
+                "b": "Juna oli lähtenyt.",
+                "bGloss": "The train had left."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Juna oli jo lähtenyt, kun tulin asemalle.",
+                "spoken": "Juna oli jo lähteny, ku mä tulin asemalle.",
+                "regional": null,
+                "gloss": "The train had already left when I got to the station."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kun tulin kotiin, lapset olivat jo ___.",
+            "cue": "nukahtaa",
+            "gloss": "When I came home, the children had already fallen asleep."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukahtaneet",
+            "accept": [
+              "nukahtaneet"
+            ],
+            "reject": [
+              {
+                "text": "nukahtivat",
+                "reason": "Right without *olivat*, but it would mean that they fell asleep then. After *olivat* comes the participle."
+              },
+              {
+                "text": "nukahtanut",
+                "reason": "*Lapset olivat* is plural, so the participle ends in *-neet*."
+              }
+            ],
+            "lemma": "nukahtanut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*nukahtaa*, *-nut* participle, plural",
+            "note": {
+              "text": "Falling asleep came first and coming home second.",
+              "contrast": {
+                "a": "lapsi oli nukahtanut",
+                "aGloss": "the child had fallen asleep",
+                "b": "lapset olivat nukahtaneet",
+                "bGloss": "the children had fallen asleep"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kun tulin kotiin, lapset olivat jo nukahtaneet.",
+                "spoken": "Ku mä tulin kotiin, lapset oli jo nukahtanu.",
+                "regional": null,
+                "gloss": "When I came home, the children had already fallen asleep."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.pluperfect-denied",
+      "kind": "concept",
+      "lemma": "lentää",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The pluperfect denied",
+      "detail": {
+        "nuance": "Two participles stand together: *ollut lentänyt*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En ollut koskaan ennen lentänyt.",
+            "spoken": "En mä ollu koskaan ennen lentäny.",
+            "regional": null,
+            "gloss": "I had never flown before."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ koskaan ennen lentänyt.",
+            "cue": "olla",
+            "gloss": "I had never flown before."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ollut",
+            "accept": [
+              "ollut"
+            ],
+            "reject": [
+              {
+                "text": "ole",
+                "reason": "This would be the perfect, ‘I have never flown before’."
+              },
+              {
+                "text": "olin",
+                "reason": "After *en* the past of *olla* is the participle *ollut*."
+              },
+              {
+                "text": "ollu",
+                "reason": "The spoken form of *ollut*. This sentence is standard."
+              }
+            ],
+            "lemma": "ollut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*olla*, *-nut* participle",
+            "note": {
+              "text": "The denied past of *olla* is *en ollut*. Add the participle of the main verb and you have the denied pluperfect.",
+              "contrast": {
+                "a": "En ole lentänyt.",
+                "aGloss": "I haven’t flown.",
+                "b": "En ollut lentänyt.",
+                "bGloss": "I hadn’t flown."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ollut koskaan ennen lentänyt.",
+                "spoken": "En mä ollu koskaan ennen lentäny.",
+                "regional": null,
+                "gloss": "I had never flown before."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

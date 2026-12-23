@@ -1,0 +1,388 @@
+import { spawnSync } from 'node:child_process'
+import { copyFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { join, resolve } from 'node:path'
+import * as fc from 'fast-check'
+import { afterAll, afterEach, describe, expect, it, vi } from 'vitest'
+import { syncContent } from '~/db/content.server'
+import * as library from '~/db/library-service.server'
+import { openDatabase, type Db } from '~/db/open.server'
+import { seedStarter } from '~/db/starter.server'
+import * as service from '~/db/study-service.server'
+import type { NoteCard } from '~/lib/shared/content'
+import type { NoteView } from '~/lib/shared/library'
+import { card, chapter, fixture, note, writeContent, type Fixture } from './content-fixtures'
+import { at, cardRow, cleanUp, grade, NO_CONTENT, openTest, rows, start, tempDir, undo, unwrap } from './helpers'
+
+afterAll(cleanUp)
+afterEach(() => vi.restoreAllMocks())
+
+/** Opening runs the sync, as the app does. */
+async function open(content: string, now = at(1), dir = tempDir()): Promise<Db> {
+  process.env.VIRE_CONTENT_DIR = content
+  try {
+    return await openTest(dir, now)
+  } finally {
+    process.env.VIRE_CONTENT_DIR = NO_CONTENT
+  }
+}
+
+const TABLES = ['collections', 'notes', 'collection_notes', 'cards', 'confusion_sets', 'confusion_members', 'settings', 'review_logs']
+const dump = async (db: Db): Promise<Record<string, unknown>> =>
+  Object.fromEntries(
+    await Promise.all(TABLES.map(async (t): Promise<[string, unknown[]]> => [t, await rows(db, `SELECT * FROM ${t} ORDER BY rowid`)])),
+  )
+const contentCopies = (db: Db) => readdirSync(join(db.dir, 'backups')).filter((n) => n.endsWith('-content.db'))
+
+const collectionId = async (db: Db, title: string) => unwrap(await library.listCollections(db, null, at(1))).find((c) => c.title === title)!.id
+const startChapter = async (db: Db, title: string, started = true) =>
+  unwrap(await library.startCollection(db, { id: await collectionId(db, title), started }, at(1)))
+const noteNamed = async (db: Db, lemma: string): Promise<NoteView> => {
+  const [row] = await rows<{ id: string }>(db, `SELECT id FROM notes WHERE lemma = '${lemma}'`)
+  return unwrap(await library.getNote(db, { id: row!.id }, at(1)))
+}
+
+const SCHEDULE = 'state, schedule_status, stability, stability_fast, difficulty, due_at, last_review_at, reps, lapses, scheduled_days, learning_step, misses, success_days, first_rating'
+const schedules = async (db: Db) =>
+  Object.fromEntries((await rows<{ id: string }>(db, `SELECT id, ${SCHEDULE} FROM cards`)).map(({ id, ...rest }) => [id, rest]))
+
+/** A database with the fixture in it, chapter Alpha started and three of its cards reviewed. */
+async function studied(content = fixture()) {
+  const folder = writeContent(content)
+  const db = await open(folder)
+  await startChapter(db, 'Alpha')
+  let view = await start(db, at(1))
+  for (let i = 0; i < 3; i++) view = await grade(db, view, 3, at(1, 10, i))
+  return { db, folder, content }
+}
+
+/** Writes the changed content and syncs it into the running database. */
+const update = (db: Db, folder: string, content: Fixture, change: (c: Fixture) => void, now = at(2)) => {
+  change(content)
+  writeContent(content, folder)
+  return syncContent(db, now, folder)
+}
+
+describe('content sync', () => {
+  it('REQ-026 loads chapters, packs and confusion sets in the order of the manifest, and nothing is started', async () => {
+    const db = await open(writeContent(fixture()))
+    const list = unwrap(await library.listCollections(db, null, at(1)))
+    expect(list.map((c) => [c.title, c.kind, c.started, c.total, c.settled])).toEqual([
+      ['Alpha', 'chapter', false, 12, 0],
+      ['Beta', 'chapter', false, 12, 0],
+      ['Home', 'deck', false, 2, 0],
+    ])
+    const alpha = unwrap(await library.getChapter(db, { id: list[0]!.id }, at(1)))
+    expect([alpha.body!.idea, alpha.related.map((r) => r.title), alpha.notes.map((n) => n.lemma).slice(0, 2)]).toEqual([
+      'The idea.',
+      ['Beta'],
+      ['talo', 'pöytä'],
+    ])
+    const home = unwrap(await library.getChapter(db, { id: list[2]!.id }, at(1)))
+    expect([alpha.intro, home.key, home.intro, home.body]).toEqual([null, 'fi.pack.home', 'Words.', null])
+    expect((await rows(db, 'SELECT * FROM confusion_members')).length).toBe(2)
+    expect((await rows(db, "SELECT * FROM search_words WHERE search_words MATCH 'täs'")).length).toBe(13)
+  })
+
+  it('REQ-012 running it twice changes nothing, and takes no backup', async () => {
+    const { db, folder } = await studied()
+    const before = await dump(db)
+    expect((await syncContent(db, at(2), folder)).status).toBe('unchanged')
+    // Also when the stored hash is gone and every item is compared again.
+    await rows(db, "DELETE FROM settings WHERE key = 'content'")
+    expect(await syncContent(db, at(2), folder)).toMatchObject({ status: 'synced', added: 0, replaced: 0, kept: 0, retired: 0 })
+    expect(await dump(db)).toEqual(before)
+    expect(contentCopies(db)).toEqual([])
+  })
+
+  it('REQ-012 an unedited item is replaced after a backup, keeping its schedule, and an open tab is refused', async () => {
+    const { db, folder, content } = await studied()
+    const view = await start(db, at(2))
+    const before = await schedules(db)
+    const report = await update(db, folder, content, (c) => {
+      for (const n of c.chapters[0]!.notes) n.cards = n.cards.map((x) => ({ ...x, prompt: { ...x.prompt, instruction: 'Answer again' } }))
+    })
+    expect(report).toMatchObject({ status: 'synced', replaced: 6, kept: 0, retired: 0 })
+    expect(await schedules(db)).toEqual(before)
+    expect(contentCopies(db)).toHaveLength(1)
+    const stale = await service.gradeCard(db, { sessionId: view.sessionId, attemptId: crypto.randomUUID(), cardId: view.current!.id, version: view.current!.version, grade: 3, durationMs: 1, answerText: null }, at(2))
+    expect(stale).toMatchObject({ ok: false, error: { code: 'stale_card' } })
+  })
+
+  it('REQ-012 an edited item is kept with the new version beside it, and either can be chosen', async () => {
+    const { db, folder, content } = await studied()
+    const edit = async (lemma: string) => {
+      const [first] = (await noteNamed(db, lemma)).cards
+      unwrap(await service.editCard(db, { cardId: first!.id, version: first!.version, prompt: { ...first!.prompt, text: 'mine' }, answer: first!.answer }, at(1)))
+    }
+    await edit('talo')
+    await edit('pöytä')
+    const before = await schedules(db)
+    const report = await update(db, folder, content, (c) => {
+      for (const n of c.chapters[0]!.notes.slice(0, 2)) n.gloss = `new ${n.lemma}`
+    })
+    expect(report).toMatchObject({ replaced: 0, kept: 2 })
+    const talo = await noteNamed(db, 'talo')
+    expect([talo.gloss, talo.cards[0]!.prompt.text, talo.edited, talo.update!.gloss]).toEqual(['gloss of talo', 'mine', true, 'new talo'])
+
+    const mine = unwrap(await library.chooseVersion(db, { id: talo.id, keep: 'mine' }, at(2)))
+    expect([mine.gloss, mine.cards[0]!.prompt.text, mine.update]).toEqual(['gloss of talo', 'mine', null])
+    const table = await noteNamed(db, 'pöytä')
+    const supplied = unwrap(await library.chooseVersion(db, { id: table.id, keep: 'supplied' }, at(2)))
+    expect([supplied.gloss, supplied.cards[0]!.prompt.text, supplied.edited, supplied.update]).toEqual(['new pöytä', 'pöytä', false, null])
+    expect(supplied.cards.map((c) => c.id)).toEqual(table.cards.map((c) => c.id))
+    expect(supplied.cards[0]!.version).toBe(table.cards[0]!.version + 1)
+    expect(await schedules(db)).toEqual(before)
+    // Sending a choice again changes nothing, and the choice survives the next start.
+    expect(unwrap(await library.chooseVersion(db, { id: table.id, keep: 'supplied' }, at(2)))).toEqual(supplied)
+    await rows(db, "DELETE FROM settings WHERE key = 'content'")
+    await syncContent(db, at(3), folder)
+    expect((await noteNamed(db, 'talo')).update).toBeNull()
+  })
+
+  it('REQ-012 a removed card is suspended or deleted, a reordered one keeps its schedule, and a returned one comes back', async () => {
+    const content = fixture()
+    content.chapters[0]!.notes[0]!.cards = [card('typed', 'one', '1'), card('typed', 'two', '2'), card('typed', 'three', '3')]
+    const { db, folder } = await studied(content)
+    const id = (await noteNamed(db, 'talo')).id
+    const texts = async () =>
+      rows<{ id: string; prompt: string; suspended_at: number | null; deleted_at: number | null; reps: number }>(
+        db,
+        `SELECT id, json_extract(prompt, '$.text') AS prompt, suspended_at, deleted_at, reps FROM cards WHERE note_id = '${id}' ORDER BY rowid`,
+      )
+    const first = await texts()
+    expect(first.map((c) => c.reps)).toEqual([1, 0, 0])
+    const cards = (list: NoteCard[]) => update(db, folder, content, (c) => (c.chapters[0]!.notes[0]!.cards = list))
+
+    // Reordered, one removed, one added. "one" has been reviewed; "two" has not.
+    await cards([card('typed', 'four', '4'), card('typed', 'three', '3'), card('typed', 'one', '1')])
+    let now = await texts()
+    expect((await noteNamed(db, 'talo')).cards.filter((c) => !c.suspended).map((c) => c.prompt.text)).toEqual(['four', 'three', 'one'])
+    // "four" took the place left by "two".
+    expect(now.map((c) => [c.id === first[0]!.id, c.prompt])).toEqual([[true, 'one'], [false, 'four'], [false, 'three']])
+
+    await cards([card('typed', 'three', '3')])
+    now = await texts()
+    expect(now.map((c) => [c.prompt, c.suspended_at !== null, c.deleted_at !== null])).toEqual([
+      ['one', true, false],
+      ['four', false, true],
+      ['three', false, false],
+    ])
+    await cards([card('typed', 'one', '1'), card('typed', 'three', '3')])
+    now = await texts()
+    expect(now.map((c) => [c.id, c.suspended_at, c.deleted_at, c.reps])[0]).toEqual([first[0]!.id, null, null, 1])
+    expect(now).toHaveLength(3)
+  })
+
+  it('REQ-012 whatever is done to the order and number of cards, a card with the same text keeps its schedule', async () => {
+    const all = ['a', 'b', 'c', 'd'].map((x) => card('typed', x, x))
+    const content = fixture()
+    content.chapters[0]!.notes[0]!.cards = all
+    const { db, folder } = await studied(content)
+    const id = (await noteNamed(db, 'talo')).id
+    const byText = async () => {
+      const found = await rows<{ id: string; text: string }>(db, `SELECT id, json_extract(prompt, '$.text') AS text FROM cards WHERE note_id = '${id}' AND withdrawn_at IS NULL AND deleted_at IS NULL`)
+      return new Map(found.map((c) => [c.text, c.id]))
+    }
+    const reviewed = (await byText()).get('a')!
+    const schedule = await cardRow(db, reviewed)
+    await fc.assert(
+      fc.asyncProperty(fc.shuffledSubarray(all, { minLength: 1 }), async (list) => {
+        const before = await byText()
+        await update(db, folder, content, (c) => (c.chapters[0]!.notes[0]!.cards = list))
+        const after = await byText()
+        expect([...after.keys()].sort()).toEqual(list.map((c) => c.prompt.text).sort())
+        for (const [text, cardId] of after) if (before.has(text)) expect(cardId).toBe(before.get(text))
+        const moves = ['place', 'suspended_at', 'withdrawn_at', 'prompt', 'answer']
+        const unmoved = (row: Record<string, unknown>) => Object.fromEntries(Object.entries(row).filter(([k]) => !moves.includes(k)))
+        const current = await cardRow(db, reviewed)
+        expect(unmoved(current)).toEqual(unmoved(schedule))
+        expect(current.suspended_at === null || !list.some((c) => c.prompt.text === 'a')).toBe(true)
+      }),
+      { numRuns: 15 },
+    )
+  })
+
+  it('REQ-012 a renamed chapter keeps its id, start and cards, and a moved note follows its file', async () => {
+    const { db, folder, content } = await studied()
+    const before = [await collectionId(db, 'Alpha'), await schedules(db)]
+    await update(db, folder, content, (c) => {
+      c.chapters[0]!.title = 'Alpha renamed'
+      c.chapters[1]!.notes.push(c.chapters[0]!.notes.pop()!)
+      c.chapters[0]!.notes.push(note('fi.verbs.alpha.n9', 'katto'))
+      c.chapters.reverse()
+    })
+    const list = unwrap(await library.listCollections(db, null, at(2)))
+    expect(list.map((c) => c.title)).toEqual(['Beta', 'Alpha renamed', 'Home'])
+    expect([list[1]!.id, list[1]!.started]).toEqual([before[0], true])
+    expect((await noteNamed(db, 'seinä')).collections.map((c) => c.title)).toEqual(['Beta'])
+    expect((await noteNamed(db, 'katto')).collections.map((c) => c.title)).toEqual(['Alpha renamed'])
+    expect(await schedules(db)).toMatchObject(before[1] as Record<string, unknown>)
+  })
+
+  it('REQ-026 an item that is no longer supplied stays', async () => {
+    const { db, folder, content } = await studied()
+    const report = await update(db, folder, content, (c) => {
+      // One chapter is replaced by another, and the pack's only word by another.
+      c.chapters[1] = chapter('fi.verbs.gamma', 'Gamma', ['a', 'b', 'c', 'd', 'e', 'f'])
+      c.packs[0]!.notes = [note('fi.pack.home.matto', 'matto')]
+    })
+    expect(report).toMatchObject({ status: 'synced', added: 7, retired: 0, broken: [] })
+    const list = unwrap(await library.listCollections(db, null, at(2)))
+    expect(Object.fromEntries(list.map((c) => [c.title, c.total]))).toEqual({ Alpha: 12, Beta: 12, Gamma: 12, Home: 4 })
+    expect((await noteNamed(db, 'lamppu')).cards).toHaveLength(2)
+  })
+
+  it('REQ-026 a file that does not parse is skipped and named, at every start, and the app still opens', async () => {
+    const error = vi.spyOn(console, 'error').mockImplementation(() => undefined)
+    const folder = writeContent(fixture())
+    writeFileSync(join(folder, 'chapters/fi.verbs.beta.json'), '{ not json')
+    const db = await open(folder)
+    expect(unwrap(await library.listCollections(db, null, at(1))).map((c) => c.title)).toEqual(['Alpha', 'Home'])
+    expect(error.mock.calls.join('\n')).toContain('chapters/fi.verbs.beta.json')
+    error.mockClear()
+    expect(await syncContent(db, at(1), folder)).toMatchObject({ status: 'unchanged', broken: [expect.stringContaining('fi.verbs.beta') as string] })
+    expect(error).toHaveBeenCalled()
+    writeContent(fixture(), folder)
+    expect((await syncContent(db, at(1), folder)).added).toBe(6)
+    writeFileSync(join(folder, 'manifest.json'), 'nothing')
+    expect((await syncContent(db, at(2), folder)).status).toBe('failed')
+  })
+
+  it('REQ-001 a process killed during the sync leaves the database as it was', async () => {
+    const { db, folder, content } = await studied()
+    const before = await dump(db)
+    await db.close()
+    content.chapters[0]!.notes.forEach((n) => (n.gloss = 'new'))
+    content.chapters.push({ ...content.chapters[1]!, key: 'fi.verbs.gamma', title: 'Gamma', notes: content.chapters[1]!.notes.map((n) => ({ ...n, key: n.key.replace('beta', 'gamma') })) })
+    writeContent(content, folder)
+
+    const script = join(tempDir(), 'sync.mts')
+    const from = (file: string) => JSON.stringify(resolve('src/db', file))
+    writeFileSync(
+      script,
+      `import { openDatabase } from ${from('open.server.ts')}
+       import { syncContent } from ${from('content.server.ts')}
+       const [dir, folder] = process.argv.slice(2)
+       const db = await openDatabase({ mode: 'test', dir, now: ${at(2)}, contentDir: ${JSON.stringify(NO_CONTENT)} })
+       await syncContent(db, ${at(2)}, folder, () => process.kill(process.pid, 'SIGKILL'))`,
+    )
+    const child = spawnSync(resolve('node_modules/.bin/tsx'), [script, db.dir, folder], { encoding: 'utf8', timeout: 30_000 })
+    expect([child.stderr, child.status === 0]).toEqual(['', false])
+
+    const again = await openTest(db.dir, at(2, 11))
+    expect(await dump(again)).toEqual(before)
+    expect(await syncContent(again, at(2, 12), folder)).toMatchObject({ status: 'synced', added: 6, replaced: 6 })
+  }, 40_000)
+
+  it('REQ-026 with an empty content folder there are exactly the twelve starter cards, and they are started', async () => {
+    const db = await openTest()
+    expect(await seedStarter(db, at(1))).toBeGreaterThan(0)
+    expect(await seedStarter(db, at(1))).toBe(0)
+    expect((await rows(db, 'SELECT id FROM notes')).length).toBe(12)
+    expect(unwrap(await library.listCollections(db, null, at(1))).every((c) => c.started)).toBe(true)
+    expect((await start(db, at(1))).current).not.toBeNull()
+  })
+
+  it('REQ-026 with content there, no starter notes are added', async () => {
+    const db = await open(writeContent(fixture()))
+    expect(await seedStarter(db, at(1))).toBe(0)
+  })
+})
+
+describe('new cards', () => {
+  const offered = async (db: Db, now = at(1)) => {
+    const today = unwrap(await service.getToday(db, null, now))
+    const view = await start(db, now)
+    expect(today.fresh.fi + today.due.fi).toBe(view.remaining)
+    return view
+  }
+
+  it('REQ-024 come only from started chapters, in the order of the manifest, and stopping holds them back', async () => {
+    const db = await open(writeContent(fixture()))
+    expect((await offered(db)).remaining).toBe(0)
+    await startChapter(db, 'Home')
+    await startChapter(db, 'Beta')
+    const view = await offered(db)
+    expect([view.remaining, view.current!.collection]).toEqual([7, 'Beta'])
+    await startChapter(db, 'Alpha')
+    unwrap(await service.endSession(db, { sessionId: view.sessionId }, at(1)))
+    const all = await offered(db)
+    expect([all.remaining, all.current!.collection]).toEqual([10, 'Alpha'])
+
+    // Stopping while a session runs takes its new cards out of it, and keeps what has been seen.
+    const next = await grade(db, all, 1, at(1))
+    await startChapter(db, 'Alpha', false)
+    await startChapter(db, 'Beta', false)
+    await startChapter(db, 'Home', false)
+    const after = unwrap(await service.getSession(db, { sessionId: next.sessionId }, at(1, 11)))
+    expect([after.remaining, after.current!.id]).toEqual([1, all.current!.id])
+  })
+
+  it('REQ-024 a note in two collections is offered once, under the started one', async () => {
+    const content = fixture()
+    content.packs[0]!.notes.push(content.chapters[0]!.notes[0]!)
+    const db = await open(writeContent(content))
+    await startChapter(db, 'Home')
+    expect((await offered(db)).remaining).toBe(2)
+    await startChapter(db, 'Alpha')
+    expect((await noteNamed(db, 'talo')).collections.map((c) => c.title)).toEqual(['Alpha', 'Home'])
+  })
+
+  it('REQ-024 cards of modes the study view cannot show are stored but never counted', async () => {
+    const content = fixture()
+    content.chapters[0]!.notes[0]!.cards = [card('decide', 'only', 'x')]
+    const db = await open(writeContent(content))
+    const alpha = await startChapter(db, 'Alpha')
+    expect(alpha.total).toBe(10)
+    expect((await offered(db)).remaining).toBe(5)
+    expect((await noteNamed(db, 'talo')).cards).toHaveLength(1)
+  })
+})
+
+describe('a Phase 2 database', () => {
+  it('REQ-001 migrates with every schedule, log and trigger intact', async () => {
+    // Made by the Phase 2 code: the starter notes, eight grades, one undone, and a note of the user's own.
+    const dir = tempDir()
+    copyFileSync('tests/srs/fixtures/phase2.sqlite', join(dir, 'vire.db'))
+    const { connect } = await import('~/db/migrate.server')
+    const old = connect(join(dir, 'vire.db'))
+    const read = async (query: string) => (await old.execute(query)).rows.map((r) => ({ ...r }))
+    const before = {
+      cards: await read('SELECT * FROM cards ORDER BY id'),
+      logs: await read('SELECT * FROM review_logs ORDER BY rowid'),
+      notes: await read('SELECT * FROM notes ORDER BY id'),
+      sessions: await read('SELECT * FROM sessions ORDER BY id'),
+      triggers: await read("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name"),
+    }
+    expect((await read('PRAGMA table_info(collections)')).map((c) => c.name)).not.toContain('started_at')
+    old.close()
+    expect([before.logs.length, before.cards.filter((c) => c.state !== 0).length]).toEqual([8, 6])
+
+    const db = await openDatabase({ mode: 'test', dir, now: at(1, 12), contentDir: writeContent(fixture()) })
+    try {
+      expect(readdirSync(join(dir, 'backups')).filter((n) => n.endsWith('-migration.db'))).toHaveLength(1)
+      const kept = async (query: string) => (await rows(db, query)).map((r) => ({ ...r }))
+      const only = (table: Record<string, unknown>[], now: Record<string, unknown>[]) =>
+        table.map((row) => Object.fromEntries(Object.keys(row).map((k) => [k, now.find((n) => n.id === row.id)?.[k]])))
+      expect(only(before.cards, await kept('SELECT * FROM cards'))).toEqual(before.cards)
+      expect(only(before.notes, await kept('SELECT * FROM notes'))).toEqual(before.notes)
+      expect(await kept('SELECT * FROM review_logs ORDER BY rowid')).toEqual(before.logs)
+      expect(await kept('SELECT * FROM sessions ORDER BY id')).toEqual(before.sessions)
+      expect(await kept("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name")).toEqual(before.triggers)
+
+      const list = unwrap(await library.listCollections(db, null, at(1, 12)))
+      expect(list.filter((c) => c.started).map((c) => c.title)).toContain('Mine')
+      expect(list.filter((c) => !c.started).map((c) => c.title)).toEqual(['Alpha', 'Beta', 'Home'])
+      // Old rows have no detail and still read.
+      expect((await library.noteView(db.orm, 'mynote'))!.detail.examples).toEqual([])
+      expect(unwrap(await library.listNotes(db, { track: null, collectionId: null, query: 'halkoja', offset: 0 }, at(1))).total).toBe(1)
+
+      const open = await start(db, at(1, 12))
+      const undone = unwrap(await undo(db, open, at(1, 12)))
+      expect(undone.done).toBe(open.done - 1)
+      await grade(db, undone, 3, at(1, 12, 1))
+    } finally {
+      await db.close()
+    }
+  })
+})

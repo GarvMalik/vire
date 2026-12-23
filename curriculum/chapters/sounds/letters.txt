@@ -1,0 +1,145 @@
+key: fi.sounds.letters
+read: yes
+idea: Finnish spelling follows the sound closely. A letter has nearly the same value wherever it stands, so once you know the values you can read any word aloud, even one you have never seen. The stress adds nothing to learn: it falls on the first syllable. Most of the work is in a few vowels that English does not have.
+confused: fi.sounds.length | Here the question is which sound a letter is. There it is how long the sound lasts.
+confused: fi.sounds.harmony | *Ä*, *ö* and *y* are separate letters. That chapter shows which vowels may share a word.
+
+== The letters that need attention
+Most letters are close to what an English reader expects. The ones below are not. *Ä* and *ö* are letters of their own and not *a* and *o* with an accent, and they stand at the end of the alphabet, after *z* and *å*. *K*, *p* and *t* have no puff of air after them.
+table: Letters to learn first
+| Letter | Sound (en) | Example | Meaning (en)
+| a | as in ‘father’, but short | kala | fish
+| ä | as in ‘cat’ | pää | head
+| ö | as in ‘bird’, with rounded lips | yö | night
+| y | say ‘ee’ and round your lips | kyllä | yes
+| u | as in ‘put’, lips well rounded | suu | mouth
+| j | as in ‘yes’ | joulu | Christmas
+| r | rolled with the tip of the tongue | ruoka | food
+| h | heard before a consonant too | lahti | bay
+| å | as in ‘or’, only in Swedish names | Åbo | Turku in Swedish
+ex: Hyvää yötä! | - | Good night!
+
+== Stress and syllables
+Stress is on the first syllable, in loans too: *banaani*, *hotelli*, *Helsinki*. In a longer word every second syllable or so gets a lighter beat. A compound keeps a beat at the start of each part: *rautatieasema* is said as *rautatie* and *asema*. A new syllable begins before a consonant that has a vowel right after it, so two consonants in the middle of a word are divided between two syllables.
+table: Words cut into syllables
+| Word | Syllables (en) | Meaning (en)
+| kala | ka-la | fish
+| kukka | kuk-ka | flower
+| talvi | tal-vi | winter
+| elokuva | e-lo-ku-va | film
+| banaani | ba-naa-ni | banana
+ex: Missä hotelli on? | - | Where is the hotel?
+
+== Letters from other languages
+*B*, *f*, *g*, *c*, *w*, *x* and *z* appear in loans and names. *B* and *g* are often said close to *p* and *k*, so *bussi* can sound like *pussi*, a bag. *D* belongs to Finnish words too, but only inside them: *lehdet*, *pöydällä*.
+ex: Bussi tulee. | - | The bus is coming.
+
+# vaara | väärä | word | adjective | A1.2 | wrong
+nuance: *Vaara* is danger. Both vowels change, because *a* and *ä* do not mix in one word.
+forms: genitive = väärän; partitive = väärää
+ex: Tämä on väärä bussi. | Tää on väärä bussi. | This is the wrong bus.
+> typed | Tämä on ___ bussi. | väärä | -
+no: vaara = With the dots left out this is a noun: danger.
+rule: *Ä* is said at the front of the mouth, like the vowel of ‘cat’. *A* is further back. The dots change the word.
+vs: väärä | wrong | vaara | danger
+instruction: Type the missing word
+lemma: väärä
+> listen | Which word is it? | vaara
+options: vaara; väärä
+lang: en
+rule: *Vaara* has the back vowel *a*, twice.
+vs: vaara | danger | väärä | wrong
+ex: Metsässä on vaara. | - | There is danger in the forest.
+
+# syy | syy | word | noun | A1.2 | reason
+nuance: *Suu* is a mouth. In both words the lips are rounded, but for *y* the tongue is in front.
+forms: genitive = syyn; partitive = syytä; illative = syyhyn
+ex: Mikä on syy? | - | What is the reason?
+> typed | Mikä on ___? | syy | -
+no: suu = With *u* this is a mouth.
+rule: Say a long ‘ee’ and round your lips without moving the tongue. That is *yy*.
+vs: syy | reason | suu | mouth
+instruction: Type the missing word
+> listen | Which word is it? | suu
+options: suu; syy
+lang: en
+rule: The long *uu* is made at the back of the mouth, *yy* at the front.
+vs: suu | mouth | syy | reason
+ex: Suu on kiinni. | - | The mouth is closed.
+
+# yo | yö | word | noun | A1.1 | night
+nuance: *Yö* holds two of the new vowels, and they glide into each other in one syllable.
+forms: genitive = yön; partitive = yötä; illative = yöhön
+ex: Hyvää yötä! | - | Good night!
+> typed | Hyvää ___! | yötä | yö
+no: yö = Greetings with *hyvää* have the noun in the partitive, *yötä*.
+no: työtä = With a *t* in front this is work.
+rule: *Yö* is one syllable. Start with *y* and open towards *ö*.
+vs: yö | night | työ | work
+> listen | Which word is it? | työ
+options: työ; tuo
+lang: en
+rule: The *-yö-* of *työ* and the *-uo-* of *tuo* are the same movement, one in the front of the mouth and one in the back.
+vs: työ | work | tuo | that
+ex: Työ on kivaa. | - | Work is fun.
+
+# joulu | joulu | word | noun | A1.1 | Christmas
+nuance: *J* is the first sound of ‘yes’, never of ‘jam’.
+forms: genitive = joulun; partitive = joulua; illative = jouluun
+ex: Hyvää joulua! | - | Merry Christmas!
+> typed | Hyvää ___! | joulua | joulu
+no: joulu = Greetings with *hyvää* have the noun in the partitive, *joulua*.
+no: youlua = The letter for this sound is *j*. *Y* is a vowel in Finnish.
+rule: *J* is said like the *y* of ‘yes’, and *-ou-* as two short vowels in one beat.
+vs: joulu | Christmas | jo | already
+
+# lehti | lehti | word | noun | A1.2 | newspaper, magazine; leaf
+nuance: The *h* is breathed out clearly before the *t*. *Letti*, without it, is a plait.
+forms: genitive = lehden; partitive = lehteä; illative = lehteen
+ex: Luen lehteä. | Mä luen lehtee. | I’m reading a newspaper.
+> listen | Which word is it? | lehti
+options: lehti; letti
+lang: en
+rule: *H* before a consonant is a real sound and has to be heard: *lehti*, *lahti*, *kahvi*.
+vs: lehti | newspaper | letti | plait
+ex: Lehti on pöydällä. | - | The newspaper is on the table.
+> typed | Luen ___. | lehteä | lehti
+no: lettiä = Without the *h* this is a plait.
+no: lehden = This would be reading the whole paper through. The reading is still going on.
+rule: The word has *h* and one *t*. Reading that is still going on takes the partitive, *lehteä*.
+vs: Luen lehteä. | I’m reading a newspaper. | Luen lehden. | I’ll read the newspaper.
+
+# banaani | banaani | word | noun | A1.1 | banana
+forms: genitive = banaanin; partitive = banaania; illative = banaaniin
+ex: Syön banaanin. | Mä syön banaanin. | I’ll eat a banana.
+> decide | Which syllable of *banaani* has the stress? | ba
+options: ba; naa; ni
+instruction: Choose the syllable
+lang: en
+to: en
+rule: The first, as in Finnish words generally. The second syllable is longer, but length is not stress.
+vs: banaani | stress on the first of three | hotelli | stress on the first of three | remark
+> flip
+rule: The first syllable is stressed, and the *aa* after it is long.
+
+# elokuva | elokuva | word | noun | A1.2 | film
+nuance: A compound of *elo*, ‘life’, and *kuva*, ‘picture’.
+spoken: leffa
+forms: genitive = elokuvan; partitive = elokuvaa; illative = elokuvaan
+ex: Elokuva alkaa nyt. | Leffa alkaa nyt. | The film is starting now.
+> decide | How is *elokuva* cut into syllables? | e-lo-ku-va
+options: e-lo-ku-va; el-ok-uv-a; elo-ku-va
+instruction: Choose the right division
+lang: en
+to: en
+rule: A single consonant goes with the vowel after it, so each of *l*, *k* and *v* starts a syllable.
+vs: elokuva | four syllables | kukka | two syllables | remark
+
+# rautatieasema | rautatieasema | word | noun | A1.2 | railway station
+nuance: *Rauta* is iron, *tie* a road and *asema* a station. In speech *asema* alone is usual when the meaning is clear.
+spoken: asema
+forms: genitive = rautatieaseman; partitive = rautatieasemaa; illative = rautatieasemaan
+ex: Missä on rautatieasema? | Missä asema on? | Where is the railway station?
+> flip
+rule: The main stress is on *rau-*. Each part, *rauta*, *tie* and *asema*, begins with a beat of its own.
+vs: rautatie | railway | asema | station

@@ -1,0 +1,87 @@
+/** Shapes that cross between the server functions and the interface. */
+import { z } from 'zod'
+import { CardAnswer, CardPrompt, type Mode, type Track } from './card'
+import type { StudyDay } from './day'
+import { Grade, type Stage } from './scheduling'
+
+export type StudyCard = {
+  id: string
+  noteId: string
+  version: number
+  mode: Mode
+  track: Track
+  /** The chapter or deck. Null during a contrast drill until reveal. */
+  collection: string | null
+  stage: Stage
+  prompt: CardPrompt
+  /** In memory so that reveal is instant. Must not be rendered before reveal (REQ-006). */
+  answer: CardAnswer
+  /** Milliseconds from now to the next review for each grade. */
+  intervals: Record<Grade, number>
+}
+
+export type SessionView = {
+  sessionId: string
+  studyDay: StudyDay
+  /** Null when nothing is left to study now. */
+  current: StudyCard | null
+  /** Sent ahead so that the next card appears at once. It can change after a grade. */
+  upcoming: StudyCard | null
+  done: number
+  /** Items still in the session. */
+  remaining: number
+  /** Those of them that have been answered and come back through their learning steps. */
+  returning: number
+  /** The attempt that undo would take back: the session's newest grade that is not rolled back. */
+  lastAttemptId: string | null
+  /** When a card still in its learning steps returns, if `current` is null. */
+  nextDueAt: number | null
+}
+
+export type TodayView = {
+  studyDay: StudyDay
+  due: { fi: number; en: number }
+  fresh: { fi: number; en: number }
+  /** From the user's own answer times, or 20 seconds a card before there are any. */
+  estimatedMinutes: number
+  openSessionId: string | null
+  acquiring: { collectionId: string; title: string; settled: number; total: number }[]
+  /** When nothing is due: the time of the next card, or null if there are no cards at all. */
+  nextDueAt: number | null
+  newHeldBack: boolean
+}
+
+export type AnswerCheck = {
+  verdict: 'match' | 'mismatch'
+  /** The accepted form it matched. */
+  matched: string | null
+  /** Why a real word is not the answer here, or that only ä/a or ö/o differ. */
+  reason: string | null
+}
+
+const id = z.uuid()
+
+export const SessionInput = z.object({ sessionId: id })
+/** Names the grade to take back, so that a repeated request cannot take back an earlier one too. */
+export const UndoInput = z.object({ sessionId: id, attemptId: id })
+export type UndoInput = z.infer<typeof UndoInput>
+export const CheckInput = z.object({ cardId: id, text: z.string().max(600) })
+export const GradeInput = z.object({
+  sessionId: id,
+  /** Made once per attempt. Sending the same one again returns the first result. */
+  attemptId: id,
+  cardId: id,
+  version: z.number().int().min(0),
+  grade: Grade,
+  durationMs: z.number().int().min(0).max(3_600_000),
+  answerText: z.string().max(600).nullable(),
+})
+export type GradeInput = z.infer<typeof GradeInput>
+
+export const EditCardInput = z.object({
+  cardId: id,
+  version: z.number().int().min(0),
+  prompt: CardPrompt,
+  answer: CardAnswer,
+})
+export type EditCardInput = z.infer<typeof EditCardInput>

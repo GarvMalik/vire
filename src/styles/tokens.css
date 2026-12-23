@@ -1,0 +1,163 @@
+/* DESIGN.md section 2, and nothing else. tests/ui/tokens.test.ts checks this file against it. */
+
+@theme {
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --ease-*: initial;
+  --animate-*: initial;
+  --blur-*: initial;
+
+  --color-canvas: oklch(0.970 0.0070 88.6);
+  --color-surface: oklch(0.943 0.0111 89.7);
+  --color-elevated: oklch(0.991 0.0041 91.4);
+  --color-border: oklch(0.881 0.0175 84.6);
+  --color-border-strong: oklch(0.800 0.0196 83.1);
+  --color-control: oklch(0.600 0.0200 83);
+  --color-ink: oklch(0.233 0.0098 248.2);
+  --color-ink-muted: oklch(0.435 0.0181 251.4);
+  --color-ink-subtle: oklch(0.496 0.0175 251.3);
+  --color-fjord: oklch(0.403 0.0680 235.3);
+  --color-pine: oklch(0.405 0.0564 174.6);
+  --color-ochre: oklch(0.509 0.0995 69.3);
+  --color-terracotta: oklch(0.488 0.1353 31.5);
+  --color-slate-en: oklch(0.396 0.0615 264.5);
+  --color-on-accent: oklch(0.991 0.0041 91.4);
+
+  --font-serif: 'Newsreader Variable', serif;
+  --font-sans: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+
+  --spacing: 0.25rem;
+
+  /* Layout sizes */
+  --spacing-rail: 240px;
+  --spacing-rail-slim: 56px;
+  --spacing-sheet: 720px;
+  --spacing-palette: 640px;
+  --spacing-drawer: 440px;
+  --spacing-margin-note: 220px;
+  --spacing-measure: 68ch;
+  --spacing-palette-top: 12vh;
+  --spacing-drawer-tall: 88vh;
+  /* The 44px touch target of DESIGN.md section 3. */
+  --spacing-target: 44px;
+  /* The label column of the typed comparison. */
+  --grid-template-columns-answer: max-content minmax(0, 1fr);
+  /* A reading page: the text column and, from 1200px, the margin column beside it (DESIGN.md 3). */
+  --grid-template-columns-reading: minmax(0, var(--spacing-measure)) var(--spacing-margin-note);
+  --spacing-reading: calc(var(--spacing-measure) + var(--spacing-margin-note) + var(--spacing) * 30);
+
+  /* Type ramp, sizes at 390px */
+  --text-headword: 1.75rem;
+  --text-headword--line-height: 2.125rem;
+  --text-title: 1.625rem;
+  --text-title--line-height: 2rem;
+  --text-heading: 1.25rem;
+  --text-heading--line-height: 1.75rem;
+  --text-reading: 1.25rem;
+  --text-reading--line-height: 1.875rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5625rem;
+  --text-ui: 0.9375rem;
+  --text-ui--line-height: 1.375rem;
+  --text-data: 0.8125rem;
+  --text-data--line-height: 1.25rem;
+  --text-hint: 0.75rem;
+  --text-hint--line-height: 1rem;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --shadow-layer: 0 12px 32px -12px oklch(0.233 0.0098 248.2 / 0.25);
+
+  --ease-out-snappy: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* Type ramp, sizes at 1440px */
+@media (min-width: 64rem) {
+  :root {
+    --text-headword: 2.25rem;
+    --text-headword--line-height: 2.625rem;
+    --text-title: 2rem;
+    --text-title--line-height: 2.375rem;
+    --text-heading: 1.375rem;
+    --text-heading--line-height: 1.875rem;
+    --text-reading: 1.375rem;
+    --text-reading--line-height: 2.0625rem;
+  }
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-canvas: oklch(0.198 0.0076 248.2);
+  --color-surface: oklch(0.237 0.0113 254.1);
+  --color-elevated: oklch(0.270 0.0133 253.0);
+  --color-border: oklch(0.323 0.0165 255.6);
+  --color-border-strong: oklch(0.413 0.0218 253.5);
+  --color-control: oklch(0.560 0.0200 250);
+  --color-ink: oklch(0.934 0.0112 89.7);
+  --color-ink-muted: oklch(0.762 0.0164 248.0);
+  --color-ink-subtle: oklch(0.668 0.0188 248.1);
+  --color-fjord: oklch(0.715 0.0737 230.8);
+  --color-pine: oklch(0.714 0.0790 169.9);
+  --color-ochre: oklch(0.757 0.1174 73.3);
+  --color-terracotta: oklch(0.689 0.1303 31.2);
+  --color-slate-en: oklch(0.730 0.0625 264.1);
+  --color-on-accent: oklch(0.198 0.0076 248.2);
+}
+
+@utility type-headword {
+  font-family: var(--font-serif);
+  font-size: var(--text-headword);
+  line-height: var(--text-headword--line-height);
+  font-weight: 500;
+}
+@utility type-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-title);
+  line-height: var(--text-title--line-height);
+  font-weight: 500;
+}
+@utility type-heading {
+  font-family: var(--font-serif);
+  font-size: var(--text-heading);
+  line-height: var(--text-heading--line-height);
+  font-weight: 500;
+}
+@utility type-reading {
+  font-family: var(--font-serif);
+  font-size: var(--text-reading);
+  line-height: var(--text-reading--line-height);
+  font-weight: 400;
+}
+@utility type-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--text-body--line-height);
+  font-weight: 400;
+}
+@utility type-ui {
+  font-family: var(--font-sans);
+  font-size: var(--text-ui);
+  line-height: var(--text-ui--line-height);
+  font-weight: 500;
+}
+@utility type-data {
+  font-family: var(--font-mono);
+  font-size: var(--text-data);
+  line-height: var(--text-data--line-height);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+@utility type-hint {
+  font-family: var(--font-mono);
+  font-size: var(--text-hint);
+  line-height: var(--text-hint--line-height);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,148 @@
+key: fi.sounds.length
+read: yes
+idea: In Finnish, how long a sound lasts is part of which word it is, as much as which sound it is. *Tuli*, *tuuli* and *tulli* are three unrelated words. Length is written as it is heard, with one letter or two, and it has nothing to do with stress, which stays on the first syllable.
+confused: fi.sounds.grammatical-length | There the added length is an ending, such as the illative *taloon*. Here it belongs to the word itself.
+confused: fi.sounds.boundary | There a consonant sounds long across two words although one letter is written.
+
+== Two lengths, set separately
+Vowels and consonants each come short or long, and the two are chosen independently. Writing shows it directly: one letter is short, two letters are long. There is almost nothing else to learn for reading. The exceptions are *ng*, a long sound in words like *kengät*, and the lengthening at some word boundaries, which is not written.
+table: One frame, different lengths
+| Word | Vowel (en) | Consonant (en) | Meaning (en)
+| tuli | short | short | fire
+| tuuli | long | short | wind
+| tulli | short | long | customs
+| tuulla | long | long | to be windy
+ex: Tuuli sammutti tulen. | - | The wind put out the fire.
+
+== Length is not stress
+Stress falls on the first syllable of every word, whatever the lengths are. A long vowel later in the word is held long without getting stress, as in *tapaan*. English speakers tend to shorten it there, or to move the stress onto it.
+ex: Tapaan hänet huomenna. | Mä tapaan sen huomenna. | I’ll meet him or her tomorrow.
+
+== Length can change inside one word
+Gradation shortens a long *kk*, *pp* or *tt* when the syllable closes: *matto*, *maton*. So the length you hear depends on the form: *maton* is still the rug, although it begins like *mato*, the worm.
+table: The long consonant before and after gradation
+| Basic form | Genitive | Meaning (en)
+| matto | mato|n | rug
+| mato | mado|n | worm
+| kukka | kuka|n | flower
+| takki | taki|n | coat
+ex: Matto on uusi. | Matto on uus. | The rug is new.
+ex: Maton väri on kaunis. | - | The colour of the rug is beautiful.
+
+# tuli | tuli | word | noun | A1.1 | fire
+nuance: Also the past tense of *tulla*: *hän tuli* means ‘he or she came’.
+forms: genitive = tulen; partitive = tulta; illative = tuleen
+ex: Takassa on tuli. | - | There is a fire in the fireplace.
+> typed | Takassa on ___. | tuli / tulta | -
+no: tuuli = With a long *uu* this is the wind.
+no: tulli = With a long *ll* this is customs.
+rule: One short *u* and one short *l*. Making either of them long gives a different word.
+vs: tuli | fire | tuuli | wind
+instruction: Type the missing word
+form: *tuli*, short vowel, short consonant
+> listen | Which word is it? | tuli
+rule: One short *u* and one short *l*. Making either of them long gives a different word.
+vs: tuli | fire | tuuli | wind
+options: tuli; tuuli; tulli
+lang: en
+
+# tuuli | tuuli | word | noun | A1.1 | wind
+forms: genitive = tuulen; partitive = tuulta; illative = tuuleen
+ex: Ulkona on kova tuuli. | - | There is a strong wind outside.
+> typed | Ulkona on kova ___. | tuuli | -
+no: tuli = With a short *u* this is a fire.
+no: tulli = This has the long sound in the consonant. It means customs.
+rule: A long *uu* lasts clearly longer than *u*. The quality of the sound stays the same.
+vs: tuuli | wind | tuli | fire
+instruction: Type the missing word
+form: *tuuli*, long vowel
+
+# tulli | tulli | word | noun | A2.1 | customs
+nuance: The border authority and also the duty it charges.
+forms: genitive = tullin; partitive = tullia; illative = tulliin
+ex: Paketti on tullissa. | - | The parcel is held at customs.
+> typed | Paketti on ___. | tullissa | -
+no: tulissa = With one *l* this belongs to *tuli*, fire: ‘in the fires’.
+no: tullessa = This is a form of the verb *tulla*: while coming.
+rule: A long *ll* lasts longer than a single *l*. The vowel before it stays short.
+vs: tulli | customs | tuli | fire
+instruction: Type the missing word
+> flip
+rule: A long *ll* lasts longer than a single *l*. The vowel before it stays short.
+vs: tulli | customs | tuli | fire
+
+# kukka | kukka | word | noun | A1.1 | flower
+nuance: Compare *kuka*, ‘who’. Only the length of the *k* separates them.
+forms: genitive = kukan; partitive = kukkaa; illative = kukkaan
+ex: Maljakossa on punainen kukka. | Maljakossa on punanen kukka. | There is a red flower in the vase.
+> listen | Which word is it? | kukka
+rule: In *kukka* the back of the tongue closes for the *k* and stays there for a moment before letting go. In *kuka* it lets go at once.
+vs: kuka | who | kukka | flower
+options: kuka; kukka
+lang: en
+ex: Tämä kukka on kaunis. | Tää kukka on kaunis. | This flower is beautiful.
+> typed | Maljakossa on punainen ___. | kukka | -
+no: kuka = With one *k* this asks ‘who’.
+rule: A long stop such as *kk* is heard as a short silence inside the word.
+vs: kukka | flower | kuka | who
+instruction: Type the missing word
+form: *kukka*, long *kk*
+
+# matto | matto | word | noun | A1.2 | rug, mat
+nuance: *Mato* is a worm. Gradation moves both words, *matolla* from *matto* and *madolla* from *mato*, so the pair stays distinct.
+forms: genitive = maton; partitive = mattoa; illative = mattoon
+ex: Kissa nukkuu matolla. | - | The cat is sleeping on the rug.
+> typed | Kissa nukkuu ___. | matolla | -
+no: matto = This is the basic form. ‘On the rug’ needs *-lla*.
+no: madolla = This is ‘with the worm’ or ‘on the worm’, from *mato*.
+rule: The ending closes the syllable, so the long *tt* of *matto* shortens to *t*. The word still means the rug.
+vs: matto : matolla | rug | mato : madolla | worm | remark
+instruction: Type the missing word
+form: *matto*, adessive, *tt→t*
+> listen | Which word is it? | matto
+rule: Listen for the held *tt*.
+vs: matto | rug | mato | worm
+options: mato; matto
+lang: en
+ex: Matto on lattialla. | - | The rug is on the floor.
+
+# tapaan | tavata | sentence | verb | A1.2 | I meet; compare tapan, I kill
+nuance: The pair differs only in the last vowel. *Tapaan* comes from *tavata*, ‘to meet’, and *tapan* from *tappaa*, ‘to kill’.
+ex: Tapaan hänet huomenna. | Mä tapaan sen huomenna. | I’ll meet him or her tomorrow.
+ex: Tapan aikaa. | Mä tapan aikaa. | I’m killing time.
+> typed | ___ hänet huomenna. | tapaan | tavata
+no: tapan = With a short *a* this is from *tappaa*: I kill.
+rule: The long *aa* is in the second syllable, which has no stress. It is still held long.
+vs: Tapaan hänet. | I’ll meet him or her. | Tapan aikaa. | I’m killing time.
+
+# sataa | sataa | word | verb | A1.1 | to rain; compare sata, a hundred
+nuance: Weather verbs have no subject. *Sataa* alone means ‘it is raining’.
+forms: it, past = satoi; it, perfect = on satanut
+ex: Ulkona sataa. | - | It’s raining outside.
+ex: Se maksaa sata euroa. | Se maksaa sata euroo. | It costs a hundred euros.
+> typed | Ulkona ___. | sataa | -
+no: sata = With a short *a* this is the number 100.
+rule: A long vowel at the end of a word is as long as anywhere else.
+vs: Ulkona sataa. | It’s raining outside. | sata euroa | a hundred euros
+form: *sataa*, it, present
+features: PERSON=3 NUMBER=singular TENSE=present_simple
+> flip | Se maksaa sata euroa. | It costs a hundred euros.
+rule: *Sata* is a hundred and ends in a short vowel. *Sataa* is ‘it rains’.
+vs: sata | a hundred | sataa | it rains
+
+# mutta | mutta | word | conjunction | A1.1 | but; compare muta, mud, and muuta, else
+nuance: Three words that differ only in length: *muta* mud, *mutta* but, *muuta* something else.
+spoken: mut
+ex: Haluaisin tulla, mutta en ehdi. | Mä haluisin tulla, mut en ehi. | I’d like to come, but I don’t have time.
+ex: Haluatko jotain muuta? | Haluutsä jotain muuta? | Would you like anything else?
+> typed | Haluaisin tulla, ___ en ehdi. | mutta | -
+no: muta = This is mud.
+no: muuta = With a long *uu* and a single *t* this means ‘something else’.
+no: mut = The spoken form of *mutta*. This sentence is standard.
+rule: *Mutta* joins two clauses. It has a long *tt* and a short *u*.
+vs: mutta | but | muuta | something else
+instruction: Type the missing word
+form: *mutta*, long *tt*
+> flip | Haluatko jotain muuta? | Would you like anything else?
+rule: *Muuta* is the partitive of *muu*, ‘other’.
+vs: muuta | else | muta | mud

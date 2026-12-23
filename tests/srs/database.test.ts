@@ -1,0 +1,312 @@
+import { spawnSync } from 'node:child_process'
+import { appendFileSync, copyFileSync, cpSync, existsSync, readdirSync, readFileSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { afterAll, afterEach, describe, expect, it } from 'vitest'
+import { listBackups, restoreFiles, restoreSteps, reviewsNewerThan } from '~/db/backup.server'
+import { liveDataDir, resolveDataDir } from '~/db/datadir.server'
+import { acquireLock } from '~/db/lock.server'
+import { connect, migrationsFolder } from '~/db/migrate.server'
+import { DataError, type Db } from '~/db/open.server'
+import { loadStarter } from '~/db/starter.server'
+import { DAY_MS } from '~/lib/shared/day'
+import { at, cleanUp, grade, openTest, rows, seeded, start, tempDir } from './helpers'
+
+afterAll(cleanUp)
+afterEach(() => delete process.env.VIRE_MIGRATIONS_DIR)
+
+async function reviewed(n = 2): Promise<Db> {
+  const db = await seeded()
+  let view = await start(db, at(1))
+  for (let i = 0; i < n; i++) view = await grade(db, view, 3, at(1, 10, i))
+  return db
+}
+const logs = async (db: Db) => (await rows<{ n: number }>(db, 'SELECT count(*) AS n FROM review_logs'))[0]!.n
+const backups = (dir: string) => readdirSync(join(dir, 'backups')).sort()
+
+/** A copy of the real migrations with one more, as a later version of the app would have. */
+function withMigration(statements: string[]): void {
+  const folder = join(tempDir(), 'migrations')
+  cpSync('src/db/migrations', folder, { recursive: true })
+  const journalFile = join(folder, 'meta/_journal.json')
+  const journal = JSON.parse(readFileSync(journalFile, 'utf8')) as { entries: { idx: number; when: number; tag: string; version: string; breakpoints: boolean }[] }
+  const last = journal.entries.at(-1)!
+  journal.entries.push({ ...last, idx: last.idx + 1, when: last.when + 1, tag: '0002_test' })
+  writeFileSync(journalFile, JSON.stringify(journal))
+  writeFileSync(join(folder, '0002_test.sql'), statements.join('\n--> statement-breakpoint\n'))
+  process.env.VIRE_MIGRATIONS_DIR = folder
+}
+
+describe('review log guards', () => {
+  it('REQ-002 refuses delete, every update but rolled_back_at, and INSERT OR REPLACE', async () => {
+    const db = await reviewed()
+    const [log] = await rows<Record<string, string>>(db, 'SELECT * FROM review_logs LIMIT 1')
+    const refused = async (query: string) => expect(rows(db, query)).rejects.toMatchObject({ cause: { message: expect.stringContaining('append-only') as string } })
+    await refused('DELETE FROM review_logs')
+    const columns = await rows<{ name: string }>(db, 'PRAGMA table_info(review_logs)')
+    for (const { name } of columns.filter((c) => c.name !== 'rolled_back_at'))
+      await refused(`UPDATE review_logs SET ${name} = CASE WHEN ${name} IS NULL THEN 1 ELSE NULL END WHERE id = '${log!.id}'`)
+    const names = columns.map((c) => c.name)
+    const insert = (swap: Record<string, string>, rowid = '') =>
+      `INSERT OR REPLACE INTO review_logs (${rowid ? 'rowid, ' : ''}${names.join(', ')}) SELECT ${rowid ? `${rowid}, ` : ''}${names.map((n) => swap[n] ?? n).join(', ')} FROM review_logs WHERE id = '${log!.id}'`
+    await refused(insert({ rating: '4' }))
+    await refused(insert({ id: "'other'" }))
+    await refused(insert({ attempt_id: "'other'" }))
+    await refused(insert({ id: "'other'", attempt_id: "'other'" }, '1'))
+    await rows(db, `UPDATE review_logs SET rolled_back_at = 5 WHERE id = '${log!.id}'`)
+    await rows(db, `UPDATE review_logs SET rolled_back_at = NULL WHERE id = '${log!.id}'`)
+    expect(await logs(db)).toBe(2)
+  })
+
+  it('REQ-012 the search index follows the notes', async () => {
+    const db = await seeded()
+    const found = async (table: string, q: string) => (await rows(db, `SELECT note_id FROM ${table} WHERE ${table} MATCH '"${q}"'`)).length
+    expect(await found('search_words', 'pöytä')).toBe(1)
+    expect(await found('search_words', 'poyta')).toBe(0)
+    expect(await found('search_parts', 'rrostal')).toBe(1)
+    await rows(db, `UPDATE notes SET deleted_at = 1 WHERE lemma = 'kerrostalo'`)
+    expect(await found('search_parts', 'rrostal')).toBe(0)
+  })
+})
+
+describe('opening', () => {
+  it('REQ-020 takes a verified backup before a pending migration on a filled database', async () => {
+    const db = await reviewed()
+    await db.close()
+    withMigration(['CREATE TABLE extra (x integer);'])
+    const again = await openTest(db.dir, at(1, 12))
+    expect(backups(db.dir).filter((n) => n.endsWith('-migration.db'))).toHaveLength(1)
+    expect(await logs(again)).toBe(2)
+  })
+
+  it('REQ-001 refuses to start when a table rebuild has dropped the triggers', async () => {
+    const db = await reviewed()
+    await db.close()
+    withMigration(['CREATE TABLE __new AS SELECT * FROM review_logs;', 'DROP TABLE review_logs;', 'ALTER TABLE __new RENAME TO review_logs;'])
+    await expect(openTest(db.dir, at(1, 12))).rejects.toThrow(/triggers are missing.*review_logs_no_delete/)
+    // And still refuses on the next start, with nothing pending.
+    await expect(openTest(db.dir, at(1, 13))).rejects.toThrow(/triggers are missing/)
+  })
+
+  it('REQ-001 refuses to start when a migration loses log rows', async () => {
+    const db = await reviewed()
+    await db.close()
+    const [drop, trigger] = ['DROP TRIGGER review_logs_no_delete;', /CREATE TRIGGER `review_logs_no_delete`[\s\S]*?END;/.exec(readFileSync('src/db/migrations/0001_guards.sql', 'utf8'))![0]]
+    withMigration([drop, 'DELETE FROM review_logs;', trigger])
+    await expect(openTest(db.dir, at(1, 12))).rejects.toThrow(/went missing/)
+  })
+
+  it('REQ-019 dev and test refuse the real data folder, also through a link or another spelling', () => {
+    for (const mode of ['dev', 'test'] as const) {
+      expect(() => resolveDataDir(mode, liveDataDir())).toThrow(/real data folder/)
+      expect(() => resolveDataDir(mode, join(liveDataDir().toUpperCase(), 'sub'))).toThrow(/real data folder/)
+    }
+    const link = join(tempDir(), 'link')
+    symlinkSync(join(liveDataDir(), '..'), link)
+    expect(() => resolveDataDir('dev', join(link, 'Vire'))).toThrow(/real data folder/)
+    const saved = process.env.VIRE_DATA_DIR
+    delete process.env.VIRE_DATA_DIR
+    expect(() => resolveDataDir('test')).toThrow(/needs VIRE_DATA_DIR/)
+    expect(resolveDataDir('dev')).toBe(join(process.cwd(), '.data-dev'))
+    expect(resolveDataDir('live')).toBe(liveDataDir())
+    if (saved !== undefined) process.env.VIRE_DATA_DIR = saved
+  })
+
+  it('REQ-001 allows one instance per folder and recovers from a dead process', async () => {
+    const db = await openTest()
+    await expect(openTest(db.dir)).rejects.toThrow(/already running/)
+    await db.close()
+    const dead = spawnSync(process.execPath, ['-e', '']).pid
+    writeFileSync(join(db.dir, 'vire.lock'), String(dead))
+    acquireLock(db.dir)()
+    writeFileSync(join(db.dir, 'vire.lock'), String(process.ppid))
+    expect(() => acquireLock(db.dir)).toThrow(/already running/)
+  })
+
+  it('REQ-001 the live database refuses the starter notes', async () => {
+    await expect(loadStarter({ mode: 'live' } as Db, at(1))).rejects.toThrow(/never loaded/)
+  })
+})
+
+describe('backup and restore', () => {
+  it('REQ-020 a backup taken with writes still in the WAL holds them all', async () => {
+    const db = await reviewed(3)
+    expect(existsSync(join(db.dir, 'vire.db-wal'))).toBe(true)
+    const file = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 11))
+    const copy = connect(file)
+    expect((await copy.execute('SELECT count(*) AS n FROM review_logs')).rows[0]!.n).toBe(3)
+    copy.close()
+  })
+
+  it('REQ-020 counts the reviews a restore would take away, also when the clock was set back', async () => {
+    const db = await reviewed(1)
+    const file = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 12))
+    const view = await start(db, at(1, 8))
+    await grade(db, view, 3, at(1, 8, 1))
+    expect(await reviewsNewerThan(db.dir, file)).toBe(1)
+  })
+
+  it('REQ-020 clears away a half-made copy that a killed process left', async () => {
+    const db = await reviewed(1)
+    const left = join(db.dir, 'backups', '.tmp-1-x.db')
+    writeFileSync(left, 'half')
+    await db.backup({ kind: 'change', reason: 'manual' }, at(1, 12))
+    expect(existsSync(left)).toBe(false)
+  })
+
+  it('REQ-020 restores over a leftover WAL, after saying how many reviews are newer', async () => {
+    const db = await reviewed(1)
+    const file = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 10, 0))
+    let view = await start(db, at(1, 10, 30))
+    view = await grade(db, view, 3, at(1, 10, 31))
+    await grade(db, view, 3, at(1, 10, 32))
+    expect(await reviewsNewerThan(db.dir, file)).toBe(2)
+
+    // A crashed process leaves its WAL behind. Keep one to put next to the database.
+    const leftover = join(tempDir(), 'wal')
+    copyFileSync(join(db.dir, 'vire.db-wal'), leftover)
+    await db.close()
+    copyFileSync(leftover, join(db.dir, 'vire.db-wal'))
+    const again = await openTest(db.dir, at(1, 11))
+    await again.restore(file, at(1, 11))
+    expect(await logs(again)).toBe(1)
+    expect(backups(db.dir).some((n) => n.endsWith('-restore.db'))).toBe(true)
+    expect(backups(db.dir).some((n) => n.startsWith('replaced-'))).toBe(true)
+    await grade(again, await start(again, at(1, 12)), 3, at(1, 12))
+    expect(await logs(again)).toBe(2)
+  })
+
+  it('REQ-020 restores a damaged database, and leaves it alone when the copy is bad', async () => {
+    const db = await reviewed()
+    const file = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 11))
+    const bad = join(tempDir(), 'bad.db')
+    writeFileSync(bad, 'not a database')
+    await expect(db.restore(bad, at(1, 11))).rejects.toThrow()
+    expect(await logs(db)).toBe(2)
+    await db.close()
+    writeFileSync(join(db.dir, 'vire.db'), 'damaged')
+    appendFileSync(join(db.dir, 'vire.db'), 'x'.repeat(5000))
+    await restoreFiles(db.dir, file, migrationsFolder(), at(1, 12))
+    expect(await logs(await openTest(db.dir, at(1, 12)))).toBe(2)
+  })
+
+  it('REQ-020 backs up once per study day, before the first write, and keeps 14 days and 90 days of changes', async () => {
+    const db = await seeded()
+    await db.backup({ kind: 'change', reason: 'import' }, at(1))
+    for (let day = 2; day <= 17; day++) await db.write(at(day), () => Promise.resolve())
+    const daily = backups(db.dir).filter((n) => n.startsWith('daily-'))
+    expect([daily.length, daily[0], daily.at(-1)]).toEqual([14, 'daily-2026-12-04.db', 'daily-2026-12-17.db'])
+    expect(backups(db.dir).filter((n) => n.startsWith('change-'))).toHaveLength(1)
+    await db.backup({ kind: 'change', reason: 'weights' }, at(1) + 91 * DAY_MS)
+    expect(backups(db.dir).filter((n) => n.startsWith('change-'))).toEqual([expect.stringContaining('-weights') as string])
+    expect((await listBackups(db.dir)).length).toBeGreaterThan(14)
+  })
+})
+
+const removeDatabase = (dir: string) => {
+  for (const end of ['', '-wal', '-shm']) rmSync(join(dir, `vire.db${end}`), { force: true })
+}
+/** Every copy and how many reviews it holds. */
+const held = async (dir: string) => Object.fromEntries((await listBackups(dir)).map((b) => [b.name, b.reviews]))
+const refusal = async (dir: string, now = at(1, 12)) => {
+  const error: unknown = await openTest(dir, now).then(
+    () => null,
+    (e: unknown) => e,
+  )
+  expect(error).toBeInstanceOf(DataError)
+  expect((error as DataError).name).toBe('DataError')
+  return (error as DataError).message
+}
+
+describe('a missing or damaged database', () => {
+  it('REQ-020 a missing database is not replaced by an empty one, and the copies stay', async () => {
+    const db = await reviewed(4)
+    await db.close()
+    const before = await held(db.dir)
+    removeDatabase(db.dir)
+    const message = await refusal(db.dir)
+    expect(message).toContain('with 4 reviews')
+    expect(message).toContain('`pnpm db list`')
+    expect(message).toContain('`pnpm db restore <file>`')
+    expect(message.replaceAll(db.dir, '')).not.toContain('/Users')
+    expect(await held(db.dir)).toEqual(before)
+    expect(existsSync(join(db.dir, 'vire.db'))).toBe(false)
+    // An empty file is as good as none.
+    writeFileSync(join(db.dir, 'vire.db'), '')
+    expect(await refusal(db.dir)).toContain('will not start empty')
+    await restoreFiles(db.dir, 'start.db', migrationsFolder(), at(1, 13))
+    expect(await logs(await openTest(db.dir, at(1, 14)))).toBe(4)
+  })
+
+  it('REQ-020 a damaged database is refused with the next step', async () => {
+    const db = await reviewed()
+    await db.close()
+    removeDatabase(db.dir)
+    writeFileSync(join(db.dir, 'vire.db'), 'damaged'.repeat(2000))
+    const message = await refusal(db.dir)
+    expect(message).toMatch(/is damaged\. The newest copy is .*\.db, with 2 reviews\. Run `pnpm db list`/)
+  })
+
+  it('REQ-020 a copy is never replaced by one with fewer reviews', async () => {
+    const db = await reviewed(1)
+    const small = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 11))
+    let view = await start(db, at(1, 11))
+    view = await grade(db, view, 3, at(1, 11))
+    await grade(db, view, 3, at(1, 11))
+    await db.close(at(1, 11))
+    await restoreFiles(db.dir, small, migrationsFolder(), at(1, 12))
+    expect((await held(db.dir))['start.db']).toBe(3)
+    await openTest(db.dir, at(1, 13))
+    const copies = await held(db.dir)
+    expect(copies['start.db']).toBe(1)
+    expect(Object.entries(copies).filter(([name, n]) => name.endsWith('-kept.db') && n === 3)).toHaveLength(1)
+  })
+
+  it('REQ-020 closing refreshes the start copy, only after a write', async () => {
+    const db = await reviewed(2)
+    expect((await held(db.dir))['start.db']).toBe(0)
+    await Promise.all([db.close(at(1, 11)), db.close(at(1, 11))])
+    expect((await held(db.dir))['start.db']).toBe(2)
+    const again = await openTest(db.dir, at(1, 12))
+    const stamp = statSync(join(db.dir, 'backups/start.db')).mtimeMs
+    await new Promise((r) => setTimeout(r, 20))
+    await again.close(at(1, 13))
+    expect(statSync(join(db.dir, 'backups/start.db')).mtimeMs).toBe(stamp)
+  })
+
+  it('REQ-020 a restore killed between any two steps leaves the old files or the new ones', async () => {
+    let steps = 1
+    for (let done = 0; done <= steps; done++) {
+      const db = await reviewed(1)
+      const small = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 11))
+      let view = await start(db, at(1, 11))
+      view = await grade(db, view, 3, at(1, 11))
+      await grade(db, view, 3, at(1, 11))
+      // Keep a write-ahead log beside the database, as a killed process would.
+      const wal = join(tempDir(), 'wal')
+      copyFileSync(join(db.dir, 'vire.db-wal'), wal)
+      await db.close(at(1, 11))
+      copyFileSync(wal, join(db.dir, 'vire.db-wal'))
+
+      const all = await restoreSteps(db.dir, small, migrationsFolder(), at(1, 12))
+      steps = all.length
+      for (const step of all.slice(0, done)) await step()
+      const after = await openTest(db.dir, at(1, 13))
+      expect([done, await logs(after)]).toEqual([done, done === steps ? 1 : 3])
+      expect(existsSync(join(db.dir, '.restore-state.json'))).toBe(false)
+      await after.close()
+    }
+    expect(steps).toBeGreaterThan(8)
+  })
+
+  it('REQ-020 with only replaced files left, names one that can be restored', async () => {
+    const db = await reviewed(2)
+    const copy = await db.backup({ kind: 'change', reason: 'manual' }, at(1, 11))
+    await db.close(at(1, 11))
+    await restoreFiles(db.dir, copy, migrationsFolder(), at(1, 12))
+    for (const name of backups(db.dir).filter((n) => n.endsWith('.db'))) rmSync(join(db.dir, 'backups', name))
+    removeDatabase(db.dir)
+    const name = /copy is (\S+vire\.db),/.exec(await refusal(db.dir))![1]!
+    await restoreFiles(db.dir, name, migrationsFolder(), at(1, 14))
+    expect(await logs(await openTest(db.dir, at(1, 15)))).toBe(2)
+  })
+})

@@ -1,0 +1,144 @@
+key: fi.verbs.perfect
+read: yes
+idea: The perfect is *olla* in the present with the participle in *-nut* or *-nyt*: *olen syönyt*, ‘I have eaten’. It looks at something in the past from where you stand now. Move *olla* into the past and the point you look from moves too: *olin syönyt*, ‘I had eaten’, was already so at some earlier moment.
+confused: fi.verbs.past | The past tells what happened at a time that is over. The denied past uses the same participle without *olla*: *en syönyt*.
+confused: fi.verbs.passive-compound | With nobody named, the participle is the passive one: *on syöty*.
+confused: fi.verbs.conditional | *Olisin syönyt* is the perfect of the conditional, ‘I would have eaten’.
+confused: fi.verbs.participles | The same participle also describes nouns: *väsynyt lapsi*.
+
+== Olla and a participle
+*Olla* carries the person, the tense and the denial, and the participle shows only number: *-nut* or *-nyt* for one, *-neet* for several. The participle is the one in *en puhunut*, so its forms are those of the past chapter. If *te* is one person addressed politely, the participle is in the singular: *oletteko tilannut?*
+table: Puhua in the perfect and the pluperfect
+| Person | Perfect | Perfect, denied | Pluperfect | Pluperfect, denied
+| minä | olen puhunut | en ole puhunut | olin puhunut | en ollut puhunut
+| sinä | olet puhunut | et ole puhunut | olit puhunut | et ollut puhunut
+| hän | on puhunut | ei ole puhunut | oli puhunut | ei ollut puhunut
+| me | olemme puhuneet | emme ole puhuneet | olimme puhuneet | emme olleet puhuneet
+| te | olette puhuneet | ette ole puhuneet | olitte puhuneet | ette olleet puhuneet
+| he | ovat puhuneet | eivät ole puhuneet | olivat puhuneet | eivät olleet puhuneet
+ex: Oletko varannut pöydän? | Ootsä varannu pöydän? | Have you booked a table?
+
+== Perfect or past
+As in English, the perfect fits experience up to now, a result that matters now and something that began earlier and still goes on. Two uses go further than English. It can stand with a time in the past when the fact still holds, as in *olen syntynyt vuonna 1995*. And it is used for something you conclude from traces: *täällä on tupakoitu*, says someone who smells the smoke.
+ex: Olen opiskellut suomea kaksi vuotta. | Mä oon opiskellu suomee kaks vuotta. | I have been studying Finnish for two years.
+ex: Joku on syönyt minun eväni. | Joku on syöny mun eväät. | Somebody has eaten my packed lunch.
+
+== The earlier of two past events
+The pluperfect belongs in a story about the past, for what was already so before the point the story has reached.
+ex: Soitin hänelle, mutta hän oli jo mennyt nukkumaan. | Mä soitin sille, mut se oli jo menny nukkuun. | I rang him or her, but he or she had already gone to bed.
+
+# perfect-one | syödä | concept | - | A2.2 | The perfect with one person
+nuance: Not every past event with ‘already’ needs it: *söin jo* is also heard, but the perfect stresses that you are full now.
+ex: Olen jo syönyt. | Mä oon jo syöny. | I have already eaten.
+> typed | Olen jo ___. | syönyt | syödä
+no: söin = The past goes without *olen*: *söin jo*. After *olen* comes the participle.
+no: syöty = This is the passive participle, for what has been eaten.
+no: syöny = The spoken form of *syönyt*. This sentence is standard.
+rule: *Olen* and the participle together make the tense. The participle stays *syönyt* with *minä*, *sinä* and *hän*.
+vs: Söin aamulla. | I ate in the morning. | Olen jo syönyt. | I have already eaten.
+form: *syödä*, *-nut* participle
+lemma: syönyt
+
+# perfect-several | muuttaa | concept | - | A2.2 | The perfect with several people
+nuance: In speech ‘we’ takes the passive: *me ollaan muutettu*.
+ex: Olemme muuttaneet Ouluun. | Me ollaan muutettu Ouluun. | We have moved to Oulu.
+> typed | Olemme ___ Ouluun. | muuttaneet | muuttaa
+no: muuttanut = The participle agrees in number. With *me* it ends in *-neet*.
+no: muutettu = In speech this goes with *me ollaan*. After *olemme* the participle is *muuttaneet*.
+rule: *Me*, *te* and *he* take the plural participle in *-neet*.
+vs: olen muuttanut | I have moved | olemme muuttaneet | we have moved
+form: *muuttaa*, *-nut* participle, plural
+lemma: muuttanut
+> flip | Oletteko jo tilannut? | Have you ordered yet? (to one person, politely)
+rule: *Olette* is polite, but the person is one, so the participle is in the singular.
+vs: Oletteko jo tilannut? | to one person | Oletteko jo tilanneet? | to several people | remark
+form: *tilata*, *te* as polite address
+ex: Oletteko jo tilannut? | - | Have you ordered yet?
+
+# experience | käydä | concept | - | A2.2 | Have you ever
+nuance: *Koskaan* means both ‘ever’ and, with a denial, ‘never’.
+ex: Oletko koskaan käynyt Lapissa? | Ootsä koskaan käyny Lapissa? | Have you ever been to Lapland?
+> typed | Oletko koskaan ___ Lapissa? | käynyt | käydä
+no: kävit = After *oletko* comes the participle, not the past.
+no: käynnyt = *Käy-* and *-nyt*: one *n*.
+rule: Experience up to now, with no time given, is in the perfect.
+vs: Oletko käynyt Lapissa? | Have you been to Lapland? | Milloin kävit Lapissa? | When did you go to Lapland?
+form: *käydä*, *-nut* participle
+lemma: käynyt
+
+# born | syntyä | concept | - | A2.2 | A past fact that still holds
+nuance: Used when presenting yourself. In a life story the past is as good: *synnyin vuonna 1995*.
+ex: Olen syntynyt vuonna 1995. | Mä oon syntyny vuonna 1995. | I was born in 1995.
+> typed | Olen ___ vuonna 1995. | syntynyt | syntyä
+no: synnyin = Right without *olen*: *synnyin vuonna 1995*. After *olen* comes the participle.
+rule: English cannot say ‘I have been born in 1995’. Finnish can put the perfect beside a date, because the fact still holds.
+vs: Olen syntynyt Oulussa. | I was born in Oulu: a fact about me | Synnyin Oulussa. | I was born in Oulu: the event
+form: *syntyä*, *-nut* participle
+lemma: syntynyt
+
+# traces | sataa | concept | - | A2.2 | Judging from the traces
+nuance: You did not see it happen, but the result is in front of you.
+ex: Yöllä on satanut lunta. | - | It has snowed in the night.
+> flip | Yöllä on satanut lunta. | It has snowed in the night (I can see the snow).
+rule: The perfect draws the conclusion from what is there now. The past simply reports the event.
+vs: Yöllä on satanut lunta. | It has snowed in the night. | Yöllä satoi lunta. | It snowed in the night.
+
+# still-going | asua | concept | - | A2.2 | Begun earlier, still going on
+nuance: The length of time is in the form of an object: *kolme vuotta*, *vuoden*, *koko päivän*.
+ex: Olen asunut täällä kolme vuotta. | Mä oon asunu täällä kolme vuotta. | I have lived here for three years.
+> typed | Olen ___ täällä kolme vuotta. | asunut | asua
+no: asuin = Without *olen* this would mean that you no longer live here.
+rule: The perfect reaches up to now. The past closes the period: *asuin siellä kolme vuotta*.
+vs: Olen asunut täällä vuoden. | I have lived here for a year. | Asuin siellä vuoden. | I lived there for a year.
+form: *asua*, *-nut* participle
+lemma: asunut
+
+# perfect-denied | nähdä | concept | - | A2.2 | The perfect denied
+nuance: *Vielä* with a denied perfect is ‘not yet’.
+ex: En ole nähnyt häntä tänään. | En mä oo nähny sitä tänään. | I haven’t seen him or her today.
+> typed | En ___ nähnyt häntä tänään. | ole | olla
+no: olen = *En* already carries the person.
+no: ollut = *En ollut nähnyt* is ‘I had not seen’.
+no: oo = The spoken form of *ole*. This sentence is standard.
+rule: Deny *olla* in the present, and leave the participle as it is.
+vs: En nähnyt häntä. | I didn’t see him or her. | En ole nähnyt häntä. | I haven’t seen him or her.
+form: *olla*, stem after *en*
+features: NEGATIVE=both TENSE=present_simple
+lemma: olla
+> typed | He eivät ole vielä ___. | heränneet | herätä
+no: herännyt = This is the singular. In speech *ne ei oo heränny*, but with *he* the standard form is *heränneet*.
+no: heräävät = After *eivät ole* comes the participle.
+rule: The denial does not change the agreement: *he* still takes *-neet*.
+vs: hän ei ole herännyt | he or she hasn’t woken up | he eivät ole heränneet | they haven’t woken up
+form: *herätä*, *-nut* participle, plural
+lemma: herännyt
+ex: He eivät ole vielä heränneet. | Ne ei oo vielä heränny. | They haven’t woken up yet.
+
+# pluperfect | lähteä | concept | - | A2.2 | The pluperfect
+nuance: Often with *kun* or *jo*.
+ex: Juna oli jo lähtenyt, kun tulin asemalle. | Juna oli jo lähteny, ku mä tulin asemalle. | The train had already left when I got to the station.
+> typed | Juna ___ jo lähtenyt, kun tulin asemalle. | oli | olla
+no: on = *On lähtenyt* looks from now. *Tulin* puts the story in the past.
+rule: You arrived in the past, and the train had left before that. *Olla* is in the past.
+vs: Juna on lähtenyt. | The train has left. | Juna oli lähtenyt. | The train had left.
+form: *olla*, third person, past
+> typed | Kun tulin kotiin, lapset olivat jo ___. | nukahtaneet | nukahtaa
+no: nukahtivat = Right without *olivat*, but it would mean that they fell asleep then. After *olivat* comes the participle.
+no: nukahtanut = *Lapset olivat* is plural, so the participle ends in *-neet*.
+rule: Falling asleep came first and coming home second.
+vs: lapsi oli nukahtanut | the child had fallen asleep | lapset olivat nukahtaneet | the children had fallen asleep
+form: *nukahtaa*, *-nut* participle, plural
+lemma: nukahtanut
+ex: Kun tulin kotiin, lapset olivat jo nukahtaneet. | Ku mä tulin kotiin, lapset oli jo nukahtanu. | When I came home, the children had already fallen asleep.
+
+# pluperfect-denied | lentää | concept | - | A2.2 | The pluperfect denied
+nuance: Two participles stand together: *ollut lentänyt*.
+ex: En ollut koskaan ennen lentänyt. | En mä ollu koskaan ennen lentäny. | I had never flown before.
+> typed | En ___ koskaan ennen lentänyt. | ollut | olla
+no: ole = This would be the perfect, ‘I have never flown before’.
+no: olin = After *en* the past of *olla* is the participle *ollut*.
+no: ollu = The spoken form of *ollut*. This sentence is standard.
+rule: The denied past of *olla* is *en ollut*. Add the participle of the main verb and you have the denied pluperfect.
+vs: En ole lentänyt. | I haven’t flown. | En ollut lentänyt. | I hadn’t flown.
+form: *olla*, *-nut* participle
+lemma: ollut

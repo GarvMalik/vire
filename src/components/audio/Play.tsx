@@ -1,0 +1,64 @@
+import { Volume2 } from 'lucide-react'
+import { createContext, useContext, useEffect, type ReactNode } from 'react'
+import type { Track } from '~/lib/shared/card'
+import { useShortcuts } from '../keys/KeyboardProvider'
+import { Button } from '../ui/Button'
+import { usePlayer } from './player'
+
+const Context = createContext<ReturnType<typeof usePlayer>>({ play: () => Promise.resolve(), stop: () => {}, note: '' })
+
+/**
+ * The voice of a reading page. `A` and `Shift+A` play the passage that has focus, and otherwise the
+ * first one on the page. A passage is whatever carries `data-say-scope`.
+ */
+export function PlayerProvider({ children, placed = false }: { children: ReactNode; placed?: boolean }) {
+  const player = usePlayer()
+
+  useShortcuts((command) => {
+    if (command.type !== 'play') return false
+    const scope = document.activeElement?.closest('[data-say-scope]') ?? document.querySelector('[data-say-scope]')
+    const button = scope?.querySelector<HTMLButtonElement>(`[data-say="${command.slow ? 'slow' : 'normal'}"]`)
+    button?.click()
+    return Boolean(button)
+  })
+
+  return (
+    <Context.Provider value={player}>
+      {children}
+      {!placed && <Heard className="sticky bottom-16 z-10 bg-canvas px-5 lg:bottom-0" />}
+    </Context.Provider>
+  )
+}
+
+/** Whose voice is heard, when that needs saying. Always in the page, so that it is announced; empty, it takes no room. */
+export function Heard({ className = '' }: { className?: string }) {
+  const { note } = useContext(Context)
+  return (
+    // Not role="status": the review sheet has one of those, its notice line.
+    <p aria-live="polite" className={`type-data text-ink-muted ${note ? 'py-2' : ''} ${className}`}>
+      {note}
+    </p>
+  )
+}
+
+/** Silences whatever is playing when `when` changes, such as to another card. */
+export function Hush({ when }: { when: unknown }) {
+  const { stop } = useContext(Context)
+  useEffect(() => stop, [when, stop])
+  return null
+}
+
+/** Play and slow play, side by side. `name` says which passage, for a screen reader. */
+export function PlayButtons({ text, lang, name }: { text: string; lang: Track; name: string }) {
+  const { play: say } = useContext(Context)
+  return (
+    <span className="-ml-3 flex gap-1">
+      <Button data-say="normal" aria-label={`Play ${name}`} aria-keyshortcuts="A" onClick={() => void say(text, lang, 'normal')}>
+        <Volume2 size={18} strokeWidth={1.5} aria-hidden="true" />
+      </Button>
+      <Button data-say="slow" aria-keyshortcuts="Shift+A" onClick={() => void say(text, lang, 'slow')}>
+        Slow<span className="sr-only">, play {name}</span>
+      </Button>
+    </span>
+  )
+}

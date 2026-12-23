@@ -1,0 +1,5982 @@
+{
+  "key": "fi.pack.shopping",
+  "track": "fi",
+  "title": "Shops, services and banking",
+  "intro": "Words for the till, the fitting room, the post, the bank, the library and public offices. Many of them are first met on a sign, a receipt or a screen.",
+  "notes": [
+    {
+      "key": "fi.shopping.kauppa",
+      "kind": "word",
+      "lemma": "kauppa",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "shop; trade",
+      "detail": {
+        "nuance": "Doing the shopping is *käydä kaupassa*, and you go *kauppaan*. As a deal between two people the word is mostly plural: *tehdä kaupat*.",
+        "spoken": "kauppa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kaupan"
+          },
+          {
+            "label": "partitive",
+            "form": "kauppaa"
+          },
+          {
+            "label": "illative",
+            "form": "kauppaan"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käyn kaupassa työpäivän jälkeen.",
+            "spoken": "Mä käyn kaupassa työpäivän jälkeen.",
+            "regional": null,
+            "gloss": "I’ll go to the shop after work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menen ___ ostamaan maitoa.",
+            "cue": "kauppa",
+            "gloss": "I’m going to the shop to buy some milk."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kauppaan",
+            "accept": [
+              "kauppaan"
+            ],
+            "reject": [
+              {
+                "text": "kaupalle",
+                "reason": "Good Finnish for going as far as the building, to meet somebody there for example. For doing your shopping it is *kauppaan*."
+              },
+              {
+                "text": "kaupaan",
+                "reason": "The illative keeps the long *pp*."
+              }
+            ],
+            "lemma": "kauppa",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kauppa*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen kauppaan ostamaan maitoa.",
+                "spoken": "Mä meen kauppaan ostaan maitoa.",
+                "regional": null,
+                "gloss": "I’m going to the shop to buy some milk."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.paljonko-maksaa",
+      "kind": "phrase",
+      "lemma": "Paljonko tämä maksaa?",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "How much does this cost?",
+      "detail": {
+        "nuance": "*Mitä tämä maksaa?* is just as common.",
+        "spoken": "Paljonks tää maksaa?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Paljonko tämä maksaa?",
+            "spoken": "Paljonks tää maksaa?",
+            "regional": null,
+            "gloss": "How much does this cost?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Paljonko tämä maksaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "How much does this cost?",
+            "accept": [
+              "How much does this cost?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paljonko tämä maksaa?",
+                "spoken": "Paljonks tää maksaa?",
+                "regional": null,
+                "gloss": "How much does this cost?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Paljonko nämä ___?",
+            "cue": "maksaa",
+            "gloss": "How much do these cost?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maksavat",
+            "accept": [
+              "maksavat"
+            ],
+            "reject": [
+              {
+                "text": "maksaa",
+                "reason": "Right in speech: *paljonks nää maksaa?* In the standard language the plural *nämä* takes *-vat*."
+              }
+            ],
+            "lemma": "maksaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*maksaa*, they, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paljonko nämä maksavat?",
+                "spoken": "Paljonks nää maksaa?",
+                "regional": null,
+                "gloss": "How much do these cost?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.hinta",
+      "kind": "word",
+      "lemma": "hinta",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "price",
+      "detail": {
+        "nuance": "*Hintalappu* is a price tag. What something costs is asked with *maksaa*.",
+        "spoken": "hinta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hinnan"
+          },
+          {
+            "label": "partitive",
+            "form": "hintaa"
+          },
+          {
+            "label": "illative",
+            "form": "hintaan"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hinnat ovat nousseet.",
+            "spoken": "Hinnat on noussu.",
+            "regional": null,
+            "gloss": "Prices have gone up."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ovat nousseet.",
+            "cue": "hinta",
+            "gloss": "Prices have gone up."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hinnat",
+            "accept": [
+              "hinnat"
+            ],
+            "reject": [
+              {
+                "text": "hintat",
+                "reason": "The *-t* closes the syllable, so *nt* becomes *nn*."
+              },
+              {
+                "text": "hinta",
+                "reason": "This is one price. The verb *ovat* needs a plural."
+              }
+            ],
+            "lemma": "hinta",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*hinta*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hinnat ovat nousseet.",
+                "spoken": "Hinnat on noussu.",
+                "regional": null,
+                "gloss": "Prices have gone up."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kassa",
+      "kind": "word",
+      "lemma": "kassa",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "till, checkout",
+      "detail": {
+        "nuance": "The counter and the person behind it: *kassa* can be either. A *kassi* is a bag.",
+        "spoken": "kassa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kassan"
+          },
+          {
+            "label": "partitive",
+            "form": "kassaa"
+          },
+          {
+            "label": "illative",
+            "form": "kassaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maksa kassalla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Pay at the till."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksa ___.",
+            "cue": "kassa",
+            "gloss": "Pay at the till."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kassalla",
+            "accept": [
+              "kassalla",
+              "kassaan"
+            ],
+            "reject": [
+              {
+                "text": "kassassa",
+                "reason": "This is inside the till, where the money lies."
+              },
+              {
+                "text": "kassalle",
+                "reason": "Good Finnish, ‘to the till’. The gloss says ‘at’, which is *-lla*."
+              }
+            ],
+            "lemma": "kassa",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kassa*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksa kassalla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pay at the till."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kuitti",
+      "kind": "word",
+      "lemma": "kuitti",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "receipt",
+      "detail": {
+        "nuance": "You need it for returning something. At the till you may be asked *otatko kuitin?*",
+        "spoken": "kuitti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuitin"
+          },
+          {
+            "label": "partitive",
+            "form": "kuittia"
+          },
+          {
+            "label": "illative",
+            "form": "kuittiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kenkiä ei voi palauttaa ilman kuittia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Shoes can’t be returned without a receipt."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kenkiä ei voi palauttaa ilman ___.",
+            "cue": "kuitti",
+            "gloss": "Shoes can’t be returned without a receipt."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuittia",
+            "accept": [
+              "kuittia"
+            ],
+            "reject": [
+              {
+                "text": "kuitin",
+                "reason": "*Ilman* takes the partitive."
+              }
+            ],
+            "lemma": "kuitti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuitti*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kenkiä ei voi palauttaa ilman kuittia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Shoes can’t be returned without a receipt."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.asiakas",
+      "kind": "word",
+      "lemma": "asiakas",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "customer, client",
+      "detail": {
+        "nuance": "Also the word for a client of a public office. Customer service is *asiakaspalvelu*.",
+        "spoken": "asiakas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "asiakkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "asiakasta"
+          },
+          {
+            "label": "illative",
+            "form": "asiakkaaseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kassalla on monta asiakasta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are many customers at the till."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pysäköinti vain ___.",
+            "cue": "asiakas",
+            "gloss": "Parking for customers only."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asiakkaille",
+            "accept": [
+              "asiakkaille"
+            ],
+            "reject": [
+              {
+                "text": "asiakaille",
+                "reason": "Before most endings *asiakas* is *asiakkaa-*, in the plural *asiakkai-*, with a long *kk*."
+              },
+              {
+                "text": "asiakkaalle",
+                "reason": "This is one customer. The sign speaks to all of them."
+              }
+            ],
+            "lemma": "asiakas",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "plural"
+            },
+            "form": "*asiakas*, allative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pysäköinti vain asiakkaille.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Parking for customers only."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.myyja",
+      "kind": "word",
+      "lemma": "myyjä",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "shop assistant; seller",
+      "detail": {
+        "nuance": "From *myydä*, to sell. The person who sells you a flat or a used bicycle is also *myyjä*. The buyer is *ostaja*.",
+        "spoken": "myyjä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "myyjän"
+          },
+          {
+            "label": "partitive",
+            "form": "myyjää"
+          },
+          {
+            "label": "illative",
+            "form": "myyjään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kysy myyjältä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Ask the shop assistant."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kysy ___.",
+            "cue": "myyjä",
+            "gloss": "Ask the shop assistant."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "myyjältä",
+            "accept": [
+              "myyjältä"
+            ],
+            "reject": [
+              {
+                "text": "myyjää",
+                "reason": "The person you ask is where the answer comes from: *-ltä*."
+              },
+              {
+                "text": "myyjälle",
+                "reason": "English ‘ask’ has no preposition, and *kysyä* does not take ‘to’. The person is in *-ltä*."
+              }
+            ],
+            "lemma": "myyjä",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*myyjä*, ablative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kysy myyjältä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Ask the shop assistant."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.jono",
+      "kind": "word",
+      "lemma": "jono",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "queue",
+      "detail": {
+        "nuance": "The verb is *jonottaa*, which phone services also use of waiting on the line.",
+        "spoken": "jono",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jonon"
+          },
+          {
+            "label": "partitive",
+            "form": "jonoa"
+          },
+          {
+            "label": "illative",
+            "form": "jonoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko tämä jono kassalle?",
+            "spoken": "Onks tää jono kassalle?",
+            "regional": null,
+            "gloss": "Is this the queue for the till?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Seisoimme ___ puoli tuntia.",
+            "cue": "jono",
+            "gloss": "We stood in the queue for half an hour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jonossa",
+            "accept": [
+              "jonossa"
+            ],
+            "reject": [
+              {
+                "text": "jonolla",
+                "reason": "You stand inside a queue, so it is *-ssa*."
+              },
+              {
+                "text": "jonoon",
+                "reason": "This is joining it: *mennä jonoon*. *Seisoa* asks *missä*."
+              }
+            ],
+            "lemma": "jono",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*jono*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Seisoimme jonossa puoli tuntia.",
+                "spoken": "Me seisottiin jonossa puol tuntia.",
+                "regional": null,
+                "gloss": "We stood in the queue for half an hour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.muovikassi",
+      "kind": "word",
+      "lemma": "muovikassi",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "plastic carrier bag",
+      "detail": {
+        "nuance": "A *kassi* has handles. A *pussi* is a plain bag, such as the thin ones for fruit, though many people call the carrier bag *muovipussi* too.",
+        "spoken": "muovikassi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "muovikassin"
+          },
+          {
+            "label": "partitive",
+            "form": "muovikassia"
+          },
+          {
+            "label": "illative",
+            "form": "muovikassiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otan yhden muovikassin.",
+            "spoken": "Mä otan yhen muovikassin.",
+            "regional": null,
+            "gloss": "I’ll take one plastic bag."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Otan yhden ___.",
+            "cue": "muovikassi",
+            "gloss": "I’ll take one plastic bag."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muovikassin",
+            "accept": [
+              "muovikassin"
+            ],
+            "reject": [
+              {
+                "text": "muovikassia",
+                "reason": "The partitive goes with *kaksi* and the numbers above it. After *yhden* the noun has the same *-n*."
+              }
+            ],
+            "lemma": "muovikassi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*muovikassi*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Otan yhden muovikassin.",
+                "spoken": "Mä otan yhen muovikassin.",
+                "regional": null,
+                "gloss": "I’ll take one plastic bag."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.sukka",
+      "kind": "word",
+      "lemma": "sukka",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "sock",
+      "detail": {
+        "nuance": "Shoes usually come off at the door of a Finnish home, so guests are in their socks: *sukkasillaan*. Tights are *sukkahousut*.",
+        "spoken": "sukka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sukan"
+          },
+          {
+            "label": "partitive",
+            "form": "sukkaa"
+          },
+          {
+            "label": "illative",
+            "form": "sukkaan"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin kolme paria sukkia.",
+            "spoken": "Mä ostin kolme paria sukkia.",
+            "regional": null,
+            "gloss": "I bought three pairs of socks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin kolme paria ___.",
+            "cue": "sukka",
+            "gloss": "I bought three pairs of socks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sukkia",
+            "accept": [
+              "sukkia"
+            ],
+            "reject": [
+              {
+                "text": "sukat",
+                "reason": "What the pairs consist of is in the partitive."
+              },
+              {
+                "text": "sukkaa",
+                "reason": "This is the singular. In a pair there are two, so it is plural."
+              }
+            ],
+            "lemma": "sukka",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*sukka*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin kolme paria sukkia.",
+                "spoken": "Mä ostin kolme paria sukkia.",
+                "regional": null,
+                "gloss": "I bought three pairs of socks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.pipo",
+      "kind": "word",
+      "lemma": "pipo",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "knitted hat, beanie",
+      "detail": {
+        "nuance": "The everyday winter hat. A hat with a brim is *hattu*, and a cap is *lippis* in speech.",
+        "spoken": "pipo",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pipon"
+          },
+          {
+            "label": "partitive",
+            "form": "pipoa"
+          },
+          {
+            "label": "illative",
+            "form": "pipoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laita pipo päähän.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Put your hat on."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laita pipo ___.",
+            "cue": "pää",
+            "gloss": "Put your hat on."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päähän",
+            "accept": [
+              "päähän",
+              "päähäsi"
+            ],
+            "reject": [
+              {
+                "text": "päälle",
+                "reason": "This is for clothes in general: *takki päälle*. A hat goes *päähän*, and shoes *jalkaan*."
+              }
+            ],
+            "lemma": "pää",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*pää*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laita pipo päähän.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Put your hat on."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.farkut",
+      "kind": "word",
+      "lemma": "farkut",
+      "pos": "noun, plural",
+      "cefr": "A2.1",
+      "gloss": "jeans",
+      "detail": {
+        "nuance": "Always plural for one pair, like *housut*. Two pairs are *kahdet farkut*.",
+        "spoken": "farkut",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "farkkujen"
+          },
+          {
+            "label": "partitive",
+            "form": "farkkuja"
+          },
+          {
+            "label": "illative",
+            "form": "farkkuihin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nämä farkut ovat liian pitkät.",
+            "spoken": "Nää farkut on liian pitkät.",
+            "regional": null,
+            "gloss": "These jeans are too long."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nämä farkut ovat liian ___.",
+            "cue": "pitkä",
+            "gloss": "These jeans are too long."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pitkät",
+            "accept": [
+              "pitkät"
+            ],
+            "reject": [
+              {
+                "text": "pitkiä",
+                "reason": "The partitive plural is for several things: *kadut ovat pitkiä*. One pair of jeans is a single thing, so it is *pitkät*."
+              },
+              {
+                "text": "pitkä",
+                "reason": "*Farkut* is plural in form, so the adjective is too."
+              }
+            ],
+            "lemma": "pitkä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*pitkä*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nämä farkut ovat liian pitkät.",
+                "spoken": "Nää farkut on liian pitkät.",
+                "regional": null,
+                "gloss": "These jeans are too long."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kirje",
+      "kind": "word",
+      "lemma": "kirje",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "letter",
+      "detail": {
+        "nuance": "The kind you post. A letter of the alphabet is *kirjain*, and an envelope is *kirjekuori*.",
+        "spoken": "kirje",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kirjeen"
+          },
+          {
+            "label": "partitive",
+            "form": "kirjettä"
+          },
+          {
+            "label": "illative",
+            "form": "kirjeeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sain kirjeen pankista.",
+            "spoken": "Mä sain kirjeen pankista.",
+            "regional": null,
+            "gloss": "I got a letter from the bank."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain ___ pankista.",
+            "cue": "kirje",
+            "gloss": "I got a letter from the bank."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjeen",
+            "accept": [
+              "kirjeen"
+            ],
+            "reject": [
+              {
+                "text": "kirjen",
+                "reason": "Words like *kirje* have a long vowel before most endings: *kirjee-*."
+              },
+              {
+                "text": "kirjettä",
+                "reason": "A whole letter came, so the object is total."
+              },
+              {
+                "text": "kirjan",
+                "reason": "This is from *kirja*, a book."
+              }
+            ],
+            "lemma": "kirje",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirje*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain kirjeen pankista.",
+                "spoken": "Mä sain kirjeen pankista.",
+                "regional": null,
+                "gloss": "I got a letter from the bank."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.paketti",
+      "kind": "word",
+      "lemma": "paketti",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "parcel, package",
+      "detail": {
+        "nuance": "Many parcels are left in a locker, *pakettiautomaatti*, which opens with a code.",
+        "spoken": "paketti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "paketin"
+          },
+          {
+            "label": "partitive",
+            "form": "pakettia"
+          },
+          {
+            "label": "illative",
+            "form": "pakettiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lähetin paketin ulkomaille.",
+            "spoken": "Mä lähetin paketin ulkomaille.",
+            "regional": null,
+            "gloss": "I sent a parcel abroad."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lähetin ___ ulkomaille.",
+            "cue": "paketti",
+            "gloss": "I sent a parcel abroad."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paketin",
+            "accept": [
+              "paketin"
+            ],
+            "reject": [
+              {
+                "text": "pakettin",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "paketti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*paketti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lähetin paketin ulkomaille.",
+                "spoken": "Mä lähetin paketin ulkomaille.",
+                "regional": null,
+                "gloss": "I sent a parcel abroad."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tulin hakemaan pakettia.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ve come to pick up a parcel.",
+            "accept": [
+              "I’ve come to pick up a parcel."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulin hakemaan pakettia.",
+                "spoken": "Mä tulin hakeen pakettia.",
+                "regional": null,
+                "gloss": "I’ve come to pick up a parcel."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.pankki",
+      "kind": "word",
+      "lemma": "pankki",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "bank",
+      "detail": {
+        "nuance": "Online banking is *verkkopankki*, and a cash machine is *pankkiautomaatti*.",
+        "spoken": "pankki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pankin"
+          },
+          {
+            "label": "partitive",
+            "form": "pankkia"
+          },
+          {
+            "label": "illative",
+            "form": "pankkiin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minun pitää käydä pankissa.",
+            "spoken": "Mun pitää käydä pankissa.",
+            "regional": null,
+            "gloss": "I need to go to the bank."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun pitää käydä ___.",
+            "cue": "pankki",
+            "gloss": "I need to go to the bank."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pankissa",
+            "accept": [
+              "pankissa"
+            ],
+            "reject": [
+              {
+                "text": "pankkiin",
+                "reason": "English says ‘go to’, but *käydä* asks *missä*. With *mennä* it would be *pankkiin*."
+              }
+            ],
+            "lemma": "pankki",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pankki*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minun pitää käydä pankissa.",
+                "spoken": "Mun pitää käydä pankissa.",
+                "regional": null,
+                "gloss": "I need to go to the bank."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kirjasto",
+      "kind": "word",
+      "lemma": "kirjasto",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "library",
+      "detail": {
+        "nuance": "Public libraries are free of charge and open to everybody. The card is *kirjastokortti*.",
+        "spoken": "kirjasto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kirjaston"
+          },
+          {
+            "label": "partitive",
+            "form": "kirjastoa"
+          },
+          {
+            "label": "illative",
+            "form": "kirjastoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lainasin kirjan kirjastosta.",
+            "spoken": "Mä lainasin kirjan kirjastosta.",
+            "regional": null,
+            "gloss": "I borrowed a book from the library."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lainasin kirjan ___.",
+            "cue": "kirjasto",
+            "gloss": "I borrowed a book from the library."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjastosta",
+            "accept": [
+              "kirjastosta"
+            ],
+            "reject": [
+              {
+                "text": "kirjastolta",
+                "reason": "This ending goes with people: *lainasin kirjan ystävältä*. From inside a place it is *-sta*."
+              }
+            ],
+            "lemma": "kirjasto",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirjasto*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lainasin kirjan kirjastosta.",
+                "spoken": "Mä lainasin kirjan kirjastosta.",
+                "regional": null,
+                "gloss": "I borrowed a book from the library."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.saisinko-kuitin",
+      "kind": "phrase",
+      "lemma": "Saisinko kuitin?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Could I have the receipt?",
+      "detail": {
+        "nuance": "*Saisinko* is the polite opening for asking for things at a counter. It needs no word for ‘please’.",
+        "spoken": "Saisinks mä kuitin?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Saisinko kuitin?",
+            "spoken": "Saisinks mä kuitin?",
+            "regional": null,
+            "gloss": "Could I have the receipt?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kuitin?",
+            "cue": "saada, minä",
+            "gloss": "Could I have the receipt?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saisinko",
+            "accept": [
+              "saisinko"
+            ],
+            "reject": [
+              {
+                "text": "saanko",
+                "reason": "Good Finnish, and a little more direct, ‘can I have’. The gloss says ‘could’, so it is the conditional."
+              },
+              {
+                "text": "saisitko",
+                "reason": "This is the form for *sinä*."
+              }
+            ],
+            "lemma": "saada",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "conditional",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*saada*, I, present, conditional",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saisinko kuitin?",
+                "spoken": "Saisinks mä kuitin?",
+                "regional": null,
+                "gloss": "Could I have the receipt?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tuleeko-muuta",
+      "kind": "phrase",
+      "lemma": "Tuleeko muuta?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Anything else?",
+      "detail": {
+        "nuance": "What you hear at a counter when one thing has been handed over. *Siinä kaikki* means ‘that’s all’.",
+        "spoken": "Tuleeks muuta?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tuleeko muuta?",
+            "spoken": "Tuleeks muuta?",
+            "regional": null,
+            "gloss": "Anything else?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Tuleeko muuta?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Anything else?",
+            "accept": [
+              "Anything else?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuleeko muuta?",
+                "spoken": "Tuleeks muuta?",
+                "regional": null,
+                "gloss": "Anything else?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ei ___, kiitos.",
+            "cue": "muu",
+            "gloss": "Nothing else, thank you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muuta",
+            "accept": [
+              "muuta"
+            ],
+            "reject": [
+              {
+                "text": "muu",
+                "reason": "With *ei* the thing that is not wanted is in the partitive."
+              }
+            ],
+            "lemma": "muu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*muu*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ei muuta, kiitos.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Nothing else, thank you."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.katselen-vain",
+      "kind": "phrase",
+      "lemma": "Katselen vain",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "I’m just looking",
+      "detail": {
+        "nuance": "The answer to *voinko auttaa?* in a shop. *Katsella* is to look around without hurry, from *katsoa*.",
+        "spoken": "Mä vaan kattelen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Katselen vain, kiitos.",
+            "spoken": "Mä vaan kattelen, kiitos.",
+            "regional": null,
+            "gloss": "I’m just looking, thanks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Katselen vain",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m just looking",
+            "accept": [
+              "I’m just looking"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Katselen vain, kiitos.",
+                "spoken": "Mä vaan kattelen, kiitos.",
+                "regional": null,
+                "gloss": "I’m just looking, thanks."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vain, kiitos.",
+            "cue": "katsella, minä",
+            "gloss": "I’m just looking, thanks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "katselen",
+            "accept": [
+              "katselen"
+            ],
+            "reject": [
+              {
+                "text": "katson",
+                "reason": "Good Finnish, and heard in shops too. It comes from *katsoa*, and the card asks for *katsella*."
+              },
+              {
+                "text": "katsellen",
+                "reason": "This means ‘looking, by looking’. The form for *minä* has one *l*."
+              }
+            ],
+            "lemma": "katsella",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*katsella*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Katselen vain, kiitos.",
+                "spoken": "Mä vaan kattelen, kiitos.",
+                "regional": null,
+                "gloss": "I’m just looking, thanks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.voinko-sovittaa",
+      "kind": "phrase",
+      "lemma": "Voinko sovittaa tätä?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Can I try this on?",
+      "detail": {
+        "nuance": "For several things or a pair of shoes, *näitä*.",
+        "spoken": "Voinks mä sovittaa tätä?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voinko sovittaa tätä?",
+            "spoken": "Voinks mä sovittaa tätä?",
+            "regional": null,
+            "gloss": "Can I try this on?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voinko sovittaa ___?",
+            "cue": "tämä",
+            "gloss": "Can I try this on?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tätä",
+            "accept": [
+              "tätä"
+            ],
+            "reject": [
+              {
+                "text": "tämän",
+                "reason": "Trying something on only tests it, so the object is in the partitive."
+              },
+              {
+                "text": "tässä",
+                "reason": "This is ‘here, in this’: *voinko sovittaa tässä?* would ask about the place."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voinko sovittaa tätä?",
+                "spoken": "Voinks mä sovittaa tätä?",
+                "regional": null,
+                "gloss": "Can I try this on?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Voinko sovittaa näitä?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can I try these on?",
+            "accept": [
+              "Can I try these on?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voinko sovittaa näitä?",
+                "spoken": "Voinks mä sovittaa näitä?",
+                "regional": null,
+                "gloss": "Can I try these on?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kenen-vuoro",
+      "kind": "phrase",
+      "lemma": "Kenen vuoro on?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Whose turn is it?",
+      "detail": {
+        "nuance": "The answer is *minun*, in speech *mun*. At a counter without queue numbers you may hear *kuka on seuraava?*, who’s next?",
+        "spoken": "Kenen vuoro on?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kenen vuoro on?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Whose turn is it?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vuoro on?",
+            "cue": "kuka",
+            "gloss": "Whose turn is it?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kenen",
+            "accept": [
+              "kenen"
+            ],
+            "reject": [
+              {
+                "text": "kenellä",
+                "reason": "Good Finnish the other way round, *kenellä on vuoro?* Before *vuoro on* it is the genitive."
+              },
+              {
+                "text": "kuka",
+                "reason": "The turn belongs to somebody, so the person is in the genitive."
+              }
+            ],
+            "lemma": "ken",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuka*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kenen vuoro on?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Whose turn is it?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Kenen vuoro on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Whose turn is it?",
+            "accept": [
+              "Whose turn is it?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kenen vuoro on?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Whose turn is it?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tyonna",
+      "kind": "phrase",
+      "lemma": "Työnnä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Push (on a door)",
+      "detail": {
+        "nuance": "The other side says *vedä*, pull. The verbs are *työntää* and *vetää*.",
+        "spoken": "Työnnä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Työnnä ovea.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Push the door."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vedä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Pull (on a door)",
+            "accept": [
+              "Pull (on a door)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vedä ovea.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pull the door."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ovea.",
+            "cue": "työntää, sinä",
+            "gloss": "Push the door."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "työnnä",
+            "accept": [
+              "työnnä"
+            ],
+            "reject": [
+              {
+                "text": "työntä",
+                "reason": "The imperative has the weak grade: *nt* becomes *nn*."
+              },
+              {
+                "text": "vedä",
+                "reason": "This is ‘pull’, on the other side of the door."
+              }
+            ],
+            "lemma": "työntää",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*työntää*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Työnnä ovea.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Push the door."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.aukioloaika",
+      "kind": "word",
+      "lemma": "aukioloaika",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "opening time",
+      "detail": {
+        "nuance": "Mostly plural, *aukioloajat*, opening hours. The door itself says *auki* or *avoinna*, open, and *kiinni* or *suljettu*, closed.",
+        "spoken": "aukioloaika",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "aukioloajan"
+          },
+          {
+            "label": "partitive",
+            "form": "aukioloaikaa"
+          },
+          {
+            "label": "illative",
+            "form": "aukioloaikaan"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarkista aukioloajat verkosta.",
+            "spoken": "Tarkista aukioloajat netistä.",
+            "regional": null,
+            "gloss": "Check the opening hours online."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarkista ___ verkosta.",
+            "cue": "aukioloaika",
+            "gloss": "Check the opening hours online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aukioloajat",
+            "accept": [
+              "aukioloajat"
+            ],
+            "reject": [
+              {
+                "text": "aukioloaikat",
+                "reason": "In a closed syllable the *k* of *aika* drops, and the *i* is then written *j*: *ajat*."
+              },
+              {
+                "text": "aukioloaika",
+                "reason": "This is one opening time. The gloss has the plural."
+              }
+            ],
+            "lemma": "aukioloaika",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*aukioloaika*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarkista aukioloajat verkosta.",
+                "spoken": "Tarkista aukioloajat netistä.",
+                "regional": null,
+                "gloss": "Check the opening hours online."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Avoinna arkisin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Open on weekdays.",
+            "accept": [
+              "Open on weekdays."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Avoinna arkisin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Open on weekdays."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tarjous",
+      "kind": "word",
+      "lemma": "tarjous",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "offer, special offer",
+      "detail": {
+        "nuance": "A thing on offer is *tarjouksessa*. The word is also used for a quote or a bid: *pyytää tarjous*.",
+        "spoken": "tarjous",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tarjouksen"
+          },
+          {
+            "label": "partitive",
+            "form": "tarjousta"
+          },
+          {
+            "label": "illative",
+            "form": "tarjoukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kahvi on tarjouksessa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Coffee is on offer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kahvi on ___.",
+            "cue": "tarjous",
+            "gloss": "Coffee is on offer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarjouksessa",
+            "accept": [
+              "tarjouksessa"
+            ],
+            "reject": [
+              {
+                "text": "tarjousessa",
+                "reason": "The stem of *tarjous* is *tarjoukse-*."
+              }
+            ],
+            "lemma": "tarjous",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tarjous*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kahvi on tarjouksessa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Coffee is on offer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.alennus",
+      "kind": "word",
+      "lemma": "alennus",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "discount, reduction",
+      "detail": {
+        "nuance": "How much is taken off. A sale is *alennusmyynti*, in shop windows and in speech *ale*.",
+        "spoken": "alennus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "alennuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "alennusta"
+          },
+          {
+            "label": "illative",
+            "form": "alennukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opiskelijat saavat alennusta.",
+            "spoken": "Opiskelijat saa alennusta.",
+            "regional": null,
+            "gloss": "Students get a discount."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opiskelijat saavat ___.",
+            "cue": "alennus",
+            "gloss": "Students get a discount."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "alennusta",
+            "accept": [
+              "alennusta",
+              "alennuksen"
+            ],
+            "reject": [
+              {
+                "text": "alennus",
+                "reason": "What you get is the object, and here it needs an ending."
+              }
+            ],
+            "lemma": "alennus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*alennus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Opiskelijat saavat alennusta.",
+                "spoken": "Opiskelijat saa alennusta.",
+                "regional": null,
+                "gloss": "Students get a discount."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kaupassa on ale.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The shop has a sale on.",
+            "accept": [
+              "The shop has a sale on."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaupassa on alennusmyynti.",
+                "spoken": "Kaupassa on ale.",
+                "regional": null,
+                "gloss": "The shop has a sale on."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tuote",
+      "kind": "word",
+      "lemma": "tuote",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "product, item",
+      "detail": {
+        "nuance": null,
+        "spoken": "tuote",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tuotteen"
+          },
+          {
+            "label": "partitive",
+            "form": "tuotetta"
+          },
+          {
+            "label": "illative",
+            "form": "tuotteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko tämä tuote kotimainen?",
+            "spoken": "Onks tää tuote kotimainen?",
+            "regional": null,
+            "gloss": "Is this product made in Finland?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaupassa on paljon uusia ___.",
+            "cue": "tuote",
+            "gloss": "The shop has a lot of new products."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuotteita",
+            "accept": [
+              "tuotteita"
+            ],
+            "reject": [
+              {
+                "text": "tuoteita",
+                "reason": "Before most endings the word is *tuottee-*, in the plural *tuottei-*, with a long *tt*."
+              },
+              {
+                "text": "tuotteet",
+                "reason": "*Uusia* is partitive plural, so the noun must be too."
+              }
+            ],
+            "lemma": "tuote",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*tuote*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaupassa on paljon uusia tuotteita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The shop has a lot of new products."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.sovittaa",
+      "kind": "word",
+      "lemma": "sovittaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to try on; to fit together",
+      "detail": {
+        "nuance": "What you try on is in the partitive. *Kokeilla* is used for clothes too.",
+        "spoken": "sovittaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "sovitan"
+          },
+          {
+            "label": "I, past",
+            "form": "sovitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sovitin kenkiä, mutta ne olivat liian pieniä.",
+            "spoken": "Mä sovitin kenkiä, mut ne oli liian pieniä.",
+            "regional": null,
+            "gloss": "I tried on some shoes, but they were too small."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kenkiä, mutta ne olivat liian pieniä.",
+            "cue": "sovittaa, minä",
+            "gloss": "I tried on some shoes, but they were too small."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sovitin",
+            "accept": [
+              "sovitin"
+            ],
+            "reject": [
+              {
+                "text": "sovittin",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "sovitan",
+                "reason": "This is the present. The gloss is in the past."
+              },
+              {
+                "text": "sovin",
+                "reason": "This is from *sopia*, to suit or to agree."
+              }
+            ],
+            "lemma": "sovittaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*sovittaa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sovitin kenkiä, mutta ne olivat liian pieniä.",
+                "spoken": "Mä sovitin kenkiä, mut ne oli liian pieniä.",
+                "regional": null,
+                "gloss": "I tried on some shoes, but they were too small."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.sopia",
+      "kind": "word",
+      "lemma": "sopia",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to suit, to fit; to agree",
+      "detail": {
+        "nuance": "The person it suits is in *-lle*. What two people agree on is in *-sta*: *sovimme ajasta*. *Sopii!* alone means ‘that’s fine by me’.",
+        "spoken": "sopia",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "sovin"
+          },
+          {
+            "label": "I, past",
+            "form": "sovin"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Punainen sopii sinulle.",
+            "spoken": "Punanen sopii sulle.",
+            "regional": null,
+            "gloss": "Red suits you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Punainen sopii ___.",
+            "cue": "sinä",
+            "gloss": "Red suits you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinulle",
+            "accept": [
+              "sinulle"
+            ],
+            "reject": [
+              {
+                "text": "sinua",
+                "reason": "The partitive goes with another verb for the same thing, *pukea*: *punainen pukee sinua*. *Sopia* takes *-lle*."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sinä*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Punainen sopii sinulle.",
+                "spoken": "Punanen sopii sulle.",
+                "regional": null,
+                "gloss": "Red suits you."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Sopiiko huomenna?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is tomorrow all right for you?",
+            "accept": [
+              "Is tomorrow all right for you?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sopiiko huomenna?",
+                "spoken": "Sopiiks huomenna?",
+                "regional": null,
+                "gloss": "Is tomorrow all right for you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kaytetty",
+      "kind": "word",
+      "lemma": "käytetty",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "used, second-hand",
+      "detail": {
+        "nuance": "The passive participle of *käyttää*, to use. The opposite is *uusi* or *käyttämätön*, unused.",
+        "spoken": "käytetty",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "käytetyn"
+          },
+          {
+            "label": "partitive",
+            "form": "käytettyä"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin käytetyn pyörän.",
+            "spoken": "Mä ostin käytetyn pyörän.",
+            "regional": null,
+            "gloss": "I bought a second-hand bicycle."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ pyörän.",
+            "cue": "käytetty",
+            "gloss": "I bought a second-hand bicycle."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käytetyn",
+            "accept": [
+              "käytetyn"
+            ],
+            "reject": [
+              {
+                "text": "käytetty",
+                "reason": "The adjective takes the same case as its noun, *pyörän*."
+              },
+              {
+                "text": "käytettyn",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "käytetty",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*käytetty*, participle, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin käytetyn pyörän.",
+                "spoken": "Mä ostin käytetyn pyörän.",
+                "regional": null,
+                "gloss": "I bought a second-hand bicycle."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kirpputori",
+      "kind": "word",
+      "lemma": "kirpputori",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "flea market, second-hand shop",
+      "detail": {
+        "nuance": "Literally ‘flea market’, but often an indoor shop where people rent a shelf and the shop sells for them. In speech *kirppis*.",
+        "spoken": "kirppis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kirpputorin"
+          },
+          {
+            "label": "partitive",
+            "form": "kirpputoria"
+          },
+          {
+            "label": "illative",
+            "form": "kirpputoriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Löysin takin kirpputorilta.",
+            "spoken": "Mä löysin takin kirppikseltä.",
+            "regional": null,
+            "gloss": "I found the coat at a flea market."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Löysin takin ___.",
+            "cue": "kirpputori",
+            "gloss": "I found the coat at a flea market."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirpputorilta",
+            "accept": [
+              "kirpputorilta"
+            ],
+            "reject": [
+              {
+                "text": "kirpputorista",
+                "reason": "Markets are treated as open places, like *tori*: *torilla*, *torilta*."
+              },
+              {
+                "text": "kirpputorilla",
+                "reason": "English says ‘at’, but *löytää* asks *mistä*."
+              }
+            ],
+            "lemma": "kirpputori",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirpputori*, ablative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Löysin takin kirpputorilta.",
+                "spoken": "Mä löysin takin kirppikseltä.",
+                "regional": null,
+                "gloss": "I found the coat at a flea market."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.palauttaa",
+      "kind": "word",
+      "lemma": "palauttaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to return, to give back",
+      "detail": {
+        "nuance": "Used of goods, library books and bottles. Most drink cans and bottles carry a deposit, *pantti*, which you get back through a machine in the shop. To come back yourself is *palata*.",
+        "spoken": "palauttaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "palautan"
+          },
+          {
+            "label": "I, past",
+            "form": "palautin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Palautin kengät kauppaan.",
+            "spoken": "Mä palautin kengät kauppaan.",
+            "regional": null,
+            "gloss": "I took the shoes back to the shop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kengät kauppaan.",
+            "cue": "palauttaa, minä",
+            "gloss": "I took the shoes back to the shop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palautin",
+            "accept": [
+              "palautin"
+            ],
+            "reject": [
+              {
+                "text": "palasin",
+                "reason": "This is from *palata*, to come back yourself. It cannot have the shoes as its object."
+              },
+              {
+                "text": "palauttin",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "palautan",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "palauttaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*palauttaa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Palautin kengät kauppaan.",
+                "spoken": "Mä palautin kengät kauppaan.",
+                "regional": null,
+                "gloss": "I took the shoes back to the shop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mihin pullot voi palauttaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Where can you return the bottles?",
+            "accept": [
+              "Where can you return the bottles?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mihin pullot voi palauttaa?",
+                "spoken": "Mihin pullot voi palauttaa?",
+                "regional": null,
+                "gloss": "Where can you return the bottles?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tilata",
+      "kind": "word",
+      "lemma": "tilata",
+      "pos": "verb, type 4",
+      "cefr": "A2.2",
+      "gloss": "to order; to subscribe to",
+      "detail": {
+        "nuance": "Food, a taxi, shoes online, a newspaper. The noun is *tilaus*, an order.",
+        "spoken": "tilata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tilaan"
+          },
+          {
+            "label": "I, past",
+            "form": "tilasin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tilasin kengät verkosta.",
+            "spoken": "Mä tilasin kengät netistä.",
+            "regional": null,
+            "gloss": "I ordered the shoes online."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kengät verkosta.",
+            "cue": "tilata, minä",
+            "gloss": "I ordered the shoes online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tilasin",
+            "accept": [
+              "tilasin"
+            ],
+            "reject": [
+              {
+                "text": "tilaan",
+                "reason": "This is the present. The gloss is in the past."
+              },
+              {
+                "text": "tilatin",
+                "reason": "Type 4 verbs have *-si-* in the past: *tilasin*."
+              }
+            ],
+            "lemma": "tilata",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*tilata*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tilasin kengät verkosta.",
+                "spoken": "Mä tilasin kengät netistä.",
+                "regional": null,
+                "gloss": "I ordered the shoes online."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tilasin kengät ___.",
+            "cue": "verkko",
+            "gloss": "I ordered the shoes online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "verkosta",
+            "accept": [
+              "verkosta"
+            ],
+            "reject": [
+              {
+                "text": "verkossa",
+                "reason": "Said too, of the place where you do the ordering. The usual question with *tilata* is *mistä*: *tilata verkosta*, *tilata kaupasta*."
+              }
+            ],
+            "lemma": "verkko",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*verkko*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tilasin kengät verkosta.",
+                "spoken": "Mä tilasin kengät netistä.",
+                "regional": null,
+                "gloss": "I ordered the shoes online."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.postimerkki",
+      "kind": "word",
+      "lemma": "postimerkki",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "postage stamp",
+      "detail": {
+        "nuance": null,
+        "spoken": "postimerkki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "postimerkin"
+          },
+          {
+            "label": "partitive",
+            "form": "postimerkkiä"
+          },
+          {
+            "label": "illative",
+            "form": "postimerkkiin"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarvitsen kaksi postimerkkiä.",
+            "spoken": "Mä tarviin kaks postimerkkiä.",
+            "regional": null,
+            "gloss": "I need two stamps."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarvitsen kaksi ___.",
+            "cue": "postimerkki",
+            "gloss": "I need two stamps."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "postimerkkiä",
+            "accept": [
+              "postimerkkiä"
+            ],
+            "reject": [
+              {
+                "text": "postimerkkejä",
+                "reason": "After a number the noun is singular: partitive singular."
+              },
+              {
+                "text": "postimerkit",
+                "reason": "After a number from two up, the noun is in the partitive singular."
+              }
+            ],
+            "lemma": "postimerkki",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*postimerkki*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarvitsen kaksi postimerkkiä.",
+                "spoken": "Mä tarviin kaks postimerkkiä.",
+                "regional": null,
+                "gloss": "I need two stamps."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tili",
+      "kind": "word",
+      "lemma": "tili",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "account",
+      "detail": {
+        "nuance": "Money is on it, *tilillä*, and comes onto it, *tilille*. *Tilinumero* is the account number. In speech *tili* can also mean the pay itself.",
+        "spoken": "tili",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tilin"
+          },
+          {
+            "label": "partitive",
+            "form": "tiliä"
+          },
+          {
+            "label": "illative",
+            "form": "tiliin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Palkka tulee tilille kuun lopussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The pay comes into the account at the end of the month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Palkka tulee ___ kuun lopussa.",
+            "cue": "tili",
+            "gloss": "The pay comes into the account at the end of the month."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tilille",
+            "accept": [
+              "tilille",
+              "tililleni"
+            ],
+            "reject": [
+              {
+                "text": "tiliin",
+                "reason": "Money goes ‘onto’ an account in Finnish: *-lle*."
+              },
+              {
+                "text": "tilillä",
+                "reason": "This is where the money is afterwards. *Tulla* asks *mihin* or *mille*."
+              }
+            ],
+            "lemma": "tili",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*tili*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Palkka tulee tilille kuun lopussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The pay comes into the account at the end of the month."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.lasku",
+      "kind": "word",
+      "lemma": "lasku",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "bill, invoice",
+      "detail": {
+        "nuance": "Also the bill in a restaurant. The same word is a calculation, and a fall or descent.",
+        "spoken": "lasku",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "laskun"
+          },
+          {
+            "label": "partitive",
+            "form": "laskua"
+          },
+          {
+            "label": "illative",
+            "form": "laskuun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maksoin kaikki laskut kerralla.",
+            "spoken": "Mä maksoin kaikki laskut kerralla.",
+            "regional": null,
+            "gloss": "I paid all the bills at once."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksoin kaikki ___ kerralla.",
+            "cue": "lasku",
+            "gloss": "I paid all the bills at once."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laskut",
+            "accept": [
+              "laskut",
+              "laskuni"
+            ],
+            "reject": [
+              {
+                "text": "laskuja",
+                "reason": "With *kaikki* the whole set is paid, so the object is total: *-t*."
+              },
+              {
+                "text": "lasku",
+                "reason": "This is one bill. *Kaikki* and the gloss need the plural."
+              }
+            ],
+            "lemma": "lasku",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*lasku*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksoin kaikki laskut kerralla.",
+                "spoken": "Mä maksoin kaikki laskut kerralla.",
+                "regional": null,
+                "gloss": "I paid all the bills at once."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "lasku",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "bill, invoice",
+            "accept": [
+              "bill, invoice"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksoin kaikki laskut kerralla.",
+                "spoken": "Mä maksoin kaikki laskut kerralla.",
+                "regional": null,
+                "gloss": "I paid all the bills at once."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.lahimaksu",
+      "kind": "word",
+      "lemma": "lähimaksu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "contactless payment",
+      "detail": {
+        "nuance": "Literally ‘near payment’: the card or phone is held close to the reader. Now and then the reader asks for the PIN as well.",
+        "spoken": "lähimaksu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lähimaksun"
+          },
+          {
+            "label": "partitive",
+            "form": "lähimaksua"
+          },
+          {
+            "label": "illative",
+            "form": "lähimaksuun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käykö lähimaksu?",
+            "spoken": "Käyks lähimaksu?",
+            "regional": null,
+            "gloss": "Can I pay contactless?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Käykö lähimaksu?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can I pay contactless?",
+            "accept": [
+              "Can I pay contactless?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käykö lähimaksu?",
+                "spoken": "Käyks lähimaksu?",
+                "regional": null,
+                "gloss": "Can I pay contactless?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksoin ostokset ___.",
+            "cue": "lähimaksu",
+            "gloss": "I paid for the shopping by contactless."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähimaksulla",
+            "accept": [
+              "lähimaksulla",
+              "lähimaksuna"
+            ],
+            "reject": [
+              {
+                "text": "lähimaksussa",
+                "reason": "The way you pay is in *-lla*, like *kortilla*."
+              }
+            ],
+            "lemma": "lähimaksu",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*lähimaksu*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksoin ostokset lähimaksulla.",
+                "spoken": "Mä maksoin ostokset lähimaksulla.",
+                "regional": null,
+                "gloss": "I paid for the shopping by contactless."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.kateinen",
+      "kind": "word",
+      "lemma": "käteinen",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "cash",
+      "detail": {
+        "nuance": "From *käsi*, hand. Coins are *kolikot* and notes *setelit*.",
+        "spoken": "käteinen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "käteisen"
+          },
+          {
+            "label": "partitive",
+            "form": "käteistä"
+          },
+          {
+            "label": "illative",
+            "form": "käteiseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maksan käteisellä.",
+            "spoken": "Mä maksan käteisellä.",
+            "regional": null,
+            "gloss": "I’ll pay in cash."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksan ___.",
+            "cue": "käteinen",
+            "gloss": "I’ll pay in cash."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käteisellä",
+            "accept": [
+              "käteisellä"
+            ],
+            "reject": [
+              {
+                "text": "käteisessä",
+                "reason": "The way you pay is in *-llä*, like *kortilla*."
+              }
+            ],
+            "lemma": "käteinen",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*käteinen*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksan käteisellä.",
+                "spoken": "Mä maksan käteisellä.",
+                "regional": null,
+                "gloss": "I’ll pay in cash."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Emme ota vastaan käteistä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We don’t accept cash.",
+            "accept": [
+              "We don’t accept cash."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Emme ota vastaan käteistä.",
+                "spoken": "Me ei oteta käteistä.",
+                "regional": null,
+                "gloss": "We don’t accept cash."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.nostaa",
+      "kind": "word",
+      "lemma": "nostaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to withdraw (money); to lift",
+      "detail": {
+        "nuance": "Money can be ‘lifted’ from an account or a cash machine. In speech it also comes out of the wall: *nostaa rahaa seinästä*.",
+        "spoken": "nostaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "nostan"
+          },
+          {
+            "label": "I, past",
+            "form": "nostin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nostin rahaa automaatista.",
+            "spoken": "Mä nostin rahaa automaatista.",
+            "regional": null,
+            "gloss": "I withdrew some money from the cash machine."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ rahaa automaatista.",
+            "cue": "nostaa, minä",
+            "gloss": "I withdrew some money from the cash machine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nostin",
+            "accept": [
+              "nostin"
+            ],
+            "reject": [
+              {
+                "text": "nousin",
+                "reason": "This is from *nousta*, to rise or to get up."
+              },
+              {
+                "text": "nostan",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "nostaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*nostaa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nostin rahaa automaatista.",
+                "spoken": "Mä nostin rahaa automaatista.",
+                "regional": null,
+                "gloss": "I withdrew some money from the cash machine."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.saastaa",
+      "kind": "word",
+      "lemma": "säästää",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to save (money, time, energy)",
+      "detail": {
+        "nuance": "To rescue is *pelastaa*, and to save a file is *tallentaa*.",
+        "spoken": "säästää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "säästän"
+          },
+          {
+            "label": "I, past",
+            "form": "säästin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Säästämme rahaa matkaa varten.",
+            "spoken": "Me säästetään rahaa matkaa varten.",
+            "regional": null,
+            "gloss": "We’re saving money for a trip."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ rahaa matkaa varten.",
+            "cue": "säästää, me",
+            "gloss": "We’re saving money for a trip."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "säästämme",
+            "accept": [
+              "säästämme"
+            ],
+            "reject": [
+              {
+                "text": "säästetään",
+                "reason": "In speech this goes with *me*. The standard form ends in *-mme*."
+              },
+              {
+                "text": "säästymme",
+                "reason": "This is from *säästyä*, to be saved or spared."
+              }
+            ],
+            "lemma": "säästää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*säästää*, we, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Säästämme rahaa matkaa varten.",
+                "spoken": "Me säästetään rahaa matkaa varten.",
+                "regional": null,
+                "gloss": "We’re saving money for a trip."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.lainata",
+      "kind": "word",
+      "lemma": "lainata",
+      "pos": "verb, type 4",
+      "cefr": "A2.2",
+      "gloss": "to borrow; to lend",
+      "detail": {
+        "nuance": "One verb for both directions. The other person’s ending tells which: *-lta* for borrowing, *-lle* for lending. A bank loan is *laina*.",
+        "spoken": "lainata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lainaan"
+          },
+          {
+            "label": "I, past",
+            "form": "lainasin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voinko lainata kynää?",
+            "spoken": "Voinks mä lainata kynää?",
+            "regional": null,
+            "gloss": "Could I borrow a pen?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lainasin pyörän ___.",
+            "cue": "naapuri",
+            "gloss": "I lent the bicycle to a neighbour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "naapurille",
+            "accept": [
+              "naapurille",
+              "naapurilleni"
+            ],
+            "reject": [
+              {
+                "text": "naapurilta",
+                "reason": "Good Finnish, but then you were the borrower: ‘from a neighbour’."
+              }
+            ],
+            "lemma": "naapuri",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*naapuri*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lainasin pyörän naapurille.",
+                "spoken": "Mä lainasin pyörän naapurille.",
+                "regional": null,
+                "gloss": "I lent the bicycle to a neighbour."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Lainasin pyörän naapurilta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I borrowed the bicycle from a neighbour.",
+            "accept": [
+              "I borrowed the bicycle from a neighbour."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lainasin pyörän naapurilta.",
+                "spoken": "Mä lainasin pyörän naapurilta.",
+                "regional": null,
+                "gloss": "I borrowed the bicycle from a neighbour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.vuoronumero",
+      "kind": "word",
+      "lemma": "vuoronumero",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "queue number",
+      "detail": {
+        "nuance": "Pharmacies, banks and public offices often have a machine by the door that gives you one. Your turn comes when the number is on the screen.",
+        "spoken": "vuoronumero",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuoronumeron"
+          },
+          {
+            "label": "partitive",
+            "form": "vuoronumeroa"
+          },
+          {
+            "label": "illative",
+            "form": "vuoronumeroon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ota vuoronumero.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Take a queue number."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ota ___.",
+            "cue": "vuoro, numero",
+            "gloss": "Take a queue number."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuoronumero",
+            "accept": [
+              "vuoronumero"
+            ],
+            "reject": [
+              {
+                "text": "vuoronumeron",
+                "reason": "After an imperative such as *ota* the total object stays in the basic form."
+              }
+            ],
+            "lemma": "vuoronumero",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuoronumero*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ota vuoronumero.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Take a queue number."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuoronumero",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "queue number",
+            "accept": [
+              "queue number"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ota vuoronumero.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Take a queue number."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.lomake",
+      "kind": "word",
+      "lemma": "lomake",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "form (to fill in)",
+      "detail": {
+        "nuance": "You fill it in, *täyttää*, and hand it in, *jättää* or *palauttaa*. An application is *hakemus*.",
+        "spoken": "lomake",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lomakkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "lomaketta"
+          },
+          {
+            "label": "illative",
+            "form": "lomakkeeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Täytin lomakkeen verkossa.",
+            "spoken": "Mä täytin lomakkeen netissä.",
+            "regional": null,
+            "gloss": "I filled in the form online."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täytin ___ verkossa.",
+            "cue": "lomake",
+            "gloss": "I filled in the form online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lomakkeen",
+            "accept": [
+              "lomakkeen"
+            ],
+            "reject": [
+              {
+                "text": "lomakeen",
+                "reason": "Before most endings the word is *lomakkee-*, with a long *kk*."
+              },
+              {
+                "text": "lomaketta",
+                "reason": "The partitive would leave it unfinished: ‘I was filling in the form’."
+              }
+            ],
+            "lemma": "lomake",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lomake*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Täytin lomakkeen verkossa.",
+                "spoken": "Mä täytin lomakkeen netissä.",
+                "regional": null,
+                "gloss": "I filled in the form online."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Täytä lomake.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Fill in the form.",
+            "accept": [
+              "Fill in the form."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Täytä lomake.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Fill in the form."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.haluaisin-palauttaa",
+      "kind": "phrase",
+      "lemma": "Haluaisin palauttaa tämän",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "I’d like to return this",
+      "detail": {
+        "nuance": "You can add the reason: *se on väärää kokoa*, it is the wrong size. For most things ordered online the law gives a right to cancel. If a thing bought in a shop has no fault, it is up to the shop to take it back.",
+        "spoken": "Mä haluisin palauttaa tän",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluaisin palauttaa tämän.",
+            "spoken": "Mä haluisin palauttaa tän.",
+            "regional": null,
+            "gloss": "I’d like to return this."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluaisin palauttaa ___.",
+            "cue": "tämä",
+            "gloss": "I’d like to return this."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tämän",
+            "accept": [
+              "tämän"
+            ],
+            "reject": [
+              {
+                "text": "tätä",
+                "reason": "The whole thing goes back, so the object is total: *-n*."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluaisin palauttaa tämän.",
+                "spoken": "Mä haluisin palauttaa tän.",
+                "regional": null,
+                "gloss": "I’d like to return this."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se on väärää kokoa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It’s the wrong size.",
+            "accept": [
+              "It’s the wrong size."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Se on väärää kokoa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s the wrong size."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.valikoima",
+      "kind": "word",
+      "lemma": "valikoima",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "selection, range",
+      "detail": {
+        "nuance": "From *valikoida*, to pick out. What is chosen from is in the partitive plural: *valikoima juustoja*.",
+        "spoken": "valikoima",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "valikoiman"
+          },
+          {
+            "label": "partitive",
+            "form": "valikoimaa"
+          },
+          {
+            "label": "illative",
+            "form": "valikoimaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kaupassa on hyvä valikoima juustoja.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The shop has a good selection of cheeses."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tuote on poistunut ___.",
+            "cue": "valikoima",
+            "gloss": "The product is no longer stocked."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "valikoimasta",
+            "accept": [
+              "valikoimasta",
+              "valikoimista",
+              "valikoimastamme",
+              "valikoimistamme"
+            ],
+            "reject": [
+              {
+                "text": "valikoimassa",
+                "reason": "This is where the product was. *Poistua* asks *mistä*."
+              }
+            ],
+            "lemma": "valikoima",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*valikoima*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuote on poistunut valikoimasta.",
+                "spoken": "Tätä ei enää myydä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The product is no longer stocked."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "valikoima",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "selection, range",
+            "accept": [
+              "selection, range"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaupassa on hyvä valikoima juustoja.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The shop has a good selection of cheeses."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.sovituskoppi",
+      "kind": "word",
+      "lemma": "sovituskoppi",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "fitting room",
+      "detail": {
+        "nuance": "*Koppi* is a small booth. A sign may also say *sovitushuone* or *sovitustilat*.",
+        "spoken": "sovituskoppi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sovituskopin"
+          },
+          {
+            "label": "partitive",
+            "form": "sovituskoppia"
+          },
+          {
+            "label": "illative",
+            "form": "sovituskoppiin"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Missä sovituskopit ovat?",
+            "spoken": "Missä sovituskopit on?",
+            "regional": null,
+            "gloss": "Where are the fitting rooms?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vein housut ___.",
+            "cue": "sovituskoppi",
+            "gloss": "I took the trousers into the fitting room."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sovituskoppiin",
+            "accept": [
+              "sovituskoppiin"
+            ],
+            "reject": [
+              {
+                "text": "sovituskopiin",
+                "reason": "The illative keeps the long *pp*."
+              }
+            ],
+            "lemma": "sovituskoppi",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sovituskoppi*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vein housut sovituskoppiin.",
+                "spoken": "Mä vein housut sovituskoppiin.",
+                "regional": null,
+                "gloss": "I took the trousers into the fitting room."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "sovituskoppi",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "fitting room",
+            "accept": [
+              "fitting room"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Missä sovituskopit ovat?",
+                "spoken": "Missä sovituskopit on?",
+                "regional": null,
+                "gloss": "Where are the fitting rooms?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.takuu",
+      "kind": "word",
+      "lemma": "takuu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "guarantee, warranty",
+      "detail": {
+        "nuance": "Given by the seller or the maker for a set time. The same word begins *takuuvuokra*, a rent deposit.",
+        "spoken": "takuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "takuun"
+          },
+          {
+            "label": "partitive",
+            "form": "takuuta"
+          },
+          {
+            "label": "illative",
+            "form": "takuuseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko puhelimessa vielä takuu?",
+            "spoken": "Onks puhelimessa vielä takuu?",
+            "regional": null,
+            "gloss": "Is the phone still under guarantee?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuuluuko korjaus ___?",
+            "cue": "takuu",
+            "gloss": "Is the repair covered by the guarantee?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "takuuseen",
+            "accept": [
+              "takuuseen"
+            ],
+            "reject": [
+              {
+                "text": "takuuhun",
+                "reason": "This ending is for words of one syllable, such as *puu*: *puuhun*, and for compounds that end in one. Other words that end in a long vowel usually take *-seen*."
+              }
+            ],
+            "lemma": "takuu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*takuu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuuluuko korjaus takuuseen?",
+                "spoken": "Kuuluuks korjaus takuuseen?",
+                "regional": null,
+                "gloss": "Is the repair covered by the guarantee?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "takuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "guarantee, warranty",
+            "accept": [
+              "guarantee, warranty"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko puhelimessa vielä takuu?",
+                "spoken": "Onks puhelimessa vielä takuu?",
+                "regional": null,
+                "gloss": "Is the phone still under guarantee?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.noutaa",
+      "kind": "word",
+      "lemma": "noutaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to collect, to pick up",
+      "detail": {
+        "nuance": "The word of messages and signs: *nouto* is collection. People say *hakea*.",
+        "spoken": "noutaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "noudan"
+          },
+          {
+            "label": "I, past",
+            "form": "noudin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Paketin voi noutaa huomenna.",
+            "spoken": "Paketin voi hakea huomenna.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The parcel can be collected tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ paketti viimeistään perjantaina.",
+            "cue": "noutaa, sinä",
+            "gloss": "Collect the parcel by Friday at the latest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nouda",
+            "accept": [
+              "nouda"
+            ],
+            "reject": [
+              {
+                "text": "nouta",
+                "reason": "The imperative has the weak grade: *t* becomes *d*."
+              },
+              {
+                "text": "noudat",
+                "reason": "This tells what you do. A request in a message is the imperative, without *-t*."
+              }
+            ],
+            "lemma": "noutaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*noutaa*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nouda paketti viimeistään perjantaina.",
+                "spoken": "Hae paketti viimeistään perjantaina.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Collect the parcel by Friday at the latest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "noutaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to collect, to pick up",
+            "accept": [
+              "to collect, to pick up"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paketin voi noutaa huomenna.",
+                "spoken": "Paketin voi hakea huomenna.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The parcel can be collected tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.pankkitunnukset",
+      "kind": "word",
+      "lemma": "pankkitunnukset",
+      "pos": "noun, plural",
+      "cefr": "B1.1",
+      "gloss": "online banking codes",
+      "detail": {
+        "nuance": "They open the online bank, and many public services accept them as proof of who you are. A bank never asks for them by phone or in a message.",
+        "spoken": "pankkitunnukset",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pankkitunnusten"
+          },
+          {
+            "label": "partitive",
+            "form": "pankkitunnuksia"
+          },
+          {
+            "label": "illative",
+            "form": "pankkitunnuksiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kirjaudu sisään pankkitunnuksilla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Log in with your online banking codes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirjaudu sisään ___.",
+            "cue": "pankkitunnukset",
+            "gloss": "Log in with your online banking codes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pankkitunnuksilla",
+            "accept": [
+              "pankkitunnuksilla",
+              "pankkitunnuksillasi"
+            ],
+            "reject": [
+              {
+                "text": "pankkitunnuksissa",
+                "reason": "What you use to do something is in *-lla*."
+              }
+            ],
+            "lemma": "pankkitunnus",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "plural"
+            },
+            "form": "*pankkitunnus*, adessive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kirjaudu sisään pankkitunnuksilla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Log in with your online banking codes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.viitenumero",
+      "kind": "word",
+      "lemma": "viitenumero",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "reference number",
+      "detail": {
+        "nuance": "The row of figures on a bill that tells the receiver what the payment is for. You type it in instead of a message, *viesti*.",
+        "spoken": "viitenumero",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "viitenumeron"
+          },
+          {
+            "label": "partitive",
+            "form": "viitenumeroa"
+          },
+          {
+            "label": "illative",
+            "form": "viitenumeroon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laskussa ei ole viitenumeroa.",
+            "spoken": "Laskussa ei oo viitenumeroa.",
+            "regional": null,
+            "gloss": "There’s no reference number on the bill."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laskussa ei ole ___.",
+            "cue": "viitenumero",
+            "gloss": "There’s no reference number on the bill."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viitenumeroa",
+            "accept": [
+              "viitenumeroa"
+            ],
+            "reject": [
+              {
+                "text": "viitenumero",
+                "reason": "After *ei ole* the thing that is missing is in the partitive."
+              }
+            ],
+            "lemma": "viitenumero",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*viitenumero*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laskussa ei ole viitenumeroa.",
+                "spoken": "Laskussa ei oo viitenumeroa.",
+                "regional": null,
+                "gloss": "There’s no reference number on the bill."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.erapaiva",
+      "kind": "word",
+      "lemma": "eräpäivä",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "due date",
+      "detail": {
+        "nuance": "The last day for paying a bill or returning a library book.",
+        "spoken": "eräpäivä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "eräpäivän"
+          },
+          {
+            "label": "partitive",
+            "form": "eräpäivää"
+          },
+          {
+            "label": "illative",
+            "form": "eräpäivään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maksa lasku viimeistään eräpäivänä.",
+            "spoken": "Maksa lasku viimestään eräpäivänä.",
+            "regional": null,
+            "gloss": "Pay the bill on the due date at the latest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksa lasku viimeistään ___.",
+            "cue": "eräpäivä",
+            "gloss": "Pay the bill on the due date at the latest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eräpäivänä",
+            "accept": [
+              "eräpäivänä"
+            ],
+            "reject": [
+              {
+                "text": "eräpäivällä",
+                "reason": "Days take *-nä*, as in *perjantaina* and *tänä päivänä*."
+              },
+              {
+                "text": "eräpäivään",
+                "reason": "Good Finnish with another word: *eräpäivään mennessä*, by the due date."
+              }
+            ],
+            "lemma": "eräpäivä",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*eräpäivä*, essive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksa lasku viimeistään eräpäivänä.",
+                "spoken": "Maksa lasku viimestään eräpäivänä.",
+                "regional": null,
+                "gloss": "Pay the bill on the due date at the latest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tunnusluku",
+      "kind": "word",
+      "lemma": "tunnusluku",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "PIN",
+      "detail": {
+        "nuance": "The word on card readers and cash machines. In speech also *pin-koodi*.",
+        "spoken": "tunnusluku",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tunnusluvun"
+          },
+          {
+            "label": "partitive",
+            "form": "tunnuslukua"
+          },
+          {
+            "label": "illative",
+            "form": "tunnuslukuun"
+          },
+          {
+            "label": "gradation",
+            "form": "k : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Unohdin korttini tunnusluvun.",
+            "spoken": "Mä unohdin mun kortin tunnusluvun.",
+            "regional": null,
+            "gloss": "I forgot the PIN of my card."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Unohdin korttini ___.",
+            "cue": "tunnusluku",
+            "gloss": "I forgot the PIN of my card."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnusluvun",
+            "accept": [
+              "tunnusluvun"
+            ],
+            "reject": [
+              {
+                "text": "tunnuslukun",
+                "reason": "In *luku* the *k* turns into *v* in a closed syllable: *luvun*."
+              },
+              {
+                "text": "tunnuslukua",
+                "reason": "Forgetting is complete here, so the object is total."
+              }
+            ],
+            "lemma": "tunnusluku",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tunnusluku*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Unohdin korttini tunnusluvun.",
+                "spoken": "Mä unohdin mun kortin tunnusluvun.",
+                "regional": null,
+                "gloss": "I forgot the PIN of my card."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tunnusluku",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "PIN",
+            "accept": [
+              "PIN"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Unohdin korttini tunnusluvun.",
+                "spoken": "Mä unohdin mun kortin tunnusluvun.",
+                "regional": null,
+                "gloss": "I forgot the PIN of my card."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.uusia",
+      "kind": "word",
+      "lemma": "uusia",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to renew",
+      "detail": {
+        "nuance": "Loans, a passport, a prescription, a season ticket. It looks the same as the partitive plural of *uusi*: *uusia kirjoja*, new books.",
+        "spoken": "uusia",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "uusin"
+          },
+          {
+            "label": "I, past",
+            "form": "uusin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Uusin lainat eilen.",
+            "spoken": "Mä uusin lainat eilen.",
+            "regional": null,
+            "gloss": "I renewed my loans yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lainat eilen.",
+            "cue": "uusia, minä",
+            "gloss": "I renewed my loans yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uusin",
+            "accept": [
+              "uusin"
+            ],
+            "reject": [
+              {
+                "text": "uudistin",
+                "reason": "This is from *uudistaa*, to reform or to modernise."
+              }
+            ],
+            "lemma": "uusia",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*uusia*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Uusin lainat eilen.",
+                "spoken": "Mä uusin lainat eilen.",
+                "regional": null,
+                "gloss": "I renewed my loans yesterday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Voiko lainat uusia verkossa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can the loans be renewed online?",
+            "accept": [
+              "Can the loans be renewed online?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voiko lainat uusia verkossa?",
+                "spoken": "Voiks lainat uusia netissä?",
+                "regional": null,
+                "gloss": "Can the loans be renewed online?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.virasto",
+      "kind": "word",
+      "lemma": "virasto",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "public office, government agency",
+      "detail": {
+        "nuance": "The place where officials work. The person who serves you is *virkailija*. *Viranomainen* is an authority: the office itself, or an official with the power to decide. An ordinary office is *toimisto*.",
+        "spoken": "virasto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "viraston"
+          },
+          {
+            "label": "partitive",
+            "form": "virastoa"
+          },
+          {
+            "label": "illative",
+            "form": "virastoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Soitin virastoon aamulla.",
+            "spoken": "Mä soitin virastoon aamulla.",
+            "regional": null,
+            "gloss": "I rang the office in the morning."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitin ___ aamulla.",
+            "cue": "virasto",
+            "gloss": "I rang the office in the morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "virastoon",
+            "accept": [
+              "virastoon"
+            ],
+            "reject": [
+              {
+                "text": "virastolle",
+                "reason": "A person you ring is in *-lle*. A place or an office is usually in the illative: *soitin virastoon*."
+              },
+              {
+                "text": "virastossa",
+                "reason": "This would be where you were when you rang."
+              }
+            ],
+            "lemma": "virasto",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*virasto*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitin virastoon aamulla.",
+                "spoken": "Mä soitin virastoon aamulla.",
+                "regional": null,
+                "gloss": "I rang the office in the morning."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "virasto",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "public office, government agency",
+            "accept": [
+              "public office, government agency"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitin virastoon aamulla.",
+                "spoken": "Mä soitin virastoon aamulla.",
+                "regional": null,
+                "gloss": "I rang the office in the morning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.onko-isompana",
+      "kind": "phrase",
+      "lemma": "Onko tätä isompana?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Do you have this in a bigger size?",
+      "detail": {
+        "nuance": "Size and colour stand in *-na*: *pienempänä*, smaller, *mustana*, in black. The thing itself is in the partitive.",
+        "spoken": "Onks tätä isompana?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko tätä isompana?",
+            "spoken": "Onks tätä isompana?",
+            "regional": null,
+            "gloss": "Do you have this in a bigger size?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Onko tätä isompana?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do you have this in a bigger size?",
+            "accept": [
+              "Do you have this in a bigger size?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tätä isompana?",
+                "spoken": "Onks tätä isompana?",
+                "regional": null,
+                "gloss": "Do you have this in a bigger size?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko tätä ___?",
+            "cue": "musta",
+            "gloss": "Do you have this in black?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mustana",
+            "accept": [
+              "mustana"
+            ],
+            "reject": [
+              {
+                "text": "mustassa",
+                "reason": "English says ‘in black’, but the form in which a thing is sold is in *-na*."
+              },
+              {
+                "text": "mustaa",
+                "reason": "This agrees with *tätä* and would ask whether there is any of ‘this black’. ‘In black’ is *-na*."
+              }
+            ],
+            "lemma": "musta",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*musta*, essive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tätä mustana?",
+                "spoken": "Onks tätä mustana?",
+                "regional": null,
+                "gloss": "Do you have this in black?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tilapaisesti-loppu",
+      "kind": "phrase",
+      "lemma": "tilapäisesti loppu",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "temporarily out of stock",
+      "detail": {
+        "nuance": "A note on an empty shelf or a web page. *Loppu* here means that there is none left. *Loppuunmyyty*, sold out, is also said of concerts.",
+        "spoken": "tilapäisesti loppu",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tuote on tilapäisesti loppu.",
+            "spoken": "Tää on just nyt loppu.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The product is temporarily out of stock."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tilapäisesti loppu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "temporarily out of stock",
+            "accept": [
+              "temporarily out of stock"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuote on tilapäisesti loppu.",
+                "spoken": "Tää on just nyt loppu.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The product is temporarily out of stock."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tuote on ___ loppu.",
+            "cue": "tilapäinen",
+            "gloss": "The product is temporarily out of stock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tilapäisesti",
+            "accept": [
+              "tilapäisesti"
+            ],
+            "reject": [
+              {
+                "text": "tilapäinen",
+                "reason": "This is the adjective, for a noun: *tilapäinen osoite*, a temporary address. Here you need the adverb in *-sti*."
+              }
+            ],
+            "lemma": "tilapäinen",
+            "features": {
+              "SIJAMUOTO": "kerrontosti"
+            },
+            "form": "*tilapäinen*, adverb in *-sti*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuote on tilapäisesti loppu.",
+                "spoken": "Tää on just nyt loppu.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The product is temporarily out of stock."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.viallinen",
+      "kind": "word",
+      "lemma": "viallinen",
+      "pos": "adjective",
+      "cefr": "B1.2",
+      "gloss": "faulty, defective",
+      "detail": {
+        "nuance": "From *vika*, a fault, whose *k* drops: *vian*. A machine that is out of order has the sign *epäkunnossa*.",
+        "spoken": "viallinen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "viallisen"
+          },
+          {
+            "label": "partitive",
+            "form": "viallista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laturi oli viallinen.",
+            "spoken": "Laturi oli viallinen.",
+            "regional": null,
+            "gloss": "The charger was faulty."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain rahat takaisin ___ laturista.",
+            "cue": "viallinen",
+            "gloss": "I got my money back for a faulty charger."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viallisesta",
+            "accept": [
+              "viallisesta"
+            ],
+            "reject": [
+              {
+                "text": "viallisen",
+                "reason": "The adjective takes the same case as its noun, *laturista*."
+              }
+            ],
+            "lemma": "viallinen",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*viallinen*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain rahat takaisin viallisesta laturista.",
+                "spoken": "Mä sain rahat takas viallisesta laturista.",
+                "regional": null,
+                "gloss": "I got my money back for a faulty charger."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.saapumisilmoitus",
+      "kind": "word",
+      "lemma": "saapumisilmoitus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "notice of arrival",
+      "detail": {
+        "nuance": "The message that a parcel has come: where it is, how long it is kept, and the code for collecting it.",
+        "spoken": "saapumisilmotus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "saapumisilmoituksen"
+          },
+          {
+            "label": "partitive",
+            "form": "saapumisilmoitusta"
+          },
+          {
+            "label": "illative",
+            "form": "saapumisilmoitukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sain saapumisilmoituksen tekstiviestillä.",
+            "spoken": "Mä sain saapumisilmotuksen tekstarilla.",
+            "regional": null,
+            "gloss": "I got the notice of arrival as a text message."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "saapumisilmoitus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "notice of arrival",
+            "accept": [
+              "notice of arrival"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain saapumisilmoituksen tekstiviestillä.",
+                "spoken": "Mä sain saapumisilmotuksen tekstarilla.",
+                "regional": null,
+                "gloss": "I got the notice of arrival as a text message."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain saapumisilmoituksen ___.",
+            "cue": "tekstiviesti",
+            "gloss": "I got the notice of arrival as a text message."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tekstiviestillä",
+            "accept": [
+              "tekstiviestillä",
+              "tekstiviestinä"
+            ],
+            "reject": [
+              {
+                "text": "tekstiviestissä",
+                "reason": "Good Finnish, ‘in a text message’. The gloss is about the means, which is *-llä*."
+              }
+            ],
+            "lemma": "tekstiviesti",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tekstiviesti*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sain saapumisilmoituksen tekstiviestillä.",
+                "spoken": "Mä sain saapumisilmotuksen tekstarilla.",
+                "regional": null,
+                "gloss": "I got the notice of arrival as a text message."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.tunnistautua",
+      "kind": "word",
+      "lemma": "tunnistautua",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to identify oneself, to prove one’s identity",
+      "detail": {
+        "nuance": "The word on the login page of an official service. *Tunnistaa* is to recognise somebody else.",
+        "spoken": "tunnistautua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tunnistaudun"
+          },
+          {
+            "label": "I, past",
+            "form": "tunnistauduin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tunnistauduin pankkitunnuksilla.",
+            "spoken": "Mä tunnistauduin pankkitunnuksilla.",
+            "regional": null,
+            "gloss": "I identified myself with my banking codes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ pankkitunnuksilla.",
+            "cue": "tunnistautua, minä",
+            "gloss": "I identified myself with my banking codes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnistauduin",
+            "accept": [
+              "tunnistauduin"
+            ],
+            "reject": [
+              {
+                "text": "tunnistautuin",
+                "reason": "*-in* closes the syllable, so *t* becomes *d*."
+              },
+              {
+                "text": "tunnistaudun",
+                "reason": "This is the present. The gloss is in the past."
+              },
+              {
+                "text": "tunnistin",
+                "reason": "This is from *tunnistaa*, to recognise somebody or something."
+              }
+            ],
+            "lemma": "tunnistautua",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*tunnistautua*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tunnistauduin pankkitunnuksilla.",
+                "spoken": "Mä tunnistauduin pankkitunnuksilla.",
+                "regional": null,
+                "gloss": "I identified myself with my banking codes."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tunnistautua",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to identify oneself, to prove one’s identity",
+            "accept": [
+              "to identify oneself, to prove one’s identity"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tunnistauduin pankkitunnuksilla.",
+                "spoken": "Mä tunnistauduin pankkitunnuksilla.",
+                "regional": null,
+                "gloss": "I identified myself with my banking codes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.henkilollisyystodistus",
+      "kind": "word",
+      "lemma": "henkilöllisyystodistus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "proof of identity, ID",
+      "detail": {
+        "nuance": "A passport or an identity card, for instance. In speech nearly everybody says *henkkarit*, in the plural.",
+        "spoken": "henkkarit",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "henkilöllisyystodistuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "henkilöllisyystodistusta"
+          },
+          {
+            "label": "illative",
+            "form": "henkilöllisyystodistukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko sinulla henkilöllisyystodistus mukana?",
+            "spoken": "Onks sulla henkkarit mukana?",
+            "regional": null,
+            "gloss": "Do you have your ID with you?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "henkilöllisyystodistus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "proof of identity, ID",
+            "accept": [
+              "proof of identity, ID"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko sinulla henkilöllisyystodistus mukana?",
+                "spoken": "Onks sulla henkkarit mukana?",
+                "regional": null,
+                "gloss": "Do you have your ID with you?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ei ole ___ mukana.",
+            "cue": "henkilöllisyystodistus",
+            "gloss": "I don’t have my ID with me."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "henkilöllisyystodistusta",
+            "accept": [
+              "henkilöllisyystodistusta",
+              "henkilöllisyystodistustani"
+            ],
+            "reject": [
+              {
+                "text": "henkilöllisyystodistus",
+                "reason": "After *ei ole* the thing you lack is in the partitive."
+              },
+              {
+                "text": "henkkareita",
+                "reason": "Good spoken Finnish. The card asks for the official word."
+              }
+            ],
+            "lemma": "henkilöllisyystodistus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*henkilöllisyystodistus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla ei ole henkilöllisyystodistusta mukana.",
+                "spoken": "Mulla ei oo henkkareita mukana.",
+                "regional": null,
+                "gloss": "I don’t have my ID with me."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.shopping.asioida",
+      "kind": "word",
+      "lemma": "asioida",
+      "pos": "verb, type 2",
+      "cefr": "B1.2",
+      "gloss": "to do business, to deal with an office or a shop",
+      "detail": {
+        "nuance": "From *asia*, a matter. For everything you do as a customer: asking, paying, handing in papers.",
+        "spoken": "asioida",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "asioin"
+          },
+          {
+            "label": "I, past",
+            "form": "asioin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voiko täällä asioida englanniksi?",
+            "spoken": "Voiks täällä asioida englanniks?",
+            "regional": null,
+            "gloss": "Can I be served in English here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voiko täällä ___ englanniksi?",
+            "cue": "asia, verbi",
+            "gloss": "Can I be served in English here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asioida",
+            "accept": [
+              "asioida"
+            ],
+            "reject": [
+              {
+                "text": "puhua",
+                "reason": "Good Finnish, ‘to speak’. The card asks for the verb made from *asia*."
+              }
+            ],
+            "lemma": "asioida",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*asioida*, A-infinitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voiko täällä asioida englanniksi?",
+                "spoken": "Voiks täällä asioida englanniks?",
+                "regional": null,
+                "gloss": "Can I be served in English here?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "asioida",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to do business, to deal with an office or a shop",
+            "accept": [
+              "to do business, to deal with an office or a shop"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voiko täällä asioida englanniksi?",
+                "spoken": "Voiks täällä asioida englanniks?",
+                "regional": null,
+                "gloss": "Can I be served in English here?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

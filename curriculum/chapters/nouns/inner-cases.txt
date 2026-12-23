@@ -1,0 +1,161 @@
+key: fi.nouns.inner-cases
+read: yes
+idea: Finnish asks three questions about any place: where you are, where you come from and where you are going. For the inside of something the answers are *-ssa*, *-sta* and the illative. Where English lets the verb show the direction, as in ‘put it in the cupboard’, Finnish shows it on the noun, so putting takes ‘into’ and never plain ‘in’.
+confused: fi.nouns.outer-cases | The same three questions for surfaces, open places and people, with *-lla*, *-lta* and *-lle*.
+confused: fi.rections.from | There a verb asks for *-sta* with no idea of place: *pidän kahvista*.
+confused: fi.rections.to | There a verb asks for the illative with no idea of place.
+confused: fi.sounds.grammatical-length | The long vowel is what separates *kouluun*, ‘to school’, from *koulun*, ‘of the school’.
+
+== In, out of, into
+*-ssa* is ‘in’, *-sta* is ‘out of’ or ‘from’, and the illative is ‘into’ or ‘to’. The first two go on the stem of the genitive, so a *k*, *p* or *t* that weakens in *kaapin* is weak in *kaapissa* and *kaapista* too. The illative keeps the strong grade: *kaappiin*. In words with front vowels the endings are *-ssä* and *-stä*. Most towns and countries take these cases, *Turussa*, *Suomessa*, but some take *-lla*: *Tampereella*.
+table: Three directions
+| Basic form | In | Out of | Into | Meaning (en)
+| kaappi | kaapi|ssa | kaapi|sta | kaappi|in | cupboard
+| koulu | koulu|ssa | koulu|sta | koulu|un | school
+| Turku | Turu|ssa | Turu|sta | Turku|un | Turku
+| Suomi | Suome|ssa | Suome|sta | Suome|en | Finland
+| huone | huonee|ssa | huonee|sta | huonee|seen | room
+| koti | koto|na | koto|a | koti|in | home
+ex: Lautaset ovat kaapissa. | Lautaset on kaapissa. | The plates are in the cupboard.
+ex: Laitan lautaset kaappiin. | Mä laitan lautaset kaappiin. | I’ll put the plates in the cupboard.
+
+== The three illatives
+The illative has three shapes, and the stem decides. After one short vowel, that vowel is doubled and *-n* added: *koulu-*, *kouluun*. A word of one syllable that ends in a long vowel or a diphthong takes *h*, its last vowel again and *n*: *maa*, *maahan*; *työ*, *työhön*. A compound follows its last part: *heinäkuu*, *heinäkuuhun*. A longer stem that ends in a long vowel takes *-seen*: *huonee-*, *huoneeseen*. Words such as *radio* and *asia* end in two separate vowels, so they go with the first group: *radioon*, *asiaan*.
+table: Which ending the stem takes
+| Stem ends in (en) | Basic form | Illative | Meaning (en)
+| one short vowel | kauppa | kauppa|an | shop
+| one short vowel | nimi (nime-) | nime|en | name
+| two separate vowels | asia | asia|an | matter
+| long vowel, one syllable | maa | maa|han | ground, country
+| long vowel, one syllable | tee | tee|hen | tea
+| diphthong, one syllable | työ | työ|hön | work
+| long vowel, longer stem | huone (huonee-) | huonee|seen | room
+| long vowel, longer stem | Espoo | Espoo|seen | Espoo
+ex: Laitatko maitoa teehen? | Laitatsä maitoo teehen? | Do you put milk in your tea?
+ex: Muutamme Espooseen. | Me muutetaan Espooseen. | We’re moving to Espoo.
+
+== Not only for rooms
+The same cases serve for time, for topics and for things in close contact. Months are ‘in’ a month with *-ssa*. What a story or a conversation is about takes *-sta*. What you wear on the head, hand or foot is ‘in’ that part of the body.
+table: Some other uses
+| Use (en) | Example | Meaning (en)
+| months | heinäkuu|ssa | in July
+| time needed | tunni|ssa | within an hour
+| from one time to another | aamu|sta ilta|an | from morning to evening
+| topic | kertoa soda|sta | to tell about the war
+| material | puu|sta | out of wood
+| what is worn | hattu pää|ssä | with a hat on
+ex: Kirja kertoo sodasta. | - | The book is about the war.
+
+# kaappi | kaappi | word | noun | A1.1 | cupboard, wardrobe
+nuance: Any cupboard. The fridge is *jääkaappi*, ‘ice cupboard’.
+forms: genitive = kaapin; partitive = kaappia; illative = kaappiin
+ex: Lautaset ovat kaapissa. | Lautaset on kaapissa. | The plates are in the cupboard.
+ex: Laitan lautaset kaappiin. | Mä laitan lautaset kaappiin. | I’ll put the plates in the cupboard.
+ex: Otan lautaset kaapista. | Mä otan lautaset kaapista. | I’ll take the plates out of the cupboard.
+> typed | Lautaset ovat ___. | kaapissa | kaappi
+no: kaappissa = The *-ssa* closes the syllable, so *pp* weakens to *p*.
+no: kaapilla = This is ‘at the cupboard’, for someone standing beside it.
+rule: Where something is: *-ssa* on the stem of the genitive, *kaapi-*.
+vs: kaapissa | in the cupboard | kaapista | out of the cupboard
+> typed | Laitan lautaset ___. | kaappiin | kaappi
+no: kaapissa = The plates end up in the cupboard, but putting is movement, so Finnish says ‘into’.
+no: kaapiin = The illative keeps the strong grade, *pp*.
+rule: *Laittaa*, ‘to put’, asks *mihin*, ‘into what’. English ‘in’ hides the difference.
+vs: Laitan kaappiin. | I’ll put it in the cupboard. | Se on kaapissa. | It’s in the cupboard.
+> typed | Otan lautaset ___. | kaapista | kaappi
+no: kaappista = The *-sta* closes the syllable, so *pp* weakens to *p*.
+rule: Where something comes from: *-sta*, with the same stem as *-ssa*.
+vs: kaapista | out of the cupboard | kaappiin | into the cupboard
+
+# koulu | koulu | word | noun | A1.1 | school
+nuance: *Koulussa* is ‘at school’, both for being in the building and for being a pupil.
+forms: genitive = koulun; partitive = koulua; illative = kouluun
+ex: Lapset menevät kouluun. | Lapset menee kouluun. | The children are going to school.
+> typed | Lapset menevät ___. | kouluun | koulu
+no: koulun = With a short *u* this is the genitive, ‘of the school’.
+no: koulussa = This is where they are, not where they are going.
+rule: After one short vowel the illative doubles the vowel and adds *-n*. The length is the only thing that separates it from the genitive.
+vs: kouluun | to school | koulun | of the school
+
+# tee | tee | word | noun | A1.1 | tea
+nuance: The same form is ‘do’, a command from *tehdä*.
+forms: genitive = teen; partitive = teetä; illative = teehen
+ex: Laitatko maitoa teehen? | Laitatsä maitoo teehen? | Do you put milk in your tea?
+> typed | Laitatko maitoa ___? | teehen / teehesi | tee
+no: teeseen = *-seen* is for longer stems, such as *huonee-*. *Tee* has one syllable.
+no: teen = This is the genitive, and also ‘I do’.
+rule: A word of one syllable with a long vowel or a diphthong takes *h*, the last vowel and *-n*: *teehen*, *maahan*, *suuhun*, *työhön*.
+vs: tee : teehen | one syllable | huone : huoneeseen | longer stem | remark
+
+# huoneeseen | huone | concept | - | A1.2 | The illative in -seen
+nuance: Nearly all words in *-e* have a long *ee* in the stem, and their illative is of this kind. The few with a short *e* are not: *nukke : nukkeen*, *kolme : kolmeen*.
+ex: Vien laukut huoneeseen. | Mä vien laukut huoneeseen. | I’ll take the bags to the room.
+> typed | Vien laukut ___. | huoneeseen | huone
+no: huoneen = This is the genitive, ‘of the room’.
+no: huoneehen = The type with *h* is for words of one syllable.
+rule: A stem of more than one syllable that ends in a long vowel takes *-seen*.
+vs: huone : huoneeseen | room | perhe : perheeseen | family
+
+# espoo | Espoo | word | name | A1.2 | Espoo, the city west of Helsinki
+nuance: Finnish place names decline like other words. *Porvoo* goes the same way.
+forms: genitive = Espoon; partitive = Espoota; illative = Espooseen
+ex: Muutamme Espooseen. | Me muutetaan Espooseen. | We’re moving to Espoo.
+> typed | Muutamme ___. | Espooseen | Espoo
+no: Espoohon = The type with *h* is for words of one syllable, and *Espoo* has two.
+no: Espoossa = This is ‘in Espoo’. Moving takes ‘into’.
+rule: *Espoo* has two syllables and ends in a long vowel, so it takes *-seen*.
+vs: Espooseen | to Espoo | Turkuun | to Turku
+
+# turku | Turku | word | name | A1.2 | Turku, a city on the south-west coast
+nuance: *Rk* weakens to *r*, so the name changes shape: *Turku*, *Turussa*.
+forms: genitive = Turun; partitive = Turkua; illative = Turkuun
+ex: Olen kotoisin Turusta. | Mä oon kotosin Turusta. | I’m from Turku.
+> typed | Olen kotoisin ___. | Turusta | Turku
+no: Turkusta = Place names have gradation too: *rk* weakens to *r* before *-sta*.
+no: Turussa = This is ‘in Turku’. *Kotoisin* asks *mistä*, ‘from where’.
+rule: *Kotoisin*, ‘originally from’, is followed by the ‘from’ case of the place.
+vs: Olen kotoisin Turusta. | I’m from Turku. | Tulen Turusta. | I’m coming from Turku.
+
+# topic | sota | word | noun | A2.1 | war
+nuance: The ending *-sta* is also ‘about’ with verbs of telling and talking.
+forms: genitive = sodan; partitive = sotaa; illative = sotaan
+ex: Kirja kertoo sodasta. | - | The book is about the war.
+> typed | Kirja kertoo ___. | sodasta | sota
+no: sotasta = The *-sta* closes the syllable, so *t* weakens to *d*.
+no: sotaa = *Kertoa* takes the topic in *-sta*.
+rule: The topic of telling, talking and reading is in *-sta*.
+vs: Kirja kertoo sodasta. | The book is about the war. | Hän palasi sodasta. | He or she came back from the war.
+
+# heinakuu | heinäkuu | word | noun | A1.2 | July
+nuance: All twelve months end in *kuu*, ‘moon, month’, and are written with a small letter.
+forms: genitive = heinäkuun; partitive = heinäkuuta; illative = heinäkuuhun
+ex: Loma alkaa heinäkuussa. | - | The holiday starts in July.
+> typed | Loma alkaa ___. | heinäkuussa | heinäkuu
+no: heinäkuuna = The form in *-na* is for days: *maanantaina*.
+no: heinäkuulla = Times of day take *-lla*, *aamulla*. Months take *-ssa*.
+rule: Months take *-ssa*, weekdays *-na* and times of day *-lla*.
+vs: heinäkuussa | in July | maanantaina | on Monday
+
+# koti | koti | word | noun | A1.1 | home
+nuance: Being at home has forms of its own: *kotona*, *kotoa*, *kotiin*. The regular *kodissa* is about a home as a building or a household.
+forms: genitive = kodin; partitive = kotia; illative = kotiin
+ex: Olen illalla kotona. | Mä oon illalla kotona. | I’ll be at home in the evening.
+> typed | Olen illalla ___. | kotona | koti
+lemma: koto
+form: *koti*, ‘at home’
+no: kodissa = This is ‘in a home’, as in *jokaisessa kodissa*, ‘in every home’. Being at home is *kotona*.
+no: kotiin = This is ‘to home’, for going or coming.
+rule: *Kotona* is an old form in *-na*, from a time when that ending meant ‘in’ or ‘at’. The same ending is in *ulkona* and *kaukana*.
+vs: kotona | at home | kotiin | home, as a direction
+> flip | Lähden kotoa kahdeksalta. | I leave home at eight.
+rule: *Kotoa* is ‘from home’, an old partitive that meant ‘from’.
+vs: kotoa | from home | kotona | at home
+ex: Lähden kotoa kahdeksalta. | Mä lähen kotoo kaheksalta. | I leave home at eight.
+
+# worn | pää | word | noun | A1.2 | head
+nuance: Also the end of something: *kadun päässä*, ‘at the end of the street’.
+forms: genitive = pään; partitive = päätä; illative = päähän
+ex: Hänellä on hattu päässä. | Sillä on hattu päässä. | He or she is wearing a hat.
+> flip | Hänellä on hattu päässä. | He or she is wearing a hat.
+rule: A hat is ‘in the head’, gloves are ‘in the hand’, *kädessä*, and shoes ‘in the foot’, *jalassa*. Other clothes are *päällä*, ‘on’.
+vs: hattu päässä | with a hat on | takki päällä | with a coat on

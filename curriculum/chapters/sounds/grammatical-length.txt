@@ -1,0 +1,128 @@
+key: fi.sounds.grammatical-length
+read: yes
+idea: Length also does the work of an ending. *Suomen* is ‘of Finland’ and *Suomeen* is ‘to Finland’, and all that separates them is one long vowel. Such a vowel is at the end of the word, where English speakers tend to let sounds fade. If you do not hear it, you miss who acts, where someone is going, or how much is meant.
+confused: fi.sounds.length | There length tells one word from another, *tuli* and *tuuli*. Here it tells two forms of the same word apart.
+confused: fi.nouns.inner-cases | When to use the illative is explained there. This chapter is about hearing and saying it.
+confused: fi.spoken.vowels | In speech *kahvia* can be *kahvii*, a long vowel that comes from two different ones.
+
+== Three places where a long vowel is the ending
+Many words end in one short vowel. Making it longer, alone or with an *-n*, gives three very common forms. The illative says ‘to’ or ‘into’. The third person says ‘he, she or it’. The partitive of words in *-a* and *-ä* says ‘some’ or marks an object that is not whole.
+table: Short and long
+| Short | What it is (en) | Long | What it is (en)
+| Suomen | of Finland | Suomeen | to Finland
+| koulun | of the school | kouluun | to school
+| puhu | after ei: not speak | puhuu | he or she speaks
+| tule | come! | tulee | he or she comes
+| kala | a fish | kalaa | some fish
+| kylän | of the village | kylään | to the village
+ex: Hän ei puhu paljon, mutta hän puhuu hyvin. | Se ei puhu paljon, mut se puhuu hyvin. | He or she doesn’t speak much, but speaks well.
+
+== When the vowel is already long
+A word that ends in a long vowel or a diphthong has nothing left to lengthen, so the illative has another shape. One-syllable words take *-h-*, the same vowel and *-n*: *maa : maahan*, *työ : työhön*. Longer ones take *-seen*: *Espooseen*, *huoneeseen*. A verb stem that already ends in a long vowel or a diphthong does not change: *hän syö*, *hän ui*.
+ex: Bussi menee Espooseen. | - | The bus goes to Espoo.
+
+== Hearing it
+The stress stays on the first syllable, so the long vowel at the end is not louder, only longer. Give it its full time when you speak. In *kouluun* the second syllable lasts as long as the first, although it is weaker.
+ex: Lapset menevät kouluun. | Lapset menee kouluun. | The children are going to school.
+
+# suomeen | Suomi | word | proper noun | A1.3 | Finland
+nuance: *Suomi* without a capital is the language.
+forms: genitive = Suomen; partitive = Suomea; illative = Suomeen
+ex: Muutin Suomeen. | Mä muutin Suomeen. | I moved to Finland.
+> typed | Muutin ___. | Suomeen | Suomi
+no: Suomen = With one *e* this is ‘of Finland’, or ‘Finnish’ as in *Suomen kesä*.
+no: Suomessa = This is ‘in Finland’. Moving goes ‘to’ a place.
+rule: The illative makes the last vowel long before *-n*: *Suome-*, *Suomeen*.
+vs: Suomeen | to Finland | Suomen | of Finland
+> listen | Which word is it? | Suomen
+options: Suomen; Suomeen
+lang: en
+rule: One short *e* before the *-n*: the genitive.
+vs: Suomen | of Finland | Suomeen | to Finland
+ex: Suomen kesä on lyhyt. | - | The Finnish summer is short.
+
+# kouluun | koulu | word | noun | A1.3 | school
+forms: genitive = koulun; partitive = koulua; illative = kouluun
+ex: Lapset menevät kouluun. | Lapset menee kouluun. | The children are going to school.
+> typed | Lapset menevät ___. | kouluun | koulu
+no: koulun = With one *u* before the *-n* this is ‘of the school’.
+no: koulussa = This is ‘at school’. *Mennä* needs the ending for ‘to’.
+rule: A diphthong and a long vowel in one word, and both get their full time: *-ou-* and then *uu*.
+vs: kouluun | to school | koulun piha | the school yard
+> listen | Which word is it? | kouluun
+options: koulun; kouluun
+lang: en
+rule: The last vowel is long, so somebody is on the way there.
+vs: kouluun | to school | koulun | of the school
+
+# puhuu | puhua | concept | - | A1.3 | he or she speaks; not speak
+ex: Hän puhuu suomea. | Se puhuu suomee. | He or she speaks Finnish.
+> typed | Hän ___ suomea. | puhuu | puhua
+no: puhu = With a short *u* this follows *ei*, or it is a command.
+rule: The third person has no consonant ending. The long vowel is the ending.
+vs: hän puhuu | he or she speaks | hän ei puhu | he or she doesn’t speak
+
+> typed | Hän ei ___ suomea. | puhu | puhua
+no: puhuu = After *ei* the verb has no personal ending, so the vowel is short.
+rule: The person is already in *ei*. What follows is the bare stem, with a short vowel.
+vs: ei puhu | doesn’t speak | puhuu | speaks
+form: *puhua*, after the negative verb
+ex: Hän ei puhu suomea. | Se ei puhu suomee. | He or she doesn’t speak Finnish.
+
+# tulee | tulla | concept | - | A1.3 | comes; come!
+ex: Bussi tulee. | - | The bus is coming.
+> typed | Varo, bussi ___! | tulee | tulla
+no: tule = With a short *e* this is a command: ‘come’.
+no: tuli = This is the past: the bus came.
+rule: The long *ee* at the end is the whole difference between a statement and a command.
+vs: Bussi tulee. | The bus is coming. | Tule tänne! | Come here!
+ex: Varo, bussi tulee! | - | Watch out, there’s a bus coming!
+> flip | Tule ajoissa! | Come on time!
+rule: A short *e*: the command to one person.
+vs: Tule! | Come! | Hän tulee. | He or she is coming.
+ex: Tule ajoissa! | Tuu ajoissa! | Come on time!
+
+# kalaa | kala | word | noun | A1.2 | fish
+nuance: The partitive of words in *-a* is one more *a*: *pizzaa*, *kanaa*, *omenaa*.
+forms: genitive = kalan; partitive = kalaa; illative = kalaan
+ex: Syömme usein kalaa. | Me syödään usein kalaa. | We often eat fish.
+> typed | Syömme usein ___. | kalaa | kala
+no: kala = With a short *a* this is the basic form: ‘a fish’, as a subject.
+no: kalan = This is one whole fish.
+rule: Fish as food, with no set amount, is in the partitive. After *-a* the partitive ending is one more *a*.
+vs: kalaa | some fish | kala | a fish
+> listen | Which word is it? | kalaa
+options: kala; kalaa
+lang: en
+rule: The last vowel is long, so it is an amount and not one fish.
+vs: kalaa | some fish | kala | a fish
+
+# espooseen | Espoo | word | proper noun | A1.3 | Espoo, a city beside Helsinki
+forms: genitive = Espoon; partitive = Espoota; illative = Espooseen
+ex: Bussi menee Espooseen. | - | The bus goes to Espoo.
+> typed | Bussi menee ___. | Espooseen | Espoo
+no: Espoon = This is ‘of Espoo’. The *oo* is long already, so it cannot show ‘to’.
+no: Espoossa = This is ‘in Espoo’. The bus is on its way there.
+rule: A longer word that ends in a long vowel takes *-seen*: *Espooseen*, *Porvooseen*.
+vs: Espooseen | long vowel already there | Turkuun | short vowel made long | remark
+
+# maahan | maa | word | noun | A1.3 | ground, earth; country
+nuance: *Maalla* is ‘in the countryside’, and *maassa* is ‘on the ground’ or ‘in the country’.
+forms: genitive = maan; partitive = maata; illative = maahan
+ex: Puhelin putosi maahan. | Puhelin putos maahan. | The phone fell on the ground.
+> typed | Puhelin putosi ___. | maahan | maa
+no: maaan = Finnish does not write three of the same vowel in a row. The *h* comes in between.
+no: maassa = This is ‘on the ground’, for something already there. Falling goes ‘to’.
+rule: A word of one syllable takes *-h-*, its own vowel and *-n*: *maahan*, *työhön*, *suuhun*.
+vs: maahan | to the ground | maan | of the ground
+is: sisatulento
+
+# kylaan | kylä | word | noun | A1.3 | village; a visit
+nuance: *Tulla kylään* is a fixed phrase: to come and visit someone at home.
+forms: genitive = kylän; partitive = kylää; illative = kylään
+ex: Tulkaa meille kylään! | - | Come and visit us!
+> typed | Tulkaa meille ___! | kylään | kylä
+no: kylän = With one *ä* this is ‘of the village’.
+no: kylässä = This is ‘on a visit’, for being there. *Tulla* needs ‘to’.
+rule: The illative again, from *kylä*: a long *ää* and *-n*.
+vs: tulla kylään | to come for a visit | olla kylässä | to be visiting

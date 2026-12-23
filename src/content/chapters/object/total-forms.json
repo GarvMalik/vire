@@ -1,0 +1,1138 @@
+{
+  "key": "fi.object.total-forms",
+  "domain": "object",
+  "title": "The forms of the total object",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "You have decided that the object is total. Its shape now depends on two things. One is what it is: a single thing, several things, a person or a number. The other is whether the verb has a subject of its own to agree with. If it has, a single thing takes *-n*. If it has none, there is nothing to be confused with the object, and the *-n* stays away.",
+    "sections": [
+      {
+        "heading": "What the object is",
+        "text": "Only a singular word takes *-n*, and an adjective or *yksi* before it takes it too. Plurals end in *-t* in every kind of sentence. So do the personal pronouns and *kuka*: *hänet*, *kenet*. *Se* behaves like a noun, *sen*, and *ne* does not change at all. After a number above one, the number stays bare and the noun is in the partitive singular. Things that come in pairs are different: *kahdet kengät*, ‘two pairs of shoes’.",
+        "examples": [
+          {
+            "standard": "Ostin uuden takin.",
+            "spoken": "Mä ostin uuden takin.",
+            "regional": null,
+            "gloss": "I bought a new coat."
+          },
+          {
+            "standard": "Kenet kutsuit?",
+            "spoken": "Kenet sä kutsuit?",
+            "regional": null,
+            "gloss": "Who did you invite?"
+          }
+        ],
+        "table": {
+          "caption": "The same objects in two sentences",
+          "columns": [
+            {
+              "title": "Object",
+              "lang": "fi"
+            },
+            {
+              "title": "With a subject",
+              "lang": "fi"
+            },
+            {
+              "title": "After an imperative",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "uusi takki",
+              "Ostan uude|n taki|n.",
+              "Osta uusi takki!"
+            ],
+            [
+              "uudet kengät",
+              "Ostan uude|t kengä|t.",
+              "Osta uude|t kengä|t!"
+            ],
+            [
+              "yksi lippu",
+              "Ostan yhde|n lipu|n.",
+              "Osta yksi lippu!"
+            ],
+            [
+              "kaksi lippua",
+              "Ostan kaksi lippu|a.",
+              "Osta kaksi lippu|a!"
+            ],
+            [
+              "se",
+              "Otan se|n.",
+              "Ota se!"
+            ],
+            [
+              "ne",
+              "Otan ne.",
+              "Ota ne!"
+            ],
+            [
+              "hän",
+              "Vien häne|t kotiin.",
+              "Vie häne|t kotiin!"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where the -n stays away",
+        "text": "Four frames have no subject for the verb to agree with: an imperative to *sinä*, *te* or *me*, the passive, a necessity, and *on* with an adjective. The effect reaches a second verb as well: *mene hakemaan avain*. *Haluta* and *voida* have a subject, so there the *-n* is back: *haluan ostaa sohvan*. The unnamed person in *täältä saa lipun*, ‘you can get a ticket here’, counts as a subject too.",
+        "examples": [
+          {
+            "standard": "Lasku maksettiin eilen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bill was paid yesterday."
+          }
+        ],
+        "table": {
+          "caption": "Bare or with -n",
+          "columns": [
+            {
+              "title": "Frame",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Object",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "imperative",
+              "Maksa lasku!",
+              "bare"
+            ],
+            [
+              "imperative and a second verb",
+              "Mene maksamaan lasku!",
+              "bare"
+            ],
+            [
+              "passive",
+              "Lasku maksettiin.",
+              "bare"
+            ],
+            [
+              "necessity",
+              "Minun täytyy maksaa lasku.",
+              "bare"
+            ],
+            [
+              "on with an adjective",
+              "On helppo maksaa lasku.",
+              "bare"
+            ],
+            [
+              "a subject",
+              "Maksan lasku|n.",
+              "*-n*"
+            ],
+            [
+              "a subject and a second verb",
+              "Haluan maksaa lasku|n.",
+              "*-n*"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "We in speech",
+        "text": "Spoken Finnish says ‘we’ with the passive, and the object follows the verb form: *me ostettiin talo*, but in writing *ostimme talon*. For the same reason a time that has been measured out behaves like an object: *odotin tunnin*, *täytyy odottaa tunti*.",
+        "examples": [
+          {
+            "standard": "Ostimme talon.",
+            "spoken": "Me ostettiin talo.",
+            "regional": null,
+            "gloss": "We bought a house."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.object.decision",
+        "why": "That chapter decides between total and partitive. This one starts after the decision."
+      },
+      {
+        "key": "fi.nouns.basic-forms",
+        "why": "The *-n* of the object looks like the genitive, and *-t* is the ordinary plural."
+      },
+      {
+        "key": "fi.verbs.passive",
+        "why": "The passive has no subject, so its total object has no *-n*: *kirje lähetettiin*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.object.total-forms.n-paate",
+      "kind": "concept",
+      "lemma": "paketti",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "One thing: -n",
+      "detail": {
+        "nuance": "Reference grammars call this form the genitive; older books call it the accusative. The ending is the same.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lähetän paketin illalla.",
+            "spoken": "Mä lähetän paketin illalla.",
+            "regional": null,
+            "gloss": "I’ll send the parcel this evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lähetän ___ illalla.",
+            "cue": "paketti",
+            "gloss": "I’ll send the parcel this evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paketin",
+            "accept": [
+              "paketin"
+            ],
+            "reject": [
+              {
+                "text": "paketti",
+                "reason": "The bare form is for sentences without a subject: *lähetä paketti!*"
+              },
+              {
+                "text": "pakettia",
+                "reason": "This would leave the sending unfinished."
+              }
+            ],
+            "lemma": "paketti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*paketti*, total object *-n*",
+            "note": {
+              "text": "The verb has a subject, *minä*, even when it is not said. So a single total object takes *-n*, on the weak stem: *paketi-*.",
+              "contrast": {
+                "a": "Lähetän paketin.",
+                "aGloss": "I’ll send the parcel.",
+                "b": "Lähetä paketti!",
+                "bGloss": "Send the parcel."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähetän paketin illalla.",
+                "spoken": "Mä lähetän paketin illalla.",
+                "regional": null,
+                "gloss": "I’ll send the parcel this evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type both words in the right form",
+            "text": "Ostin ___.",
+            "cue": "uusi takki",
+            "gloss": "I bought a new coat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uuden takin",
+            "accept": [
+              "uuden takin"
+            ],
+            "reject": [
+              {
+                "text": "uusi takin",
+                "reason": "The adjective takes the same case as the noun."
+              },
+              {
+                "text": "uusi takki",
+                "reason": "The verb has a subject, so both words take *-n*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*uusi takki*, total object *-n*",
+            "note": {
+              "text": "Every word that describes the thing takes the *-n* with it.",
+              "contrast": {
+                "a": "Ostin uuden takin.",
+                "aGloss": "I bought a new coat.",
+                "b": "Osta uusi takki!",
+                "bGloss": "Buy a new coat."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin uuden takin.",
+                "spoken": "Mä ostin uuden takin.",
+                "regional": null,
+                "gloss": "I bought a new coat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.kasky",
+      "kind": "concept",
+      "lemma": "lasku",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "After an imperative: bare",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maksa lasku heti!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Pay the bill at once!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Maksa ___ heti!",
+            "cue": null,
+            "gloss": "Pay the bill at once!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lasku",
+            "accept": [
+              "lasku"
+            ],
+            "reject": [
+              {
+                "text": "laskun",
+                "reason": "The *-n* goes with a subject: *maksan laskun*."
+              },
+              {
+                "text": "laskua",
+                "reason": "This would be paying off part of the bill."
+              },
+              {
+                "text": "laskusi",
+                "reason": "Good Finnish for ‘pay your bill’. The gloss says ‘the bill’."
+              }
+            ],
+            "lemma": "lasku",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*lasku*, total object after an imperative",
+            "note": {
+              "text": "An imperative to *sinä*, *te* or *me* leaves a single total object in the basic form.",
+              "contrast": {
+                "a": "Maksa lasku!",
+                "aGloss": "Pay the bill.",
+                "b": "Maksan laskun.",
+                "bGloss": "I’ll pay the bill."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maksa lasku heti!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pay the bill at once!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Mene hakemaan ___!",
+            "cue": null,
+            "gloss": "Go and get the key!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avain",
+            "accept": [
+              "avain"
+            ],
+            "reject": [
+              {
+                "text": "avaimen",
+                "reason": "The imperative *mene* decides, although the object belongs to *hakemaan*."
+              },
+              {
+                "text": "avainta",
+                "reason": "Possible when only the errand matters. The gloss wants the key brought back."
+              }
+            ],
+            "lemma": "avain",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*avain*, total object after an imperative",
+            "note": {
+              "text": "The frame reaches over the second verb. *Menen hakemaan avaimen* has a subject and the *-n*.",
+              "contrast": {
+                "a": "Mene hakemaan avain!",
+                "aGloss": "Go and get the key.",
+                "b": "Menen hakemaan avaimen.",
+                "bGloss": "I’ll go and get the key."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mene hakemaan avain!",
+                "spoken": "Mee hakeen avain!",
+                "regional": null,
+                "gloss": "Go and get the key!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.passiivi",
+      "kind": "concept",
+      "lemma": "kirje",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "In the passive: bare",
+      "detail": {
+        "nuance": "English turns the object into a subject here. In Finnish it is still the object, as the persons show: *hänet valittiin*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirje lähetettiin eilen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The letter was sent yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ lähetettiin eilen.",
+            "cue": null,
+            "gloss": "The letter was sent yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirje",
+            "accept": [
+              "kirje"
+            ],
+            "reject": [
+              {
+                "text": "kirjeen",
+                "reason": "There is no subject beside the passive, so there is no *-n*."
+              },
+              {
+                "text": "kirjettä",
+                "reason": "The letter was sent, a finished act, so the object is total."
+              }
+            ],
+            "lemma": "kirje",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kirje*, total object in the passive",
+            "note": {
+              "text": "With the passive a single total object is in the basic form.",
+              "contrast": {
+                "a": "Kirje lähetettiin.",
+                "aGloss": "The letter was sent.",
+                "b": "Lähetin kirjeen.",
+                "bGloss": "I sent the letter."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirje lähetettiin eilen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The letter was sent yesterday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Meidät kutsuttiin juhliin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We were invited to the party.",
+            "accept": [
+              "We were invited to the party."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A personal pronoun has its *-t* in the passive too.",
+              "contrast": {
+                "a": "Meidät kutsuttiin.",
+                "aGloss": "We were invited.",
+                "b": "Me kutsuimme heidät.",
+                "bGloss": "We invited them."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meidät kutsuttiin juhliin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "We were invited to the party."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.me-puheessa",
+      "kind": "concept",
+      "lemma": "talo",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Me with the passive: bare",
+      "detail": {
+        "nuance": "Heard daily, and a common source of doubt: the *-n* disappears because the verb is a passive form.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ostimme talon.",
+            "spoken": "Me ostettiin talo.",
+            "regional": null,
+            "gloss": "We bought a house."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Me ostettiin ___.",
+            "cue": null,
+            "gloss": "We bought a house."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "talo",
+            "register": "spoken",
+            "accept": [
+              "talo"
+            ],
+            "reject": [
+              {
+                "text": "taloa",
+                "reason": "This would be ‘we were buying a house’, with the deal not yet done."
+              },
+              {
+                "text": "talon",
+                "reason": "This goes with the standard *ostimme*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*talo*, total object with a passive form",
+            "note": {
+              "text": "The object follows the form of the verb. *Ostettiin* is a passive, so the object is bare, although *me* is there.",
+              "contrast": {
+                "a": "Ostimme talon.",
+                "aGloss": "standard",
+                "b": "Me ostettiin talo.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostimme talon.",
+                "spoken": "Me ostettiin talo.",
+                "regional": null,
+                "gloss": "We bought a house."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.toinen-verbi",
+      "kind": "concept",
+      "lemma": "haluta",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "After haluta and voida: -n",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluan ostaa sohvan.",
+            "spoken": "Mä haluun ostaa sohvan.",
+            "regional": null,
+            "gloss": "I want to buy a sofa."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluan ostaa ___.",
+            "cue": "sohva",
+            "gloss": "I want to buy a sofa."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sohvan",
+            "accept": [
+              "sohvan"
+            ],
+            "reject": [
+              {
+                "text": "sohva",
+                "reason": "This would follow *täytyy*, which has no subject to agree with."
+              },
+              {
+                "text": "sohvaa",
+                "reason": "This would be looking for one to buy, with no end in sight."
+              }
+            ],
+            "lemma": "sohva",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sohva*, total object *-n*",
+            "note": {
+              "text": "*Haluan* has the subject *minä*, and the object of *ostaa* takes its *-n* from that.",
+              "contrast": {
+                "a": "Haluan ostaa sohvan.",
+                "aGloss": "I want to buy a sofa.",
+                "b": "Minun täytyy ostaa sohva.",
+                "bGloss": "I have to buy a sofa."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluan ostaa sohvan.",
+                "spoken": "Mä haluun ostaa sohvan.",
+                "regional": null,
+                "gloss": "I want to buy a sofa."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.persoona",
+      "kind": "concept",
+      "lemma": "sinut",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Persons: -t",
+      "detail": {
+        "nuance": "*Minut*, *sinut*, *hänet*, *meidät*, *teidät*, *heidät* and *kenet*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vien sinut asemalle.",
+            "spoken": "Mä vien sut asemalle.",
+            "regional": null,
+            "gloss": "I’ll take you to the station."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vien ___ asemalle.",
+            "cue": "sinä",
+            "gloss": "I’ll take you to the station."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinut",
+            "accept": [
+              "sinut"
+            ],
+            "reject": [
+              {
+                "text": "sinun",
+                "reason": "This is ‘your’. A pronoun for a person has its own object form."
+              },
+              {
+                "text": "sinua",
+                "reason": "This would describe the trip while it goes on."
+              },
+              {
+                "text": "sut",
+                "reason": "The spoken form of *sinut*. This sentence is standard."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "kohdanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sinä*, accusative *-t*",
+            "note": {
+              "text": "The personal pronouns end in *-t* as total objects, whatever the frame.",
+              "contrast": {
+                "a": "Vien sinut asemalle.",
+                "aGloss": "I’ll take you to the station.",
+                "b": "Autan sinua.",
+                "bGloss": "I’ll help you."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vien sinut asemalle.",
+                "spoken": "Mä vien sut asemalle.",
+                "regional": null,
+                "gloss": "I’ll take you to the station."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kenet kutsuit?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Who did you invite?",
+            "accept": [
+              "Who did you invite?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kenet* is the object form of *kuka*. English ‘who’ can be either.",
+              "contrast": {
+                "a": "Kenet kutsuit?",
+                "aGloss": "Who did you invite?",
+                "b": "Kuka kutsui sinut?",
+                "bGloss": "Who invited you?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kenet kutsuit?",
+                "spoken": "Kenet sä kutsuit?",
+                "regional": null,
+                "gloss": "Who did you invite?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.sen-ne",
+      "kind": "concept",
+      "lemma": "se",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Sen and ne",
+      "detail": {
+        "nuance": "In speech *sen* is also ‘him’ and ‘her’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Otan sen.",
+            "spoken": "Mä otan sen.",
+            "regional": null,
+            "gloss": "I’ll take it."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Otan ___.",
+            "cue": "se",
+            "gloss": "I’ll take it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sen",
+            "accept": [
+              "sen"
+            ],
+            "reject": [
+              {
+                "text": "se",
+                "reason": "The basic form goes with an imperative: *ota se!*"
+              },
+              {
+                "text": "sitä",
+                "reason": "This is ‘I’ll have some of it’."
+              }
+            ],
+            "lemma": "se",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*se*, total object *-n*",
+            "note": {
+              "text": "*Se* takes *-n* like a noun. Its plural *ne* has no extra ending: *otan ne*.",
+              "contrast": {
+                "a": "Otan sen.",
+                "aGloss": "I’ll take it.",
+                "b": "Otan ne.",
+                "bGloss": "I’ll take them."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Otan sen.",
+                "spoken": "Mä otan sen.",
+                "regional": null,
+                "gloss": "I’ll take it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.luvut",
+      "kind": "concept",
+      "lemma": "kaksi",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Numbers",
+      "detail": {
+        "nuance": "*Yksi* bends with its noun. The higher numbers stay bare as total objects.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tilasin kaksi kahvia.",
+            "spoken": "Mä tilasin kaks kahvii.",
+            "regional": null,
+            "gloss": "I ordered two coffees."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type both words in the right form",
+            "text": "Tilasin ___.",
+            "cue": "yksi kahvi",
+            "gloss": "I ordered one coffee."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhden kahvin",
+            "accept": [
+              "yhden kahvin"
+            ],
+            "reject": [
+              {
+                "text": "yksi kahvi",
+                "reason": "Bare forms go with an imperative: *tilaa yksi kahvi!*"
+              },
+              {
+                "text": "yhden kahvia",
+                "reason": "*Yksi* does not put its noun in the partitive."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*yksi kahvi*, total object *-n*",
+            "note": {
+              "text": "*Yksi* behaves like an adjective, so both words take the *-n*.",
+              "contrast": {
+                "a": "Tilasin yhden kahvin.",
+                "aGloss": "I ordered one coffee.",
+                "b": "Tilasin kaksi kahvia.",
+                "bGloss": "I ordered two coffees."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tilasin yhden kahvin.",
+                "spoken": "Mä tilasin yhden kahvin.",
+                "regional": null,
+                "gloss": "I ordered one coffee."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tilasin kaksi ___.",
+            "cue": "kahvi",
+            "gloss": "I ordered two coffees."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahvia",
+            "accept": [
+              "kahvia"
+            ],
+            "reject": [
+              {
+                "text": "kahvin",
+                "reason": "After *kaksi* the noun is in the partitive."
+              },
+              {
+                "text": "kahvit",
+                "reason": "The noun is singular after a number."
+              }
+            ],
+            "lemma": "kahvi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kahvi*, partitive after a number",
+            "note": {
+              "text": "The object as a whole is total. The partitive comes from the number, not from the action.",
+              "contrast": {
+                "a": "Tilasin kaksi kahvia.",
+                "aGloss": "I ordered two coffees.",
+                "b": "Tilasin kahvia.",
+                "bGloss": "I ordered some coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tilasin kaksi kahvia.",
+                "spoken": "Mä tilasin kaks kahvii.",
+                "regional": null,
+                "gloss": "I ordered two coffees."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.total-forms.mitta",
+      "kind": "concept",
+      "lemma": "tunti",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "A stretch of time behaves like an object",
+      "detail": {
+        "nuance": "The same goes for distances and for times: *kävelin kilometrin*, *kävin siellä kerran*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Odotimme tunnin.",
+            "spoken": "Me ootettiin tunti.",
+            "regional": null,
+            "gloss": "We waited for an hour."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odotimme ___.",
+            "cue": "tunti",
+            "gloss": "We waited for an hour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnin",
+            "accept": [
+              "tunnin"
+            ],
+            "reject": [
+              {
+                "text": "tunti",
+                "reason": "The basic form is for a frame without a subject: *täytyy odottaa tunti*."
+              },
+              {
+                "text": "tuntia",
+                "reason": "The partitive follows a number, *kaksi tuntia*, or a negative."
+              }
+            ],
+            "lemma": "tunti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tunti*, measure of time in *-n*",
+            "note": {
+              "text": "A measured length of time takes *-n* where a total object would.",
+              "contrast": {
+                "a": "Odotimme tunnin.",
+                "aGloss": "We waited for an hour.",
+                "b": "Meidän täytyy odottaa tunti.",
+                "bGloss": "We have to wait for an hour."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Odotimme tunnin.",
+                "spoken": "Me ootettiin tunti.",
+                "regional": null,
+                "gloss": "We waited for an hour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

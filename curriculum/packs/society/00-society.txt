@@ -1,0 +1,563 @@
+key: fi.pack.society
+prefix: fi.society
+read: yes
+intro: The language of news, public life, schools, the environment and opinions, and the verbs that exam instructions use. Levels are editorial estimates.
+
+# otsikko | otsikko | word | noun | B1.1 | headline, title
+nuance: The heading of an article, a message or an essay. The subject line of an email is usually *aihe* or *otsikko*.
+forms: genitive = otsikon; partitive = otsikkoa; illative = otsikkoon; gradation = kk : k
+ex: Luin vain otsikon. | Mä luin vaan otsikon. | I only read the headline.
+> typed | Luin vain ___. | otsikon | otsikko
+no: otsikkoa = The headline was read to the end, so the object is total.
+no: otsikot = Good Finnish for ‘the headlines’. The gloss has one.
+> flip
+
+# lahde | lähde | word | noun | B1.2 | source
+nuance: Also a spring, where water comes out of the ground, which is the older sense.
+forms: genitive = lähteen; partitive = lähdettä; illative = lähteeseen; gradation = d : t
+ex: Mikä on tämän tiedon lähde? | Mikä on tän tiedon lähde? | What is the source of this information?
+> typed | Artikkelissa ei mainita ___. | lähdettä | lähde
+no: lähteen = After a negative verb the object is in the partitive.
+no: lähteitä = Good Finnish for ‘any sources’. The gloss has one.
+ex: Artikkelissa ei mainita lähdettä. | - | The article doesn’t name a source.
+> flip | Mikä on tämän tiedon lähde? | What is the source of this information?
+
+# toimittaja | toimittaja | word | noun | B1.1 | journalist, reporter
+nuance: In business the same word is a supplier, from *toimittaa*, to deliver. The verb also means to edit.
+forms: genitive = toimittajan; partitive = toimittajaa; illative = toimittajaan
+ex: Toimittaja kysyi asukkailta, mitä he ajattelevat suunnitelmasta. | Toimittaja kysy asukkailta, mitä ne ajattelee suunnitelmasta. | The reporter asked the residents what they thought of the plan.
+> typed | Vastasin ___ kysymyksiin. | toimittajan | toimittaja
+is: omanto
+no: toimittajalle = *Vastata* takes *-lle* for a person, but here it is the questions that are answered. This word says whose they are.
+no: toimittajien = This is ‘the reporters’’. The gloss has one reporter.
+ex: Vastasin toimittajan kysymyksiin. | Mä vastasin toimittajan kysymyksiin. | I answered the reporter’s questions.
+> flip
+
+# haastatella | haastatella | word | verb, type 3 | B1.2 | to interview
+nuance: The person interviewed is usually in the partitive. The noun is *haastattelu*.
+forms: I, present = haastattelen; I, past = haastattelin; gradation = t : tt
+ex: Häntä haastateltiin radiossa. | Sitä haastateltiin radiossa. | He or she was interviewed on the radio.
+> typed | Toimittaja ___ kahta opiskelijaa. | haastatteli | haastatella
+no: haastateli = The basic form has one *t* here, but the personal forms have two: *haastattelen*, *haastatteli*.
+no: haastattelee = This is the present. The gloss is in the past.
+ex: Toimittaja haastatteli kahta opiskelijaa. | - | The reporter interviewed two students.
+> flip | Häntä haastateltiin radiossa. | He or she was interviewed on the radio.
+
+# vaittaa | väittää | word | verb, type 1 | B1.2 | to claim
+nuance: Like ‘claim’, it leaves open whether the thing is true. The noun is *väite*, a claim, and in an exam a statement to be judged true or false.
+forms: I, present = väitän; I, past = väitin; gradation = tt : t
+ex: Hän väittää, että lukuja on muutettu. | Se väittää, et lukuja on muutettu. | He or she claims that the figures have been changed.
+> typed | Kukaan ei ___, että se olisi helppoa. | väitä | väittää
+no: väittää = After *ei* the verb has no personal ending, and *tt* weakens: *ei väitä*.
+ex: Kukaan ei väitä, että se olisi helppoa. | Kukaan ei väitä, et se ois helppoo. | Nobody claims that it’s easy.
+> flip
+
+# luotettava | luotettava | word | adjective | B1.2 | reliable, trustworthy
+nuance: Of people, sources and machines. The verb behind it is *luottaa*, to trust, which takes the illative: *luotan sinuun*.
+forms: genitive = luotettavan; partitive = luotettavaa
+ex: Onko tämä luotettava lähde? | Onks tää luotettava lähde? | Is this a reliable source?
+> typed | Etsin ___ tietoa aiheesta. | luotettavaa | luotettava
+form: *luotettava*, partitive
+no: luotettavan = The adjective takes the case of its noun, and *tietoa* is in the partitive.
+ex: Etsin luotettavaa tietoa aiheesta. | Mä etin luotettavaa tietoo aiheesta. | I’m looking for reliable information on the subject.
+
+# sananvapaus | sananvapaus | word | noun | B2.1 | freedom of speech
+nuance: *Sana*, word, and *vapaus*, freedom. It bends like *vapaus : vapauden*.
+forms: genitive = sananvapauden; partitive = sananvapautta; illative = sananvapauteen
+ex: Sananvapaus kuuluu kaikille. | - | Freedom of speech belongs to everyone.
+> typed | Laki suojaa ___. | sananvapautta | sananvapaus
+no: sananvapausta = Nouns such as *vapaus*, made from an adjective, have the partitive in *-utta*.
+no: sananvapauden = Protecting something goes on without an end point, so the object is in the partitive.
+ex: Laki suojaa sananvapautta. | - | The law protects freedom of speech.
+> flip
+
+# johtua | johtua | word | verb, type 1 | B1.2 | to be due to, to be caused by
+nuance: The cause is in *-sta*. Mostly used in the third person. *Mistä se johtuu?* is a common question about things that happen by themselves, such as a pain or a noise.
+forms: it = johtuu; it, past = johtui
+ex: Mistä se johtuu? | - | What’s the reason for that?
+> typed | Ruuhka johtui ___. | onnettomuudesta | onnettomuus
+no: onnettomuuden = The genitive needs *takia*, ‘because of’. *Johtua* asks *mistä*.
+no: onnettomuuteen = This is the direction, as with *johtaa*, to lead to. *Johtua* looks back at the cause.
+ex: Ruuhka johtui onnettomuudesta. | - | The traffic jam was caused by an accident.
+> flip | Mistä se johtuu? | What’s the reason for that?
+
+# hallitus | hallitus | word | noun | B1.1 | government; board
+nuance: The ministers of a country, and also the board of a company, an association or a housing company.
+forms: genitive = hallituksen; partitive = hallitusta; illative = hallitukseen
+ex: Hallitus esittää muutosta lakiin. | - | The government is proposing a change to the law.
+> typed | Ministerit kuuluvat ___. | hallitukseen | hallitus
+no: hallitukselle = *Kuulua* with *-lle* says whose business or property something is. Being a member of a group takes the illative.
+ex: Ministerit kuuluvat hallitukseen. | Ministerit kuuluu hallitukseen. | The ministers are members of the government.
+> flip
+
+# eduskunta | eduskunta | word | noun | B1.1 | the Finnish Parliament
+nuance: For other countries the word is usually *parlamentti*.
+forms: genitive = eduskunnan; partitive = eduskuntaa; illative = eduskuntaan; gradation = nt : nn
+ex: Eduskunta hyväksyi lain. | Eduskunta hyväksy lain. | Parliament passed the law.
+> typed | Laeista päätetään ___. | eduskunnassa | eduskunta
+no: eduskuntassa = The ending *-ssa* closes the syllable, so *nt* weakens to *nn*.
+ex: Laeista päätetään eduskunnassa. | - | Laws are decided on in Parliament.
+
+# kansanedustaja | kansanedustaja | word | noun | B1.2 | member of parliament
+nuance: Literally ‘representative of the people’: *kansa*, people, and *edustaa*, to represent.
+forms: genitive = kansanedustajan; partitive = kansanedustajaa; illative = kansanedustajaan
+ex: Suomessa on kaksisataa kansanedustajaa. | Suomessa on kakssataa kansanedustajaa. | Finland has two hundred members of parliament.
+> typed | Suomessa on kaksisataa ___. | kansanedustajaa | kansanedustaja
+no: kansanedustajat = After a number other than *yksi* the noun is in the partitive singular.
+no: kansanedustajia = This is the partitive plural. After a number the partitive is singular.
+> flip
+
+# vaalit | vaalit | word | noun, plural | B1.1 | election
+nuance: Plural even for one election. The compounds are plural too: *kuntavaalit*, local elections, and *eduskuntavaalit*, parliamentary elections.
+forms: genitive = vaalien; partitive = vaaleja; illative = vaaleihin
+ex: Vaalit pidetään keväällä. | - | The election will be held in the spring.
+> typed | Äänestitkö viime ___? | vaaleissa | vaalit
+lemma: vaali
+no: vaalissa = This is singular. A public election is plural in Finnish: *vaalit*.
+ex: Äänestitkö viime vaaleissa? | Äänestitsä viime vaaleissa? | Did you vote in the last election?
+> flip
+
+# aanestaa | äänestää | word | verb, type 1 | B1.1 | to vote
+nuance: From *ääni*, which is both a voice and a vote. The one you vote for is in the partitive: *äänestää naapuria*.
+forms: I, present = äänestän; I, past = äänestin
+ex: Äänestän yleensä ennakkoon. | Mä äänestän yleensä ennakkoon. | I usually vote in advance.
+> typed | En vielä tiedä, ketä ___. | äänestän | äänestää, minä
+no: äänestää = This is ‘he or she votes’, or the basic form.
+no: äänestäisin = Good Finnish, ‘I would vote for’. The gloss has ‘will’.
+ex: En vielä tiedä, ketä äänestän. | Mä en vielä tiiä, ketä mä äänestän. | I don’t know yet who I’ll vote for.
+
+# aanioikeus | äänioikeus | word | noun | B1.2 | the right to vote
+nuance: *Ääni*, vote, and *oikeus*, right. A person who has it is *äänioikeutettu*.
+forms: genitive = äänioikeuden; partitive = äänioikeutta; illative = äänioikeuteen
+ex: Sain äänioikeuden, kun täytin 18. | Mä sain äänioikeuden, ku mä täytin 18. | I got the right to vote when I turned 18.
+> typed | Hänellä ei ole ___ näissä vaaleissa. | äänioikeutta | äänioikeus
+no: äänioikeus = After *ei ole* the thing one lacks is in the partitive.
+ex: Hänellä ei ole äänioikeutta näissä vaaleissa. | Sillä ei oo äänioikeutta näissä vaaleissa. | He or she doesn’t have the right to vote in this election.
+
+# ehdokas | ehdokas | word | noun | B1.2 | candidate
+nuance: To stand as a candidate is *olla ehdolla* or *asettua ehdolle*.
+forms: genitive = ehdokkaan; partitive = ehdokasta; illative = ehdokkaaseen; gradation = k : kk
+ex: Ehdokkaita on yli sata. | - | There are over a hundred candidates.
+> typed | Puolue etsii ___ kevään vaaleihin. | ehdokkaita | ehdokas
+no: ehdokaita = The plural stem is *ehdokkai-*, with a long *kk*. One *k* is in *ehdokas* and *ehdokasta*.
+no: ehdokasta = Good Finnish for one candidate. The gloss has the plural.
+ex: Puolue etsii ehdokkaita kevään vaaleihin. | Puolue ettii ehdokkaita kevään vaaleihin. | The party is looking for candidates for the spring election.
+
+# puolue | puolue | word | noun | B1.1 | political party
+nuance: From *puoli*, a half or a side. A party with guests is *juhlat*.
+forms: genitive = puolueen; partitive = puoluetta; illative = puolueeseen
+ex: Mikä puolue voitti vaalit? | - | Which party won the election?
+> typed | En kuulu mihinkään ___. | puolueeseen | puolue
+no: puolueen = This is the genitive. Words like *puolue : puolueen* have the illative in *-eeseen*.
+no: puolueessa = This is ‘in a party’. *Kuulua* asks *mihin*.
+ex: En kuulu mihinkään puolueeseen. | Mä en kuulu mihinkään puolueeseen. | I’m not a member of any party.
+
+# laki | laki | word | noun | B1.1 | law
+nuance: One act or the law as a whole. A lawyer is *juristi* or *lakimies*.
+forms: genitive = lain; partitive = lakia; illative = lakiin; gradation = k : –
+ex: Uusi laki tulee voimaan tammikuussa. | - | The new law comes into force in January.
+> typed | ___ mukaan alkoholia ei saa myydä alaikäiselle. | lain | laki
+is: omanto
+no: lakin = This is the genitive of *lakki*, a cap.
+no: laen = This belongs to another *laki*, the top of a hill.
+ex: Lain mukaan alkoholia ei saa myydä alaikäiselle. | - | By law, alcohol may not be sold to a minor.
+
+# kunta | kunta | word | noun | B1.1 | municipality
+nuance: The local authority and its area. A town, *kaupunki*, is also a *kunta* in law.
+forms: genitive = kunnan; partitive = kuntaa; illative = kuntaan; gradation = nt : nn
+ex: Kunta vastaa päiväkodeista ja kouluista. | - | The municipality is responsible for day-care centres and schools.
+> typed | Hän on töissä ___. | kunnalla / kunnassa | kunta
+no: kuntalla = The ending closes the syllable, so *nt* weakens to *nn*.
+ex: Hän on töissä kunnalla. | Se on töissä kunnalla. | He or she works for the municipality.
+> flip
+
+# valtuusto | valtuusto | word | noun | B1.2 | council
+nuance: The elected council of a municipality, in a town *kaupunginvaltuusto*. It is chosen in *kuntavaalit*.
+forms: genitive = valtuuston; partitive = valtuustoa; illative = valtuustoon
+ex: Valtuusto päättää kaupungin budjetista. | - | The council decides on the town’s budget.
+> typed | Hänet valittiin ___. | valtuustoon | valtuusto
+no: valtuustoksi = *-ksi* is for the post: *valita puheenjohtajaksi*. The group one is elected to is in the illative.
+ex: Hänet valittiin valtuustoon. | Se valittiin valtuustoon. | He or she was elected to the council.
+
+# kansalainen | kansalainen | word | noun | B1.1 | citizen
+nuance: Citizenship is *kansalaisuus*. Forms also use that word for nationality.
+spoken: kansalanen
+forms: genitive = kansalaisen; partitive = kansalaista; illative = kansalaiseen
+ex: Hän on Suomen kansalainen. | Se on Suomen kansalanen. | He or she is a Finnish citizen.
+> typed | Kaupunki kysyi ___ mielipidettä. | kansalaisten / kansalaisien | kansalainen
+no: kansalaisen = This is one citizen’s. The gloss has the plural.
+no: kansalaisilta = Good Finnish, ‘asked the citizens for an opinion’. The gloss has ‘the citizens’ opinion’.
+ex: Kaupunki kysyi kansalaisten mielipidettä. | Kaupunki kysy kansalaisten mielipidettä. | The city asked for the citizens’ opinion.
+> flip
+
+# oikeus | oikeus | word | noun | B1.2 | right; court
+nuance: What you have a right to is in the illative, or a verb in the basic form: *oikeus tietää*. The building or institution is also *tuomioistuin*, more formally.
+forms: genitive = oikeuden; partitive = oikeutta; illative = oikeuteen
+ex: Sinulla on oikeus tulkkiin. | Sulla on oikeus tulkkiin. | You have the right to an interpreter.
+> typed | Kaikilla lapsilla on oikeus ___. | koulutukseen | koulutus
+no: koulutukselle = What the right gives you is in the illative: *oikeus koulutukseen*.
+ex: Kaikilla lapsilla on oikeus koulutukseen. | - | All children have a right to education.
+> flip | Asia meni oikeuteen. | The matter went to court.
+ex: Asia meni oikeuteen. | - | The matter went to court.
+
+# tasa-arvo | tasa-arvo | word | noun | B1.2 | equality
+nuance: Often equality between women and men in particular. The law’s word for the equal treatment of all people is *yhdenvertaisuus*.
+forms: genitive = tasa-arvon; partitive = tasa-arvoa; illative = tasa-arvoon
+ex: Laki edistää tasa-arvoa työpaikoilla. | - | The law promotes equality in workplaces.
+> typed | Laki edistää ___ työpaikoilla. | tasa-arvoa | tasa-arvo
+no: tasa-arvon = Promoting something has no end point, so *edistää* takes the partitive.
+> flip
+
+# paatos | päätös | word | noun | B1.1 | decision
+nuance: Also the letter from an office that tells you what was decided. If you disagree, you may be able to appeal: *valittaa päätöksestä*.
+forms: genitive = päätöksen; partitive = päätöstä; illative = päätökseen
+ex: Päätös tehdään ensi viikolla. | Päätös tehdään ens viikolla. | The decision will be made next week.
+> typed | Tein ___ eilen. | päätöksen / päätökseni | päätös
+is: omanto
+no: päätöstä = The decision was made, so the object is total.
+no: päätösen = The stem is *päätökse-*.
+ex: Tein päätöksen eilen. | Mä tein päätöksen eilen. | I made the decision yesterday.
+
+# vaikuttaa | vaikuttaa | word | verb, type 1 | B1.2 | to influence, to affect; to seem
+nuance: What is affected is in the illative. In the sense ‘seem’ it takes *-lta*, like *näyttää* and *kuulostaa*.
+forms: I, present = vaikutan; I, past = vaikutin; gradation = tt : t
+ex: Miten muutos vaikuttaa opiskelijoihin? | - | How does the change affect students?
+> typed | Miten muutos vaikuttaa ___? | opiskelijoihin | opiskelija
+no: opiskelijoita = This would be an object. *Vaikuttaa* asks *mihin*.
+no: opiskelijaan = This is one student. The gloss has the plural.
+> flip | Se vaikuttaa hyvältä idealta. | It seems like a good idea.
+ex: Se vaikuttaa hyvältä idealta. | - | It seems like a good idea.
+
+# yhteiskunta | yhteiskunta | word | noun | B1.2 | society
+nuance: Society as a whole. A smaller community is *yhteisö*, and a club or association is *seura* or *yhdistys*.
+forms: genitive = yhteiskunnan; partitive = yhteiskuntaa; illative = yhteiskuntaan; gradation = nt : nn
+ex: Yhteiskunta muuttuu nopeasti. | Yhteiskunta muuttuu nopeesti. | Society is changing fast.
+> typed | Mikä on koulun rooli ___? | yhteiskunnassa | yhteiskunta
+no: yhteiskuntassa = The ending closes the syllable, so *nt* weakens to *nn*.
+ex: Mikä on koulun rooli yhteiskunnassa? | - | What is the role of school in society?
+> flip
+
+# maahanmuutto | maahanmuutto | word | noun | B1.2 | immigration
+nuance: Literally ‘moving into the country’. *Maahan* is already an illative and does not change. A person is *maahanmuuttaja*.
+forms: genitive = maahanmuuton; partitive = maahanmuuttoa; illative = maahanmuuttoon; gradation = tt : t
+ex: Artikkeli kertoo maahanmuutosta. | - | The article is about immigration.
+> typed | Artikkeli kertoo ___. | maahanmuutosta | maahanmuutto
+no: maahanmuuttosta = The ending closes the syllable, so *tt* weakens to *t*.
+no: maahanmuuttoa = What a text is about is in *-sta*.
+> flip
+
+# kannattaa | kannattaa | word | verb, type 1 | B1.1 | to support; to be worth doing
+nuance: With a person as subject it is ‘support’, and the object is in the partitive. With no subject and a verb in the basic form it gives advice: *kannattaa varata ajoissa*, ‘it’s a good idea to book early’.
+forms: I, present = kannatan; I, past = kannatin; gradation = tt : t
+ex: Kannatan ehdotusta. | Mä kannatan ehdotusta. | I support the proposal.
+> typed | Kannatan ___. | ehdotusta | ehdotus
+no: ehdotuksen = *Kannattaa*, to support, takes the partitive.
+> flip | Kannattaako sinne mennä autolla? | Is it a good idea to go there by car?
+ex: Kannattaako sinne mennä autolla? | Kannattaaks sinne mennä autolla? | Is it a good idea to go there by car?
+
+# vastustaa | vastustaa | word | verb, type 1 | B1.2 | to oppose, to be against
+nuance: The object is in the partitive. To be against something is also *olla jotakin vastaan*.
+forms: I, present = vastustan; I, past = vastustin
+ex: Asukkaat vastustavat suunnitelmaa. | Asukkaat vastustaa suunnitelmaa. | The residents oppose the plan.
+> typed | Asukkaat ___ suunnitelmaa. | vastustavat | vastustaa
+no: vastustaa = This is how it is said in speech. In the standard language a plural subject such as *asukkaat* takes *-vat*.
+no: vastustivat = This is the past. The gloss is in the present.
+> flip
+
+# vahentaa | vähentää | word | verb, type 1 | B1.1 | to reduce, to cut down on
+nuance: Someone reduces something. When a thing grows less by itself, the verb is *vähentyä* or *vähetä*. The opposite is *lisätä*.
+forms: I, present = vähennän; I, past = vähensin; gradation = nt : nn
+ex: Kaupunki haluaa vähentää liikennettä keskustassa. | Kaupunki haluu vähentää liikennettä keskustassa. | The city wants to reduce traffic in the centre.
+> typed | ___ sokerin käyttöä viime vuonna. | vähensin | vähentää, minä
+no: vähentin = Before the *i* of the past, the *nt* of this verb becomes *ns*: *vähensin*.
+no: vähennin = The past is not made from *vähennän*. It is *vähensin*.
+ex: Vähensin sokerin käyttöä viime vuonna. | Mä vähensin sokerin käyttöö viime vuonna. | I cut down on sugar last year.
+
+# peruskoulu | peruskoulu | word | noun | B1.1 | comprehensive school, basic education
+nuance: The nine years of school meant for every child, from about seven to sixteen. The lower part is *alakoulu* and the upper *yläkoulu*.
+forms: genitive = peruskoulun; partitive = peruskoulua; illative = peruskouluun
+ex: Peruskoulu kestää yhdeksän vuotta. | Peruskoulu kestää yheksän vuotta. | Comprehensive school lasts nine years.
+> typed | Kävin koko ___ Tampereella. | peruskoulun / peruskouluni | peruskoulu
+is: omanto
+no: peruskoulua = *Koko* means all of it, so the object is total.
+no: peruskoulussa = A place you visit is in *-ssa*, but a school you go through is the object of *käydä*.
+ex: Kävin koko peruskoulun Tampereella. | Mä kävin koko peruskoulun Tampereella. | I went to school in Tampere for all nine years.
+
+# lukio | lukio | word | noun | B1.1 | general upper secondary school
+nuance: Usually three years after *peruskoulu*. It ends in the matriculation examination, *ylioppilaskirjoitukset*.
+forms: genitive = lukion; partitive = lukiota; illative = lukioon
+ex: Lukion jälkeen hän muutti Turkuun. | Lukion jälkeen se muutti Turkuun. | After upper secondary school he or she moved to Turku.
+> typed | Siskoni käy ___. | lukiota | lukio
+no: lukiossa = Good Finnish with *olla*: *hän on lukiossa*. With *käydä*, the school you attend is the object.
+no: lukion = This is the whole of it, from start to finish. The gloss says that it is still going on.
+ex: Siskoni käy lukiota. | Mun sisko käy lukiota. | My sister goes to upper secondary school.
+> flip
+
+# ammattikoulu | ammattikoulu | word | noun | B1.1 | vocational school
+nuance: The everyday word. The schools themselves use *ammattiopisto*. In casual speech it is *amis*.
+spoken: amis
+forms: genitive = ammattikoulun; partitive = ammattikoulua; illative = ammattikouluun
+ex: Opiskelen kokiksi ammattikoulussa. | Mä opiskelen kokiks amiksessa. | I’m studying to be a cook at a vocational school.
+> typed | Peruskoulun jälkeen hän meni ___. | ammattikouluun | ammattikoulu
+no: ammattikoulussa = This is where someone already is. *Mennä* asks *mihin*.
+ex: Peruskoulun jälkeen hän meni ammattikouluun. | Peruskoulun jälkeen se meni amikseen. | After comprehensive school he or she went to a vocational school.
+
+# yliopisto | yliopisto | word | noun | A2.2 | university
+nuance: A university of applied sciences is *ammattikorkeakoulu*, often shortened to AMK. At the university, as a place, is *yliopistolla*.
+forms: genitive = yliopiston; partitive = yliopistoa; illative = yliopistoon
+ex: Hän on töissä yliopistolla. | Se on töissä yliopistolla. | He or she works at the university.
+> typed | Hain ___ opiskelemaan. | yliopistoon | yliopisto
+no: yliopistolle = This is right for going to the campus. A place to study there is *yliopistoon*.
+no: yliopistossa = *Hakea*, to apply, asks *mihin*.
+ex: Hain yliopistoon opiskelemaan. | Mä hain yliopistoon opiskelemaan. | I applied to study at university.
+
+# tutkinto | tutkinto | word | noun | B1.1 | degree, qualification
+nuance: You *suorittaa* one, in writing at least. Do not mix it up with *tutkimus*, research or an examination by a doctor. A language examination is *kielitutkinto*.
+forms: genitive = tutkinnon; partitive = tutkintoa; illative = tutkintoon; gradation = nt : nn
+ex: Minulla on ulkomainen tutkinto. | Mulla on ulkomainen tutkinto. | I have a foreign degree.
+> typed | Suoritin ___ ulkomailla. | tutkinnon / tutkintoni | tutkinto
+is: omanto
+no: tutkinton = The ending closes the syllable, so *nt* weakens to *nn*.
+no: tutkintoa = In the partitive the degree would be unfinished at the time. The gloss has it completed.
+ex: Suoritin tutkinnon ulkomailla. | Mä suoritin tutkinnon ulkomailla. | I completed my degree abroad.
+> flip
+
+# opintotuki | opintotuki | word | noun | B1.2 | student financial aid
+nuance: Paid by Kela. It can include a grant, *opintoraha*, a housing supplement, *asumislisä*, and a state guarantee for a student loan, *opintolaina*.
+forms: genitive = opintotuen; partitive = opintotukea; illative = opintotukeen; gradation = k : –
+ex: Opintotukea haetaan Kelasta. | - | You apply for student financial aid from Kela.
+> typed | Aion hakea ___ syksyksi. | opintotukea | opintotuki
+no: opintotukia = This is plural. The aid is one thing.
+no: opintotuen = Applying does not yet bring it, so *hakea* in this sense usually takes the partitive.
+ex: Aion hakea opintotukea syksyksi. | Mä aion hakee opintotukee syksyks. | I’m going to apply for student financial aid for the autumn.
+
+# paivakoti | päiväkoti | word | noun | A2.2 | day-care centre, nursery
+nuance: In everyday speech also *tarha*, from the older name *lastentarha*. The official term for the service is *varhaiskasvatus*.
+forms: genitive = päiväkodin; partitive = päiväkotia; illative = päiväkotiin; gradation = t : d
+ex: Vien lapsen päiväkotiin kahdeksalta. | Mä vien lapsen päiväkotiin kaheksalta. | I take the child to day care at eight.
+> typed | Haen lapsen ___ neljältä. | päiväkodista / päiväkodilta | päiväkoti
+no: päiväkotista = The ending closes the syllable, so *t* weakens to *d*, as in *kodista*.
+ex: Haen lapsen päiväkodista neljältä. | Mä haen lapsen päiväkodista neljältä. | I pick the child up from day care at four.
+
+# ilmastonmuutos | ilmastonmuutos | word | noun | B1.2 | climate change
+nuance: *Ilmasto* is the climate, and the weather on a given day is *sää*.
+forms: genitive = ilmastonmuutoksen; partitive = ilmastonmuutosta; illative = ilmastonmuutokseen
+ex: Ilmastonmuutos vaikuttaa koko maailmaan. | - | Climate change affects the whole world.
+> typed | ___ takia talvet ovat lyhyempiä. | ilmastonmuutoksen | ilmastonmuutos
+no: ilmastonmuutoksesta = This goes with *johtua*. *Takia* takes the genitive.
+ex: Ilmastonmuutoksen takia talvet ovat lyhyempiä. | Ilmastonmuutoksen takia talvet on lyhyempiä. | Because of climate change, winters are shorter.
+> flip
+
+# ymparisto | ympäristö | word | noun | B1.1 | environment, surroundings
+nuance: From *ympäri*, around. Both nature as something to protect and the area around a place: *Tampereen ympäristö*.
+forms: genitive = ympäristön; partitive = ympäristöä; illative = ympäristöön
+ex: Liikenne kuormittaa ympäristöä. | - | Traffic is a burden on the environment.
+> typed | Meidän pitää suojella ___. | ympäristöä | ympäristö
+no: ympäristö = After *pitää* a total object is in the basic form, but *suojella* takes the partitive.
+ex: Meidän pitää suojella ympäristöä. | Meiän pitää suojella ympäristöö. | We have to protect the environment.
+> flip
+
+# kierrattaa | kierrättää | word | verb, type 1 | B1.1 | to recycle
+nuance: Also of passing on things that still work, such as clothes. A *kierrätyskeskus* sells used goods.
+forms: I, present = kierrätän; I, past = kierrätin; gradation = tt : t
+ex: Voiko tämän kierrättää? | Voiks tän kierrättää? | Can this be recycled?
+> typed | ___ lasin ja metallin. | kierrätän | kierrättää, minä
+no: kierrättän = The ending *-n* closes the syllable, so *tt* weakens: *kierrätän*.
+no: kierrän = This is from *kiertää*, to go round.
+ex: Kierrätän lasin ja metallin. | Mä kierrätän lasin ja metallin. | I recycle glass and metal.
+
+# paastot | päästöt | word | noun, plural | B2.1 | emissions
+nuance: Usually plural. Carbon dioxide emissions are *hiilidioksidipäästöt*.
+forms: genitive = päästöjen; partitive = päästöjä; illative = päästöihin
+ex: Liikenteen päästöt ovat vähentyneet. | Liikenteen päästöt on vähentyny. | Emissions from traffic have gone down.
+> typed | Tavoitteena on vähentää ___. | päästöjä | päästöt
+lemma: päästö
+no: päästöt = Reducing something leaves part of it, so *vähentää* usually takes the partitive.
+no: päästöä = This is the partitive singular. The word is normally plural.
+ex: Tavoitteena on vähentää päästöjä. | - | The aim is to reduce emissions.
+> flip
+
+# uusiutuva-energia | uusiutuva energia | phrase | - | B2.1 | renewable energy
+nuance: *Uusiutua* is to renew itself. Both words take the case ending: *uusiutuvaa energiaa*.
+ex: Talo lämpiää uusiutuvalla energialla. | - | The house is heated with renewable energy.
+> typed | Talo lämpiää ___. | uusiutuvalla energialla | uusiutuva energia
+no: uusiutuva energialla = The adjective takes the same ending as the noun.
+no: uusiutuvassa energiassa = What something runs on or is heated with is in *-lla*.
+> flip
+
+# minun-mielestani | minun mielestäni | phrase | - | B1.1 | in my opinion
+nuance: The pronoun can be left out: *mielestäni*. With other people it is *sinun mielestäsi*, *hänen mielestään*, *Liisan mielestä*.
+spoken: mun mielestä
+ex: Minun mielestäni päätös oli oikea. | Mun mielestä päätös oli oikee. | In my opinion the decision was right.
+> typed | Minun ___ päätös oli oikea. | mielestäni | mieli
+no: mielestä = This is how it is said in speech, *mun mielestä*. In the standard language *minun* calls for the ending *-ni*.
+no: mielessäni = This is ‘in my mind’, of something you are thinking about.
+> flip | Mitä mieltä sinä olet? | What do you think? What’s your opinion?
+ex: Mitä mieltä sinä olet? | Mitä mieltä sä oot? | What do you think?
+
+# olla-samaa-mielta | olla samaa mieltä | phrase | - | B1.1 | to agree
+nuance: The person is with *kanssa* and the subject in *-sta*. The opposite is *olla eri mieltä*, where *eri* does not bend.
+ex: Olen samaa mieltä kanssasi. | Mä oon samaa mieltä sun kanssa. | I agree with you.
+> typed | Olen asiasta ___ mieltä. | eri | e…
+lemma: eri
+no: eriä = *Eri* has the same form in every case: *eri mieltä*.
+no: samaa = This is the opposite, ‘I agree’.
+form: *eri*, does not bend
+ex: Olen asiasta eri mieltä. | Mä oon asiasta eri mieltä. | I disagree about it.
+> flip
+
+# toisaalta | toisaalta | word | adverb | B1.2 | on the other hand
+nuance: Often used twice, for ‘on the one hand… on the other hand’. Useful in an opinion text, where both sides are weighed.
+ex: Toisaalta auto on kätevä, toisaalta se on kallis. | - | On the one hand a car is handy, on the other it’s expensive.
+> typed | Asunto on kallis, mutta ___ se on keskustassa. | toisaalta | t…
+lemma: toisaalla
+form: adverb, ‘on the other hand’
+no: toisaalla = This is ‘elsewhere’.
+no: toiselta = This is ‘from another’, a form of *toinen*.
+ex: Asunto on kallis, mutta toisaalta se on keskustassa. | Asunto on kallis, mut toisaalta se on keskustassa. | The flat is expensive, but on the other hand it’s in the centre.
+
+# mielipide | mielipide | word | noun | B1.1 | opinion
+nuance: To ask for one in conversation, *Mitä mieltä olet?* is commoner than *Mikä on mielipiteesi?*
+forms: genitive = mielipiteen; partitive = mielipidettä; illative = mielipiteeseen; gradation = d : t
+ex: Mikä on sinun mielipiteesi? | Mikä sun mielipide on? | What is your opinion?
+> typed | En halua kertoa ___. | mielipidettäni / mielipidettä | mielipide
+no: mielipiteeni = In a negative sentence the object is in the partitive.
+no: mielipiteen = In a negative sentence the object is in the partitive.
+ex: En halua kertoa mielipidettäni. | Mä en haluu kertoo mun mielipidettä. | I don’t want to give my opinion.
+
+# suhtautua | suhtautua | word | verb, type 1 | B2.1 | to take an attitude to, to feel about
+nuance: The attitude is an adverb, such as *myönteisesti*, positively, or *kielteisesti*, negatively. The noun is *suhtautuminen*.
+forms: I, present = suhtaudun; I, past = suhtauduin; gradation = t : d
+ex: Miten suhtaudut ehdotukseen? | Miten sä suhtaudut ehdotukseen? | How do you feel about the proposal?
+> typed | Hän suhtautuu ___ myönteisesti. | muutokseen | muutos
+no: muutoksesta = *Suhtautua* asks *mihin*, not *mistä*.
+no: muutoksiin = Good Finnish for several changes. The gloss has one.
+ex: Hän suhtautuu muutokseen myönteisesti. | Se suhtautuu muutokseen myönteisesti. | He or she has a positive attitude to the change.
+> flip | Miten suhtaudut ehdotukseen? | How do you feel about the proposal?
+
+# ottaa-huomioon | ottaa huomioon | phrase | - | B2.1 | to take into account
+nuance: The thing can stand between the two words: *ottaa sää huomioon*. *Huomioida* is a one-word alternative, common in offices.
+ex: Päätöksessä otetaan huomioon lasten tarpeet. | - | The decision takes the children’s needs into account.
+> typed | Ota ___ myös hinta. | huomioon | huomio
+no: huomiossa = The expression is fixed in the illative, ‘into attention’.
+no: huomion = *Ottaa huomion* is not this phrase. Without the illative the meaning is lost.
+ex: Ota huomioon myös hinta. | - | Take the price into account too.
+> flip
+
+# yha-useampi | yhä useampi | phrase | - | B2.1 | more and more people
+nuance: Singular, with a singular verb, though many are meant. A noun can follow: *yhä useampi suomalainen*. More at home in news than in talk.
+ex: Yhä useampi opiskelee työn ohella. | - | More and more people study alongside work.
+> typed | Yhä ___ opiskelee työn ohella. | useampi | usea
+no: useammat = Good Finnish with a plural verb: *yhä useammat opiskelevat*. Here the verb is singular.
+no: usein = This is ‘often’.
+> flip
+
+# muun-muassa | muun muassa | phrase | - | B1.2 | among other things
+nuance: Shortened in writing to *mm.* It stands before the examples and does not need *ja niin edelleen* after them.
+ex: Alueella on muun muassa kirjasto ja uimahalli. | - | The area has a library and a swimming pool, among other things.
+> typed | Alueella on ___ kirjasto ja uimahalli. | muun muassa | m… m…
+no: mm. = This is the written short form of the phrase. The card asks for the words.
+no: muiden muassa = Good Finnish with the same short form, *mm.*, used mostly of people. The card asks for the commoner phrase, with *muun*.
+no: muun mukana = This is ‘along with the rest’. The phrase is *muun muassa*.
+> flip | mm. | among other things
+
+# vaihtoehto | vaihtoehto | word | noun | B1.1 | option, alternative
+nuance: In an exam, one of the answers to choose from. *Vaihto*, change, and *ehto*, condition.
+forms: genitive = vaihtoehdon; partitive = vaihtoehtoa; illative = vaihtoehtoon; gradation = t : d
+ex: Valitse oikea vaihtoehto. | - | Choose the right option.
+> typed | Lue ensin kaikki ___. | vaihtoehdot | vaihtoehto
+no: vaihtoehtot = The ending *-t* closes the syllable, so *t* weakens to *d*.
+no: vaihtoehtoja = *Kaikki* means the whole set, so the object is total.
+ex: Lue ensin kaikki vaihtoehdot. | - | Read all the options first.
+> flip | Valitse oikea vaihtoehto. | Choose the right option.
+
+# merkita | merkitä | word | verb, type 5 | B1.1 | to mark; to mean
+nuance: In instructions it is ‘mark’. As ‘mean’ it is used of words and of importance, beside the commoner *tarkoittaa*.
+forms: I, present = merkitsen; I, past = merkitsin
+ex: Merkitse oikea vastaus rastilla. | - | Mark the right answer with a cross.
+> typed | ___ vastauksesi oikeaan kohtaan. | merkitse | merkitä, sinä
+no: merkitset = This is a statement, ‘you mark’. An instruction is in the imperative.
+no: merkitkää = This is the plural and polite form. *Vastauksesi* is said to one person.
+ex: Merkitse vastauksesi oikeaan kohtaan. | - | Mark your answers in the right place.
+> flip | Mitä tämä sana merkitsee? | What does this word mean?
+ex: Mitä tämä sana merkitsee? | ~ Mitä tää sana tarkottaa? | What does this word mean?
+
+# taydentaa | täydentää | word | verb, type 1 | B1.2 | to complete, to add to
+nuance: In exams, to fill the gaps in a text. A form is filled in with *täyttää*.
+forms: I, present = täydennän; I, past = täydensin; gradation = nt : nn
+ex: Täydennä lauseet annetuilla sanoilla. | - | Complete the sentences with the words given.
+> typed | ___ lauseet annetuilla sanoilla. | täydennä | täydentää, sinä
+no: täydentä = The command to one person is the I form without *-n*: *täydennän*, *täydennä*.
+no: täytä = This is from *täyttää*, to fill in, as with a form or a gap. The card asks for *täydentää*.
+> flip
+
+# perustella | perustella | word | verb, type 3 | B1.2 | to give reasons for, to justify
+nuance: In a writing or speaking task it asks for the ‘because’. The noun is *perustelu*, a reason given.
+forms: I, present = perustelen; I, past = perustelin
+ex: Perustele mielipiteesi. | - | Give reasons for your opinion.
+> typed | Hän ___ päätöksensä hyvin. | perusteli | perustella
+no: perusti = This is from *perustaa*, to found.
+no: perustelee = This is the present. The gloss is in the past.
+ex: Hän perusteli päätöksensä hyvin. | ~ Se perusteli sen päätöksen hyvin. | He or she gave good reasons for the decision.
+> flip | Perustele mielipiteesi. | Give reasons for your opinion.
+
+# kuvailla | kuvailla | word | verb, type 3 | B1.1 | to describe
+nuance: The object is usually in the partitive. *Kuvata* means the same, and also to film or photograph.
+forms: I, present = kuvailen; I, past = kuvailin
+ex: Kuvaile asuinpaikkaasi. | - | Describe the place where you live.
+> typed | Kuvaile ___. | perhettäsi | perhe
+no: perheesi = *Kuvailla* takes the partitive, so the ending comes before *-si*: *perhettäsi*.
+no: perhettä = This is ‘a family’. The gloss has ‘your’, which is *-si* in the standard language.
+ex: Kuvaile perhettäsi. | - | Describe your family.
+
+# vertailla | vertailla | word | verb, type 3 | B1.2 | to compare
+nuance: Things are compared with each other as equals: *vertaile kahta kuvaa*. Comparing one thing to another is *verrata* with the illative.
+forms: I, present = vertailen; I, past = vertailin
+ex: Vertaile näitä kahta kuvaa. | - | Compare these two pictures.
+> typed | Vertaile ___ ja kesää. | talvea | talvi
+no: talven = *Vertailla* takes the partitive, as *kesää* shows.
+no: talvia = This is the plural, ‘winters’. The gloss has the singular.
+ex: Vertaile talvea ja kesää. | - | Compare winter and summer.
+> flip | Vertaile näitä kahta kuvaa. | Compare these two pictures.
+
+# pitaa-paikkansa | pitää paikkansa | phrase | - | B1.2 | to be true, to be correct
+nuance: Of a statement or a piece of information: it ‘holds its place’. The ending *-nsa* stays in speech too.
+ex: Pitääkö väite paikkansa? | Pitääks väite paikkansa? | Is the statement true?
+> typed | Tieto ei pidä ___. | paikkaansa | paikka
+is: osanto
+no: paikkansa = This is right without *ei*: *pitää paikkansa*. In a negative sentence the object is in the partitive.
+ex: Tieto ei pidä paikkaansa. | - | The information isn’t correct.
+> flip
+
+# vahintaan | vähintään | word | adverb | B1.1 | at least
+nuance: The lower limit, before a number or an amount. The upper limit is *enintään* or *korkeintaan*.
+ex: Kirjoita vähintään sata sanaa. | - | Write at least a hundred words.
+> typed | Kirjoita ___ sata sanaa. | vähintään | v…
+no: vähiten = This is ‘least of all’. It does not set a limit.
+no: ainakin = Good Finnish, and common in speech. The card asks for the word used in instructions.
+no: enintään = This is the opposite, ‘at most’.
+
+# mainita | mainita | word | verb, type 5 | B1.2 | to mention
+nuance: *Mainitse kaksi syytä* asks for the reasons only, not for an explanation.
+forms: I, present = mainitsen; I, past = mainitsin
+ex: Mainitse kaksi esimerkkiä. | - | Give two examples.
+> typed | Tekstissä ___ kolme syytä. | mainitaan | mainita
+no: mainitsee = This needs someone who mentions. The text is only the place, *tekstissä*, so the verb is in the passive.
+ex: Tekstissä mainitaan kolme syytä. | - | Three reasons are mentioned in the text.
+> flip | Mainitse kaksi esimerkkiä. | Give two examples.
+
+# tekstin-perusteella | tekstin perusteella | phrase | - | B1.1 | on the basis of the text
+nuance: In a reading task: answer from what the text says, not from what you know. *Perusteella* takes the genitive.
+ex: Vastaa kysymyksiin tekstin perusteella. | - | Answer the questions on the basis of the text.
+> typed | Vastaa ___ tekstin perusteella. | kysymyksiin | kysymys
+no: kysymyksiä = *Vastata* asks *mihin*, so what you answer is in the illative.
+no: kysymykseen = This is one question. The gloss has the plural.
+> flip
+
+# puheen-ymmartaminen | puheen ymmärtäminen | phrase | - | B1.1 | listening comprehension
+nuance: The name of a part of the YKI test. Other parts are *tekstin ymmärtäminen*, *kirjoittaminen* and *puhuminen*.
+ex: Puheen ymmärtäminen on minulle vaikein osa. | Puheen ymmärtäminen on mulle vaikein osa. | Listening comprehension is the hardest part for me.
+> typed | ___ ymmärtäminen on minulle vaikein osa. | puheen | puhe
+no: puhen = The genitive of words like *puhe* has a long *ee*: *puheen*.
+no: puhetta = With the verb it is *ymmärtää puhetta*. Before a noun in *-minen* the object becomes a genitive.
+> flip

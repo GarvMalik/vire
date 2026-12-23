@@ -1,0 +1,132 @@
+key: fi.rections.infinitive
+read: yes
+idea: When one verb follows another, the first decides the form of the second. English has ‘to do’ and ‘doing’. Finnish has the basic form, *tehdä*, and a set of case forms built on *-ma-*: *tekemään*, *tekemässä*, *tekemästä*. The case forms keep their meaning. You go or begin ‘into’ doing, you are ‘in’ the middle of doing, and you stop or are kept ‘from’ doing.
+confused: fi.verbs.ma-infinitive | How *-maan*, *-massa* and *-masta* are made is explained there. Here you learn which verb asks for which.
+confused: fi.verbs.a-e-infinitives | That chapter is about the basic form and its other uses.
+confused: fi.rections.to | *Päästä* and *tottua* ask *mihin* with nouns, and so with verbs they take *-maan*.
+confused: fi.spoken.short-verbs | In speech *nukkumaan* is often *nukkuun*. The rule for choosing it is the same.
+
+== Three questions, three forms
+Verbs of wanting, being able and intending take the basic form. Verbs of moving to an action or getting into it take *-maan*. Verbs of stopping, preventing and forbidding take *-masta*. *Käydä* takes *-massa*, as it takes *-ssa* with places.
+table: Which form follows
+| Form | After these verbs | Example
+| tehdä | haluta, voida, osata, aikoa, yrittää, päättää, saada, ehtiä, uskaltaa | Haluan nukkua.
+| tekemään | mennä, tulla, lähteä, ruveta, päästä, oppia, joutua, pystyä, pyytää | Menen nukku|maan.
+| tekemässä | käydä, olla | Käyn ui|massa.
+| tekemästä | lakata, estää, kieltää, kieltäytyä, varoa | Lakkasin itke|mästä.
+ex: Osaan uida, mutta en pysty uimaan kilometriä. | Mä osaan uida, mut mä en pysty uimaan kilometrii. | I can swim, but I’m not able to swim a kilometre.
+
+== To begin: alkaa and ruveta
+Both mean ‘to begin’. *Ruveta* takes *-maan*: *rupesin lukemaan*. *Alkaa* takes the basic form in the older norm, *alkoi sataa*. The form *alkoi satamaan* has been accepted in standard Finnish since 2014, but careful texts still often have the basic form.
+ex: Alkoi sataa. | Alko sataan. | It started to rain.
+
+== Asking, preventing and forbidding someone
+With these verbs the other person is the object, and the action has a case form. The direction shows the meaning: you ask someone ‘into’ doing, and prevent someone ‘from’ doing.
+table: Verb, person and action
+| Verb | Person | Action | Meaning (en)
+| pyytää | häntä | odotta|maan | ask him or her to wait
+| auttaa | häntä | muista|maan | help him or her to remember
+| estää | häntä | lähte|mästä | prevent him or her from leaving
+| kieltää | häntä | tupakoi|masta | forbid him or her to smoke
+ex: Pyydän häntä soittamaan sinulle. | Mä pyydän sitä soittaan sulle. | I’ll ask him or her to ring you.
+
+# haluta-tehda | haluta | concept | - | B1.1 | verbs with the basic form
+nuance: *Haluaisin* is the polite way to say what you want.
+ex: Haluaisin puhua suomea paremmin. | Mä haluisin puhuu suomee paremmin. | I’d like to speak Finnish better.
+> typed | Haluaisin ___ suomea paremmin. | puhua | p…
+no: puhumaan = This goes with verbs such as *ruveta* and *oppia*, which move you into the action.
+no: puhun = Only the first verb shows the person.
+rule: *Haluta*, *voida*, *osata*, *aikoa* and *yrittää* are followed by the basic form.
+vs: Haluan puhua. | I want to speak. | Rupean puhumaan. | I’ll start to speak.
+lemma: puhua
+
+# alkaa | alkaa | word | verb, type 1 | B1.1 | to begin
+nuance: *Alkaa* followed by a noun in *-sta* names the starting point: *loma alkaa maanantaista*.
+forms: it = alkaa; it, past = alkoi
+ex: Alkoi sataa. | Alko sataan. | It started to rain.
+> typed | Alkoi ___. | sataa / satamaan | s…
+no: satamasta = This goes with *lakata*, to stop.
+rule: The basic form is the traditional choice. *Alkoi satamaan* is accepted too, and in speech it is very common.
+vs: Alkoi sataa. | It started to rain. | Lakkasi satamasta. | It stopped raining.
+lemma: sataa
+is: A-infinitive
+> flip | Lakkasi satamasta. | It stopped raining.
+rule: *Lakata* takes the opposite direction from *alkaa*: out of the action, *-masta*.
+ex: Lakkasi satamasta. | - | It stopped raining.
+
+# ruveta | ruveta | word | verb, type 4 | B1.1 | to begin, to take to
+nuance: Everyday in tone. With a profession in *-ksi* it means to take up that work: *ruveta opettajaksi*.
+forms: I, present = rupean; I, past = rupesin
+ex: Rupesin opiskelemaan suomea. | Mä rupesin opiskeleen suomee. | I started studying Finnish.
+> typed | Rupesin ___ suomea. | opiskelemaan | opiskella
+no: opiskella = The basic form goes with *alkaa*. *Ruveta* always has *-maan*.
+rule: *Opiskella* has the stem *opiskele-*, and *-maan* is added to it.
+vs: Rupesin opiskelemaan. | I started studying. | Aloin opiskella. | I started studying.
+
+# lakata | lakata | word | verb, type 4 | B1.1 | to stop, to cease
+nuance: *Lopettaa* means nearly the same but takes an object: *lopetin tupakoinnin*.
+forms: it = lakkaa; it, past = lakkasi
+ex: Vauva lakkasi itkemästä. | Vauva lakkas itkemästä. | The baby stopped crying.
+> typed | Vauva lakkasi ___. | itkemästä | itkeä
+no: itkeä = English ‘crying’ does not help here. After *lakata* the verb is in *-masta* or *-mästä*.
+no: itkemään = This is the opposite direction: *rupesi itkemään*, started crying.
+rule: Stopping leads out of the action, so the form has the ‘from’ case.
+vs: Vauva lakkasi itkemästä. | The baby stopped crying. | Vauva rupesi itkemään. | The baby started crying.
+
+# paasta-tekemaan | päästä | concept | - | B1.1 | to get to do something
+nuance: Used when something stood in the way: work, a queue, a long evening.
+ex: Pääsin nukkumaan vasta yhdeltä. | Mä pääsin nukkuun vasta yhdeltä. | I didn’t get to bed until one.
+> typed | Pääsin ___ vasta yhdeltä. | nukkumaan | nukkua
+no: nukkua = The basic form does not follow *päästä*, although English has ‘get to sleep’.
+no: nukkumasta = This leads out of the action. It goes with *estää* and *lakata*.
+rule: *Päästä* asks *mihin*, and with a verb that is *-maan*.
+vs: Pääsin nukkumaan. | I got to bed. | Sain nukkua pitkään. | I was allowed to sleep late.
+
+# pyytaa | pyytää | word | verb, type 1 | B1.1 | to ask someone to do something
+nuance: *Pyytää* is to ask for something, *kysyä* to ask a question. What you ask for is an object, and the one you ask it from is in *-lta*: *pyysin häneltä apua*.
+forms: I, present = pyydän; I, past = pyysin
+ex: Pyysin häntä odottamaan. | Mä pyysin sitä oottaan. | I asked him or her to wait.
+> typed | Pyysin häntä ___. | odottamaan | odottaa
+no: odottaa = The basic form goes with *haluta*. Asking a person takes *-maan*.
+rule: The person is in the partitive and the action in *-maan*.
+vs: Pyysin häntä odottamaan. | I asked him or her to wait. | Pyysin häneltä apua. | I asked him or her for help.
+> typed | Pyysin ___ odottamaan. | häntä | hän
+no: häneltä = The person is in *-lta* when you ask for a thing. When you ask for an action the person is the object.
+no: hänet = *Pyytää* takes the partitive when it means asking someone to act.
+rule: The one who is asked to act is in the partitive.
+vs: pyytää häntä odottamaan | to ask him or her to wait | pyytää häneltä kynää | to ask him or her for a pen
+
+# estaa | estää | word | verb, type 1 | B1.2 | to prevent, to keep from
+nuance: *Kieltää*, to forbid, follows the same pattern: *lääkäri kielsi minua juomasta*.
+forms: it = estää; it, past = esti
+ex: Melu estää minua nukkumasta. | Melu estää mua nukkumasta. | The noise keeps me from sleeping.
+> typed | Melu estää minua ___. | nukkumasta | nukkua
+no: nukkumaan = This leads into sleep. The noise keeps you out of it.
+no: nukkua = After *estää* the verb is not in the basic form.
+rule: You are kept ‘from’ the action, so the form ends in *-masta*.
+vs: Melu estää minua nukkumasta. | The noise keeps me from sleeping. | Musiikki auttaa minua nukkumaan. | Music helps me to sleep.
+> decide | Which verb asks for *-masta* after it? | kieltää
+options: kieltää; ruveta; haluta
+instruction: Choose the verb
+lang: en
+to: fi
+rule: Forbidding keeps someone out of an action. *Ruveta* leads into it, *-maan*, and *haluta* takes the basic form.
+vs: kieltää tupakoimasta | to forbid smoking | ruveta tupakoimaan | to take up smoking
+
+# kayda-massa | käydä | concept | - | B1.1 | to go and do something
+nuance: *Mennä uimaan* looks forward. *Käydä uimassa* is the whole trip, there and back.
+ex: Käyn uimassa kerran viikossa. | Mä käyn uimassa kerran viikossa. | I go swimming once a week.
+> typed | Käyn ___ kerran viikossa. | uimassa | uida
+no: uimaan = This goes with *mennä*.
+no: uida = After *käydä* the verb needs a case form.
+rule: *Käydä* asks *missä*, and with a verb that is *-massa*.
+vs: Käyn uimassa. | I go swimming, as a habit. | Menen uimaan. | I’m going for a swim.
+
+# oppia | oppia | word | verb, type 1 | B1.1 | to learn to do
+nuance: *Osata* is to have the skill, and takes the basic form: *osaan lukea*.
+forms: I, present = opin; I, past = opin
+ex: Opin lukemaan viisivuotiaana. | Mä opin lukeen viisvuotiaana. | I learned to read when I was five.
+> typed | Opin ___ viisivuotiaana. | lukemaan | lukea
+no: lukea = This follows *osata*, for a skill you already have.
+rule: Learning leads into a skill: *-maan*. Having it does not move: *osaan lukea*.
+vs: Opin lukemaan. | I learned to read. | Osaan lukea. | I can read.

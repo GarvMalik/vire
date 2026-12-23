@@ -1,0 +1,134 @@
+key: fi.nouns.nen-e
+read: yes
+idea: Two very large groups of words hide their stem in the basic form. Words in *-nen* lose that ending altogether and have *-se-* instead: *nainen*, *naisen*. Words in *-e* have a long *ee* that the basic form does not show: *huone*, *huoneen*. Both groups are regular, so two patterns give you thousands of words, among them many adjectives of colour and most of those of nationality and material.
+confused: fi.nouns.old-new-i | *Lapsi : lapsen* also has *e* in the stem, but a short one. In *huone : huoneen* it is long.
+confused: fi.nouns.gradation | That chapter is about the consonants of words like *osoite*. This one is about their endings.
+confused: fi.nouns.plural-stem | The plural forms *naisia* and *huoneita* follow from the stems given here.
+confused: fi.sounds.boundary | The final *e* of the basic form also makes the next consonant long, a trace of the sound that was lost there.
+
+== -nen becomes -se-
+Take away *-nen*, add *-se-*, and then the ending: *punainen*, *punaise-*, *punaisessa*. Among the singular forms only the partitive is without the *e*: *punaista*. Family names do the same, *Virtanen : Virtasen*, and so do *ensimmäinen*, ‘first’, and *toinen*, ‘second’. *Kymmenen*, ‘ten’, only looks like one of them.
+table: Two words in -nen and two in -e
+| Case (en) | punainen | toinen | huone | kirje
+| basic form | punainen | toinen | huone | kirje
+| genitive | punaise|n | toise|n | huonee|n | kirjee|n
+| partitive | punais|ta | tois|ta | huone|tta | kirje|ttä
+| inessive | punaise|ssa | toise|ssa | huonee|ssa | kirjee|ssä
+| illative | punaise|en | toise|en | huonee|seen | kirjee|seen
+| t-plural | punaise|t | toise|t | huonee|t | kirjee|t
+ex: Ostin punaisen takin. | Mä ostin punasen takin. | I bought a red coat.
+ex: Asun toisessa kerroksessa. | Mä asun toisessa kerroksessa. | I live on the second floor.
+
+== -e becomes -ee-
+The *e* is long before every singular ending except that of the partitive, which is *-tta* or *-ttä* on the short form: *huonetta*, *kirjettä*. The illative is *-seen*, because the stem ends in a long vowel. If there is a *k*, *p* or *t* to grade, the basic form and the partitive are weak and the rest is strong: *lääke*, *lääkettä*, but *lääkkeen*.
+ex: Kirjoitin kaksi kirjettä. | Mä kirjotin kaks kirjettä. | I wrote two letters.
+ex: Lääkkeet ovat hyllyllä. | Lääkkeet on hyllyllä. | The medicines are on the shelf.
+
+== Words in -e that are different
+A few common words end in a real *e* that stays short: *nukke : nuken*, *kolme : kolmen*, *itse : itsen*, and names such as *Anne : Annen*. Their partitive ends in *-a* or *-ä*: *nukkea*, *kolmea*, *itseä*. There are not many of them, so an unknown word in *-e* almost certainly has the long stem.
+ex: Lapsi leikkii nukella. | - | The child is playing with a doll.
+
+# punainen | punainen | word | adjective | A1.2 | red
+nuance: Many colours end in *-nen*: *sininen*, *keltainen*, *valkoinen*. *Musta* and *vihreä* do not.
+spoken: punanen
+forms: genitive = punaisen; partitive = punaista
+ex: Ostin punaisen takin. | Mä ostin punasen takin. | I bought a red coat.
+ex: Missä punaiset kengät ovat? | Missä ne punaset kengät on? | Where are the red shoes?
+> typed | Ostin ___ takin. | punaisen | punainen
+no: punainen = *Takin* ends in *-n*, and the describing word takes the same ending on its own stem.
+no: punainenen = *-nen* goes away before endings: *punaise-*.
+rule: *-nen* is replaced by *-se-*, and the ending comes after it.
+vs: punainen takki | a red coat | punaisen takin | of a red coat, or the object
+> typed | Missä ___ kengät ovat? | punaiset | punainen
+no: punaisia = This is ‘some red’, and it does not go with *kengät*.
+rule: The *t*-plural has the same stem as the genitive: *punaisen*, *punaiset*.
+vs: punaiset kengät | the red shoes | punaisia kenkiä | (some) red shoes
+
+# suomalainen | suomalainen | word | adjective, noun | A1.1 | Finnish; a Finn
+nuance: With a small letter, for people and things. The language is *suomi*. Other nationalities are made in the same way: *ruotsalainen*, *intialainen*.
+spoken: suomalainen
+forms: genitive = suomalaisen; partitive = suomalaista
+ex: Syömme suomalaista ruokaa. | Me syödään suomalaista ruokaa. | We’re eating Finnish food.
+> typed | Syömme ___ ruokaa. | suomalaista | suomalainen
+no: suomalaisen = This is the genitive. *Ruokaa* is partitive, so the describing word is too.
+no: suomalaiseta = The partitive has no *e*: *-sta* directly after the vowel.
+rule: The partitive of *-nen* words ends in *-sta* or *-stä*: the *e* of the stem is left out.
+vs: suomalaista | partitive | suomalaisesta | elative, ‘from, about a Finn’
+
+# toinen | toinen | word | numeral, pronoun | A1.2 | second; another
+nuance: The ground floor of a Finnish building is the first floor, *ensimmäinen kerros*, so *toinen kerros* is one flight of stairs up.
+forms: genitive = toisen; partitive = toista; illative = toiseen
+ex: Asun toisessa kerroksessa. | Mä asun toisessa kerroksessa. | I live on the second floor.
+> typed | Asun ___ kerroksessa. | toisessa | toinen
+no: toissa = This is a separate word, as in *toissa vuonna*, ‘the year before last’.
+no: toinen = *Kerroksessa* is in *-ssa*, so the number takes *-ssa* as well.
+rule: Ordinal numbers are describing words and take the case of the noun.
+vs: toinen kerros | the second floor | toisessa kerroksessa | on the second floor
+> flip | Haluatko toisen kupin? | Would you like another cup?
+rule: *Toinen* is both ‘the second’ and ‘another’. The sentence decides.
+vs: toinen kuppi | another cup, the second cup | eri kuppi | a different cup
+ex: Haluatko toisen kupin? | Haluutsä toisen kupin? | Would you like another cup?
+
+# virtanen | Virtanen | word | name | A1.2 | Virtanen, a common family name
+nuance: Names in *-nen* are among the commonest family names in Finland. The *t*-plural means the family: *Virtaset*.
+forms: genitive = Virtasen; partitive = Virtasta; allative = Virtaselle
+ex: Soita Virtaselle. | - | Call Virtanen.
+> typed | Soita ___. | Virtaselle | Virtanen
+no: Virtanenelle = Names decline like other words in *-nen*: the stem is *Virtase-*.
+no: Virtasen = The person you call takes *-lle*.
+rule: If you see *Virtaselle* or *Korhosen*, the name itself ends in *-nen*: *Virtanen*, *Korhonen*.
+vs: Virtanen : Virtasen | name | nainen : naisen | woman
+
+# perhe | perhe | word | noun | A1.1 | family
+nuance: The people you live with, or parents and children. The wider family is *suku*.
+forms: genitive = perheen; partitive = perhettä; illative = perheeseen
+ex: Vietän joulun perheen kanssa. | Mä vietän joulun perheen kanssa. | I’ll spend Christmas with my family.
+> typed | Vietän joulun ___ kanssa. | perheen / perheeni | perhe
+no: perhen = The *e* of the stem is long: *perhee-*.
+rule: *Kanssa*, ‘with’, takes the genitive. In nearly all words in *-e* the genitive has a long *ee*.
+vs: perheen kanssa | with the family | lapsen kanssa | with the child
+
+# kirje | kirje | word | noun | A1.2 | letter (that you post)
+nuance: A letter of the alphabet is *kirjain*.
+forms: genitive = kirjeen; partitive = kirjettä; illative = kirjeeseen
+ex: Kirjoitin kaksi kirjettä. | Mä kirjotin kaks kirjettä. | I wrote two letters.
+> typed | Kirjoitin kaksi ___. | kirjettä | kirje
+no: kirjeä = Nearly all words in *-e* take *-ttä* in the partitive.
+no: kirjeettä = This is a rare form for ‘without a letter’. In the partitive the *e* is short. The partitive is made from the basic form.
+no: kirjaa = This is from *kirja*, ‘a book’.
+rule: The partitive of *-e* words is the basic form with *-tta* or *-ttä*.
+vs: kirje : kirjettä | letter | kirja : kirjaa | book
+
+# laake | lääke | word | noun | A2.1 | medicine
+nuance: Both one tablet and a kind of medicine. The *k* doubles in the stem.
+forms: genitive = lääkkeen; partitive = lääkettä; illative = lääkkeeseen
+ex: Lääkkeet ovat hyllyllä. | Lääkkeet on hyllyllä. | The medicines are on the shelf.
+ex: En ottanut lääkettä. | Mä en ottanu lääkettä. | I didn’t take the medicine.
+> typed | ___ ovat hyllyllä. | lääkkeet | lääke
+no: lääkeet = Before the *-t* of the plural the stem is strong: *lääkkee-*, with *kk*.
+rule: The basic form has one *k*, and the forms with a long *ee* have two.
+vs: lääke : lääkkeet | *k*, then *kk* | kirje : kirjeet | nothing to grade | remark
+> typed | En ottanut ___. | lääkettä | lääke
+no: lääkkettä = The partitive keeps the single *k* of the basic form.
+no: lääkkeen = A negative sentence has its object in the partitive.
+rule: The partitive is the common singular form that stays weak and short: *lääkettä*.
+vs: lääkettä | partitive, weak | lääkkeen | genitive, strong
+
+# vene | vene | word | noun | A2.1 | boat
+nuance: A small boat for rowing, sailing or a motor. A ship is *laiva*.
+forms: genitive = veneen; partitive = venettä; illative = veneeseen
+ex: Menemme saareen veneellä. | Me mennään saareen veneellä. | We’re going to the island by boat.
+> typed | Menemme saareen ___. | veneellä | vene
+no: venellä = The stem has a long *ee* before *-llä*.
+no: veneessä = This is ‘in the boat’. The means of travel takes *-llä*.
+rule: The long *ee* stands before every singular ending except the partitive.
+vs: veneellä | by boat | veneessä | in the boat
+
+# nukke | nukke | word | noun | A2.1 | doll
+nuance: One of the few common words in *-e* with a short stem.
+forms: genitive = nuken; partitive = nukkea; illative = nukkeen
+ex: Lapsi leikkii nukella. | - | The child is playing with a doll.
+> typed | Lapsi leikkii ___. | nukella | nukke
+no: nukkeella = That would be the pattern of *huone*. This word has a short *e* and weakens *kk*: *nuke-*.
+rule: *Nukke* behaves like words in *-a* or *-o*: the vowel stays short and *kk* weakens to *k*.
+vs: nukke : nuken | short *e* | lääke : lääkkeen | long *ee* | remark

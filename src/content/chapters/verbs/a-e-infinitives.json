@@ -1,0 +1,998 @@
+{
+  "key": "fi.verbs.a-e-infinitives",
+  "domain": "verbs",
+  "title": "The A and E infinitives",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "An infinitive names an action without saying when it happens, and it does so partly as a noun would: it can carry case endings. Finnish has three, and the reference grammar VISK names each after the sound that marks it: the A infinitive, *tehdä*; the E infinitive, *tehdessä* and *tehden*; and the MA infinitive, *tekemään*. This chapter is about the first two.",
+    "sections": [
+      {
+        "heading": "The names",
+        "text": "Older books number the infinitives from one to five, and many courses still do. VISK has three, and treats *tekeminen* as a noun made from the verb.",
+        "examples": [
+          {
+            "standard": "Mitä haluaisit tehdä tänään?",
+            "spoken": "Mitä sä haluisit tehä tänään?",
+            "regional": null,
+            "gloss": "What would you like to do today?"
+          }
+        ],
+        "table": {
+          "caption": "New names and old",
+          "columns": [
+            {
+              "title": "Name",
+              "lang": "en"
+            },
+            {
+              "title": "Older name",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "A infinitive",
+              "first infinitive",
+              "tehdä",
+              "to do"
+            ],
+            [
+              "A infinitive, long form",
+              "first infinitive, long form",
+              "tehdäkseni",
+              "in order for me to do"
+            ],
+            [
+              "E infinitive with *-ssa*",
+              "second infinitive, inessive",
+              "tehdessä",
+              "when doing, while doing"
+            ],
+            [
+              "E infinitive with *-n*",
+              "second infinitive, instructive",
+              "tehden",
+              "by doing, doing"
+            ],
+            [
+              "MA infinitive",
+              "third infinitive",
+              "tekemään",
+              "(going) to do"
+            ],
+            [
+              "noun in *-minen*",
+              "fourth infinitive",
+              "tekeminen",
+              "doing"
+            ],
+            [
+              "form in *-maisillaan*",
+              "fifth infinitive",
+              "tekemäisillään",
+              "about to do"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The A infinitive",
+        "text": "The short form is the one in the dictionary. It follows verbs such as *haluta*, *voida* and *osata*, expressions such as *on hauska*, and nouns such as *aika* and *lupa*. The long form adds *-kse-* and a possessive suffix: *tehdäkseni*, *tehdäksesi*, *tehdäkseen*. It gives the purpose of what the subject does, and is mostly written. A few long forms are fixed phrases that everyone uses in speech as well, above all *tietääkseni* and *muistaakseni*.",
+        "examples": [
+          {
+            "standard": "Hän opiskelee saadakseen paremman työn.",
+            "spoken": "Se opiskelee, et se sais paremman työn.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she is studying in order to get a better job."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "The E infinitive",
+        "text": "Replace the last vowel of the A infinitive with *e*, and add *-ssa*, *-ssä* or *-n*. If there is already an *e* before that vowel, it becomes *i*: *lukea*, *lukiessa*. With *-ssa* it means ‘when’ or ‘while’. The doer is shown by a possessive suffix if it is the subject of the sentence, and otherwise by a word in the genitive: *tehdessäni*, *lasten nukkuessa*. A personal pronoun in the genitive keeps the suffix: *hänen nukkuessaan*. With *-n* it tells in what manner. There is a passive form with *-ssa* as well: *tehtäessä*, ‘when doing, when it is done’.",
+        "examples": [
+          {
+            "standard": "Bussia odottaessani tapasin naapurin.",
+            "spoken": "Ku mä ootin bussia, mä tapasin naapurin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "While waiting for the bus I met a neighbour."
+          }
+        ],
+        "table": {
+          "caption": "From A to E",
+          "columns": [
+            {
+              "title": "A infinitive",
+              "lang": "fi"
+            },
+            {
+              "title": "with *-ssa*",
+              "lang": "en"
+            },
+            {
+              "title": "With -ssa",
+              "lang": "fi"
+            },
+            {
+              "title": "With -n",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "puhua",
+              "while speaking",
+              "puhue|ssa",
+              "puhue|n"
+            ],
+            [
+              "lukea",
+              "while reading",
+              "lukie|ssa",
+              "lukie|n"
+            ],
+            [
+              "syödä",
+              "while eating",
+              "syöde|ssä",
+              "syöde|n"
+            ],
+            [
+              "tulla",
+              "while coming",
+              "tulle|ssa",
+              "tulle|n"
+            ],
+            [
+              "nousta",
+              "while rising",
+              "nouste|ssa",
+              "nouste|n"
+            ],
+            [
+              "avata",
+              "while opening",
+              "avate|ssa",
+              "avate|n"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.ma-infinitive",
+        "why": "*Tekemään*, *tekemässä*, *tekemällä*: the forms built on *-ma-* have their own chapter."
+      },
+      {
+        "key": "fi.rections.infinitive",
+        "why": "Which verb is followed by *tehdä* and which by *tekemään* is sorted out there."
+      },
+      {
+        "key": "fi.sentences.substitutes-time",
+        "why": "*Tehdessäni* and *tehdäkseni* stand in for a whole clause. How to turn clauses into them is taught there."
+      },
+      {
+        "key": "fi.verbs.passive",
+        "why": "After *ei* the passive of types 2 to 6 looks like the A infinitive: *ei syödä*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.a-e-infinitives.short-a",
+      "kind": "concept",
+      "lemma": "laittaa",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "The A infinitive after a noun",
+      "detail": {
+        "nuance": "*Aika*, *lupa*, *mahdollisuus* and *tapa* are followed by the A infinitive, as English has ‘to’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla ei ole aikaa laittaa ruokaa.",
+            "spoken": "Mulla ei oo aikaa laittaa ruokaa.",
+            "regional": null,
+            "gloss": "I don’t have time to cook."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ei ole aikaa ___ ruokaa.",
+            "cue": "laitan",
+            "gloss": "I don’t have time to cook."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laittaa",
+            "accept": [
+              "laittaa"
+            ],
+            "reject": [
+              {
+                "text": "laittamaan",
+                "reason": "The *-maan* form follows verbs such as *mennä*. After *aikaa* the verb is in the A infinitive."
+              },
+              {
+                "text": "laitan",
+                "reason": "This is ‘I put, I make’. After *aikaa* no person is shown."
+              }
+            ],
+            "lemma": "laittaa",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*laittaa*, A infinitive",
+            "note": {
+              "text": "Time, permission or a chance ‘to do’ something takes the A infinitive.",
+              "contrast": {
+                "a": "Minulla ei ole aikaa laittaa ruokaa.",
+                "aGloss": "I don’t have time to cook.",
+                "b": "Menen laittamaan ruokaa.",
+                "bGloss": "I’m going to cook."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole aikaa laittaa ruokaa.",
+                "spoken": "Mulla ei oo aikaa laittaa ruokaa.",
+                "regional": null,
+                "gloss": "I don’t have time to cook."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.tietaakseni",
+      "kind": "phrase",
+      "lemma": "tietääkseni",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "as far as I know",
+      "detail": {
+        "nuance": "Close relatives are *muistaakseni*, ‘if I remember rightly’, and *luullakseni*, ‘I should think’.",
+        "spoken": "mun tietääkseni",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tietääkseni hän on lomalla.",
+            "spoken": "Mun tietääkseni se on lomalla.",
+            "regional": null,
+            "gloss": "As far as I know, he or she is on holiday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hän on lomalla.",
+            "cue": "tietää",
+            "gloss": "As far as I know, he or she is on holiday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tietääkseni",
+            "accept": [
+              "tietääkseni",
+              "minun tietääkseni"
+            ],
+            "reject": [
+              {
+                "text": "tiedän",
+                "reason": "*Tiedän* would need *että*, and says that you are sure."
+              },
+              {
+                "text": "tietäkseni",
+                "reason": "The whole A infinitive *tietää* is there, with its long *ää*."
+              }
+            ],
+            "lemma": "tietää",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*tietää*, long A infinitive, *-ni*",
+            "note": {
+              "text": "The A infinitive, then *-kse-*, then the suffix for ‘my’, *-ni*.",
+              "contrast": {
+                "a": "Tiedän, että hän on lomalla.",
+                "aGloss": "I know that he or she is on holiday.",
+                "b": "Tietääkseni hän on lomalla.",
+                "bGloss": "As far as I know, he or she is on holiday."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tietääkseni hän on lomalla.",
+                "spoken": "Mun tietääkseni se on lomalla.",
+                "regional": null,
+                "gloss": "As far as I know, he or she is on holiday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Muistaakseni kokous on tiistaina.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "If I remember rightly, the meeting is on Tuesday.",
+            "accept": [
+              "If I remember rightly, the meeting is on Tuesday."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*muistaa*, long A infinitive, *-ni*",
+            "note": {
+              "text": "The form is that of a purpose, ‘in order for me to remember’, but the phrase only softens the statement.",
+              "contrast": {
+                "a": "Muistan, että se on tiistaina.",
+                "aGloss": "I remember that it’s on Tuesday.",
+                "b": "Muistaakseni se on tiistaina.",
+                "bGloss": "I think it’s on Tuesday."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Muistaakseni kokous on tiistaina.",
+                "spoken": "Mun muistaakseni kokous on tiistaina.",
+                "regional": null,
+                "gloss": "If I remember rightly, the meeting is on Tuesday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.purpose",
+      "kind": "concept",
+      "lemma": "varata",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "The long A infinitive for a purpose",
+      "detail": {
+        "nuance": "Mostly written. Speech prefers *että* or *jotta* with the conditional, or two verbs joined with *ja*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitin varatakseni ajan.",
+            "spoken": "Mä soitin ja varasin ajan.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I rang to book an appointment."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitin ___ ajan.",
+            "cue": "varata",
+            "gloss": "I rang to book an appointment."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "varatakseni",
+            "accept": [
+              "varatakseni"
+            ],
+            "reject": [
+              {
+                "text": "varata",
+                "reason": "English ‘to’ hides two things here. A purpose needs the long form."
+              },
+              {
+                "text": "varaamaan",
+                "reason": "The *-maan* form gives the purpose after verbs of moving, such as *menin varaamaan*. *Soittaa* is not one of them."
+              },
+              {
+                "text": "varatakseen",
+                "reason": "This suffix is for ‘he, she or they’. The one who rang was I."
+              }
+            ],
+            "lemma": "varata",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*varata*, long A infinitive, *-ni*",
+            "note": {
+              "text": "*Varata*, *-kse-*, *-ni*. The suffix points to the subject of *soitin*.",
+              "contrast": {
+                "a": "Menin varaamaan ajan.",
+                "aGloss": "I went to book an appointment.",
+                "b": "Soitin varatakseni ajan.",
+                "bGloss": "I rang to book an appointment."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitin varatakseni ajan.",
+                "spoken": "Mä soitin ja varasin ajan.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I rang to book an appointment."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.while-own",
+      "kind": "concept",
+      "lemma": "juosta",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "While I was doing it",
+      "detail": {
+        "nuance": "The suffix shows whose action it is: *juostessani*, *juostessasi*, *juostessaan*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kaaduin juostessani bussiin.",
+            "spoken": "Mä kaaduin, ku mä juoksin bussiin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I fell while running for the bus."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaaduin ___ bussiin.",
+            "cue": "juosta",
+            "gloss": "I fell while running for the bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "juostessani",
+            "accept": [
+              "juostessani"
+            ],
+            "reject": [
+              {
+                "text": "juostessa",
+                "reason": "Without a suffix nobody in particular is running: *juostessa tulee kuuma*. Here the runner is the subject, *minä*, and the standard language needs *-ni*. Speech often leaves it out."
+              },
+              {
+                "text": "juoksessani",
+                "reason": "The E infinitive is built on the basic form *juosta*, not on *juoksen*."
+              },
+              {
+                "text": "juoksemassa",
+                "reason": "This goes with *olla* or *käydä*: *olin juoksemassa*."
+              }
+            ],
+            "lemma": "juosta",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*juosta*, E infinitive, *-ssa*, *-ni*",
+            "note": {
+              "text": "*Juosta* gives *juoste-*, and then come *-ssa* and *-ni*. In speech a *kun* clause is usual.",
+              "contrast": {
+                "a": "Kaaduin juostessani.",
+                "aGloss": "I fell while running.",
+                "b": "Kaaduin, kun juoksin.",
+                "bGloss": "I fell when I was running."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kaaduin juostessani bussiin.",
+                "spoken": "Mä kaaduin, ku mä juoksin bussiin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I fell while running for the bus."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän kuuntelee musiikkia ___.",
+            "cue": "siivota",
+            "gloss": "He or she listens to music while cleaning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siivotessaan",
+            "accept": [
+              "siivotessaan"
+            ],
+            "reject": [
+              {
+                "text": "siivotessa",
+                "reason": "Without a suffix nobody in particular is cleaning. Here it is the subject, *hän*, and the standard language needs the suffix. Speech often leaves it out."
+              },
+              {
+                "text": "siivotessani",
+                "reason": "This suffix is for ‘I’."
+              },
+              {
+                "text": "siivoamassa",
+                "reason": "This goes with *olla*: *hän on siivoamassa*."
+              }
+            ],
+            "lemma": "siivota",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento",
+              "POSSESSIVE": "3"
+            },
+            "form": "*siivota*, E infinitive, *-ssa*, third person suffix",
+            "note": {
+              "text": "For *hän* and *he* the suffix is *-an* or *-än*, which makes the last vowel long: *siivotessa*, *siivotessaan*.",
+              "contrast": {
+                "a": "siivotessani",
+                "aGloss": "while I am cleaning",
+                "b": "siivotessaan",
+                "bGloss": "while he, she or they are cleaning"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän kuuntelee musiikkia siivotessaan.",
+                "spoken": "Se kuuntelee musiikkii, ku se siivoo.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she listens to music while cleaning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.while-other",
+      "kind": "concept",
+      "lemma": "nukkua",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "While somebody else was doing it",
+      "detail": {
+        "nuance": "The other doer is in the genitive, before the infinitive.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lasten nukkuessa luin lehteä.",
+            "spoken": "Ku lapset nukkui, mä luin lehtee.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "While the children were asleep, I read the paper."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lasten ___ luin lehteä.",
+            "cue": "nukkua",
+            "gloss": "While the children were asleep, I read the paper."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukkuessa",
+            "accept": [
+              "nukkuessa"
+            ],
+            "reject": [
+              {
+                "text": "nukkuessani",
+                "reason": "This would make me the one asleep. The doer is already there: *lasten*."
+              },
+              {
+                "text": "nukkuessaan",
+                "reason": "After a noun such as *lasten* there is no suffix. *Nukkuessaan* goes with *hänen* or *heidän*, or means that the subject of the sentence is asleep."
+              },
+              {
+                "text": "nukkumassa",
+                "reason": "This goes with *olla*: *lapset ovat nukkumassa*."
+              },
+              {
+                "text": "nukkuen",
+                "reason": "This tells in what manner something is done, not when."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento"
+            },
+            "form": "*nukkua*, E infinitive, *-ssa*",
+            "note": {
+              "text": "Two different doers. The one asleep is in the genitive. After a noun the infinitive has no suffix, but after a personal pronoun it has one: *lasten nukkuessa*, *hänen nukkuessaan*.",
+              "contrast": {
+                "a": "lasten nukkuessa",
+                "aGloss": "while the children were asleep",
+                "b": "nukkuessani",
+                "bGloss": "while I was asleep"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lasten nukkuessa luin lehteä.",
+                "spoken": "Ku lapset nukkui, mä luin lehtee.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "While the children were asleep, I read the paper."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.e-to-i",
+      "kind": "concept",
+      "lemma": "lukea",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Lukea gives lukiessa",
+      "detail": {
+        "nuance": "So do *itkeä*, *itkiessä*, and *kulkea*, *kulkiessa*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Nukahdin kirjaa lukiessani.",
+            "spoken": "Mä nukahdin, ku mä luin kirjaa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I fell asleep reading a book."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nukahdin kirjaa ___.",
+            "cue": "lukea",
+            "gloss": "I fell asleep reading a book."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukiessani",
+            "accept": [
+              "lukiessani"
+            ],
+            "reject": [
+              {
+                "text": "lukeessani",
+                "reason": "Two *e*s do not meet here. The first becomes *i*."
+              },
+              {
+                "text": "lukiessa",
+                "reason": "The standard language needs the suffix *-ni*, because the reader is the subject."
+              }
+            ],
+            "lemma": "lukea",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*lukea*, E infinitive, *-ssa*, *-ni*",
+            "note": {
+              "text": "Replacing the last *a* of *lukea* would give *ee*. Instead the stem changes its *e* to *i*: *lukie-*.",
+              "contrast": {
+                "a": "lukea : lukiessa",
+                "aGloss": "*e* becomes *i*",
+                "b": "puhua : puhuessa",
+                "bGloss": "nothing changes",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Nukahdin kirjaa lukiessani.",
+                "spoken": "Mä nukahdin, ku mä luin kirjaa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I fell asleep reading a book."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.manner",
+      "kind": "concept",
+      "lemma": "kävellä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "How it is done: -en",
+      "detail": {
+        "nuance": "Common for ways of moving and in set phrases: *kävellen*, *juosten*, *hymyillen*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulin töihin kävellen.",
+            "spoken": "Mä tulin töihin kävellen.",
+            "regional": null,
+            "gloss": "I came to work on foot."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tulin töihin ___.",
+            "cue": "kävellä",
+            "gloss": "I came to work on foot."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kävellen",
+            "accept": [
+              "kävellen"
+            ],
+            "reject": [
+              {
+                "text": "kävelemällä",
+                "reason": "Not wrong, but it stresses the means to a result: *laihduin kävelemällä*. For the way you travelled, *kävellen* is usual."
+              },
+              {
+                "text": "kävellessä",
+                "reason": "This is ‘while walking’."
+              }
+            ],
+            "lemma": "kävellä",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "keinonto"
+            },
+            "form": "*kävellä*, E infinitive, *-n*",
+            "note": {
+              "text": "The E infinitive with *-n* describes the manner. *Kävellä* gives *kävelle-*, and *-n* closes it.",
+              "contrast": {
+                "a": "kävellen",
+                "aGloss": "on foot, walking",
+                "b": "kävellessäni",
+                "bGloss": "while I was walking"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulin töihin kävellen.",
+                "spoken": "Mä tulin töihin kävellen.",
+                "regional": null,
+                "gloss": "I came to work on foot."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "suoraan sanoen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to be frank",
+            "accept": [
+              "to be frank"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*sanoa*, E infinitive, *-n*",
+            "note": {
+              "text": "*Sanoa* gives *sanoen*: literally ‘saying it straight’.",
+              "contrast": {
+                "a": "suoraan sanoen",
+                "aGloss": "to be frank",
+                "b": "toisin sanoen",
+                "bGloss": "in other words"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suoraan sanoen en pitänyt siitä.",
+                "spoken": "Suoraan sanoen mä en tykänny siitä.",
+                "regional": null,
+                "gloss": "To be frank, I didn’t like it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.a-e-infinitives.passive-e",
+      "kind": "concept",
+      "lemma": "vuokrata",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "When it is done",
+      "detail": {
+        "nuance": "The passive form ends in *-ttaessa* or *-taessa* and belongs to instructions and official language.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asuntoa vuokrattaessa on hyvä lukea sopimus tarkasti.",
+            "spoken": "Ku vuokraa asuntoo, on hyvä lukee sopimus tarkasti.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "When renting a flat, it’s a good idea to read the contract carefully."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "asuntoa vuokrattaessa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "when renting a flat",
+            "accept": [
+              "when renting a flat"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*vuokrata*, passive E infinitive, *-ssa*",
+            "note": {
+              "text": "The passive names nobody: this is advice for whoever rents. When you speak of your own action, the active form with a suffix is used.",
+              "contrast": {
+                "a": "vuokrattaessa",
+                "aGloss": "when renting, when it is rented",
+                "b": "vuokratessani",
+                "bGloss": "when I am renting"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asuntoa vuokrattaessa on hyvä lukea sopimus tarkasti.",
+                "spoken": "Ku vuokraa asuntoo, on hyvä lukee sopimus tarkasti.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "When renting a flat, it’s a good idea to read the contract carefully."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

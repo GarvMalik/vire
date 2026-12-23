@@ -1,0 +1,154 @@
+key: fi.verbs.type-1
+read: yes
+idea: A Finnish verb is a stem that carries the meaning and an ending that says who. In type 1, the largest group, the stem is the basic form without its last *a* or *ä*. One thing moves: in most words a *k*, *p* or *t* before the last vowel weakens when the ending closes the syllable.
+confused: fi.verbs.types-4-6 | There gradation runs the other way: the basic form is weak and the personal forms are strong, as in *tavata*, *tapaan*.
+confused: fi.nouns.gradation | Nouns follow the same principle, and word type B reverses it.
+confused: fi.verbs.types-2-3 | Types 2 and 3 build the stem differently: *syödä*, *syön*; *mennä*, *menen*.
+
+== Stem and ending
+A type 1 verb ends in two vowels, the last of them *a* or *ä*: *puhua*, *lukea*, *tietää*. Dropping that last vowel gives the stem. The endings are *-n*, *-t*, a lengthened vowel, *-mme*, *-tte* and *-vat* or *-vät*. The personal pronoun can be left out with *minä*, *sinä*, *me* and *te*, because the ending already says who.
+table: Three verbs in the present
+| Person | puhua | nukkua | antaa
+| minä | puhu|n | nuku|n | anna|n
+| sinä | puhu|t | nuku|t | anna|t
+| hän | puhu|u | nukku|u | anta|a
+| me | puhu|mme | nuku|mme | anna|mme
+| te | puhu|tte | nuku|tte | anna|tte
+| he | puhu|vat | nukku|vat | anta|vat
+ex: Asutteko täällä? | Asutteks te täällä? | Do you live here?
+
+== Where gradation strikes
+A stop consonant at the start of the last syllable weakens when that syllable is closed by a consonant. The endings *-n*, *-t*, *-mme* and *-tte* close it. The third person forms do not, so they keep the grade of the basic form. In type 1 the basic form is always the strong one. There is no gradation after *s*, nor in *tk*: *ostan*, *muistan*, *itken*.
+table: Grade changes met in type 1
+| Change | Basic form | I | Meaning (en)
+| kk : k | nukkua | nuku|n | to sleep
+| pp : p | oppia | opi|n | to learn
+| tt : t | ottaa | ota|n | to take
+| k : – | lukea | lue|n | to read
+| t : d | tietää | tiedä|n | to know
+| nt : nn | antaa | anna|n | to give
+| lt : ll | kieltää | kiellä|n | to forbid
+| rt : rr | kertoa | kerro|n | to tell
+| p : v | sopia | sovi|n | to suit, to agree
+| k : j | kulkea | kulje|n | to go along
+ex: Nukun yläkerrassa, ja lapset nukkuvat alakerrassa. | Mä nukun yläkerrassa ja lapset nukkuu alakerrassa. | I sleep upstairs and the children sleep downstairs.
+
+== Past forms are another matter
+The past adds *i* and can change the stem vowel, as in *antaa*, *annoin*. It has its own chapter. Some verbs also change *t* to *s* there: *tietää*, *tiesin*.
+ex: Tiesin sen. | Mä tiesin sen. | I knew it.
+
+# puhua | puhua | word | verb, type 1 | A1.1 | to speak
+nuance: Takes the partitive for a language: *puhua suomea*. To talk about something is *puhua* with *-sta*.
+forms: I, present = puhun; he or she = puhuu; I, past = puhuin
+ex: Puhun vähän suomea. | Mä puhun vähän suomee. | I speak a little Finnish.
+> typed | ___ vähän suomea. | puhun | puhua, minä
+no: puhuu = This is the form for *hän*. With *minä* the ending is *-n*.
+rule: Type 1 verbs end in two vowels, the second being *a* or *ä*. Take that last vowel away and add the personal ending. *Puhu-* has nothing that can grade, so the stem never changes.
+vs: minä puhun | I speak | hän puhuu | he or she speaks
+> flip | he puhuvat | they speak
+rule: The ending for *he* is *-vat* or *-vät*. In speech it is replaced by the singular with *ne*.
+vs: he puhuvat | they speak, standard | ne puhuu | they speak, spoken
+instruction: What does this mean, and how is it used?
+form: *puhua*, they, present
+ex: He puhuvat suomea. | Ne puhuu suomee. | They speak Finnish.
+
+# nukkua | nukkua | word | verb, type 1 | A1.1 | to sleep
+nuance: To fall asleep is *nukahtaa*; to go to bed is *mennä nukkumaan*.
+forms: I, present = nukun; he or she = nukkuu; I, past = nukuin
+ex: Nukun hyvin. | Mä nukun hyvin. | I sleep well.
+> typed | ___ hyvin. | nukun | nukkua, minä
+no: nukkun = The *-n* closes the syllable, so the long *kk* has to weaken.
+rule: The ending *-n* closes the syllable, so *kk* weakens to *k*. In *hän nukkuu* the syllable ends in a vowel and *kk* stays.
+vs: minä nukun | I sleep | hän nukkuu | he or she sleeps
+form: *nukkua*, I, present, *kk→k*
+> typed | Vauva ___ jo. | nukkuu | nukkua
+no: nukuu = The third person keeps the strong grade, *kk*.
+rule: The ending *-n* closes the syllable, so *kk* weakens to *k*. In *hän nukkuu* the syllable ends in a vowel and *kk* stays.
+vs: minä nukun | I sleep | hän nukkuu | he or she sleeps
+ex: Vauva nukkuu jo. | - | The baby is already asleep.
+
+# ottaa | ottaa | word | verb, type 1 | A1.1 | to take
+nuance: Also ‘to have’ when ordering or serving yourself.
+forms: I, present = otan; he or she = ottaa; I, past = otin
+ex: Otan kahvia. | Mä otan kahvii. | I’ll have some coffee.
+> typed | ___ kahvia. | otan | ottaa, minä
+no: ottan = The syllable is closed by *-n*, so *tt* weakens to *t*.
+rule: *Tt* weakens to *t* before the closing ending. *Ottaa* is the usual verb for having or ordering food and drink.
+vs: minä otan | I take | he ottavat | they take
+form: *ottaa*, I, present, *tt→t*
+> flip | Otatko teetä? | Will you have some tea?
+rule: The question ending *-ko* or *-kö* comes after the personal ending.
+vs: Otatko teetä? | Will you have some tea? | Otat teetä. | You’re having tea.
+ex: Otatko teetä? | Otaksä teetä? | Will you have some tea?
+
+# antaa | antaa | word | verb, type 1 | A1.1 | to give
+nuance: The receiver goes in the allative, *-lle*. *Antaa* with an infinitive means ‘to let’.
+forms: I, present = annan; he or she = antaa; I, past = annoin
+ex: Annan sinulle avaimen. | Mä annan sulle avaimen. | I’ll give you the key.
+> typed | ___ sinulle avaimen. | annan | antaa, minä
+no: antan = *Nt* cannot stand before the closed syllable here. It becomes *nn*.
+rule: *Nt* weakens to *nn*. The same change turns *lt* into *ll* and *rt* into *rr*.
+vs: minä annan | I give | hän antaa | he or she gives
+form: *antaa*, I, present, *nt→nn*
+
+# tietaa | tietää | word | verb, type 1 | A1.1 | to know (a fact)
+nuance: Knowing a person or place is *tuntea*. Knowing how to do something is *osata*.
+forms: I, present = tiedän; he or she = tietää; I, past = tiesin
+ex: En tiedä. | En tiiä. | I don’t know.
+ex: Tiedätkö, missä asema on? | Tiiätsä, missä asema on? | Do you know where the station is?
+> typed | ___ vastauksen. | tiedän | tietää, minä
+no: tietän = *T* weakens to *d* when *-n* closes the syllable.
+no: tunnen = *Tuntea* is for knowing a person or a place, not an answer.
+rule: A single *t* weakens to *d*. The negative uses the same weak stem: *en tiedä*.
+vs: minä tiedän | I know | hän tietää | he or she knows
+form: *tietää*, I, present, *t→d*
+ex: Tiedän vastauksen. | Mä tiiän vastauksen. | I know the answer.
+> flip | En tiedä. | I don’t know.
+rule: In speech *tiedä* is very often *tiiä*.
+vs: En tiedä. | standard | En tiiä. | spoken | remark
+form: *tietää*, negative
+ex: En tiedä. | En tiiä. | I don’t know.
+ex: Tiedätkö, missä asema on? | Tiiätsä, missä asema on? | Do you know where the station is?
+
+# lukea | lukea | word | verb, type 1 | A1.1 | to read
+nuance: Also ‘to study a subject’, and for written text, ‘to say’: *siinä lukee*.
+forms: I, present = luen; he or she = lukee; I, past = luin
+ex: Luetko paljon? | Luetsä paljon? | Do you read much?
+> typed | ___ illalla kirjaa. | luen | lukea, minä
+no: luken = In *lukea* the weak grade of *k* is nothing at all: *luen*.
+rule: A single *k* usually disappears in the weak grade, leaving the two vowels side by side. After *l* or *r* and before *e* it becomes *j*: *kulkea*, *kuljen*.
+vs: minä luen | I read | hän lukee | he or she reads
+form: *lukea*, I, present, *k* drops
+ex: Luen illalla kirjaa. | Mä luen illalla kirjaa. | In the evening I read a book.
+> typed | Hän ___ paljon. | lukee | lukea
+no: lukea = This is the basic form, ‘to read’.
+rule: The third person singular doubles the last vowel of the stem: *luke-* gives *lukee*. The grade is strong.
+vs: minä luen | I read | hän lukee | he or she reads
+ex: Hän lukee paljon. | Se lukee paljon. | He or she reads a lot.
+
+# oppia | oppia | word | verb, type 1 | A1.2 | to learn
+nuance: *Oppia* is to come to know something; *opiskella* is to study it.
+forms: I, present = opin; he or she = oppii; I, past = opin
+ex: Opimme koko ajan. | Me opitaan koko ajan. | We are learning all the time.
+> typed | ___ koko ajan. | opimme | oppia, me
+no: oppimme = *-mme* closes the syllable before it, so *pp* weakens.
+rule: *Pp* weakens to *p* with every ending that closes the syllable, including *-mme*.
+vs: me opimme | we learn | he oppivat | they learn
+form: *oppia*, we, present, *pp→p*
+features: PERSON=1 NUMBER=plural TENSE=present_simple
+
+# strong-third | kirjoittaa | concept | - | A1.1 | Which persons keep the strong grade
+nuance: In type 1 the basic form, *hän* and *he* are strong. *Minä*, *sinä*, *me* and *te* are weak.
+ex: Kirjoitan viestin. | Mä kirjotan viestin. | I’ll write a message.
+ex: He kirjoittavat kirjeen. | Ne kirjottaa kirjeen. | They will write a letter.
+> typed | He ___ kirjeen. | kirjoittavat | kirjoittaa
+no: kirjoitavat = The third person plural keeps the strong grade, *tt*.
+rule: *He* takes the strong grade, like *hän*: *-vat* and *-vät* begin a new syllable, so they do not close the one that holds the *k*, *p* or *t*. All the other persons take the weak grade.
+vs: minä kirjoitan | I write | he kirjoittavat | they write
+form: *kirjoittaa*, they, present, strong
+> typed | ___ viestin. | kirjoitat | kirjoittaa, sinä
+no: kirjoittat = The ending *-t* closes the syllable, so *tt* weakens.
+rule: With *sinä* the ending *-t* closes the syllable, so *tt* weakens to *t*.
+vs: sinä kirjoitat | you write | he kirjoittavat | they write
+form: *kirjoittaa*, you, present, *tt→t*
+ex: Kirjoitat viestin. | Sä kirjotat viestin. | You will write a message.

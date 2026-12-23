@@ -1,0 +1,1101 @@
+{
+  "key": "fi.spoken.numbers",
+  "domain": "spoken",
+  "title": "Spoken numbers, prices and times",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Written numbers are long, and speech cuts them short. *Kaksikymmentä* becomes *kakskyt*, and a price is said as two bare numbers. Times are told on a twelve-hour clock, and the half hour counts towards the hour that is coming: *puol kolme* is half past two. Learn the short forms from hearing whole prices and times, not from a list.",
+    "sections": [
+      {
+        "heading": "The basic numbers",
+        "text": "*Yksi*, *kaksi*, *viisi* and *kuusi* lose the *-i*, *seitsemän* has *tt* for *ts*, and *kahdeksan* and *yhdeksän* lose their *d*. The rest are mostly as written. From 11 to 19 the short number stands in front of *-toista*.",
+        "examples": [
+          {
+            "standard": "Meitä on seitsemän.",
+            "spoken": "Meitä on seittemän.",
+            "regional": null,
+            "gloss": "There are seven of us."
+          }
+        ],
+        "table": {
+          "caption": "One to twelve, where speech differs",
+          "columns": [
+            {
+              "title": "Number",
+              "lang": "en"
+            },
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "yksi",
+              "yks"
+            ],
+            [
+              "2",
+              "kaksi",
+              "kaks"
+            ],
+            [
+              "5",
+              "viisi",
+              "viis"
+            ],
+            [
+              "6",
+              "kuusi",
+              "kuus"
+            ],
+            [
+              "7",
+              "seitsemän",
+              "seittemän"
+            ],
+            [
+              "8",
+              "kahdeksan",
+              "kaheksan"
+            ],
+            [
+              "9",
+              "yhdeksän",
+              "yheksän"
+            ],
+            [
+              "11",
+              "yksitoista",
+              "ykstoista"
+            ],
+            [
+              "12",
+              "kaksitoista",
+              "kakstoista"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The tens",
+        "text": "*-kymmentä* is cut to *-kyt*, and the numbers before it may shorten once more: *kolkyt*, *nelkyt*, *seitkyt*. Units follow directly, as in *kakskytviis*. Longer variants such as *kolmekyt* and *kakskymmentä* are heard too.",
+        "examples": [
+          {
+            "standard": "Bussissa oli viisikymmentä ihmistä.",
+            "spoken": "Bussissa oli viiskyt ihmistä.",
+            "regional": null,
+            "gloss": "There were fifty people on the bus."
+          }
+        ],
+        "table": {
+          "caption": "Twenty to ninety",
+          "columns": [
+            {
+              "title": "Number",
+              "lang": "en"
+            },
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "20",
+              "kaksikymmentä",
+              "kakskyt"
+            ],
+            [
+              "25",
+              "kaksikymmentäviisi",
+              "kakskytviis"
+            ],
+            [
+              "30",
+              "kolmekymmentä",
+              "kolkyt"
+            ],
+            [
+              "40",
+              "neljäkymmentä",
+              "nelkyt"
+            ],
+            [
+              "50",
+              "viisikymmentä",
+              "viiskyt"
+            ],
+            [
+              "60",
+              "kuusikymmentä",
+              "kuuskyt"
+            ],
+            [
+              "70",
+              "seitsemänkymmentä",
+              "seitkyt"
+            ],
+            [
+              "80",
+              "kahdeksankymmentä",
+              "kaheksankyt"
+            ],
+            [
+              "90",
+              "yhdeksänkymmentä",
+              "yheksänkyt"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Prices",
+        "text": "At the till the words *euroa* and *senttiä* are often left out: 3,50 is *kolme viiskyt*. Sums in round notes have names of their own, *vitonen* for five euros, *kymppi* for ten and *satanen* for a hundred.",
+        "examples": [
+          {
+            "standard": "Paljonko nämä maksavat?",
+            "spoken": "Paljonks nää maksaa?",
+            "regional": null,
+            "gloss": "How much are these?"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Clock times",
+        "text": "Timetables use twenty-four hours and plain numbers. Conversation uses twelve, and counts from the nearest hour: *yli* after it, *vaille* before it. With *vaille* the minutes are in the partitive: *viittä vaille*. ‘At’ a full or half hour is *-lta* or *-ltä*: *viideltä*, *puol viideltä*. With *yli* and *vaille* the hour usually stays bare: *viittä vaille kolme*.",
+        "examples": [
+          {
+            "standard": "Tapaamme puoli viideltä.",
+            "spoken": "Nähään puol viideltä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "We’ll meet at half past four."
+          }
+        ],
+        "table": {
+          "caption": "Times in conversation",
+          "columns": [
+            {
+              "title": "Time",
+              "lang": "en"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Literally",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "14.00",
+              "kaks",
+              "two"
+            ],
+            [
+              "14.10",
+              "kymmenen yli kaks",
+              "ten past two"
+            ],
+            [
+              "14.30",
+              "puol kolme",
+              "half to three"
+            ],
+            [
+              "14.45",
+              "varttia vaille kolme",
+              "a quarter to three"
+            ],
+            [
+              "14.55",
+              "viittä vaille kolme",
+              "five to three"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.endings",
+        "why": "*Yks*, *kaks*, *viis* and *kuus* lose their *-i* by the general rule of that chapter."
+      },
+      {
+        "key": "fi.sentences.weather",
+        "why": "That chapter has the sentence frame, *kello on*. Here you learn how the time after it is said."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.numbers.kaks",
+      "kind": "word",
+      "lemma": "kaksi",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "two",
+      "detail": {
+        "nuance": "Fast counting goes further, *yy, kaa, koo, nee, vii*, as when counting steps or repetitions.",
+        "spoken": "kaks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kaksi kahvia, kiitos.",
+            "spoken": "Kaks kahvii, kiitos.",
+            "regional": null,
+            "gloss": "Two coffees, please."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ kahvii, kiitos.",
+            "cue": "2",
+            "gloss": "Two coffees, please."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaks",
+            "register": "spoken",
+            "accept": [
+              "kaks"
+            ],
+            "reject": [
+              {
+                "text": "kaksi",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "kahta",
+                "reason": "This is the partitive. An order names the whole amount."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kaksi*, spoken",
+            "note": {
+              "text": "*Kaksi* loses its *-i* after *s*. What is counted stays in the partitive singular, as in writing.",
+              "contrast": {
+                "a": "kaksi kahvia",
+                "aGloss": "standard",
+                "b": "kaks kahvii",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kaksi kahvia, kiitos.",
+                "spoken": "Kaks kahvii, kiitos.",
+                "regional": null,
+                "gloss": "Two coffees, please."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.seittemalta",
+      "kind": "word",
+      "lemma": "seitsemän",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "seven",
+      "detail": {
+        "nuance": "The number as a name is *seiska*, as in bus number 7.",
+        "spoken": "seittemän",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Herään seitsemältä.",
+            "spoken": "Mä herään seittemältä.",
+            "regional": null,
+            "gloss": "I wake up at seven."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä herään ___.",
+            "cue": "seitsemän",
+            "gloss": "I wake up at seven."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seittemältä",
+            "register": "spoken",
+            "accept": [
+              "seittemältä"
+            ],
+            "reject": [
+              {
+                "text": "seitsemältä",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "seittemän",
+                "reason": "This is the bare number. ‘At’ a time takes *-ltä*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*seitsemän*, ablative, spoken",
+            "note": {
+              "text": "The *ts* of *seitsemän* is *tt* in speech. The ending *-ltä* says ‘at’.",
+              "contrast": {
+                "a": "seitsemältä",
+                "aGloss": "standard",
+                "b": "seittemältä",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Herään seitsemältä.",
+                "spoken": "Mä herään seittemältä.",
+                "regional": null,
+                "gloss": "I wake up at seven."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kaheksan",
+      "kind": "word",
+      "lemma": "kahdeksan",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "eight",
+      "detail": {
+        "nuance": "*Yhdeksän*, nine, drops its *d* in the same way: *yheksän*.",
+        "spoken": "kaheksan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kauppa on auki kahdeksaan.",
+            "spoken": "Kauppa on auki kaheksaan.",
+            "regional": null,
+            "gloss": "The shop is open until eight."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Kauppa on auki ___.",
+            "cue": "kahdeksan",
+            "gloss": "The shop is open until eight."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaheksaan",
+            "register": "spoken",
+            "accept": [
+              "kaheksaan"
+            ],
+            "reject": [
+              {
+                "text": "kahdeksaan",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "kaheksalta",
+                "reason": "This is ‘at eight’. ‘Until’ is the illative."
+              },
+              {
+                "text": "kasiin",
+                "reason": "Good spoken Finnish, from *kasi*, ‘an eight’. The card asks for the form of *kaheksan*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kahdeksan*, illative, spoken",
+            "note": {
+              "text": "The *d* after *h* is not said. ‘Until’ a time is the illative, with a long vowel and *-n*.",
+              "contrast": {
+                "a": "kaheksaan",
+                "aGloss": "until eight",
+                "b": "kaheksalta",
+                "bGloss": "at eight"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kauppa on auki kahdeksaan.",
+                "spoken": "Kauppa on auki kaheksaan.",
+                "regional": null,
+                "gloss": "The shop is open until eight."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kakskyt",
+      "kind": "word",
+      "lemma": "kaksikymmentä",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "twenty",
+      "detail": {
+        "nuance": null,
+        "spoken": "kakskyt",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lippu maksaa kaksikymmentä euroa.",
+            "spoken": "Lippu maksaa kakskyt euroo.",
+            "regional": null,
+            "gloss": "The ticket costs twenty euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Lippu maksaa ___ euroo.",
+            "cue": "20",
+            "gloss": "The ticket costs twenty euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kakskyt",
+            "register": "spoken",
+            "accept": [
+              "kakskyt",
+              "kakskymmentä"
+            ],
+            "reject": [
+              {
+                "text": "kaksikymmentä",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "kakstoista",
+                "reason": "This is twelve."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "20, spoken",
+            "note": {
+              "text": "*-kymmentä* is worn down to *-kyt* in all the tens.",
+              "contrast": {
+                "a": "kaksikymmentä",
+                "aGloss": "standard",
+                "b": "kakskyt",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lippu maksaa kaksikymmentä euroa.",
+                "spoken": "Lippu maksaa kakskyt euroo.",
+                "regional": null,
+                "gloss": "The ticket costs twenty euros."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mä oon kakskytviis.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m twenty-five.",
+            "accept": [
+              "I’m twenty-five."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The unit follows the ten with nothing between them.",
+              "contrast": {
+                "a": "kakskytviis",
+                "aGloss": "25",
+                "b": "kakstoista",
+                "bGloss": "12"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen kaksikymmentäviisi.",
+                "spoken": "Mä oon kakskytviis.",
+                "regional": null,
+                "gloss": "I’m twenty-five."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kolkyt",
+      "kind": "word",
+      "lemma": "kolmekymmentä",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "thirty",
+      "detail": {
+        "nuance": null,
+        "spoken": "kolkyt",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täytän kesällä kolmekymmentä.",
+            "spoken": "Mä täytän kesällä kolkyt.",
+            "regional": null,
+            "gloss": "I’m turning thirty in the summer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä täytän kesällä ___.",
+            "cue": "30",
+            "gloss": "I’m turning thirty in the summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolkyt",
+            "register": "spoken",
+            "accept": [
+              "kolkyt",
+              "kolmekyt"
+            ],
+            "reject": [
+              {
+                "text": "kolmekymmentä",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "kolmetoista",
+                "reason": "This is thirteen."
+              },
+              {
+                "text": "kolmekymppiä",
+                "reason": "Good spoken Finnish, from *kymppi*. The card asks for the short form of *kolmekymmentä*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "30, spoken",
+            "note": {
+              "text": "Thirty and forty lose a syllable of the first number too: *kolkyt*, *nelkyt*.",
+              "contrast": {
+                "a": "kolkyt",
+                "aGloss": "30",
+                "b": "nelkyt",
+                "bGloss": "40"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täytän kesällä kolmekymmentä.",
+                "spoken": "Mä täytän kesällä kolkyt.",
+                "regional": null,
+                "gloss": "I’m turning thirty in the summer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.hinta",
+      "kind": "concept",
+      "lemma": "hinta",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "saying a price",
+      "detail": {
+        "nuance": "With whole euros the word is usually said: *kolme euroo*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Se tekee kolme euroa viisikymmentä senttiä.",
+            "spoken": "Se tekee kolme viiskyt.",
+            "regional": null,
+            "gloss": "That’ll be three fifty."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se tekee kolme viiskyt.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That’ll be three euros fifty.",
+            "accept": [
+              "That’ll be three euros fifty."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Euros first, then cents, both as bare numbers. English does the same in ‘three fifty’.",
+              "contrast": {
+                "a": "kolme viiskyt",
+                "aGloss": "3,50",
+                "b": "viis kakskyt",
+                "bGloss": "5,20",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se tekee kolme euroa viisikymmentä senttiä.",
+                "spoken": "Se tekee kolme viiskyt.",
+                "regional": null,
+                "gloss": "That’ll be three fifty."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ tää maksaa?",
+            "cue": "p…",
+            "gloss": "How much is this?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paljonks",
+            "register": "spoken",
+            "accept": [
+              "paljonks",
+              "paljonko",
+              "paljon"
+            ],
+            "reject": [
+              {
+                "text": "mitä",
+                "reason": "*Mitä tää maksaa* is good Finnish and just as common. The card asks for the word that means ‘how much’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*paljonko*, spoken",
+            "note": {
+              "text": "The question ending *-ko* of *paljonko* is *-ks* in speech, and some leave it out altogether.",
+              "contrast": {
+                "a": "paljonko",
+                "aGloss": "standard",
+                "b": "paljonks",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Paljonko tämä maksaa?",
+                "spoken": "Paljonks tää maksaa?",
+                "regional": null,
+                "gloss": "How much is this?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kymppi",
+      "kind": "word",
+      "lemma": "kymppi",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "a tenner; number ten",
+      "detail": {
+        "nuance": "*Vitonen* is five euros and *satanen* a hundred. The same words name buses, school marks and sizes.",
+        "spoken": "kymppi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kympin"
+          },
+          {
+            "label": "partitive",
+            "form": "kymppiä"
+          },
+          {
+            "label": "illative",
+            "form": "kymppiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Taksi maksoi kymmenen euroa.",
+            "spoken": "Taksi makso kympin.",
+            "regional": null,
+            "gloss": "The taxi cost ten euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Taksi makso ___.",
+            "cue": "kymppi",
+            "gloss": "The taxi cost ten euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kympin",
+            "register": "spoken",
+            "accept": [
+              "kympin"
+            ],
+            "reject": [
+              {
+                "text": "kymppi",
+                "reason": "What something costs takes an ending, as one whole sum: *kympin*."
+              },
+              {
+                "text": "kymmenen",
+                "reason": "Good Finnish, and also said. The card asks for the form of *kymppi*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kymppi*, genitive form",
+            "note": {
+              "text": "*Kymppi* is a noun and bends like one, with gradation: *kympin*. A plain number in the same place stays bare: *maksoi kymmenen euroa*.",
+              "contrast": {
+                "a": "kymmenen euroa",
+                "aGloss": "standard",
+                "b": "kympin",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Taksi maksoi kymmenen euroa.",
+                "spoken": "Taksi makso kympin.",
+                "regional": null,
+                "gloss": "The taxi cost ten euros."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.puol",
+      "kind": "word",
+      "lemma": "puoli",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "half, half past",
+      "detail": {
+        "nuance": "English ‘half two’ is 2.30 to many people, while *puol kaks* is 1.30. This is the mistake that makes people late.",
+        "spoken": "puol",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on puoli kolme.",
+            "spoken": "Kello on puol kolme.",
+            "regional": null,
+            "gloss": "It’s half past two."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Kello on ___ kolme.",
+            "cue": "2.30",
+            "gloss": "It’s half past two."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puol",
+            "register": "spoken",
+            "accept": [
+              "puol",
+              "puoli"
+            ],
+            "reject": [
+              {
+                "text": "varttia",
+                "reason": "A quarter needs *yli* or *vaille* after it."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*puoli*, spoken",
+            "note": {
+              "text": "*Puol kolme* is half of the third hour, so one half hour is still missing from three.",
+              "contrast": {
+                "a": "puol kolme",
+                "aGloss": "2.30",
+                "b": "kolme",
+                "bGloss": "3.00",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on puoli kolme.",
+                "spoken": "Kello on puol kolme.",
+                "regional": null,
+                "gloss": "It’s half past two."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Nähään puol viideltä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "See you at half past four.",
+            "accept": [
+              "See you at half past four."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Only the hour takes the ending: *puol viideltä*. *Puol* stays as it is.",
+              "contrast": {
+                "a": "puol viideltä",
+                "aGloss": "at 4.30",
+                "b": "viideltä",
+                "bGloss": "at 5.00",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tapaamme puoli viideltä.",
+                "spoken": "Nähään puol viideltä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "We’ll meet at half past four."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.vaille",
+      "kind": "word",
+      "lemma": "vaille",
+      "pos": "postposition",
+      "cefr": "A2.1",
+      "gloss": "to, before the hour",
+      "detail": {
+        "nuance": "After the hour it is *yli*, with the plain number: *kymmenen yli*.",
+        "spoken": "vaille",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on viittä vaille yhdeksän.",
+            "spoken": "Kello on viittä vaille yheksän.",
+            "regional": null,
+            "gloss": "It’s five to nine."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Kello on ___ vaille yheksän.",
+            "cue": "5",
+            "gloss": "It’s five to nine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viittä",
+            "register": "spoken",
+            "accept": [
+              "viittä"
+            ],
+            "reject": [
+              {
+                "text": "viis",
+                "reason": "With *vaille* the minutes are in the partitive. The plain number goes with *yli*."
+              },
+              {
+                "text": "viisi",
+                "reason": "With *vaille* the minutes are in the partitive. The plain number goes with *yli*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*viisi*, partitive",
+            "note": {
+              "text": "*Vaille* means ‘short of’, and what is missing is in the partitive: *viittä*, *kymmentä*, *varttia*.",
+              "contrast": {
+                "a": "viittä vaille",
+                "aGloss": "five to",
+                "b": "viis yli",
+                "bGloss": "five past"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on viittä vaille yhdeksän.",
+                "spoken": "Kello on viittä vaille yheksän.",
+                "regional": null,
+                "gloss": "It’s five to nine."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

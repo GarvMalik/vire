@@ -1,0 +1,966 @@
+{
+  "key": "fi.nouns.demonstratives",
+  "domain": "nouns",
+  "title": "Here and there: tässä, täällä, siinä",
+  "cefr": "A1.3",
+  "body": {
+    "idea": "English has ‘here’ and ‘there’. Finnish asks two things before it chooses. First, whose place is it: near me (*tä-*), over where I point (*tuo-*), or known to us both but not here (*si-*). Second, is it an exact spot or a wider area. *Tässä* is ‘right here’, *täällä* is ‘here, around here’.",
+    "sections": [
+      {
+        "heading": "Three distances, two sizes",
+        "text": "*Tämä* is what is near the speaker, *tuo* what the speaker points to, and *se* what both already know about, or what is near the listener. Each has a set for a spot and a set for an area, and each set has the three directions of place. On the telephone the listener’s surroundings are *siellä*, because neither can point to the other’s place.",
+        "examples": [
+          {
+            "standard": "Avain on tässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The key is right here."
+          },
+          {
+            "standard": "Täällä on kylmä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s cold in here."
+          },
+          {
+            "standard": "Bussipysäkki on tuossa.",
+            "spoken": "Bussipysäkki on tossa.",
+            "regional": null,
+            "gloss": "The bus stop is just there."
+          }
+        ],
+        "table": {
+          "caption": "Here and there",
+          "columns": [
+            {
+              "title": "Distance",
+              "lang": "en"
+            },
+            {
+              "title": "Size",
+              "lang": "en"
+            },
+            {
+              "title": "Where",
+              "lang": "fi"
+            },
+            {
+              "title": "From",
+              "lang": "fi"
+            },
+            {
+              "title": "To",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "near me",
+              "spot",
+              "tässä",
+              "tästä",
+              "tähän"
+            ],
+            [
+              "near me",
+              "area",
+              "täällä",
+              "täältä",
+              "tänne"
+            ],
+            [
+              "over there, pointing",
+              "spot",
+              "tuossa",
+              "tuosta",
+              "tuohon"
+            ],
+            [
+              "over there, pointing",
+              "area",
+              "tuolla",
+              "tuolta",
+              "tuonne"
+            ],
+            [
+              "known, or near you",
+              "spot",
+              "siinä",
+              "siitä",
+              "siihen"
+            ],
+            [
+              "known, not here",
+              "area",
+              "siellä",
+              "sieltä",
+              "sinne"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Direction counts here too",
+        "text": "English says ‘come here’ and ‘sit here’ with the same word as ‘I am here’. Finnish does not: coming is *tänne* and sitting down is *tähän*. As with other places, the verb decides whether the question is *missä*, *mistä* or *mihin*.",
+        "examples": [
+          {
+            "standard": "Tule tänne!",
+            "spoken": "Tuu tänne!",
+            "regional": null,
+            "gloss": "Come here!"
+          },
+          {
+            "standard": "Kirjoita nimesi tähän.",
+            "spoken": "Kirjota nimi tähän.",
+            "regional": null,
+            "gloss": "Write your name here."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "In front of a noun",
+        "text": "As ‘this’, ‘that’ and ‘the’ these words stand before a noun and take its case: *tässä talossa*, *tällä kadulla*. The surface cases of *tämä* have a short vowel, *tällä*, *tältä*, *tälle*. Two of those of *tuo* look the same as the words for ‘over there’, *tuolla* and *tuolta*: *tuolla kadulla* is ‘on that street’. The third does not: *tuolle* is ‘onto that’, and ‘to over there’ is *tuonne*.",
+        "examples": [
+          {
+            "standard": "Asun tällä kadulla.",
+            "spoken": "Mä asun tällä kadulla.",
+            "regional": null,
+            "gloss": "I live on this street."
+          }
+        ],
+        "table": {
+          "caption": "The three words with their cases",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "tämä",
+              "lang": "fi"
+            },
+            {
+              "title": "tuo",
+              "lang": "fi"
+            },
+            {
+              "title": "se",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "genitive",
+              "tämän",
+              "tuon",
+              "sen"
+            ],
+            [
+              "partitive",
+              "tätä",
+              "tuota",
+              "sitä"
+            ],
+            [
+              "in",
+              "tässä",
+              "tuossa",
+              "siinä"
+            ],
+            [
+              "into",
+              "tähän",
+              "tuohon",
+              "siihen"
+            ],
+            [
+              "on",
+              "tällä",
+              "tuolla",
+              "sillä"
+            ],
+            [
+              "onto, to",
+              "tälle",
+              "tuolle",
+              "sille"
+            ],
+            [
+              "plural",
+              "nämä",
+              "nuo",
+              "ne"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.nouns.inner-cases",
+        "why": "*Tässä*, *tästä* and *tähän* are the inside cases of *tämä*, used for an exact spot."
+      },
+      {
+        "key": "fi.nouns.outer-cases",
+        "why": "*Tällä kadulla* has the surface case of *tämä*. *Täällä*, with a long vowel, is a separate word."
+      },
+      {
+        "key": "fi.spoken.pronouns",
+        "why": "In speech *se* is also the word for ‘he’ and ‘she’, and *tuo* becomes *toi*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.demonstratives.tassa",
+      "kind": "word",
+      "lemma": "tässä",
+      "pos": "adverb, pronoun form",
+      "cefr": "A1.1",
+      "gloss": "right here",
+      "detail": {
+        "nuance": "Also what you say when handing something over: *tässä, ole hyvä*, ‘here you are’.",
+        "spoken": "tässä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avain on tässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The key is right here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avain on ___.",
+            "cue": "tämä",
+            "gloss": "The key is right here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tässä",
+            "accept": [
+              "tässä"
+            ],
+            "reject": [
+              {
+                "text": "täällä",
+                "reason": "Good Finnish for ‘somewhere in here’. The gloss says ‘right here’, an exact spot."
+              },
+              {
+                "text": "tähän",
+                "reason": "This is ‘to this spot’, for movement."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, inessive",
+            "note": {
+              "text": "*Tässä* is a spot that you could touch or point to at close range. *Täällä* is the room, the house or the town around you.",
+              "contrast": {
+                "a": "Avain on tässä.",
+                "aGloss": "The key is right here.",
+                "b": "Avain on täällä.",
+                "bGloss": "The key is in here somewhere."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avain on tässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The key is right here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.taalla",
+      "kind": "word",
+      "lemma": "täällä",
+      "pos": "adverb",
+      "cefr": "A1.1",
+      "gloss": "here, in this place",
+      "detail": {
+        "nuance": "Any area that you are in yourself, from a room to a country.",
+        "spoken": "täällä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä on kylmä.",
+            "spoken": null,
+            "regional": "Täälä on kylmä.",
+            "gloss": "It’s cold in here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ on kylmä.",
+            "cue": null,
+            "gloss": "It’s cold in here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "täällä",
+            "accept": [
+              "täällä"
+            ],
+            "reject": [
+              {
+                "text": "tässä",
+                "reason": "Good Finnish for one cold spot, for instance by a window. The gloss is about the whole room."
+              },
+              {
+                "text": "siellä",
+                "reason": "This is a place where you are not."
+              },
+              {
+                "text": "tällä",
+                "reason": "With a short vowel this belongs in front of a noun: *tällä kadulla*."
+              }
+            ],
+            "lemma": "täällä",
+            "features": {},
+            "form": "*täällä*, area around the speaker",
+            "note": {
+              "text": "The space around the speaker is *täällä*. Weather and temperature are said of an area, so this set is the usual one.",
+              "contrast": {
+                "a": "Täällä on kylmä.",
+                "aGloss": "It’s cold in here.",
+                "b": "Siellä on kylmä.",
+                "bGloss": "It’s cold there."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä on kylmä.",
+                "spoken": null,
+                "regional": "Täälä on kylmä.",
+                "gloss": "It’s cold in here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.tuolla",
+      "kind": "word",
+      "lemma": "tuolla",
+      "pos": "adverb, pronoun form",
+      "cefr": "A1.2",
+      "gloss": "over there",
+      "detail": {
+        "nuance": "For a place that the speaker can show with a hand or a look.",
+        "spoken": "tuolla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vessa on tuolla, käytävän päässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The toilet is over there, at the end of the corridor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vessa on ___, käytävän päässä.",
+            "cue": "tuo",
+            "gloss": "The toilet is over there, at the end of the corridor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuolla",
+            "accept": [
+              "tuolla"
+            ],
+            "reject": [
+              {
+                "text": "tuossa",
+                "reason": "This is ‘right there’, at a spot close by. The end of the corridor is further off."
+              },
+              {
+                "text": "siellä",
+                "reason": "This is for a place out of sight or already spoken of. Here the speaker is pointing."
+              }
+            ],
+            "lemma": "tuo",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tuo*, adessive",
+            "note": {
+              "text": "*Tuolla* goes with a gesture. If you cannot point to the place, it is *siellä*.",
+              "contrast": {
+                "a": "tuolla",
+                "aGloss": "over there, look",
+                "b": "siellä",
+                "bGloss": "there, where we both know"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vessa on tuolla, käytävän päässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The toilet is over there, at the end of the corridor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.siella",
+      "kind": "word",
+      "lemma": "siellä",
+      "pos": "adverb",
+      "cefr": "A1.1",
+      "gloss": "there",
+      "detail": {
+        "nuance": "A place that has been mentioned or is known, out of sight. On the phone it is where the other person is.",
+        "spoken": "siellä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olin Turussa. Siellä satoi.",
+            "spoken": "Mä olin Turussa. Siellä satoi.",
+            "regional": "Mää olin Turussa. Siälä satoi.",
+            "gloss": "I was in Turku. It was raining there."
+          },
+          {
+            "standard": "Onko siellä kylmä?",
+            "spoken": "Onks siellä kylmä?",
+            "regional": null,
+            "gloss": "Is it cold there?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Olin Turussa. ___ satoi.",
+            "cue": null,
+            "gloss": "I was in Turku. It was raining there."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siellä",
+            "accept": [
+              "siellä"
+            ],
+            "reject": [
+              {
+                "text": "tuolla",
+                "reason": "This needs something to point to. Turku has only been mentioned."
+              },
+              {
+                "text": "siinä",
+                "reason": "This is an exact spot. A town is an area."
+              },
+              {
+                "text": "täällä",
+                "reason": "This would mean that you are in Turku now."
+              }
+            ],
+            "lemma": "siellä",
+            "features": {},
+            "form": "*siellä*, a place already mentioned",
+            "note": {
+              "text": "A place just mentioned is picked up with *siellä*, as English does with ‘there’.",
+              "contrast": {
+                "a": "Siellä satoi.",
+                "aGloss": "It was raining there.",
+                "b": "Täällä sataa.",
+                "bGloss": "It’s raining here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olin Turussa. Siellä satoi.",
+                "spoken": "Mä olin Turussa. Siellä satoi.",
+                "regional": "Mää olin Turussa. Siälä satoi.",
+                "gloss": "I was in Turku. It was raining there."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Onko ___ kylmä?",
+            "cue": null,
+            "gloss": "Is it cold there? (to someone on the phone)"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siellä",
+            "accept": [
+              "siellä"
+            ],
+            "reject": [
+              {
+                "text": "tuolla",
+                "reason": "You cannot point to a place at the other end of the phone."
+              },
+              {
+                "text": "teillä",
+                "reason": "Good Finnish for ‘at your place’. The gloss asks for ‘there’."
+              }
+            ],
+            "lemma": "siellä",
+            "features": {},
+            "form": "*siellä*, a place out of sight",
+            "note": {
+              "text": "On the phone your own place is *täällä* and the listener’s is *siellä*.",
+              "contrast": {
+                "a": "täällä",
+                "aGloss": "here, where I am",
+                "b": "siellä",
+                "bGloss": "there, where you are"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko siellä kylmä?",
+                "spoken": "Onks siellä kylmä?",
+                "regional": null,
+                "gloss": "Is it cold there?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.tanne",
+      "kind": "word",
+      "lemma": "tänne",
+      "pos": "adverb",
+      "cefr": "A1.1",
+      "gloss": "here, to this place",
+      "detail": {
+        "nuance": "The ‘to’ form of *täällä*. The ‘from’ form is *täältä*.",
+        "spoken": "tänne",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tule tänne!",
+            "spoken": "Tuu tänne!",
+            "regional": null,
+            "gloss": "Come here!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Tule ___!",
+            "cue": null,
+            "gloss": "Come here!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tänne",
+            "accept": [
+              "tänne"
+            ],
+            "reject": [
+              {
+                "text": "täällä",
+                "reason": "This is where someone is. Coming needs ‘to here’."
+              },
+              {
+                "text": "tähän",
+                "reason": "Good Finnish for ‘to this very spot’, as when you want someone right beside you. The usual ‘come here’ is *tule tänne*."
+              },
+              {
+                "text": "sinne",
+                "reason": "This is ‘to there’, and coming is towards the speaker."
+              }
+            ],
+            "lemma": "täällä",
+            "features": {},
+            "form": "*täällä*, ‘to here’",
+            "note": {
+              "text": "*Tulla* asks *mihin*, ‘to where’, so *täällä* becomes *tänne*.",
+              "contrast": {
+                "a": "Tule tänne!",
+                "aGloss": "Come here!",
+                "b": "Olen täällä.",
+                "bGloss": "I’m here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule tänne!",
+                "spoken": "Tuu tänne!",
+                "regional": null,
+                "gloss": "Come here!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.tahan",
+      "kind": "word",
+      "lemma": "tähän",
+      "pos": "adverb, pronoun form",
+      "cefr": "A1.2",
+      "gloss": "here, to this spot",
+      "detail": {
+        "nuance": "The ‘to’ form of *tässä*. Used for sitting down, putting something down and writing on a form.",
+        "spoken": "tähän",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirjoita nimesi tähän.",
+            "spoken": "Kirjota nimi tähän.",
+            "regional": null,
+            "gloss": "Write your name here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirjoita nimesi ___.",
+            "cue": "tämä",
+            "gloss": "Write your name here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tähän",
+            "accept": [
+              "tähän"
+            ],
+            "reject": [
+              {
+                "text": "tässä",
+                "reason": "This is where the name will be. *Kirjoittaa* asks *mihin*, ‘onto what’."
+              },
+              {
+                "text": "tänne",
+                "reason": "This is ‘to this place’, an area. A line on a form is an exact spot."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, illative",
+            "note": {
+              "text": "Finnish writes ‘onto’ a spot, so the ‘to’ form is needed: *tähän*.",
+              "contrast": {
+                "a": "Kirjoita tähän.",
+                "aGloss": "Write here.",
+                "b": "Nimesi on tässä.",
+                "bGloss": "Your name is here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirjoita nimesi tähän.",
+                "spoken": "Kirjota nimi tähän.",
+                "regional": null,
+                "gloss": "Write your name here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.siihen",
+      "kind": "word",
+      "lemma": "siihen",
+      "pos": "adverb, pronoun form",
+      "cefr": "A1.3",
+      "gloss": "there, to that spot",
+      "detail": {
+        "nuance": "Often a spot near the listener: *istu siihen*, ‘sit there’.",
+        "spoken": "siihen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voit jättää takin siihen.",
+            "spoken": "Sä voit jättää takin siihen.",
+            "regional": null,
+            "gloss": "You can leave the coat there."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voit jättää takin ___.",
+            "cue": "se",
+            "gloss": "You can leave the coat right there, beside you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siihen",
+            "accept": [
+              "siihen"
+            ],
+            "reject": [
+              {
+                "text": "siinä",
+                "reason": "*Jättää*, ‘to leave behind’, asks *mihin*, ‘to where’."
+              },
+              {
+                "text": "sinne",
+                "reason": "Good Finnish for ‘in there’, a place out of sight. The gloss says right beside the listener."
+              }
+            ],
+            "lemma": "se",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*se*, illative",
+            "note": {
+              "text": "A spot beside the listener is in the *si-* set, and leaving something takes the ‘to’ form.",
+              "contrast": {
+                "a": "siihen",
+                "aGloss": "to that spot",
+                "b": "sinne",
+                "bGloss": "to that place, out of sight"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voit jättää takin siihen.",
+                "spoken": "Sä voit jättää takin siihen.",
+                "regional": null,
+                "gloss": "You can leave the coat there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.demonstratives.talla",
+      "kind": "concept",
+      "lemma": "tällä",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "this, before a noun",
+      "detail": {
+        "nuance": "The word for ‘this’ changes with its noun: *tämä katu*, *tällä kadulla*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asun tällä kadulla.",
+            "spoken": "Mä asun tällä kadulla.",
+            "regional": null,
+            "gloss": "I live on this street."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asun ___ kadulla.",
+            "cue": "tämä",
+            "gloss": "I live on this street."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tällä",
+            "accept": [
+              "tällä"
+            ],
+            "reject": [
+              {
+                "text": "täällä",
+                "reason": "With a long vowel this is the adverb ‘here’. It does not agree with a noun."
+              },
+              {
+                "text": "tässä",
+                "reason": "The noun is in *-lla*, so *tämä* has to be as well."
+              },
+              {
+                "text": "tämä",
+                "reason": "The basic form does not go with *kadulla*. Both words take the case."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, adessive",
+            "note": {
+              "text": "Before a noun, ‘this’ and ‘that’ take the same case as the noun.",
+              "contrast": {
+                "a": "tällä kadulla",
+                "aGloss": "on this street",
+                "b": "tässä talossa",
+                "bGloss": "in this house"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asun tällä kadulla.",
+                "spoken": "Mä asun tällä kadulla.",
+                "regional": null,
+                "gloss": "I live on this street."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tuolla kadulla on kahvila.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "There is a café on that street.",
+            "accept": [
+              "There is a café on that street."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tuolla* before a noun in *-lla* is ‘on that’. Alone it is ‘over there’.",
+              "contrast": {
+                "a": "Tuolla kadulla on kahvila.",
+                "aGloss": "There is a café on that street.",
+                "b": "Tuolla on kahvila.",
+                "bGloss": "There is a café over there."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tuolla kadulla on kahvila.",
+                "spoken": "Tolla kadulla on kahvila.",
+                "regional": null,
+                "gloss": "There is a café on that street."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

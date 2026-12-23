@@ -1,0 +1,126 @@
+key: fi.sentences.change
+read: yes
+idea: English ‘become’ and ‘turn out’ have no single partner in Finnish. A sentence of change has two ends, what there was and what came of it, and the pattern decides which end gets a case. Either the starting point is ‘from’ and the result stands plain, *hänestä tuli lääkäri*, or the one who changes is the subject and the result takes *-ksi*, *hän tuli iloiseksi*. Mixing the two is the usual mistake.
+confused: fi.rections.translative | That chapter is about the verbs that ask for *-ksi*, such as *muuttua* and *valmistua*.
+confused: fi.nouns.essive-translative | *-Na* is for being something, *-ksi* for becoming it: *lääkärinä*, *lääkäriksi*.
+confused: fi.sentences.existential | *Hänestä tuli lääkäri* is built the same way: a place-like word first, a verb that stays singular, and the new thing last.
+
+== From something comes something
+The one who changes takes *-sta* or *-stä*, the verb is *tulla* in the third person singular, and the result follows as in *kadulla on auto*. One thing is in the basic form, a substance or an open number is in the partitive, and in the negative the result is in the partitive too. This is the normal pattern when the result is a noun, such as a profession.
+table: The form of the result
+| Result (en) | Example | Meaning (en)
+| one person or thing | Hänestä tuli lääkäri. | He or she became a doctor.
+| a substance | Vedestä tuli jää|tä. | The water turned to ice.
+| several | Heistä tuli ystäv|iä. | They became friends.
+| nothing of the kind | Hänestä ei tullut lääkäri|ä. | He or she didn’t become a doctor.
+| an adjective | Illasta tuli hauska. | It turned into a fun evening.
+ex: Hänestä tuli lääkäri. | Siitä tuli lääkäri. | He or she became a doctor.
+
+== Something becomes such
+Here the one who changes is the subject, the verb agrees with it, and the result has *-ksi*. *Tulla* does this mostly with adjectives for moods and health: *tulin iloiseksi*, *tulin kipeäksi*. With a profession the same pattern means something else: *hän tuli lääkäriksi* is heard as coming to a place to work as its doctor. *Muuttua* and *valmistua* take *-ksi* with nouns too.
+ex: Tulin kipeäksi. | Mä tulin kipeeks. | I fell ill.
+
+== Someone brings it about
+Each pattern has a version with a doer and an object. *Tehdä* follows the first: *hän teki ovesta pöydän*. Many verbs follow the second and add the result to their object: *söin lautasen tyhjäksi*. The object can even be oneself: *lapsi huusi itsensä käheäksi*. The change is reached, so the object is total. Teaching books call the first kind *tuloslause* and the second *muutoslause*. The reference grammar, VISK, uses only the first name, and notes a difference in meaning: in the first something new comes about, in the second something that already exists changes. Learn the cases and leave the names alone.
+ex: Hän teki vanhasta ovesta pöydän. | Se teki vanhasta ovesta pöydän. | He or she made a table out of an old door.
+
+# hanesta-tuli | hänestä tuli | phrase | - | B1.1 | he or she became
+nuance: The present looks ahead: *hänestä tulee lääkäri*, ‘he or she is going to be a doctor’.
+spoken: siitä tuli
+ex: Hänestä tuli lääkäri. | Siitä tuli lääkäri. | He or she became a doctor.
+> typed | ___ tuli lääkäri. | hänestä | hän | He or she became a doctor.
+no: hän = *Hän tuli* is ‘he or she came’. The one who changes takes *-stä* here.
+no: hänelle = This would say that a doctor came to him or her.
+no: häneen = There is no movement into the person. The new thing comes out ‘from’ the person.
+rule: The starting point is ‘from’, so it has *-sta* or *-stä*, and the profession is what comes of it.
+vs: Hänestä tuli lääkäri. | He or she became a doctor. | Hänelle tuli lääkäri. | A doctor came to see him or her.
+> flip | Mikä sinusta tulee isona? | What are you going to be when you grow up?
+rule: The usual question to a child. *Isona* is the essive: ‘when big’.
+vs: Mikä sinusta tulee? | What will you become? | Mitä siitä tulee? | What will come of it?
+ex: Mikä sinusta tulee isona? | Mikä susta tulee isona? | What are you going to be when you grow up?
+
+# tulos-perusmuoto | opettaja | concept | - | B1.1 | The profession stays plain
+ex: Minusta tuli opettaja. | Musta tuli opettaja. | I became a teacher.
+> typed | Minusta tuli ___. | opettaja | - | I became a teacher.
+no: opettajaksi = This goes with *valmistua*: *valmistuin opettajaksi*, ‘I qualified as a teacher’.
+no: opettajan = The result is not an object. It has no *-n*.
+no: opettajana = This is for working as one: *olen työssä opettajana*.
+rule: After *minusta tuli* one person or thing is in the basic form.
+vs: Minusta tuli opettaja. | I became a teacher. | Valmistuin opettajaksi. | I qualified as a teacher.
+instruction: Type the missing word
+lemma: opettaja
+
+# ei-tullut | siitä ei tullut mitään | sentence | - | B1.1 | nothing came of it
+nuance: Said of plans that failed. *Tästä ei tule mitään*, in the present, is ‘this isn’t working’.
+ex: Siitä ei tullut mitään. | Siitä ei tullu mitään. | Nothing came of it.
+ex: Hänestä ei tullut lääkäriä. | Siitä ei tullu lääkärii. | He or she didn’t become a doctor.
+> typed | Hänestä ei tullut ___. | lääkäriä | lääkäri | He or she didn’t become a doctor.
+no: lääkäri = In the negative the result that did not come is in the partitive.
+no: lääkäriksi = *-Ksi* does not go with *hänestä*. It needs the changing person as subject.
+rule: The pattern behaves like *kadulla ei ole autoa*: what fails to appear is partitive.
+vs: Hänestä ei tullut lääkäriä. | He or she didn’t become a doctor. | Hän ei ole lääkäri. | He or she isn’t a doctor.
+> flip | Siitä ei tullut mitään. | Nothing came of it.
+rule: *Mitään* is the partitive that belongs to *ei*.
+vs: Siitä ei tullut mitään. | Nothing came of it. | Siitä tuli hyvä. | It turned out well.
+
+# heista-tuli | heistä tuli | phrase | - | B1.1 | they became
+nuance: *Heistä tuli ystävät*, with *-t*, is also possible for a pair: each other’s friends.
+spoken: niistä tuli
+ex: Heistä tuli hyviä ystäviä. | Niistä tuli hyviä ystäviä. | They became good friends.
+> typed | Heistä ___ hyviä ystäviä. | tuli | tulla | They became good friends.
+form: *tulla*, third person singular, past
+no: tulivat = This would need *he* as its subject: *he tulivat*, ‘they came’.
+no: tulevat = The verb has no plural here, and the gloss is about the past.
+rule: The verb stays in the third person singular, since nothing in the sentence is a subject it could follow.
+vs: Heistä tuli ystäviä. | They became friends. | He tulivat kotiin. | They came home.
+
+# vedesta-jaata | jää | concept | - | B1.2 | A substance as the result: partitive
+ex: Vedestä tuli jäätä. | - | The water turned to ice.
+> typed | Vedestä tuli ___. | jäätä | jää
+no: jää = Ice is a substance with no fixed amount, so it needs the partitive.
+no: jääksi = This goes with a subject and *muuttua*: *vesi muuttui jääksi*.
+rule: The result takes the form it would have after *on* in *lasissa on jäätä*.
+vs: Vedestä tuli jäätä. | The water turned to ice. | Vesi muuttui jääksi. | The water changed into ice.
+> flip | Illasta tuli hauska. | It turned into a fun evening.
+rule: With an adjective the pattern tells how something turned out.
+vs: Illasta tuli hauska. | It turned into a fun evening. | Illalla oli hauskaa. | It was fun in the evening.
+ex: Illasta tuli hauska. | - | It turned into a fun evening.
+
+# tulin-iloiseksi | tulla iloiseksi | phrase | - | B1.2 | to become happy
+nuance: Also *surulliseksi*, sad; *vihaiseksi*, angry; *kipeäksi*, ill. Many of these have a verb of their own that is more usual: *ilahtua*, *suuttua*, *sairastua*.
+spoken: tulla iloseks
+ex: Tulin iloiseksi viestistäsi. | Mä tulin iloseks sun viestistä. | Your message made me happy.
+> typed | Tulin ___ viestistäsi. | iloiseksi | iloinen | Your message made me happy.
+no: iloinen = This goes with *olla*: *olen iloinen*. A change needs *-ksi*.
+no: iloisesti = This is the adverb: it would say in what manner you came.
+rule: The person is the subject, and the new state takes *-ksi*.
+vs: Tulin iloiseksi. | I became happy. | Minusta tuli opettaja. | I became a teacher.
+> flip | Tulin kipeäksi. | I fell ill.
+rule: *Kipeä* is ‘ill’ here. About a part of the body it means ‘sore’.
+vs: Tulin kipeäksi. | I fell ill. | Olin kipeänä. | I was ill.
+ex: Tulin kipeäksi. | Mä tulin kipeeks. | I fell ill.
+
+# itsensa | huutaa itsensä käheäksi | phrase | - | B1.2 | to shout oneself hoarse
+nuance: *Itse* takes a possessive suffix: *itseni*, *itsesi*, *itsensä*. *Sanoa itseään joksikin* is different. It only gives a name, so its object is in the partitive: *hän sanoo itseään taiteilijaksi*.
+spoken: huutaa ittensä käheeks
+ex: Lapsi huusi itsensä käheäksi. | Lapsi huusi ittensä käheeks. | The child shouted itself hoarse.
+> typed | Lapsi huusi itsensä ___. | käheäksi | käheä
+no: käheä = What the shouting led to needs *-ksi*.
+no: käheästi = This tells how the child shouted, not what it led to.
+rule: *Huutaa* has no object of its own here. *Itsensä* is there to carry the result.
+vs: Lapsi huusi itsensä käheäksi. | The child shouted itself hoarse. | Lapsi huusi käheästi. | The child shouted in a hoarse voice.
+> flip | Söin lautasen tyhjäksi. | I ate everything on my plate.
+rule: Literally ‘I ate the plate empty’. The object is whatever ended up in the new state.
+vs: Söin lautasen tyhjäksi. | I ate everything on my plate. | Lautanen on tyhjä. | The plate is empty.
+ex: Söin lautasen tyhjäksi. | Mä söin lautasen tyhjäks. | I ate everything on my plate.
+
+# tehda-jostakin | tehdä jostakin jotakin | phrase | - | B1.2 | to make something out of something
+nuance: The material or the starting point takes *-sta*, and the product is the object.
+spoken: tehä jostain jotain
+ex: Hän teki vanhasta ovesta pöydän. | Se teki vanhasta ovesta pöydän. | He or she made a table out of an old door.
+> typed | Hän teki vanhasta ovesta ___. | pöydän | pöytä | He or she made a table out of an old door.
+form: *pöytä*, total object *-n*
+no: pöydäksi = This goes with an object that changes: *hän muutti oven pöydäksi*.
+no: pöytää = This would mean that the table was still being made.
+rule: The product is a total object, because it was finished.
+vs: Hän teki ovesta pöydän. | He or she made a table out of a door. | Ovesta tuli pöytä. | The door became a table.

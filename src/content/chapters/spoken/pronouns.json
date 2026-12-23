@@ -1,0 +1,1175 @@
+{
+  "key": "fi.spoken.pronouns",
+  "domain": "spoken",
+  "title": "Spoken pronouns, me with the passive, se and ne",
+  "cefr": "A1.2",
+  "body": {
+    "idea": "Puhekieli is the register of conversation, with its own regular patterns. The first patterns you will hear are the pronouns: *mä* and *sä*, *se* and *ne* for people, and ‘we’ built with the passive. Kirjakieli, the written standard, does each of these differently, and both are worth knowing.",
+    "sections": [
+      {
+        "heading": "The pronouns",
+        "text": "Spoken Finnish has its own set of everyday pronouns. They are the normal choice in conversation, at home, with friends and often at work, while writing and formal speech use the standard set. Both are correct in their place. Forms differ by region; the set below is the widely shared one, and *mä*, *sä* are typical of the south.",
+        "examples": [
+          {
+            "standard": "Minä ja sinä olemme samaa mieltä.",
+            "spoken": "Mä ja sä ollaan samaa mieltä.",
+            "regional": null,
+            "gloss": "You and I agree."
+          }
+        ],
+        "table": {
+          "caption": "Standard and spoken pronouns",
+          "columns": [
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Tampere and the southwest",
+              "lang": "fi"
+            },
+            {
+              "title": "English",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "mä",
+              "mää",
+              "I"
+            ],
+            [
+              "sinä",
+              "sä",
+              "sää",
+              "you"
+            ],
+            [
+              "hän",
+              "se",
+              "se",
+              "he, she"
+            ],
+            [
+              "me",
+              "me",
+              "me",
+              "we"
+            ],
+            [
+              "te",
+              "te",
+              "te",
+              "you, plural"
+            ],
+            [
+              "he",
+              "ne",
+              "ne",
+              "they"
+            ],
+            [
+              "tämä",
+              "tää",
+              "tää",
+              "this"
+            ],
+            [
+              "tuo",
+              "toi",
+              "toi",
+              "that"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The verb follows",
+        "text": "With *mä* and *sä* the ordinary personal endings stay, though the verb itself may be short, as in *mä oon*. With *ne* the verb is singular. With *me* it is the passive form, in every tense.",
+        "examples": [
+          {
+            "standard": "He ovat jo lähteneet.",
+            "spoken": "Ne on jo lähteny.",
+            "regional": null,
+            "gloss": "They have already left."
+          },
+          {
+            "standard": "Me olemme valmiita.",
+            "spoken": "Me ollaan valmiita.",
+            "regional": null,
+            "gloss": "We’re ready."
+          }
+        ],
+        "table": {
+          "caption": "One verb with every spoken pronoun",
+          "columns": [
+            {
+              "title": "Pronoun",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Standard",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "mä",
+              "oon",
+              "olen"
+            ],
+            [
+              "sä",
+              "oot",
+              "olet"
+            ],
+            [
+              "se",
+              "on",
+              "on"
+            ],
+            [
+              "me",
+              "ollaan",
+              "olemme"
+            ],
+            [
+              "te",
+              "ootte",
+              "olette"
+            ],
+            [
+              "ne",
+              "on",
+              "ovat"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Owning without a suffix",
+        "text": "Speech marks the owner with the pronoun and leaves the noun plain. Writing marks it on the noun.",
+        "examples": [
+          {
+            "standard": "Onko tämä sinun puhelimesi?",
+            "spoken": "Onks tää sun puhelin?",
+            "regional": null,
+            "gloss": "Is this your phone?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.passive",
+        "why": "The same verb form without *me* is the passive of the standard register: *mennään* can mean that people in general go."
+      },
+      {
+        "key": "fi.spoken.short-verbs",
+        "why": "That chapter is about the verbs themselves getting shorter, as in *oon* and *meen*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.pronouns.ma",
+      "kind": "word",
+      "lemma": "minä",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "I",
+      "detail": {
+        "nuance": "The form in Tampere and the southwest is *mää*; you will also meet *mie* further north and east. Recognise these; *mä* is understood everywhere.",
+        "spoken": "mä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minä asun täällä.",
+            "spoken": "Mä asun täällä.",
+            "regional": "Mää asun täälä.",
+            "gloss": "I live here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ asun täällä.",
+            "cue": "minä",
+            "gloss": "I live here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mä",
+            "register": "spoken",
+            "accept": [
+              "mä",
+              "mää"
+            ],
+            "reject": [
+              {
+                "text": "minä",
+                "reason": "This is the standard form. The sentence is in the spoken register."
+              },
+              {
+                "text": "mie",
+                "reason": "*Mie* is how ‘I’ is said in parts of the east and north. The card asks for the general form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*minä*, spoken",
+            "note": {
+              "text": "In everyday speech across much of the country *minä* is *mä*, and its forms shorten with it: *mun*, *mua*, *mulla*, *mulle*.",
+              "contrast": {
+                "a": "Minä tulen.",
+                "aGloss": "standard",
+                "b": "Mä tuun.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minä asun täällä.",
+                "spoken": "Mä asun täällä.",
+                "regional": "Mää asun täälä.",
+                "gloss": "I live here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Onks sulla mun avain?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Onko sinulla (minun) avaimeni?",
+            "accept": [
+              "Onko sinulla (minun) avaimeni?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Spoken forms of *sinulla* and *minun*.",
+              "contrast": {
+                "a": "sulla",
+                "aGloss": "at you",
+                "b": "mun",
+                "bGloss": "my",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko sinulla avaimeni?",
+                "spoken": "Onks sulla mun avain?",
+                "regional": null,
+                "gloss": "Do you have my key?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.sa",
+      "kind": "word",
+      "lemma": "sinä",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "you (one person)",
+      "detail": {
+        "nuance": "Addressing one person, and the default in Finland, with strangers too. The polite *te* stays as it is.",
+        "spoken": "sä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Miten sinä voit?",
+            "spoken": "Miten sä voit?",
+            "regional": "Miten sää voit?",
+            "gloss": "How are you feeling?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Miten ___ voit?",
+            "cue": "sinä",
+            "gloss": "How are you feeling?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sä",
+            "register": "spoken",
+            "accept": [
+              "sä",
+              "sää"
+            ],
+            "reject": [
+              {
+                "text": "sinä",
+                "reason": "That is the standard form."
+              },
+              {
+                "text": "sie",
+                "reason": "*Sie* is how ‘you’ is said in parts of the east and north. The card asks for the general form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*sinä*, spoken",
+            "note": {
+              "text": "*Sinä* is *sä*, with *sun*, *sua*, *sulla*, *sulle*. The form in Tampere and the southwest is *sää*.",
+              "contrast": {
+                "a": "Sinä olet.",
+                "aGloss": "standard",
+                "b": "Sä oot.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Miten sinä voit?",
+                "spoken": "Miten sä voit?",
+                "regional": "Miten sää voit?",
+                "gloss": "How are you feeling?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä soitan ___ illalla.",
+            "cue": "sinä",
+            "gloss": "I’ll ring you this evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sulle",
+            "register": "spoken",
+            "accept": [
+              "sulle"
+            ],
+            "reject": [
+              {
+                "text": "sinulle",
+                "reason": "The standard form. This sentence is spoken."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*sinä*, allative, spoken",
+            "note": {
+              "text": "The short forms cover the other cases too.",
+              "contrast": {
+                "a": "sinulle",
+                "aGloss": "standard",
+                "b": "sulle",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minä soitan sinulle illalla.",
+                "spoken": "Mä soitan sulle illalla.",
+                "regional": null,
+                "gloss": "I’ll ring you this evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.se",
+      "kind": "word",
+      "lemma": "se",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "he, she (spoken); it",
+      "detail": {
+        "nuance": "*Hän* also occurs in speech, for instance about pets as a joke, or when reporting someone’s words. In standard written Finnish use *hän* for a person.",
+        "spoken": "se",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän tulee huomenna.",
+            "spoken": "Se tulee huomenna.",
+            "regional": null,
+            "gloss": "He or she is coming tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ tulee huomenna.",
+            "cue": "hän",
+            "gloss": "He or she is coming tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "se",
+            "register": "spoken",
+            "accept": [
+              "se"
+            ],
+            "reject": [
+              {
+                "text": "hän",
+                "reason": "That is the standard choice. This sentence is spoken."
+              }
+            ],
+            "lemma": "se",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*se* for a person",
+            "note": {
+              "text": "*Se* is the ordinary spoken word for one person, and carries no disrespect. In writing *se* is for things and animals and *hän* for people.",
+              "contrast": {
+                "a": "Hän tulee huomenna.",
+                "aGloss": "standard",
+                "b": "Se tulee huomenna.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän tulee huomenna.",
+                "spoken": "Se tulee huomenna.",
+                "regional": null,
+                "gloss": "He or she is coming tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Mä näin sen eilen.",
+            "cue": null,
+            "gloss": "I saw him or her yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minä näin hänet eilen.",
+            "accept": [
+              "Minä näin hänet eilen."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A person as object: *hänet* in writing, *sen* in speech.",
+              "contrast": {
+                "a": "sen",
+                "aGloss": "spoken",
+                "b": "hänet",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minä näin hänet eilen.",
+                "spoken": "Mä näin sen eilen.",
+                "regional": null,
+                "gloss": "I saw him or her yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.ne",
+      "kind": "word",
+      "lemma": "ne",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "they (spoken)",
+      "detail": {
+        "nuance": "In writing *ne* is for things and animals. In speech it covers people too.",
+        "spoken": "ne",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He asuvat Turussa.",
+            "spoken": "Ne asuu Turussa.",
+            "regional": null,
+            "gloss": "They live in Turku."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ asuu Turussa.",
+            "cue": "he",
+            "gloss": "They live in Turku."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ne",
+            "register": "spoken",
+            "accept": [
+              "ne"
+            ],
+            "reject": [
+              {
+                "text": "he",
+                "reason": "That goes with *asuvat* in the standard register."
+              }
+            ],
+            "lemma": "ne",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*ne* for people",
+            "note": {
+              "text": "*Ne* stands for *he*, and the verb is in the singular.",
+              "contrast": {
+                "a": "He asuvat Turussa.",
+                "aGloss": "standard",
+                "b": "Ne asuu Turussa.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "He asuvat Turussa.",
+                "spoken": "Ne asuu Turussa.",
+                "regional": null,
+                "gloss": "They live in Turku."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Ne ___ Turussa.",
+            "cue": "asua",
+            "gloss": "They live in Turku."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asuu",
+            "register": "spoken",
+            "accept": [
+              "asuu"
+            ],
+            "reject": [
+              {
+                "text": "asuvat",
+                "reason": "*Ne asuvat* is standard when *ne* means animals or things. In speech about people the singular verb is usual."
+              }
+            ],
+            "lemma": "asua",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "singular verb with *ne*",
+            "note": {
+              "text": "With *ne* the verb takes the same form as with *se*.",
+              "contrast": {
+                "a": "ne asuu",
+                "aGloss": "spoken",
+                "b": "he asuvat",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "He asuvat Turussa.",
+                "spoken": "Ne asuu Turussa.",
+                "regional": null,
+                "gloss": "They live in Turku."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.me-passive",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "we + passive",
+      "detail": {
+        "nuance": "*Mennään!* on its own also means ‘let’s go’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Me menemme nyt.",
+            "spoken": "Me mennään nyt.",
+            "regional": null,
+            "gloss": "We’re going now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Me ___ nyt.",
+            "cue": "mennä",
+            "gloss": "We’re going now."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mennään",
+            "register": "spoken",
+            "accept": [
+              "mennään"
+            ],
+            "reject": [
+              {
+                "text": "menemme",
+                "reason": "That is the standard form for *me*."
+              },
+              {
+                "text": "menee",
+                "reason": "*Menee* goes with *se* and *ne*."
+              }
+            ],
+            "lemma": "mennä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*mennä*, passive with *me*",
+            "note": {
+              "text": "‘We’ uses the passive form of the verb. *Me* stays, and the verb ends in *-taan*, *-daan*, *-laan*, *-naan* or *-raan*, or with front vowels *-tään*, *-dään*, *-lään*, *-nään* or *-rään*.",
+              "contrast": {
+                "a": "Me menemme.",
+                "aGloss": "standard",
+                "b": "Me mennään.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me menemme nyt.",
+                "spoken": "Me mennään nyt.",
+                "regional": null,
+                "gloss": "We’re going now."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mennään kahville!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let’s go for coffee!",
+            "accept": [
+              "Let’s go for coffee!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "passive as a suggestion",
+            "note": {
+              "text": "Without *me* the same form is a suggestion, also in everyday writing.",
+              "contrast": {
+                "a": "Mennään!",
+                "aGloss": "Let’s go!",
+                "b": "Me mennään.",
+                "bGloss": "We’re going."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennään kahville!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s go for coffee!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.me-past",
+      "kind": "concept",
+      "lemma": "käydä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "we + passive, past and negative",
+      "detail": {
+        "nuance": "In the negative the verb of negation is *ei*, not *emme*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Me kävimme siellä.",
+            "spoken": "Me käytiin siellä.",
+            "regional": "Me käytiin siälä.",
+            "gloss": "We went there."
+          },
+          {
+            "standard": "Me emme tienneet.",
+            "spoken": "Me ei tiedetty.",
+            "regional": null,
+            "gloss": "We didn’t know."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Me ___ siellä eilen.",
+            "cue": "käydä",
+            "gloss": "We were there yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käytiin",
+            "register": "spoken",
+            "accept": [
+              "käytiin"
+            ],
+            "reject": [
+              {
+                "text": "kävimme",
+                "reason": "That is the standard form."
+              }
+            ],
+            "lemma": "käydä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*käydä*, passive past with *me*",
+            "note": {
+              "text": "The same holds in the past, *me käytiin*, and in the negative: *me ei mennä* in the present, *me ei menty* in the past.",
+              "contrast": {
+                "a": "Me emme menneet.",
+                "aGloss": "standard",
+                "b": "Me ei menty.",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me kävimme siellä eilen.",
+                "spoken": "Me käytiin siellä eilen.",
+                "regional": null,
+                "gloss": "We were there yesterday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Me ___ tiedetty.",
+            "cue": null,
+            "gloss": "We didn’t know."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ei",
+            "register": "spoken",
+            "accept": [
+              "ei"
+            ],
+            "reject": [
+              {
+                "text": "emme",
+                "reason": "Standard *emme* goes with *tienneet*, not with the passive."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*ei* with *me*",
+            "note": {
+              "text": "The negative verb no longer shows the person.",
+              "contrast": {
+                "a": "me emme tienneet",
+                "aGloss": "standard",
+                "b": "me ei tiedetty",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me emme tienneet.",
+                "spoken": "Me ei tiedetty.",
+                "regional": null,
+                "gloss": "We didn’t know."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.mun",
+      "kind": "concept",
+      "lemma": "minä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "owner without a suffix",
+      "detail": {
+        "nuance": "Both the suffix and its absence are regular in their own register.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tämä on minun kirjani.",
+            "spoken": "Tää on mun kirja.",
+            "regional": null,
+            "gloss": "This is my book."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Tää on ___ kirja.",
+            "cue": "minun",
+            "gloss": "This is my book."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mun",
+            "register": "spoken",
+            "accept": [
+              "mun"
+            ],
+            "reject": [
+              {
+                "text": "minun",
+                "reason": "That is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*minun*, spoken",
+            "note": {
+              "text": "In speech the owner is shown by *mun* or *sun* alone, and the possessive suffix on the noun is usually left off. Standard Finnish has the suffix, with or without the pronoun.",
+              "contrast": {
+                "a": "minun kirjani",
+                "aGloss": "standard",
+                "b": "mun kirja",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä on minun kirjani.",
+                "spoken": "Tää on mun kirja.",
+                "regional": null,
+                "gloss": "This is my book."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Missä sun koira on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Missä (sinun) koirasi on?",
+            "accept": [
+              "Missä (sinun) koirasi on?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The standard form adds *-si* to the noun.",
+              "contrast": {
+                "a": "sun koira",
+                "aGloss": "spoken",
+                "b": "sinun koirasi",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Missä koirasi on?",
+                "spoken": "Missä sun koira on?",
+                "regional": null,
+                "gloss": "Where is your dog?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.taa-toi",
+      "kind": "word",
+      "lemma": "tämä",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "this, that (spoken: tää, toi)",
+      "detail": {
+        "nuance": "*Toi* also looks like the past of *tuoda*, ‘brought’. Context separates them.",
+        "spoken": "tää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mikä tämä on?",
+            "spoken": "Mikä tää on?",
+            "regional": null,
+            "gloss": "What is this?"
+          },
+          {
+            "standard": "Tuo on hyvä.",
+            "spoken": "Toi on hyvä.",
+            "regional": null,
+            "gloss": "That’s good."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mikä ___ on?",
+            "cue": "tämä",
+            "gloss": "What is this?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tää",
+            "register": "spoken",
+            "accept": [
+              "tää"
+            ],
+            "reject": [
+              {
+                "text": "tämä",
+                "reason": "That is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*tämä*, spoken",
+            "note": {
+              "text": "*Tämä* is *tää* and *tuo* is *toi* in the basic form. Other forms shorten too: *tän*, *tota*, *tossa*.",
+              "contrast": {
+                "a": "tämä ja tuo",
+                "aGloss": "standard",
+                "b": "tää ja toi",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä tämä on?",
+                "spoken": "Mikä tää on?",
+                "regional": null,
+                "gloss": "What is this?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ on hyvä.",
+            "cue": "tuo",
+            "gloss": "That’s good."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toi",
+            "register": "spoken",
+            "accept": [
+              "toi"
+            ],
+            "reject": [
+              {
+                "text": "tuo",
+                "reason": "That is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*tuo*, spoken",
+            "note": {
+              "text": "*Tämä* is *tää* and *tuo* is *toi* in the basic form. Other forms shorten too: *tän*, *tota*, *tossa*.",
+              "contrast": {
+                "a": "tämä ja tuo",
+                "aGloss": "standard",
+                "b": "tää ja toi",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tuo on hyvä.",
+                "spoken": "Toi on hyvä.",
+                "regional": null,
+                "gloss": "That’s good."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

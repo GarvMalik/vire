@@ -1,0 +1,1076 @@
+{
+  "key": "fi.nouns.possessive",
+  "domain": "nouns",
+  "title": "Possessive suffixes",
+  "cefr": "A2.2",
+  "body": {
+    "idea": "Standard Finnish marks the owner on the thing owned: *puhelimeni* is ‘my phone’ in one word. The pronoun *minun* can come before it but does not replace the ending. Speech has turned this round. It keeps the pronoun and usually drops the ending: *mun puhelin*. So you need the endings to read and write, and the pronouns to talk.",
+    "sections": [
+      {
+        "heading": "The endings",
+        "text": "The ending comes last, after the case: *autossa*, *autossamme*. It goes on the stem, so *nimi* gives *nimeni* and *puhelin* gives *puhelimeni*. ‘His’, ‘her’ and ‘their’ share one ending, *-nsa* or *-nsä*. After a case ending in a vowel it mostly has a second shape, a lengthened vowel and *-n*: *autossaan*. Both *autossaan* and *autossansa* are right.",
+        "examples": [
+          {
+            "standard": "Avaimet ovat autossamme.",
+            "spoken": "Avaimet on meiän autossa.",
+            "regional": null,
+            "gloss": "The keys are in our car."
+          }
+        ],
+        "table": {
+          "caption": "One noun with every owner",
+          "columns": [
+            {
+              "title": "Owner",
+              "lang": "fi"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "In",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "minun",
+              "auto|ni",
+              "autossa|ni",
+              "my car"
+            ],
+            [
+              "sinun",
+              "auto|si",
+              "autossa|si",
+              "your car"
+            ],
+            [
+              "hänen",
+              "auto|nsa",
+              "autossa|an",
+              "his or her car"
+            ],
+            [
+              "meidän",
+              "auto|mme",
+              "autossa|mme",
+              "our car"
+            ],
+            [
+              "teidän",
+              "auto|nne",
+              "autossa|nne",
+              "your car"
+            ],
+            [
+              "heidän",
+              "auto|nsa",
+              "autossa|an",
+              "their car"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the ending pushes out",
+        "text": "Three case endings give way to the possessive: the *-n* of the genitive, the *-t* of the plural and the *-n* of the illative. *Autoni* is therefore ‘my car’, ‘of my car’ and ‘my cars’, and the sentence decides. The illative stays recognisable by its long vowel: *autoon*, *autooni*. In the translative, *-ksi* becomes *-kse-*: *ilokseni*, ‘to my delight’. Where an ending has given way, the consonants are strong: *takin*, but *takkini*. Where the case ending is still there they behave as usual: *takissani*.",
+        "examples": [
+          {
+            "standard": "Laitoin lompakon laukkuuni.",
+            "spoken": "Mä laitoin lompakon mun laukkuun.",
+            "regional": null,
+            "gloss": "I put the wallet in my bag."
+          }
+        ],
+        "table": {
+          "caption": "Endings that give way",
+          "columns": [
+            {
+              "title": "Without",
+              "lang": "en"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "With -ni",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "takki",
+              "takki|ni",
+              "my coat"
+            ],
+            [
+              "genitive",
+              "takin",
+              "takki|ni",
+              "of my coat"
+            ],
+            [
+              "t-plural",
+              "takit",
+              "takki|ni",
+              "my coats"
+            ],
+            [
+              "illative",
+              "takkiin",
+              "takkii|ni",
+              "into my coat"
+            ],
+            [
+              "inessive",
+              "takissa",
+              "takissa|ni",
+              "in my coat"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When the pronoun is needed",
+        "text": "*Minun*, *sinun*, *meidän* and *teidän* can be left out, because the ending says it. *Hänen* and *heidän* carry information: *hän unohti takkinsa* means one’s own coat, *hän unohti hänen takkinsa* someone else’s. A noun or a name as owner never brings the ending with it. Speech leaves the ending out except in a few set phrases, and makes ‘one’s own’ clear with *oma*.",
+        "examples": [
+          {
+            "standard": "Hän unohti takkinsa.",
+            "spoken": "Se unohti takin.",
+            "regional": null,
+            "gloss": "He or she forgot their coat."
+          },
+          {
+            "standard": "Tämä on Liisan takki.",
+            "spoken": "Tää on Liisan takki.",
+            "regional": null,
+            "gloss": "This is Liisa’s coat."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.pronouns",
+        "why": "*Mun kirja* and *sun koira* are the spoken pattern, without the ending."
+      },
+      {
+        "key": "fi.nouns.basic-forms",
+        "why": "When the owner is a noun, it takes *-n* and the thing owned has no ending: *Liisan takki*."
+      },
+      {
+        "key": "fi.sentences.possession",
+        "why": "*Minulla on* says that you have something. The possessive says whose a thing is."
+      },
+      {
+        "key": "fi.nouns.gradation",
+        "why": "With a possessive ending a word like *takki* stays strong: *takkini*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.possessive.nimi",
+      "kind": "word",
+      "lemma": "nimi",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "name",
+      "detail": {
+        "nuance": "An old word in *-i*, so the ending goes on *nime-*.",
+        "spoken": "nimi",
+        "forms": [
+          {
+            "label": "my",
+            "form": "nimeni"
+          },
+          {
+            "label": "your",
+            "form": "nimesi"
+          },
+          {
+            "label": "his or her",
+            "form": "nimensä"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä nimesi on?",
+            "spoken": "Mikä sun nimi on?",
+            "regional": null,
+            "gloss": "What is your name?"
+          },
+          {
+            "standard": "Mikä nimenne on?",
+            "spoken": "Mikä teiän nimi on?",
+            "reworded": true,
+            "regional": null,
+            "gloss": "What is your name? (polite)"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mikä ___ on?",
+            "cue": "nimi, sinä",
+            "gloss": "What is your name?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nimesi",
+            "accept": [
+              "nimesi",
+              "sinun nimesi"
+            ],
+            "reject": [
+              {
+                "text": "nimisi",
+                "reason": "The stem is *nime-*, as in *nimen*."
+              },
+              {
+                "text": "nimensi",
+                "reason": "The *-n* of the genitive goes away before a possessive ending."
+              }
+            ],
+            "lemma": "nimi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "2s"
+            },
+            "form": "*nimi*, basic form with *-si*",
+            "note": {
+              "text": "The ending for *sinä* is *-si*. The pronoun is not needed: *mikä nimesi on?*",
+              "contrast": {
+                "a": "nimesi",
+                "aGloss": "your name, standard",
+                "b": "sun nimi",
+                "bGloss": "your name, spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä nimesi on?",
+                "spoken": "Mikä sun nimi on?",
+                "regional": null,
+                "gloss": "What is your name?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mikä nimenne on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What is your name? (polite, to one person)",
+            "accept": [
+              "What is your name? (polite, to one person)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*-nne* is the ending for *te*, which is also the polite form of address.",
+              "contrast": {
+                "a": "nimesi",
+                "aGloss": "your, one person you address as *sinä*",
+                "b": "nimenne",
+                "bGloss": "your, several people or politely",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä nimenne on?",
+                "spoken": "Mikä teiän nimi on?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "What is your name? (polite)"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.puhelimeni",
+      "kind": "concept",
+      "lemma": "puhelin",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "My phone: the ending on the stem",
+      "detail": {
+        "nuance": "Words that hide their stem show it here: *huone : huoneeni*, *vieras : vieraani*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Puhelimeni on rikki.",
+            "spoken": "Mun puhelin on rikki.",
+            "regional": null,
+            "gloss": "My phone is broken."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on rikki.",
+            "cue": "puhelin, minä",
+            "gloss": "My phone is broken."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhelimeni",
+            "accept": [
+              "puhelimeni",
+              "minun puhelimeni"
+            ],
+            "reject": [
+              {
+                "text": "puhelinni",
+                "reason": "The ending goes on the stem, *puhelime-*, even in the basic form."
+              },
+              {
+                "text": "puhelimenni",
+                "reason": "No *-n* stands before *-ni*."
+              }
+            ],
+            "lemma": "puhelin",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*puhelin*, basic form with *-ni*",
+            "note": {
+              "text": "Even where the case is the basic form, the possessive takes the stem of the other cases.",
+              "contrast": {
+                "a": "puhelin : puhelimeni",
+                "aGloss": "my phone",
+                "b": "huone : huoneeni",
+                "bGloss": "my room"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puhelimeni on rikki.",
+                "spoken": "Mun puhelin on rikki.",
+                "regional": null,
+                "gloss": "My phone is broken."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.autossamme",
+      "kind": "concept",
+      "lemma": "auto",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "In our car: case first, owner last",
+      "detail": {
+        "nuance": "The reverse of English, where ‘in’ and ‘our’ come before the noun.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avaimet ovat autossamme.",
+            "spoken": "Avaimet on meiän autossa.",
+            "regional": null,
+            "gloss": "The keys are in our car."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avaimet ovat ___.",
+            "cue": "auto, me",
+            "gloss": "The keys are in our car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "autossamme",
+            "accept": [
+              "autossamme",
+              "meidän autossamme"
+            ],
+            "reject": [
+              {
+                "text": "autommessa",
+                "reason": "The case ending comes first and the owner last."
+              },
+              {
+                "text": "autossa",
+                "reason": "This is ‘in the car’, with no owner."
+              }
+            ],
+            "lemma": "auto",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1p"
+            },
+            "form": "*auto*, inessive with *-mme*",
+            "note": {
+              "text": "Stem, case, owner, in that order.",
+              "contrast": {
+                "a": "autossamme",
+                "aGloss": "in our car",
+                "b": "autostamme",
+                "bGloss": "out of our car"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avaimet ovat autossamme.",
+                "spoken": "Avaimet on meiän autossa.",
+                "regional": null,
+                "gloss": "The keys are in our car."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.laukkuuni",
+      "kind": "word",
+      "lemma": "laukku",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "bag",
+      "detail": {
+        "nuance": "The illative loses its *-n* but keeps the long vowel.",
+        "spoken": "laukku",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "laukun"
+          },
+          {
+            "label": "partitive",
+            "form": "laukkua"
+          },
+          {
+            "label": "illative",
+            "form": "laukkuun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laitoin lompakon laukkuuni.",
+            "spoken": "Mä laitoin lompakon mun laukkuun.",
+            "regional": null,
+            "gloss": "I put the wallet in my bag."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laitoin lompakon ___.",
+            "cue": "laukku, minä",
+            "gloss": "I put the wallet in my bag."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laukkuuni",
+            "accept": [
+              "laukkuuni",
+              "minun laukkuuni"
+            ],
+            "reject": [
+              {
+                "text": "laukkuunni",
+                "reason": "The *-n* of the illative goes away before the possessive."
+              },
+              {
+                "text": "laukkuni",
+                "reason": "With a short *u* this is ‘my bag’, not ‘into my bag’."
+              },
+              {
+                "text": "laukussani",
+                "reason": "This is where the wallet is now. Putting takes ‘into’."
+              }
+            ],
+            "lemma": "laukku",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*laukku*, illative with *-ni*",
+            "note": {
+              "text": "Only the vowel length separates *laukkuni*, ‘my bag’, from *laukkuuni*, ‘into my bag’.",
+              "contrast": {
+                "a": "laukkuuni",
+                "aGloss": "into my bag",
+                "b": "laukussani",
+                "bGloss": "in my bag"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Laitoin lompakon laukkuuni.",
+                "spoken": "Mä laitoin lompakon mun laukkuun.",
+                "regional": null,
+                "gloss": "I put the wallet in my bag."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.takkinsa",
+      "kind": "word",
+      "lemma": "takki",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "coat, jacket",
+      "detail": {
+        "nuance": "*Kk* weakens in *takin* but not in *takkini* and *takkinsa*.",
+        "spoken": "takki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "takin"
+          },
+          {
+            "label": "partitive",
+            "form": "takkia"
+          },
+          {
+            "label": "illative",
+            "form": "takkiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän unohti takkinsa.",
+            "spoken": "Se unohti takin.",
+            "regional": null,
+            "gloss": "He or she forgot their coat."
+          },
+          {
+            "standard": "Hän unohti hänen takkinsa.",
+            "spoken": "Se unohti sen takin.",
+            "regional": null,
+            "gloss": "He or she forgot the other person’s coat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän unohti ___.",
+            "cue": "takki, hän",
+            "gloss": "He or she forgot their own coat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "takkinsa",
+            "accept": [
+              "takkinsa"
+            ],
+            "reject": [
+              {
+                "text": "takinsa",
+                "reason": "Before a possessive ending the grade is strong, *kk*."
+              },
+              {
+                "text": "hänen takkinsa",
+                "reason": "Good Finnish, but the coat would then belong to someone else."
+              }
+            ],
+            "lemma": "takki",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*takki*, total object with *-nsa*",
+            "note": {
+              "text": "When the owner is the subject of the sentence, *-nsa* stands alone, with no *hänen*.",
+              "contrast": {
+                "a": "Hän unohti takkinsa.",
+                "aGloss": "They forgot their own coat.",
+                "b": "Hän unohti hänen takkinsa.",
+                "bGloss": "They forgot someone else’s coat."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän unohti takkinsa.",
+                "spoken": "Se unohti takin.",
+                "regional": null,
+                "gloss": "He or she forgot their coat."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hän unohti hänen takkinsa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she forgot the other person’s coat.",
+            "accept": [
+              "He or she forgot the other person’s coat."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Hänen* points away from the subject.",
+              "contrast": {
+                "a": "takkinsa",
+                "aGloss": "one’s own coat",
+                "b": "hänen takkinsa",
+                "bGloss": "that other person’s coat"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän unohti hänen takkinsa.",
+                "spoken": "Se unohti sen takin.",
+                "regional": null,
+                "gloss": "He or she forgot the other person’s coat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.huoneessaan",
+      "kind": "concept",
+      "lemma": "huone",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The second ending for his, her and their",
+      "detail": {
+        "nuance": "In the cases that end in a vowel, such as *-ssa*, *-lla* and the partitive in *-ta*, the form with a long vowel and *-n* is the usual one.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän on huoneessaan.",
+            "spoken": "Se on omassa huoneessa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she is in their room."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän on ___.",
+            "cue": "huone, hän",
+            "gloss": "He or she is in their room."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huoneessaan",
+            "accept": [
+              "huoneessaan",
+              "huoneessansa"
+            ],
+            "reject": [
+              {
+                "text": "huoneensa",
+                "reason": "This is ‘his or her room’, with no ‘in’."
+              },
+              {
+                "text": "huoneessa",
+                "reason": "This is ‘in the room’, with no owner."
+              },
+              {
+                "text": "hänen huoneessaan",
+                "reason": "Good Finnish, but the room would then belong to someone else."
+              }
+            ],
+            "lemma": "huone",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*huone*, inessive with *-an*",
+            "note": {
+              "text": "*Huoneessa* and *-an* make *huoneessaan*. The longer *huoneessansa* means the same and is less common.",
+              "contrast": {
+                "a": "huoneessaan",
+                "aGloss": "in one’s own room",
+                "b": "hänen huoneessaan",
+                "bGloss": "in that other person’s room"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän on huoneessaan.",
+                "spoken": "Se on omassa huoneessa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she is in their room."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.noun-owner",
+      "kind": "concept",
+      "lemma": "takki",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "A noun as owner",
+      "detail": {
+        "nuance": "The endings belong to pronouns. A name or a noun in the genitive is enough by itself.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tämä on Liisan takki.",
+            "spoken": "Tää on Liisan takki.",
+            "regional": null,
+            "gloss": "This is Liisa’s coat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Which form is right?",
+            "text": "Tämä on Liisan ___.",
+            "cue": null,
+            "gloss": "This is Liisa’s coat.",
+            "options": [
+              "takki",
+              "takkinsa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "takki",
+            "accept": [
+              "takki"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After a noun or a name in the genitive there is no possessive ending.",
+              "contrast": {
+                "a": "Liisan takki",
+                "aGloss": "Liisa’s coat",
+                "b": "hänen takkinsa",
+                "bGloss": "his or her coat"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä on Liisan takki.",
+                "spoken": "Tää on Liisan takki.",
+                "regional": null,
+                "gloss": "This is Liisa’s coat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.mielestani",
+      "kind": "phrase",
+      "lemma": "mielestäni",
+      "pos": "adverb",
+      "cefr": "A2.2",
+      "gloss": "in my opinion",
+      "detail": {
+        "nuance": "The elative of *mieli*, ‘mind’. With another person’s name: *Liisan mielestä*.",
+        "spoken": "mun mielestä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mielestäni se on liian kallis.",
+            "spoken": "Mun mielestä se on liian kallis.",
+            "regional": null,
+            "gloss": "I think it’s too expensive."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ se on liian kallis.",
+            "cue": "mieli, minä",
+            "gloss": "I think it’s too expensive."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mielestäni",
+            "accept": [
+              "mielestäni",
+              "minun mielestäni"
+            ],
+            "reject": [
+              {
+                "text": "mielessäni",
+                "reason": "This is ‘in my mind’, in thought."
+              },
+              {
+                "text": "mieleni",
+                "reason": "This is ‘my mind’, with no case for ‘from’."
+              }
+            ],
+            "lemma": "mieli",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*mieli*, elative with *-ni*",
+            "note": {
+              "text": "An opinion is seen ‘from’ someone’s mind: *mielestäni*, *mielestäsi*, *mielestämme*.",
+              "contrast": {
+                "a": "mielestäni",
+                "aGloss": "in my opinion, standard",
+                "b": "mun mielestä",
+                "bGloss": "in my opinion, spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mielestäni se on liian kallis.",
+                "spoken": "Mun mielestä se on liian kallis.",
+                "regional": null,
+                "gloss": "I think it’s too expensive."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.possessive.kanssani",
+      "kind": "word",
+      "lemma": "kanssa",
+      "pos": "postposition",
+      "cefr": "A1.3",
+      "gloss": "with",
+      "detail": {
+        "nuance": "Words such as *kanssa*, *takana* and *luona* take the ending when their noun is a pronoun: *kanssani*, *takanasi*, *luonamme*.",
+        "spoken": "kanssa",
+        "forms": [
+          {
+            "label": "with me",
+            "form": "kanssani"
+          },
+          {
+            "label": "with you",
+            "form": "kanssasi"
+          },
+          {
+            "label": "with him or her",
+            "form": "hänen kanssaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tuletko kanssani kävelylle?",
+            "spoken": "Tuutsä mun kanssa kävelylle?",
+            "regional": null,
+            "gloss": "Will you come for a walk with me?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tuletko ___ kävelylle?",
+            "cue": "kanssa, minä",
+            "gloss": "Will you come for a walk with me?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kanssani",
+            "accept": [
+              "kanssani",
+              "minun kanssani"
+            ],
+            "reject": [
+              {
+                "text": "kanssa minun",
+                "reason": "The pronoun comes before *kanssa*, and *kanssa* takes the ending: *minun kanssani*."
+              }
+            ],
+            "lemma": "kanssa",
+            "features": {
+              "POSSESSIVE": "1s"
+            },
+            "form": "*kanssa* with *-ni*",
+            "note": {
+              "text": "*Minun kanssani* and *kanssani* are both right. With a noun there is no ending: *ystävän kanssa*.",
+              "contrast": {
+                "a": "kanssani",
+                "aGloss": "with me, standard",
+                "b": "mun kanssa",
+                "bGloss": "with me, spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tuletko kanssani kävelylle?",
+                "spoken": "Tuutsä mun kanssa kävelylle?",
+                "regional": null,
+                "gloss": "Will you come for a walk with me?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,1107 @@
+{
+  "key": "fi.nouns.adverbial-forms",
+  "domain": "nouns",
+  "title": "Prolative, lative and frozen case forms",
+  "cefr": "C1",
+  "body": {
+    "idea": "Finnish has more endings that behave like cases than the fifteen in the table. *Postitse*, ‘by post’, *ulos*, ‘out’, and *viikoittain*, ‘weekly’, are each made with an ending, but only from certain words, and no adjective can agree with them. Grammars therefore call them adverbs. Some are leftovers of cases that were once in full use, which is why the commonest words for places look irregular.",
+    "sections": [
+      {
+        "heading": "The prolative: -tse, ‘by way of’",
+        "text": "*-tse* names the route or the channel by which something travels, and it follows the plural *i*: *postitse*, *puhelimitse*, *meritse*, ‘by sea’, *maitse*, ‘by land’. New ones are made mostly for channels, *sähköpostitse*, *tekstiviestitse*. The style is that of offices and customer service. In conversation people use *-lla* or *-ssa*, or another verb: *puhelimella*, *soittamalla*, *tulee postissa*.",
+        "examples": [
+          {
+            "standard": "Päätös lähetetään postitse.",
+            "spoken": "Päätös tulee postissa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The decision will be sent by post."
+          },
+          {
+            "standard": "Ajan voi varata myös puhelimitse.",
+            "spoken": "Ajan voi varata myös soittamalla.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Appointments can also be made by phone."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "The lative and its relatives: ‘to’ in old clothes",
+        "text": "An old case for ‘to’, the lative, survives in *-s*: *ulos*, *ylös*, *alas*, *kauas*, *pois*. Its partners are just as old. The *-na* of *ulkona*, *kaukana* and *takana* is the essive in its first meaning, ‘at’, and the *-a* of *ulkoa* and *kaukaa* is the partitive in its first meaning, ‘from’. *Kotona* and *kotoa* belong here too. In the comparative the ending is *-mmas* or *-mmäs*, with *-mmaksi*, *-mmäksi* as an equally good form.",
+        "examples": [
+          {
+            "standard": "Mennään ulos!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Let’s go out!"
+          },
+          {
+            "standard": "Vieraat tulivat kaukaa.",
+            "spoken": "Vieraat tuli kaukaa.",
+            "regional": null,
+            "gloss": "The guests came from far away."
+          }
+        ],
+        "table": {
+          "caption": "Place words with old endings",
+          "columns": [
+            {
+              "title": "Where",
+              "lang": "fi"
+            },
+            {
+              "title": "From",
+              "lang": "fi"
+            },
+            {
+              "title": "To",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "ulkona",
+              "ulkoa",
+              "ulos",
+              "outside"
+            ],
+            [
+              "kaukana",
+              "kaukaa",
+              "kauas",
+              "far away"
+            ],
+            [
+              "takana",
+              "takaa",
+              "taakse",
+              "behind"
+            ],
+            [
+              "luona",
+              "luota",
+              "luokse / luo",
+              "at someone’s place"
+            ],
+            [
+              "ylhäällä",
+              "ylhäältä",
+              "ylös",
+              "up"
+            ],
+            [
+              "alhaalla",
+              "alhaalta",
+              "alas",
+              "down"
+            ],
+            [
+              "sisällä",
+              "sisältä",
+              "sisään / sisälle",
+              "inside"
+            ],
+            [
+              "poissa",
+              "–",
+              "pois",
+              "away"
+            ],
+            [
+              "lähempänä",
+              "lähempää",
+              "lähemmäs / lähemmäksi",
+              "closer"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How often, and by what unit",
+        "text": "Three more endings make adverbs from nouns and numbers. *-sin* says that something is repeated: *lauantaisin*, ‘on Saturdays’. *-ttain* or *-ttäin* divides into units: *viikoittain*, ‘weekly’, *kunnittain*, ‘by municipality’. *-sti* on a number counts the times, *kahdesti*, ‘twice’, though speech prefers *kaksi kertaa*.",
+        "examples": [
+          {
+            "standard": "Siivoan lauantaisin.",
+            "spoken": "Mä siivoon lauantaisin.",
+            "regional": null,
+            "gloss": "I clean on Saturdays."
+          }
+        ],
+        "table": {
+          "caption": "From one word, two meanings",
+          "columns": [
+            {
+              "title": "Once",
+              "lang": "en"
+            },
+            {
+              "title": "Repeated or divided",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "lauantaina",
+              "lauantaisin",
+              "on Saturday, on Saturdays"
+            ],
+            [
+              "illalla",
+              "iltaisin",
+              "in the evening, in the evenings"
+            ],
+            [
+              "viikossa",
+              "viikoittain",
+              "in a week, weekly"
+            ],
+            [
+              "päivässä",
+              "päivittäin",
+              "in a day, daily"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.nouns.marginal-cases",
+        "why": "The abessive, comitative and instructive are rare but still cases, since other words can agree with them: *omin silmin*."
+      },
+      {
+        "key": "fi.nouns.demonstratives",
+        "why": "*Tänne*, *tuonne* and *sinne* belong to the same old layer."
+      },
+      {
+        "key": "fi.nouns.outer-cases",
+        "why": "*Ylhäällä* has the living ending *-llä*, but its ‘to’ form is *ylös*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.adverbial-forms.postitse",
+      "kind": "word",
+      "lemma": "postitse",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "by post",
+      "detail": {
+        "nuance": "Official and written. In conversation a letter or a parcel *tulee postissa*.",
+        "spoken": "postitse",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Päätös lähetetään postitse.",
+            "spoken": "Päätös tulee postissa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The decision will be sent by post."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Päätös lähetetään ___.",
+            "cue": "posti",
+            "gloss": "The decision will be sent by post."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "postitse",
+            "accept": [
+              "postitse"
+            ],
+            "reject": [
+              {
+                "text": "postilla",
+                "reason": "This is mostly ‘at the post office’, *hän on postilla*. Some people also say it for ‘by post’, but the official form is in *-tse*."
+              },
+              {
+                "text": "postissa",
+                "reason": "Good Finnish, and usual in conversation: *se tulee postissa*. The card asks for the official form in *-tse*."
+              }
+            ],
+            "lemma": "posti",
+            "features": {},
+            "form": "*posti*, prolative",
+            "note": {
+              "text": "*-tse* names the channel by which something is sent. The word is fixed, so learn it whole.",
+              "contrast": {
+                "a": "postitse",
+                "aGloss": "by post",
+                "b": "sähköpostitse",
+                "bGloss": "by email"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Päätös lähetetään postitse.",
+                "spoken": "Päätös tulee postissa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The decision will be sent by post."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": "How standard *postilla* is in the sense ‘by post’ is unsure."
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.puhelimitse",
+      "kind": "word",
+      "lemma": "puhelimitse",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "by telephone",
+      "detail": {
+        "nuance": "Seen on websites and in letters from offices. Beside it stand *puhelimella* and *soittamalla*, ‘by calling’.",
+        "spoken": "puhelimitse",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ajan voi varata myös puhelimitse.",
+            "spoken": "Ajan voi varata myös soittamalla.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Appointments can also be made by phone."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ajan voi varata myös ___.",
+            "cue": "puhelin",
+            "gloss": "Appointments can also be made by phone. (one word, official style)"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhelimitse",
+            "accept": [
+              "puhelimitse"
+            ],
+            "reject": [
+              {
+                "text": "puhelimella",
+                "reason": "Good Finnish, and usual in conversation. The card asks for the official form in *-tse*."
+              },
+              {
+                "text": "puhelimessa",
+                "reason": "This is ‘on the phone’, while talking: *olen puhelimessa*."
+              }
+            ],
+            "lemma": "puhelin",
+            "features": {},
+            "form": "*puhelin*, prolative",
+            "note": {
+              "text": "The stem *puhelime-* loses its *e* before the *i*, as in the plural *puhelimissa*.",
+              "contrast": {
+                "a": "puhelimitse",
+                "aGloss": "by telephone, official",
+                "b": "puhelimella",
+                "bGloss": "by telephone, everyday",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ajan voi varata myös puhelimitse.",
+                "spoken": "Ajan voi varata myös soittamalla.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Appointments can also be made by phone."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tavarat kuljetetaan meritse.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The goods are transported by sea.",
+            "accept": [
+              "The goods are transported by sea."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Routes have the same ending: *meritse*, *maitse*, and for air *lentoteitse* or *ilmateitse*.",
+              "contrast": {
+                "a": "meritse",
+                "aGloss": "by sea",
+                "b": "merellä",
+                "bGloss": "at sea"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tavarat kuljetetaan meritse.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The goods are transported by sea."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.ulos",
+      "kind": "word",
+      "lemma": "ulos",
+      "pos": "adverb",
+      "cefr": "A1.2",
+      "gloss": "out",
+      "detail": {
+        "nuance": "Used for going outdoors and for going out in the evening.",
+        "spoken": "ulos",
+        "forms": [
+          {
+            "label": "where",
+            "form": "ulkona"
+          },
+          {
+            "label": "from",
+            "form": "ulkoa"
+          },
+          {
+            "label": "to",
+            "form": "ulos"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mennään ulos!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Let’s go out!"
+          },
+          {
+            "standard": "Osaan runon ulkoa.",
+            "spoken": "Mä osaan runon ulkoa.",
+            "regional": null,
+            "gloss": "I know the poem by heart."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mennään ___!",
+            "cue": "ulkona",
+            "gloss": "Let’s go out!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ulos",
+            "accept": [
+              "ulos"
+            ],
+            "reject": [
+              {
+                "text": "ulkona",
+                "reason": "This is for being outside. Going there takes the ‘to’ form."
+              },
+              {
+                "text": "ulkoon",
+                "reason": "The ‘to’ form does not follow the living cases. It has the old *-s*."
+              }
+            ],
+            "lemma": "ulos",
+            "features": {},
+            "form": "‘to’ form of *ulkona*",
+            "note": {
+              "text": "*Ulos*, *ylös*, *alas* and *pois* share the ending *-s*, the old case for ‘to’.",
+              "contrast": {
+                "a": "ulos",
+                "aGloss": "out, movement",
+                "b": "ulkona",
+                "bGloss": "outside, place"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennään ulos!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s go out!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Osaan runon ulkoa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I know the poem by heart.",
+            "accept": [
+              "I know the poem by heart."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ulkoa* is ‘from outside’, and with *osata* and *oppia* it is ‘by heart’.",
+              "contrast": {
+                "a": "osata ulkoa",
+                "aGloss": "to know by heart",
+                "b": "tulla ulkoa",
+                "bGloss": "to come in from outside"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Osaan runon ulkoa.",
+                "spoken": "Mä osaan runon ulkoa.",
+                "regional": null,
+                "gloss": "I know the poem by heart."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.ylhaalta",
+      "kind": "word",
+      "lemma": "ylhäällä",
+      "pos": "adverb",
+      "cefr": "A2.2",
+      "gloss": "up, high up",
+      "detail": {
+        "nuance": "Three forms, and the ‘to’ form has a different stem.",
+        "spoken": "ylhäällä",
+        "forms": [
+          {
+            "label": "where",
+            "form": "ylhäällä"
+          },
+          {
+            "label": "from",
+            "form": "ylhäältä"
+          },
+          {
+            "label": "to",
+            "form": "ylös"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Näkymä ylhäältä on hieno.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The view from up there is great."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Näkymä ___ on hieno.",
+            "cue": "ylhäällä",
+            "gloss": "The view from up there is great."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ylhäältä",
+            "accept": [
+              "ylhäältä"
+            ],
+            "reject": [
+              {
+                "text": "ylöstä",
+                "reason": "*Ylös* already has an ending of its own, so nothing can be added to it."
+              },
+              {
+                "text": "ylös",
+                "reason": "This is ‘up’, for movement."
+              }
+            ],
+            "lemma": "ylhäällä",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*ylhäällä*, ablative",
+            "note": {
+              "text": "The ‘from’ form belongs with *ylhäällä*, not with *ylös*. ‘Down’ goes the same way: *alhaalla*, *alhaalta*, *alas*.",
+              "contrast": {
+                "a": "ylhäältä",
+                "aGloss": "from above",
+                "b": "ylös",
+                "bGloss": "up, movement"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Näkymä ylhäältä on hieno.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The view from up there is great."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.kaukaa",
+      "kind": "word",
+      "lemma": "kaukana",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "far away",
+      "detail": {
+        "nuance": null,
+        "spoken": "kaukana",
+        "forms": [
+          {
+            "label": "where",
+            "form": "kaukana"
+          },
+          {
+            "label": "from",
+            "form": "kaukaa"
+          },
+          {
+            "label": "to",
+            "form": "kauas"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vieraat tulivat kaukaa.",
+            "spoken": "Vieraat tuli kaukaa.",
+            "regional": null,
+            "gloss": "The guests came from far away."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vieraat tulivat ___.",
+            "cue": "kaukana",
+            "gloss": "The guests came from far away."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaukaa",
+            "accept": [
+              "kaukaa"
+            ],
+            "reject": [
+              {
+                "text": "kaukasta",
+                "reason": "The living ending *-sta* is not used here. The old one is that of the partitive, *-a*."
+              },
+              {
+                "text": "kauas",
+                "reason": "This is ‘to far away’."
+              }
+            ],
+            "lemma": "kauas",
+            "features": {},
+            "form": "‘from’ form of *kaukana*",
+            "note": {
+              "text": "The partitive ending once meant ‘from’. It still does in *kaukaa*, *ulkoa*, *takaa* and *kotoa*.",
+              "contrast": {
+                "a": "kaukaa",
+                "aGloss": "from far away",
+                "b": "kaukana",
+                "bGloss": "far away"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vieraat tulivat kaukaa.",
+                "spoken": "Vieraat tuli kaukaa.",
+                "regional": null,
+                "gloss": "The guests came from far away."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.lahemmas",
+      "kind": "word",
+      "lemma": "lähemmäs",
+      "pos": "adverb",
+      "cefr": "B1.1",
+      "gloss": "closer, nearer",
+      "detail": {
+        "nuance": "The comparative of *lähelle*. *Lähemmäs* and *lähemmäksi* are both standard.",
+        "spoken": "lähemmäs",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tule vähän lähemmäs!",
+            "spoken": "Tuu vähän lähemmäs!",
+            "regional": null,
+            "gloss": "Come a little closer!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tule vähän ___!",
+            "cue": "lähellä",
+            "gloss": "Come a little closer!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähemmäs",
+            "accept": [
+              "lähemmäs",
+              "lähemmäksi"
+            ],
+            "reject": [
+              {
+                "text": "lähempänä",
+                "reason": "This is for being closer. Coming takes the ‘to’ form."
+              },
+              {
+                "text": "lähelle",
+                "reason": "This is ‘near’, with no comparison."
+              }
+            ],
+            "lemma": "lähemmäs",
+            "features": {},
+            "form": "*lähellä*, comparative, ‘to’ form",
+            "note": {
+              "text": "Comparatives of place have *-mpana*, *-mpaa* and *-mmas* or *-mmaksi*, with front vowels where the word has them.",
+              "contrast": {
+                "a": "lähemmäs",
+                "aGloss": "closer, movement",
+                "b": "lähempänä",
+                "bGloss": "closer, place"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule vähän lähemmäs!",
+                "spoken": "Tuu vähän lähemmäs!",
+                "regional": null,
+                "gloss": "Come a little closer!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.luokse",
+      "kind": "word",
+      "lemma": "luokse",
+      "pos": "postposition",
+      "cefr": "A2.2",
+      "gloss": "to someone’s place",
+      "detail": {
+        "nuance": "With a person it is usually their home. With a thing it is ‘up to’: *auton luokse*, ‘over to the car’. To go into a shop or an office, use its own case: *kauppaan*. *Luo* is shorter and just as good.",
+        "spoken": "luokse",
+        "forms": [
+          {
+            "label": "where",
+            "form": "luona"
+          },
+          {
+            "label": "from",
+            "form": "luota"
+          },
+          {
+            "label": "to",
+            "form": "luokse / luo"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lähden viikonlopuksi mummon luokse.",
+            "spoken": "Mä lähen viikonlopuks mummon luo.",
+            "regional": null,
+            "gloss": "I’m going to Grandma’s for the weekend."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lähden viikonlopuksi mummon ___.",
+            "cue": "luona",
+            "gloss": "I’m going to Grandma’s for the weekend."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luokse",
+            "accept": [
+              "luokse",
+              "luo"
+            ],
+            "reject": [
+              {
+                "text": "luona",
+                "reason": "This is for being at her place."
+              },
+              {
+                "text": "luota",
+                "reason": "This is ‘from her place’."
+              }
+            ],
+            "lemma": "luokse",
+            "features": {},
+            "form": "‘to’ form of *luona*",
+            "note": {
+              "text": "The person is in the genitive, and *luona*, *luota*, *luokse* give the direction.",
+              "contrast": {
+                "a": "mummon luokse",
+                "aGloss": "to Grandma’s",
+                "b": "mummon luona",
+                "bGloss": "at Grandma’s"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähden viikonlopuksi mummon luokse.",
+                "spoken": "Mä lähen viikonlopuks mummon luo.",
+                "regional": null,
+                "gloss": "I’m going to Grandma’s for the weekend."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.lauantaisin",
+      "kind": "word",
+      "lemma": "lauantaisin",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "on Saturdays",
+      "detail": {
+        "nuance": "All the weekdays and parts of the day do this: *maanantaisin*, *aamuisin*, *öisin*. So do the seasons: *kesäisin*.",
+        "spoken": "lauantaisin",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Siivoan lauantaisin.",
+            "spoken": "Mä siivoon lauantaisin.",
+            "regional": null,
+            "gloss": "I clean on Saturdays."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Siivoan ___.",
+            "cue": "lauantai",
+            "gloss": "I clean on Saturdays."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lauantaisin",
+            "accept": [
+              "lauantaisin"
+            ],
+            "reject": [
+              {
+                "text": "lauantaina",
+                "reason": "This is one Saturday, the coming one or the last."
+              }
+            ],
+            "lemma": "lauantaisin",
+            "features": {},
+            "form": "*lauantai*, repeated time",
+            "note": {
+              "text": "*-sin* marks what happens every time. *Joka lauantai* means the same.",
+              "contrast": {
+                "a": "lauantaisin",
+                "aGloss": "on Saturdays",
+                "b": "lauantaina",
+                "bGloss": "on Saturday"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siivoan lauantaisin.",
+                "spoken": "Mä siivoon lauantaisin.",
+                "regional": null,
+                "gloss": "I clean on Saturdays."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.kuukausittain",
+      "kind": "word",
+      "lemma": "kuukausittain",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "monthly",
+      "detail": {
+        "nuance": "Neutral to formal. In conversation *joka kuukausi*, ‘every month’, is more common.",
+        "spoken": "kuukausittain",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maksan vuokran kuukausittain.",
+            "spoken": "Mä maksan vuokran kuukausittain.",
+            "regional": null,
+            "gloss": "I pay the rent monthly."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksan vuokran ___.",
+            "cue": "kuukausi",
+            "gloss": "I pay the rent monthly. (one word)"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuukausittain",
+            "accept": [
+              "kuukausittain"
+            ],
+            "reject": [
+              {
+                "text": "kuukaudessa",
+                "reason": "This is ‘per month’ or ‘within a month’: *vuokra on 700 euroa kuukaudessa*."
+              }
+            ],
+            "lemma": "kuukausittain",
+            "features": {},
+            "form": "*kuukausi*, divided into units",
+            "note": {
+              "text": "*-ttain* or *-ttäin* after the plural *i* divides time or things into units: *päivittäin*, *viikoittain*, *ryhmittäin*.",
+              "contrast": {
+                "a": "kuukausittain",
+                "aGloss": "monthly",
+                "b": "kuukaudessa",
+                "bGloss": "per month"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maksan vuokran kuukausittain.",
+                "spoken": "Mä maksan vuokran kuukausittain.",
+                "regional": null,
+                "gloss": "I pay the rent monthly."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adverbial-forms.kahdesti",
+      "kind": "word",
+      "lemma": "kahdesti",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "twice",
+      "detail": {
+        "nuance": "‘Once’ is *kerran*. *Kolmesti* and *monesti* are also in use, and beyond them people say *neljä kertaa*.",
+        "spoken": "kahdesti",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitin hänelle kahdesti.",
+            "spoken": "Mä soitin sille kaks kertaa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I called him or her twice."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Soitin hänelle kahdesti.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I called him or her twice.",
+            "accept": [
+              "I called him or her twice."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "On a number, *-sti* counts the times. On an adjective it makes ‘-ly’: *nopeasti*.",
+              "contrast": {
+                "a": "kahdesti",
+                "aGloss": "twice",
+                "b": "nopeasti",
+                "bGloss": "quickly"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitin hänelle kahdesti.",
+                "spoken": "Mä soitin sille kaks kertaa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I called him or her twice."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

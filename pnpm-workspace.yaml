@@ -1,0 +1,6 @@
+# esbuild's binary comes from its platform package, so its install script is not needed.
+allowBuilds:
+  esbuild: false
+minimumReleaseAgeExclude:
+  - '@ai-sdk/gateway@4.0.179'
+  - ai@7.1.18

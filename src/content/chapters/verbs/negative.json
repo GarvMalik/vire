@@ -1,0 +1,1179 @@
+{
+  "key": "fi.verbs.negative",
+  "domain": "verbs",
+  "title": "The negative verb",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "Finnish has no separate word for ‘not’. It has a verb of denial, and that verb is the one that says who: *en*, *et*, *ei*, *emme*, *ette*, *eivät*. The main verb no longer needs a personal ending, so it stands as a bare stem, the same for every person.",
+    "sections": [
+      {
+        "heading": "Two verbs share the work",
+        "text": "The verb of denial takes the person, and the main verb gives its stem. To find that stem, take the *minä* form and leave out the *-n*: *puhun*, *en puhu*; *olen*, *en ole*; *syön*, *en syö*. This works in the present for every verb type. Type 1 verbs that grade therefore show the weak grade even with *hän* and *he*: *hän nukkuu*, but *hän ei nuku*.",
+        "examples": [
+          {
+            "standard": "En puhu ruotsia.",
+            "spoken": "En mä puhu ruotsii.",
+            "regional": null,
+            "gloss": "I don’t speak Swedish."
+          },
+          {
+            "standard": "Naapurit eivät ole kotona.",
+            "spoken": "Naapurit ei oo kotona.",
+            "regional": null,
+            "gloss": "The neighbours aren’t at home."
+          }
+        ],
+        "table": {
+          "caption": "The present, denied",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "puhua",
+              "lang": "fi"
+            },
+            {
+              "title": "nukkua",
+              "lang": "fi"
+            },
+            {
+              "title": "olla",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "en puhu",
+              "en nuku",
+              "en ole",
+              "I don’t, I’m not"
+            ],
+            [
+              "sinä",
+              "et puhu",
+              "et nuku",
+              "et ole",
+              "you don’t, you’re not"
+            ],
+            [
+              "hän",
+              "ei puhu",
+              "ei nuku",
+              "ei ole",
+              "he or she doesn’t, isn’t"
+            ],
+            [
+              "me",
+              "emme puhu",
+              "emme nuku",
+              "emme ole",
+              "we don’t, we’re not"
+            ],
+            [
+              "te",
+              "ette puhu",
+              "ette nuku",
+              "ette ole",
+              "you don’t, you’re not"
+            ],
+            [
+              "he",
+              "eivät puhu",
+              "eivät nuku",
+              "eivät ole",
+              "they don’t, they’re not"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Questions and short answers",
+        "text": "The question ending goes on the verb of denial, which comes first: *enkö*, *etkö*, *eikö*, *emmekö*, *ettekö*, *eivätkö*. A short answer agrees too. If the question is about you, ‘no’ is *en*. *Ei* answers for *hän* and *se*, and is also the plain ‘no’ for turning something down or disagreeing.",
+        "examples": [
+          {
+            "standard": "Tunnetko hänet? – En.",
+            "spoken": "Tunnetsä sen? – En.",
+            "regional": null,
+            "gloss": "Do you know him or her? – No."
+          },
+          {
+            "standard": "Eikö tämä bussi mene keskustaan?",
+            "spoken": "Eiks tää bussi mee keskustaan?",
+            "regional": null,
+            "gloss": "Doesn’t this bus go to the centre?"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Not anything, not yet, not any more",
+        "text": "Where English has one negative word, as in ‘nobody’ or ‘never’, Finnish has two: the verb of denial, and *kukaan* or *koskaan*. *Vielä* and *enää* go with it as well.",
+        "examples": [
+          {
+            "standard": "En juo koskaan kahvia illalla.",
+            "spoken": "Mä en juo koskaan kahvii illalla.",
+            "regional": null,
+            "gloss": "I never drink coffee in the evening."
+          }
+        ],
+        "table": {
+          "caption": "Pairs to learn together",
+          "columns": [
+            {
+              "title": "Positive",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "Negative",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "joku",
+              "somebody",
+              "ei kukaan",
+              "nobody"
+            ],
+            [
+              "jotain",
+              "something",
+              "ei mitään",
+              "nothing"
+            ],
+            [
+              "aina",
+              "always",
+              "ei koskaan",
+              "never"
+            ],
+            [
+              "jo",
+              "already",
+              "ei vielä",
+              "not yet"
+            ],
+            [
+              "vielä",
+              "still",
+              "ei enää",
+              "not any more"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.type-1",
+        "why": "The stem after *en* is the one in the *minä* form, with its weak grade: *nukun*, *en nuku*."
+      },
+      {
+        "key": "fi.verbs.imperative",
+        "why": "Telling someone not to do something has its own forms of the verb of denial: *älä* and *älkää*."
+      },
+      {
+        "key": "fi.object.decision",
+        "why": "A denied action takes its object in the partitive. That is step 1 of the object decision."
+      },
+      {
+        "key": "fi.spoken.pronouns",
+        "why": "In speech ‘we’ and ‘they’ are denied with plain *ei*: *me ei tiedetä*, *ne ei tiedä*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.negative.en",
+      "kind": "word",
+      "lemma": "ei",
+      "pos": "verb of denial",
+      "cefr": "A1.1",
+      "gloss": "not, no",
+      "detail": {
+        "nuance": "It has a form for each person but none for tense. The past is shown on the main verb.",
+        "spoken": "ei",
+        "forms": [
+          {
+            "label": "I",
+            "form": "en"
+          },
+          {
+            "label": "you",
+            "form": "et"
+          },
+          {
+            "label": "he or she",
+            "form": "ei"
+          },
+          {
+            "label": "we",
+            "form": "emme"
+          },
+          {
+            "label": "you, plural",
+            "form": "ette"
+          },
+          {
+            "label": "they",
+            "form": "eivät"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En ymmärrä.",
+            "spoken": "Mä en ymmärrä.",
+            "regional": null,
+            "gloss": "I don’t understand."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ymmärrä.",
+            "cue": "ei, minä",
+            "gloss": "I don’t understand."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "en",
+            "accept": [
+              "en"
+            ],
+            "reject": [
+              {
+                "text": "ei",
+                "reason": "This is the form for *hän* and *se*. With *minä* it is *en*."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular"
+            },
+            "form": "verb of denial, I",
+            "note": {
+              "text": "The person is marked on the verb of denial and not on the main verb, so the pronoun can be left out here as well.",
+              "contrast": {
+                "a": "Ymmärrän.",
+                "aGloss": "I understand.",
+                "b": "En ymmärrä.",
+                "bGloss": "I don’t understand."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ymmärrä.",
+                "spoken": "Mä en ymmärrä.",
+                "regional": null,
+                "gloss": "I don’t understand."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "He ___ asu täällä.",
+            "cue": "ei",
+            "gloss": "They don’t live here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eivät",
+            "accept": [
+              "eivät"
+            ],
+            "reject": [
+              {
+                "text": "ei",
+                "reason": "This is the singular. In speech *ne ei asu* is usual, but with *he* the standard form is *eivät*."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural"
+            },
+            "form": "verb of denial, they",
+            "note": {
+              "text": "*Eivät* has the same *-vät* as *he menevät*. The main verb has no plural ending: *asu*, not *asuvat*.",
+              "contrast": {
+                "a": "He asuvat täällä.",
+                "aGloss": "They live here.",
+                "b": "He eivät asu täällä.",
+                "bGloss": "They don’t live here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "He eivät asu täällä.",
+                "spoken": "Ne ei asu täällä.",
+                "regional": null,
+                "gloss": "They don’t live here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Me ___ tarvitse autoa.",
+            "cue": "ei",
+            "gloss": "We don’t need a car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "emme",
+            "accept": [
+              "emme"
+            ],
+            "reject": [
+              {
+                "text": "ei",
+                "reason": "In speech *me* goes with *ei* and a passive form: *me ei tarvita*. Here the main verb is the standard *tarvitse*."
+              },
+              {
+                "text": "en",
+                "reason": "This is the form for *minä*."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural"
+            },
+            "form": "verb of denial, we",
+            "note": {
+              "text": "*Emme* ends in *-mme*, like every *me* form in the present.",
+              "contrast": {
+                "a": "Me tarvitsemme auton.",
+                "aGloss": "We need a car.",
+                "b": "Me emme tarvitse autoa.",
+                "bGloss": "We don’t need a car."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me emme tarvitse autoa.",
+                "spoken": "Me ei tarvita autoo.",
+                "regional": null,
+                "gloss": "We don’t need a car."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.stem",
+      "kind": "concept",
+      "lemma": "nukkua",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "The main verb is a bare stem",
+      "detail": {
+        "nuance": "The stem is what is left of the *minä* form without its *-n*. It is the same for all persons.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lapsi ei nuku vielä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The child isn’t asleep yet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapsi ei ___ vielä.",
+            "cue": "nukkua",
+            "gloss": "The child isn’t asleep yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nuku",
+            "accept": [
+              "nuku"
+            ],
+            "reject": [
+              {
+                "text": "nukkuu",
+                "reason": "After *ei* the verb has no personal ending."
+              },
+              {
+                "text": "nukku",
+                "reason": "The stem comes from *nukun*, so it has one *k*."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*nukkua*, stem after *ei*, *kk→k*",
+            "note": {
+              "text": "Take *nukun* and leave out the *-n*. The weak grade stays, although no consonant closes the syllable any more.",
+              "contrast": {
+                "a": "Lapsi nukkuu.",
+                "aGloss": "The child is asleep.",
+                "b": "Lapsi ei nuku.",
+                "bGloss": "The child isn’t asleep."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsi ei nuku vielä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The child isn’t asleep yet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ei ___ lihaa.",
+            "cue": "syödä",
+            "gloss": "He or she doesn’t eat meat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syö",
+            "accept": [
+              "syö"
+            ],
+            "reject": [
+              {
+                "text": "syödä",
+                "reason": "This is the basic form, ‘to eat’."
+              }
+            ],
+            "lemma": "syödä",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*syödä*, stem after *ei*",
+            "note": {
+              "text": "*Syön* without *-n* is *syö*. In this verb the *hän* form happens to look the same as the stem.",
+              "contrast": {
+                "a": "Hän syö lihaa.",
+                "aGloss": "He or she eats meat.",
+                "b": "Hän ei syö lihaa.",
+                "bGloss": "He or she doesn’t eat meat."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän ei syö lihaa.",
+                "spoken": "Se ei syö lihaa.",
+                "regional": null,
+                "gloss": "He or she doesn’t eat meat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.ei-ole",
+      "kind": "phrase",
+      "lemma": "ei ole",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "is not, isn’t",
+      "detail": {
+        "nuance": "In speech *ole* is usually *oo*.",
+        "spoken": "ei oo",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En ole väsynyt.",
+            "spoken": "En mä oo väsyny.",
+            "regional": null,
+            "gloss": "I’m not tired."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ väsynyt.",
+            "cue": "olla",
+            "gloss": "I’m not tired."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ole",
+            "accept": [
+              "ole"
+            ],
+            "reject": [
+              {
+                "text": "olen",
+                "reason": "*En* already says who. The *-n* is not repeated."
+              },
+              {
+                "text": "on",
+                "reason": "*On* is the positive form for *hän* and *se*."
+              },
+              {
+                "text": "oo",
+                "reason": "The spoken form of *ole*. This sentence is standard."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, stem after *en*",
+            "note": {
+              "text": "*Olla* follows the rule in every person: *olen*, *en ole*; *hän on*, *hän ei ole*.",
+              "contrast": {
+                "a": "Olen väsynyt.",
+                "aGloss": "I’m tired.",
+                "b": "En ole väsynyt.",
+                "bGloss": "I’m not tired."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ole väsynyt.",
+                "spoken": "En mä oo väsyny.",
+                "regional": null,
+                "gloss": "I’m not tired."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.minulla-ei-ole",
+      "kind": "phrase",
+      "lemma": "minulla ei ole",
+      "pos": null,
+      "cefr": "A1.1",
+      "gloss": "I don’t have",
+      "detail": {
+        "nuance": "The thing that is missing goes in the partitive: *aikaa*, *rahaa*, *autoa*.",
+        "spoken": "mulla ei oo",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla ei ole aikaa.",
+            "spoken": "Mulla ei oo aikaa.",
+            "regional": null,
+            "gloss": "I don’t have time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Minulla ___ ole aikaa.",
+            "cue": null,
+            "gloss": "I don’t have time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ei",
+            "accept": [
+              "ei"
+            ],
+            "reject": [
+              {
+                "text": "en",
+                "reason": "*Minulla* is not the subject. The sentence says that something is not there, so it takes *ei* for every owner."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular"
+            },
+            "form": "verb of denial, third person",
+            "note": {
+              "text": "*Minulla on* is ‘at me there is’. Its verb stays in the third person whoever the owner is, and so does the verb of denial.",
+              "contrast": {
+                "a": "Minulla ei ole rahaa.",
+                "aGloss": "I don’t have any money.",
+                "b": "En ole väsynyt.",
+                "bGloss": "I’m not tired."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole aikaa.",
+                "spoken": "Mulla ei oo aikaa.",
+                "regional": null,
+                "gloss": "I don’t have time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Meillä ei ole koiraa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We don’t have a dog.",
+            "accept": [
+              "We don’t have a dog."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "‘We’ is *meillä*, but the verb of denial is still *ei*, not *emme*.",
+              "contrast": {
+                "a": "Meillä ei ole koiraa.",
+                "aGloss": "We don’t have a dog.",
+                "b": "Emme ole kotona.",
+                "bGloss": "We’re not at home."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meillä ei ole koiraa.",
+                "spoken": "Meillä ei oo koiraa.",
+                "regional": null,
+                "gloss": "We don’t have a dog."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.etko",
+      "kind": "word",
+      "lemma": "etkö",
+      "pos": "verb of denial",
+      "cefr": "A1.1",
+      "gloss": "don’t you, aren’t you",
+      "detail": {
+        "nuance": "A negative question often expects ‘yes’, or works as a friendly invitation.",
+        "spoken": "etsä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Etkö sinä tule mukaan?",
+            "spoken": "Etsä tuu mukaan?",
+            "regional": null,
+            "gloss": "Aren’t you coming along?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sinä tule mukaan?",
+            "cue": "ei",
+            "gloss": "Aren’t you coming along?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "etkö",
+            "accept": [
+              "etkö"
+            ],
+            "reject": [
+              {
+                "text": "eikö",
+                "reason": "This is the form for *hän* and *se*."
+              },
+              {
+                "text": "et",
+                "reason": "Without *-kö* this is a statement: *et sinä tule*."
+              },
+              {
+                "text": "tuletko",
+                "reason": "That asks ‘are you coming?’, and *tule* is already in the sentence."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "verb of denial, you, question",
+            "note": {
+              "text": "The question ending goes on the word that comes first, and in a negative question that is the verb of denial.",
+              "contrast": {
+                "a": "Tuletko mukaan?",
+                "aGloss": "Are you coming along?",
+                "b": "Etkö tule mukaan?",
+                "bGloss": "Aren’t you coming along?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Etkö sinä tule mukaan?",
+                "spoken": "Etsä tuu mukaan?",
+                "regional": null,
+                "gloss": "Aren’t you coming along?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Eikö kauppa ole auki?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Isn’t the shop open?",
+            "accept": [
+              "Isn’t the shop open?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ei* and *-kö* make *eikö*. In speech it is usually *eiks*.",
+              "contrast": {
+                "a": "Onko kauppa auki?",
+                "aGloss": "Is the shop open?",
+                "b": "Eikö kauppa ole auki?",
+                "bGloss": "Isn’t the shop open?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Eikö kauppa ole auki?",
+                "spoken": "Eiks kauppa oo auki?",
+                "regional": null,
+                "gloss": "Isn’t the shop open?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.enaa",
+      "kind": "phrase",
+      "lemma": "ei enää",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "not any more, no longer",
+      "detail": {
+        "nuance": "The partner of *vielä*, ‘still’.",
+        "spoken": "ei enää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En asu enää Turussa.",
+            "spoken": "Mä en asu enää Turussa.",
+            "regional": null,
+            "gloss": "I don’t live in Turku any more."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "En asu ___ Turussa.",
+            "cue": null,
+            "gloss": "I don’t live in Turku any more."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "enää",
+            "accept": [
+              "enää"
+            ],
+            "reject": [
+              {
+                "text": "vielä",
+                "reason": "*En asu vielä Turussa* is ‘I don’t live in Turku yet’."
+              },
+              {
+                "text": "koskaan",
+                "reason": "This means ‘ever’, for something that never happens."
+              }
+            ],
+            "lemma": "enää",
+            "features": {},
+            "form": "*ei enää*",
+            "note": {
+              "text": "With a denial, *enää* looks back at something that has ended, and *vielä* looks ahead to something that has not begun.",
+              "contrast": {
+                "a": "en enää",
+                "aGloss": "no longer",
+                "b": "en vielä",
+                "bGloss": "not yet"
+              }
+            },
+            "examples": [
+              {
+                "standard": "En asu enää Turussa.",
+                "spoken": "Mä en asu enää Turussa.",
+                "regional": null,
+                "gloss": "I don’t live in Turku any more."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Juna ei ole vielä täällä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The train isn’t here yet.",
+            "accept": [
+              "The train isn’t here yet."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Vielä* is ‘still’ in a positive sentence and ‘yet’ after a denial.",
+              "contrast": {
+                "a": "Juna on vielä täällä.",
+                "aGloss": "The train is still here.",
+                "b": "Juna ei ole vielä täällä.",
+                "bGloss": "The train isn’t here yet."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Juna ei ole vielä täällä.",
+                "spoken": "Juna ei oo vielä täällä.",
+                "regional": null,
+                "gloss": "The train isn’t here yet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.ei-mitaan",
+      "kind": "phrase",
+      "lemma": "ei mitään",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "nothing, not anything",
+      "detail": {
+        "nuance": "*Ei mitään* on its own also answers a thank-you: ‘don’t mention it’.",
+        "spoken": "ei mitään",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En tarvitse mitään.",
+            "spoken": "En mä tarvii mitään.",
+            "regional": null,
+            "gloss": "I don’t need anything."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En tarvitse ___.",
+            "cue": "mikään",
+            "gloss": "I don’t need anything."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mitään",
+            "accept": [
+              "mitään"
+            ],
+            "reject": [
+              {
+                "text": "jotain",
+                "reason": "*Jotain* is ‘something’, for positive sentences and questions."
+              },
+              {
+                "text": "mikään",
+                "reason": "This is the basic form. The object of a denied verb is in the partitive."
+              }
+            ],
+            "lemma": "mikään",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*mikään*, partitive",
+            "note": {
+              "text": "*Mikään* and *kukaan* go with the verb of denial. As the object of a denied verb they are in the partitive: *mitään*, *ketään*.",
+              "contrast": {
+                "a": "Tarvitsen jotain.",
+                "aGloss": "I need something.",
+                "b": "En tarvitse mitään.",
+                "bGloss": "I don’t need anything."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En tarvitse mitään.",
+                "spoken": "En mä tarvii mitään.",
+                "regional": null,
+                "gloss": "I don’t need anything."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kukaan ei vastaa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Nobody is answering.",
+            "accept": [
+              "Nobody is answering."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kukaan* does not deny anything by itself. The verb of denial is needed too.",
+              "contrast": {
+                "a": "Joku vastaa.",
+                "aGloss": "Somebody is answering.",
+                "b": "Kukaan ei vastaa.",
+                "bGloss": "Nobody is answering."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kukaan ei vastaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Nobody is answering."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.negative.enka",
+      "kind": "word",
+      "lemma": "enkä",
+      "pos": "verb of denial",
+      "cefr": "A1.2",
+      "gloss": "and I don’t, nor do I",
+      "detail": {
+        "nuance": "Finnish joins ‘and’ to the verb of denial: *enkä*, *etkä*, *eikä*, *emmekä*, *ettekä*, *eivätkä*.",
+        "spoken": "enkä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En juo olutta enkä viiniä.",
+            "spoken": "Mä en juo olutta enkä viinii.",
+            "regional": null,
+            "gloss": "I don’t drink beer or wine."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "En juo olutta ___ viiniä.",
+            "cue": null,
+            "gloss": "I don’t drink beer or wine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "enkä",
+            "accept": [
+              "enkä"
+            ],
+            "reject": [
+              {
+                "text": "eikä",
+                "reason": "This is the form for *hän* and *se*. After *en* the standard form is *enkä*."
+              },
+              {
+                "text": "en",
+                "reason": "This denies the wine, but does not join it to the beer. The joining is done by *-kä*."
+              },
+              {
+                "text": "tai",
+                "reason": "Good Finnish too: *en juo olutta tai viiniä*. The card asks for the verb of denial with *-kä*."
+              },
+              {
+                "text": "ja",
+                "reason": "After *en*, *olutta ja viiniä* is heard as the two together: ‘not both beer and wine’."
+              }
+            ],
+            "lemma": "ei",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular"
+            },
+            "form": "verb of denial with *-kä*, I",
+            "note": {
+              "text": "‘And not’ is the verb of denial with *-kä*. While the subject is the same, it has the same person as the first *en*.",
+              "contrast": {
+                "a": "En juo olutta enkä viiniä.",
+                "aGloss": "I don’t drink beer or wine.",
+                "b": "Hän ei juo olutta eikä viiniä.",
+                "bGloss": "He or she doesn’t drink beer or wine."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En juo olutta enkä viiniä.",
+                "spoken": "Mä en juo olutta enkä viinii.",
+                "regional": null,
+                "gloss": "I don’t drink beer or wine."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

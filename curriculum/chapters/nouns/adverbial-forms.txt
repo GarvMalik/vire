@@ -1,0 +1,151 @@
+key: fi.nouns.adverbial-forms
+read: yes
+idea: Finnish has more endings that behave like cases than the fifteen in the table. *Postitse*, ‘by post’, *ulos*, ‘out’, and *viikoittain*, ‘weekly’, are each made with an ending, but only from certain words, and no adjective can agree with them. Grammars therefore call them adverbs. Some are leftovers of cases that were once in full use, which is why the commonest words for places look irregular.
+confused: fi.nouns.marginal-cases | The abessive, comitative and instructive are rare but still cases, since other words can agree with them: *omin silmin*.
+confused: fi.nouns.demonstratives | *Tänne*, *tuonne* and *sinne* belong to the same old layer.
+confused: fi.nouns.outer-cases | *Ylhäällä* has the living ending *-llä*, but its ‘to’ form is *ylös*.
+
+== The prolative: -tse, ‘by way of’
+*-tse* names the route or the channel by which something travels, and it follows the plural *i*: *postitse*, *puhelimitse*, *meritse*, ‘by sea’, *maitse*, ‘by land’. New ones are made mostly for channels, *sähköpostitse*, *tekstiviestitse*. The style is that of offices and customer service. In conversation people use *-lla* or *-ssa*, or another verb: *puhelimella*, *soittamalla*, *tulee postissa*.
+ex: Päätös lähetetään postitse. | ~ Päätös tulee postissa. | The decision will be sent by post.
+ex: Ajan voi varata myös puhelimitse. | ~ Ajan voi varata myös soittamalla. | Appointments can also be made by phone.
+
+== The lative and its relatives: ‘to’ in old clothes
+An old case for ‘to’, the lative, survives in *-s*: *ulos*, *ylös*, *alas*, *kauas*, *pois*. Its partners are just as old. The *-na* of *ulkona*, *kaukana* and *takana* is the essive in its first meaning, ‘at’, and the *-a* of *ulkoa* and *kaukaa* is the partitive in its first meaning, ‘from’. *Kotona* and *kotoa* belong here too. In the comparative the ending is *-mmas* or *-mmäs*, with *-mmaksi*, *-mmäksi* as an equally good form.
+table: Place words with old endings
+| Where | From | To | Meaning (en)
+| ulkona | ulkoa | ulos | outside
+| kaukana | kaukaa | kauas | far away
+| takana | takaa | taakse | behind
+| luona | luota | luokse / luo | at someone’s place
+| ylhäällä | ylhäältä | ylös | up
+| alhaalla | alhaalta | alas | down
+| sisällä | sisältä | sisään / sisälle | inside
+| poissa | – | pois | away
+| lähempänä | lähempää | lähemmäs / lähemmäksi | closer
+ex: Mennään ulos! | - | Let’s go out!
+ex: Vieraat tulivat kaukaa. | Vieraat tuli kaukaa. | The guests came from far away.
+
+== How often, and by what unit
+Three more endings make adverbs from nouns and numbers. *-sin* says that something is repeated: *lauantaisin*, ‘on Saturdays’. *-ttain* or *-ttäin* divides into units: *viikoittain*, ‘weekly’, *kunnittain*, ‘by municipality’. *-sti* on a number counts the times, *kahdesti*, ‘twice’, though speech prefers *kaksi kertaa*.
+table: From one word, two meanings
+| Once (en) | Repeated or divided | Meaning (en)
+| lauantaina | lauantaisin | on Saturday, on Saturdays
+| illalla | iltaisin | in the evening, in the evenings
+| viikossa | viikoittain | in a week, weekly
+| päivässä | päivittäin | in a day, daily
+ex: Siivoan lauantaisin. | Mä siivoon lauantaisin. | I clean on Saturdays.
+
+# postitse | postitse | word | adverb | B1.2 | by post
+nuance: Official and written. In conversation a letter or a parcel *tulee postissa*.
+ex: Päätös lähetetään postitse. | ~ Päätös tulee postissa. | The decision will be sent by post.
+doubt: How standard *postilla* is in the sense ‘by post’ is unsure.
+> typed | Päätös lähetetään ___. | postitse | posti
+lemma: posti
+form: *posti*, prolative
+no: postilla = This is mostly ‘at the post office’, *hän on postilla*. Some people also say it for ‘by post’, but the official form is in *-tse*.
+no: postissa = Good Finnish, and usual in conversation: *se tulee postissa*. The card asks for the official form in *-tse*.
+rule: *-tse* names the channel by which something is sent. The word is fixed, so learn it whole.
+vs: postitse | by post | sähköpostitse | by email
+
+# puhelimitse | puhelimitse | word | adverb | B1.2 | by telephone
+nuance: Seen on websites and in letters from offices. Beside it stand *puhelimella* and *soittamalla*, ‘by calling’.
+ex: Ajan voi varata myös puhelimitse. | ~ Ajan voi varata myös soittamalla. | Appointments can also be made by phone.
+> typed | Ajan voi varata myös ___. | puhelimitse | puhelin | Appointments can also be made by phone. (one word, official style)
+lemma: puhelin
+form: *puhelin*, prolative
+no: puhelimella = Good Finnish, and usual in conversation. The card asks for the official form in *-tse*.
+no: puhelimessa = This is ‘on the phone’, while talking: *olen puhelimessa*.
+rule: The stem *puhelime-* loses its *e* before the *i*, as in the plural *puhelimissa*.
+vs: puhelimitse | by telephone, official | puhelimella | by telephone, everyday | remark
+> flip | Tavarat kuljetetaan meritse. | The goods are transported by sea.
+rule: Routes have the same ending: *meritse*, *maitse*, and for air *lentoteitse* or *ilmateitse*.
+vs: meritse | by sea | merellä | at sea
+ex: Tavarat kuljetetaan meritse. | - | The goods are transported by sea.
+
+# ulos | ulos | word | adverb | A1.2 | out
+nuance: Used for going outdoors and for going out in the evening.
+forms: where = ulkona; from = ulkoa; to = ulos
+ex: Mennään ulos! | - | Let’s go out!
+ex: Osaan runon ulkoa. | Mä osaan runon ulkoa. | I know the poem by heart.
+> typed | Mennään ___! | ulos | ulkona
+lemma: ulos
+form: ‘to’ form of *ulkona*
+no: ulkona = This is for being outside. Going there takes the ‘to’ form.
+no: ulkoon = The ‘to’ form does not follow the living cases. It has the old *-s*.
+rule: *Ulos*, *ylös*, *alas* and *pois* share the ending *-s*, the old case for ‘to’.
+vs: ulos | out, movement | ulkona | outside, place
+> flip | Osaan runon ulkoa. | I know the poem by heart.
+rule: *Ulkoa* is ‘from outside’, and with *osata* and *oppia* it is ‘by heart’.
+vs: osata ulkoa | to know by heart | tulla ulkoa | to come in from outside
+
+# ylhaalta | ylhäällä | word | adverb | A2.2 | up, high up
+nuance: Three forms, and the ‘to’ form has a different stem.
+forms: where = ylhäällä; from = ylhäältä; to = ylös
+ex: Näkymä ylhäältä on hieno. | - | The view from up there is great.
+> typed | Näkymä ___ on hieno. | ylhäältä | ylhäällä
+no: ylöstä = *Ylös* already has an ending of its own, so nothing can be added to it.
+no: ylös = This is ‘up’, for movement.
+rule: The ‘from’ form belongs with *ylhäällä*, not with *ylös*. ‘Down’ goes the same way: *alhaalla*, *alhaalta*, *alas*.
+vs: ylhäältä | from above | ylös | up, movement
+
+# kaukaa | kaukana | word | adverb | A2.1 | far away
+forms: where = kaukana; from = kaukaa; to = kauas
+ex: Vieraat tulivat kaukaa. | Vieraat tuli kaukaa. | The guests came from far away.
+> typed | Vieraat tulivat ___. | kaukaa | kaukana
+lemma: kauas
+form: ‘from’ form of *kaukana*
+no: kaukasta = The living ending *-sta* is not used here. The old one is that of the partitive, *-a*.
+no: kauas = This is ‘to far away’.
+rule: The partitive ending once meant ‘from’. It still does in *kaukaa*, *ulkoa*, *takaa* and *kotoa*.
+vs: kaukaa | from far away | kaukana | far away
+
+# lahemmas | lähemmäs | word | adverb | B1.1 | closer, nearer
+nuance: The comparative of *lähelle*. *Lähemmäs* and *lähemmäksi* are both standard.
+ex: Tule vähän lähemmäs! | Tuu vähän lähemmäs! | Come a little closer!
+> typed | Tule vähän ___! | lähemmäs / lähemmäksi | lähellä
+lemma: lähemmäs
+form: *lähellä*, comparative, ‘to’ form
+no: lähempänä = This is for being closer. Coming takes the ‘to’ form.
+no: lähelle = This is ‘near’, with no comparison.
+rule: Comparatives of place have *-mpana*, *-mpaa* and *-mmas* or *-mmaksi*, with front vowels where the word has them.
+vs: lähemmäs | closer, movement | lähempänä | closer, place
+
+# luokse | luokse | word | postposition | A2.2 | to someone’s place
+nuance: With a person it is usually their home. With a thing it is ‘up to’: *auton luokse*, ‘over to the car’. To go into a shop or an office, use its own case: *kauppaan*. *Luo* is shorter and just as good.
+forms: where = luona; from = luota; to = luokse / luo
+ex: Lähden viikonlopuksi mummon luokse. | Mä lähen viikonlopuks mummon luo. | I’m going to Grandma’s for the weekend.
+> typed | Lähden viikonlopuksi mummon ___. | luokse / luo | luona
+lemma: luokse
+form: ‘to’ form of *luona*
+no: luona = This is for being at her place.
+no: luota = This is ‘from her place’.
+rule: The person is in the genitive, and *luona*, *luota*, *luokse* give the direction.
+vs: mummon luokse | to Grandma’s | mummon luona | at Grandma’s
+
+# lauantaisin | lauantaisin | word | adverb | A2.1 | on Saturdays
+nuance: All the weekdays and parts of the day do this: *maanantaisin*, *aamuisin*, *öisin*. So do the seasons: *kesäisin*.
+ex: Siivoan lauantaisin. | Mä siivoon lauantaisin. | I clean on Saturdays.
+> typed | Siivoan ___. | lauantaisin | lauantai | I clean on Saturdays.
+lemma: lauantaisin
+form: *lauantai*, repeated time
+no: lauantaina = This is one Saturday, the coming one or the last.
+rule: *-sin* marks what happens every time. *Joka lauantai* means the same.
+vs: lauantaisin | on Saturdays | lauantaina | on Saturday
+
+# kuukausittain | kuukausittain | word | adverb | B1.2 | monthly
+nuance: Neutral to formal. In conversation *joka kuukausi*, ‘every month’, is more common.
+ex: Maksan vuokran kuukausittain. | Mä maksan vuokran kuukausittain. | I pay the rent monthly.
+> typed | Maksan vuokran ___. | kuukausittain | kuukausi | I pay the rent monthly. (one word)
+lemma: kuukausittain
+form: *kuukausi*, divided into units
+no: kuukaudessa = This is ‘per month’ or ‘within a month’: *vuokra on 700 euroa kuukaudessa*.
+rule: *-ttain* or *-ttäin* after the plural *i* divides time or things into units: *päivittäin*, *viikoittain*, *ryhmittäin*.
+vs: kuukausittain | monthly | kuukaudessa | per month
+
+# kahdesti | kahdesti | word | adverb | B1.2 | twice
+nuance: ‘Once’ is *kerran*. *Kolmesti* and *monesti* are also in use, and beyond them people say *neljä kertaa*.
+ex: Soitin hänelle kahdesti. | ~ Mä soitin sille kaks kertaa. | I called him or her twice.
+> flip | Soitin hänelle kahdesti. | I called him or her twice.
+rule: On a number, *-sti* counts the times. On an adjective it makes ‘-ly’: *nopeasti*.
+vs: kahdesti | twice | nopeasti | quickly

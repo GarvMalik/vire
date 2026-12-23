@@ -1,0 +1,1010 @@
+{
+  "key": "fi.sentences.necessity",
+  "domain": "sentences",
+  "title": "Necessity: täytyy, pitää, on pakko",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Finnish does not say that a person must; it says that for that person there is a must. The person is in the genitive, the verb does not agree with them, and the action follows in the A infinitive. The differences between the expressions are of strength and register.",
+    "sections": [
+      {
+        "heading": "The frame",
+        "text": "The person goes in the genitive, the verb of necessity stays in the third person singular, and what must be done is in the A infinitive. With no person the sentence is general, ‘one has to’, or means the speaker when that is obvious: *täytyy muistaa*. Note that *ei pidä* is not the opposite of *pitää* in the sense ‘have to’: it means ‘should not’ or ‘must not’, and ‘need not’ is *ei tarvitse*.",
+        "examples": [
+          {
+            "standard": "Täytyy muistaa maksaa vuokra.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Got to remember to pay the rent."
+          },
+          {
+            "standard": "Meidän täytyy odottaa.",
+            "spoken": "Meiän täytyy oottaa.",
+            "regional": null,
+            "gloss": "We have to wait."
+          }
+        ],
+        "table": {
+          "caption": "Strength and register",
+          "columns": [
+            {
+              "title": "Expression",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "Register",
+              "lang": "en"
+            },
+            {
+              "title": "No need",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "täytyy",
+              "must, have to",
+              "neutral",
+              "ei tarvitse"
+            ],
+            [
+              "pitää",
+              "have to, should",
+              "neutral, very common in speech",
+              "ei tarvitse (ei pidä: should not)"
+            ],
+            [
+              "on pakko",
+              "no choice",
+              "neutral, emphatic",
+              "ei ole pakko"
+            ],
+            [
+              "on mentävä",
+              "must go",
+              "formal, written",
+              "ei tarvitse"
+            ],
+            [
+              "pitäisi",
+              "ought to",
+              "neutral",
+              "– (ei pitäisi: should not)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The object stays bare",
+        "text": "A singular total object after these verbs has no *-n*: the verb has no subject to agree with, and the object stays in the basic form. The partitive is used as usual, so a negative or unfinished action still takes it.",
+        "examples": [
+          {
+            "standard": "Minun täytyy ostaa lippu.",
+            "spoken": "Mun täytyy ostaa lippu.",
+            "regional": null,
+            "gloss": "I have to buy a ticket."
+          },
+          {
+            "standard": "Minun täytyy juoda vettä.",
+            "spoken": "Mun täytyy juoda vettä.",
+            "regional": null,
+            "gloss": "I have to drink some water."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Past and perfect",
+        "text": "Only the verb of necessity changes: *täytyi*, *piti*, *oli pakko*, and in the perfect *on täytynyt*, *on pitänyt*, *on ollut pakko*. The person stays in the genitive.",
+        "examples": [
+          {
+            "standard": "Meidän oli pakko lähteä.",
+            "spoken": "Meiän oli pakko lähtee.",
+            "regional": null,
+            "gloss": "We had to leave."
+          },
+          {
+            "standard": "Meidän on täytynyt muuttaa.",
+            "spoken": "Meiän on täytyny muuttaa.",
+            "regional": null,
+            "gloss": "We have had to move."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.possession",
+        "why": "Possession uses *-lla*: *minulla on auto*. Necessity uses the genitive: *minun täytyy*."
+      },
+      {
+        "key": "fi.sentences.on-hauskaa",
+        "why": "Also a genitive person, *minun on kylmä*, but it describes a state."
+      },
+      {
+        "key": "fi.object.decision",
+        "why": "The bare total object is step 4 of the object decision."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.necessity.taytyy",
+      "kind": "word",
+      "lemma": "täytyä",
+      "pos": "verb",
+      "cefr": "A2.1",
+      "gloss": "must, to have to",
+      "detail": {
+        "nuance": "Neutral in speech and writing. Used only in the third person in this meaning.",
+        "spoken": "täytyy",
+        "forms": [
+          {
+            "label": "third person",
+            "form": "täytyy"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minun täytyy lähteä.",
+            "spoken": "Mun täytyy lähtee.",
+            "regional": null,
+            "gloss": "I have to leave."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun ___ lähteä.",
+            "cue": "täytyä",
+            "gloss": "I have to leave."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "täytyy",
+            "accept": [
+              "täytyy"
+            ],
+            "reject": [
+              {
+                "text": "täydyn",
+                "reason": "The verb does not agree with the person. It stays *täytyy*."
+              }
+            ],
+            "lemma": "täytyä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*täytyä*, third person",
+            "note": {
+              "text": "The person who has to act is in the genitive, and the verb stays in the third person singular whoever that is.",
+              "contrast": {
+                "a": "Minun täytyy lähteä.",
+                "aGloss": "I have to leave.",
+                "b": "Lähden.",
+                "bGloss": "I’m leaving."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun täytyy lähteä.",
+                "spoken": "Mun täytyy lähtee.",
+                "regional": null,
+                "gloss": "I have to leave."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ täytyy lähteä.",
+            "cue": "minä",
+            "gloss": "I have to leave."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minun",
+            "accept": [
+              "minun"
+            ],
+            "reject": [
+              {
+                "text": "minä",
+                "reason": "The one who must act is in the genitive in this construction."
+              },
+              {
+                "text": "minulla",
+                "reason": "*Minulla* is for having things, not for having to."
+              },
+              {
+                "text": "mun",
+                "reason": "The spoken form of *minun*. This sentence is standard."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, genitive",
+            "note": {
+              "text": "The person who has to act is in the genitive, and the verb stays in the third person singular whoever that is.",
+              "contrast": {
+                "a": "Minun täytyy lähteä.",
+                "aGloss": "I have to leave.",
+                "b": "Lähden.",
+                "bGloss": "I’m leaving."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun täytyy lähteä.",
+                "spoken": "Mun täytyy lähtee.",
+                "regional": null,
+                "gloss": "I have to leave."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.pitaa",
+      "kind": "word",
+      "lemma": "pitää",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "should, must, to have to",
+      "detail": {
+        "nuance": "Very common in speech. Depending on tone it ranges from advice to obligation.",
+        "spoken": "pitää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sinun pitää levätä.",
+            "spoken": "Sun pitää levätä.",
+            "regional": null,
+            "gloss": "You need to rest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ pitää levätä.",
+            "cue": "sinä",
+            "gloss": "You need to rest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinun",
+            "accept": [
+              "sinun"
+            ],
+            "reject": [
+              {
+                "text": "sinä",
+                "reason": "The person is in the genitive."
+              },
+              {
+                "text": "sinulle",
+                "reason": "Finnish does not use *-lle* here."
+              },
+              {
+                "text": "sun",
+                "reason": "The spoken form of *sinun*. This sentence is standard."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sinä*, genitive",
+            "note": {
+              "text": "Same pattern as *täytyy*: genitive, third person verb, A infinitive.",
+              "contrast": {
+                "a": "Sinun pitää levätä.",
+                "aGloss": "You need to rest.",
+                "b": "Sinä lepäät.",
+                "bGloss": "You’re resting."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinun pitää levätä.",
+                "spoken": "Sun pitää levätä.",
+                "regional": null,
+                "gloss": "You need to rest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pitääkö sinun jo mennä?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do you have to go already?",
+            "accept": [
+              "Do you have to go already?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The question ending goes on *pitää*, which starts the sentence.",
+              "contrast": {
+                "a": "Pitääkö sinun mennä?",
+                "aGloss": "Do you have to go?",
+                "b": "Pidätkö siitä?",
+                "bGloss": "Do you like it?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pitääkö sinun jo mennä?",
+                "spoken": "Pitääks sun jo mennä?",
+                "regional": null,
+                "gloss": "Do you have to go already?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.on-pakko",
+      "kind": "phrase",
+      "lemma": "on pakko",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "have no choice but to",
+      "detail": {
+        "nuance": "Stronger than *täytyy*: there is no way round it. *Pakko* is a noun meaning compulsion. In speech the subject and even *on* can be dropped: *pakko mennä*.",
+        "spoken": "on pakko",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Meidän on pakko myydä auto.",
+            "spoken": "Meiän on pakko myydä auto.",
+            "regional": null,
+            "gloss": "We have no choice but to sell the car."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Meidän on ___ myydä auto.",
+            "cue": null,
+            "gloss": "We have no choice but to sell the car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pakko",
+            "accept": [
+              "pakko"
+            ],
+            "reject": [
+              {
+                "text": "pakosta",
+                "reason": "This means out of compulsion, and cannot complete *on*."
+              }
+            ],
+            "lemma": "pakko",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*on pakko* + A infinitive",
+            "note": {
+              "text": "*On pakko* is *olla* plus a noun, so only *olla* changes for tense: *oli pakko*.",
+              "contrast": {
+                "a": "on pakko",
+                "aGloss": "have to, no choice",
+                "b": "täytyy",
+                "bGloss": "have to"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meidän on pakko myydä auto.",
+                "spoken": "Meiän on pakko myydä auto.",
+                "regional": null,
+                "gloss": "We have no choice but to sell the car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pakko mennä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Got to go.",
+            "accept": [
+              "Got to go."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Without a subject it usually means the speaker.",
+              "contrast": {
+                "a": "Pakko mennä.",
+                "aGloss": "Got to go.",
+                "b": "Minun on pakko mennä.",
+                "bGloss": "I really have to go."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun on pakko mennä.",
+                "spoken": "Pakko mennä.",
+                "regional": null,
+                "gloss": "I really have to go."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.ei-tarvitse",
+      "kind": "phrase",
+      "lemma": "ei tarvitse",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "don’t have to",
+      "detail": {
+        "nuance": "The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common.",
+        "spoken": "ei tarvii",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sinun ei tarvitse tulla.",
+            "spoken": "Sun ei tarvii tulla.",
+            "regional": null,
+            "gloss": "You don’t need to come."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sinun ei ___ tulla.",
+            "cue": "tarvita",
+            "gloss": "You don’t need to come."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarvitse",
+            "accept": [
+              "tarvitse"
+            ],
+            "reject": [
+              {
+                "text": "tarvitsee",
+                "reason": "After *ei* the verb loses the third person ending."
+              },
+              {
+                "text": "saa",
+                "reason": "*Ei saa tulla* would forbid coming."
+              },
+              {
+                "text": "tarvii",
+                "reason": "A spoken form of *tarvitse*. This sentence is standard."
+              },
+              {
+                "text": "tarvi",
+                "reason": "A spoken form of *tarvitse*. This sentence is standard."
+              }
+            ],
+            "lemma": "tarvita",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*tarvita*, negative stem",
+            "note": {
+              "text": "Denying the need uses *ei tarvitse*. *Ei saa* denies permission.",
+              "contrast": {
+                "a": "Sinun ei tarvitse tulla.",
+                "aGloss": "You don’t need to come.",
+                "b": "Sinä et saa tulla.",
+                "bGloss": "You’re not allowed to come."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinun ei tarvitse tulla.",
+                "spoken": "Sun ei tarvii tulla.",
+                "regional": null,
+                "gloss": "You don’t need to come."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.ei-saa",
+      "kind": "phrase",
+      "lemma": "ei saa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "must not, may not",
+      "detail": {
+        "nuance": "The prohibition. English ‘must not’ is usually *ei saa*; *ei pidä* and, more formally, *ei tule* also mean it, but *ei täydy* does not. With a person, either *sinä et saa* or the impersonal *ei saa*.",
+        "spoken": "ei saa",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä ei saa tupakoida.",
+            "spoken": "Täällä ei saa polttaa.",
+            "regional": null,
+            "gloss": "Smoking is not allowed here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ei ___ tupakoida.",
+            "cue": "saada",
+            "gloss": "Smoking is not allowed here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saa",
+            "accept": [
+              "saa"
+            ],
+            "reject": [
+              {
+                "text": "tarvitse",
+                "reason": "That would only say smoking is not required."
+              },
+              {
+                "text": "täydy",
+                "reason": "*Ei täydy* denies a necessity. It does not forbid."
+              }
+            ],
+            "lemma": "saada",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*ei saa*, prohibition",
+            "note": {
+              "text": "*Saada* before an infinitive means ‘to be allowed to’. Negated, it forbids.",
+              "contrast": {
+                "a": "Ei saa tupakoida.",
+                "aGloss": "No smoking.",
+                "b": "Ei tarvitse maksaa.",
+                "bGloss": "No need to pay."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä ei saa tupakoida.",
+                "spoken": "Täällä ei saa polttaa.",
+                "regional": null,
+                "gloss": "Smoking is not allowed here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Et saa kertoa kenellekään.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You mustn’t tell anyone.",
+            "accept": [
+              "You mustn’t tell anyone."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "When there is a subject, *saada* agrees with it, unlike *täytyy*.",
+              "contrast": {
+                "a": "Et saa kertoa.",
+                "aGloss": "You mustn’t tell.",
+                "b": "Sinun ei tarvitse kertoa.",
+                "bGloss": "You don’t need to tell."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Et saa kertoa kenellekään.",
+                "spoken": "Sä et saa kertoo kellekään.",
+                "regional": null,
+                "gloss": "You mustn’t tell anyone."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.pitaisi",
+      "kind": "phrase",
+      "lemma": "pitäisi",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "ought to, should",
+      "detail": {
+        "nuance": "The conditional softens necessity into advice or a good intention.",
+        "spoken": "pitäis",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun pitäisi soittaa äidille.",
+            "spoken": "Mun pitäis soittaa äidille.",
+            "regional": null,
+            "gloss": "I ought to ring Mum."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun ___ soittaa äidille.",
+            "cue": "pitää",
+            "gloss": "I ought to ring Mum."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pitäisi",
+            "accept": [
+              "pitäisi"
+            ],
+            "reject": [
+              {
+                "text": "pitää",
+                "reason": "Grammatical, but it says you have to, not that you ought to."
+              },
+              {
+                "text": "pidän",
+                "reason": "The verb does not agree with the person here."
+              },
+              {
+                "text": "pitäis",
+                "reason": "The spoken form of *pitäisi*. This sentence is standard."
+              }
+            ],
+            "lemma": "pitää",
+            "features": {
+              "MOOD": "conditional",
+              "PERSON": "3",
+              "NUMBER": "singular"
+            },
+            "form": "*pitää*, conditional *-isi-*",
+            "note": {
+              "text": "*-isi-* turns ‘have to’ into ‘should’.",
+              "contrast": {
+                "a": "Minun pitäisi soittaa.",
+                "aGloss": "I should ring.",
+                "b": "Minun pitää soittaa.",
+                "bGloss": "I have to ring."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun pitäisi soittaa äidille.",
+                "spoken": "Mun pitäis soittaa äidille.",
+                "regional": null,
+                "gloss": "I ought to ring Mum."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.piti",
+      "kind": "phrase",
+      "lemma": "piti",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "had to; was supposed to",
+      "detail": {
+        "nuance": "In the past *piti* often means that something was planned and did not happen. *Täytyi* and *oli pakko* say more clearly that it was actually done out of necessity.",
+        "spoken": "piti",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun piti soittaa sinulle.",
+            "spoken": "Mun piti soittaa sulle.",
+            "regional": null,
+            "gloss": "I was meant to ring you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun ___ soittaa sinulle, mutta unohdin.",
+            "cue": "pitää",
+            "gloss": "I was supposed to ring you, but I forgot."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "piti",
+            "accept": [
+              "piti"
+            ],
+            "reject": [
+              {
+                "text": "pidin",
+                "reason": "That would be ‘I liked’ or ‘I held’."
+              }
+            ],
+            "lemma": "pitää",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective",
+              "MOOD": "indicative"
+            },
+            "form": "*pitää*, past",
+            "note": {
+              "text": "With *mutta* and a failure to follow, *piti* is ‘was supposed to’.",
+              "contrast": {
+                "a": "Minun piti soittaa.",
+                "aGloss": "I was supposed to ring.",
+                "b": "Minun oli pakko soittaa.",
+                "bGloss": "I had to ring, and did."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun piti soittaa sinulle, mutta unohdin.",
+                "spoken": "Mun piti soittaa sulle, mut mä unohin.",
+                "regional": null,
+                "gloss": "I was supposed to ring you, but I forgot."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.on-mentava",
+      "kind": "phrase",
+      "lemma": "on mentävä",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "must, is to be done",
+      "detail": {
+        "nuance": "Formal and written: notices, instructions, rules. The form ends in *-tava*, *-tävä*, *-ttava* or *-ttävä* and is the passive participle. A singular total object stays bare: *lomake on täytettävä*.",
+        "spoken": "on mentävä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun on mentävä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "I must go."
+          },
+          {
+            "standard": "Lomake on täytettävä huolellisesti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The form must be filled in carefully."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lomake on ___ huolellisesti.",
+            "cue": "täyttää",
+            "gloss": "The form must be filled in carefully."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "täytettävä",
+            "accept": [
+              "täytettävä"
+            ],
+            "reject": [
+              {
+                "text": "täyttävä",
+                "reason": "This is the active participle: one that fills."
+              }
+            ],
+            "lemma": "täytettävä",
+            "features": {
+              "PARTICIPLE": "present_passive",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*täyttää*, *-tava* participle",
+            "note": {
+              "text": "*Olla* plus the *-tava* participle states an obligation, usually with no person mentioned.",
+              "contrast": {
+                "a": "Lomake on täytettävä.",
+                "aGloss": "The form must be filled in.",
+                "b": "Lomake pitää täyttää.",
+                "bGloss": "The form needs filling in."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lomake on täytettävä huolellisesti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The form must be filled in carefully."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Minun on mentävä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I must go.",
+            "accept": [
+              "I must go."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Weightier and more bookish than *minun täytyy mennä*.",
+              "contrast": {
+                "a": "Minun on mentävä.",
+                "aGloss": "I must go.",
+                "b": "Minun täytyy mennä.",
+                "bGloss": "I have to go."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun on mentävä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "I must go."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

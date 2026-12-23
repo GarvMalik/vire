@@ -1,0 +1,150 @@
+key: fi.nouns.gradation
+read: yes
+idea: A *k*, *p* or *t* has a strong and a weak shape, and endings move a word from one to the other. Which way it moves depends on the word’s type. *Pöytä* starts strong and weakens: *pöydällä*. *Osoite* starts weak and strengthens: *osoitteessa*. Know the type and the direction follows.
+confused: fi.verbs.gradation | Verbs show the same two directions: type 1 weakens, type 4 strengthens.
+confused: fi.nouns.old-new-i | Words in *-i* change their stem vowel as well, which is a separate matter from gradation.
+confused: fi.nouns.nen-e | That chapter is about the stem of *-e* words; this one is about their consonants.
+
+== Two directions of the same change
+A *k*, *p* or *t* is weak when the syllable it begins is closed by a consonant, and strong when that syllable is open. Some places stay strong although the syllable is closed: the illative (*pöytään*), a syllable with a long vowel (*hampaan*, *osoitteen*), the forms with a possessive suffix (*pöytämme*) and, in type B, most plural forms (*hampaissa*, *osoitteissa*, but *hammasten*). The types differ in which grade the dictionary shows. In type A it is the strong one, and endings weaken it. In type B it is the weak one: the word has, or once had, a consonant closing that syllable (*hammas* still does, *osoite* no longer), and endings bring the strong grade back. Some words never grade: many names and newer loans, as in *auto : auton*, and clusters such as *st* and *tk*, as in *posti : postin*.
+table: One word of each type through the cases
+| Case (en) | Type A: pöytä | Type B: osoite | Type B: hammas
+| basic form | pöytä | osoite | hammas
+| genitive | pöydä|n | osoittee|n | hampaa|n
+| partitive | pöytä|ä | osoite|tta | hammas|ta
+| inessive | pöydä|ssä | osoittee|ssa | hampaa|ssa
+| illative | pöytä|än | osoittee|seen | hampaa|seen
+| t-plural | pöydä|t | osoittee|t | hampaa|t
+ex: Pöydällä on lappu, jossa on osoite. | Pöydällä on lappu, missä on osote. | On the table there is a note with an address on it.
+ex: Auton ovi on auki. | - | The car door is open.
+
+== How to recognise type B
+Most type B words end in *-e*, such as *ranne*, *liike* and *huone*, or in *-as* and *-äs*, such as *hammas*, *tehdas* and *rakas*. In these two kinds the stem before endings ends in a long vowel: *huoneen*, *hampaan*. The long vowel does not by itself mean that there is something to grade, as *huone* shows. Other kinds of type B word have no long vowel: *soitin : soittimen*, *tytär : tyttären*, *työtön : työttömän*.
+ex: Huoneessa on kylmä. | - | It’s cold in the room.
+
+== Where each type stays strong or weak
+In type A the illative, the partitive singular, the essive and the forms with a possessive suffix are strong: *pöytään*, *pöytää*, *pöytänä*, *pöytäni*, *pöytämme*. In type B, among the common singular forms that take an ending, the partitive is the weak one: *osoitetta*, *hammasta*.
+ex: Laitan lautaset pöytään. | Mä laitan lautaset pöytään. | I’ll put the plates on the table.
+ex: Meidän pöytämme on valmis. | Meiän pöytä on valmis. | Our table is ready.
+
+# poyta | pöytä | word | noun | A1.2 | table
+nuance: Word type A, *t : d*.
+forms: genitive = pöydän; partitive = pöytää; illative = pöytään
+ex: Avaimet ovat pöydällä. | Avaimet on pöydällä. | The keys are on the table.
+> typed | Avaimet ovat ___. | pöydällä | pöytä
+no: pöytällä = The *-lla* closes the syllable, so *t* weakens to *d*.
+no: pöydässä = This is ‘at the table’, for people sitting there. On the surface is *-lla*.
+rule: Type A: the basic form is strong. An ending that closes the syllable, such as *-n*, *-ssa* or *-lla*, brings out the weak grade.
+vs: pöytä : pöydällä | strong, then weak | osoite : osoitteessa | weak, then strong | remark
+form: *pöytä*, adessive, *t→d*
+> typed | Koira meni ___ alle. | pöydän | pöytä
+no: pöytän = The *-n* closes the syllable, so the grade is weak.
+rule: The genitive *-n* closes the syllable, so *t* becomes *d*. Words such as *alle* and *päällä* take the genitive before them.
+vs: pöydän alle | under the table | pöytään | onto the table: illative, strong | remark
+form: *pöytä*, genitive, *t→d*
+ex: Koira meni pöydän alle. | - | The dog went under the table.
+
+# kauppa | kauppa | word | noun | A1.1 | shop
+nuance: Word type A, *pp : p*. Also ‘a deal, a trade’.
+forms: genitive = kaupan; partitive = kauppaa; illative = kauppaan
+ex: Käyn kaupassa. | Mä käyn kaupassa. | I’m popping to the shop.
+> typed | Käyn ___. | kaupassa | kauppa
+no: kauppassa = The ending closes the syllable, so *pp* weakens.
+no: kauppaan = When *käydä* means a visit, the place is in *-ssa* or *-lla*, not in the illative.
+rule: Finnish *käydä* takes the place in *-ssa* or *-lla*, although English says ‘go to’. The closed syllable weakens *pp* to *p*.
+vs: Käyn kaupassa. | I visit the shop. | Menen kauppaan. | I’m going to the shop.
+form: *kauppa*, inessive, *pp→p*
+> typed | Menen ___. | kauppaan | kauppa
+no: kaupaan = The illative keeps the strong grade, *pp*.
+rule: The illative is one of the places that stay strong although the syllable is closed, so type A keeps *pp* there.
+vs: kauppaan | to the shop | kaupassa | in the shop
+form: *kauppa*, illative, strong
+ex: Menen kauppaan. | Mä meen kauppaan. | I’m going to the shop.
+
+# ilta | ilta | word | noun | A1.1 | evening
+nuance: Word type A, *lt : ll*. *Illalla* is ‘in the evening’.
+forms: genitive = illan; partitive = iltaa; illative = iltaan
+ex: Tulen kotiin illalla. | Mä tuun kotiin illalla. | I’ll come home in the evening.
+> typed | Tulen kotiin ___. | illalla | ilta
+no: iltalla = *Lt* becomes *ll* when the syllable closes.
+rule: Times of day take *-lla*: *aamulla*, *illalla*. With *tämä* they take the essive: *tänä iltana*. *Lt* weakens to *ll*.
+vs: ilta : illalla | evening | Hyvää iltaa! | Good evening!
+form: *ilta*, adessive, *lt→ll*
+> flip | Hyvää iltaa! | Good evening!
+rule: Wishes such as *hyvää iltaa* are in the partitive, which leaves the syllable open, so *lt* stays.
+vs: iltaa | partitive, strong | illan | genitive, weak
+form: *ilta*, partitive
+ex: Hyvää iltaa! | - | Good evening!
+
+# osoite | osoite | word | noun | A2.1 | address
+nuance: Word type B, *t : tt*.
+spoken: osote
+forms: genitive = osoitteen; partitive = osoitetta; illative = osoitteeseen
+ex: Mikä sinun osoitteesi on? | Mikä sun osote on? | What is your address?
+> typed | Asumme samassa ___. | osoitteessa | osoite
+no: osoitessa = The stem that takes endings is *osoittee-*, with *tt* and a long *ee*.
+rule: Type B: the basic form is weak. The stem that takes endings is strong and ends in a long vowel. Among the common singular forms with an ending, only the partitive keeps the weak grade.
+vs: osoite : osoitteen | weak, then strong | pöytä : pöydän | strong, then weak | remark
+form: *osoite*, inessive, *t→tt*
+ex: Asumme samassa osoitteessa. | Me asutaan samassa osotteessa. | We live at the same address.
+> typed | En muista ___. | osoitetta | osoite
+no: osoitteta = The partitive of a type B word in *-e* keeps the weak grade: one *t* in the stem, then *-tta*.
+rule: The partitive singular ends in *-tta* and keeps the weak grade.
+vs: osoitetta | partitive, weak | osoitteen | genitive, strong
+form: *osoite*, partitive, weak
+ex: En muista osoitetta. | En mä muista osotetta. | I don’t remember the address.
+
+# ranne | ranne | word | noun | B1.1 | wrist
+nuance: Word type B, *nn : nt*.
+forms: genitive = ranteen; partitive = rannetta; illative = ranteeseen
+ex: Kello on ranteessa. | - | The watch is on my wrist.
+> typed | Kello on ___. | ranteessa / ranteessani | ranne
+no: rannessa = The stem is *rantee-*, not *ranne-*.
+no: rannassa = This belongs to *ranta*, a shore.
+rule: The *nn* of the basic form is a weak grade. The endings bring out *nt*.
+vs: ranne : ranteessa | weak, then strong | ranta : rannalla | strong, then weak | remark
+form: *ranne*, inessive, *nn→nt*
+> flip | rannetta | wrist, partitive singular
+rule: *Rannetta* ends in *-tta*, the partitive of *-e* words, and keeps the weak *nn*.
+vs: rannetta | partitive, weak | ranteen | genitive, strong
+instruction: Which word and which form is this?
+form: *ranne*, partitive, weak
+ex: Rannetta särkee. | - | My wrist is aching.
+
+# hammas | hammas | word | noun | A2.2 | tooth
+nuance: Word type B, *mm : mp*. Words in *-as* of this kind lose the *s* and double the *a* before most endings: *hampaan*, but *hammasta*.
+forms: genitive = hampaan; partitive = hammasta; illative = hampaaseen
+ex: Minulla on reikä hampaassa. | Mulla on reikä hampaassa. | I have a cavity in a tooth.
+> typed | Minulla on reikä ___. | hampaassa / hampaassani | hammas
+no: hammassa = The stem is *hampaa-*. The final *s* of the basic form does not stay.
+rule: *Hammas* loses its *s* and lengthens the vowel before most endings, and *mm* turns back into *mp*. The partitive *hammasta* keeps the *s*.
+vs: hammas : hampaassa | weak, then strong | kampa : kamman | strong, then weak | remark
+form: *hammas*, inessive, *mm→mp*
+> typed | Pesen ___. | hampaat / hampaani | hammas
+no: hammat = The plural is built on *hampaa-*.
+no: hampaita = Good Finnish for ‘I’m brushing my teeth’, with the action still going on. The gloss says that the job gets done, so the object is total.
+rule: The t-plural is built on the strong stem. One’s own teeth need no possessive, although *hampaani* is also right.
+vs: hammas : hampaat | weak, then strong | pöytä : pöydät | strong, then weak | remark
+form: *hammas*, t-plural, strong
+ex: Pesen hampaat. | Mä pesen hampaat. | I’ll brush my teeth.
+
+# tehdas | tehdas | word | noun | B1.1 | factory
+nuance: Word type B, *hd : ht*.
+forms: genitive = tehtaan; partitive = tehdasta; illative = tehtaaseen
+ex: Isä on töissä tehtaalla. | - | Dad is at work at the factory.
+> typed | Hän on töissä ___. | tehtaalla / tehtaassa | tehdas
+no: tehdaalla = Before most endings the stem is *tehtaa-*.
+rule: A factory as a workplace often takes *-lla*, and *tehtaassa* is also usual. The strong *ht* appears before either ending.
+vs: tehdas : tehtaalla | weak, then strong | lähteä : lähden | strong, then weak | remark
+form: *tehdas*, adessive, *hd→ht*
+ex: Hän on töissä tehtaalla. | Se on töissä tehtaalla. | He or she works at a factory.
+
+# liike | liike | word | noun | B1.1 | shop, business; movement
+nuance: Word type B, *k : kk*. A shop as a business, and also a movement.
+forms: genitive = liikkeen; partitive = liikettä; illative = liikkeeseen
+ex: Liikkeessä on alennusmyynti. | - | There is a sale on in the shop.
+> typed | ___ on alennusmyynti. | liikkeessä | liike
+no: liikessä = The stem is *liikkee-*.
+rule: One *k* in the basic form, two before the ending. The same pattern as *osoite*, with *k*.
+vs: liike : liikkeessä | weak, then strong | kukka : kukassa | strong, then weak | remark
+form: *liike*, inessive, *k→kk*

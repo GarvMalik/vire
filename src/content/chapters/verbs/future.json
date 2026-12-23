@@ -1,0 +1,1028 @@
+{
+  "key": "fi.verbs.future",
+  "domain": "verbs",
+  "title": "Talking about the future",
+  "cefr": "A2.2",
+  "body": {
+    "idea": "Finnish has no future tense. The present covers now and later, and the rest of the sentence says which: a word such as *huomenna*, the situation, or an object that shows a finished result. Separate expressions exist for an intention, *aikoa*, and for a firm prediction, *tulla* with *-maan*, but most sentences about the future need neither.",
+    "sections": [
+      {
+        "heading": "The present is enough",
+        "text": "Use the present for plans, promises, timetables and offers. A time word is usual but not needed when the situation is clear: *soitan sinulle*, ‘I’ll call you’. The denied future is also the plain present: *en tule*.",
+        "examples": [
+          {
+            "standard": "Ensi viikolla matkustan Vaasaan.",
+            "spoken": "Ens viikolla mä matkustan Vaasaan.",
+            "regional": null,
+            "gloss": "Next week I’m travelling to Vaasa."
+          },
+          {
+            "standard": "Autan sinua, jos haluat.",
+            "spoken": "Mä autan sua, jos sä haluut.",
+            "regional": null,
+            "gloss": "I’ll help you if you like."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "The object can show the time",
+        "text": "A total object means that the whole thing gets done. With a verb in the present that has not happened yet, so the sentence usually points ahead. A partitive object leaves the time open: with nothing else in the sentence, it is most easily heard as ‘now’.",
+        "examples": [
+          {
+            "standard": "Siivoan ensin keittiön ja lepään sitten.",
+            "spoken": "Mä siivoon ensin keittiön ja lepään sit.",
+            "regional": null,
+            "gloss": "First I’ll clean the kitchen, and then I’ll rest."
+          }
+        ],
+        "table": {
+          "caption": "One verb, two readings",
+          "columns": [
+            {
+              "title": "Sentence",
+              "lang": "fi"
+            },
+            {
+              "title": "Object",
+              "lang": "en"
+            },
+            {
+              "title": "Usual reading",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Maksan laskun.",
+              "total",
+              "I’ll pay the bill."
+            ],
+            [
+              "Maksan laskua.",
+              "partitive",
+              "I’m paying the bill."
+            ],
+            [
+              "Korjaan pyörän.",
+              "total",
+              "I’ll repair the bike."
+            ],
+            [
+              "Korjaan pyörää.",
+              "partitive",
+              "I’m repairing the bike."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Intentions and predictions",
+        "text": "Choose one of these when the intention or the prediction is the point. *Tulla* with *-maan* or *-mään* states what will be the case, whatever anyone plans. It is common in news and forecasts, and is best avoided where the present will do.",
+        "examples": [
+          {
+            "standard": "Hinnat tulevat nousemaan ensi vuonna.",
+            "spoken": "Hinnat tulee nousemaan ens vuonna.",
+            "regional": null,
+            "gloss": "Prices are going to rise next year."
+          }
+        ],
+        "table": {
+          "caption": "Beyond the present",
+          "columns": [
+            {
+              "title": "Expression",
+              "lang": "fi"
+            },
+            {
+              "title": "Used for",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "aikoa tehdä",
+              "an intention",
+              "Aion levätä viikonloppuna."
+            ],
+            [
+              "meinata tehdä",
+              "an intention, everyday speech",
+              "Meinaan lähteä ajoissa."
+            ],
+            [
+              "on tarkoitus tehdä",
+              "a plan or an arrangement",
+              "On tarkoitus tavata kuudelta."
+            ],
+            [
+              "tulla tekemään",
+              "a firm prediction",
+              "Hinnat tulevat nousemaan."
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.object.aspect",
+        "why": "That chapter is about what the object’s case says. Here it is used only as a clue to the time."
+      },
+      {
+        "key": "fi.verbs.ma-infinitive",
+        "why": "The form in *-maan* has many other uses, such as *mennä uimaan*."
+      },
+      {
+        "key": "fi.verbs.conditional",
+        "why": "*Tulisin* is ‘I would come’, and *tulen* can be ‘I will come’."
+      },
+      {
+        "key": "fi.rections.infinitive",
+        "why": "That chapter sorts out which verbs take *tehdä* and which *tekemään*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.future.plan",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The present for a plan",
+      "detail": {
+        "nuance": "With *kohta* or *pian* the present is ‘in a moment’, ‘soon’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Huomenna olen töissä.",
+            "spoken": "Huomenna mä oon töissä.",
+            "regional": null,
+            "gloss": "I’ll be at work tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Huomenna ___ töissä.",
+            "cue": "olla, minä",
+            "gloss": "I’ll be at work tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "olen",
+            "accept": [
+              "olen"
+            ],
+            "reject": [
+              {
+                "text": "olisin",
+                "reason": "This is ‘I would be’."
+              },
+              {
+                "text": "tulen olemaan",
+                "reason": "Possible, but heavy for an ordinary working day. The present is enough."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, I, present",
+            "note": {
+              "text": "*Huomenna* already places the sentence in the future, so the verb stays in the present.",
+              "contrast": {
+                "a": "Olen töissä.",
+                "aGloss": "I’m at work.",
+                "b": "Huomenna olen töissä.",
+                "bGloss": "I’ll be at work tomorrow."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Huomenna olen töissä.",
+                "spoken": "Huomenna mä oon töissä.",
+                "regional": null,
+                "gloss": "I’ll be at work tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tulen kohta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ll be there in a minute.",
+            "accept": [
+              "I’ll be there in a minute."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kohta* is ‘soon, in a moment’, and turns the present into the near future.",
+              "contrast": {
+                "a": "Tulen kohta.",
+                "aGloss": "I’ll be there in a minute.",
+                "b": "Tulin juuri.",
+                "bGloss": "I just came."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulen kohta.",
+                "spoken": "Mä tuun kohta.",
+                "regional": null,
+                "gloss": "I’ll be there in a minute."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.question",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Asking about the future",
+      "detail": {
+        "nuance": "The question form is that of the present.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Milloin te tulette takaisin?",
+            "spoken": "Millon te tuutte takas?",
+            "regional": null,
+            "gloss": "When will you be back?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Milloin te ___ takaisin?",
+            "cue": "tulla",
+            "gloss": "When will you be back?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulette",
+            "accept": [
+              "tulette"
+            ],
+            "reject": [
+              {
+                "text": "tulitte",
+                "reason": "This is the past, ‘did you come’."
+              },
+              {
+                "text": "tulisitte",
+                "reason": "This is ‘would you come’."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*tulla*, you, plural, present",
+            "note": {
+              "text": "Finnish has no word for ‘will’. *Milloin* and the present ask about the future.",
+              "contrast": {
+                "a": "Milloin te tulette?",
+                "aGloss": "When will you come?",
+                "b": "Milloin te tulitte?",
+                "bGloss": "When did you come?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Milloin te tulette takaisin?",
+                "spoken": "Millon te tuutte takas?",
+                "regional": null,
+                "gloss": "When will you be back?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Soitatko minulle illalla?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Will you ring me this evening?",
+            "accept": [
+              "Will you ring me this evening?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*soittaa*, you, present, question",
+            "note": {
+              "text": "The present with *-ko* covers ‘will you’, ‘are you going to’ and ‘do you’.",
+              "contrast": {
+                "a": "Soitatko illalla?",
+                "aGloss": "Will you ring this evening?",
+                "b": "Soititko eilen?",
+                "bGloss": "Did you ring yesterday?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitatko minulle illalla?",
+                "spoken": "Soitatsä mulle illalla?",
+                "regional": null,
+                "gloss": "Will you ring me this evening?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.total-object",
+      "kind": "concept",
+      "lemma": "lasku",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "A total object points ahead",
+      "detail": {
+        "nuance": "Nothing in the verb changes. The object does the work.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maksan laskun huomenna.",
+            "spoken": "Mä maksan laskun huomenna.",
+            "regional": null,
+            "gloss": "I’ll pay the bill tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maksan ___ huomenna.",
+            "cue": "lasku",
+            "gloss": "I’ll pay the bill tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laskun",
+            "accept": [
+              "laskun"
+            ],
+            "reject": [
+              {
+                "text": "laskua",
+                "reason": "The partitive would mean that the bill does not get paid off, only that some paying goes on."
+              },
+              {
+                "text": "lasku",
+                "reason": "With *maksan* a singular total object takes *-n*."
+              },
+              {
+                "text": "laskuni",
+                "reason": "Good Finnish for ‘my bill’. The gloss says ‘the bill’."
+              }
+            ],
+            "lemma": "lasku",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lasku*, total object *-n*",
+            "note": {
+              "text": "The whole bill will get paid, so the object is total. Together with the present that means later than now.",
+              "contrast": {
+                "a": "Maksan laskun.",
+                "aGloss": "I’ll pay the bill.",
+                "b": "Maksan laskua.",
+                "bGloss": "I’m paying the bill."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maksan laskun huomenna.",
+                "spoken": "Mä maksan laskun huomenna.",
+                "regional": null,
+                "gloss": "I’ll pay the bill tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Juon kahvin ja lähden.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ll drink my coffee and go.",
+            "accept": [
+              "I’ll drink my coffee and go."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kahvin* is the whole cup, so the sentence is about what comes next.",
+              "contrast": {
+                "a": "Juon kahvin.",
+                "aGloss": "I’ll drink my coffee.",
+                "b": "Juon kahvia.",
+                "bGloss": "I’m drinking coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Juon kahvin ja lähden.",
+                "spoken": "Mä juon kahvin ja lähen.",
+                "regional": null,
+                "gloss": "I’ll drink my coffee and go."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.aikoa",
+      "kind": "word",
+      "lemma": "aikoa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to intend to, to be going to",
+      "detail": {
+        "nuance": "For something you have decided yourself. In speech *meinata* is at least as common. That verb also means ‘to nearly do’: *meinasin kaatua*, ‘I nearly fell’.",
+        "spoken": "aikoa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "aion"
+          },
+          {
+            "label": "he or she",
+            "form": "aikoo"
+          },
+          {
+            "label": "I, past",
+            "form": "aioin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Aion opetella uimaan.",
+            "spoken": "Mä aion opetella uimaan.",
+            "regional": null,
+            "gloss": "I’m going to learn to swim."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ opetella uimaan.",
+            "cue": "aikoa, minä",
+            "gloss": "I’m going to learn to swim."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aion",
+            "accept": [
+              "aion"
+            ],
+            "reject": [
+              {
+                "text": "aikon",
+                "reason": "The *-n* closes the syllable, and the weak grade of this *k* is nothing."
+              },
+              {
+                "text": "aijon",
+                "reason": "This is how it sounds, but the standard spelling has no *j*."
+              }
+            ],
+            "lemma": "aikoa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*aikoa*, I, present, *k* drops",
+            "note": {
+              "text": "*Aikoa* is type 1: *aion*, *aiot*, but *hän aikoo*. The other verb is in the basic form.",
+              "contrast": {
+                "a": "aion",
+                "aGloss": "I’m going to: weak",
+                "b": "hän aikoo",
+                "bGloss": "he or she is going to: strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Aion opetella uimaan.",
+                "spoken": "Mä aion opetella uimaan.",
+                "regional": null,
+                "gloss": "I’m going to learn to swim."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mitä sinä ___ tehdä kesällä?",
+            "cue": "aikoa",
+            "gloss": "What are you going to do in the summer?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aiot",
+            "accept": [
+              "aiot"
+            ],
+            "reject": [
+              {
+                "text": "aikot",
+                "reason": "The *-t* closes the syllable, so the *k* disappears."
+              },
+              {
+                "text": "aijot",
+                "reason": "This is how it sounds, but the standard spelling has no *j*."
+              }
+            ],
+            "lemma": "aikoa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*aikoa*, you, present, *k* drops",
+            "note": {
+              "text": "The verb agrees with the person, and the action stays in the basic form: *aiot tehdä*.",
+              "contrast": {
+                "a": "Mitä aiot tehdä?",
+                "aGloss": "What are you going to do?",
+                "b": "Mitä teet?",
+                "bGloss": "What are you doing? What will you do?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä sinä aiot tehdä kesällä?",
+                "spoken": "Mitä sä aiot tehä kesällä?",
+                "regional": null,
+                "gloss": "What are you going to do in the summer?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.prediction",
+      "kind": "phrase",
+      "lemma": "tulla tekemään",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "will, is going to (prediction)",
+      "detail": {
+        "nuance": "Not a tense to use everywhere. In everyday plans the present is better.",
+        "spoken": "tulla tekemään",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Se tulee olemaan vaikeaa.",
+            "spoken": "Se tulee olemaan vaikeeta.",
+            "regional": null,
+            "gloss": "It’s going to be difficult."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Se tulee ___ vaikeaa.",
+            "cue": "olla",
+            "gloss": "It’s going to be difficult."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "olemaan",
+            "accept": [
+              "olemaan"
+            ],
+            "reject": [
+              {
+                "text": "olla",
+                "reason": "After *tulla* in this meaning the verb is in the *-maan* form."
+              },
+              {
+                "text": "olemassa",
+                "reason": "This belongs to *olla olemassa*, ‘to exist’."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*olla*, form in *-maan*",
+            "note": {
+              "text": "*Tulla* and the form in *-maan* or *-mään* make a prediction. With *olla* it helps, because *se on vaikeaa* would be heard as the present.",
+              "contrast": {
+                "a": "Se on vaikeaa.",
+                "aGloss": "It’s difficult.",
+                "b": "Se tulee olemaan vaikeaa.",
+                "bGloss": "It’s going to be difficult."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se tulee olemaan vaikeaa.",
+                "spoken": "Se tulee olemaan vaikeeta.",
+                "regional": null,
+                "gloss": "It’s going to be difficult."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tulen kaipaamaan sinua.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m going to miss you.",
+            "accept": [
+              "I’m going to miss you."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tulla* with *-maan*",
+            "note": {
+              "text": "*Kaipaan sinua* would mean that you are away already.",
+              "contrast": {
+                "a": "Kaipaan sinua.",
+                "aGloss": "I miss you.",
+                "b": "Tulen kaipaamaan sinua.",
+                "bGloss": "I’m going to miss you."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulen kaipaamaan sinua.",
+                "spoken": "Mä tuun kaipaamaan sua.",
+                "regional": null,
+                "gloss": "I’m going to miss you."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.on-tarkoitus",
+      "kind": "phrase",
+      "lemma": "on tarkoitus",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the plan is to",
+      "detail": {
+        "nuance": "*Tarkoitus* is an aim or a meaning. The person is in the genitive, *meidän on tarkoitus*, or in the *-lla* form, *meillä on tarkoitus*.",
+        "spoken": "on tarkotus",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Meidän on tarkoitus muuttaa keväällä.",
+            "spoken": "Meiän on tarkotus muuttaa keväällä.",
+            "regional": null,
+            "gloss": "We’re planning to move in the spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Meidän on ___ muuttaa keväällä.",
+            "cue": "t…",
+            "gloss": "We’re planning to move in the spring."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarkoitus",
+            "accept": [
+              "tarkoitus"
+            ],
+            "reject": [
+              {
+                "text": "tarkotus",
+                "reason": "The spoken form of *tarkoitus*. This sentence is standard."
+              }
+            ],
+            "lemma": "tarkoitus",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*on tarkoitus* + A infinitive",
+            "note": {
+              "text": "*On tarkoitus* and the basic form tell what has been planned, without promising that it will happen.",
+              "contrast": {
+                "a": "Meidän on tarkoitus muuttaa.",
+                "aGloss": "We’re planning to move.",
+                "b": "Meidän on pakko muuttaa.",
+                "bGloss": "We have to move."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meidän on tarkoitus muuttaa keväällä.",
+                "spoken": "Meiän on tarkotus muuttaa keväällä.",
+                "regional": null,
+                "gloss": "We’re planning to move in the spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.denied-future",
+      "kind": "concept",
+      "lemma": "unohtaa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "I won’t",
+      "detail": {
+        "nuance": "‘Won’t’ is the denied present.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En unohda sitä koskaan.",
+            "spoken": "En mä unoha sitä koskaan.",
+            "regional": null,
+            "gloss": "I’ll never forget it."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ sitä koskaan.",
+            "cue": "unohtaa",
+            "gloss": "I’ll never forget it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "unohda",
+            "accept": [
+              "unohda"
+            ],
+            "reject": [
+              {
+                "text": "unohtaa",
+                "reason": "This is the basic form, or the *hän* form."
+              },
+              {
+                "text": "unohta",
+                "reason": "The stem comes from *unohdan*, with the weak *hd*."
+              },
+              {
+                "text": "unohtanut",
+                "reason": "This would be the past, ‘I never forgot it’."
+              }
+            ],
+            "lemma": "unohtaa",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*unohtaa*, stem after *en*, *ht→hd*",
+            "note": {
+              "text": "*En unohda* is both ‘I don’t forget’ and ‘I won’t forget’. *Koskaan* makes it a promise.",
+              "contrast": {
+                "a": "En unohda.",
+                "aGloss": "I won’t forget.",
+                "b": "En unohtanut.",
+                "bGloss": "I didn’t forget."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En unohda sitä koskaan.",
+                "spoken": "En mä unoha sitä koskaan.",
+                "regional": null,
+                "gloss": "I’ll never forget it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.future.when-clause",
+      "kind": "concept",
+      "lemma": "päästä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "After kun and jos",
+      "detail": {
+        "nuance": "As in English, the *kun* and *jos* halves have the present. In Finnish so does the other half.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitan, kun pääsen perille.",
+            "spoken": "Mä soitan, ku mä pääsen perille.",
+            "regional": null,
+            "gloss": "I’ll ring when I get there."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitan, kun ___ perille.",
+            "cue": "päästä, minä",
+            "gloss": "I’ll ring when I get there."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääsen",
+            "accept": [
+              "pääsen"
+            ],
+            "reject": [
+              {
+                "text": "pääsin",
+                "reason": "This is the past, ‘I got’."
+              },
+              {
+                "text": "päästän",
+                "reason": "This is from *päästää*, ‘to let go’."
+              }
+            ],
+            "lemma": "päästä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*päästä*, I, present",
+            "note": {
+              "text": "*Soitan* and *pääsen* are both in the present, and both are about later. *Päästä* is type 3, ‘to get somewhere’.",
+              "contrast": {
+                "a": "Soitan, kun pääsen perille.",
+                "aGloss": "I’ll ring when I get there.",
+                "b": "Soitin, kun pääsin perille.",
+                "bGloss": "I rang when I got there."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan, kun pääsen perille.",
+                "spoken": "Mä soitan, ku mä pääsen perille.",
+                "regional": null,
+                "gloss": "I’ll ring when I get there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

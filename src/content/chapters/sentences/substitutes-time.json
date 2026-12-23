@@ -1,0 +1,1052 @@
+{
+  "key": "fi.sentences.substitutes-time",
+  "domain": "sentences",
+  "title": "Clause substitutes: time and purpose",
+  "cefr": "B2.2",
+  "body": {
+    "idea": "A clause such as ‘when I came home’ or ‘in order to get a job’ can be packed into one verb form with endings: *tullessani kotiin*, *saadakseni työpaikan*. Finnish grammar calls this a *lauseenvastike*, a clause substitute. The verb loses its tense, and the person moves into a genitive, a possessive suffix or both. These forms belong to written Finnish. Learn to read all of them, and to write them where they make a text tighter.",
+    "sections": [
+      {
+        "heading": "Three forms",
+        "text": "*-Essa* or *-essä* says that two things happen at the same time, and *-ttua*, *-tua* and the like that one is over before the other starts. *-Kse-* with a suffix gives the purpose. In the first form an *e* before the last *-a* or *-ä* of the infinitive turns into *i*: *lukea*, *lukiessa*, and *lähteä*, *lähtiessä*.",
+        "examples": [
+          {
+            "standard": "Tullessani kotiin näin ketun.",
+            "spoken": "Kun mä tulin kotiin, mä näin ketun.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "On my way home I saw a fox."
+          }
+        ],
+        "table": {
+          "caption": "The three forms with minä",
+          "columns": [
+            {
+              "title": "Verb",
+              "lang": "fi"
+            },
+            {
+              "title": "While I …",
+              "lang": "fi"
+            },
+            {
+              "title": "After I had …",
+              "lang": "fi"
+            },
+            {
+              "title": "In order to …",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "puhua",
+              "puhue|ssa|ni",
+              "puhuttu|a|ni",
+              "puhua|kse|ni"
+            ],
+            [
+              "syödä",
+              "syöde|ssä|ni",
+              "syöty|ä|ni",
+              "syödä|kse|ni"
+            ],
+            [
+              "tulla",
+              "tulle|ssa|ni",
+              "tultu|a|ni",
+              "tulla|kse|ni"
+            ],
+            [
+              "lukea",
+              "lukie|ssa|ni",
+              "luettu|a|ni",
+              "lukea|kse|ni"
+            ],
+            [
+              "lähteä",
+              "lähtie|ssä|ni",
+              "lähdetty|ä|ni",
+              "lähteä|kse|ni"
+            ],
+            [
+              "avata",
+              "avate|ssa|ni",
+              "avattu|a|ni",
+              "avata|kse|ni"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Whose action it is",
+        "text": "If the subject of the main clause does both things, a possessive suffix is enough. If someone else does the first thing, that person is in the genitive. A noun in the genitive needs no suffix after it, but a personal pronoun does: *Liisan tullessa*, *hänen tullessaan*. With neither a genitive nor a suffix the sentence is about people in general: *ajaessa*, ‘when driving’. If the main clause also has an unnamed person, the suffix *-an* is possible too: *ajaessaan ei saa käyttää puhelinta*.",
+        "examples": [
+          {
+            "standard": "Liisan tullessa kotiin lapset nukkuivat.",
+            "spoken": "Kun Liisa tuli kotiin, lapset nukku.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "When Liisa came home, the children were asleep."
+          }
+        ],
+        "table": {
+          "caption": "The same subject and another",
+          "columns": [
+            {
+              "title": "Who comes",
+              "lang": "en"
+            },
+            {
+              "title": "While",
+              "lang": "fi"
+            },
+            {
+              "title": "After",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "the subject, minä",
+              "tullessa|ni",
+              "tultua|ni"
+            ],
+            [
+              "the subject, hän or a name",
+              "tullessa|an",
+              "tultua|an"
+            ],
+            [
+              "someone else, a noun",
+              "Liisa|n tullessa",
+              "Liisa|n tultua"
+            ],
+            [
+              "someone else, a pronoun",
+              "häne|n tullessa|an",
+              "häne|n tultua|an"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When a plain clause is better",
+        "text": "The purpose form works only when the same person does both things. For two persons use *jotta*: *puhun hitaasti, jotta ymmärrät*. The time forms have no negative, so ‘when I didn’t’ needs *kun en*. In speech, and in friendly writing, *kun* and a verb are the natural choice anyway, and a long clause with several parts is easier to read with *kun*. No comma separates a clause substitute from the rest, but a *kun* or *jotta* clause has one.",
+        "examples": [
+          {
+            "standard": "Puhun hitaasti, jotta ymmärrät.",
+            "spoken": "Mä puhun hitaasti, et sä ymmärrät.",
+            "regional": null,
+            "gloss": "I’m speaking slowly so that you understand."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.substitutes-reported",
+        "why": "That chapter covers how something is done, *tekemällä*, and reported speech, *kertoi tulevansa*."
+      },
+      {
+        "key": "fi.verbs.a-e-infinitives",
+        "why": "The forms come from there: *tullessa* is the E infinitive, *tullakseen* the A infinitive with *-kse-*."
+      },
+      {
+        "key": "fi.verbs.participles",
+        "why": "*Tultua* is the partitive of the past passive participle, although nothing passive is meant."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.substitutes-time.tullessani",
+      "kind": "word",
+      "lemma": "tullessani",
+      "pos": "verb form",
+      "cefr": "B2.1",
+      "gloss": "when I come, when I came",
+      "detail": {
+        "nuance": "The form has no tense. The main verb tells whether it is past, present or future.",
+        "spoken": "kun mä tulin",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tullessani kotiin näin ketun.",
+            "spoken": "Kun mä tulin kotiin, mä näin ketun.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "On my way home I saw a fox."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kotiin näin ketun.",
+            "cue": "tulla, minä",
+            "gloss": "On my way home I saw a fox."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tullessani",
+            "accept": [
+              "tullessani"
+            ],
+            "reject": [
+              {
+                "text": "tullessaan",
+                "reason": "The suffix *-an* means *hän* or *he*. The subject of *näin* is *minä*."
+              },
+              {
+                "text": "tullessa",
+                "reason": "Without a suffix nobody in particular is meant. Here it is ‘I’."
+              },
+              {
+                "text": "tultuani",
+                "reason": "This is ‘after coming home’: the fox would appear later."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*tulla*, E infinitive in *-ssa*, *minä*",
+            "note": {
+              "text": "Two things at the same time and one subject: *-essa* and the possessive suffix of that subject.",
+              "contrast": {
+                "a": "Tullessani näin ketun.",
+                "aGloss": "On my way I saw a fox.",
+                "b": "Tultuani soitin Liisalle.",
+                "bGloss": "After I had come, I rang Liisa."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tullessani kotiin näin ketun.",
+                "spoken": "Kun mä tulin kotiin, mä näin ketun.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "On my way home I saw a fox."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.laittaessaan",
+      "kind": "concept",
+      "lemma": "laittaa",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "Same subject: hän or a name",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Liisa kuuntelee radiota laittaessaan ruokaa.",
+            "spoken": "Liisa kuuntelee radiota, kun se laittaa ruokaa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Liisa listens to the radio while cooking."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Liisa kuuntelee radiota ___ ruokaa.",
+            "cue": "laittaa",
+            "gloss": "Liisa listens to the radio while cooking."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laittaessaan",
+            "accept": [
+              "laittaessaan"
+            ],
+            "reject": [
+              {
+                "text": "laittaessa",
+                "reason": "The one who cooks is Liisa herself, and that is shown by a suffix."
+              },
+              {
+                "text": "laittaen",
+                "reason": "This form tells the manner of an action, not its time."
+              },
+              {
+                "text": "laittaakseen",
+                "reason": "This would give the reason for listening: ‘in order to cook’."
+              }
+            ],
+            "lemma": "laittaa",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento",
+              "POSSESSIVE": "3"
+            },
+            "form": "*laittaa*, E infinitive in *-ssa*, *hän*",
+            "note": {
+              "text": "For a third person subject the suffix is *-an* or *-än* after *-essa*, *-essä*.",
+              "contrast": {
+                "a": "Liisa laulaa laittaessaan ruokaa.",
+                "aGloss": "Liisa sings while she cooks.",
+                "b": "Liisa laulaa isän laittaessa ruokaa.",
+                "bGloss": "Liisa sings while Father cooks."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liisa kuuntelee radiota laittaessaan ruokaa.",
+                "spoken": "Liisa kuuntelee radiota, kun se laittaa ruokaa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Liisa listens to the radio while cooking."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.liisan-tullessa",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "B2.2",
+      "gloss": "Another subject: the genitive",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Liisan tullessa kotiin lapset nukkuivat.",
+            "spoken": "Kun Liisa tuli kotiin, lapset nukku.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "When Liisa came home, the children were asleep."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tullessa kotiin lapset nukkuivat.",
+            "cue": "Liisa",
+            "gloss": "When Liisa came home, the children were asleep."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Liisan",
+            "accept": [
+              "Liisan"
+            ],
+            "reject": [
+              {
+                "text": "Liisa",
+                "reason": "The one who does the first action is in the genitive. The subject of the sentence is *lapset*."
+              },
+              {
+                "text": "Liisalla",
+                "reason": "This is the case for owning. The doer here is in the genitive."
+              }
+            ],
+            "lemma": "Liisa",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*Liisa*, genitive",
+            "note": {
+              "text": "The doer of the packed clause is not the subject of the sentence, so it stands before the verb form in the genitive.",
+              "contrast": {
+                "a": "Liisan tullessa lapset nukkuivat.",
+                "aGloss": "When Liisa came, the children were asleep.",
+                "b": "Tullessaan Liisa näki lapset.",
+                "bGloss": "On arriving Liisa saw the children."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liisan tullessa kotiin lapset nukkuivat.",
+                "spoken": "Kun Liisa tuli kotiin, lapset nukku.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "When Liisa came home, the children were asleep."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hänen tullessaan kotiin lapset nukkuivat.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "When he or she came home, the children were asleep.",
+            "accept": [
+              "When he or she came home, the children were asleep."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A personal pronoun has both marks, the genitive and the suffix.",
+              "contrast": {
+                "a": "hänen tullessaan",
+                "aGloss": "when he or she came",
+                "b": "Liisan tullessa",
+                "bGloss": "when Liisa came"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänen tullessaan kotiin lapset nukkuivat.",
+                "spoken": "Kun se tuli kotiin, lapset nukku.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "When he or she came home, the children were asleep."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.syotyani",
+      "kind": "word",
+      "lemma": "syötyäni",
+      "pos": "verb form",
+      "cefr": "B2.1",
+      "gloss": "after I had eaten",
+      "detail": {
+        "nuance": "*Syötyäni* and *syönyt* both speak of something finished, but only the first can stand alone as a time.",
+        "spoken": "kun mä olin syöny",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Syötyäni lähdin kävelylle.",
+            "spoken": "Kun mä olin syöny, mä lähin kävelylle.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "After eating I went for a walk."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lähdin kävelylle.",
+            "cue": "syödä, minä",
+            "gloss": "After eating I went for a walk."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syötyäni",
+            "accept": [
+              "syötyäni"
+            ],
+            "reject": [
+              {
+                "text": "syödessäni",
+                "reason": "This would make you eat and leave at the same time."
+              },
+              {
+                "text": "syötyään",
+                "reason": "The suffix *-än* belongs to *hän* and *he*."
+              },
+              {
+                "text": "syönyt",
+                "reason": "This is ‘eaten’, as in *olen syönyt*. It is not a time by itself."
+              }
+            ],
+            "lemma": "syöty",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*syödä*, partitive of the participle *syöty*, *minä*",
+            "note": {
+              "text": "The first action is over before the second starts: *-ttua*, *-tyä* and so on, with the suffix of the subject.",
+              "contrast": {
+                "a": "Syötyäni lähdin.",
+                "aGloss": "After eating I left.",
+                "b": "Syödessäni luin.",
+                "bGloss": "While eating I read."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syötyäni lähdin kävelylle.",
+                "spoken": "Kun mä olin syöny, mä lähin kävelylle.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "After eating I went for a walk."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Luettuaan kirjeen hän soitti Liisalle.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Having read the letter, he or she rang Liisa.",
+            "accept": [
+              "Having read the letter, he or she rang Liisa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The packed verb keeps its object, here the total object *kirjeen*.",
+              "contrast": {
+                "a": "Luettuaan kirjeen hän soitti.",
+                "aGloss": "Having read the letter, he or she rang.",
+                "b": "Lukiessaan kirjettä hän itki.",
+                "bGloss": "He or she cried while reading the letter."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luettuaan kirjeen hän soitti Liisalle.",
+                "spoken": "Kun se oli lukenu kirjeen, se soitti Liisalle.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Having read the letter, he or she rang Liisa."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.vieraiden-lahdettya",
+      "kind": "concept",
+      "lemma": "lähteä",
+      "pos": null,
+      "cefr": "B2.2",
+      "gloss": "After someone else had done it",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vieraiden lähdettyä siivosimme keittiön.",
+            "spoken": "Kun vieraat oli lähteny, me siivottiin keittiö.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "After the guests had left, we cleaned the kitchen."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vieraiden ___ siivosimme keittiön.",
+            "cue": "lähteä",
+            "gloss": "After the guests had left, we cleaned the kitchen."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähdettyä",
+            "accept": [
+              "lähdettyä"
+            ],
+            "reject": [
+              {
+                "text": "lähdettyään",
+                "reason": "After a noun in the genitive there is no suffix."
+              },
+              {
+                "text": "lähtiessä",
+                "reason": "This would be ‘as the guests were leaving’."
+              },
+              {
+                "text": "lähteneet",
+                "reason": "This needs *olla* and a subject: *vieraat olivat lähteneet*."
+              }
+            ],
+            "lemma": "lähdetty",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lähteä*, partitive of the participle *lähdetty*",
+            "note": {
+              "text": "The noun in the genitive already says who left, so the verb form has no person of its own.",
+              "contrast": {
+                "a": "Vieraiden lähdettyä siivosimme.",
+                "aGloss": "After the guests had left, we cleaned.",
+                "b": "Heidän lähdettyään siivosimme.",
+                "bGloss": "After they had left, we cleaned."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vieraiden lähdettyä siivosimme keittiön.",
+                "spoken": "Kun vieraat oli lähteny, me siivottiin keittiö.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "After the guests had left, we cleaned the kitchen."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.saadakseni",
+      "kind": "word",
+      "lemma": "saadakseni",
+      "pos": "verb form",
+      "cefr": "B2.2",
+      "gloss": "in order to get",
+      "detail": {
+        "nuance": "Formal, and always about the plan of the subject. After verbs of movement Finnish uses the MA infinitive instead: *menen hakemaan*.",
+        "spoken": "saadakseni",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Opiskelen suomea saadakseni työpaikan.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "I’m studying Finnish in order to get a job."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opiskelen suomea ___ työpaikan.",
+            "cue": "saada, minä",
+            "gloss": "I’m studying Finnish in order to get a job."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saadakseni",
+            "accept": [
+              "saadakseni"
+            ],
+            "reject": [
+              {
+                "text": "saadakseen",
+                "reason": "The suffix *-en* belongs to *hän* and *he*."
+              },
+              {
+                "text": "saada",
+                "reason": "English ‘to get’ can state a purpose. The bare infinitive cannot do it here."
+              },
+              {
+                "text": "saamaan",
+                "reason": "This goes with movement or a verb that asks for it, not with a purpose after *opiskelen*."
+              }
+            ],
+            "lemma": "saada",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*saada*, A infinitive in *-kse-*, *minä*",
+            "note": {
+              "text": "The A infinitive, *-kse-* and the suffix of the subject state the purpose.",
+              "contrast": {
+                "a": "Opiskelen saadakseni työpaikan.",
+                "aGloss": "I study in order to get a job.",
+                "b": "Menen hakemaan työtä.",
+                "bGloss": "I’m going to look for work."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opiskelen suomea saadakseni työpaikan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "I’m studying Finnish in order to get a job."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.jotta",
+      "kind": "word",
+      "lemma": "jotta",
+      "pos": "conjunction",
+      "cefr": "B1.2",
+      "gloss": "so that, in order that",
+      "detail": {
+        "nuance": "The verb after it can be in the present or, for a more distant aim, in the conditional: *jotta ymmärtäisit*.",
+        "spoken": "että",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Puhun hitaasti, jotta ymmärrät.",
+            "spoken": "Mä puhun hitaasti, et sä ymmärrät.",
+            "regional": null,
+            "gloss": "I’m speaking slowly so that you understand."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Puhun hitaasti, ___ ymmärrät.",
+            "cue": null,
+            "gloss": "I’m speaking slowly so that you understand."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jotta",
+            "accept": [
+              "jotta"
+            ],
+            "reject": [
+              {
+                "text": "että",
+                "reason": "Used for purpose too, above all in speech. The card asks for the word whose main job is purpose."
+              },
+              {
+                "text": "koska",
+                "reason": "This gives a reason: ‘because you understand’."
+              }
+            ],
+            "lemma": "jotta",
+            "features": {},
+            "form": "*jotta*, conjunction",
+            "note": {
+              "text": "I speak and you understand: two subjects, so *-kseen* is impossible, and a clause with *jotta* is needed.",
+              "contrast": {
+                "a": "Puhun hitaasti, jotta ymmärrät.",
+                "aGloss": "I speak slowly so that you understand.",
+                "b": "Kysyn ymmärtääkseni.",
+                "bGloss": "I ask in order to understand."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puhun hitaasti, jotta ymmärrät.",
+                "spoken": "Mä puhun hitaasti, et sä ymmärrät.",
+                "regional": null,
+                "gloss": "I’m speaking slowly so that you understand."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.tietaakseni",
+      "kind": "word",
+      "lemma": "tietääkseni",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "as far as I know",
+      "detail": {
+        "nuance": "A frozen purpose form that states no purpose. *Muistaakseni*, ‘if I remember rightly’, and *nähdäkseni*, ‘as I see it’, are of the same kind.",
+        "spoken": "tietääkseni",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tietääkseni hän asuu Oulussa.",
+            "spoken": "Mun tietääkseni se asuu Oulussa.",
+            "regional": null,
+            "gloss": "As far as I know, he or she lives in Oulu."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hän asuu Oulussa.",
+            "cue": "tietää, minä",
+            "gloss": "As far as I know, he or she lives in Oulu."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tietääkseni",
+            "accept": [
+              "tietääkseni",
+              "minun tietääkseni"
+            ],
+            "reject": [
+              {
+                "text": "tiedän",
+                "reason": "This needs *että*: *tiedän, että hän asuu Oulussa*. And it claims more."
+              },
+              {
+                "text": "tietäen",
+                "reason": "This would be ‘knowing’, a manner."
+              }
+            ],
+            "lemma": "tietää",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*tietää*, A infinitive in *-kse-*, *minä*",
+            "note": {
+              "text": "The suffix shows whose knowledge it is: *tietääkseni*, *tietääksemme*.",
+              "contrast": {
+                "a": "Tietääkseni hän asuu Oulussa.",
+                "aGloss": "As far as I know, he or she lives in Oulu.",
+                "b": "Muistaakseni hän asui Oulussa.",
+                "bGloss": "If I remember rightly, he or she lived in Oulu."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tietääkseni hän asuu Oulussa.",
+                "spoken": "Mun tietääkseni se asuu Oulussa.",
+                "regional": null,
+                "gloss": "As far as I know, he or she lives in Oulu."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-time.ajaessa",
+      "kind": "concept",
+      "lemma": "ajaa",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "Nobody in particular: no person at all",
+      "detail": {
+        "nuance": "The same idea as the zero person: it holds for anyone.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ajaessa ei saa käyttää puhelinta.",
+            "spoken": "Kun ajaa, ei saa käyttää puhelinta.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "You mustn’t use a phone while driving."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ei saa käyttää puhelinta.",
+            "cue": "ajaa",
+            "gloss": "You mustn’t use a phone while driving."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ajaessa",
+            "accept": [
+              "ajaessa",
+              "ajaessaan"
+            ],
+            "reject": [
+              {
+                "text": "ajaessani",
+                "reason": "This is about me alone: ‘while I drive’."
+              },
+              {
+                "text": "ajaen",
+                "reason": "This is ‘by car’, the manner of getting somewhere."
+              }
+            ],
+            "lemma": "ajaa",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "sisaolento"
+            },
+            "form": "*ajaa*, E infinitive in *-ssa*, no person",
+            "note": {
+              "text": "A ban for everyone names nobody, so there is no genitive, and the form can stand without a suffix. *Ajaessaan* is also right here: its *-an* points to the unnamed person of *ei saa*.",
+              "contrast": {
+                "a": "ajaessa",
+                "aGloss": "when driving, anyone",
+                "b": "ajaessani",
+                "bGloss": "while I drive"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ajaessa ei saa käyttää puhelinta.",
+                "spoken": "Kun ajaa, ei saa käyttää puhelinta.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "You mustn’t use a phone while driving."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ajaessa ei saa käyttää puhelinta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You mustn’t use a phone while driving.",
+            "accept": [
+              "You mustn’t use a phone while driving."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With no genitive and no suffix *ajaessa* is about drivers in general.",
+              "contrast": {
+                "a": "Ajaessa ei saa käyttää puhelinta.",
+                "aGloss": "You mustn’t use a phone while driving.",
+                "b": "Ajaessani kuuntelen radiota.",
+                "bGloss": "While driving I listen to the radio."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ajaessa ei saa käyttää puhelinta.",
+                "spoken": "Kun ajaa, ei saa käyttää puhelinta.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "You mustn’t use a phone while driving."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

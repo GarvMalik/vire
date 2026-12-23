@@ -1,0 +1,1049 @@
+{
+  "key": "fi.object.decision",
+  "domain": "object",
+  "title": "Total or partitive: the four-step decision",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "A Finnish object shows whether the sentence reaches a whole result. The partitive says it does not: the thing is denied, the verb aims at no result, the action is unfinished or the amount is open. The total object is what is left when none of that applies. Ask the four questions in order.",
+    "sections": [
+      {
+        "heading": "Ask in this order",
+        "text": "Each question ends the matter if the answer is yes. Only a sentence that passes all three gets a total object. The order matters: a negative sentence with a finished-looking action is still partitive.",
+        "examples": [
+          {
+            "standard": "En lukenut kirjaa loppuun.",
+            "spoken": "En lukenu kirjaa loppuun.",
+            "regional": null,
+            "gloss": "I didn’t read the book to the end."
+          }
+        ],
+        "table": {
+          "caption": "The four steps",
+          "columns": [
+            {
+              "title": "Step",
+              "lang": "en"
+            },
+            {
+              "title": "Question",
+              "lang": "en"
+            },
+            {
+              "title": "If yes",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "Is the clause negative?",
+              "partitive",
+              "En osta auto|a."
+            ],
+            [
+              "2",
+              "Is it a partitive verb, with no result added?",
+              "partitive",
+              "Odotan bussi|a."
+            ],
+            [
+              "3",
+              "Is the action unfinished, or the amount open?",
+              "partitive",
+              "Juon kahvi|a."
+            ],
+            [
+              "4",
+              "None of these",
+              "total",
+              "Ostan auto|n."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Which form the total object takes",
+        "text": "Step 4 decides the case, not yet the shape. A plural ends in *-t* and a personal pronoun has its accusative. A singular noun ends in *-n* when the verb has a subject to agree with, and stays bare in an imperative to *sinä*, *te* or *me*, in the passive and after verbs of necessity. An imperative in the third person keeps the *-n*: *syököön omenan*. After a number the noun is in the partitive and the number stays in the basic form: *ostin kaksi lippua* is a total object. The number one is different, since it takes the *-n* itself: *ostin yhden lipun*.",
+        "examples": [
+          {
+            "standard": "Auto myytiin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The car was sold."
+          },
+          {
+            "standard": "Ottakaa numero.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Please take a number."
+          }
+        ],
+        "table": {
+          "caption": "Shapes of the total object",
+          "columns": [
+            {
+              "title": "Sentence",
+              "lang": "en"
+            },
+            {
+              "title": "One thing",
+              "lang": "fi"
+            },
+            {
+              "title": "Several things",
+              "lang": "fi"
+            },
+            {
+              "title": "A person",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "statement",
+              "Näen auto|n.",
+              "Näen auto|t.",
+              "Näen häne|t."
+            ],
+            [
+              "imperative, sinä",
+              "Vie auto!",
+              "Vie auto|t!",
+              "Vie häne|t!"
+            ],
+            [
+              "passive",
+              "Auto vie|tiin.",
+              "Auto|t vie|tiin.",
+              "Häne|t vie|tiin."
+            ],
+            [
+              "necessity",
+              "Täytyy viedä auto.",
+              "Täytyy viedä auto|t.",
+              "Täytyy viedä häne|t."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When the answer is both",
+        "text": "Where step 3 is the deciding one, both cases are usually correct sentences with different meanings. *Luin kirjan* says that the book was finished, *luin kirjaa* only that some reading happened. The drill sentences give a clue that settles it.",
+        "examples": [
+          {
+            "standard": "Luin kirjaa tunnin ja menin nukkumaan.",
+            "spoken": "Mä luin kirjaa tunnin ja menin nukkuun.",
+            "regional": null,
+            "gloss": "I read my book for an hour and went to bed."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.object.total-forms",
+        "why": "That chapter is about the shape of the total object once you know you need it."
+      },
+      {
+        "key": "fi.object.partitive-verbs",
+        "why": "That chapter lists the verbs behind step 2."
+      },
+      {
+        "key": "fi.nouns.partitive",
+        "why": "The partitive has other jobs, such as after numbers, that are not about objects."
+      },
+      {
+        "key": "fi.sentences.necessity",
+        "why": "There the person who has to act is in the genitive. The *-n* is not an object ending."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.object.decision.negation",
+      "kind": "concept",
+      "lemma": "auto",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 1: negative clause",
+      "detail": {
+        "nuance": "This check comes before the others. A few negative sentences keep the total object, such as *en ostanut kuin auton*, ‘I bought only a car’, and a negative question that is really a suggestion.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En ostanut autoa.",
+            "spoken": "En ostanu autoo.",
+            "regional": null,
+            "gloss": "I didn’t buy a car."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ostanut ___.",
+            "cue": "auto",
+            "gloss": "I didn’t buy the car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "autoa",
+            "accept": [
+              "autoa"
+            ],
+            "reject": [
+              {
+                "text": "auton",
+                "reason": "The buying is denied, so the object cannot be total."
+              },
+              {
+                "text": "auto",
+                "reason": "The bare form is a total object too, and here the buying is denied."
+              }
+            ],
+            "lemma": "auto",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*auto*, partitive, negative clause",
+            "note": {
+              "text": "Step 1. A negative clause takes the partitive, however definite the thing and however complete the action would have been. The rare exceptions do not really deny anything, as in *en ostanut kuin auton*, ‘only a car’.",
+              "contrast": {
+                "a": "En ostanut autoa.",
+                "aGloss": "I didn’t buy a car.",
+                "b": "Ostin auton.",
+                "bGloss": "I bought a car."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ostanut autoa.",
+                "spoken": "En ostanu autoo.",
+                "regional": null,
+                "gloss": "I didn’t buy the car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Will the object be total or partitive?",
+            "text": "Emme nähneet (elokuva).",
+            "cue": null,
+            "gloss": "We didn’t see the film.",
+            "options": [
+              "Total",
+              "Partitive"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Partitive",
+            "accept": [
+              "Partitive"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The verb is negated, so the object is partitive: *elokuvaa*.",
+              "contrast": {
+                "a": "Emme nähneet elokuvaa.",
+                "aGloss": "We didn’t see the film.",
+                "b": "Näimme elokuvan.",
+                "bGloss": "We saw the film."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Emme nähneet elokuvaa.",
+                "spoken": "Me ei nähty leffaa.",
+                "regional": null,
+                "gloss": "We didn’t see the film."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.partitive-verb",
+      "kind": "concept",
+      "lemma": "auttaa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 2: partitive verb",
+      "detail": {
+        "nuance": "A property of the verb, learned with the verb.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Autan sinua.",
+            "spoken": "Mä autan sua.",
+            "regional": null,
+            "gloss": "I’ll help you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Autan ___.",
+            "cue": "hän",
+            "gloss": "I’m helping him or her."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "häntä",
+            "accept": [
+              "häntä"
+            ],
+            "reject": [
+              {
+                "text": "hänet",
+                "reason": "*Auttaa* takes the partitive, even for one definite person."
+              },
+              {
+                "text": "hänelle",
+                "reason": "Unlike some languages, Finnish does not help ‘to’ someone."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, partitive, after *auttaa*",
+            "note": {
+              "text": "Step 2. Some verbs take the partitive in positive sentences too, unless a result is added, as in *autoin hänet ylös* or *ajattelin asian loppuun*. They mostly name a feeling, an attitude or an activity with no result, such as *rakastaa*, *odottaa*, *auttaa*, *ajatella*, *pelätä* and *kaivata*.",
+              "contrast": {
+                "a": "Rakastan sinua.",
+                "aGloss": "I love you.",
+                "b": "Näen sinut.",
+                "bGloss": "I see you."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Autan häntä.",
+                "spoken": "Mä autan sitä.",
+                "regional": null,
+                "gloss": "I’m helping him or her."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaipaan ___.",
+            "cue": "kesä",
+            "gloss": "I miss summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kesää",
+            "accept": [
+              "kesää"
+            ],
+            "reject": [
+              {
+                "text": "kesän",
+                "reason": "*Kaivata* takes the partitive."
+              }
+            ],
+            "lemma": "kesä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kesä*, partitive, after *kaivata*",
+            "note": {
+              "text": "What you miss is in the partitive: missing something brings it to no result.",
+              "contrast": {
+                "a": "Kaipaan kesää.",
+                "aGloss": "I miss summer.",
+                "b": "Vietän kesän täällä.",
+                "bGloss": "I’ll spend the summer here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kaipaan kesää.",
+                "spoken": "Mä kaipaan kesää.",
+                "regional": null,
+                "gloss": "I miss summer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.ongoing",
+      "kind": "concept",
+      "lemma": "kirja",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 3: unfinished action",
+      "detail": {
+        "nuance": "The same verb takes either case, and the choice tells which is meant.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Luen kirjaa.",
+            "spoken": "Mä luen kirjaa.",
+            "regional": null,
+            "gloss": "I’m reading a book."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Luen juuri ___.",
+            "cue": "kirja",
+            "gloss": "I’m in the middle of reading a book."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjaa",
+            "accept": [
+              "kirjaa"
+            ],
+            "reject": [
+              {
+                "text": "kirjan",
+                "reason": "The total object would mean that the whole book gets read. *Juuri* and the gloss say the reading is in progress."
+              }
+            ],
+            "lemma": "kirja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirja*, partitive, action going on",
+            "note": {
+              "text": "Step 3, the action. If it is still going on, or is not carried to any end, the object is partitive.",
+              "contrast": {
+                "a": "Luen kirjaa.",
+                "aGloss": "I’m reading a book.",
+                "b": "Luen kirjan.",
+                "bGloss": "I’ll read the whole book."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luen juuri kirjaa.",
+                "spoken": "Mä luen just kirjaa.",
+                "regional": null,
+                "gloss": "I’m in the middle of reading a book."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Will the object be total or partitive?",
+            "text": "Maalasin (aita) koko päivän, eikä se tullut valmiiksi.",
+            "cue": null,
+            "gloss": "I spent all day painting the fence, and it didn’t get finished.",
+            "options": [
+              "Total",
+              "Partitive"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Partitive",
+            "accept": [
+              "Partitive"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The fence was not finished, so the painting never reached its result: *aitaa*.",
+              "contrast": {
+                "a": "Maalasin aitaa.",
+                "aGloss": "I was painting the fence.",
+                "b": "Maalasin aidan.",
+                "bGloss": "I painted the whole fence."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maalasin aitaa koko päivän, eikä se tullut valmiiksi.",
+                "spoken": "Mä maalasin aitaa koko päivän, eikä se tullu valmiiks.",
+                "regional": null,
+                "gloss": "I spent all day painting the fence, and it didn’t get finished."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.amount",
+      "kind": "concept",
+      "lemma": "maito",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 3: no fixed amount",
+      "detail": {
+        "nuance": "Covers mass nouns, abstract nouns and ‘some’ in the plural.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ostin maitoa.",
+            "spoken": "Mä ostin maitoo.",
+            "regional": null,
+            "gloss": "I bought some milk."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___.",
+            "cue": "maito",
+            "gloss": "I bought some milk."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maitoa",
+            "accept": [
+              "maitoa"
+            ],
+            "reject": [
+              {
+                "text": "maidon",
+                "reason": "This would be a particular portion already in mind: the milk on the list."
+              }
+            ],
+            "lemma": "maito",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*maito*, partitive, unbounded amount",
+            "note": {
+              "text": "Step 3, the amount. A substance, an abstraction or an unspecified number of things has no fixed edge, so it is partitive. A definite whole portion is total.",
+              "contrast": {
+                "a": "Juon kahvia.",
+                "aGloss": "I’m drinking coffee.",
+                "b": "Juon kahvin loppuun.",
+                "bGloss": "I’ll finish my coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin maitoa.",
+                "spoken": "Mä ostin maitoo.",
+                "regional": null,
+                "gloss": "I bought some milk."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Torilta saa ___.",
+            "cue": "omena",
+            "gloss": "You can get apples at the market."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "omenoita",
+            "accept": [
+              "omenoita",
+              "omenia"
+            ],
+            "reject": [
+              {
+                "text": "omenat",
+                "reason": "This would mean particular apples already known. Here it is apples in general."
+              }
+            ],
+            "lemma": "omena",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*omena*, plural partitive",
+            "note": {
+              "text": "Some apples, not a known set, is partitive plural. *Saada* in this sense means that they are available.",
+              "contrast": {
+                "a": "Ostin omenoita.",
+                "aGloss": "I bought some apples.",
+                "b": "Ostin omenat.",
+                "bGloss": "I bought the apples."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Torilta saa omenoita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You can get apples at the market."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.total-n",
+      "kind": "concept",
+      "lemma": "auto",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 4: total object in -n",
+      "detail": {
+        "nuance": "A whole thing and a completed, or to-be-completed, action.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ostin auton.",
+            "spoken": "Mä ostin auton.",
+            "regional": null,
+            "gloss": "I bought a car."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin eilen ___.",
+            "cue": "auto",
+            "gloss": "Yesterday I bought a car."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "auton",
+            "accept": [
+              "auton"
+            ],
+            "reject": [
+              {
+                "text": "autoa",
+                "reason": "Buying a car yesterday is a finished action on a whole thing."
+              }
+            ],
+            "lemma": "auto",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*auto*, total object *-n*",
+            "note": {
+              "text": "Step 4. Otherwise the object is total. A singular noun takes *-n*, which looks like the genitive.",
+              "contrast": {
+                "a": "Ostan auton.",
+                "aGloss": "I’ll buy a car.",
+                "b": "Ostan autoa.",
+                "bGloss": "I’m in the process of buying a car."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin eilen auton.",
+                "spoken": "Mä ostin eilen auton.",
+                "regional": null,
+                "gloss": "Yesterday I bought a car."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Will the object be total or partitive?",
+            "text": "Voitko avata (ikkuna)?",
+            "cue": null,
+            "gloss": "Can you open the window?",
+            "options": [
+              "Total",
+              "Partitive"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Total",
+            "accept": [
+              "Total"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Opening a window is one whole act on one whole thing, so the object is total: *ikkunan*.",
+              "contrast": {
+                "a": "Avaa ikkuna.",
+                "aGloss": "Open the window: bare after the imperative.",
+                "b": "Voitko avata ikkunan?",
+                "bGloss": "Can you open the window?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voitko avata ikkunan?",
+                "spoken": "Voitsä avata ikkunan?",
+                "regional": null,
+                "gloss": "Can you open the window?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.plural-pronoun",
+      "kind": "concept",
+      "lemma": "lippu",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 4: total object in -t",
+      "detail": {
+        "nuance": "Plural things and personal pronouns.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Näin hänet eilen.",
+            "spoken": "Mä näin sen eilen.",
+            "regional": null,
+            "gloss": "I saw him or her yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___.",
+            "cue": "lippu",
+            "gloss": "I bought the tickets."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liput",
+            "accept": [
+              "liput",
+              "lippuni"
+            ],
+            "reject": [
+              {
+                "text": "lippuja",
+                "reason": "This is ‘some tickets’, with no particular set in mind."
+              },
+              {
+                "text": "lipun",
+                "reason": "This is one ticket."
+              }
+            ],
+            "lemma": "lippu",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*lippu*, plural total object *-t*",
+            "note": {
+              "text": "Step 4, plurals and persons. A total object in the plural ends in *-t*. The personal pronouns have an accusative of their own: *minut*, *sinut*, *hänet*, *meidät*, *teidät*, *heidät*, and *kenet* for ‘whom’.",
+              "contrast": {
+                "a": "Näin hänet.",
+                "aGloss": "I saw him or her.",
+                "b": "Ostin liput.",
+                "bGloss": "I bought the tickets."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin liput.",
+                "spoken": "Mä ostin liput.",
+                "regional": null,
+                "gloss": "I bought the tickets."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Näin ___ eilen.",
+            "cue": "hän",
+            "gloss": "I saw him or her yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänet",
+            "accept": [
+              "hänet"
+            ],
+            "reject": [
+              {
+                "text": "hänen",
+                "reason": "A personal pronoun does not take *-n* as an object. *Hänen* means ‘his or her’."
+              },
+              {
+                "text": "häntä",
+                "reason": "Seeing someone yesterday is a complete event, so the object is total."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "kohdanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, accusative *-t*",
+            "note": {
+              "text": "A personal pronoun as a total object has its own accusative in *-t*.",
+              "contrast": {
+                "a": "Näin hänet.",
+                "aGloss": "I saw him or her.",
+                "b": "Näin auton.",
+                "bGloss": "I saw a car."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Näin hänet eilen.",
+                "spoken": "Mä näin sen eilen.",
+                "regional": null,
+                "gloss": "I saw him or her yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.decision.bare",
+      "kind": "concept",
+      "lemma": "omena",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Step 4: total object in the basic form",
+      "detail": {
+        "nuance": "No subject that the verb agrees with, so no *-n*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Syö omena!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Eat the apple."
+          },
+          {
+            "standard": "Minun täytyy ostaa lippu.",
+            "spoken": "Mun täytyy ostaa lippu.",
+            "regional": null,
+            "gloss": "I have to buy a ticket."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Syö ___!",
+            "cue": null,
+            "gloss": "Eat the apple."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "omena",
+            "accept": [
+              "omena"
+            ],
+            "reject": [
+              {
+                "text": "omenan",
+                "reason": "After an imperative to *sinä* the object has no *-n*."
+              },
+              {
+                "text": "omenaa",
+                "reason": "This would be ‘have some apple’."
+              },
+              {
+                "text": "omenasi",
+                "reason": "Good Finnish for ‘eat your apple’. The gloss says ‘the apple’."
+              }
+            ],
+            "lemma": "omena",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*omena*, total object after an imperative",
+            "note": {
+              "text": "Step 4, no *-n*. With an imperative to *sinä*, *te* or *me*, in the passive and in necessity sentences, a singular total object stays in the basic form.",
+              "contrast": {
+                "a": "Syö omena!",
+                "aGloss": "Eat the apple.",
+                "b": "Syön omenan.",
+                "bGloss": "I’ll eat the apple."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syö omena!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Eat the apple."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Will the object be total or partitive?",
+            "text": "(ovi) avattiin kello kahdeksan.",
+            "cue": null,
+            "gloss": "The door was opened at eight.",
+            "options": [
+              "Total",
+              "Partitive"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Total",
+            "accept": [
+              "Total"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*ovi*, total object in the passive",
+            "note": {
+              "text": "The door was opened, a whole result, so the object is total. In the passive it has the basic form: *ovi*.",
+              "contrast": {
+                "a": "Ovi avattiin.",
+                "aGloss": "The door was opened.",
+                "b": "Ovea avattiin.",
+                "bGloss": "Someone was working at opening the door."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ovi avattiin kello kahdeksan.",
+                "spoken": "Ovi avattiin kello kaheksan.",
+                "regional": null,
+                "gloss": "The door was opened at eight."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

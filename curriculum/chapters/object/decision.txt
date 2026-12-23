@@ -1,0 +1,158 @@
+key: fi.object.decision
+read: yes
+idea: A Finnish object shows whether the sentence reaches a whole result. The partitive says it does not: the thing is denied, the verb aims at no result, the action is unfinished or the amount is open. The total object is what is left when none of that applies. Ask the four questions in order.
+confused: fi.object.total-forms | That chapter is about the shape of the total object once you know you need it.
+confused: fi.object.partitive-verbs | That chapter lists the verbs behind step 2.
+confused: fi.nouns.partitive | The partitive has other jobs, such as after numbers, that are not about objects.
+confused: fi.sentences.necessity | There the person who has to act is in the genitive. The *-n* is not an object ending.
+
+== Ask in this order
+Each question ends the matter if the answer is yes. Only a sentence that passes all three gets a total object. The order matters: a negative sentence with a finished-looking action is still partitive.
+table: The four steps
+| Step (en) | Question (en) | If yes (en) | Example
+| 1 | Is the clause negative? | partitive | En osta auto|a.
+| 2 | Is it a partitive verb, with no result added? | partitive | Odotan bussi|a.
+| 3 | Is the action unfinished, or the amount open? | partitive | Juon kahvi|a.
+| 4 | None of these | total | Ostan auto|n.
+ex: En lukenut kirjaa loppuun. | En lukenu kirjaa loppuun. | I didn’t read the book to the end.
+
+== Which form the total object takes
+Step 4 decides the case, not yet the shape. A plural ends in *-t* and a personal pronoun has its accusative. A singular noun ends in *-n* when the verb has a subject to agree with, and stays bare in an imperative to *sinä*, *te* or *me*, in the passive and after verbs of necessity. An imperative in the third person keeps the *-n*: *syököön omenan*. After a number the noun is in the partitive and the number stays in the basic form: *ostin kaksi lippua* is a total object. The number one is different, since it takes the *-n* itself: *ostin yhden lipun*.
+table: Shapes of the total object
+| Sentence (en) | One thing | Several things | A person
+| statement | Näen auto|n. | Näen auto|t. | Näen häne|t.
+| imperative, sinä | Vie auto! | Vie auto|t! | Vie häne|t!
+| passive | Auto vie|tiin. | Auto|t vie|tiin. | Häne|t vie|tiin.
+| necessity | Täytyy viedä auto. | Täytyy viedä auto|t. | Täytyy viedä häne|t.
+ex: Auto myytiin. | - | The car was sold.
+ex: Ottakaa numero. | - | Please take a number.
+
+== When the answer is both
+Where step 3 is the deciding one, both cases are usually correct sentences with different meanings. *Luin kirjan* says that the book was finished, *luin kirjaa* only that some reading happened. The drill sentences give a clue that settles it.
+ex: Luin kirjaa tunnin ja menin nukkumaan. | Mä luin kirjaa tunnin ja menin nukkuun. | I read my book for an hour and went to bed.
+
+# negation | auto | concept | - | A2.1 | Step 1: negative clause
+nuance: This check comes before the others. A few negative sentences keep the total object, such as *en ostanut kuin auton*, ‘I bought only a car’, and a negative question that is really a suggestion.
+ex: En ostanut autoa. | En ostanu autoo. | I didn’t buy a car.
+> typed | En ostanut ___. | autoa | auto
+no: auton = The buying is denied, so the object cannot be total.
+no: auto = The bare form is a total object too, and here the buying is denied.
+rule: Step 1. A negative clause takes the partitive, however definite the thing and however complete the action would have been. The rare exceptions do not really deny anything, as in *en ostanut kuin auton*, ‘only a car’.
+vs: En ostanut autoa. | I didn’t buy a car. | Ostin auton. | I bought a car.
+form: *auto*, partitive, negative clause
+ex: En ostanut autoa. | En ostanu autoo. | I didn’t buy the car.
+> decide | Emme nähneet (elokuva). | Partitive | We didn’t see the film.
+rule: The verb is negated, so the object is partitive: *elokuvaa*.
+vs: Emme nähneet elokuvaa. | We didn’t see the film. | Näimme elokuvan. | We saw the film.
+options: Total; Partitive
+instruction: Will the object be total or partitive?
+to: en
+ex: Emme nähneet elokuvaa. | Me ei nähty leffaa. | We didn’t see the film.
+
+# partitive-verb | auttaa | concept | - | A2.1 | Step 2: partitive verb
+nuance: A property of the verb, learned with the verb.
+ex: Autan sinua. | Mä autan sua. | I’ll help you.
+> typed | Autan ___. | häntä | hän
+no: hänet = *Auttaa* takes the partitive, even for one definite person.
+no: hänelle = Unlike some languages, Finnish does not help ‘to’ someone.
+rule: Step 2. Some verbs take the partitive in positive sentences too, unless a result is added, as in *autoin hänet ylös* or *ajattelin asian loppuun*. They mostly name a feeling, an attitude or an activity with no result, such as *rakastaa*, *odottaa*, *auttaa*, *ajatella*, *pelätä* and *kaivata*.
+vs: Rakastan sinua. | I love you. | Näen sinut. | I see you.
+form: *hän*, partitive, after *auttaa*
+lemma: hän
+ex: Autan häntä. | Mä autan sitä. | I’m helping him or her.
+> typed | Kaipaan ___. | kesää | kesä
+no: kesän = *Kaivata* takes the partitive.
+rule: What you miss is in the partitive: missing something brings it to no result.
+vs: Kaipaan kesää. | I miss summer. | Vietän kesän täällä. | I’ll spend the summer here.
+form: *kesä*, partitive, after *kaivata*
+lemma: kesä
+ex: Kaipaan kesää. | Mä kaipaan kesää. | I miss summer.
+
+# ongoing | kirja | concept | - | A2.1 | Step 3: unfinished action
+nuance: The same verb takes either case, and the choice tells which is meant.
+ex: Luen kirjaa. | Mä luen kirjaa. | I’m reading a book.
+> typed | Luen juuri ___. | kirjaa | kirja
+no: kirjan = The total object would mean that the whole book gets read. *Juuri* and the gloss say the reading is in progress.
+rule: Step 3, the action. If it is still going on, or is not carried to any end, the object is partitive.
+vs: Luen kirjaa. | I’m reading a book. | Luen kirjan. | I’ll read the whole book.
+form: *kirja*, partitive, action going on
+ex: Luen juuri kirjaa. | Mä luen just kirjaa. | I’m in the middle of reading a book.
+> decide | Maalasin (aita) koko päivän, eikä se tullut valmiiksi. | Partitive | I spent all day painting the fence, and it didn’t get finished.
+rule: The fence was not finished, so the painting never reached its result: *aitaa*.
+vs: Maalasin aitaa. | I was painting the fence. | Maalasin aidan. | I painted the whole fence.
+options: Total; Partitive
+instruction: Will the object be total or partitive?
+to: en
+ex: Maalasin aitaa koko päivän, eikä se tullut valmiiksi. | Mä maalasin aitaa koko päivän, eikä se tullu valmiiks. | I spent all day painting the fence, and it didn’t get finished.
+
+# amount | maito | concept | - | A2.1 | Step 3: no fixed amount
+nuance: Covers mass nouns, abstract nouns and ‘some’ in the plural.
+ex: Ostin maitoa. | Mä ostin maitoo. | I bought some milk.
+> typed | Ostin ___. | maitoa | maito
+no: maidon = This would be a particular portion already in mind: the milk on the list.
+rule: Step 3, the amount. A substance, an abstraction or an unspecified number of things has no fixed edge, so it is partitive. A definite whole portion is total.
+vs: Juon kahvia. | I’m drinking coffee. | Juon kahvin loppuun. | I’ll finish my coffee.
+form: *maito*, partitive, unbounded amount
+> typed | Torilta saa ___. | omenoita / omenia | omena
+no: omenat = This would mean particular apples already known. Here it is apples in general.
+rule: Some apples, not a known set, is partitive plural. *Saada* in this sense means that they are available.
+vs: Ostin omenoita. | I bought some apples. | Ostin omenat. | I bought the apples.
+form: *omena*, plural partitive
+lemma: omena
+ex: Torilta saa omenoita. | - | You can get apples at the market.
+
+# total-n | auto | concept | - | A2.1 | Step 4: total object in -n
+nuance: A whole thing and a completed, or to-be-completed, action.
+ex: Ostin auton. | Mä ostin auton. | I bought a car.
+> typed | Ostin eilen ___. | auton | auto
+no: autoa = Buying a car yesterday is a finished action on a whole thing.
+rule: Step 4. Otherwise the object is total. A singular noun takes *-n*, which looks like the genitive.
+vs: Ostan auton. | I’ll buy a car. | Ostan autoa. | I’m in the process of buying a car.
+form: *auto*, total object *-n*
+ex: Ostin eilen auton. | Mä ostin eilen auton. | Yesterday I bought a car.
+> decide | Voitko avata (ikkuna)? | Total | Can you open the window?
+rule: Opening a window is one whole act on one whole thing, so the object is total: *ikkunan*.
+vs: Avaa ikkuna. | Open the window: bare after the imperative. | Voitko avata ikkunan? | Can you open the window?
+options: Total; Partitive
+instruction: Will the object be total or partitive?
+to: en
+ex: Voitko avata ikkunan? | Voitsä avata ikkunan? | Can you open the window?
+
+# plural-pronoun | lippu | concept | - | A2.1 | Step 4: total object in -t
+nuance: Plural things and personal pronouns.
+ex: Näin hänet eilen. | Mä näin sen eilen. | I saw him or her yesterday.
+> typed | Ostin ___. | liput / lippuni | lippu
+no: lippuja = This is ‘some tickets’, with no particular set in mind.
+no: lipun = This is one ticket.
+rule: Step 4, plurals and persons. A total object in the plural ends in *-t*. The personal pronouns have an accusative of their own: *minut*, *sinut*, *hänet*, *meidät*, *teidät*, *heidät*, and *kenet* for ‘whom’.
+vs: Näin hänet. | I saw him or her. | Ostin liput. | I bought the tickets.
+form: *lippu*, plural total object *-t*
+ex: Ostin liput. | Mä ostin liput. | I bought the tickets.
+> typed | Näin ___ eilen. | hänet | hän
+no: hänen = A personal pronoun does not take *-n* as an object. *Hänen* means ‘his or her’.
+no: häntä = Seeing someone yesterday is a complete event, so the object is total.
+rule: A personal pronoun as a total object has its own accusative in *-t*.
+vs: Näin hänet. | I saw him or her. | Näin auton. | I saw a car.
+form: *hän*, accusative *-t*
+lemma: hän
+
+# bare | omena | concept | - | A2.1 | Step 4: total object in the basic form
+nuance: No subject that the verb agrees with, so no *-n*.
+ex: Syö omena! | - | Eat the apple.
+ex: Minun täytyy ostaa lippu. | Mun täytyy ostaa lippu. | I have to buy a ticket.
+> typed | Syö ___! | omena | -
+no: omenan = After an imperative to *sinä* the object has no *-n*.
+no: omenaa = This would be ‘have some apple’.
+no: omenasi = Good Finnish for ‘eat your apple’. The gloss says ‘the apple’.
+rule: Step 4, no *-n*. With an imperative to *sinä*, *te* or *me*, in the passive and in necessity sentences, a singular total object stays in the basic form.
+vs: Syö omena! | Eat the apple. | Syön omenan. | I’ll eat the apple.
+instruction: Type the missing word
+form: *omena*, total object after an imperative
+> decide | (ovi) avattiin kello kahdeksan. | Total | The door was opened at eight.
+rule: The door was opened, a whole result, so the object is total. In the passive it has the basic form: *ovi*.
+vs: Ovi avattiin. | The door was opened. | Ovea avattiin. | Someone was working at opening the door.
+options: Total; Partitive
+instruction: Will the object be total or partitive?
+to: en
+form: *ovi*, total object in the passive
+ex: Ovi avattiin kello kahdeksan. | Ovi avattiin kello kaheksan. | The door was opened at eight.

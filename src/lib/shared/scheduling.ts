@@ -1,0 +1,46 @@
+import { z } from 'zod'
+
+export const Grade = z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4)])
+/** 1 Again, 2 Hard, 3 Good, 4 Easy. Same numbers as ts-fsrs. */
+export type Grade = z.infer<typeof Grade>
+export const GRADES = [1, 2, 3, 4] as const satisfies readonly Grade[]
+
+/** Every field ts-fsrs keeps on an FSRS-7 card, with times as UTC milliseconds. */
+export type SchedulerState = {
+  state: 0 | 1 | 2 | 3 // new, learning, review, relearning
+  scheduleStatus: string
+  stability: number
+  stabilityFast: number
+  difficulty: number
+  dueAt: number
+  lastReviewAt: number | null
+  reps: number
+  lapses: number
+  scheduledDays: number
+  learningStep: number
+}
+
+/** How early a card in its learning steps may be shown when nothing else is left in the session. */
+export const LEARN_AHEAD_MS = 10 * 60_000
+
+/** Acquisition or settled, as defined in specs/requirements.md. */
+export type Stage = 'new' | 'acquisition' | 'settled'
+
+export const Settings = z.object({
+  desiredRetention: z.number().min(0.75).max(0.96),
+  maximumIntervalDays: z.number().int().min(30).max(3650),
+  newPerDay: z.object({ fi: z.number().int().min(0).max(100), en: z.number().int().min(0).max(100) }),
+  singleKeyShortcuts: z.boolean(),
+  regionalNotes: z.boolean(),
+  theme: z.enum(['system', 'light', 'dark']),
+})
+export type Settings = z.infer<typeof Settings>
+
+export const DEFAULT_SETTINGS: Settings = {
+  desiredRetention: 0.9,
+  maximumIntervalDays: 365,
+  newPerDay: { fi: 10, en: 5 },
+  singleKeyShortcuts: true,
+  regionalNotes: false,
+  theme: 'system',
+}

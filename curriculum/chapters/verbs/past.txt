@@ -1,0 +1,162 @@
+key: fi.verbs.past
+read: yes
+idea: The sign of the past is *i*, placed between the stem and the personal ending: *sanon*, *sanoin*. The work lies in what that *i* does to the vowel before it. *O*, *ö*, *u* and *y* stand firm, *e*, *i* and *ä* give way, and *a* either gives way or turns into *o*. A denied past has no *i* at all: the main verb is a participle, *en sanonut*.
+confused: fi.verbs.perfect | The perfect uses the same participle with *olla*: *olen sanonut*. Its link to the present is explained there.
+confused: fi.verbs.conditional | The sign of the conditional is *-isi-*, and type 4 has *-si-* in the past: *halusin*, *haluaisin*.
+confused: fi.verbs.passive | ‘We’ in speech uses the passive past: *me mentiin*. The passive has its own past form.
+
+== Type 1: four rules
+Look at the last vowel of the stem: *sano-*, *luke-*, *maksa-*. Rule 1: *o*, *ö*, *u* and *y* stay. Rule 2: *e*, *i* and *ä* disappear. Rule 3: *a* turns into *o* in verbs of two syllables with *a* as their first vowel, and disappears in the others. Rule 4: in verbs in *-ltaa*, *-ntaa* and *-rtaa*, and in the same verbs with *ä*, the *t* usually becomes *s*: *kielsin*, *lensin*, *ymmärsin*. It stays where rule 3 gives *o*: *antaa*, *annoin*; *kantaa*, *kannoin*; *kaataa*, *kaadoin*. Where a single *t* follows two vowels there is no safe rule: *huutaa*, *löytää*, *pyytää* and *tietää* have *s*, but *hoitaa*, *noutaa* and *sietää* keep the *t*: *hoidin*. Gradation is as in the present: weak with *minä*, strong with *hän* and *he*.
+table: The four rules
+| Rule (en) | Basic form | I | He or she | Meaning (en)
+| 1: *o, ö, u, y* stay | sanoa | sano|in | sano|i | to say
+| 1 | nukkua | nuku|in | nukku|i | to sleep
+| 2: *e, i, ä* go | lukea | lu|in | luk|i | to read
+| 2 | oppia | op|in | opp|i | to learn
+| 2 | heittää | heit|in | heitt|i | to throw
+| 3: *a* becomes *o* | maksaa | makso|in | makso|i | to pay
+| 3: *a* goes | ottaa | ot|in | ott|i | to take
+| 3: *a* goes | matkustaa | matkust|in | matkust|i | to travel
+| 4: *t* becomes *s* | ymmärtää | ymmärs|in | ymmärs|i | to understand
+| 4 | löytää | löys|in | löys|i | to find
+ex: Lapset nukkuivat, ja minä luin lehteä. | Lapset nukkui ja mä luin lehtee. | The children were asleep, and I was reading the paper.
+
+== The other types
+Type 2 loses the first of its two vowels: *syö-*, *söi-*; *saa-*, *sai-*. Verbs in *-ida* stay as they are, so *voin* is both ‘I can’ and ‘I could’. In types 3, 5 and 6 the *e* of the stem gives way to *i*. Type 4 has *-si-* in place of the last *a* or *ä* of its stem. In type 2, *käydä*, *tehdä* and *nähdä* have forms of their own.
+table: The past in types 2 to 6
+| Type | Basic form | I | He or she | Meaning (en)
+| 2 | saada | sa|in | sa|i | to get
+| 2 | syödä | sö|in | sö|i | to eat
+| 2 | käydä | käv|in | käv|i | to visit
+| 2 | tehdä | te|in | tek|i | to do
+| 3 | mennä | men|in | men|i | to go
+| 4 | avata | ava|sin | ava|si | to open
+| 4 | tavata | tapa|sin | tapa|si | to meet
+| 5 | valita | valits|in | valits|i | to choose
+| 6 | vanheta | vanhen|in | vanhen|i | to grow old
+ex: Kävin kaupungilla ja tapasin Annan. | Mä kävin kaupungilla ja tapasin Annan. | I went into town and met Anna.
+
+== Denying the past
+The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*.
+table: From the basic form to the denied past
+| Basic form | hän ei | he eivät | Meaning (en)
+| nukkua | nukku|nut | nukku|neet | didn’t sleep
+| syödä | syö|nyt | syö|neet | didn’t eat
+| tulla | tul|lut | tul|leet | didn’t come
+| nousta | nous|sut | nous|seet | didn’t get up
+| tavata | tavan|nut | tavan|neet | didn’t meet
+| valita | valin|nut | valin|neet | didn’t choose
+ex: Emme löytäneet parkkipaikkaa. | Me ei löydetty parkkipaikkaa. | We didn’t find a parking space.
+
+# rule-one | sanoa | concept | - | A2.1 | Rule 1: o, ö, u and y stay
+nuance: The easiest group: add *i* and nothing else happens.
+ex: Mitä sinä sanoit? | Mitä sä sanoit? | What did you say?
+> typed | Mitä sinä ___? | sanoit | sanoa
+no: sanot = This is the present, ‘what do you say?’.
+rule: *Sano-*, *-i-*, *-t*. The *o* is not affected by the *i*.
+vs: sinä sanot | you say | sinä sanoit | you said
+
+# rule-two | lukea | concept | - | A2.1 | Rule 2: e, i and ä disappear
+nuance: In verbs in *-ia* and *-iä* the *minä* form is then the same in both tenses: *opin* is ‘I learn’ and ‘I learned’.
+ex: Luin uutiset aamulla. | Mä luin uutiset aamulla. | I read the news this morning.
+> typed | ___ uutiset aamulla. | luin | lukea, minä
+no: luen = This is the present.
+no: lukin = The *-n* closes the syllable, so the *k* disappears as in *luen*.
+rule: The *e* of *lukea* gives way to *i*. The *hän* form keeps its *k*: *luki*.
+vs: minä luin | I read, past | hän luki | he or she read, past
+> typed | Hän ___ uuden sanan. | oppi | oppia
+no: oppii = The long *ii* is the present, ‘learns’.
+no: opi = The *hän* form keeps the strong *pp* in the past as well.
+rule: The past has no lengthened vowel in the *hän* form. One *i* or two is the whole difference between the tenses.
+vs: hän oppii | he or she learns | hän oppi | he or she learned
+ex: Hän oppi uuden sanan. | Se oppi uuden sanan. | He or she learned a new word.
+
+# rule-three | maksaa | concept | - | A2.1 | Rule 3: a becomes o, or disappears
+nuance: Two syllables and *a* as the first vowel: *a* becomes *o*, as in *antaa*, *ajaa*, *auttaa*, *laulaa*. Otherwise it disappears.
+ex: Maksoin laskun eilen. | Mä maksoin laskun eilen. | I paid the bill yesterday.
+> typed | ___ laskun eilen. | maksoin | maksaa, minä
+no: maksin = *Maksaa* has two syllables and *a* as its first vowel, so its last *a* becomes *o*.
+no: maksan = This is the present.
+rule: *Maksaa* has two syllables, and the first vowel is *a*. Then *a* becomes *o* before the *i*.
+vs: maksaa : maksoin | first vowel *a* | muistaa : muistin | first vowel *u* | remark
+> typed | ___ väärän bussin. | otin | ottaa, minä
+no: otoin = The first vowel is *o*, not *a*, so the last *a* simply goes.
+no: otan = This is the present.
+rule: In two-syllable verbs with *o* or *u* as the first vowel the *a* disappears: *ottaa*, *ostaa*, *muistaa*.
+vs: ottaa : otin | first vowel *o* | auttaa : autoin | first vowel *a* | remark
+ex: Otin väärän bussin. | Mä otin väärän bussin. | I took the wrong bus.
+> typed | Me ___ junalla. | matkustimme | matkustaa
+no: matkustoimme = The *o* belongs to verbs of two syllables. *Matkustaa* has three.
+no: matkustamme = This is the present.
+rule: Longer verbs lose the *a* whatever the first vowel is: *matkustaa*, *rakastaa*, *odottaa*.
+vs: matkustaa : matkustin | three syllables | maksaa : maksoin | two syllables | remark
+ex: Me matkustimme junalla. | Me matkustettiin junalla. | We travelled by train.
+
+# rule-four | ymmärtää | concept | - | A2.1 | Rule 4: t becomes s
+nuance: The verbs to know first: *ymmärtää*, *lentää*, *kieltää*, *löytää*, *pyytää*, *tietää* and *huutaa*. *Tuntea* has it too: *tunsin*.
+ex: Ymmärsin kaiken. | Mä ymmärsin kaiken. | I understood everything.
+> typed | ___ kaiken. | ymmärsin | ymmärtää, minä
+no: ymmärrin = In the past *rt* becomes *rs* in this verb, for every person.
+no: ymmärrän = This is the present.
+rule: The *t* after *l*, *n* or *r* usually becomes *s* before the *i* of the past. It is then the same in all persons: *ymmärsin*, *ymmärsi*.
+vs: ymmärrän | I understand | ymmärsin | I understood
+> typed | ___ avaimet sohvan alta. | löysin | löytää, minä
+no: löydin = *Löytää* is one of the verbs whose *t* becomes *s* in the past.
+no: löydän = This is the present.
+rule: After two vowels a single *t* becomes *s* in some common verbs: *löysin*, *pyysin*, *huusin*, *tiesin*. In others it stays: *hoitaa*, *hoidin*. After one vowel it stays, *pitää*, *pidin*, and so does *tt*: *heittää*, *heitin*.
+vs: löytää : löysin | *t* becomes *s* | pitää : pidin | *t* only weakens | remark
+ex: Löysin avaimet sohvan alta. | Mä löysin avaimet sohvan alta. | I found the keys under the sofa.
+
+# type-two-past | syödä | concept | - | A2.1 | Type 2 in the past
+nuance: Two different vowels lose the first: *juoda*, *join*; *syödä*, *söin*; *viedä*, *vein*. A long vowel becomes short: *myydä*, *myin*.
+ex: Me söimme ravintolassa. | Me syötiin ravintolassa. | We ate at a restaurant.
+> typed | Me ___ ravintolassa. | söimme | syödä
+no: syöimme = The first of the two vowels goes before the *i*: *söi-*.
+no: syömme = This is the present.
+no: syötiin = The passive, which speech uses with *me*. This sentence is standard.
+rule: The stem *syö-* becomes *söi-* and takes the ending.
+vs: me syömme | we eat | me söimme | we ate
+> typed | Missä sinä ___ eilen? | kävit | käydä
+no: käyt = This is the present.
+no: käyit = *Käydä* has a past of its own, *kävi-*.
+rule: In *käydä* the *y* turns into *v* before the *i*: *kävin*, *kävit*, *kävi*.
+vs: sinä käyt | you visit | sinä kävit | you visited
+ex: Missä sinä kävit eilen? | Missä sä kävit eilen? | Where did you go yesterday?
+
+# type-three-past | mennä | concept | - | A2.1 | Types 3, 5 and 6 in the past
+nuance: The *e* of the stem gives way: *menen*, *menin*; *tarvitsen*, *tarvitsin*; *vanhenen*, *vanhenin*. *Olla* is regular here: *olin*, *oli*.
+ex: Juna meni jo. | - | The train has already gone.
+> typed | Juna ___ jo. | meni | mennä
+no: menee = This is the present.
+no: mene = This is the form after *ei*, or a command.
+rule: The *e* of *mene-* gives way to the *i*, and the *hän* form adds nothing more.
+vs: juna menee | the train goes | juna meni | the train went
+form: *mennä*, third person, past
+
+# type-four-past | avata | concept | - | A2.1 | Type 4 in the past
+nuance: The grade stays strong as in the present: *tapaan*, *tapasin*.
+ex: Hän avasi oven. | Se avasi oven. | He or she opened the door.
+> typed | Hän ___ oven. | avasi | avata
+no: avaa = This is the present, or a command.
+rule: The last vowel of *avaa-* gives way to *-si-*. The same step turns *haluan* into *halusin*.
+vs: hän avaa | he or she opens | hän avasi | he or she opened
+
+# denied-past | nukkua | concept | - | A2.1 | The denied past
+nuance: Tense moves to the main verb, and person stays on the verb of denial.
+ex: En nukkunut hyvin. | En mä nukkunu hyvin. | I didn’t sleep well.
+> typed | En ___ hyvin. | nukkunut | nukkua
+no: nukkuin = After *en* there is no past in *-i-*. The main verb is the participle.
+no: nuku = That would be the present, ‘I don’t sleep well’.
+no: nukkunu = The spoken form of *nukkunut*. This sentence is standard.
+rule: The past tense in *-i-* is only for positive sentences. The denied past has the *-nut* or *-nyt* participle.
+vs: Nukuin hyvin. | I slept well. | En nukkunut hyvin. | I didn’t sleep well.
+form: *nukkua*, *-nut* participle
+lemma: nukkunut
+> typed | He eivät ___ ajoissa. | tulleet | tulla
+no: tullut = This is the singular. In speech *ne ei tullu* is usual, but with *he* the standard form is *tulleet*.
+no: tulivat = After *eivät* the main verb is a participle.
+rule: With *me*, *te* and *he* the participle is plural and ends in *-neet*. After the *l* of *tulla* it is *-leet*.
+vs: hän ei tullut | he or she didn’t come | he eivät tulleet | they didn’t come
+form: *tulla*, *-nut* participle, plural
+lemma: tullut
+ex: He eivät tulleet ajoissa. | Ne ei tullu ajoissa. | They didn’t come in time.

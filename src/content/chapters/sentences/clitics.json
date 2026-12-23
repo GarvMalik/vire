@@ -1,0 +1,1036 @@
+{
+  "key": "fi.sentences.clitics",
+  "domain": "sentences",
+  "title": "Particles attached to words",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "Finnish hangs small particles on the end of a word to do what English does with tone, word order or phrases such as ‘you know’, ‘after all’ and ‘I wonder’. They come last, after every other ending: *kahviakin*, from *kahvia*. Ask two things of each one: which word it sits on, and what it tells the listener about what was known or expected. *-Kin* and *-kaan* usually concern the word they sit on, while *-han* and *-pa* sit on the first word and colour the whole sentence.",
+    "sections": [
+      {
+        "heading": "What each one does",
+        "text": "Vowel harmony decides between *-ko* and *-kö*, *-pa* and *-pä*, *-han* and *-hän*, *-kaan* and *-kään*. *-Kin* and *-s* have one form. The glosses below are typical, but a particle is a hint and not a word, and the same one can be warm or sharp according to the voice.",
+        "examples": [
+          {
+            "standard": "Onpa täällä hiljaista!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "How quiet it is here!"
+          }
+        ],
+        "table": {
+          "caption": "Six particles",
+          "columns": [
+            {
+              "title": "Particle",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "What it adds",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "*-ko, -kö*",
+              "Tuletko?",
+              "Are you coming?",
+              "a question"
+            ],
+            [
+              "*-kin*",
+              "Minäkin tulen.",
+              "I’m coming too.",
+              "also; or, against expectation"
+            ],
+            [
+              "*-kaan, -kään*",
+              "En minäkään tule.",
+              "I’m not coming either.",
+              "*-kin* in the negative"
+            ],
+            [
+              "*-han, -hän*",
+              "Sinähän tulet.",
+              "You’re coming, aren’t you.",
+              "we both know this; or, surprise"
+            ],
+            [
+              "*-pa, -pä*",
+              "Onpa kaunista!",
+              "How beautiful it is!",
+              "feeling, emphasis"
+            ],
+            [
+              "*-s*",
+              "Mitäs nyt?",
+              "What now, then?",
+              "a familiar tone"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where they sit",
+        "text": "*-Ko*, *-han* and *-pa* go on the first word or phrase of the sentence. The word that is asked about moves there: *tulitko autolla?* is a plain question, and *autollako tulit?* asks whether it was by car. *-Kin* and *-kaan* can sit on almost any word, and the meaning moves with them.",
+        "examples": [
+          {
+            "standard": "Haluan kahviakin.",
+            "spoken": "Mä haluun kahviikin.",
+            "regional": null,
+            "gloss": "I want coffee as well."
+          },
+          {
+            "standard": "Minäkin haluan kahvia.",
+            "spoken": "Mäkin haluun kahvii.",
+            "regional": null,
+            "gloss": "I want coffee too, like you."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "On a verb, and in pairs",
+        "text": "On a verb *-kin* and *-kaan* tell how things turned out against what was expected: *hän tulikin*, ‘he or she came after all’. Two particles can follow each other. The commonest pair is *-kohan*, which turns a question into wondering: *onkohan hän kotona?*. *-Pas* on an imperative makes it chatty, sometimes as if to a child: *tulepas tänne*.",
+        "examples": [
+          {
+            "standard": "Onkohan hän kotona?",
+            "spoken": "Onkohan se kotona?",
+            "regional": null,
+            "gloss": "I wonder if he or she is at home."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.questions",
+        "why": "In speech *-ko* shrinks to *-ks*, and *sä* joins the verb: *haluutsä*."
+      },
+      {
+        "key": "fi.spoken.particles",
+        "why": "Words such as *no* and *niinku* do a similar job, but they stand by themselves."
+      },
+      {
+        "key": "fi.nouns.possessive",
+        "why": "A possessive suffix comes before a particle: *kirjanikin*, ‘my book too’."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.clitics.ko",
+      "kind": "concept",
+      "lemma": "-ko",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Asking about one word",
+      "detail": {
+        "nuance": "On the verb, *-ko* asks about the whole statement. On another word it asks about that word only.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Autollako tulit?",
+            "spoken": "Autollaks sä tulit?",
+            "regional": null,
+            "gloss": "Was it by car that you came?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sen teit?",
+            "cue": "sinä",
+            "gloss": "Was it you who did it?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinäkö",
+            "accept": [
+              "sinäkö"
+            ],
+            "reject": [
+              {
+                "text": "sinä",
+                "reason": "Without *-kö* this is a statement, ‘you did it’."
+              },
+              {
+                "text": "teitkö",
+                "reason": "This would ask whether it was done: *teitkö sen?*"
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*sinä* with *-kö*",
+            "note": {
+              "text": "The word that is in doubt comes first and carries *-kö*. English uses stress or ‘was it’.",
+              "contrast": {
+                "a": "Sinäkö sen teit?",
+                "aGloss": "Was it you who did it?",
+                "b": "Teitkö sen?",
+                "bGloss": "Did you do it?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinäkö sen teit?",
+                "spoken": "Säkö sen teit?",
+                "regional": null,
+                "gloss": "Was it you who did it?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Autollako tulit?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Was it by car that you came?",
+            "accept": [
+              "Was it by car that you came?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The coming is known. Only the means is asked about.",
+              "contrast": {
+                "a": "Autollako tulit?",
+                "aGloss": "Was it by car that you came?",
+                "b": "Tulitko autolla?",
+                "bGloss": "Did you come by car?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Autollako tulit?",
+                "spoken": "Autollaks sä tulit?",
+                "regional": null,
+                "gloss": "Was it by car that you came?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.kin",
+      "kind": "concept",
+      "lemma": "-kin",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Also",
+      "detail": {
+        "nuance": "*Myös* means the same and stands before its word: *myös minä*. *-Kin* is lighter and commoner in speech.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minäkin haluan kahvia.",
+            "spoken": "Mäkin haluun kahvii.",
+            "regional": null,
+            "gloss": "I want coffee too, like you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ haluan kahvia.",
+            "cue": "minä",
+            "gloss": "I want coffee too, like you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minäkin",
+            "accept": [
+              "minäkin"
+            ],
+            "reject": [
+              {
+                "text": "minäkään",
+                "reason": "This is for negative sentences: *en minäkään halua*."
+              },
+              {
+                "text": "minähän",
+                "reason": "This would remind the listener: ‘I want coffee, as you know’."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "FOCUS": "kin"
+            },
+            "form": "*minä* with *-kin*",
+            "note": {
+              "text": "*-Kin* sits on the word that is added. Here one more person wants coffee.",
+              "contrast": {
+                "a": "Minäkin haluan kahvia.",
+                "aGloss": "I want coffee too, like you.",
+                "b": "Haluan kahviakin.",
+                "bGloss": "I want coffee as well as something else."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minäkin haluan kahvia.",
+                "spoken": "Mäkin haluun kahvii.",
+                "regional": null,
+                "gloss": "I want coffee too, like you."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Haluan kahviakin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I want coffee as well (as something else).",
+            "accept": [
+              "I want coffee as well (as something else)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The particle is on *kahvia*, after the partitive ending, so it is the coffee that is added.",
+              "contrast": {
+                "a": "Haluan kahviakin.",
+                "aGloss": "I want coffee as well.",
+                "b": "Minäkin haluan kahvia.",
+                "bGloss": "I want coffee too, like you."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluan kahviakin.",
+                "spoken": "Mä haluun kahviikin.",
+                "regional": null,
+                "gloss": "I want coffee as well."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.kaan",
+      "kind": "concept",
+      "lemma": "-kaan",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Not either",
+      "detail": {
+        "nuance": "*Kukaan*, *mikään* and *koskaan* contain the same particle, which is why they live in negative sentences and questions.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En minäkään tiedä.",
+            "spoken": "En mäkään tiiä.",
+            "regional": null,
+            "gloss": "I don’t know either."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ tiedä.",
+            "cue": "minä",
+            "gloss": "I don’t know either."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minäkään",
+            "accept": [
+              "minäkään"
+            ],
+            "reject": [
+              {
+                "text": "minäkin",
+                "reason": "In a negative sentence *-kin* gives way to *-kään*."
+              },
+              {
+                "text": "minä",
+                "reason": "This leaves out ‘either’."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "FOCUS": "kaan"
+            },
+            "form": "*minä* with *-kään*",
+            "note": {
+              "text": "*-Kaan* or *-kään* is the negative partner of *-kin*. *Myöskään* is the partner of *myös*.",
+              "contrast": {
+                "a": "En minäkään tiedä.",
+                "aGloss": "I don’t know either.",
+                "b": "Minäkin tiedän.",
+                "bGloss": "I know too."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En minäkään tiedä.",
+                "spoken": "En mäkään tiiä.",
+                "regional": null,
+                "gloss": "I don’t know either."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.tulikin",
+      "kind": "concept",
+      "lemma": "-kin, -kaan",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "After all: on a verb",
+      "detail": {
+        "nuance": "On a verb *-kin* can also mean that things went as planned: *lupasin soittaa, ja soitinkin*, ‘and I did’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän tulikin.",
+            "spoken": "Se tulikin.",
+            "regional": null,
+            "gloss": "He or she came after all."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hän tulikin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she came after all.",
+            "accept": [
+              "He or she came after all."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "On the verb *-kin* sets what happened against what was thought.",
+              "contrast": {
+                "a": "Hän tulikin.",
+                "aGloss": "He or she came after all.",
+                "b": "Hänkin tuli.",
+                "bGloss": "He or she came too."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän tulikin.",
+                "spoken": "Se tulikin.",
+                "regional": null,
+                "gloss": "He or she came after all."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ei ___.",
+            "cue": "tullut",
+            "gloss": "He or she didn’t come after all."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tullutkaan",
+            "accept": [
+              "tullutkaan"
+            ],
+            "reject": [
+              {
+                "text": "tullut",
+                "reason": "This is the plain fact. The gloss sets it against what was expected."
+              },
+              {
+                "text": "tullutkin",
+                "reason": "After *ei* the particle is *-kaan*."
+              }
+            ],
+            "lemma": "tullut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "FOCUS": "kaan"
+            },
+            "form": "*tullut* with *-kaan*",
+            "note": {
+              "text": "In the negative the particle goes on the main verb, not on *ei*.",
+              "contrast": {
+                "a": "Hän ei tullutkaan.",
+                "aGloss": "He or she didn’t come after all.",
+                "b": "Hänkään ei tullut.",
+                "bGloss": "He or she didn’t come either."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän ei tullutkaan.",
+                "spoken": "Se ei tullukaan.",
+                "regional": null,
+                "gloss": "He or she didn’t come after all."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.han",
+      "kind": "concept",
+      "lemma": "-han",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "As we both know; or, surprise",
+      "detail": {
+        "nuance": "It treats the matter as shared. That can remind, soften or gently disagree. With something just noticed it shows surprise.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sinähän asut Tampereella.",
+            "spoken": "Sähän asut Tampereella.",
+            "regional": null,
+            "gloss": "You live in Tampere, don’t you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ asut Tampereella.",
+            "cue": "sinä",
+            "gloss": "You live in Tampere, don’t you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinähän",
+            "accept": [
+              "sinähän"
+            ],
+            "reject": [
+              {
+                "text": "sinä",
+                "reason": "This states it as plain news. The gloss calls on something already known."
+              },
+              {
+                "text": "sinäkin",
+                "reason": "This is ‘you too’."
+              },
+              {
+                "text": "sinäpä",
+                "reason": "This would pick you out with emphasis: you, of all people."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "CLITIC": "han"
+            },
+            "form": "*sinä* with *-hän*",
+            "note": {
+              "text": "*-Han* or *-hän* on the first word says that the listener knows this as well. English often adds ‘don’t you’, ‘after all’ or ‘you know’.",
+              "contrast": {
+                "a": "Sinähän asut Tampereella.",
+                "aGloss": "You live in Tampere, don’t you.",
+                "b": "Asutko Tampereella?",
+                "bGloss": "Do you live in Tampere?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinähän asut Tampereella.",
+                "spoken": "Sähän asut Tampereella.",
+                "regional": null,
+                "gloss": "You live in Tampere, don’t you."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Täällähän on kylmä!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Why, it’s cold in here!",
+            "accept": [
+              "Why, it’s cold in here!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "About something noticed this moment, *-hän* shows surprise.",
+              "contrast": {
+                "a": "Täällähän on kylmä!",
+                "aGloss": "Why, it’s cold in here!",
+                "b": "Täällä on kylmä.",
+                "bGloss": "It’s cold in here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällähän on kylmä!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Why, it’s cold in here!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.kohan",
+      "kind": "concept",
+      "lemma": "-kohan",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "I wonder",
+      "detail": {
+        "nuance": "It also makes a request softer: *voisitkohan auttaa?*, ‘could you possibly help?’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onkohan hän kotona?",
+            "spoken": "Onkohan se kotona?",
+            "regional": null,
+            "gloss": "I wonder if he or she is at home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hän kotona?",
+            "cue": "olla",
+            "gloss": "I wonder if he or she is at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "onkohan",
+            "accept": [
+              "onkohan"
+            ],
+            "reject": [
+              {
+                "text": "onko",
+                "reason": "This asks someone who should know. Wondering needs *-han* as well."
+              },
+              {
+                "text": "onhan",
+                "reason": "This has no question in it: ‘he or she is at home, after all’."
+              },
+              {
+                "text": "onkos",
+                "reason": "This asks in a familiar tone, but does not wonder."
+              },
+              {
+                "text": "olisikohan",
+                "reason": "Good Finnish, and more tentative: ‘might he or she be at home?’. The card asks for the present."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true",
+              "CLITIC": "han"
+            },
+            "form": "*on* with *-ko* and *-han*",
+            "note": {
+              "text": "*-Ko* asks and *-han* takes the edge off, in that order. No answer is demanded.",
+              "contrast": {
+                "a": "Onkohan hän kotona?",
+                "aGloss": "I wonder if he or she is at home.",
+                "b": "Onko hän kotona?",
+                "bGloss": "Is he or she at home?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onkohan hän kotona?",
+                "spoken": "Onkohan se kotona?",
+                "regional": null,
+                "gloss": "I wonder if he or she is at home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.pa",
+      "kind": "concept",
+      "lemma": "-pa",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "How …! Emphasis and feeling",
+      "detail": {
+        "nuance": "With an adjective it is an exclamation. With an imperative it encourages: *tulepa tänne*. As a reply it can contradict: *onpas*, ‘yes, it is’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onpa täällä hiljaista!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "How quiet it is here!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ täällä hiljaista!",
+            "cue": "olla",
+            "gloss": "How quiet it is here!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "onpa",
+            "accept": [
+              "onpa",
+              "onpas"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "This is a plain statement with its verb first, and lacks the feeling."
+              },
+              {
+                "text": "onhan",
+                "reason": "This would remind the listener of something both know."
+              },
+              {
+                "text": "onko",
+                "reason": "This would be a question."
+              },
+              {
+                "text": "onkin",
+                "reason": "This would say that it is quiet after all."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "CLITIC": "pa"
+            },
+            "form": "*on* with *-pa*",
+            "note": {
+              "text": "*-Pa* on the verb at the start turns a statement into an exclamation. English uses ‘how’ or ‘what a’.",
+              "contrast": {
+                "a": "Onpa täällä hiljaista!",
+                "aGloss": "How quiet it is here!",
+                "b": "Onko täällä hiljaista?",
+                "bGloss": "Is it quiet here?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onpa täällä hiljaista!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "How quiet it is here!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Enpä tiedä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m not so sure.",
+            "accept": [
+              "I’m not so sure."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "On the negative verb *-pä* softens: the speaker doubts more than denies.",
+              "contrast": {
+                "a": "Enpä tiedä.",
+                "aGloss": "I’m not so sure.",
+                "b": "En tiedä.",
+                "bGloss": "I don’t know."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Enpä tiedä.",
+                "spoken": "Enpä tiiä.",
+                "regional": null,
+                "gloss": "I’m not so sure."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.clitics.s",
+      "kind": "concept",
+      "lemma": "-s",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "A familiar tone",
+      "detail": {
+        "nuance": "Belongs to speech, often after *-pa* or on a question word: *kukas siellä?*, *katsopas tätä*. To a stranger or in an official message it sounds too familiar.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mitä kuuluu?",
+            "spoken": "Mitäs kuuluu?",
+            "regional": null,
+            "gloss": "So, how are things?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ kuuluu?",
+            "cue": "mitä",
+            "gloss": "So, how are things?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mitäs",
+            "register": "spoken",
+            "accept": [
+              "mitäs"
+            ],
+            "reject": [
+              {
+                "text": "mitä",
+                "reason": "This is the plain question. The gloss has the familiar tone that *-s* gives."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*mitä* with *-s*",
+            "note": {
+              "text": "*-S* adds nothing to the content. It makes the question chattier.",
+              "contrast": {
+                "a": "Mitäs kuuluu?",
+                "aGloss": "So, how are things?",
+                "b": "Mitä kuuluu?",
+                "bGloss": "How are you?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä kuuluu?",
+                "spoken": "Mitäs kuuluu?",
+                "regional": null,
+                "gloss": "So, how are things?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tulepas tänne!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Come over here, will you?",
+            "accept": [
+              "Come over here, will you?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*-Pa* encourages and *-s* adds closeness. Among friends it is friendly, and from a parent it can be firm.",
+              "contrast": {
+                "a": "Tulepas tänne!",
+                "aGloss": "Come over here, will you?",
+                "b": "Tule tänne!",
+                "bGloss": "Come here!"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulepas tänne!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Come over here, will you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,1181 @@
+{
+  "key": "fi.sentences.substitutes-reported",
+  "domain": "sentences",
+  "title": "Clause substitutes: manner and reported speech",
+  "cefr": "C2",
+  "body": {
+    "idea": "Two more kinds of clause can be packed into a verb form. One tells how something is done or left undone: *tekemällä*, ‘by doing’, *tekemättä*, ‘without doing’. The other reports what is said, thought or seen, and replaces an *että* clause: *hän kertoi tulevansa*. In the reported kind everything hangs on two choices: is it the same person or another, and does the event come before the telling or not.",
+    "sections": [
+      {
+        "heading": "How: by doing, without doing, in the manner of",
+        "text": "*-Malla* or *-mällä* names a method: do this and that follows. *-Matta* or *-mättä* says that something is left out, and its object is in the partitive, as in any negative: *sanomatta sanaakaan*. If someone else is the one who does not do it, that person is in the genitive: *kenenkään huomaamatta*. The E infinitive in *-en* paints the manner of moving or speaking: *juosten*, running; *hymyillen*, smiling.",
+        "examples": [
+          {
+            "standard": "Opin suomea kuuntelemalla radiota.",
+            "spoken": "Mä opin suomee kuuntelemalla radiota.",
+            "regional": null,
+            "gloss": "I learn Finnish by listening to the radio."
+          }
+        ],
+        "table": {
+          "caption": "The forms",
+          "columns": [
+            {
+              "title": "Verb",
+              "lang": "fi"
+            },
+            {
+              "title": "By doing",
+              "lang": "fi"
+            },
+            {
+              "title": "Without doing",
+              "lang": "fi"
+            },
+            {
+              "title": "Report, not earlier",
+              "lang": "fi"
+            },
+            {
+              "title": "Report, earlier",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "tulla",
+              "tule|malla",
+              "tule|matta",
+              "tuleva|n",
+              "tullee|n"
+            ],
+            [
+              "tehdä",
+              "teke|mällä",
+              "teke|mättä",
+              "tekevä|n",
+              "tehnee|n"
+            ],
+            [
+              "lukea",
+              "luke|malla",
+              "luke|matta",
+              "lukeva|n",
+              "lukenee|n"
+            ],
+            [
+              "avata",
+              "avaa|malla",
+              "avaa|matta",
+              "avaava|n",
+              "avannee|n"
+            ],
+            [
+              "olla",
+              "ole|malla",
+              "ole|matta",
+              "oleva|n",
+              "ollee|n"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What was said: whose action, and when",
+        "text": "After verbs such as *kertoa*, *sanoa*, *luulla*, *uskoa*, *väittää*, *kuulla* and *nähdä*, the form in *-van* or *-vän* is for what happens at the same time or later, and the form in *-neen* for what happened before. If the subject reports on itself, the possessive suffix is added and nothing else: *kertoi tulevansa*. If the report is about someone else, that person is in the genitive and there is no suffix.",
+        "examples": [
+          {
+            "standard": "Hän kertoi tulevansa huomenna.",
+            "spoken": "Se sano, et se tulee huomenna.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she said he or she would come tomorrow."
+          }
+        ],
+        "table": {
+          "caption": "He or she said that …",
+          "columns": [
+            {
+              "title": "With että",
+              "lang": "fi"
+            },
+            {
+              "title": "Packed",
+              "lang": "fi"
+            },
+            {
+              "title": "Who and when",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Hän kertoi, että hän tulee.",
+              "Hän kertoi tulevansa.",
+              "the same person, not yet"
+            ],
+            [
+              "Hän kertoi, että hän oli tullut.",
+              "Hän kertoi tulleensa.",
+              "the same person, already"
+            ],
+            [
+              "Hän kertoi, että Liisa tulee.",
+              "Hän kertoi Liisan tulevan.",
+              "someone else, not yet"
+            ],
+            [
+              "Hän kertoi, että Liisa oli tullut.",
+              "Hän kertoi Liisan tulleen.",
+              "someone else, already"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When a plain clause is better",
+        "text": "The reported forms cannot be negated, so ‘said that he wasn’t coming’ has to be *sanoi, ettei tule*. They do not carry a question either. In speech *että* is the natural choice, and in writing a long or many-sided report is clearer with it. News language, on the other hand, is fond of the passive with these forms: *hänen kerrotaan muuttaneen*, ‘he or she is said to have moved’.",
+        "examples": [
+          {
+            "standard": "Hän sanoi, ettei tule.",
+            "spoken": "Se sano, et se ei tuu.",
+            "regional": null,
+            "gloss": "He or she said he or she wasn’t coming."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.substitutes-time",
+        "why": "There a personal pronoun has two marks, *hänen tullessaan*. In reported speech another person has only the genitive: *hänen tulevan*."
+      },
+      {
+        "key": "fi.verbs.ma-infinitive",
+        "why": "*Tekemällä* and *tekemättä* are cases of the MA infinitive. That chapter shows its other cases."
+      },
+      {
+        "key": "fi.verbs.participles",
+        "why": "*Tulevan* and *tulleen* are the genitives of participles, and before a noun they describe it: *tulevan viikon*."
+      },
+      {
+        "key": "fi.rections.correlates",
+        "why": "There the *että* clause stays and leans on a word such as *siitä*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.substitutes-reported.kuuntelemalla",
+      "kind": "concept",
+      "lemma": "kuunnella",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "By doing: -malla",
+      "detail": {
+        "nuance": "English often leaves the ‘by’ out: *säästin rahaa pyöräilemällä*, ‘I saved money cycling’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Opin suomea kuuntelemalla radiota.",
+            "spoken": "Mä opin suomee kuuntelemalla radiota.",
+            "regional": null,
+            "gloss": "I learn Finnish by listening to the radio."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opin suomea ___ radiota.",
+            "cue": "kuunnella",
+            "gloss": "I learn Finnish by listening to the radio."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuuntelemalla",
+            "accept": [
+              "kuuntelemalla"
+            ],
+            "reject": [
+              {
+                "text": "kuunnellen",
+                "reason": "Good Finnish, above all after its object: *radiota kuunnellen*. It tells the manner. The card asks for the form that names the method."
+              },
+              {
+                "text": "kuuntelematta",
+                "reason": "This is the opposite, ‘without listening’."
+              },
+              {
+                "text": "kuunnellessani",
+                "reason": "This is ‘while I listen’: it gives the time and not the method."
+              }
+            ],
+            "lemma": "kuunnella",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "ulkoolento"
+            },
+            "form": "*kuunnella*, MA infinitive in *-lla*",
+            "note": {
+              "text": "The answer to ‘how do you manage it?’ is the MA infinitive with *-lla* or *-llä*.",
+              "contrast": {
+                "a": "kuuntelemalla radiota",
+                "aGloss": "by listening to the radio",
+                "b": "radiota kuunnellessani",
+                "bGloss": "while I listen to the radio"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opin suomea kuuntelemalla radiota.",
+                "spoken": "Mä opin suomee kuuntelemalla radiota.",
+                "regional": null,
+                "gloss": "I learn Finnish by listening to the radio."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.sanomatta",
+      "kind": "concept",
+      "lemma": "sanoa",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "Without doing: -matta",
+      "detail": {
+        "nuance": "With *jättää* it is ‘to leave undone’: *jätin laskun maksamatta*. With *olla* it is ‘not to do’: *olin sanomatta mitään*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän lähti sanomatta sanaakaan.",
+            "spoken": "Se lähti sanomatta sanaakaan.",
+            "regional": null,
+            "gloss": "He or she left without saying a word."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän lähti ___ sanaakaan.",
+            "cue": "sanoa",
+            "gloss": "He or she left without saying a word."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sanomatta",
+            "accept": [
+              "sanomatta"
+            ],
+            "reject": [
+              {
+                "text": "sanomalla",
+                "reason": "This would be ‘by saying’."
+              },
+              {
+                "text": "sanoen",
+                "reason": "This is ‘saying’, and *sanaakaan* needs something negative."
+              }
+            ],
+            "lemma": "sanoa",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "vajanto"
+            },
+            "form": "*sanoa*, MA infinitive in *-tta*",
+            "note": {
+              "text": "*-Matta* carries the negative inside it, so its object is in the partitive and *-kaan* fits.",
+              "contrast": {
+                "a": "sanomatta sanaakaan",
+                "aGloss": "without saying a word",
+                "b": "sanomalla kaiken",
+                "bGloss": "by saying everything"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän lähti sanomatta sanaakaan.",
+                "spoken": "Se lähti sanomatta sanaakaan.",
+                "regional": null,
+                "gloss": "He or she left without saying a word."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "En voinut olla nauramatta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I couldn’t help laughing.",
+            "accept": [
+              "I couldn’t help laughing."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Literally ‘I could not be without laughing’. The two negatives cancel out.",
+              "contrast": {
+                "a": "En voinut olla nauramatta.",
+                "aGloss": "I couldn’t help laughing.",
+                "b": "En voinut nauraa.",
+                "bGloss": "I couldn’t laugh."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En voinut olla nauramatta.",
+                "spoken": "Mä en voinu olla nauramatta.",
+                "regional": null,
+                "gloss": "I couldn’t help laughing."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.tietamattani",
+      "kind": "word",
+      "lemma": "tietämättäni",
+      "pos": "adverb",
+      "cefr": "B2.2",
+      "gloss": "without my knowing",
+      "detail": {
+        "nuance": "The one who does not know is in the genitive, in a suffix, or in both: *Liisan tietämättä*, *minun tietämättäni*.",
+        "spoken": "tietämättäni",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän myi auton tietämättäni.",
+            "spoken": "Se myi auton mun tietämättä.",
+            "regional": null,
+            "gloss": "He or she sold the car without my knowing."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän myi auton ___.",
+            "cue": "tietää, minä",
+            "gloss": "He or she sold the car without my knowing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tietämättäni",
+            "accept": [
+              "tietämättäni",
+              "minun tietämättäni"
+            ],
+            "reject": [
+              {
+                "text": "tietämättään",
+                "reason": "With *-än* the one who does not know is the seller: ‘without knowing it’."
+              },
+              {
+                "text": "tietämättä",
+                "reason": "This does not say who is unaware, and it would be taken as the seller."
+              }
+            ],
+            "lemma": "tietämä",
+            "features": {
+              "PARTICIPLE": "agent",
+              "SIJAMUOTO": "vajanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*tietää*, MA infinitive in *-tta*, *minä*",
+            "note": {
+              "text": "The subject of the sentence sells, and someone else does not know. That person has to be marked.",
+              "contrast": {
+                "a": "Hän myi auton tietämättäni.",
+                "aGloss": "He or she sold the car without my knowing.",
+                "b": "Hän loukkasi minua tietämättään.",
+                "bGloss": "He or she hurt my feelings without knowing it."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän myi auton tietämättäni.",
+                "spoken": "Se myi auton mun tietämättä.",
+                "regional": null,
+                "gloss": "He or she sold the car without my knowing."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Lähdin kenenkään huomaamatta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I left without anyone noticing.",
+            "accept": [
+              "I left without anyone noticing."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kenenkään* is the genitive of *kukaan*: nobody noticed. The leaving is mine.",
+              "contrast": {
+                "a": "kenenkään huomaamatta",
+                "aGloss": "without anyone noticing",
+                "b": "huomaamatta ketään",
+                "bGloss": "without noticing anyone"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähdin kenenkään huomaamatta.",
+                "spoken": "Mä lähin kenenkään huomaamatta.",
+                "regional": null,
+                "gloss": "I left without anyone noticing."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.juosten",
+      "kind": "concept",
+      "lemma": "juosta",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "The manner: -en",
+      "detail": {
+        "nuance": "Common in a few set words: *kävellen*, on foot; *alkaen*, starting from; *johtuen*, owing to.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lapset tulivat juosten kotiin.",
+            "spoken": "Lapset tuli juosten kotiin.",
+            "regional": null,
+            "gloss": "The children came running home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapset tulivat ___ kotiin.",
+            "cue": "juosta",
+            "gloss": "The children came running home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "juosten",
+            "accept": [
+              "juosten"
+            ],
+            "reject": [
+              {
+                "text": "juoksemalla",
+                "reason": "This would make running the method by which they managed to get home."
+              },
+              {
+                "text": "juostessa",
+                "reason": "This gives a time, ‘when running’."
+              },
+              {
+                "text": "juoksemaan",
+                "reason": "This is ‘to run’, as a purpose: *lapset tulivat juoksemaan*."
+              }
+            ],
+            "lemma": "juosta",
+            "features": {
+              "MOOD": "E-infinitive",
+              "SIJAMUOTO": "keinonto"
+            },
+            "form": "*juosta*, E infinitive in *-en*",
+            "note": {
+              "text": "With a verb of moving, *-en* tells what the moving looked like.",
+              "contrast": {
+                "a": "Lapset tulivat juosten.",
+                "aGloss": "The children came running.",
+                "b": "Lapset tulivat juoksemaan.",
+                "bGloss": "The children came to run."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapset tulivat juosten kotiin.",
+                "spoken": "Lapset tuli juosten kotiin.",
+                "regional": null,
+                "gloss": "The children came running home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.tulevansa",
+      "kind": "word",
+      "lemma": "tulevansa",
+      "pos": "verb form",
+      "cefr": "B2.2",
+      "gloss": "that he or she (the same person) is coming",
+      "detail": {
+        "nuance": "With *minä* the suffix is *-ni*: *kerroin tulevani*.",
+        "spoken": "et se tulee",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän kertoi tulevansa huomenna.",
+            "spoken": "Se sano, et se tulee huomenna.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she said he or she would come tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän kertoi ___ huomenna.",
+            "cue": "tulla",
+            "gloss": "The person said that he or she, the same person, would come tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulevansa",
+            "accept": [
+              "tulevansa"
+            ],
+            "reject": [
+              {
+                "text": "tulevan",
+                "reason": "Without a suffix this needs another person in the genitive: *kertoi Liisan tulevan*."
+              },
+              {
+                "text": "tulleensa",
+                "reason": "This is for something already done, and *huomenna* is still ahead."
+              },
+              {
+                "text": "tulevani",
+                "reason": "The suffix must match *hän*."
+              }
+            ],
+            "lemma": "tuleva",
+            "features": {
+              "PARTICIPLE": "present_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*tulla*, *-va* participle, suffix of *hän*",
+            "note": {
+              "text": "The same person tells and comes, so the suffix alone shows the subject. *-Va-* covers the present and the future.",
+              "contrast": {
+                "a": "Hän kertoi tulevansa.",
+                "aGloss": "He or she said he or she was coming.",
+                "b": "Hän kertoi Liisan tulevan.",
+                "bGloss": "He or she said that Liisa was coming."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän kertoi tulevansa huomenna.",
+                "spoken": "Se sano, et se tulee huomenna.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she said he or she would come tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.maksaneensa",
+      "kind": "word",
+      "lemma": "maksaneensa",
+      "pos": "verb form",
+      "cefr": "B2.2",
+      "gloss": "that he or she (the same person) has paid",
+      "detail": {
+        "nuance": null,
+        "spoken": "et se oli maksanu",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän väitti maksaneensa laskun.",
+            "spoken": "Se väitti, et se oli maksanu laskun.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she claimed to have paid the bill."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän väitti ___ laskun.",
+            "cue": "maksaa",
+            "gloss": "He or she claimed to have paid the bill."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maksaneensa",
+            "accept": [
+              "maksaneensa"
+            ],
+            "reject": [
+              {
+                "text": "maksavansa",
+                "reason": "This would be a claim about now or later: that he or she will pay."
+              },
+              {
+                "text": "maksaneen",
+                "reason": "Without a suffix this needs another person in the genitive."
+              },
+              {
+                "text": "maksanut",
+                "reason": "After *väittää* this needs *että* and *olla*: *väitti, että oli maksanut*."
+              }
+            ],
+            "lemma": "maksanut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*maksaa*, *-nut* participle, suffix of *hän*",
+            "note": {
+              "text": "The paying came before the claiming, so the participle is the one in *-nee-*.",
+              "contrast": {
+                "a": "Hän väitti maksaneensa.",
+                "aGloss": "He or she claimed to have paid.",
+                "b": "Hän lupasi maksaa.",
+                "bGloss": "He or she promised to pay."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän väitti maksaneensa laskun.",
+                "spoken": "Se väitti, et se oli maksanu laskun.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she claimed to have paid the bill."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.liisan-muuttaneen",
+      "kind": "concept",
+      "lemma": "muuttaa",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Someone else: genitive, no suffix",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kuulin Liisan muuttaneen Ruotsiin.",
+            "spoken": "Mä kuulin, et Liisa oli muuttanu Ruotsiin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I heard that Liisa had moved to Sweden."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuulin Liisan ___ Ruotsiin.",
+            "cue": "muuttaa",
+            "gloss": "I heard that Liisa had moved to Sweden."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muuttaneen",
+            "accept": [
+              "muuttaneen"
+            ],
+            "reject": [
+              {
+                "text": "muuttaneensa",
+                "reason": "The suffix would mean that the subject of the main verb is the one who moved. Here it is Liisa."
+              },
+              {
+                "text": "muuttavan",
+                "reason": "This is for a move that is going on or still ahead."
+              },
+              {
+                "text": "muuttanut",
+                "reason": "After the genitive the participle is in the genitive as well."
+              }
+            ],
+            "lemma": "muuttanut",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*muuttaa*, *-nut* participle, genitive",
+            "note": {
+              "text": "*Liisan* names the one who moved. The participle follows without a suffix, unlike in *Liisan muutettua*, which is about time.",
+              "contrast": {
+                "a": "Kuulin Liisan muuttaneen.",
+                "aGloss": "I heard that Liisa had moved.",
+                "b": "Kuulin Liisan muuttavan.",
+                "bGloss": "I heard that Liisa was going to move."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kuulin Liisan muuttaneen Ruotsiin.",
+                "spoken": "Mä kuulin, et Liisa oli muuttanu Ruotsiin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I heard that Liisa had moved to Sweden."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Luulin sinun olevan lomalla.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I thought you were on holiday.",
+            "accept": [
+              "I thought you were on holiday."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sinun* is the genitive of the one it is about. The participle is present because both things were true at the same time.",
+              "contrast": {
+                "a": "Luulin sinun olevan lomalla.",
+                "aGloss": "I thought you were on holiday.",
+                "b": "Luulin sinun olleen lomalla.",
+                "bGloss": "I thought you had been on holiday."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luulin sinun olevan lomalla.",
+                "spoken": "Mä luulin, et sä oot lomalla.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I thought you were on holiday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.hanen-tulevan",
+      "kind": "concept",
+      "lemma": "hänen tulevan",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "Hänen or a suffix: two different people",
+      "detail": {
+        "nuance": "English ‘she said she was coming’ does not tell the two apart. Finnish does.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Liisa sanoi hänen tulevan.",
+            "spoken": "Liisa sano, et se tulee.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Liisa said that he or she, someone else, was coming."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Liisa sanoi ___ tulevan.",
+            "cue": "hän",
+            "gloss": "Liisa said that he or she, someone else, was coming."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänen",
+            "accept": [
+              "hänen"
+            ],
+            "reject": [
+              {
+                "text": "hän",
+                "reason": "The basic form goes with a clause: *että hän tulee*."
+              },
+              {
+                "text": "hänet",
+                "reason": "The one who comes is not the object of *sanoi*. The participle needs the genitive."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, genitive",
+            "note": {
+              "text": "The doer of *tulevan* is in the genitive, and the participle has no suffix.",
+              "contrast": {
+                "a": "Liisa sanoi hänen tulevan.",
+                "aGloss": "Liisa said that someone else was coming.",
+                "b": "hänen tullessaan",
+                "bGloss": "when he or she came, with a suffix"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liisa sanoi hänen tulevan.",
+                "spoken": "Liisa sano, et se tulee.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Liisa said that he or she, someone else, was coming."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Liisa sanoi hänen tulevan.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Liisa said that he or she (someone else) was coming.",
+            "accept": [
+              "Liisa said that he or she (someone else) was coming."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Hänen* without a suffix on the verb points away from the subject. About herself Liisa would have said *tulevansa*.",
+              "contrast": {
+                "a": "Liisa sanoi hänen tulevan.",
+                "aGloss": "Liisa said that someone else was coming.",
+                "b": "Liisa sanoi tulevansa.",
+                "bGloss": "Liisa said that she herself was coming."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liisa sanoi hänen tulevan.",
+                "spoken": "Liisa sano, et se tulee.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Liisa said that he or she, someone else, was coming."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.hanen-kerrotaan",
+      "kind": "phrase",
+      "lemma": "hänen kerrotaan",
+      "pos": null,
+      "cefr": "C1",
+      "gloss": "he or she is said to",
+      "detail": {
+        "nuance": "The language of news and research. *Uskotaan*, is believed; *epäillään*, is suspected; *arvioidaan*, is estimated, are used in the same way.",
+        "spoken": "hänen kerrotaan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hänen kerrotaan muuttaneen ulkomaille.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "He or she is said to have moved abroad."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kerrotaan muuttaneen ulkomaille.",
+            "cue": "hän",
+            "gloss": "He or she is said to have moved abroad."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänen",
+            "accept": [
+              "hänen"
+            ],
+            "reject": [
+              {
+                "text": "hän",
+                "reason": "English makes the person the subject. In Finnish the person belongs to *muuttaneen* and is in the genitive."
+              },
+              {
+                "text": "hänet",
+                "reason": "This is the object form. Nobody is moving this person."
+              },
+              {
+                "text": "hänelle",
+                "reason": "This would be the one who is told something."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, genitive",
+            "note": {
+              "text": "*Kerrotaan* is a passive with no subject. The one the report is about stays in the genitive.",
+              "contrast": {
+                "a": "Hänen kerrotaan muuttaneen.",
+                "aGloss": "He or she is said to have moved.",
+                "b": "Hänelle kerrotaan kaikki.",
+                "bGloss": "He or she is told everything."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänen kerrotaan muuttaneen ulkomaille.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "He or she is said to have moved abroad."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.ettei",
+      "kind": "word",
+      "lemma": "ettei",
+      "pos": "conjunction",
+      "cefr": "B2.1",
+      "gloss": "that … not",
+      "detail": {
+        "nuance": "*Että* and *ei* join into one word, with the personal endings: *etten*, *ettet*, *ettei*, *ettemme*, *ettette*, *etteivät*. *Että ei* is also correct.",
+        "spoken": "et ei",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän sanoi, ettei tule.",
+            "spoken": "Se sano, et se ei tuu.",
+            "regional": null,
+            "gloss": "He or she said he or she wasn’t coming."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the negative conjunction",
+            "text": "Hän sanoi, ___ tule.",
+            "cue": "että + ei",
+            "gloss": "He or she said he or she wasn’t coming."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ettei",
+            "accept": [
+              "ettei",
+              "että ei",
+              "ettei hän",
+              "että hän ei"
+            ],
+            "reject": [
+              {
+                "text": "että",
+                "reason": "This leaves out the negative."
+              },
+              {
+                "text": "etten",
+                "reason": "This is the form for *minä*: ‘that I’m not’."
+              }
+            ],
+            "lemma": "ettei",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular"
+            },
+            "form": "*että* and *ei*",
+            "note": {
+              "text": "The reported participles have no negative of their own, so a negative report needs a clause.",
+              "contrast": {
+                "a": "Hän sanoi, ettei tule.",
+                "aGloss": "He or she said he or she wasn’t coming.",
+                "b": "Hän sanoi tulevansa.",
+                "bGloss": "He or she said he or she was coming."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän sanoi, ettei tule.",
+                "spoken": "Se sano, et se ei tuu.",
+                "regional": null,
+                "gloss": "He or she said he or she wasn’t coming."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

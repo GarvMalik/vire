@@ -1,0 +1,1148 @@
+{
+  "key": "fi.nouns.gradation",
+  "domain": "nouns",
+  "title": "Gradation: word type A against word type B",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "A *k*, *p* or *t* has a strong and a weak shape, and endings move a word from one to the other. Which way it moves depends on the word’s type. *Pöytä* starts strong and weakens: *pöydällä*. *Osoite* starts weak and strengthens: *osoitteessa*. Know the type and the direction follows.",
+    "sections": [
+      {
+        "heading": "Two directions of the same change",
+        "text": "A *k*, *p* or *t* is weak when the syllable it begins is closed by a consonant, and strong when that syllable is open. Some places stay strong although the syllable is closed: the illative (*pöytään*), a syllable with a long vowel (*hampaan*, *osoitteen*), the forms with a possessive suffix (*pöytämme*) and, in type B, most plural forms (*hampaissa*, *osoitteissa*, but *hammasten*). The types differ in which grade the dictionary shows. In type A it is the strong one, and endings weaken it. In type B it is the weak one: the word has, or once had, a consonant closing that syllable (*hammas* still does, *osoite* no longer), and endings bring the strong grade back. Some words never grade: many names and newer loans, as in *auto : auton*, and clusters such as *st* and *tk*, as in *posti : postin*.",
+        "examples": [
+          {
+            "standard": "Pöydällä on lappu, jossa on osoite.",
+            "spoken": "Pöydällä on lappu, missä on osote.",
+            "regional": null,
+            "gloss": "On the table there is a note with an address on it."
+          },
+          {
+            "standard": "Auton ovi on auki.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The car door is open."
+          }
+        ],
+        "table": {
+          "caption": "One word of each type through the cases",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "Type A: pöytä",
+              "lang": "fi"
+            },
+            {
+              "title": "Type B: osoite",
+              "lang": "fi"
+            },
+            {
+              "title": "Type B: hammas",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "pöytä",
+              "osoite",
+              "hammas"
+            ],
+            [
+              "genitive",
+              "pöydä|n",
+              "osoittee|n",
+              "hampaa|n"
+            ],
+            [
+              "partitive",
+              "pöytä|ä",
+              "osoite|tta",
+              "hammas|ta"
+            ],
+            [
+              "inessive",
+              "pöydä|ssä",
+              "osoittee|ssa",
+              "hampaa|ssa"
+            ],
+            [
+              "illative",
+              "pöytä|än",
+              "osoittee|seen",
+              "hampaa|seen"
+            ],
+            [
+              "t-plural",
+              "pöydä|t",
+              "osoittee|t",
+              "hampaa|t"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to recognise type B",
+        "text": "Most type B words end in *-e*, such as *ranne*, *liike* and *huone*, or in *-as* and *-äs*, such as *hammas*, *tehdas* and *rakas*. In these two kinds the stem before endings ends in a long vowel: *huoneen*, *hampaan*. The long vowel does not by itself mean that there is something to grade, as *huone* shows. Other kinds of type B word have no long vowel: *soitin : soittimen*, *tytär : tyttären*, *työtön : työttömän*.",
+        "examples": [
+          {
+            "standard": "Huoneessa on kylmä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s cold in the room."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Where each type stays strong or weak",
+        "text": "In type A the illative, the partitive singular, the essive and the forms with a possessive suffix are strong: *pöytään*, *pöytää*, *pöytänä*, *pöytäni*, *pöytämme*. In type B, among the common singular forms that take an ending, the partitive is the weak one: *osoitetta*, *hammasta*.",
+        "examples": [
+          {
+            "standard": "Laitan lautaset pöytään.",
+            "spoken": "Mä laitan lautaset pöytään.",
+            "regional": null,
+            "gloss": "I’ll put the plates on the table."
+          },
+          {
+            "standard": "Meidän pöytämme on valmis.",
+            "spoken": "Meiän pöytä on valmis.",
+            "regional": null,
+            "gloss": "Our table is ready."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.gradation",
+        "why": "Verbs show the same two directions: type 1 weakens, type 4 strengthens."
+      },
+      {
+        "key": "fi.nouns.old-new-i",
+        "why": "Words in *-i* change their stem vowel as well, which is a separate matter from gradation."
+      },
+      {
+        "key": "fi.nouns.nen-e",
+        "why": "That chapter is about the stem of *-e* words; this one is about their consonants."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.gradation.poyta",
+      "kind": "word",
+      "lemma": "pöytä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "table",
+      "detail": {
+        "nuance": "Word type A, *t : d*.",
+        "spoken": "pöytä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pöydän"
+          },
+          {
+            "label": "partitive",
+            "form": "pöytää"
+          },
+          {
+            "label": "illative",
+            "form": "pöytään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Avaimet ovat pöydällä.",
+            "spoken": "Avaimet on pöydällä.",
+            "regional": null,
+            "gloss": "The keys are on the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avaimet ovat ___.",
+            "cue": "pöytä",
+            "gloss": "The keys are on the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pöydällä",
+            "accept": [
+              "pöydällä"
+            ],
+            "reject": [
+              {
+                "text": "pöytällä",
+                "reason": "The *-lla* closes the syllable, so *t* weakens to *d*."
+              },
+              {
+                "text": "pöydässä",
+                "reason": "This is ‘at the table’, for people sitting there. On the surface is *-lla*."
+              }
+            ],
+            "lemma": "pöytä",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*pöytä*, adessive, *t→d*",
+            "note": {
+              "text": "Type A: the basic form is strong. An ending that closes the syllable, such as *-n*, *-ssa* or *-lla*, brings out the weak grade.",
+              "contrast": {
+                "a": "pöytä : pöydällä",
+                "aGloss": "strong, then weak",
+                "b": "osoite : osoitteessa",
+                "bGloss": "weak, then strong",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avaimet ovat pöydällä.",
+                "spoken": "Avaimet on pöydällä.",
+                "regional": null,
+                "gloss": "The keys are on the table."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Koira meni ___ alle.",
+            "cue": "pöytä",
+            "gloss": "The dog went under the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pöydän",
+            "accept": [
+              "pöydän"
+            ],
+            "reject": [
+              {
+                "text": "pöytän",
+                "reason": "The *-n* closes the syllable, so the grade is weak."
+              }
+            ],
+            "lemma": "pöytä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pöytä*, genitive, *t→d*",
+            "note": {
+              "text": "The genitive *-n* closes the syllable, so *t* becomes *d*. Words such as *alle* and *päällä* take the genitive before them.",
+              "contrast": {
+                "a": "pöydän alle",
+                "aGloss": "under the table",
+                "b": "pöytään",
+                "bGloss": "onto the table: illative, strong",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Koira meni pöydän alle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The dog went under the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.kauppa",
+      "kind": "word",
+      "lemma": "kauppa",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "shop",
+      "detail": {
+        "nuance": "Word type A, *pp : p*. Also ‘a deal, a trade’.",
+        "spoken": "kauppa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kaupan"
+          },
+          {
+            "label": "partitive",
+            "form": "kauppaa"
+          },
+          {
+            "label": "illative",
+            "form": "kauppaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käyn kaupassa.",
+            "spoken": "Mä käyn kaupassa.",
+            "regional": null,
+            "gloss": "I’m popping to the shop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn ___.",
+            "cue": "kauppa",
+            "gloss": "I’m popping to the shop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaupassa",
+            "accept": [
+              "kaupassa"
+            ],
+            "reject": [
+              {
+                "text": "kauppassa",
+                "reason": "The ending closes the syllable, so *pp* weakens."
+              },
+              {
+                "text": "kauppaan",
+                "reason": "When *käydä* means a visit, the place is in *-ssa* or *-lla*, not in the illative."
+              }
+            ],
+            "lemma": "kauppa",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kauppa*, inessive, *pp→p*",
+            "note": {
+              "text": "Finnish *käydä* takes the place in *-ssa* or *-lla*, although English says ‘go to’. The closed syllable weakens *pp* to *p*.",
+              "contrast": {
+                "a": "Käyn kaupassa.",
+                "aGloss": "I visit the shop.",
+                "b": "Menen kauppaan.",
+                "bGloss": "I’m going to the shop."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn kaupassa.",
+                "spoken": "Mä käyn kaupassa.",
+                "regional": null,
+                "gloss": "I’m popping to the shop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menen ___.",
+            "cue": "kauppa",
+            "gloss": "I’m going to the shop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kauppaan",
+            "accept": [
+              "kauppaan"
+            ],
+            "reject": [
+              {
+                "text": "kaupaan",
+                "reason": "The illative keeps the strong grade, *pp*."
+              }
+            ],
+            "lemma": "kauppa",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kauppa*, illative, strong",
+            "note": {
+              "text": "The illative is one of the places that stay strong although the syllable is closed, so type A keeps *pp* there.",
+              "contrast": {
+                "a": "kauppaan",
+                "aGloss": "to the shop",
+                "b": "kaupassa",
+                "bGloss": "in the shop"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menen kauppaan.",
+                "spoken": "Mä meen kauppaan.",
+                "regional": null,
+                "gloss": "I’m going to the shop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.ilta",
+      "kind": "word",
+      "lemma": "ilta",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "evening",
+      "detail": {
+        "nuance": "Word type A, *lt : ll*. *Illalla* is ‘in the evening’.",
+        "spoken": "ilta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "illan"
+          },
+          {
+            "label": "partitive",
+            "form": "iltaa"
+          },
+          {
+            "label": "illative",
+            "form": "iltaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tulen kotiin illalla.",
+            "spoken": "Mä tuun kotiin illalla.",
+            "regional": null,
+            "gloss": "I’ll come home in the evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tulen kotiin ___.",
+            "cue": "ilta",
+            "gloss": "I’ll come home in the evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "illalla",
+            "accept": [
+              "illalla"
+            ],
+            "reject": [
+              {
+                "text": "iltalla",
+                "reason": "*Lt* becomes *ll* when the syllable closes."
+              }
+            ],
+            "lemma": "ilta",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*ilta*, adessive, *lt→ll*",
+            "note": {
+              "text": "Times of day take *-lla*: *aamulla*, *illalla*. With *tämä* they take the essive: *tänä iltana*. *Lt* weakens to *ll*.",
+              "contrast": {
+                "a": "ilta : illalla",
+                "aGloss": "evening",
+                "b": "Hyvää iltaa!",
+                "bGloss": "Good evening!"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulen kotiin illalla.",
+                "spoken": "Mä tuun kotiin illalla.",
+                "regional": null,
+                "gloss": "I’ll come home in the evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Hyvää iltaa!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Good evening!",
+            "accept": [
+              "Good evening!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*ilta*, partitive",
+            "note": {
+              "text": "Wishes such as *hyvää iltaa* are in the partitive, which leaves the syllable open, so *lt* stays.",
+              "contrast": {
+                "a": "iltaa",
+                "aGloss": "partitive, strong",
+                "b": "illan",
+                "bGloss": "genitive, weak"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hyvää iltaa!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Good evening!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.osoite",
+      "kind": "word",
+      "lemma": "osoite",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "address",
+      "detail": {
+        "nuance": "Word type B, *t : tt*.",
+        "spoken": "osote",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "osoitteen"
+          },
+          {
+            "label": "partitive",
+            "form": "osoitetta"
+          },
+          {
+            "label": "illative",
+            "form": "osoitteeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä sinun osoitteesi on?",
+            "spoken": "Mikä sun osote on?",
+            "regional": null,
+            "gloss": "What is your address?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asumme samassa ___.",
+            "cue": "osoite",
+            "gloss": "We live at the same address."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "osoitteessa",
+            "accept": [
+              "osoitteessa"
+            ],
+            "reject": [
+              {
+                "text": "osoitessa",
+                "reason": "The stem that takes endings is *osoittee-*, with *tt* and a long *ee*."
+              }
+            ],
+            "lemma": "osoite",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*osoite*, inessive, *t→tt*",
+            "note": {
+              "text": "Type B: the basic form is weak. The stem that takes endings is strong and ends in a long vowel. Among the common singular forms with an ending, only the partitive keeps the weak grade.",
+              "contrast": {
+                "a": "osoite : osoitteen",
+                "aGloss": "weak, then strong",
+                "b": "pöytä : pöydän",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asumme samassa osoitteessa.",
+                "spoken": "Me asutaan samassa osotteessa.",
+                "regional": null,
+                "gloss": "We live at the same address."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En muista ___.",
+            "cue": "osoite",
+            "gloss": "I don’t remember the address."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "osoitetta",
+            "accept": [
+              "osoitetta"
+            ],
+            "reject": [
+              {
+                "text": "osoitteta",
+                "reason": "The partitive of a type B word in *-e* keeps the weak grade: one *t* in the stem, then *-tta*."
+              }
+            ],
+            "lemma": "osoite",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*osoite*, partitive, weak",
+            "note": {
+              "text": "The partitive singular ends in *-tta* and keeps the weak grade.",
+              "contrast": {
+                "a": "osoitetta",
+                "aGloss": "partitive, weak",
+                "b": "osoitteen",
+                "bGloss": "genitive, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "En muista osoitetta.",
+                "spoken": "En mä muista osotetta.",
+                "regional": null,
+                "gloss": "I don’t remember the address."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.ranne",
+      "kind": "word",
+      "lemma": "ranne",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "wrist",
+      "detail": {
+        "nuance": "Word type B, *nn : nt*.",
+        "spoken": "ranne",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ranteen"
+          },
+          {
+            "label": "partitive",
+            "form": "rannetta"
+          },
+          {
+            "label": "illative",
+            "form": "ranteeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kello on ranteessa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The watch is on my wrist."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kello on ___.",
+            "cue": "ranne",
+            "gloss": "The watch is on my wrist."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ranteessa",
+            "accept": [
+              "ranteessa",
+              "ranteessani"
+            ],
+            "reject": [
+              {
+                "text": "rannessa",
+                "reason": "The stem is *rantee-*, not *ranne-*."
+              },
+              {
+                "text": "rannassa",
+                "reason": "This belongs to *ranta*, a shore."
+              }
+            ],
+            "lemma": "ranne",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*ranne*, inessive, *nn→nt*",
+            "note": {
+              "text": "The *nn* of the basic form is a weak grade. The endings bring out *nt*.",
+              "contrast": {
+                "a": "ranne : ranteessa",
+                "aGloss": "weak, then strong",
+                "b": "ranta : rannalla",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on ranteessa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The watch is on my wrist."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Which word and which form is this?",
+            "text": "rannetta",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "wrist, partitive singular",
+            "accept": [
+              "wrist, partitive singular"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*ranne*, partitive, weak",
+            "note": {
+              "text": "*Rannetta* ends in *-tta*, the partitive of *-e* words, and keeps the weak *nn*.",
+              "contrast": {
+                "a": "rannetta",
+                "aGloss": "partitive, weak",
+                "b": "ranteen",
+                "bGloss": "genitive, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Rannetta särkee.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "My wrist is aching."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.hammas",
+      "kind": "word",
+      "lemma": "hammas",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "tooth",
+      "detail": {
+        "nuance": "Word type B, *mm : mp*. Words in *-as* of this kind lose the *s* and double the *a* before most endings: *hampaan*, but *hammasta*.",
+        "spoken": "hammas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hampaan"
+          },
+          {
+            "label": "partitive",
+            "form": "hammasta"
+          },
+          {
+            "label": "illative",
+            "form": "hampaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on reikä hampaassa.",
+            "spoken": "Mulla on reikä hampaassa.",
+            "regional": null,
+            "gloss": "I have a cavity in a tooth."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on reikä ___.",
+            "cue": "hammas",
+            "gloss": "I have a cavity in a tooth."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hampaassa",
+            "accept": [
+              "hampaassa",
+              "hampaassani"
+            ],
+            "reject": [
+              {
+                "text": "hammassa",
+                "reason": "The stem is *hampaa-*. The final *s* of the basic form does not stay."
+              }
+            ],
+            "lemma": "hammas",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*hammas*, inessive, *mm→mp*",
+            "note": {
+              "text": "*Hammas* loses its *s* and lengthens the vowel before most endings, and *mm* turns back into *mp*. The partitive *hammasta* keeps the *s*.",
+              "contrast": {
+                "a": "hammas : hampaassa",
+                "aGloss": "weak, then strong",
+                "b": "kampa : kamman",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on reikä hampaassa.",
+                "spoken": "Mulla on reikä hampaassa.",
+                "regional": null,
+                "gloss": "I have a cavity in a tooth."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pesen ___.",
+            "cue": "hammas",
+            "gloss": "I’ll brush my teeth."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hampaat",
+            "accept": [
+              "hampaat",
+              "hampaani"
+            ],
+            "reject": [
+              {
+                "text": "hammat",
+                "reason": "The plural is built on *hampaa-*."
+              },
+              {
+                "text": "hampaita",
+                "reason": "Good Finnish for ‘I’m brushing my teeth’, with the action still going on. The gloss says that the job gets done, so the object is total."
+              }
+            ],
+            "lemma": "hammas",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*hammas*, t-plural, strong",
+            "note": {
+              "text": "The t-plural is built on the strong stem. One’s own teeth need no possessive, although *hampaani* is also right.",
+              "contrast": {
+                "a": "hammas : hampaat",
+                "aGloss": "weak, then strong",
+                "b": "pöytä : pöydät",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pesen hampaat.",
+                "spoken": "Mä pesen hampaat.",
+                "regional": null,
+                "gloss": "I’ll brush my teeth."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.tehdas",
+      "kind": "word",
+      "lemma": "tehdas",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "factory",
+      "detail": {
+        "nuance": "Word type B, *hd : ht*.",
+        "spoken": "tehdas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tehtaan"
+          },
+          {
+            "label": "partitive",
+            "form": "tehdasta"
+          },
+          {
+            "label": "illative",
+            "form": "tehtaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Isä on töissä tehtaalla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Dad is at work at the factory."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän on töissä ___.",
+            "cue": "tehdas",
+            "gloss": "He or she works at a factory."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tehtaalla",
+            "accept": [
+              "tehtaalla",
+              "tehtaassa"
+            ],
+            "reject": [
+              {
+                "text": "tehdaalla",
+                "reason": "Before most endings the stem is *tehtaa-*."
+              }
+            ],
+            "lemma": "tehdas",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tehdas*, adessive, *hd→ht*",
+            "note": {
+              "text": "A factory as a workplace often takes *-lla*, and *tehtaassa* is also usual. The strong *ht* appears before either ending.",
+              "contrast": {
+                "a": "tehdas : tehtaalla",
+                "aGloss": "weak, then strong",
+                "b": "lähteä : lähden",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän on töissä tehtaalla.",
+                "spoken": "Se on töissä tehtaalla.",
+                "regional": null,
+                "gloss": "He or she works at a factory."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.gradation.liike",
+      "kind": "word",
+      "lemma": "liike",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "shop, business; movement",
+      "detail": {
+        "nuance": "Word type B, *k : kk*. A shop as a business, and also a movement.",
+        "spoken": "liike",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "liikkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "liikettä"
+          },
+          {
+            "label": "illative",
+            "form": "liikkeeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Liikkeessä on alennusmyynti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is a sale on in the shop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on alennusmyynti.",
+            "cue": "liike",
+            "gloss": "There is a sale on in the shop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "liikkeessä",
+            "accept": [
+              "liikkeessä"
+            ],
+            "reject": [
+              {
+                "text": "liikessä",
+                "reason": "The stem is *liikkee-*."
+              }
+            ],
+            "lemma": "liike",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*liike*, inessive, *k→kk*",
+            "note": {
+              "text": "One *k* in the basic form, two before the ending. The same pattern as *osoite*, with *k*.",
+              "contrast": {
+                "a": "liike : liikkeessä",
+                "aGloss": "weak, then strong",
+                "b": "kukka : kukassa",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liikkeessä on alennusmyynti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a sale on in the shop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

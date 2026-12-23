@@ -1,0 +1,134 @@
+key: fi.nouns.demonstratives
+read: yes
+idea: English has ‘here’ and ‘there’. Finnish asks two things before it chooses. First, whose place is it: near me (*tä-*), over where I point (*tuo-*), or known to us both but not here (*si-*). Second, is it an exact spot or a wider area. *Tässä* is ‘right here’, *täällä* is ‘here, around here’.
+confused: fi.nouns.inner-cases | *Tässä*, *tästä* and *tähän* are the inside cases of *tämä*, used for an exact spot.
+confused: fi.nouns.outer-cases | *Tällä kadulla* has the surface case of *tämä*. *Täällä*, with a long vowel, is a separate word.
+confused: fi.spoken.pronouns | In speech *se* is also the word for ‘he’ and ‘she’, and *tuo* becomes *toi*.
+
+== Three distances, two sizes
+*Tämä* is what is near the speaker, *tuo* what the speaker points to, and *se* what both already know about, or what is near the listener. Each has a set for a spot and a set for an area, and each set has the three directions of place. On the telephone the listener’s surroundings are *siellä*, because neither can point to the other’s place.
+table: Here and there
+| Distance (en) | Size (en) | Where | From | To
+| near me | spot | tässä | tästä | tähän
+| near me | area | täällä | täältä | tänne
+| over there, pointing | spot | tuossa | tuosta | tuohon
+| over there, pointing | area | tuolla | tuolta | tuonne
+| known, or near you | spot | siinä | siitä | siihen
+| known, not here | area | siellä | sieltä | sinne
+ex: Avain on tässä. | - | The key is right here.
+ex: Täällä on kylmä. | - | It’s cold in here.
+ex: Bussipysäkki on tuossa. | Bussipysäkki on tossa. | The bus stop is just there.
+
+== Direction counts here too
+English says ‘come here’ and ‘sit here’ with the same word as ‘I am here’. Finnish does not: coming is *tänne* and sitting down is *tähän*. As with other places, the verb decides whether the question is *missä*, *mistä* or *mihin*.
+ex: Tule tänne! | Tuu tänne! | Come here!
+ex: Kirjoita nimesi tähän. | Kirjota nimi tähän. | Write your name here.
+
+== In front of a noun
+As ‘this’, ‘that’ and ‘the’ these words stand before a noun and take its case: *tässä talossa*, *tällä kadulla*. The surface cases of *tämä* have a short vowel, *tällä*, *tältä*, *tälle*. Two of those of *tuo* look the same as the words for ‘over there’, *tuolla* and *tuolta*: *tuolla kadulla* is ‘on that street’. The third does not: *tuolle* is ‘onto that’, and ‘to over there’ is *tuonne*.
+table: The three words with their cases
+| Case (en) | tämä | tuo | se
+| genitive | tämän | tuon | sen
+| partitive | tätä | tuota | sitä
+| in | tässä | tuossa | siinä
+| into | tähän | tuohon | siihen
+| on | tällä | tuolla | sillä
+| onto, to | tälle | tuolle | sille
+| plural | nämä | nuo | ne
+ex: Asun tällä kadulla. | Mä asun tällä kadulla. | I live on this street.
+
+# tassa | tässä | word | adverb, pronoun form | A1.1 | right here
+nuance: Also what you say when handing something over: *tässä, ole hyvä*, ‘here you are’.
+ex: Avain on tässä. | - | The key is right here.
+> typed | Avain on ___. | tässä | tämä
+no: täällä = Good Finnish for ‘somewhere in here’. The gloss says ‘right here’, an exact spot.
+no: tähän = This is ‘to this spot’, for movement.
+rule: *Tässä* is a spot that you could touch or point to at close range. *Täällä* is the room, the house or the town around you.
+vs: Avain on tässä. | The key is right here. | Avain on täällä. | The key is in here somewhere.
+
+# taalla | täällä | word | adverb | A1.1 | here, in this place
+nuance: Any area that you are in yourself, from a room to a country.
+ex: Täällä on kylmä. | - | It’s cold in here. | Täälä on kylmä.
+> typed | ___ on kylmä. | täällä | -
+form: *täällä*, area around the speaker
+no: tässä = Good Finnish for one cold spot, for instance by a window. The gloss is about the whole room.
+no: siellä = This is a place where you are not.
+no: tällä = With a short vowel this belongs in front of a noun: *tällä kadulla*.
+rule: The space around the speaker is *täällä*. Weather and temperature are said of an area, so this set is the usual one.
+vs: Täällä on kylmä. | It’s cold in here. | Siellä on kylmä. | It’s cold there.
+instruction: Type the missing word
+
+# tuolla | tuolla | word | adverb, pronoun form | A1.2 | over there
+nuance: For a place that the speaker can show with a hand or a look.
+spoken: tuolla
+ex: Vessa on tuolla, käytävän päässä. | - | The toilet is over there, at the end of the corridor.
+> typed | Vessa on ___, käytävän päässä. | tuolla | tuo
+no: tuossa = This is ‘right there’, at a spot close by. The end of the corridor is further off.
+no: siellä = This is for a place out of sight or already spoken of. Here the speaker is pointing.
+rule: *Tuolla* goes with a gesture. If you cannot point to the place, it is *siellä*.
+vs: tuolla | over there, look | siellä | there, where we both know
+
+# siella | siellä | word | adverb | A1.1 | there
+nuance: A place that has been mentioned or is known, out of sight. On the phone it is where the other person is.
+ex: Olin Turussa. Siellä satoi. | Mä olin Turussa. Siellä satoi. | I was in Turku. It was raining there. | Mää olin Turussa. Siälä satoi.
+ex: Onko siellä kylmä? | Onks siellä kylmä? | Is it cold there?
+> typed | Olin Turussa. ___ satoi. | siellä | -
+form: *siellä*, a place already mentioned
+no: tuolla = This needs something to point to. Turku has only been mentioned.
+no: siinä = This is an exact spot. A town is an area.
+no: täällä = This would mean that you are in Turku now.
+rule: A place just mentioned is picked up with *siellä*, as English does with ‘there’.
+vs: Siellä satoi. | It was raining there. | Täällä sataa. | It’s raining here.
+instruction: Type the missing word
+> typed | Onko ___ kylmä? | siellä | - | Is it cold there? (to someone on the phone)
+form: *siellä*, a place out of sight
+no: tuolla = You cannot point to a place at the other end of the phone.
+no: teillä = Good Finnish for ‘at your place’. The gloss asks for ‘there’.
+rule: On the phone your own place is *täällä* and the listener’s is *siellä*.
+vs: täällä | here, where I am | siellä | there, where you are
+instruction: Type the missing word
+
+# tanne | tänne | word | adverb | A1.1 | here, to this place
+nuance: The ‘to’ form of *täällä*. The ‘from’ form is *täältä*.
+ex: Tule tänne! | Tuu tänne! | Come here!
+> typed | Tule ___! | tänne | -
+lemma: täällä
+form: *täällä*, ‘to here’
+no: täällä = This is where someone is. Coming needs ‘to here’.
+no: tähän = Good Finnish for ‘to this very spot’, as when you want someone right beside you. The usual ‘come here’ is *tule tänne*.
+no: sinne = This is ‘to there’, and coming is towards the speaker.
+rule: *Tulla* asks *mihin*, ‘to where’, so *täällä* becomes *tänne*.
+vs: Tule tänne! | Come here! | Olen täällä. | I’m here.
+instruction: Type the missing word
+
+# tahan | tähän | word | adverb, pronoun form | A1.2 | here, to this spot
+nuance: The ‘to’ form of *tässä*. Used for sitting down, putting something down and writing on a form.
+ex: Kirjoita nimesi tähän. | Kirjota nimi tähän. | Write your name here.
+> typed | Kirjoita nimesi ___. | tähän | tämä
+no: tässä = This is where the name will be. *Kirjoittaa* asks *mihin*, ‘onto what’.
+no: tänne = This is ‘to this place’, an area. A line on a form is an exact spot.
+rule: Finnish writes ‘onto’ a spot, so the ‘to’ form is needed: *tähän*.
+vs: Kirjoita tähän. | Write here. | Nimesi on tässä. | Your name is here.
+
+# siihen | siihen | word | adverb, pronoun form | A1.3 | there, to that spot
+nuance: Often a spot near the listener: *istu siihen*, ‘sit there’.
+ex: Voit jättää takin siihen. | Sä voit jättää takin siihen. | You can leave the coat there.
+> typed | Voit jättää takin ___. | siihen | se | You can leave the coat right there, beside you.
+no: siinä = *Jättää*, ‘to leave behind’, asks *mihin*, ‘to where’.
+no: sinne = Good Finnish for ‘in there’, a place out of sight. The gloss says right beside the listener.
+rule: A spot beside the listener is in the *si-* set, and leaving something takes the ‘to’ form.
+vs: siihen | to that spot | sinne | to that place, out of sight
+
+# talla | tällä | concept | - | A1.3 | this, before a noun
+nuance: The word for ‘this’ changes with its noun: *tämä katu*, *tällä kadulla*.
+ex: Asun tällä kadulla. | Mä asun tällä kadulla. | I live on this street.
+> typed | Asun ___ kadulla. | tällä | tämä
+no: täällä = With a long vowel this is the adverb ‘here’. It does not agree with a noun.
+no: tässä = The noun is in *-lla*, so *tämä* has to be as well.
+no: tämä = The basic form does not go with *kadulla*. Both words take the case.
+rule: Before a noun, ‘this’ and ‘that’ take the same case as the noun.
+vs: tällä kadulla | on this street | tässä talossa | in this house
+> flip | Tuolla kadulla on kahvila. | There is a café on that street.
+rule: *Tuolla* before a noun in *-lla* is ‘on that’. Alone it is ‘over there’.
+vs: Tuolla kadulla on kahvila. | There is a café on that street. | Tuolla on kahvila. | There is a café over there.
+ex: Tuolla kadulla on kahvila. | Tolla kadulla on kahvila. | There is a café on that street.

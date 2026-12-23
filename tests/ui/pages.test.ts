@@ -1,0 +1,136 @@
+import { describe, expect, it } from 'vitest'
+import { buildManual, buildNotes, editsFrom, manualFrom, ticked } from '~/components/capture/draft'
+import { DECISION_KEY, decisionSteps, decisionTable, walk } from '~/components/finnish/decision'
+import { cellParts } from '~/components/finnish/table'
+import { byDomain } from '~/components/finnish/toc'
+import { commandFor, type KeyPress } from '~/components/keys/keymap'
+import { sayTarget } from '~/components/review/say'
+import { readSettings, fieldsOf } from '~/components/settings/form'
+import { pageRange, statusWords } from '~/components/words/format'
+import type { Suggestion } from '~/lib/shared/capture'
+import type { ChapterBody } from '~/lib/shared/content'
+import type { CollectionSummary } from '~/lib/shared/library'
+import { DEFAULT_SETTINGS } from '~/lib/shared/scheduling'
+import chapter from '~/content/chapters/object/decision.json'
+
+const press = (key: string, shiftKey = false): KeyPress => ({ key, shiftKey, metaKey: false, ctrlKey: false, altKey: false, isComposing: false, repeat: false })
+
+describe('REQ-011 and REQ-022 keys for sound, register and doubt', () => {
+  it('maps A, Shift+A, R and D, and only with single keys on', () => {
+    expect(commandFor(press('a'), 'page', true)).toEqual({ type: 'play', slow: false })
+    expect(commandFor(press('A', true), 'page', true)).toEqual({ type: 'play', slow: true })
+    expect(commandFor(press('r'), 'page', true)).toEqual({ type: 'register' })
+    expect(commandFor(press('d'), 'page', true)).toEqual({ type: 'doubt' })
+    for (const key of ['a', 'r', 'd']) {
+      expect(commandFor(press(key), 'page', false)).toBeNull()
+      expect(commandFor(press(key), 'text', true)).toBeNull()
+    }
+  })
+})
+
+const answer = { lang: 'fi' as const, display: 'pöydällä', accept: ['pöydällä'], reject: [], lemma: null, features: null, form: null, note: null, examples: [{ standard: 'Se on pöydällä.', spoken: 'Se on pöydäl.', regional: null, gloss: null }] }
+const prompt = { lang: 'fi' as const, instruction: 'Type', text: 'Kirja on ___.', cue: 'pöytä', gloss: null }
+
+describe('REQ-011 what is said on a card', () => {
+  it('REQ-011 reads a question aloud without its marks', () => {
+    const question = { mode: 'flip', track: 'fi', prompt: { lang: 'en', instruction: 'Say it', text: 'Which syllable of *banaani* has the stress?', cue: null, gloss: null }, answer: { lang: 'en', display: 'The first', examples: [] } }
+    expect(sayTarget(question as unknown as Parameters<typeof sayTarget>[0], false, 'standard')?.text).toBe('Which syllable of banaani has the stress?')
+  })
+
+  it('says nothing of a gap before reveal, and the whole sentence after', () => {
+    const card = { mode: 'typed' as const, track: 'fi' as const, prompt, answer }
+    expect(sayTarget(card, false, 'standard')).toBeNull()
+    expect(sayTarget(card, true, 'standard')?.text).toBe('Kirja on pöydällä.')
+    expect(sayTarget(card, true, 'spoken')?.text).toBe('Se on pöydäl.')
+  })
+  it('says the word of a recognition card, not its English meaning', () => {
+    const card = { mode: 'flip' as const, track: 'fi' as const, prompt: { ...prompt, text: 'pöytä' }, answer: { ...answer, lang: 'en' as const, display: 'table', examples: [] } }
+    expect(sayTarget(card, false, 'standard')).toEqual({ text: 'pöytä', lang: 'fi' })
+    expect(sayTarget(card, true, 'standard')).toEqual({ text: 'pöytä', lang: 'fi' })
+  })
+})
+
+describe('REQ-005 the object decision tree', () => {
+  const body = chapter.body as ChapterBody
+  it('belongs to fi.object.decision alone, and asks the three questions of its table and a fourth', () => {
+    expect(decisionTable('fi.object.total-forms', body)).toBeNull()
+    const table = decisionTable(DECISION_KEY, body)
+    if (!table) throw new Error('The chapter has lost its table of steps.')
+    const steps = decisionSteps(table)
+    expect(steps).toHaveLength(4)
+    expect(walk(steps, [true])).toEqual({ open: null, result: 'Partitive object.' })
+    expect(walk(steps, [false, false])).toEqual({ open: 2, result: null })
+    expect(walk(steps, [false, false, false, true]).result).toMatch(/^Total object/)
+    expect(walk(steps, [false, false, false, false]).result).toMatch(/singular/)
+  })
+})
+
+describe('REQ-026 the table of contents and reference cells', () => {
+  it('splits stems from endings', () => {
+    const endings = (cell: string) => cellParts(cell).map((p) => (p.ending ? `[${p.text}]` : p.text)).join('')
+    expect(endings('pöydä|llä / tuoli|lla')).toBe('pöydä[llä] / tuoli[lla]')
+    expect(endings('Auto|t vie|tiin.')).toBe('Auto[t] vie[tiin].')
+    expect(endings('Vie auto!')).toBe('Vie auto!')
+  })
+  it('groups Finnish chapters by domain in curriculum order', () => {
+    const chapter = (id: string, domain: CollectionSummary['domain']): CollectionSummary => ({ id, key: null, kind: 'chapter', track: 'fi', domain, title: id, cefr: null, started: false, settled: 0, total: 0 })
+    expect(byDomain([chapter('b', 'object'), chapter('a', 'sounds'), { ...chapter('d', null), kind: 'deck' }]).map((g) => g.title)).toEqual(['Sounds and length', 'The object'])
+  })
+})
+
+describe('REQ-022 honest words about checking', () => {
+  it('never says a person has read a supplied item', () => {
+    expect(statusWords({ reviewStatus: 'reviewed', origin: 'supplied', track: 'fi' })).toBe('Checked by a second AI reader. No Finnish speaker has checked it.')
+    expect(statusWords({ reviewStatus: 'needs-review', origin: 'supplied', track: 'fi' })).toBe('No Finnish speaker has checked this yet. Treat it with some care.')
+  })
+  it('counts a page of a long list', () => {
+    expect(pageRange(50, 50, 1600)).toBe('51 to 100 of 1,600')
+    expect(pageRange(0, 1, 1)).toBe('1 item')
+  })
+})
+
+const suggestion: Suggestion = {
+  note: {
+    track: 'fi', kind: 'word', lemma: 'talo', pos: null, cefr: null, gloss: 'house',
+    detail: { nuance: null, spoken: 'talo', forms: [], examples: [], strength: null, register: null, collocations: [], near: [] },
+    cards: [
+      { mode: 'flip', prompt: { lang: 'fi', instruction: 'Meaning?', text: 'talo', cue: null, gloss: null }, answer: { ...answer, lang: 'en', display: 'house', accept: ['house'], examples: [] } },
+      { mode: 'typed', prompt: { lang: 'en', instruction: 'Write', text: 'house', cue: null, gloss: null }, answer: { ...answer, display: 'talo', accept: ['talo'], lemma: 'talo', examples: [] } },
+    ],
+  },
+  warnings: [],
+  selected: [true, false],
+}
+
+describe('REQ-009 what capture sends', () => {
+  it('starts cards as suggested, sends only ticked ones and leaves out empty notes', () => {
+    const edits = editsFrom([suggestion, { ...suggestion, selected: [false, false] }])
+    expect(ticked(edits)).toBe(1)
+    const built = buildNotes(edits)
+    expect(built.ok && built.notes).toHaveLength(1)
+    expect(built.ok && built.notes[0]?.cards).toHaveLength(1)
+    expect(buildNotes(editsFrom([{ ...suggestion, selected: [false, false] }])).ok).toBe(false)
+  })
+  it('makes an edited answer the only accepted one', () => {
+    const [edit] = editsFrom([suggestion])
+    if (!edit) throw new Error()
+    edit.cards = [{ ticked: false, question: '', answer: '' }, { ticked: true, question: 'house', answer: 'koti' }]
+    const built = buildNotes([edit])
+    expect(built.ok && built.notes[0]?.cards[0]?.answer).toMatchObject({ display: 'koti', accept: ['koti'], lemma: null })
+  })
+  it('makes two cards from a word and its meaning by hand', () => {
+    const manual = manualFrom({ kind: 'fi-word', text: 'talo' })
+    expect(buildManual(manual, 'fi-word').ok).toBe(false)
+    const built = buildManual({ ...manual, meaning: 'house' }, 'fi-word')
+    expect(built.ok && built.notes[0]?.cards.map((c) => c.mode)).toEqual(['flip', 'typed'])
+  })
+})
+
+describe('REQ-003 settings stay within their limits', () => {
+  it('reads a comma as a decimal point and refuses what is out of range', () => {
+    const fields = fieldsOf(DEFAULT_SETTINGS)
+    expect(readSettings({ ...fields, retention: '0,85' }, DEFAULT_SETTINGS)).toMatchObject({ ok: true, data: { desiredRetention: 0.85 } })
+    expect(readSettings({ ...fields, retention: '0.99' }, DEFAULT_SETTINGS).ok).toBe(false)
+    expect(readSettings({ ...fields, newFi: '' }, DEFAULT_SETTINGS).ok).toBe(false)
+  })
+})

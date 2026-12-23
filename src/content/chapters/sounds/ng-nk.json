@@ -1,0 +1,1042 @@
+{
+  "key": "fi.sounds.ng-nk",
+  "domain": "sounds",
+  "title": "The sounds ng and nk",
+  "cefr": "A1.2",
+  "body": {
+    "idea": "The letters *nk* stand for the sounds at the end of English ‘sink’. The letters *ng* stand for one long sound, the end of ‘sing’ held for longer, with no *g* after it. The two belong together: *ng* is what *nk* becomes in the weak grade, so one word can have both, as in *kenkä*, *kengät*.",
+    "sections": [
+      {
+        "heading": "One sound, two spellings",
+        "text": "Before *k* the letter *n* is said at the back of the mouth, as in English ‘bank’. In *ng* that same sound is long and the *g* is not heard as a separate sound. Compare ‘singer’, which has no *g*, with ‘finger’, which has one. Finnish *ng* is like ‘singer’, only longer.",
+        "examples": [
+          {
+            "standard": "Kengät ovat eteisessä.",
+            "spoken": "Kengät on eteisessä.",
+            "regional": null,
+            "gloss": "The shoes are in the hall."
+          }
+        ],
+        "table": {
+          "caption": "Strong nk, weak ng",
+          "columns": [
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "Another form",
+              "lang": "fi"
+            },
+            {
+              "title": "What it is",
+              "lang": "en"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "kenkä",
+              "kengä|t",
+              "plural",
+              "shoe"
+            ],
+            [
+              "kaupunki",
+              "kaupungi|ssa",
+              "in",
+              "town"
+            ],
+            [
+              "sänky",
+              "sängy|ssä",
+              "in",
+              "bed"
+            ],
+            [
+              "aurinko",
+              "auringo|n",
+              "of",
+              "sun"
+            ],
+            [
+              "Helsinki",
+              "Helsingi|ssä",
+              "in",
+              "Helsinki"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Which one a form has",
+        "text": "The change follows gradation. An ending that closes the syllable gives *ng*: *kaupungin*, *kaupungissa*. An open syllable and the illative keep *nk*: *kaupunkia*, *kaupunkiin*. In a few words, such as *kuningas* and *kangas*, the basic form is the weak one, and the endings bring back *nk*: *kuninkaan*, *kankaan*.",
+        "examples": [
+          {
+            "standard": "Menen kaupunkiin.",
+            "spoken": "Mä meen kaupunkiin.",
+            "regional": null,
+            "gloss": "I’m going into town."
+          },
+          {
+            "standard": "Kuninkaan talo on suuri.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The king’s house is big."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "In loans",
+        "text": "In loans *ng* has the same nasal sound, but it can be short, and in some words a *g* is heard after it, as in *kongressi*. In *englanti* you will mostly hear no *g* at all.",
+        "examples": [
+          {
+            "standard": "Puhutko englantia?",
+            "spoken": "Puhuks sä englantia?",
+            "regional": null,
+            "gloss": "Do you speak English?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.length",
+        "why": "*Ng* is a long consonant written with two different letters. The other long consonants are written with the same letter twice."
+      },
+      {
+        "key": "fi.nouns.gradation",
+        "why": "Why *kenkä* changes and *kuningas* changes the other way is explained there. This chapter is about the sound."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.ng-nk.kenka",
+      "kind": "word",
+      "lemma": "kenkä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "shoe",
+      "detail": {
+        "nuance": null,
+        "spoken": "kenkä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kengän"
+          },
+          {
+            "label": "partitive",
+            "form": "kenkää"
+          },
+          {
+            "label": "illative",
+            "form": "kenkään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kengät ovat eteisessä.",
+            "spoken": "Kengät on eteisessä.",
+            "regional": null,
+            "gloss": "The shoes are in the hall."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ovat eteisessä.",
+            "cue": "kenkä",
+            "gloss": "The shoes are in the hall."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kengät",
+            "accept": [
+              "kengät"
+            ],
+            "reject": [
+              {
+                "text": "kenkät",
+                "reason": "The *-t* closes the syllable, so *nk* weakens to *ng*."
+              },
+              {
+                "text": "kennät",
+                "reason": "This is how it may sound to an English ear, but the long sound is written *ng*."
+              }
+            ],
+            "lemma": "kenkä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*kenkä*, t-plural, *nk→ng*",
+            "note": {
+              "text": "*Nk* is two sounds, *ng* is one long sound. The plural *-t* closes the syllable and brings out *ng*.",
+              "contrast": {
+                "a": "kenkä",
+                "aGloss": "shoe",
+                "b": "kengät",
+                "bGloss": "shoes"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kengät ovat eteisessä.",
+                "spoken": "Kengät on eteisessä.",
+                "regional": null,
+                "gloss": "The shoes are in the hall."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kenkä",
+              "kengät"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kenkä",
+            "accept": [
+              "kenkä"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Listen for the *k*. If you hear it, the word is written with *nk*.",
+              "contrast": {
+                "a": "kenkä",
+                "aGloss": "shoe",
+                "b": "kengät",
+                "bGloss": "shoes"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kenkä on märkä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The shoe is wet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.kaupunki",
+      "kind": "word",
+      "lemma": "kaupunki",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "town, city",
+      "detail": {
+        "nuance": null,
+        "spoken": "kaupunki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kaupungin"
+          },
+          {
+            "label": "partitive",
+            "form": "kaupunkia"
+          },
+          {
+            "label": "illative",
+            "form": "kaupunkiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asun pienessä kaupungissa.",
+            "spoken": "Mä asun pienessä kaupungissa.",
+            "regional": null,
+            "gloss": "I live in a small town."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asun pienessä ___.",
+            "cue": "kaupunki",
+            "gloss": "I live in a small town."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaupungissa",
+            "accept": [
+              "kaupungissa"
+            ],
+            "reject": [
+              {
+                "text": "kaupunkissa",
+                "reason": "The ending closes the syllable, so *nk* weakens to *ng*."
+              },
+              {
+                "text": "kaupunkiin",
+                "reason": "This is ‘into town’. Living somewhere is ‘in’."
+              }
+            ],
+            "lemma": "kaupunki",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kaupunki*, inessive, *nk→ng*",
+            "note": {
+              "text": "*-ssa* closes the syllable: *ng*, one long sound.",
+              "contrast": {
+                "a": "kaupungissa",
+                "aGloss": "in town",
+                "b": "kaupunkiin",
+                "bGloss": "into town"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asun pienessä kaupungissa.",
+                "spoken": "Mä asun pienessä kaupungissa.",
+                "regional": null,
+                "gloss": "I live in a small town."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menen ___.",
+            "cue": "kaupunki",
+            "gloss": "I’m going into town."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaupunkiin",
+            "accept": [
+              "kaupunkiin",
+              "kaupungille"
+            ],
+            "reject": [
+              {
+                "text": "kaupungiin",
+                "reason": "The illative keeps the strong grade, *nk*."
+              }
+            ],
+            "lemma": "kaupunki",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kaupunki*, illative, strong",
+            "note": {
+              "text": "The illative stays strong, so the *k* is heard.",
+              "contrast": {
+                "a": "kaupunkiin",
+                "aGloss": "into town",
+                "b": "kaupungissa",
+                "bGloss": "in town"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menen kaupunkiin.",
+                "spoken": "Mä meen kaupunkiin.",
+                "regional": null,
+                "gloss": "I’m going into town."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.sanky",
+      "kind": "word",
+      "lemma": "sänky",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "bed",
+      "detail": {
+        "nuance": null,
+        "spoken": "sänky",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sängyn"
+          },
+          {
+            "label": "partitive",
+            "form": "sänkyä"
+          },
+          {
+            "label": "illative",
+            "form": "sänkyyn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapsi on jo sängyssä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The child is already in bed."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapsi on jo ___.",
+            "cue": "sänky",
+            "gloss": "The child is already in bed."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sängyssä",
+            "accept": [
+              "sängyssä"
+            ],
+            "reject": [
+              {
+                "text": "sänkyssä",
+                "reason": "The ending closes the syllable, so *nk* weakens to *ng*."
+              },
+              {
+                "text": "sänkyyn",
+                "reason": "This is ‘into bed’, for going there."
+              }
+            ],
+            "lemma": "sänky",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*sänky*, inessive, *nk→ng*",
+            "note": {
+              "text": "*Sänky* has *nk*, and *sängyssä* has the long sound *ng*.",
+              "contrast": {
+                "a": "sängyssä",
+                "aGloss": "in bed",
+                "b": "sänkyyn",
+                "bGloss": "into bed"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsi on jo sängyssä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The child is already in bed."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.aurinko",
+      "kind": "word",
+      "lemma": "aurinko",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "sun",
+      "detail": {
+        "nuance": "*Aurinko paistaa* is ‘the sun is shining’.",
+        "spoken": "aurinko",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "auringon"
+          },
+          {
+            "label": "partitive",
+            "form": "aurinkoa"
+          },
+          {
+            "label": "illative",
+            "form": "aurinkoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Istumme auringossa.",
+            "spoken": "Me istutaan auringossa.",
+            "regional": null,
+            "gloss": "We’re sitting in the sun."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Istumme ___.",
+            "cue": "aurinko",
+            "gloss": "We’re sitting in the sun."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "auringossa",
+            "accept": [
+              "auringossa"
+            ],
+            "reject": [
+              {
+                "text": "aurinkossa",
+                "reason": "The ending closes the syllable, so *nk* weakens to *ng*."
+              },
+              {
+                "text": "aurinkoon",
+                "reason": "This is ‘into the sun’, for moving there."
+              }
+            ],
+            "lemma": "aurinko",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*aurinko*, inessive, *nk→ng*",
+            "note": {
+              "text": "The same change again: *aurinko*, *auringossa*.",
+              "contrast": {
+                "a": "Aurinko paistaa.",
+                "aGloss": "The sun is shining.",
+                "b": "Istumme auringossa.",
+                "bGloss": "We’re sitting in the sun."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Istumme auringossa.",
+                "spoken": "Me istutaan auringossa.",
+                "regional": null,
+                "gloss": "We’re sitting in the sun."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Aurinko paistaa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The sun is shining.",
+            "accept": [
+              "The sun is shining."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Here *nk* is as in English ‘sink’.",
+              "contrast": {
+                "a": "aurinko",
+                "aGloss": "the sun",
+                "b": "auringon",
+                "bGloss": "of the sun"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Aurinko paistaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The sun is shining."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.helsinki",
+      "kind": "word",
+      "lemma": "Helsinki",
+      "pos": "proper noun",
+      "cefr": "A1.2",
+      "gloss": "Helsinki",
+      "detail": {
+        "nuance": "Stress is on *Hel-*, not in the middle as many English speakers have it.",
+        "spoken": "Helsinki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "Helsingin"
+          },
+          {
+            "label": "partitive",
+            "form": "Helsinkiä"
+          },
+          {
+            "label": "illative",
+            "form": "Helsinkiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Olen töissä Helsingissä.",
+            "spoken": "Mä oon töissä Helsingissä.",
+            "regional": null,
+            "gloss": "I work in Helsinki."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen töissä ___.",
+            "cue": "Helsinki",
+            "gloss": "I work in Helsinki."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Helsingissä",
+            "accept": [
+              "Helsingissä"
+            ],
+            "reject": [
+              {
+                "text": "Helsinkissä",
+                "reason": "The ending closes the syllable, so *nk* weakens to *ng*."
+              },
+              {
+                "text": "Helsingissa",
+                "reason": "With only *e* and *i* the ending has a front vowel, *-ssä*."
+              }
+            ],
+            "lemma": "Helsinki",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*Helsinki*, inessive, *nk→ng*",
+            "note": {
+              "text": "Names change like other words: *Helsinki*, *Helsingin*, *Helsingissä*.",
+              "contrast": {
+                "a": "Helsingissä",
+                "aGloss": "in Helsinki",
+                "b": "Helsinkiin",
+                "bGloss": "to Helsinki"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen töissä Helsingissä.",
+                "spoken": "Mä oon töissä Helsingissä.",
+                "regional": null,
+                "gloss": "I work in Helsinki."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.kangas",
+      "kind": "word",
+      "lemma": "kangas",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "cloth, fabric",
+      "detail": {
+        "nuance": "*Kannas* is a narrow strip of land, an isthmus. The two differ only in where the long nasal sound is made. *Kangas* belongs to word type B, like *hammas*.",
+        "spoken": "kangas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kankaan"
+          },
+          {
+            "label": "partitive",
+            "form": "kangasta"
+          },
+          {
+            "label": "illative",
+            "form": "kankaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä kangas on kaunis.",
+            "spoken": "Tää kangas on kaunis.",
+            "regional": null,
+            "gloss": "This fabric is beautiful."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kangas",
+              "kannas"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kangas",
+            "accept": [
+              "kangas"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "For *ng* the back of the tongue is up, for *nn* the tip. Both are held long.",
+              "contrast": {
+                "a": "kangas",
+                "aGloss": "fabric",
+                "b": "kannas",
+                "bGloss": "isthmus"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä kangas on kaunis.",
+                "spoken": "Tää kangas on kaunis.",
+                "regional": null,
+                "gloss": "This fabric is beautiful."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin kaksi metriä ___.",
+            "cue": "kangas",
+            "gloss": "I bought two metres of fabric."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kangasta",
+            "accept": [
+              "kangasta"
+            ],
+            "reject": [
+              {
+                "text": "kankasta",
+                "reason": "The partitive of this word type keeps the weak grade, *ng*."
+              }
+            ],
+            "lemma": "kangas",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kangas*, partitive",
+            "note": {
+              "text": "After a measure the thing is in the partitive. *Kangas* is weak there and strong in *kankaan*.",
+              "contrast": {
+                "a": "kangasta",
+                "aGloss": "partitive, weak",
+                "b": "kankaan",
+                "bGloss": "genitive, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin kaksi metriä kangasta.",
+                "spoken": "Mä ostin kaks metriä kangasta.",
+                "regional": null,
+                "gloss": "I bought two metres of fabric."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.kuningas",
+      "kind": "word",
+      "lemma": "kuningas",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "king",
+      "detail": {
+        "nuance": "Word type B: the basic form is weak, *ng*, and most endings are strong, *nk*.",
+        "spoken": "kuningas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuninkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "kuningasta"
+          },
+          {
+            "label": "illative",
+            "form": "kuninkaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ruotsissa on kuningas.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Sweden has a king."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Näimme ___ linnan.",
+            "cue": "kuningas",
+            "gloss": "We saw the king’s castle."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuninkaan",
+            "accept": [
+              "kuninkaan"
+            ],
+            "reject": [
+              {
+                "text": "kuningaan",
+                "reason": "The *g* goes back to *k* before the long vowel: *kuninkaa-*."
+              },
+              {
+                "text": "kuningasen",
+                "reason": "Words of this type lose the *s* before *-n*."
+              }
+            ],
+            "lemma": "kuningas",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuningas*, genitive, *ng→nk*",
+            "note": {
+              "text": "Here it is the ending that brings out *nk*, the opposite of *kaupunki*.",
+              "contrast": {
+                "a": "kuningas : kuninkaan",
+                "aGloss": "weak, then strong",
+                "b": "kaupunki : kaupungin",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Näimme kuninkaan linnan.",
+                "spoken": "Me nähtiin kuninkaan linna.",
+                "regional": null,
+                "gloss": "We saw the king’s castle."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.ng-nk.englanti",
+      "kind": "word",
+      "lemma": "englanti",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "English (language)",
+      "detail": {
+        "nuance": "With a capital, *Englanti*, it is the country. The first syllable is *eng-*, said like the end of ‘sing’.",
+        "spoken": "englanti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "englannin"
+          },
+          {
+            "label": "partitive",
+            "form": "englantia"
+          },
+          {
+            "label": "illative",
+            "form": "englantiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Puhutko englantia?",
+            "spoken": "Puhuks sä englantia?",
+            "regional": null,
+            "gloss": "Do you speak English?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Puhutko ___?",
+            "cue": "englanti",
+            "gloss": "Do you speak English?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "englantia",
+            "accept": [
+              "englantia"
+            ],
+            "reject": [
+              {
+                "text": "englannin",
+                "reason": "This is ‘of English’. A language you speak is in the partitive."
+              },
+              {
+                "text": "Englannissa",
+                "reason": "This is ‘in England’."
+              }
+            ],
+            "lemma": "englanti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*englanti*, partitive",
+            "note": {
+              "text": "*Ng* before *l* is still the same nasal sound, and the *g* is seldom heard.",
+              "contrast": {
+                "a": "englantia",
+                "aGloss": "English, as what you speak",
+                "b": "Englannissa",
+                "bGloss": "in England"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puhutko englantia?",
+                "spoken": "Puhuks sä englantia?",
+                "regional": null,
+                "gloss": "Do you speak English?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

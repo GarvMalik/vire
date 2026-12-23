@@ -1,0 +1,966 @@
+{
+  "key": "fi.sentences.change",
+  "domain": "sentences",
+  "title": "Change and result sentences",
+  "cefr": "B1.2",
+  "body": {
+    "idea": "English ‘become’ and ‘turn out’ have no single partner in Finnish. A sentence of change has two ends, what there was and what came of it, and the pattern decides which end gets a case. Either the starting point is ‘from’ and the result stands plain, *hänestä tuli lääkäri*, or the one who changes is the subject and the result takes *-ksi*, *hän tuli iloiseksi*. Mixing the two is the usual mistake.",
+    "sections": [
+      {
+        "heading": "From something comes something",
+        "text": "The one who changes takes *-sta* or *-stä*, the verb is *tulla* in the third person singular, and the result follows as in *kadulla on auto*. One thing is in the basic form, a substance or an open number is in the partitive, and in the negative the result is in the partitive too. This is the normal pattern when the result is a noun, such as a profession.",
+        "examples": [
+          {
+            "standard": "Hänestä tuli lääkäri.",
+            "spoken": "Siitä tuli lääkäri.",
+            "regional": null,
+            "gloss": "He or she became a doctor."
+          }
+        ],
+        "table": {
+          "caption": "The form of the result",
+          "columns": [
+            {
+              "title": "Result",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "one person or thing",
+              "Hänestä tuli lääkäri.",
+              "He or she became a doctor."
+            ],
+            [
+              "a substance",
+              "Vedestä tuli jää|tä.",
+              "The water turned to ice."
+            ],
+            [
+              "several",
+              "Heistä tuli ystäv|iä.",
+              "They became friends."
+            ],
+            [
+              "nothing of the kind",
+              "Hänestä ei tullut lääkäri|ä.",
+              "He or she didn’t become a doctor."
+            ],
+            [
+              "an adjective",
+              "Illasta tuli hauska.",
+              "It turned into a fun evening."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Something becomes such",
+        "text": "Here the one who changes is the subject, the verb agrees with it, and the result has *-ksi*. *Tulla* does this mostly with adjectives for moods and health: *tulin iloiseksi*, *tulin kipeäksi*. With a profession the same pattern means something else: *hän tuli lääkäriksi* is heard as coming to a place to work as its doctor. *Muuttua* and *valmistua* take *-ksi* with nouns too.",
+        "examples": [
+          {
+            "standard": "Tulin kipeäksi.",
+            "spoken": "Mä tulin kipeeks.",
+            "regional": null,
+            "gloss": "I fell ill."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Someone brings it about",
+        "text": "Each pattern has a version with a doer and an object. *Tehdä* follows the first: *hän teki ovesta pöydän*. Many verbs follow the second and add the result to their object: *söin lautasen tyhjäksi*. The object can even be oneself: *lapsi huusi itsensä käheäksi*. The change is reached, so the object is total. Teaching books call the first kind *tuloslause* and the second *muutoslause*. The reference grammar, VISK, uses only the first name, and notes a difference in meaning: in the first something new comes about, in the second something that already exists changes. Learn the cases and leave the names alone.",
+        "examples": [
+          {
+            "standard": "Hän teki vanhasta ovesta pöydän.",
+            "spoken": "Se teki vanhasta ovesta pöydän.",
+            "regional": null,
+            "gloss": "He or she made a table out of an old door."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.rections.translative",
+        "why": "That chapter is about the verbs that ask for *-ksi*, such as *muuttua* and *valmistua*."
+      },
+      {
+        "key": "fi.nouns.essive-translative",
+        "why": "*-Na* is for being something, *-ksi* for becoming it: *lääkärinä*, *lääkäriksi*."
+      },
+      {
+        "key": "fi.sentences.existential",
+        "why": "*Hänestä tuli lääkäri* is built the same way: a place-like word first, a verb that stays singular, and the new thing last."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.change.hanesta-tuli",
+      "kind": "phrase",
+      "lemma": "hänestä tuli",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "he or she became",
+      "detail": {
+        "nuance": "The present looks ahead: *hänestä tulee lääkäri*, ‘he or she is going to be a doctor’.",
+        "spoken": "siitä tuli",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hänestä tuli lääkäri.",
+            "spoken": "Siitä tuli lääkäri.",
+            "regional": null,
+            "gloss": "He or she became a doctor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tuli lääkäri.",
+            "cue": "hän",
+            "gloss": "He or she became a doctor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänestä",
+            "accept": [
+              "hänestä"
+            ],
+            "reject": [
+              {
+                "text": "hän",
+                "reason": "*Hän tuli* is ‘he or she came’. The one who changes takes *-stä* here."
+              },
+              {
+                "text": "hänelle",
+                "reason": "This would say that a doctor came to him or her."
+              },
+              {
+                "text": "häneen",
+                "reason": "There is no movement into the person. The new thing comes out ‘from’ the person."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, elative",
+            "note": {
+              "text": "The starting point is ‘from’, so it has *-sta* or *-stä*, and the profession is what comes of it.",
+              "contrast": {
+                "a": "Hänestä tuli lääkäri.",
+                "aGloss": "He or she became a doctor.",
+                "b": "Hänelle tuli lääkäri.",
+                "bGloss": "A doctor came to see him or her."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänestä tuli lääkäri.",
+                "spoken": "Siitä tuli lääkäri.",
+                "regional": null,
+                "gloss": "He or she became a doctor."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mikä sinusta tulee isona?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What are you going to be when you grow up?",
+            "accept": [
+              "What are you going to be when you grow up?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The usual question to a child. *Isona* is the essive: ‘when big’.",
+              "contrast": {
+                "a": "Mikä sinusta tulee?",
+                "aGloss": "What will you become?",
+                "b": "Mitä siitä tulee?",
+                "bGloss": "What will come of it?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mikä sinusta tulee isona?",
+                "spoken": "Mikä susta tulee isona?",
+                "regional": null,
+                "gloss": "What are you going to be when you grow up?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.tulos-perusmuoto",
+      "kind": "concept",
+      "lemma": "opettaja",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "The profession stays plain",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minusta tuli opettaja.",
+            "spoken": "Musta tuli opettaja.",
+            "regional": null,
+            "gloss": "I became a teacher."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Minusta tuli ___.",
+            "cue": null,
+            "gloss": "I became a teacher."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opettaja",
+            "accept": [
+              "opettaja"
+            ],
+            "reject": [
+              {
+                "text": "opettajaksi",
+                "reason": "This goes with *valmistua*: *valmistuin opettajaksi*, ‘I qualified as a teacher’."
+              },
+              {
+                "text": "opettajan",
+                "reason": "The result is not an object. It has no *-n*."
+              },
+              {
+                "text": "opettajana",
+                "reason": "This is for working as one: *olen työssä opettajana*."
+              }
+            ],
+            "lemma": "opettaja",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*opettaja*, basic form",
+            "note": {
+              "text": "After *minusta tuli* one person or thing is in the basic form.",
+              "contrast": {
+                "a": "Minusta tuli opettaja.",
+                "aGloss": "I became a teacher.",
+                "b": "Valmistuin opettajaksi.",
+                "bGloss": "I qualified as a teacher."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minusta tuli opettaja.",
+                "spoken": "Musta tuli opettaja.",
+                "regional": null,
+                "gloss": "I became a teacher."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.ei-tullut",
+      "kind": "sentence",
+      "lemma": "siitä ei tullut mitään",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "nothing came of it",
+      "detail": {
+        "nuance": "Said of plans that failed. *Tästä ei tule mitään*, in the present, is ‘this isn’t working’.",
+        "spoken": "siitä ei tullut mitään",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Siitä ei tullut mitään.",
+            "spoken": "Siitä ei tullu mitään.",
+            "regional": null,
+            "gloss": "Nothing came of it."
+          },
+          {
+            "standard": "Hänestä ei tullut lääkäriä.",
+            "spoken": "Siitä ei tullu lääkärii.",
+            "regional": null,
+            "gloss": "He or she didn’t become a doctor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hänestä ei tullut ___.",
+            "cue": "lääkäri",
+            "gloss": "He or she didn’t become a doctor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lääkäriä",
+            "accept": [
+              "lääkäriä"
+            ],
+            "reject": [
+              {
+                "text": "lääkäri",
+                "reason": "In the negative the result that did not come is in the partitive."
+              },
+              {
+                "text": "lääkäriksi",
+                "reason": "*-Ksi* does not go with *hänestä*. It needs the changing person as subject."
+              }
+            ],
+            "lemma": "lääkäri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lääkäri*, partitive",
+            "note": {
+              "text": "The pattern behaves like *kadulla ei ole autoa*: what fails to appear is partitive.",
+              "contrast": {
+                "a": "Hänestä ei tullut lääkäriä.",
+                "aGloss": "He or she didn’t become a doctor.",
+                "b": "Hän ei ole lääkäri.",
+                "bGloss": "He or she isn’t a doctor."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänestä ei tullut lääkäriä.",
+                "spoken": "Siitä ei tullu lääkärii.",
+                "regional": null,
+                "gloss": "He or she didn’t become a doctor."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Siitä ei tullut mitään.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Nothing came of it.",
+            "accept": [
+              "Nothing came of it."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mitään* is the partitive that belongs to *ei*.",
+              "contrast": {
+                "a": "Siitä ei tullut mitään.",
+                "aGloss": "Nothing came of it.",
+                "b": "Siitä tuli hyvä.",
+                "bGloss": "It turned out well."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siitä ei tullut mitään.",
+                "spoken": "Siitä ei tullu mitään.",
+                "regional": null,
+                "gloss": "Nothing came of it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.heista-tuli",
+      "kind": "phrase",
+      "lemma": "heistä tuli",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "they became",
+      "detail": {
+        "nuance": "*Heistä tuli ystävät*, with *-t*, is also possible for a pair: each other’s friends.",
+        "spoken": "niistä tuli",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Heistä tuli hyviä ystäviä.",
+            "spoken": "Niistä tuli hyviä ystäviä.",
+            "regional": null,
+            "gloss": "They became good friends."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Heistä ___ hyviä ystäviä.",
+            "cue": "tulla",
+            "gloss": "They became good friends."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuli",
+            "accept": [
+              "tuli"
+            ],
+            "reject": [
+              {
+                "text": "tulivat",
+                "reason": "This would need *he* as its subject: *he tulivat*, ‘they came’."
+              },
+              {
+                "text": "tulevat",
+                "reason": "The verb has no plural here, and the gloss is about the past."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*tulla*, third person singular, past",
+            "note": {
+              "text": "The verb stays in the third person singular, since nothing in the sentence is a subject it could follow.",
+              "contrast": {
+                "a": "Heistä tuli ystäviä.",
+                "aGloss": "They became friends.",
+                "b": "He tulivat kotiin.",
+                "bGloss": "They came home."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Heistä tuli hyviä ystäviä.",
+                "spoken": "Niistä tuli hyviä ystäviä.",
+                "regional": null,
+                "gloss": "They became good friends."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.vedesta-jaata",
+      "kind": "concept",
+      "lemma": "jää",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "A substance as the result: partitive",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vedestä tuli jäätä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The water turned to ice."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vedestä tuli ___.",
+            "cue": "jää",
+            "gloss": "The water turned to ice."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jäätä",
+            "accept": [
+              "jäätä"
+            ],
+            "reject": [
+              {
+                "text": "jää",
+                "reason": "Ice is a substance with no fixed amount, so it needs the partitive."
+              },
+              {
+                "text": "jääksi",
+                "reason": "This goes with a subject and *muuttua*: *vesi muuttui jääksi*."
+              }
+            ],
+            "lemma": "jää",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*jää*, partitive",
+            "note": {
+              "text": "The result takes the form it would have after *on* in *lasissa on jäätä*.",
+              "contrast": {
+                "a": "Vedestä tuli jäätä.",
+                "aGloss": "The water turned to ice.",
+                "b": "Vesi muuttui jääksi.",
+                "bGloss": "The water changed into ice."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vedestä tuli jäätä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The water turned to ice."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Illasta tuli hauska.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It turned into a fun evening.",
+            "accept": [
+              "It turned into a fun evening."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With an adjective the pattern tells how something turned out.",
+              "contrast": {
+                "a": "Illasta tuli hauska.",
+                "aGloss": "It turned into a fun evening.",
+                "b": "Illalla oli hauskaa.",
+                "bGloss": "It was fun in the evening."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Illasta tuli hauska.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It turned into a fun evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.tulin-iloiseksi",
+      "kind": "phrase",
+      "lemma": "tulla iloiseksi",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "to become happy",
+      "detail": {
+        "nuance": "Also *surulliseksi*, sad; *vihaiseksi*, angry; *kipeäksi*, ill. Many of these have a verb of their own that is more usual: *ilahtua*, *suuttua*, *sairastua*.",
+        "spoken": "tulla iloseks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulin iloiseksi viestistäsi.",
+            "spoken": "Mä tulin iloseks sun viestistä.",
+            "regional": null,
+            "gloss": "Your message made me happy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tulin ___ viestistäsi.",
+            "cue": "iloinen",
+            "gloss": "Your message made me happy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "iloiseksi",
+            "accept": [
+              "iloiseksi"
+            ],
+            "reject": [
+              {
+                "text": "iloinen",
+                "reason": "This goes with *olla*: *olen iloinen*. A change needs *-ksi*."
+              },
+              {
+                "text": "iloisesti",
+                "reason": "This is the adverb: it would say in what manner you came."
+              }
+            ],
+            "lemma": "iloinen",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*iloinen*, translative",
+            "note": {
+              "text": "The person is the subject, and the new state takes *-ksi*.",
+              "contrast": {
+                "a": "Tulin iloiseksi.",
+                "aGloss": "I became happy.",
+                "b": "Minusta tuli opettaja.",
+                "bGloss": "I became a teacher."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulin iloiseksi viestistäsi.",
+                "spoken": "Mä tulin iloseks sun viestistä.",
+                "regional": null,
+                "gloss": "Your message made me happy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tulin kipeäksi.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I fell ill.",
+            "accept": [
+              "I fell ill."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kipeä* is ‘ill’ here. About a part of the body it means ‘sore’.",
+              "contrast": {
+                "a": "Tulin kipeäksi.",
+                "aGloss": "I fell ill.",
+                "b": "Olin kipeänä.",
+                "bGloss": "I was ill."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulin kipeäksi.",
+                "spoken": "Mä tulin kipeeks.",
+                "regional": null,
+                "gloss": "I fell ill."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.itsensa",
+      "kind": "phrase",
+      "lemma": "huutaa itsensä käheäksi",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "to shout oneself hoarse",
+      "detail": {
+        "nuance": "*Itse* takes a possessive suffix: *itseni*, *itsesi*, *itsensä*. *Sanoa itseään joksikin* is different. It only gives a name, so its object is in the partitive: *hän sanoo itseään taiteilijaksi*.",
+        "spoken": "huutaa ittensä käheeks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lapsi huusi itsensä käheäksi.",
+            "spoken": "Lapsi huusi ittensä käheeks.",
+            "regional": null,
+            "gloss": "The child shouted itself hoarse."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapsi huusi itsensä ___.",
+            "cue": "käheä",
+            "gloss": "The child shouted itself hoarse."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käheäksi",
+            "accept": [
+              "käheäksi"
+            ],
+            "reject": [
+              {
+                "text": "käheä",
+                "reason": "What the shouting led to needs *-ksi*."
+              },
+              {
+                "text": "käheästi",
+                "reason": "This tells how the child shouted, not what it led to."
+              }
+            ],
+            "lemma": "käheä",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*käheä*, translative",
+            "note": {
+              "text": "*Huutaa* has no object of its own here. *Itsensä* is there to carry the result.",
+              "contrast": {
+                "a": "Lapsi huusi itsensä käheäksi.",
+                "aGloss": "The child shouted itself hoarse.",
+                "b": "Lapsi huusi käheästi.",
+                "bGloss": "The child shouted in a hoarse voice."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsi huusi itsensä käheäksi.",
+                "spoken": "Lapsi huusi ittensä käheeks.",
+                "regional": null,
+                "gloss": "The child shouted itself hoarse."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Söin lautasen tyhjäksi.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I ate everything on my plate.",
+            "accept": [
+              "I ate everything on my plate."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Literally ‘I ate the plate empty’. The object is whatever ended up in the new state.",
+              "contrast": {
+                "a": "Söin lautasen tyhjäksi.",
+                "aGloss": "I ate everything on my plate.",
+                "b": "Lautanen on tyhjä.",
+                "bGloss": "The plate is empty."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Söin lautasen tyhjäksi.",
+                "spoken": "Mä söin lautasen tyhjäks.",
+                "regional": null,
+                "gloss": "I ate everything on my plate."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.change.tehda-jostakin",
+      "kind": "phrase",
+      "lemma": "tehdä jostakin jotakin",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "to make something out of something",
+      "detail": {
+        "nuance": "The material or the starting point takes *-sta*, and the product is the object.",
+        "spoken": "tehä jostain jotain",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän teki vanhasta ovesta pöydän.",
+            "spoken": "Se teki vanhasta ovesta pöydän.",
+            "regional": null,
+            "gloss": "He or she made a table out of an old door."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän teki vanhasta ovesta ___.",
+            "cue": "pöytä",
+            "gloss": "He or she made a table out of an old door."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pöydän",
+            "accept": [
+              "pöydän"
+            ],
+            "reject": [
+              {
+                "text": "pöydäksi",
+                "reason": "This goes with an object that changes: *hän muutti oven pöydäksi*."
+              },
+              {
+                "text": "pöytää",
+                "reason": "This would mean that the table was still being made."
+              }
+            ],
+            "lemma": "pöytä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pöytä*, total object *-n*",
+            "note": {
+              "text": "The product is a total object, because it was finished.",
+              "contrast": {
+                "a": "Hän teki ovesta pöydän.",
+                "aGloss": "He or she made a table out of a door.",
+                "b": "Ovesta tuli pöytä.",
+                "bGloss": "The door became a table."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän teki vanhasta ovesta pöydän.",
+                "spoken": "Se teki vanhasta ovesta pöydän.",
+                "regional": null,
+                "gloss": "He or she made a table out of an old door."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

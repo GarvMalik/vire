@@ -1,0 +1,1264 @@
+{
+  "key": "fi.verbs.types-4-6",
+  "domain": "verbs",
+  "title": "Verb types 4, 5 and 6",
+  "cefr": "A1.3",
+  "body": {
+    "idea": "Types 4, 5 and 6 all have *-ta* or *-tä* after a single vowel, and that vowel tells them apart. After *i* the stem usually gets *-tse-*, after *e* often *-ne-*, and after any other vowel the *t* simply disappears: *tarvita*, *tarvitse-*; *vanheta*, *vanhene-*; *haluta*, *halua-*.",
+    "sections": [
+      {
+        "heading": "Type 4: the t disappears",
+        "text": "Leave the *t* out of the basic form and you have the stem: *haluta*, *halua-*; *siivota*, *siivoa-*; *avata*, *avaa-*. The *hän* form lengthens the last vowel, unless the stem already ends in a long one: *hän haluaa*, but *hän avaa*. *Tavata* shows the change of consonant that many of these verbs have.",
+        "examples": [
+          {
+            "standard": "Vastaatko sinä puhelimeen?",
+            "spoken": "Vastaatsä puhelimeen?",
+            "regional": null,
+            "gloss": "Will you answer the phone?"
+          },
+          {
+            "standard": "Pelaamme tennistä kerran viikossa.",
+            "spoken": "Me pelataan tennistä kerran viikossa.",
+            "regional": null,
+            "gloss": "We play tennis once a week."
+          }
+        ],
+        "table": {
+          "caption": "Type 4 in the present",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "haluta",
+              "lang": "fi"
+            },
+            {
+              "title": "avata",
+              "lang": "fi"
+            },
+            {
+              "title": "tavata",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "halua|n",
+              "avaa|n",
+              "tapaa|n"
+            ],
+            [
+              "sinä",
+              "halua|t",
+              "avaa|t",
+              "tapaa|t"
+            ],
+            [
+              "hän",
+              "halua|a",
+              "avaa",
+              "tapaa"
+            ],
+            [
+              "me",
+              "halua|mme",
+              "avaa|mme",
+              "tapaa|mme"
+            ],
+            [
+              "te",
+              "halua|tte",
+              "avaa|tte",
+              "tapaa|tte"
+            ],
+            [
+              "he",
+              "halua|vat",
+              "avaa|vat",
+              "tapaa|vat"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Type 5: -ita, and type 6: -eta",
+        "text": "In type 5, *-ta* gives way to *-tse-*: *valita*, *valitse-*. In type 6 it gives way to *-ne-*: *vanheta*, *vanhene-*. Most type 6 verbs are made from an adjective and mean that something becomes so: *vanha* is old, and *vanheta* is to grow old.",
+        "examples": [
+          {
+            "standard": "Tarvitsetteko kuitin?",
+            "spoken": "Tarviitteks te kuitin?",
+            "regional": null,
+            "gloss": "Do you need a receipt?"
+          }
+        ],
+        "table": {
+          "caption": "Types 5 and 6 in the present",
+          "columns": [
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "tarvita",
+              "lang": "fi"
+            },
+            {
+              "title": "valita",
+              "lang": "fi"
+            },
+            {
+              "title": "vanheta",
+              "lang": "fi"
+            },
+            {
+              "title": "lämmetä",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "minä",
+              "tarvitse|n",
+              "valitse|n",
+              "vanhene|n",
+              "lämpene|n"
+            ],
+            [
+              "sinä",
+              "tarvitse|t",
+              "valitse|t",
+              "vanhene|t",
+              "lämpene|t"
+            ],
+            [
+              "hän",
+              "tarvitse|e",
+              "valitse|e",
+              "vanhene|e",
+              "lämpene|e"
+            ],
+            [
+              "me",
+              "tarvitse|mme",
+              "valitse|mme",
+              "vanhene|mme",
+              "lämpene|mme"
+            ],
+            [
+              "te",
+              "tarvitse|tte",
+              "valitse|tte",
+              "vanhene|tte",
+              "lämpene|tte"
+            ],
+            [
+              "he",
+              "tarvitse|vat",
+              "valitse|vat",
+              "vanhene|vat",
+              "lämpene|vät"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The vowel can mislead",
+        "text": "A few common verbs in *-eta*, *-etä* and *-itä* follow type 4 all the same: *ruveta*, *rupean*, ‘to start’; *kiivetä*, *kiipeän*, ‘to climb’; *hävetä*, *häpeän*, ‘to be ashamed’; *selvitä*, *selviän*, ‘to manage, to get through’; *hävitä*, *häviän*, ‘to lose a game, to disappear’. Learn them with their *minä* form.",
+        "examples": [
+          {
+            "standard": "Häviän aina tässä pelissä.",
+            "spoken": "Mä häviin aina tässä pelissä.",
+            "regional": null,
+            "gloss": "I always lose at this game."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.gradation",
+        "why": "These types weaken the basic form and strengthen the rest: *tavata*, *tapaan*. The whole pattern is there."
+      },
+      {
+        "key": "fi.verbs.type-1",
+        "why": "Type 1 has a second vowel at the end and no lone *-ta* after a vowel: *herättää* against *herätä*."
+      },
+      {
+        "key": "fi.verbs.types-2-3",
+        "why": "Type 3 has *s* before *-ta*: *nousta*, *pestä*. Here a vowel comes before it."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.types-4-6.siivota",
+      "kind": "word",
+      "lemma": "siivota",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to clean, to tidy up",
+      "detail": {
+        "nuance": "For rooms and homes. Washing something is *pestä*.",
+        "spoken": "siivota",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "siivoan"
+          },
+          {
+            "label": "he or she",
+            "form": "siivoaa"
+          },
+          {
+            "label": "I, past",
+            "form": "siivosin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Siivoan keittiön illalla.",
+            "spoken": "Mä siivoon keittiön illalla.",
+            "regional": null,
+            "gloss": "I’ll clean the kitchen in the evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ keittiön illalla.",
+            "cue": "siivota, minä",
+            "gloss": "I’ll clean the kitchen in the evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siivoan",
+            "accept": [
+              "siivoan"
+            ],
+            "reject": [
+              {
+                "text": "siivotan",
+                "reason": "The personal forms have no *t*. Without it the stem is *siivoa-*."
+              },
+              {
+                "text": "siivoon",
+                "reason": "The spoken form of *siivoan*. This sentence is standard."
+              }
+            ],
+            "lemma": "siivota",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*siivota*, I, present",
+            "note": {
+              "text": "Leave out the *t* and add the ending: *siivota*, *siivoa-*, *siivoan*.",
+              "contrast": {
+                "a": "siivota",
+                "aGloss": "to clean",
+                "b": "siivoan",
+                "bGloss": "I clean"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siivoan keittiön illalla.",
+                "spoken": "Mä siivoon keittiön illalla.",
+                "regional": null,
+                "gloss": "I’ll clean the kitchen in the evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ nukkua.",
+            "cue": "haluta",
+            "gloss": "He or she wants to sleep."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "haluaa",
+            "accept": [
+              "haluaa"
+            ],
+            "reject": [
+              {
+                "text": "halua",
+                "reason": "This is the stem, as after *ei*. The *hän* form lengthens the last vowel."
+              },
+              {
+                "text": "halutaan",
+                "reason": "This is the passive, ‘one wants’."
+              }
+            ],
+            "lemma": "haluta",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*haluta*, he or she, present",
+            "note": {
+              "text": "The stem *halua-* ends in a single *a*, so the *hän* form lengthens it: *haluaa*.",
+              "contrast": {
+                "a": "hän haluaa",
+                "aGloss": "he or she wants",
+                "b": "hän ei halua",
+                "bGloss": "he or she doesn’t want"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän haluaa nukkua.",
+                "spoken": "Se haluu nukkua.",
+                "regional": null,
+                "gloss": "He or she wants to sleep."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.avata",
+      "kind": "word",
+      "lemma": "avata",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to open",
+      "detail": {
+        "nuance": "Someone opens something. When a door opens by itself the verb is *avautua* or *aueta*. A shop *avataan*, *avautuu* or *aukeaa*, and in everyday use also *avaa*.",
+        "spoken": "avata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "avaan"
+          },
+          {
+            "label": "he or she",
+            "form": "avaa"
+          },
+          {
+            "label": "I, past",
+            "form": "avasin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän avaa ikkunan.",
+            "spoken": "Se avaa ikkunan.",
+            "regional": null,
+            "gloss": "He or she opens the window."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ ikkunan.",
+            "cue": "avata",
+            "gloss": "He or she opens the window."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avaa",
+            "accept": [
+              "avaa"
+            ],
+            "reject": [
+              {
+                "text": "avata",
+                "reason": "This is the basic form."
+              },
+              {
+                "text": "avataan",
+                "reason": "This is the passive, which has no *hän*."
+              }
+            ],
+            "lemma": "avata",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*avata*, he or she, present",
+            "note": {
+              "text": "The stem is *avaa-*. It already ends in a long vowel, so the *hän* form adds nothing.",
+              "contrast": {
+                "a": "hän avaa",
+                "aGloss": "he or she opens",
+                "b": "hän siivoaa",
+                "bGloss": "he or she cleans"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän avaa ikkunan.",
+                "spoken": "Se avaa ikkunan.",
+                "regional": null,
+                "gloss": "He or she opens the window."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.herata",
+      "kind": "word",
+      "lemma": "herätä",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to wake up",
+      "detail": {
+        "nuance": "To wake up by yourself. To get out of bed is *nousta*.",
+        "spoken": "herätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "herään"
+          },
+          {
+            "label": "he or she",
+            "form": "herää"
+          },
+          {
+            "label": "I, past",
+            "form": "heräsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Herään kello seitsemän.",
+            "spoken": "Mä herään kello seittemän.",
+            "regional": null,
+            "gloss": "I wake up at seven."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kello seitsemän.",
+            "cue": "herätä, minä",
+            "gloss": "I wake up at seven."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "herään",
+            "accept": [
+              "herään"
+            ],
+            "reject": [
+              {
+                "text": "herätän",
+                "reason": "This is from *herättää*, to wake somebody else."
+              }
+            ],
+            "lemma": "herätä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*herätä*, I, present",
+            "note": {
+              "text": "*Herätä* without its *t* is *herää-*. The type 1 verb *herättää* has *tt* and two vowels at the end, and needs an object.",
+              "contrast": {
+                "a": "Herään seitsemältä.",
+                "aGloss": "I wake up at seven.",
+                "b": "Herätän lapset.",
+                "bGloss": "I’ll wake the children."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Herään kello seitsemän.",
+                "spoken": "Mä herään kello seittemän.",
+                "regional": null,
+                "gloss": "I wake up at seven."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.tavata",
+      "kind": "word",
+      "lemma": "tavata",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to meet",
+      "detail": {
+        "nuance": "To meet someone, by plan or for the first time. In speech *nähdä* is just as common for friends.",
+        "spoken": "tavata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tapaan"
+          },
+          {
+            "label": "he or she",
+            "form": "tapaa"
+          },
+          {
+            "label": "I, past",
+            "form": "tapasin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tapaan hänet huomenna.",
+            "spoken": "Mä tapaan sen huomenna.",
+            "regional": null,
+            "gloss": "I’m meeting him or her tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hänet huomenna.",
+            "cue": "tavata, minä",
+            "gloss": "I’m meeting him or her tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tapaan",
+            "accept": [
+              "tapaan"
+            ],
+            "reject": [
+              {
+                "text": "tapan",
+                "reason": "One *a* makes this ‘I kill’, from *tappaa*."
+              },
+              {
+                "text": "tavaan",
+                "reason": "Meeting has the strong *p* in its stem. *Tavaan* is from another *tavata*, to spell out by syllables."
+              }
+            ],
+            "lemma": "tavata",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tavata*, I, present, *v→p*",
+            "note": {
+              "text": "Without the *t*, *v* turns back into the strong *p*: *tapaa-*. The long *aa* is what keeps it apart from *tappaa*, *tapan*.",
+              "contrast": {
+                "a": "tapaan",
+                "aGloss": "I meet",
+                "b": "tapan",
+                "bGloss": "I kill"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tapaan hänet huomenna.",
+                "spoken": "Mä tapaan sen huomenna.",
+                "regional": null,
+                "gloss": "I’m meeting him or her tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.tarvita",
+      "kind": "word",
+      "lemma": "tarvita",
+      "pos": "verb, type 5",
+      "cefr": "A1.3",
+      "gloss": "to need",
+      "detail": {
+        "nuance": "For needing a thing. ‘I need to do’ is *minun täytyy* or *minun pitää*, but ‘I don’t need to’ is *minun ei tarvitse*.",
+        "spoken": "tarvita",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tarvitsen"
+          },
+          {
+            "label": "he or she",
+            "form": "tarvitsee"
+          },
+          {
+            "label": "I, past",
+            "form": "tarvitsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarvitsen apua.",
+            "spoken": "Mä tarviin apua.",
+            "regional": null,
+            "gloss": "I need help."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ apua.",
+            "cue": "tarvita, minä",
+            "gloss": "I need help."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarvitsen",
+            "accept": [
+              "tarvitsen"
+            ],
+            "reject": [
+              {
+                "text": "tarvitan",
+                "reason": "In type 5 *-ta* gives way to *-tse-*."
+              },
+              {
+                "text": "tarviin",
+                "reason": "A spoken form of *tarvitsen*. This sentence is standard."
+              }
+            ],
+            "lemma": "tarvita",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tarvita*, I, present",
+            "note": {
+              "text": "*Tarvi-* and *-tse-* make the stem *tarvitse-*, for every person.",
+              "contrast": {
+                "a": "Tarvitsen apua.",
+                "aGloss": "I need help.",
+                "b": "En tarvitse apua.",
+                "bGloss": "I don’t need help."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tarvitsen apua.",
+                "spoken": "Mä tarviin apua.",
+                "regional": null,
+                "gloss": "I need help."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.valita",
+      "kind": "word",
+      "lemma": "valita",
+      "pos": "verb, type 5",
+      "cefr": "A1.3",
+      "gloss": "to choose",
+      "detail": {
+        "nuance": "Close in sound to *valittaa*, to complain.",
+        "spoken": "valita",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "valitsen"
+          },
+          {
+            "label": "he or she",
+            "form": "valitsee"
+          },
+          {
+            "label": "I, past",
+            "form": "valitsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valitsen tämän.",
+            "spoken": "Mä valitsen tän.",
+            "regional": null,
+            "gloss": "I’ll choose this one."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tämän.",
+            "cue": "valita, minä",
+            "gloss": "I’ll choose this one."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "valitsen",
+            "accept": [
+              "valitsen"
+            ],
+            "reject": [
+              {
+                "text": "valitan",
+                "reason": "This is from *valittaa*, ‘I complain’. As a set phrase it is ‘I’m sorry, I’m afraid’."
+              }
+            ],
+            "lemma": "valita",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*valita*, I, present",
+            "note": {
+              "text": "*Valita* has one *t* and belongs to type 5: *valitsen*. *Valittaa* has two and belongs to type 1: *valitan*.",
+              "contrast": {
+                "a": "valitsen",
+                "aGloss": "I choose",
+                "b": "valitan",
+                "bGloss": "I complain"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valitsen tämän.",
+                "spoken": "Mä valitsen tän.",
+                "regional": null,
+                "gloss": "I’ll choose this one."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.hairita",
+      "kind": "word",
+      "lemma": "häiritä",
+      "pos": "verb, type 5",
+      "cefr": "A1.3",
+      "gloss": "to disturb, to bother",
+      "detail": {
+        "nuance": "What is disturbed is in the partitive.",
+        "spoken": "häiritä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "häiritsen"
+          },
+          {
+            "label": "he or she",
+            "form": "häiritsee"
+          },
+          {
+            "label": "I, past",
+            "form": "häiritsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Melu häiritsee minua.",
+            "spoken": "Melu häiritsee mua.",
+            "regional": null,
+            "gloss": "The noise bothers me."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Melu ___ minua.",
+            "cue": "häiritä",
+            "gloss": "The noise bothers me."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "häiritsee",
+            "accept": [
+              "häiritsee"
+            ],
+            "reject": [
+              {
+                "text": "häiritää",
+                "reason": "The stem is not *häiritä-*. Type 5 has *-tse-*."
+              }
+            ],
+            "lemma": "häiritä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*häiritä*, third person, present",
+            "note": {
+              "text": "The stem *häiritse-* ends in *e*, and the *hän* form lengthens it.",
+              "contrast": {
+                "a": "melu häiritsee",
+                "aGloss": "the noise bothers",
+                "b": "melu ei häiritse",
+                "bGloss": "the noise doesn’t bother"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Melu häiritsee minua.",
+                "spoken": "Melu häiritsee mua.",
+                "regional": null,
+                "gloss": "The noise bothers me."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Häiritsenkö?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Am I disturbing you?",
+            "accept": [
+              "Am I disturbing you?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A polite thing to ask at a door or on the phone. In speech: *häiritsenks mä?*",
+              "contrast": {
+                "a": "Häiritsenkö?",
+                "aGloss": "Am I disturbing you?",
+                "b": "Häiritseekö tämä?",
+                "bGloss": "Does this bother you?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Häiritsenkö minä?",
+                "spoken": "Häiritsenks mä?",
+                "regional": null,
+                "gloss": "Am I disturbing you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.vanheta",
+      "kind": "word",
+      "lemma": "vanheta",
+      "pos": "verb, type 6",
+      "cefr": "A1.3",
+      "gloss": "to grow old",
+      "detail": {
+        "nuance": "From *vanha*. In the same way *kylmä* gives *kylmetä*, to get cold.",
+        "spoken": "vanheta",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "vanhenen"
+          },
+          {
+            "label": "he or she",
+            "form": "vanhenee"
+          },
+          {
+            "label": "I, past",
+            "form": "vanhenin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Me vanhenemme joka päivä.",
+            "spoken": "Me vanhetaan joka päivä.",
+            "regional": null,
+            "gloss": "We get older every day."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Me ___ joka päivä.",
+            "cue": "vanheta",
+            "gloss": "We get older every day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vanhenemme",
+            "accept": [
+              "vanhenemme"
+            ],
+            "reject": [
+              {
+                "text": "vanhetamme",
+                "reason": "In type 6 *-ta* gives way to *-ne-*."
+              },
+              {
+                "text": "vanhetaan",
+                "reason": "This is the spoken way with *me*. The sentence is standard."
+              }
+            ],
+            "lemma": "vanheta",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*vanheta*, we, present",
+            "note": {
+              "text": "*Vanhe-* and *-ne-* make the stem *vanhene-*, for every person.",
+              "contrast": {
+                "a": "me vanhenemme",
+                "aGloss": "we grow old",
+                "b": "me tarvitsemme",
+                "bGloss": "we need"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me vanhenemme joka päivä.",
+                "spoken": "Me vanhetaan joka päivä.",
+                "regional": null,
+                "gloss": "We get older every day."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.lammeta",
+      "kind": "word",
+      "lemma": "lämmetä",
+      "pos": "verb, type 6",
+      "cefr": "A1.3",
+      "gloss": "to get warm",
+      "detail": {
+        "nuance": "It warms by itself. Someone warming something is *lämmittää*.",
+        "spoken": "lämmetä",
+        "forms": [
+          {
+            "label": "he or she, present",
+            "form": "lämpenee"
+          },
+          {
+            "label": "he or she, past",
+            "form": "lämpeni"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sauna lämpenee hitaasti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The sauna is warming up slowly."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sauna ___ hitaasti.",
+            "cue": "lämmetä",
+            "gloss": "The sauna is warming up slowly."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lämpenee",
+            "accept": [
+              "lämpenee"
+            ],
+            "reject": [
+              {
+                "text": "lämmenee",
+                "reason": "The stem has the strong *mp*: *lämpene-*, as in *lämpö*, ‘warmth’."
+              },
+              {
+                "text": "lämmittää",
+                "reason": "This needs an object: someone heats something."
+              }
+            ],
+            "lemma": "lämmetä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*lämmetä*, third person, present, *mm→mp*",
+            "note": {
+              "text": "*-Ne-* replaces *-tä*, and the weak *mm* of the basic form turns back into *mp*.",
+              "contrast": {
+                "a": "Sauna lämpenee.",
+                "aGloss": "The sauna is warming up.",
+                "b": "Lämmitän saunan.",
+                "bGloss": "I’ll heat the sauna."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sauna lämpenee hitaasti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The sauna is warming up slowly."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ilma kylmenee.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It’s getting colder.",
+            "accept": [
+              "It’s getting colder."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ilma* is the air or the weather. The verb is *kylmetä*, from *kylmä*.",
+              "contrast": {
+                "a": "Ilma kylmenee.",
+                "aGloss": "It’s getting colder.",
+                "b": "Ilma lämpenee.",
+                "bGloss": "It’s getting warmer."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ilma kylmenee.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s getting colder."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.types-4-6.kiiveta",
+      "kind": "word",
+      "lemma": "kiivetä",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to climb",
+      "detail": {
+        "nuance": "Looks like type 6 but follows type 4.",
+        "spoken": "kiivetä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kiipeän"
+          },
+          {
+            "label": "he or she",
+            "form": "kiipeää"
+          },
+          {
+            "label": "I, past",
+            "form": "kiipesin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapsi kiipeää puuhun.",
+            "spoken": "Lapsi kiipee puuhun.",
+            "regional": null,
+            "gloss": "The child is climbing a tree."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapsi ___ puuhun.",
+            "cue": "kiivetä",
+            "gloss": "The child is climbing a tree."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kiipeää",
+            "accept": [
+              "kiipeää"
+            ],
+            "reject": [
+              {
+                "text": "kiipenee",
+                "reason": "The *-ne-* belongs to type 6. *Kiivetä* only looks like it."
+              },
+              {
+                "text": "kiipee",
+                "reason": "The spoken form of *kiipeää*. This sentence is standard."
+              }
+            ],
+            "lemma": "kiivetä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*kiivetä*, third person, present, *v→p*",
+            "note": {
+              "text": "The *t* goes, *v* turns back into *p*, and the *hän* form lengthens the last vowel: *kiipeä-*, *kiipeää*.",
+              "contrast": {
+                "a": "hän kiipeää",
+                "aGloss": "he or she climbs, type 4",
+                "b": "hän vanhenee",
+                "bGloss": "he or she grows old, type 6",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsi kiipeää puuhun.",
+                "spoken": "Lapsi kiipee puuhun.",
+                "regional": null,
+                "gloss": "The child is climbing a tree."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

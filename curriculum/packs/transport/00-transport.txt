@@ -1,0 +1,509 @@
+key: fi.pack.transport
+prefix: fi.transport
+read: yes
+intro: Words for the stop, the platform, the timetable and the street: getting on and off, asking the way, and reading what the screen and the sign say.
+
+# bussi | bussi | word | noun | A1.1 | bus
+nuance: Travelling by it is *bussilla*. The official word is *linja-auto*, as in *linja-autoasema*, the coach station.
+forms: genitive = bussin; partitive = bussia; illative = bussiin
+ex: Menen töihin bussilla. | Mä meen töihin bussilla. | I go to work by bus.
+> typed | Ehdin juuri ___. | bussiin | bussi
+no: bussille = Said too, of reaching the stop in time. The gloss is about getting on the bus.
+no: bussissa = *Ehtiä* asks where to: *mihin*.
+ex: Ehdin juuri bussiin. | Mä ehdin just bussiin. | I just managed to get on the bus.
+
+# raitiovaunu | raitiovaunu | word | noun | A2.1 | tram
+nuance: The standard word. People say *ratikka*, and in Tampere the tram system itself is called *Tampereen Ratikka*, so there you also read it in official information.
+spoken: ratikka
+forms: genitive = raitiovaunun; partitive = raitiovaunua; illative = raitiovaunuun
+ex: Kumpi on nopeampi, bussi vai raitiovaunu? | Kumpi on nopeempi, bussi vai ratikka? | Which is quicker, the bus or the tram?
+> typed | Nousin ___ keskustassa. | raitiovaunuun | raitiovaunu | I got on the tram in the centre.
+no: raitiovaunusta = Good Finnish for the opposite: *nousin raitiovaunusta*, I got off the tram.
+no: ratikkaan = Good spoken Finnish. The card asks for the standard word, *raitiovaunu*.
+ex: Nousin raitiovaunuun keskustassa. | Mä nousin ratikkaan keskustassa. | I got on the tram in the centre.
+> flip | Mennäänkö ratikalla? | Shall we take the tram?
+ex: Mennäänkö raitiovaunulla? | Mennäänks ratikalla? | Shall we take the tram?
+
+# juna | juna | word | noun | A1.2 | train
+nuance: A local train is *lähijuna*, and a long-distance one *kaukojuna*.
+forms: genitive = junan; partitive = junaa; illative = junaan
+ex: Matkustimme junalla Turkuun. | Me matkustettiin junalla Turkuun. | We travelled to Turku by train.
+> typed | Matkustimme ___ Turkuun. | junalla | juna
+no: junassa = Good Finnish for what happens on board: *nukuin junassa*. The means of travel is in *-lla*.
+
+# pyora | pyörä | word | noun | A1.2 | bicycle; wheel
+nuance: The full word is *polkupyörä*. To cycle is *pyöräillä* or simply *mennä pyörällä*.
+forms: genitive = pyörän; partitive = pyörää; illative = pyörään
+ex: Käyn töissä pyörällä. | Mä käyn töissä pyörällä. | I go to work by bike.
+> typed | Käyn töissä ___. | pyörällä / pyörälläni | pyörä
+no: pyörässä = This is for something in the bicycle itself: *pyörässä on vika*. The means of travel is in *-llä*.
+
+# pysakki | pysäkki | word | noun | A2.1 | stop (bus, tram)
+nuance: Trains stop at an *asema*, buses and trams mostly at a *pysäkki*.
+forms: genitive = pysäkin; partitive = pysäkkiä; illative = pysäkkiin; gradation = kk : k
+ex: Odotan sinua pysäkillä. | Mä ootan sua pysäkillä. | I’ll wait for you at the stop.
+> typed | Odotan sinua ___. | pysäkillä | pysäkki
+no: pysäkissä = You are ‘on’ a stop in Finnish, as on a station: *pysäkillä*, *asemalla*.
+no: pysäkkillä = The ending closes the syllable, so *kk* weakens to *k*.
+
+# rautatieasema | rautatieasema | word | noun | A2.1 | railway station
+nuance: Literally ‘iron road station’. In speech mostly just *asema*.
+spoken: asema
+forms: genitive = rautatieaseman; partitive = rautatieasemaa; illative = rautatieasemaan
+ex: Asumme rautatieaseman lähellä. | Me asutaan aseman lähellä. | We live near the railway station.
+> typed | Asumme ___ lähellä. | rautatieaseman | rautatieasema
+no: rautatieasemalla = This is ‘at the station’. The word before *lähellä* is in the genitive.
+
+# laituri | laituri | word | noun | A2.2 | platform; jetty
+nuance: At a railway or coach station you stand on it. By a lake it is the jetty you swim from.
+forms: genitive = laiturin; partitive = laituria; illative = laituriin
+ex: Odota minua laiturilla. | Oota mua laiturilla. | Wait for me on the platform.
+> typed | Odota minua ___. | laiturilla | laituri
+no: laiturissa = Good Finnish for a boat or a train standing at it: *juna on laiturissa*. A person stands on it: *-lla*.
+> flip
+
+# raide | raide | word | noun | B1.1 | track, rail; platform number
+nuance: Timetables and announcements for trains give the track, *raide*, where English gives the platform.
+forms: genitive = raiteen; partitive = raidetta; illative = raiteeseen; gradation = d : t
+ex: Juna lähtee raiteelta kolme. | - | The train leaves from platform three.
+> typed | Juna lähtee ___ kolme. | raiteelta | raide
+no: raideelta = Before most endings the word is *raitee-*: the *d* becomes *t*.
+no: raiteella = This is where it stands. *Lähteä* asks where from.
+
+# vaunu | vaunu | word | noun | A2.2 | carriage, wagon
+nuance: The ticket gives both the carriage, *vaunu*, and the seat, *paikka*. The plural *vaunut* can also be a pram.
+forms: genitive = vaunun; partitive = vaunua; illative = vaunuun
+ex: Paikkani on vaunussa neljä. | Mun paikka on vaunussa neljä. | My seat is in carriage four.
+> typed | Paikkani on ___ neljä. | vaunussa | vaunu
+no: vaunulla = The seat is inside the carriage: *-ssa*.
+
+# lippu | lippu | word | noun | A2.1 | ticket; flag
+nuance: For travel and for concerts alike. What you put in the ballot box is *äänestyslippu*.
+forms: genitive = lipun; partitive = lippua; illative = lippuun; gradation = pp : p
+ex: Osta lippu ennen matkaa. | - | Buy a ticket before the journey.
+> typed | Ostitko ___ jo? | liput | lippu | Did you already buy the tickets?
+no: lipun = This is one ticket. The gloss has the plural.
+no: lippuja = This is ‘any tickets, some tickets’. The gloss is about certain ones, all of them.
+ex: Ostitko liput jo? | Ostitsä liput jo? | Did you already buy the tickets?
+
+# kertalippu | kertalippu | word | noun | A2.2 | single ticket
+nuance: *Kerta* is one time. In city traffic it usually holds for a certain time, so that you can change on the way.
+forms: genitive = kertalipun; partitive = kertalippua; illative = kertalippuun; gradation = pp : p
+ex: Saako kertalipulla vaihtaa bussia? | Saaks kertalipulla vaihtaa bussia? | Can you change buses on a single ticket?
+> typed | Saako ___ vaihtaa bussia? | kertalipulla | kertalippu
+no: kertalippulla = The ending closes the syllable, so *pp* weakens to *p*.
+
+# kausilippu | kausilippu | word | noun | B1.1 | season ticket
+nuance: *Kausi* is a period. It is bought for a number of days, during which you can travel as much as you like.
+forms: genitive = kausilipun; partitive = kausilippua; illative = kausilippuun; gradation = pp : p
+ex: Latasin kausilipun kortille. | Mä latasin kausilipun kortille. | I loaded a season ticket onto the card.
+> typed | Latasin ___ kortille. | kausilipun | kausilippu
+no: kausilippun = *-n* closes the syllable, so *pp* weakens to *p*.
+> flip | Kausilippuni on vanhentunut. | My season ticket has expired.
+ex: Kausilippuni on vanhentunut. | Mun kausilippu on vanhentunu. | My season ticket has expired.
+
+# matkakortti | matkakortti | word | noun | A2.2 | travel card
+nuance: You ‘show’ it to the reader: *näytä matkakortti lukijalle*.
+forms: genitive = matkakortin; partitive = matkakorttia; illative = matkakorttiin; gradation = tt : t
+ex: Unohdin matkakortin kotiin. | Mä unohdin matkakortin kotiin. | I left the travel card at home.
+> typed | Unohdin ___ kotiin. | matkakortin / matkakorttini | matkakortti
+no: matkakorttia = Leaving it behind is complete, so the object is total.
+> flip | Näytä matkakortti lukijalle. | Hold the travel card to the reader.
+ex: Näytä matkakortti lukijalle. | - | Hold the travel card to the reader.
+
+# menopaluu | menopaluu | word | noun | B1.1 | return ticket, return journey
+nuance: *Meno* is going and *paluu* coming back. One way only is *menolippu*.
+forms: genitive = menopaluun; partitive = menopaluuta; illative = menopaluuseen
+ex: Yksi menopaluu Turkuun, kiitos. | Yks menopaluu Turkuun, kiitos. | A return to Turku, please.
+> flip
+> typed | Ostin ___ Turkuun. | menopaluun | menopaluu
+no: menopaluu = The thing you bought is a total object, and here it needs *-n*.
+ex: Ostin menopaluun Turkuun. | Mä ostin menopaluun Turkuun. | I bought a return to Turku.
+
+# lipuntarkastaja | lipuntarkastaja | word | noun | B1.1 | ticket inspector
+nuance: Whoever travels without a valid ticket has to pay a penalty fare, *tarkastusmaksu*.
+forms: genitive = lipuntarkastajan; partitive = lipuntarkastajaa; illative = lipuntarkastajaan
+ex: Näytin lipun lipuntarkastajalle. | Mä näytin lipun tarkastajalle. | I showed the ticket to the inspector.
+> typed | Näytin lipun ___. | lipuntarkastajalle / tarkastajalle | lipuntarkastaja
+lemma: lipuntarkastaja
+no: lipuntarkastajaa = The ticket is the object. The person you show it to is in *-lle*.
+> flip
+
+# vyohyke | vyöhyke | word | noun | B1.2 | zone
+nuance: In many city regions the price of a ticket depends on the zones you travel in. A time zone is *aikavyöhyke*.
+forms: genitive = vyöhykkeen; partitive = vyöhykettä; illative = vyöhykkeeseen; gradation = k : kk
+ex: Lentokenttä on eri vyöhykkeellä. | - | The airport is in a different zone.
+> typed | Lentokenttä on eri ___. | vyöhykkeellä | vyöhyke
+no: vyöhykeellä = Before most endings the word is *vyöhykkee-*, with a long *kk*.
+no: vyöhykkeessä = You are ‘on’ a zone in Finnish: *-llä*.
+> flip
+
+# aikataulu | aikataulu | word | noun | A2.2 | timetable, schedule
+nuance: Also of work: *tiukka aikataulu*, a tight schedule.
+forms: genitive = aikataulun; partitive = aikataulua; illative = aikatauluun
+ex: Juna on aikataulussa. | - | The train is on time.
+> typed | Juna on ___. | aikataulussa / aikataulussaan | aikataulu
+no: aikataululla = Keeping to the timetable is being ‘in’ it: *-ssa*.
+> flip | Olemme myöhässä aikataulusta. | We’re behind schedule.
+ex: Olemme myöhässä aikataulusta. | Me ollaan myöhässä aikataulusta. | We’re behind schedule.
+
+# vuorovali | vuoroväli | word | noun | B2.1 | interval between departures
+nuance: *Vuoro* is one departure and *väli* a gap. In conversation people ask *kuinka usein se kulkee?*
+forms: genitive = vuorovälin; partitive = vuoroväliä; illative = vuoroväliin
+ex: Kesällä vuoroväli on pidempi. | - | In summer the service is less frequent.
+> flip
+> typed | Bussit kulkevat kymmenen minuutin ___. | välein | väli
+is: keinonto
+no: välillä = This is ‘between’, or ‘at times’. For ‘every ten minutes’ the word is *välein*.
+ex: Bussit kulkevat kymmenen minuutin välein. | Bussit kulkee kymmenen minuutin välein. | The buses run every ten minutes.
+
+# paatepysakki | päätepysäkki | word | noun | B1.1 | last stop, terminus
+nuance: From *pää*, end. The driver may take a break there, and everybody gets off.
+forms: genitive = päätepysäkin; partitive = päätepysäkkiä; illative = päätepysäkkiin; gradation = kk : k
+ex: Nukahdin ja heräsin vasta päätepysäkillä. | Mä nukahdin ja heräsin vasta päätepysäkillä. | I fell asleep and only woke up at the last stop.
+> typed | Nukahdin ja heräsin vasta ___. | päätepysäkillä | päätepysäkki
+no: päätepysäkille = *Herätä* asks where you are when you wake: *-llä*.
+> flip
+
+# vaihto | vaihto | word | noun | A2.2 | change, transfer; exchange
+nuance: Between two buses or trains, and also of money and of students: *olla vaihdossa* is to be on an exchange.
+forms: genitive = vaihdon; partitive = vaihtoa; illative = vaihtoon; gradation = t : d
+ex: Matkassa on yksi vaihto. | Matkassa on yks vaihto. | There’s one change on the journey.
+> typed | Pääseekö sinne ilman ___? | vaihtoa / vaihtoja | vaihto
+no: vaihdon = *Ilman* takes the partitive.
+ex: Pääseekö sinne ilman vaihtoa? | Pääseeks sinne ilman vaihtoa? | Can you get there without changing?
+
+# matkustaja | matkustaja | word | noun | A2.2 | passenger, traveller
+nuance: The word of announcements: *hyvät matkustajat* opens many of them.
+forms: genitive = matkustajan; partitive = matkustajaa; illative = matkustajaan
+ex: Kaikkien matkustajien täytyy vaihtaa junaa. | Kaikkien matkustajien täytyy vaihtaa junaa. | All passengers have to change trains.
+> typed | Kaikkien ___ täytyy vaihtaa junaa. | matkustajien | matkustaja
+no: matkustajat = With *täytyy* the people are in the genitive.
+no: matkustajan = This is one passenger. *Kaikkien* is plural.
+
+# kuljettaja | kuljettaja | word | noun | A2.2 | driver
+nuance: Of any vehicle, as a job or at the moment. In speech *kuski*.
+spoken: kuski
+forms: genitive = kuljettajan; partitive = kuljettajaa; illative = kuljettajaan
+ex: Kysy kuljettajalta. | Kysy kuskilta. | Ask the driver.
+> typed | Kiitimme ___. | kuljettajaa | kuljettaja
+no: kuljettajalle = *Kiitos* goes with *-lle*, but the verb *kiittää* takes the partitive.
+no: kuljettajan = *Kiittää* takes the partitive.
+ex: Kiitimme kuljettajaa. | Me kiitettiin kuskia. | We thanked the driver.
+
+# pysahtya | pysähtyä | word | verb, type 1 | A2.2 | to stop, to come to a stop
+nuance: The bus itself stops. To make something stop is *pysäyttää*, and to stop doing something is *lopettaa*.
+forms: I, present = pysähdyn; I, past = pysähdyin; gradation = t : d
+ex: Bussi ei pysähdy täällä. | Bussi ei pysähy täällä. | The bus doesn’t stop here.
+> typed | Bussi ei ___ täällä. | pysähdy | pysähtyä
+no: pysähtyy = After *ei* the verb loses its personal ending.
+no: pysähty = The form after *ei* has the weak grade: *t* becomes *d*.
+no: pysäytä = This is from *pysäyttää*, to make something stop.
+> flip | Bussi pysähtyy | bus stopping (the lit sign on board)
+ex: Bussi pysähtyy seuraavalla pysäkillä. | - | The bus will stop at the next stop.
+
+# kulkea | kulkea | word | verb, type 1 | B1.1 | to go, to run (of traffic)
+nuance: What buses, roads and people do along a way. *Junat eivät kulje* means that there are no trains.
+forms: I, present = kuljen; I, past = kuljin; gradation = k : j
+ex: Kuljen samaa reittiä joka päivä. | Mä kuljen samaa reittiä joka päivä. | I go the same way every day.
+> typed | ___ samaa reittiä joka päivä. | kuljen | kulkea, minä
+no: kulken = In a closed syllable the *k* between *l* and *e* becomes *j*.
+> flip | Kulkeeko tämä bussi keskustan kautta? | Does this bus go through the centre?
+ex: Kulkeeko tämä bussi keskustan kautta? | Kulkeeks tää bussi keskustan kautta? | Does this bus go through the centre?
+
+# painaa | painaa | word | verb, type 1 | A2.2 | to press; to weigh
+nuance: You press the button when you want to get off. *Paljonko se painaa?* asks for the weight.
+forms: I, present = painan; I, past = painoin
+ex: Paina nappia ennen pysäkkiä. | - | Press the button before the stop.
+> typed | Paina ___ ennen pysäkkiä. | nappia | nappi
+no: nappi = What you press on is usually in the partitive: *painaa nappia*.
+> flip | Laukku painaa kymmenen kiloa. | The bag weighs ten kilos.
+ex: Laukku painaa kymmenen kiloa. | Laukku painaa kymmenen kiloo. | The bag weighs ten kilos.
+
+# myohassa | myöhässä | word | adverb | A2.2 | late, behind time
+nuance: Goes with *olla*: *olen myöhässä*, I’m late. Late in the day is *myöhään*.
+ex: Juna on kymmenen minuuttia myöhässä. | - | The train is ten minutes late.
+> flip
+> flip | Anteeksi, olen vähän myöhässä. | Sorry, I’m running a bit late.
+ex: Anteeksi, olen vähän myöhässä. | Anteeks, mä oon vähän myöhässä. | Sorry, I’m running a bit late.
+
+# myohastya | myöhästyä | word | verb, type 1 | A2.2 | to be late, to miss (a bus, a train)
+nuance: What you are late for or miss is in *-sta*.
+forms: I, present = myöhästyn; I, past = myöhästyin
+ex: Myöhästyin junasta. | Mä myöhästyin junasta. | I missed the train.
+> typed | ___ junasta. | myöhästyin | myöhästyä, minä
+no: myöhästyn = This is the present. The gloss is in the past.
+> flip | Älä myöhästy! | Don’t be late!
+ex: Älä myöhästy! | - | Don’t be late!
+
+# peruttu | peruttu | word | adjective | B1.1 | cancelled
+nuance: The word on the departure board, from *perua*, to cancel. *Peruutettu* is just as good.
+forms: genitive = perutun; partitive = peruttua; gradation = tt : t
+ex: Juna on peruttu. | - | The train has been cancelled.
+> flip
+> typed | Lento on ___. | peruttu / peruutettu | perua
+lemma: peruttu
+form: *perua*, passive past participle
+no: perunut = This would mean that the flight itself has cancelled something. For what is done to it you need the passive form.
+ex: Lento on peruttu. | - | The flight has been cancelled.
+
+# poikkeusreitti | poikkeusreitti | word | noun | B2.1 | diversion, temporary route
+nuance: *Poikkeus* is an exception. A notice at the stop tells which stops are not in use.
+forms: genitive = poikkeusreitin; partitive = poikkeusreittiä; illative = poikkeusreittiin; gradation = tt : t
+ex: Bussi ajaa poikkeusreittiä tietyön takia. | - | The bus is on a diversion because of roadworks.
+> flip
+> typed | Bussi ajaa poikkeusreittiä ___ takia. | tietyön / tietöiden | tietyö
+no: tietyötä = *Takia* takes the genitive.
+
+# ruuhka | ruuhka | word | noun | B1.1 | traffic jam, congestion
+nuance: The rush hour is *ruuhka-aika*. Also of any place or time with too much at once: *jouluruuhka* in the shops.
+forms: genitive = ruuhkan; partitive = ruuhkaa; illative = ruuhkaan
+ex: Jäimme ruuhkaan. | Me jäätiin ruuhkaan. | We got stuck in traffic.
+> typed | Jäimme ___. | ruuhkaan | ruuhka
+no: ruuhkassa = Good Finnish with *olla*: *olimme ruuhkassa*. *Jäädä* asks *mihin*.
+
+# reitti | reitti | word | noun | B1.1 | route
+nuance: An online journey planner is often called *reittiopas*. In the forest *reitti* is a marked trail.
+forms: genitive = reitin; partitive = reittiä; illative = reittiin; gradation = tt : t
+ex: Mikä on nopein reitti keskustaan? | - | What’s the quickest way to the centre?
+> typed | Valitsimme toisen ___. | reitin | reitti
+no: reittin = *-n* closes the syllable, so *tt* weakens to *t*.
+no: reittiä = *Toisen* shows that the object is total, and the noun has the same ending.
+ex: Valitsimme toisen reitin. | Me valittiin toinen reitti. | We chose another route.
+
+# eksya | eksyä | word | verb, type 1 | B1.1 | to get lost
+nuance: Of people and animals. A thing that is lost is *kadonnut* or *hukassa*.
+forms: I, present = eksyn; I, past = eksyin
+ex: Eksyimme metsään. | Me eksyttiin metsään. | We got lost in the forest.
+> typed | Eksyimme ___. | metsään | metsä
+no: metsässä = Good Finnish for losing your way while already in the forest. The usual pattern with *eksyä* is *mihin*, and the card asks for that.
+> flip | Olen eksyksissä. | I’m lost.
+ex: Olen eksyksissä. | Mä oon eksyksissä. | I’m lost.
+
+# suoraan | suoraan | word | adverb | A2.1 | straight, directly
+nuance: The illative of *suora*, straight. It also means ‘frankly’: *sano suoraan*.
+ex: Mene suoraan eteenpäin. | Mee suoraan eteenpäin. | Go straight ahead.
+> typed | Mene ___ eteenpäin. | suoraan | suora
+no: suora = This is the adjective, for a noun: *suora tie*. With a verb you need *suoraan*.
+> flip | Pääseekö sinne suoraan? | Can you get there direct, without changing?
+ex: Pääseekö sinne suoraan? | Pääseeks sinne suoraan? | Can you get there direct?
+
+# oikea | oikea | word | adjective | A2.1 | right (side); right, correct
+nuance: For directions the ending does the work: *oikealle*, to the right, *oikealla*, on the right, *oikealta*, from the right.
+spoken: oikee
+forms: genitive = oikean; partitive = oikeaa
+ex: Käänny oikealle. | Käänny oikeelle. | Turn right.
+> typed | Käänny ___. | oikealle | oikea
+no: oikealla = This is where something is, ‘on the right’. Turning asks where to: *-lle*.
+> flip | Olemmeko oikeassa junassa? | Are we on the right train?
+ex: Olemmeko oikeassa junassa? | Ollaanks me oikeessa junassa? | Are we on the right train?
+
+# vasen | vasen | word | adjective | A2.1 | left
+nuance: Before most endings the word is *vasemma-*. The partitive is *vasenta* and the illative *vasempaan*.
+forms: genitive = vasemman; partitive = vasenta; illative = vasempaan; gradation = mm : mp
+ex: Pysäkki on vasemmalla. | - | The stop is on the left.
+> typed | Pysäkki on ___. | vasemmalla | vasen
+no: vasemmalle = This is the direction, ‘to the left’. The stop is already there: *-lla*.
+no: vasenalla = Before this ending the word is *vasemma-*.
+
+# risteys | risteys | word | noun | A2.2 | crossroads, junction
+forms: genitive = risteyksen; partitive = risteystä; illative = risteykseen
+ex: Käänny risteyksestä vasemmalle. | - | Turn left at the crossroads.
+> typed | Käänny ___ vasemmalle. | risteyksestä / risteyksessä | risteys
+no: risteysestä = The stem of *risteys* is *risteykse-*.
+no: risteykseen = This would be going into the crossroads. The place where you turn off is usually in *-stä*, or in *-ssä*.
+
+# liikennevalot | liikennevalot | word | noun, plural | A2.2 | traffic lights
+nuance: In speech simply *valot*. The colours are *punainen*, *keltainen* and *vihreä*, and for a green light one can say *vihreä palaa*.
+forms: genitive = liikennevalojen; partitive = liikennevaloja; illative = liikennevaloihin
+ex: Liikennevalot eivät toimi. | Liikennevalot ei toimi. | The traffic lights aren’t working.
+> typed | Auto pysähtyi ___. | liikennevaloihin / liikennevaloissa | liikennevalot
+lemma: liikennevalo
+ex: Auto pysähtyi liikennevaloihin. | Auto pysähty liikennevaloihin. | The car stopped at the traffic lights.
+
+# suojatie | suojatie | word | noun | B1.1 | pedestrian crossing
+nuance: Literally ‘shelter road’. A driver has to give way to somebody who is on it or about to step onto it.
+forms: genitive = suojatien; partitive = suojatietä; illative = suojatiehen
+ex: Ylitä katu suojatietä pitkin. | ~ Mee kadun yli suojatietä pitkin. | Cross the street on the pedestrian crossing.
+> typed | Ylitä katu ___ pitkin. | suojatietä | suojatie
+no: suojatien = *Pitkin*, along, takes the partitive.
+> flip
+
+# kaantya | kääntyä | word | verb, type 1 | A2.2 | to turn
+nuance: You or the road turns. To turn a thing over or round is *kääntää*, which also means ‘to translate’.
+forms: I, present = käännyn; I, past = käännyin; gradation = nt : nn
+ex: Käänny kulmasta oikealle. | Käänny kulmasta oikeelle. | Turn right at the corner.
+> typed | ___ kulmasta oikealle. | käänny | kääntyä, sinä
+no: käänty = The imperative has the weak grade: *nt* becomes *nn*.
+no: käännä = This is from *kääntää*, to turn something.
+no: käännyt = This tells what you do. Advice about the way is often the imperative, without *-t*.
+
+# ylittaa | ylittää | word | verb, type 1 | B1.1 | to cross; to exceed
+nuance: Cross a street or a border, exceed a limit or a budget. In speech *mennä yli* is usual for a street.
+forms: I, present = ylitän; I, past = ylitin; gradation = tt : t
+ex: Ylitimme rajan aamulla. | Me ylitettiin raja aamulla. | We crossed the border in the morning.
+> typed | ___ rajan aamulla. | ylitimme | ylittää, me
+no: ylitettiin = In speech this goes with *me*. The standard form ends in *-mme*.
+no: ylitämme = This is the present. The gloss is in the past.
+> flip
+
+# pyoratie | pyörätie | word | noun | A2.2 | cycle path
+nuance: Marked with a blue sign. Where the sign shows both a walker and a bicycle, the path is for both. If an upright line divides the sign, each has a side of its own.
+forms: genitive = pyörätien; partitive = pyörätietä; illative = pyörätiehen
+ex: Älä kävele pyörätiellä. | - | Don’t walk on the cycle path.
+> typed | Älä kävele ___. | pyörätiellä | pyörätie
+no: pyörätiessä = This would be inside the surface of the road, like a hole. You walk on it: *-llä*.
+
+# kypara | kypärä | word | noun | A2.2 | helmet
+nuance: For cycling *pyöräilykypärä*. It goes on the head: *kypärä päähän*.
+forms: genitive = kypärän; partitive = kypärää; illative = kypärään
+ex: Käytätkö kypärää? | Käytätsä kypärää? | Do you wear a helmet?
+> typed | Käytätkö ___? | kypärää | kypärä
+no: kypärän = Wearing something as a habit does not come to an end, so the object is in the partitive.
+
+# liukas | liukas | word | adjective | A2.2 | slippery
+nuance: The word of winter. The studs people put under their shoes are *liukuesteet*, and grit on the pavement is *hiekoitussepeli*.
+forms: genitive = liukkaan; partitive = liukasta; gradation = k : kk
+ex: Varo, tie on liukas. | - | Careful, the road is slippery.
+> typed | Varo, täällä on ___. | liukasta | liukas
+no: liukas = This describes a certain thing: *tie on liukas*. For the ground here in general it is *on liukasta*.
+ex: Varo, täällä on liukasta. | - | Careful, it’s slippery here.
+> flip
+
+# ajokortti | ajokortti | word | noun | A2.2 | driving licence
+nuance: In speech often just *kortti*: *onks sulla kortti?*
+forms: genitive = ajokortin; partitive = ajokorttia; illative = ajokorttiin; gradation = tt : t
+ex: Sain ajokortin viime kesänä. | Mä sain ajokortin viime kesänä. | I got my driving licence last summer.
+> typed | Sain ___ viime kesänä. | ajokortin / ajokorttini | ajokortti
+no: ajokorttin = *-n* closes the syllable, so *tt* weakens to *t*.
+no: ajokorttia = You got the whole card, so the object is total.
+
+# pysakoida | pysäköidä | word | verb, type 2 | B1.1 | to park
+nuance: The word of signs and laws. In speech *parkkeerata*.
+spoken: parkkeerata
+forms: I, present = pysäköin; I, past = pysäköin
+ex: Tähän ei saa pysäköidä. | Tähän ei saa parkkeerata. | You can’t park here.
+> typed | ___ ei saa pysäköidä. | tähän / tässä | tämä
+is: sisatulento
+no: täällä = Good Finnish for the whole area, ‘around here’. The card asks for a form of *tämä*.
+> flip | Pysäköinti kielletty | No parking
+ex: Pysäköinti kielletty. | - | No parking.
+
+# kyyti | kyyti | word | noun | B1.1 | lift, ride
+nuance: *Kyydissä* is on board, and *nousta kyytiin* is to get on or in.
+forms: genitive = kyydin; partitive = kyytiä; illative = kyytiin; gradation = t : d
+ex: Tarvitsetko kyydin asemalle? | Tarviitsä kyydin asemalle? | Do you need a lift to the station?
+> typed | Tarvitsetko ___ asemalle? | kyydin / kyytiä | kyyti
+no: kyytin = *-n* closes the syllable, so *t* becomes *d*.
+> flip
+
+# lentokentta | lentokenttä | word | noun | A2.1 | airport
+nuance: Official names and signs also use *lentoasema*. *Kenttä* is a field.
+forms: genitive = lentokentän; partitive = lentokenttää; illative = lentokenttään; gradation = tt : t
+ex: Menemme lentokentälle taksilla. | Me mennään lentokentälle taksilla. | We’re going to the airport by taxi.
+> typed | Menemme ___ taksilla. | lentokentälle | lentokenttä
+no: lentokenttään = An airport is an open place in Finnish, like a station: *lentokentällä*, *lentokentälle*.
+no: lentokenttälle = The ending closes the syllable, so *tt* weakens to *t*.
+
+# passi | passi | word | noun | A2.1 | passport
+nuance: Finnish citizens apply for one from the police. An identity card is *henkilökortti*.
+forms: genitive = passin; partitive = passia; illative = passiin
+ex: En löydä passia. | Mä en löydä passia. | I can’t find my passport.
+> typed | En löydä ___. | passia / passiani | passi
+no: passin = In a negative sentence the object is in the partitive.
+> flip | Onko passisi voimassa? | Is your passport valid?
+ex: Onko passisi voimassa? | Onks sun passi voimassa? | Is your passport valid?
+
+# matkalaukku | matkalaukku | word | noun | A2.2 | suitcase
+nuance: Bags and cases together are *matkatavarat*, luggage. What you take into the cabin is *käsimatkatavarat*.
+forms: genitive = matkalaukun; partitive = matkalaukkua; illative = matkalaukkuun; gradation = kk : k
+ex: Pakkasin matkalaukun illalla. | Mä pakkasin matkalaukun illalla. | I packed my suitcase in the evening.
+> typed | Pakkasin ___ illalla. | matkalaukun / matkalaukkuni | matkalaukku
+no: matkalaukkun = *-n* closes the syllable, so *kk* weakens to *k*.
+
+# perilla | perillä | word | adverb | B1.1 | there, at one’s destination
+nuance: Being there, at the end of the way. Getting there is *päästä perille*. In another use, *olla perillä jostakin* is to know about something.
+ex: Olemme perillä kahdeksalta. | Me ollaan perillä kaheksalta. | We’ll be there at eight.
+> flip | Olemme perillä kahdeksalta. | We’ll be there at eight.
+> flip | Pääsimme perille. | We got there.
+ex: Pääsimme perille. | Me päästiin perille. | We got there.
+
+# seuraava-pysakki | Seuraava pysäkki | phrase | - | A2.1 | Next stop
+nuance: What the voice and the screen on board say, with the name after it.
+ex: Seuraava pysäkki on yliopisto. | - | The next stop is the university.
+> flip
+> typed | Jään pois ___ pysäkillä. | seuraavalla | seuraava
+no: seuraava = The adjective takes the same case as its noun, *pysäkillä*.
+no: seuraavana = This is for days: *seuraavana päivänä*. A stop is in *-lla*.
+ex: Jään pois seuraavalla pysäkillä. | Mä jään pois seuraavalla pysäkillä. | I’m getting off at the next stop.
+
+# jaada-pois | jäädä pois | phrase | - | A2.2 | to get off (a bus, a tram, a train)
+nuance: Literally ‘to stay away’, which it also means: *jäädä pois töistä* is to stay off work. Getting on is *nousta kyytiin*.
+ex: Missä minun pitää jäädä pois? | Missä mun pitää jäädä pois? | Where do I have to get off?
+> flip | Missä minun pitää jäädä pois? | Where do I have to get off?
+> typed | ___ pois tällä pysäkillä. | jään | jäädä, minä
+no: jätän = This is from *jättää*, to leave something. You yourself ‘stay off’: *jäädä*.
+ex: Jään pois tällä pysäkillä. | Mä jään pois tällä pysäkillä. | I’m getting off at this stop.
+
+# meneeko-keskustaan | Meneekö tämä bussi keskustaan? | phrase | - | A2.1 | Does this bus go to the centre?
+nuance: For the way to a stop you can ask *miltä pysäkiltä pääsee keskustaan?*
+spoken: Meneeks tää bussi keskustaan?
+ex: Meneekö tämä bussi keskustaan? | Meneeks tää bussi keskustaan? | Does this bus go to the centre?
+> typed | Meneekö tämä bussi ___? | keskustaan | keskusta
+no: keskustalle = The centre is an ‘inside’ place: *keskustassa*, *keskustaan*. The *-lle* form belongs to the word for the town: *kaupungille*, into town.
+no: keskustassa = This is where the bus runs. *Mennä* asks *mihin*.
+
+# paikka-vapaa | Onko tämä paikka vapaa? | phrase | - | A2.1 | Is this seat free?
+nuance: Shorter and just as polite: *onko tässä vapaata?* Taken is *varattu*.
+spoken: Onks tää paikka vapaa?
+ex: Onko tämä paikka vapaa? | Onks tää paikka vapaa? | Is this seat free?
+> flip
+> typed | Onko tässä ___? | vapaata | vapaa
+no: vapaa = This describes a named thing: *onko tämä paikka vapaa?* With only *tässä*, ‘here’, it is in the partitive.
+ex: Onko tässä vapaata? | Onks tässä vapaata? | Is this free?
+
+# milta-raiteelta | Miltä raiteelta juna lähtee? | phrase | - | B1.1 | Which platform does the train leave from?
+nuance: The two words have the same ending. In the reply it stays: *raiteelta kaksi*.
+ex: Miltä raiteelta juna lähtee? | - | Which platform does the train leave from?
+> typed | ___ raiteelta juna lähtee? | miltä | mikä
+no: mistä = Good Finnish alone: *mistä juna lähtee?* Before *raiteelta* the question word takes the same case, *-ltä*.
+no: millä = This would go with *raiteella*, on which track.
+
+# miten-paasen | Miten pääsen rautatieasemalle? | phrase | - | A2.1 | How do I get to the railway station?
+nuance: *Päästä* is to get somewhere, to manage to reach it. In speech people often drop the person: *miten pääsee asemalle?*
+spoken: Miten mä pääsen asemalle?
+ex: Miten pääsen rautatieasemalle? | Miten mä pääsen asemalle? | How do I get to the railway station?
+> typed | Miten ___ rautatieasemalle? | pääsen | päästä, minä
+no: päästän = This is from *päästää*, to let somebody go or in.
+no: pääsee = Good Finnish, and usual: ‘how does one get’. The cue asks for the form with *minä*.
+
+# ei-linjalla | ei linjalla | phrase | - | B1.1 | not in service
+nuance: What the front of a bus says when it is not taking passengers. *Linja* is a route.
+ex: Bussissa luki: ei linjalla. | - | The sign on the bus said: not in service.
+> flip
+> typed | Tämä bussi ei ole ___. | linjalla | linja
+no: linjassa = This is ‘in line, in a straight row’. A bus at work is ‘on’ its line: *-lla*.
+ex: Tämä bussi ei ole linjalla. | Tää bussi ei oo linjalla. | This bus is not in service.
+
+# paasisinko-ohi | Anteeksi, pääsisinkö ohi? | phrase | - | A2.2 | Excuse me, could I get past?
+nuance: For getting to the door of a full bus. Many people say only *anteeksi* and move.
+spoken: Anteeks, pääsisinks mä ohi?
+ex: Anteeksi, pääsisinkö ohi? | Anteeks, pääsisinks mä ohi? | Excuse me, could I get past?
+> typed | Anteeksi, ___ ohi? | pääsisinkö | päästä, minä
+no: pääsenkö = Good Finnish, and more direct, ‘can I get past’. The gloss says ‘could’, so it is the conditional.
+no: pääsisinko = The harmony of *päästä* is front vowel: *-kö*.
+
+# kiitos-kyydista | Kiitos kyydistä | phrase | - | A2.2 | Thanks for the lift
+nuance: To somebody who drove you, and from some passengers to the bus driver.
+ex: Kiitos kyydistä! | Kiitti kyydistä! | Thanks for the lift!
+> typed | Kiitos ___! | kyydistä | kyyti
+no: kyytistä = The ending closes the syllable, so *t* becomes *d*.
+no: kyydille = With *kiitos* the person is in *-lle*, but the reason is in *-sta*.
+
+# kavelymatkan-paassa | kävelymatkan päässä | phrase | - | B1.1 | within walking distance
+nuance: *Päässä* with a genitive measures a distance: *kilometrin päässä*, a kilometre away.
+ex: Asema on kävelymatkan päässä. | - | The station is within walking distance.
+> flip
+> typed | Asema on kilometrin ___. | päässä | pää
+no: päällä = This is ‘on top of’. Distance is measured with *päässä*, ‘at the end of’.
+ex: Asema on kilometrin päässä. | Asema on kilsan päässä. | The station is a kilometre away.

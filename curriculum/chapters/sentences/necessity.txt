@@ -1,0 +1,147 @@
+key: fi.sentences.necessity
+read: yes
+idea: Finnish does not say that a person must; it says that for that person there is a must. The person is in the genitive, the verb does not agree with them, and the action follows in the A infinitive. The differences between the expressions are of strength and register.
+confused: fi.sentences.possession | Possession uses *-lla*: *minulla on auto*. Necessity uses the genitive: *minun täytyy*.
+confused: fi.sentences.on-hauskaa | Also a genitive person, *minun on kylmä*, but it describes a state.
+confused: fi.object.decision | The bare total object is step 4 of the object decision.
+
+== The frame
+The person goes in the genitive, the verb of necessity stays in the third person singular, and what must be done is in the A infinitive. With no person the sentence is general, ‘one has to’, or means the speaker when that is obvious: *täytyy muistaa*. Note that *ei pidä* is not the opposite of *pitää* in the sense ‘have to’: it means ‘should not’ or ‘must not’, and ‘need not’ is *ei tarvitse*.
+table: Strength and register
+| Expression | Meaning (en) | Register (en) | No need (en)
+| täytyy | must, have to | neutral | ei tarvitse
+| pitää | have to, should | neutral, very common in speech | ei tarvitse (ei pidä: should not)
+| on pakko | no choice | neutral, emphatic | ei ole pakko
+| on mentävä | must go | formal, written | ei tarvitse
+| pitäisi | ought to | neutral | – (ei pitäisi: should not)
+ex: Täytyy muistaa maksaa vuokra. | - | Got to remember to pay the rent.
+ex: Meidän täytyy odottaa. | Meiän täytyy oottaa. | We have to wait.
+
+== The object stays bare
+A singular total object after these verbs has no *-n*: the verb has no subject to agree with, and the object stays in the basic form. The partitive is used as usual, so a negative or unfinished action still takes it.
+ex: Minun täytyy ostaa lippu. | Mun täytyy ostaa lippu. | I have to buy a ticket.
+ex: Minun täytyy juoda vettä. | Mun täytyy juoda vettä. | I have to drink some water.
+
+== Past and perfect
+Only the verb of necessity changes: *täytyi*, *piti*, *oli pakko*, and in the perfect *on täytynyt*, *on pitänyt*, *on ollut pakko*. The person stays in the genitive.
+ex: Meidän oli pakko lähteä. | Meiän oli pakko lähtee. | We had to leave.
+ex: Meidän on täytynyt muuttaa. | Meiän on täytyny muuttaa. | We have had to move.
+
+# taytyy | täytyä | word | verb | A2.1 | must, to have to
+nuance: Neutral in speech and writing. Used only in the third person in this meaning.
+spoken: täytyy
+forms: third person = täytyy
+ex: Minun täytyy lähteä. | Mun täytyy lähtee. | I have to leave.
+> typed | Minun ___ lähteä. | täytyy | täytyä
+no: täydyn = The verb does not agree with the person. It stays *täytyy*.
+rule: The person who has to act is in the genitive, and the verb stays in the third person singular whoever that is.
+vs: Minun täytyy lähteä. | I have to leave. | Lähden. | I’m leaving.
+form: *täytyä*, third person
+> typed | ___ täytyy lähteä. | minun | minä
+no: minä = The one who must act is in the genitive in this construction.
+no: minulla = *Minulla* is for having things, not for having to.
+no: mun = The spoken form of *minun*. This sentence is standard.
+rule: The person who has to act is in the genitive, and the verb stays in the third person singular whoever that is.
+vs: Minun täytyy lähteä. | I have to leave. | Lähden. | I’m leaving.
+lemma: minä
+
+# pitaa | pitää | word | verb, type 1 | A2.1 | should, must, to have to
+nuance: Very common in speech. Depending on tone it ranges from advice to obligation.
+ex: Sinun pitää levätä. | Sun pitää levätä. | You need to rest.
+> typed | ___ pitää levätä. | sinun | sinä
+no: sinä = The person is in the genitive.
+no: sinulle = Finnish does not use *-lle* here.
+no: sun = The spoken form of *sinun*. This sentence is standard.
+rule: Same pattern as *täytyy*: genitive, third person verb, A infinitive.
+vs: Sinun pitää levätä. | You need to rest. | Sinä lepäät. | You’re resting.
+lemma: sinä
+> flip | Pitääkö sinun jo mennä? | Do you have to go already?
+rule: The question ending goes on *pitää*, which starts the sentence.
+vs: Pitääkö sinun mennä? | Do you have to go? | Pidätkö siitä? | Do you like it?
+ex: Pitääkö sinun jo mennä? | Pitääks sun jo mennä? | Do you have to go already?
+
+# on-pakko | on pakko | phrase | - | A2.2 | have no choice but to
+nuance: Stronger than *täytyy*: there is no way round it. *Pakko* is a noun meaning compulsion. In speech the subject and even *on* can be dropped: *pakko mennä*.
+ex: Meidän on pakko myydä auto. | Meiän on pakko myydä auto. | We have no choice but to sell the car.
+> typed | Meidän on ___ myydä auto. | pakko | -
+no: pakosta = This means out of compulsion, and cannot complete *on*.
+rule: *On pakko* is *olla* plus a noun, so only *olla* changes for tense: *oli pakko*.
+vs: on pakko | have to, no choice | täytyy | have to
+instruction: Type the missing word
+form: *on pakko* + A infinitive
+lemma: pakko
+> flip | Pakko mennä. | Got to go.
+rule: Without a subject it usually means the speaker.
+vs: Pakko mennä. | Got to go. | Minun on pakko mennä. | I really have to go.
+ex: Minun on pakko mennä. | Pakko mennä. | I really have to go.
+
+# ei-tarvitse | ei tarvitse | phrase | - | A2.1 | don’t have to
+nuance: The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common.
+spoken: ei tarvii
+ex: Sinun ei tarvitse tulla. | Sun ei tarvii tulla. | You don’t need to come.
+> typed | Sinun ei ___ tulla. | tarvitse | tarvita
+no: tarvitsee = After *ei* the verb loses the third person ending.
+no: saa = *Ei saa tulla* would forbid coming.
+no: tarvii = A spoken form of *tarvitse*. This sentence is standard.
+no: tarvi = A spoken form of *tarvitse*. This sentence is standard.
+rule: Denying the need uses *ei tarvitse*. *Ei saa* denies permission.
+vs: Sinun ei tarvitse tulla. | You don’t need to come. | Sinä et saa tulla. | You’re not allowed to come.
+form: *tarvita*, negative stem
+lemma: tarvita
+features: NEGATIVE=both TENSE=present_simple
+
+# ei-saa | ei saa | phrase | - | A2.2 | must not, may not
+nuance: The prohibition. English ‘must not’ is usually *ei saa*; *ei pidä* and, more formally, *ei tule* also mean it, but *ei täydy* does not. With a person, either *sinä et saa* or the impersonal *ei saa*.
+ex: Täällä ei saa tupakoida. | Täällä ei saa polttaa. | Smoking is not allowed here.
+> typed | Täällä ei ___ tupakoida. | saa | saada
+no: tarvitse = That would only say smoking is not required.
+no: täydy = *Ei täydy* denies a necessity. It does not forbid.
+rule: *Saada* before an infinitive means ‘to be allowed to’. Negated, it forbids.
+vs: Ei saa tupakoida. | No smoking. | Ei tarvitse maksaa. | No need to pay.
+form: *ei saa*, prohibition
+lemma: saada
+features: NEGATIVE=both TENSE=present_simple
+> flip | Et saa kertoa kenellekään. | You mustn’t tell anyone.
+rule: When there is a subject, *saada* agrees with it, unlike *täytyy*.
+vs: Et saa kertoa. | You mustn’t tell. | Sinun ei tarvitse kertoa. | You don’t need to tell.
+ex: Et saa kertoa kenellekään. | Sä et saa kertoo kellekään. | You mustn’t tell anyone.
+
+# pitaisi | pitäisi | phrase | - | B1.1 | ought to, should
+nuance: The conditional softens necessity into advice or a good intention.
+spoken: pitäis
+ex: Minun pitäisi soittaa äidille. | Mun pitäis soittaa äidille. | I ought to ring Mum.
+> typed | Minun ___ soittaa äidille. | pitäisi | pitää
+no: pitää = Grammatical, but it says you have to, not that you ought to.
+no: pidän = The verb does not agree with the person here.
+no: pitäis = The spoken form of *pitäisi*. This sentence is standard.
+rule: *-isi-* turns ‘have to’ into ‘should’.
+vs: Minun pitäisi soittaa. | I should ring. | Minun pitää soittaa. | I have to ring.
+form: *pitää*, conditional *-isi-*
+lemma: pitää
+features: MOOD=conditional PERSON=3 NUMBER=singular
+
+# piti | piti | phrase | - | B1.1 | had to; was supposed to
+nuance: In the past *piti* often means that something was planned and did not happen. *Täytyi* and *oli pakko* say more clearly that it was actually done out of necessity.
+ex: Minun piti soittaa sinulle. | Mun piti soittaa sulle. | I was meant to ring you.
+> typed | Minun ___ soittaa sinulle, mutta unohdin. | piti | pitää
+no: pidin = That would be ‘I liked’ or ‘I held’.
+rule: With *mutta* and a failure to follow, *piti* is ‘was supposed to’.
+vs: Minun piti soittaa. | I was supposed to ring. | Minun oli pakko soittaa. | I had to ring, and did.
+form: *pitää*, past
+lemma: pitää
+features: PERSON=3 NUMBER=singular TENSE=past_imperfective MOOD=indicative
+ex: Minun piti soittaa sinulle, mutta unohdin. | Mun piti soittaa sulle, mut mä unohin. | I was supposed to ring you, but I forgot.
+
+# on-mentava | on mentävä | phrase | - | B2.1 | must, is to be done
+nuance: Formal and written: notices, instructions, rules. The form ends in *-tava*, *-tävä*, *-ttava* or *-ttävä* and is the passive participle. A singular total object stays bare: *lomake on täytettävä*.
+ex: Minun on mentävä. | - | I must go.
+ex: Lomake on täytettävä huolellisesti. | - | The form must be filled in carefully.
+> typed | Lomake on ___ huolellisesti. | täytettävä | täyttää
+no: täyttävä = This is the active participle: one that fills.
+rule: *Olla* plus the *-tava* participle states an obligation, usually with no person mentioned.
+vs: Lomake on täytettävä. | The form must be filled in. | Lomake pitää täyttää. | The form needs filling in.
+form: *täyttää*, *-tava* participle
+lemma: täytettävä
+> flip | Minun on mentävä. | I must go.
+rule: Weightier and more bookish than *minun täytyy mennä*.
+vs: Minun on mentävä. | I must go. | Minun täytyy mennä. | I have to go.

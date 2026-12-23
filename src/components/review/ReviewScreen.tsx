@@ -1,0 +1,324 @@
+import { Link } from '@tanstack/react-router'
+import { X } from 'lucide-react'
+import { useEffect, useRef, useState, type FormEvent, type Ref, type RefObject } from 'react'
+import type { Register } from '~/lib/shared/card'
+import { Heard, Hush, PlayButtons, PlayerProvider } from '../audio/Play'
+import { useShortcuts } from '../keys/KeyboardProvider'
+import { useOpenHelp } from '../shell/settings'
+import { BUTTON, Button } from '../ui/Button'
+import { Kbd } from '../ui/Kbd'
+import { Doubt } from '../words/Doubt'
+import { Skeleton } from '../ui/Loading'
+import { Answer } from './Answer'
+import { EditDialog } from './EditDialog'
+import { longInterval, progressWords, whenAt } from './format'
+import { GradeRow } from './GradeRow'
+import { LeaveDialog } from './LeaveDialog'
+import { canGrade, canUndo, GRADE_WORDS, suggestedGrade, type Ready } from './machine'
+import { Prompt } from './Prompt'
+import { hasSpoken, sayTarget } from './say'
+import { useReview } from './useReview'
+
+const SHEET = 'mx-auto flex w-full max-w-sheet flex-1 flex-col px-5 lg:px-12'
+
+export function ReviewScreen() {
+  return (
+    <PlayerProvider placed>
+      <Review />
+    </PlayerProvider>
+  )
+}
+
+function Review() {
+  const review = useReview()
+  const openHelp = useOpenHelp()
+  const { state } = review
+  const [editing, setEditing] = useState(false)
+
+  const sheet = useRef<HTMLElement>(null)
+  const prompt = useRef<HTMLDivElement>(null)
+  const answer = useRef<HTMLDivElement>(null)
+  const field = useRef<HTMLInputElement>(null)
+  const finished = useRef<HTMLDivElement>(null)
+
+  const ready = state.status === 'ready' ? state : null
+  const card = ready?.card ?? null
+  const turn = ready?.turn ?? 0
+  const revealed = ready?.revealed ?? false
+
+  // Every card starts in standard.
+  const [chosen, setChosen] = useState<{ turn: number; register: Register }>({ turn: 0, register: 'standard' })
+  const register = chosen.turn === turn ? chosen.register : 'standard'
+  const switchable = card !== null && revealed && hasSpoken(card)
+  const switchRegister = () => setChosen({ turn, register: register === 'standard' ? 'spoken' : 'standard' })
+  const sound = card && sayTarget(card, revealed, register)
+  // The first example, in the active register. Never before reveal: it may hold the answer.
+  const example = revealed ? card?.answer.examples[0] : undefined
+  const sentence = example && ((register === 'spoken' && example.spoken) || example.standard)
+
+  // A new card starts at the top of the sheet. This runs before focus, which may scroll further down.
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [turn])
+
+  // Focus follows the review: the answer field or the prompt on a new card, then the answer.
+  useEffect(() => {
+    if (turn === 0) return
+    const target = revealed ? answer : field.current ? field : prompt.current ? prompt : finished.current ? finished : sheet
+    target.current?.focus({ preventScroll: true })
+    // At high zoom the answer, or the field with its buttons, can start under the bottom bar.
+    // The root's scroll padding keeps it clear.
+    const shown = target === answer ? answer.current : target === field ? field.current?.form : null
+    shown?.scrollIntoView({ block: 'nearest' })
+  }, [turn, revealed, card?.id])
+
+  useShortcuts((command) => {
+    switch (command.type) {
+      case 'primary':
+        if (!card || revealed) return false
+        if (card.mode === 'typed') field.current?.focus()
+        else review.reveal()
+        return true
+      case 'grade':
+        review.grade(command.grade)
+        return true
+      case 'undo':
+        void review.undo()
+        return true
+      case 'edit':
+        if (!revealed || ready?.pending || ready?.undo) return false
+        setEditing(true)
+        return true
+      case 'register':
+        if (!switchable) return false
+        switchRegister()
+        return true
+      case 'play':
+      case 'doubt':
+      case 'capture':
+      case 'close':
+      case 'help':
+      case 'rail':
+        return false
+    }
+  })
+
+  return (
+    <main id="content" ref={sheet} tabIndex={-1} data-quiet-focus="sheet" aria-label="Study sheet" className={SHEET}>
+      <h1 className="sr-only">Review</h1>
+      <div className="flex min-h-16 items-center justify-between gap-4">
+        <p aria-live="polite" className="type-data text-ink-muted">
+          {/* While a grade is being saved, the counts are those before it: only the server knows the next ones. */}
+          {ready && card ? progressWords(ready.pending?.before ?? ready.view) : ''}
+        </p>
+        <div className="flex items-center gap-4">
+          {ready && card && revealed && !ready.pending && !ready.undo && (
+            <Button onClick={() => setEditing(true)} aria-keyshortcuts="E">
+              Edit <Kbd single>E</Kbd>
+            </Button>
+          )}
+          <span className="pointer-coarse:hidden lg:hidden">
+            <Button onClick={openHelp}>
+              Shortcuts <Kbd single>?</Kbd>
+            </Button>
+          </span>
+          {/* Loaded in advance, so that leaving still works if the app has been stopped. */}
+          <Link to="/" preload="render" className={BUTTON.quiet} aria-label="Leave review">
+            <X size={18} strokeWidth={1.5} aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+
+      {state.status === 'loading' && <Skeleton />}
+
+      {state.status === 'error' && (
+        <div className="pt-12">
+          <p role="alert" className="type-reading">
+            {state.message}
+          </p>
+          <Button variant="secondary" className="mt-6" onClick={review.reload}>
+            Try again
+          </Button>
+        </div>
+      )}
+
+      {ready && !card && <Finished state={ready} ref={finished} />}
+
+      {ready && card && (
+        <div key={turn} className="flex-1 pb-8">
+          <Prompt card={card} ref={prompt} />
+          {/* The sound of the card, above the fold and clear of the grade row. `A` plays the first. */}
+          {sound && (
+            <div className="mt-4 flex flex-wrap items-center gap-4">
+              <span data-say-scope>
+                <PlayButtons text={sound.text} lang={sound.lang} name={register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
+              </span>
+              {sentence && sentence !== sound.text && (
+                <span data-say-scope className="flex items-center gap-2">
+                  <span aria-hidden="true" className="type-data text-ink-muted">
+                    Sentence
+                  </span>
+                  <PlayButtons text={sentence} lang={card.track} name="the example sentence" />
+                </span>
+              )}
+              {switchable && (
+                <Button onClick={switchRegister} aria-keyshortcuts="R">
+                  {register === 'standard' ? 'Spoken' : 'Standard'} <Kbd single>R</Kbd>
+                </Button>
+              )}
+            </div>
+          )}
+          <Heard />
+          <Hush when={turn} />
+
+          <div className="mt-8 border-t border-border-strong pt-6">
+            {revealed ? (
+              <>
+                <Answer card={card} typed={ready.typed} register={register} ref={answer} />
+                <div className="mt-6">
+                  <Doubt key={card.noteId} noteId={card.noteId} />
+                </div>
+              </>
+            ) : card.mode === 'typed' ? (
+              <TypedForm lang={card.answer.lang} checking={ready.typed?.checking ?? false} onSubmit={review.submit} onReveal={review.reveal} field={field} />
+            ) : (
+              <Button onClick={review.reveal} aria-keyshortcuts="Space">
+                Show answer <Kbd>Space</Kbd>
+              </Button>
+            )}
+          </div>
+        </div>
+      )}
+
+      {ready && (
+        // A rule only when there is something here to divide from the sheet. Empty, it takes no room.
+        <div className={`sticky bottom-0 mt-auto bg-canvas pb-safe ${revealed || noticeText(ready, review.slowLeave) || canUndo(ready) ? 'border-t border-border' : ''}`}>
+          <NoticeLine state={ready} slowLeave={review.slowLeave} inField={card?.mode === 'typed' && !revealed} onUndo={() => void review.undo()} onRetry={review.retry} onRetryUndo={review.retryUndo} />
+          {card && revealed && (
+            <div className="min-h-24">
+              <GradeRow intervals={card.intervals} suggested={suggestedGrade(ready)} chosen={ready.pending?.status === 'failed' ? ready.pending.input.grade : (ready.queued?.grade ?? null)} allowed={(g) => canGrade(ready, g)} onGrade={review.grade} />
+            </div>
+          )}
+        </div>
+      )}
+
+      {review.leaving && <LeaveDialog failed={review.leaving.failed} onAnswer={review.leaving.answer} />}
+
+      {editing && card && <EditDialog card={card} onClose={() => setEditing(false)} onSaved={review.edited} />}
+    </main>
+  )
+}
+
+function TypedForm({
+  lang,
+  checking,
+  onSubmit,
+  onReveal,
+  field,
+}: {
+  lang: string
+  checking: boolean
+  onSubmit: (text: string) => Promise<void>
+  onReveal: () => void
+  field: RefObject<HTMLInputElement | null>
+}) {
+  const [text, setText] = useState('')
+  const [fresh, setFresh] = useState(true)
+  const submit = (event: FormEvent) => {
+    event.preventDefault()
+    void onSubmit(text)
+  }
+  return (
+    <form onSubmit={submit}>
+      <label htmlFor="typed-answer" className="mb-2 block type-ui">
+        Your answer
+      </label>
+      <input
+        id="typed-answer"
+        ref={field}
+        data-answer-field={fresh ? 'fresh' : 'typed'}
+        aria-describedby="card-prompt"
+        lang={lang}
+        value={text}
+        onChange={(e) => {
+          setText(e.target.value)
+          setFresh(false)
+        }}
+        readOnly={checking}
+        maxLength={600}
+        autoComplete="off"
+        autoCapitalize="none"
+        autoCorrect="off"
+        spellCheck={false}
+        className="min-h-target w-full rounded-sm border border-control bg-elevated px-3 py-2 type-reading"
+      />
+      <div className="mt-4 flex flex-wrap items-center gap-6">
+        <Button type="submit" variant="primary" aria-disabled={checking || text.trim() === ''}>
+          Check <Kbd onAccent>Enter</Kbd>
+        </Button>
+        <Button onClick={onReveal}>Show answer</Button>
+      </div>
+    </form>
+  )
+}
+
+/** One line at the bottom of the sheet. It is always in the page, so that changes are announced. */
+type NoticeProps = { state: Ready; slowLeave: boolean; inField: boolean; onUndo: () => void; onRetry: () => void; onRetryUndo: () => void }
+
+/** In an answer field a plain Z is a letter, so the hint names the chord. */
+const chord = () => (/Mac|iPhone|iPad/.test(navigator.platform) ? 'Cmd Z' : 'Ctrl Z')
+
+function noticeText({ notice, pending, queued, undo }: Ready, slowLeave: boolean) {
+  if (slowLeave) return 'Still saving. You will leave as soon as it is done.'
+  if (pending?.status === 'failed' && notice?.kind === 'failed') return `${notice.message} ${GRADE_WORDS[pending.input.grade]} is not saved yet.`
+  if (undo?.status === 'failed' && notice?.kind === 'failed') return `${notice.message} The undo may not have gone through.`
+  if (queued) return `${GRADE_WORDS[queued.grade]} chosen. It is saved after the last grade.`
+  if (notice?.kind === 'graded') return `Graded ${GRADE_WORDS[notice.grade]}, next in ${longInterval(notice.inMs)}.`
+  return notice?.kind === 'info' ? notice.message : ''
+}
+
+function NoticeLine({ state, slowLeave, inField, onUndo, onRetry, onRetryUndo }: NoticeProps) {
+  const { pending, undo } = state
+  const undoFailed = undo?.status === 'failed'
+  const failed = undoFailed || pending?.status === 'failed'
+  const text = noticeText(state, slowLeave)
+
+  return (
+    <div className={`flex items-center justify-between gap-4 ${text || failed || canUndo(state) ? 'min-h-target' : ''}`}>
+      <p role="status" className={`type-data ${failed ? 'text-ink' : 'text-ink-muted'}`}>
+        {text}
+      </p>
+      {failed ? (
+        <Button variant="secondary" onClick={undoFailed ? onRetryUndo : onRetry} className="shrink-0 whitespace-nowrap">
+          Try again
+        </Button>
+      ) : (
+        canUndo(state) && (
+          <Button onClick={onUndo} aria-keyshortcuts={inField ? 'Meta+Z Control+Z' : 'Z'} className="shrink-0">
+            Undo <Kbd single={!inField}>{inField ? chord() : 'Z'}</Kbd>
+          </Button>
+        )
+      )}
+    </div>
+  )
+}
+
+function Finished({ state, ref }: { state: Ready; ref: Ref<HTMLDivElement> }) {
+  const { done, nextDueAt } = state.view
+  const [now] = useState(() => Date.now())
+  if (state.pending) return <Skeleton />
+  return (
+    <div className="flex-1 pt-12">
+      <div ref={ref} tabIndex={-1} data-quiet-focus>
+      <p className="type-title">Nothing left to review now.</p>
+      <p className="mt-4 type-body text-ink-muted">
+        {done === 1 ? '1 review done.' : `${done} reviews done.`}
+        {nextDueAt !== null && ` The next card is ready ${whenAt(nextDueAt, now)}.`}
+      </p>
+      </div>
+      <Link to="/" className={`${BUTTON.secondary} mt-8`}>
+        Back to Today
+      </Link>
+    </div>
+  )
+}

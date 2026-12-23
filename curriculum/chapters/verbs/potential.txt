@@ -1,0 +1,150 @@
+key: fi.verbs.potential
+read: yes
+idea: The potential says that something is probably so, in one verb form where English needs ‘probably’ or ‘is likely to’. Its sign is *-ne-*. You will read it in the news and in official texts, and hardly ever hear it: speech says the same with *varmaan*, *kai* or *taitaa*. Learn to recognise it everywhere and to write it when you want a careful tone.
+confused: fi.verbs.conditional | *Tulisi* is ‘would come’, under some condition. *Tullee* is ‘will probably come’.
+confused: fi.verbs.future | A plain future is in the present. The potential adds that the writer is not certain.
+confused: fi.verbs.passive-compound | The passive potential, *tehtäneen*, stands there among all the passive forms.
+confused: fi.sentences.clitics | In speech wondering is done with *-han* or *-hän*: *mikähän se on?*
+
+== From the participle to the potential
+Take the participle in *-nut* or *-nyt*, leave out *-ut* or *-yt*, and add the ending: *puhunut*, *puhun-*, *puhunee*. The *n* of the sign has already taken the shape that the verb needs: *tullut*, *tullee*; *noussut*, *noussee*; *avannut*, *avannee*. The persons are regular, though the *hän* form is by far the most common.
+table: Four verbs in the potential
+| Person | puhua | tulla | nousta | avata
+| minä | puhune|n | tulle|n | nousse|n | avanne|n
+| sinä | puhune|t | tulle|t | nousse|t | avanne|t
+| hän | puhune|e | tulle|e | nousse|e | avanne|e
+| me | puhune|mme | tulle|mme | nousse|mme | avanne|mme
+| te | puhune|tte | tulle|tte | nousse|tte | avanne|tte
+| he | puhune|vat | tulle|vat | nousse|vat | avanne|vat
+ex: Sää lämmennee viikonloppuna. | ~ Sää varmaan lämpenee viikonloppuna. | The weather will probably get warmer at the weekend.
+
+== Lienee, the potential of olla
+*Olla* uses another stem, *lie-*: *lienen*, *lienet*, *lienee*, *lienemme*, *lienette*, *lienevät*. It also builds the perfect of the potential, for what has probably happened: *lienee tullut*. After the verb of denial the last vowel is short: *ei liene*, *ei tulle*.
+table: The potential of tulla and tehdä
+| Form (en) | Positive | Denied | Meaning (en)
+| active | tullee | ei tulle | will probably come
+| active perfect | lienee tullut | ei liene tullut | has probably come
+| passive | tehtäneen | ei tehtäne | will probably be done
+| passive perfect | lienee tehty | ei liene tehty | has probably been done
+ex: Kyseessä lienee väärinkäsitys. | ~ Se on varmaan väärinkäsitys. | It is probably a misunderstanding.
+
+== What speech does instead
+*Varmaan*, *kai* and *luultavasti* are adverbs, and the verb stays in its ordinary form. *Taitaa* is a verb: it agrees with the person and is followed by the A infinitive, as in *taidan lähteä*, ‘I think I’ll go’. *Varmaan* is only ‘probably’. For ‘certainly’ use *varmasti*.
+ex: Hän on luultavasti jo nukkumassa. | Se on kai jo nukkumassa. | He or she is probably asleep already.
+
+# type-one | päättää | concept | - | C1 | Will probably: -nee
+nuance: Typical of news about what is expected to happen.
+ex: Hallitus päättänee asiasta tänään. | ~ Hallitus varmaan päättää siitä tänään. | The government will probably decide on the matter today.
+> typed | Hallitus ___ asiasta tänään. | päättänee | päättää
+no: päättää = This is the present and states it as certain.
+no: päättäisi = This is the conditional, ‘would decide’.
+no: päättäne = This is the form after *ei*.
+rule: *Päättänyt* without *-yt* and with a long *ee* gives *päättänee*. The writer expects it but does not promise it.
+vs: Hallitus päättää tänään. | The government will decide today. | Hallitus päättänee tänään. | The government will probably decide today.
+instruction: Type the potential
+form: *päättää*, third person, potential
+
+# assimilation | tulla | concept | - | C1 | One letter that matters
+nuance: In type 3 the *n* of the sign has become *l*, *r* or *s*, or stays *n* in *mennä*, *mennee*. A double consonant is all that marks the potential.
+ex: Vastaus tullee ensi viikolla. | ~ Vastaus tulee varmaan ens viikolla. | The answer will probably come next week.
+> typed | Vastaus ___ ensi viikolla. | tullee | tulla
+no: tulee = With one *l* this is the present, ‘will come’.
+no: tulnee = The *n* takes the shape of the *l* before it, as in *tullut*.
+no: tulisi = This is the conditional, ‘would come’.
+rule: *Tullut* without *-ut* and with *-ee* gives *tullee*.
+vs: tulee | comes, will come | tullee | will probably come
+instruction: Type the potential
+form: *tulla*, third person, potential
+> flip | Hinta noussee syksyllä. | The price will probably go up in the autumn.
+rule: *Nousee* with one *s* states it as a fact. *Noussee* with two only expects it.
+vs: Hinta nousee. | The price will go up. | Hinta noussee. | The price will probably go up.
+form: *nousta*, third person, potential
+ex: Hinta noussee syksyllä. | ~ Hinta varmaan nousee syksyllä. | The price will probably go up in the autumn.
+
+# type-four | vastata | concept | - | C1 | Types 4, 5 and 6: -nnee
+nuance: The two *n*s are those of the participle: *vastannut*, *valinnut*, *vanhennut*.
+ex: Yhtiö vastannee huomenna. | ~ Firma vastaa varmaan huomenna. | The company will probably reply tomorrow.
+> typed | Yhtiö ___ huomenna. | vastannee | vastata
+no: vastaa = This is the present and states it as certain.
+no: vastanee = These verbs have two *n*s, as in *vastannut*.
+rule: *Vastannut* without *-ut* and with *-ee* gives *vastannee*.
+vs: yhtiö on vastannut | the company has replied | yhtiö vastannee | the company will probably reply
+instruction: Type the potential
+form: *vastata*, third person, potential
+
+# lienee | olla | concept | - | C1 | Lienee: is probably
+nuance: The one potential form that turns up often in ordinary written Finnish.
+ex: Syynä lienee huono sää. | ~ Syynä on varmaan huono sää. | The reason is probably the bad weather.
+> typed | Syynä ___ huono sää. | lienee | olla
+no: on = This is the present and states it as certain.
+no: olisi = This is the conditional, ‘would be’.
+no: ollee = *Olla* does not follow the rule here. Its stem is *lie-*.
+rule: *Olla* borrows the stem *lie-* for the potential.
+vs: Syynä on sää. | The reason is the weather. | Syynä lienee sää. | The reason is probably the weather.
+instruction: Type the potential
+form: *olla*, third person, potential
+> typed | He ___ jo kotona. | lienevät | olla
+no: ovat = This is the present and states it as certain.
+no: lienee = This is the singular.
+rule: The endings are the usual ones: *-vät* for *he*.
+vs: hän lienee kotona | he or she is probably at home | he lienevät kotona | they are probably at home
+instruction: Type the potential
+form: *olla*, they, potential
+ex: He lienevät jo kotona. | ~ Ne on varmaan jo kotona. | They are probably at home already.
+
+# denied | olla | concept | - | C1 | Probably not
+nuance: The verb of denial has the person, and the potential loses its ending.
+ex: Se ei liene mahdollista. | ~ Se ei varmaan oo mahdollista. | It’s probably not possible.
+> typed | Se ei ___ mahdollista. | liene | olla
+no: lienee = After *ei* the last vowel is short.
+no: ole = This is the present and states it as certain.
+rule: After *ei* the *hän* form gives up its lengthened vowel, as in *puhuu*, *ei puhu*.
+vs: Se ei ole mahdollista. | It’s not possible. | Se ei liene mahdollista. | It’s probably not possible.
+instruction: Type the potential
+form: *olla*, potential after *ei*
+
+# perfect | kadota | concept | - | C1 | Has probably happened
+nuance: For a conclusion about the past.
+ex: Kirje lienee kadonnut matkalla. | ~ Kirje on varmaan kadonnu matkalla. | The letter has probably got lost on the way.
+> typed | Kirje lienee ___ matkalla. | kadonnut | kadota
+no: kadonnee = *Lienee* is already in the potential. The main verb is a participle.
+no: katosi = After *lienee* comes the participle, not the past.
+rule: The perfect *on kadonnut* with *on* changed to *lienee*.
+vs: Kirje on kadonnut. | The letter has got lost. | Kirje lienee kadonnut. | The letter has probably got lost.
+form: *kadota*, NUT participle
+lemma: kadonnut
+
+# passive | tehdä | concept | - | C1 | Will probably be done
+nuance: Ends in *-taneen*, *-täneen*, *-ttaneen* or *-ttäneen*.
+ex: Päätös tehtäneen ensi viikolla. | ~ Päätös tehdään varmaan ens viikolla. | The decision will probably be made next week.
+> typed | Päätös ___ ensi viikolla. | tehtäneen | tehdä
+no: tehdään = This is the present and states it as certain.
+no: tehnee = This is active, ‘will probably do’. The decision does not do anything.
+no: tehtäisiin = This is the conditional, ‘would be made’.
+rule: *Tehtiin* without *-iin* and with *-äneen* gives *tehtäneen*.
+vs: Päätös tehdään. | The decision will be made. | Päätös tehtäneen. | The decision will probably be made.
+instruction: Type the passive potential
+form: *tehdä*, passive, potential
+
+# taitaa | taitaa | word | verb, type 1 | B1.2 | to seem to, probably (everyday)
+nuance: The everyday way to be less than certain. In older use *taitaa* is ‘to master a skill’.
+forms: I, present = taidan; he or she = taitaa; I, past = taisin
+ex: Sinä taidat olla väsynyt. | Sä taidat olla väsyny. | I think you’re tired.
+> typed | Sinä ___ olla väsynyt. | taidat | taitaa
+no: taitat = This is from *taittaa*, ‘to fold, to break’.
+no: taitaa = This goes with *hän* and *se*.
+rule: *Taitaa* agrees with the subject and is followed by the A infinitive. It is type 1, *t : d*.
+vs: Olet väsynyt. | You’re tired. | Taidat olla väsynyt. | I think you’re tired.
+> flip | Taidan lähteä nyt. | I think I’ll go now.
+rule: With *minä* it is a soft way to announce a decision.
+vs: Lähden nyt. | I’m going now. | Taidan lähteä nyt. | I think I’ll go now.
+form: *taitaa*, I, present
+ex: Taidan lähteä nyt. | Mä taidan lähtee nyt. | I think I’ll go now.
+
+# wondering | olla | concept | - | C1 | I wonder
+nuance: With a question word the potential does not guess but wonders.
+ex: Mikä lienee syynä? | ~ Mikähän siihen on syynä? | I wonder what the reason is.
+> flip | Mikä lienee syynä? | I wonder what the reason is.
+rule: Speech has *-hän* on the question word instead: *mikähän*, *kukahan*.
+vs: Mikä on syynä? | What is the reason? | Mikä lienee syynä? | I wonder what the reason is.
+form: *olla*, potential in a question

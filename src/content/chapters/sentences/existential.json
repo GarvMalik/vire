@@ -1,0 +1,1011 @@
+{
+  "key": "fi.sentences.existential",
+  "domain": "sentences",
+  "title": "There is: the existential sentence",
+  "cefr": "A1.3",
+  "body": {
+    "idea": "Finnish has no word for ‘there is’ and no articles, so word order does the work. Start with the place, and what follows is news: *kadulla on auto*, ‘there is a car in the street’. Start with the thing, and it is something already known: *auto on kadulla*, ‘the car is in the street’. In the first kind the verb stays singular, and the thing found there is often in the partitive.",
+    "sections": [
+      {
+        "heading": "News or known",
+        "text": "Ask what the listener knows already. If the thing is new, the place comes first and *on* follows. If the thing is known, it comes first as an ordinary subject. The negative shows the difference best: *kadulla ei ole autoa* says that the street is empty, *auto ei ole kadulla* that the car is somewhere else.",
+        "examples": [
+          {
+            "standard": "Pöydällä on kirje.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s a letter on the table."
+          },
+          {
+            "standard": "Kirje on pöydällä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The letter is on the table."
+          }
+        ],
+        "table": {
+          "caption": "Two sentences from the same words",
+          "columns": [
+            {
+              "title": "What is there",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "Where it is",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Kadulla on auto.",
+              "There’s a car in the street.",
+              "Auto on kadulla.",
+              "The car is in the street."
+            ],
+            [
+              "Kadulla ei ole autoa.",
+              "There’s no car in the street.",
+              "Auto ei ole kadulla.",
+              "The car isn’t in the street."
+            ],
+            [
+              "Pihalla on lapsia.",
+              "There are children in the yard.",
+              "Lapset ovat pihalla.",
+              "The children are in the yard."
+            ],
+            [
+              "Kupissa on teetä.",
+              "There’s tea in the cup.",
+              "Tee on kupissa.",
+              "The tea is in the cup."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The verb and the thing",
+        "text": "The verb is singular however many things there are: *pihalla on lapsia*. One thing is in the basic form. Some of a substance and an open number of things are in the partitive, and so is whatever is absent. After a number the usual rule holds: *kaksi autoa*. A few things that come as a set take the plural in *-t* and still have *on*: *talossa on portaat*, ‘the house has stairs’.",
+        "examples": [
+          {
+            "standard": "Jääkaapissa on maitoa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s milk in the fridge."
+          },
+          {
+            "standard": "Täällä ei ole hissiä.",
+            "spoken": "Täällä ei oo hissii.",
+            "regional": null,
+            "gloss": "There’s no lift here."
+          }
+        ],
+        "table": {
+          "caption": "The form of the thing",
+          "columns": [
+            {
+              "title": "What it is",
+              "lang": "en"
+            },
+            {
+              "title": "There is",
+              "lang": "fi"
+            },
+            {
+              "title": "There is not",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "one thing",
+              "Täällä on hissi.",
+              "Täällä ei ole hissi|ä."
+            ],
+            [
+              "a substance",
+              "Kupissa on tee|tä.",
+              "Kupissa ei ole tee|tä."
+            ],
+            [
+              "several things",
+              "Puistossa on pu|ita.",
+              "Puistossa ei ole pu|ita."
+            ],
+            [
+              "a number",
+              "Pihalla on kaksi auto|a.",
+              "Pihalla ei ole kah|ta auto|a."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Other verbs than on",
+        "text": "Verbs of being somewhere, coming and growing can stand in the place of *on*: *asua*, *seisoa*, *tulla*, *kasvaa*. The verb is singular here too.",
+        "examples": [
+          {
+            "standard": "Ovella seisoo mies.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s a man standing at the door."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.possession",
+        "why": "*Minulla on* is the same pattern with a person where the place would be."
+      },
+      {
+        "key": "fi.nouns.partitive",
+        "why": "That chapter shows how the partitive is formed. This one is a place where you need it."
+      },
+      {
+        "key": "fi.sentences.weather",
+        "why": "*Pihalla on kylmä* has an adjective and names nothing. *Pihalla on auto* names a thing."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.existential.kadulla-on",
+      "kind": "concept",
+      "lemma": "katu",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "The place comes first",
+      "detail": {
+        "nuance": "The place answers *missä*: *kadulla*, *talossa*, *täällä*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kadulla on auto.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s a car in the street."
+          },
+          {
+            "standard": "Auto on kadulla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The car is in the street."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on auto.",
+            "cue": "katu",
+            "gloss": "There’s a car in the street."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kadulla",
+            "accept": [
+              "kadulla"
+            ],
+            "reject": [
+              {
+                "text": "katu",
+                "reason": "The place needs its ending. *Katu* would be the subject."
+              },
+              {
+                "text": "kadussa",
+                "reason": "This is ‘in’ the surface itself, such as a hole in the road."
+              }
+            ],
+            "lemma": "katu",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*katu*, adessive",
+            "note": {
+              "text": "The place opens the sentence and the new thing closes it. English needs ‘there is’ for this.",
+              "contrast": {
+                "a": "Kadulla on auto.",
+                "aGloss": "There’s a car in the street.",
+                "b": "Auto on kadulla.",
+                "bGloss": "The car is in the street."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kadulla on auto.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There’s a car in the street."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Auto on kadulla.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The car is in the street.",
+            "accept": [
+              "The car is in the street."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The car comes first, so it is one that both speakers know.",
+              "contrast": {
+                "a": "Auto on kadulla.",
+                "aGloss": "The car is in the street.",
+                "b": "Kadulla on auto.",
+                "bGloss": "There’s a car in the street."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Auto on kadulla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The car is in the street."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.yksi-asia",
+      "kind": "concept",
+      "lemma": "kirje",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "One new thing: the basic form",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pöydällä on kirje.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s a letter on the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Pöydällä on ___.",
+            "cue": null,
+            "gloss": "There’s a letter on the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirje",
+            "accept": [
+              "kirje"
+            ],
+            "reject": [
+              {
+                "text": "kirjettä",
+                "reason": "The partitive would fit *ei ole*. One thing that is there keeps the basic form."
+              },
+              {
+                "text": "kirjeen",
+                "reason": "This is the genitive. The thing found in a place does not take *-n*."
+              }
+            ],
+            "lemma": "kirje",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kirje*, basic form",
+            "note": {
+              "text": "One whole thing found in a place is in the basic form.",
+              "contrast": {
+                "a": "Pöydällä on kirje.",
+                "aGloss": "There’s a letter on the table.",
+                "b": "Pöydällä ei ole kirjettä.",
+                "bGloss": "There’s no letter on the table."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pöydällä on kirje.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There’s a letter on the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.ainetta",
+      "kind": "concept",
+      "lemma": "maito",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "Some of a substance: the partitive",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Jääkaapissa on maitoa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s milk in the fridge."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Jääkaapissa on ___.",
+            "cue": "maito",
+            "gloss": "There’s milk in the fridge."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maitoa",
+            "accept": [
+              "maitoa"
+            ],
+            "reject": [
+              {
+                "text": "maito",
+                "reason": "Some milk is the partitive. The basic form would be heard as one carton."
+              },
+              {
+                "text": "maidon",
+                "reason": "This is the genitive. Nothing here asks for it."
+              }
+            ],
+            "lemma": "maito",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*maito*, partitive",
+            "note": {
+              "text": "A substance with no fixed amount is in the partitive, in this sentence as elsewhere.",
+              "contrast": {
+                "a": "Jääkaapissa on maitoa.",
+                "aGloss": "There’s milk in the fridge.",
+                "b": "Maito on jääkaapissa.",
+                "bGloss": "The milk is in the fridge."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Jääkaapissa on maitoa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There’s milk in the fridge."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.monta",
+      "kind": "concept",
+      "lemma": "puu",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "Several things: the partitive plural",
+      "detail": {
+        "nuance": "English adds ‘some’ or nothing at all. Finnish marks it with the case.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Puistossa on puita.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are trees in the park."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Puistossa on ___.",
+            "cue": "puu",
+            "gloss": "There are trees in the park."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puita",
+            "accept": [
+              "puita"
+            ],
+            "reject": [
+              {
+                "text": "puut",
+                "reason": "This would be a certain set of trees that you both know."
+              },
+              {
+                "text": "puuta",
+                "reason": "This is the singular partitive: wood as a material."
+              }
+            ],
+            "lemma": "puu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*puu*, partitive, plural",
+            "note": {
+              "text": "An open number of things is in the partitive plural.",
+              "contrast": {
+                "a": "Puistossa on puita.",
+                "aGloss": "There are trees in the park.",
+                "b": "Puistossa on puu.",
+                "bGloss": "There’s a tree in the park."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puistossa on puita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are trees in the park."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pihalla ___ lapsia.",
+            "cue": "olla",
+            "gloss": "There are children in the yard."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "on",
+            "accept": [
+              "on"
+            ],
+            "reject": [
+              {
+                "text": "ovat",
+                "reason": "The verb does not follow the children. *Ovat* belongs to *lapset ovat pihalla*."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, third person singular",
+            "note": {
+              "text": "In a sentence that says what there is, the verb stays in the singular.",
+              "contrast": {
+                "a": "Pihalla on lapsia.",
+                "aGloss": "There are children in the yard.",
+                "b": "Lapset ovat pihalla.",
+                "bGloss": "The children are in the yard."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pihalla on lapsia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are children in the yard."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.tavallinen",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "The known thing is an ordinary subject",
+      "detail": {
+        "nuance": "In speech *lapset on pihalla* is usual: a plural subject with a singular verb. In writing the verb is plural.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lapset ovat pihalla.",
+            "spoken": "Lapset on pihalla.",
+            "regional": null,
+            "gloss": "The children are in the yard."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapset ___ pihalla.",
+            "cue": "olla",
+            "gloss": "The children are in the yard."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ovat",
+            "accept": [
+              "ovat"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "This is how it is said in speech. In the standard language a plural subject has a plural verb."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*olla*, they, present",
+            "note": {
+              "text": "When the known thing starts the sentence, it is a true subject, and the verb agrees with it.",
+              "contrast": {
+                "a": "Lapset ovat pihalla.",
+                "aGloss": "The children are in the yard.",
+                "b": "Pihalla on lapsia.",
+                "bGloss": "There are children in the yard."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapset ovat pihalla.",
+                "spoken": "Lapset on pihalla.",
+                "regional": null,
+                "gloss": "The children are in the yard."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.ei-ole-siella",
+      "kind": "concept",
+      "lemma": "hissi",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "What is absent: the partitive",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä ei ole hissiä.",
+            "spoken": "Täällä ei oo hissii.",
+            "regional": null,
+            "gloss": "There’s no lift here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ei ole ___.",
+            "cue": "hissi",
+            "gloss": "There’s no lift here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hissiä",
+            "accept": [
+              "hissiä"
+            ],
+            "reject": [
+              {
+                "text": "hissi",
+                "reason": "What is said not to be there is in the partitive."
+              }
+            ],
+            "lemma": "hissi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hissi*, partitive",
+            "note": {
+              "text": "*Ei ole* with a place first means that there is none, and what is lacking is in the partitive.",
+              "contrast": {
+                "a": "Täällä ei ole hissiä.",
+                "aGloss": "There’s no lift here.",
+                "b": "Täällä on hissi.",
+                "bGloss": "There’s a lift here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä ei ole hissiä.",
+                "spoken": "Täällä ei oo hissii.",
+                "regional": null,
+                "gloss": "There’s no lift here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Auto ei ole kadulla.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The car isn’t in the street.",
+            "accept": [
+              "The car isn’t in the street."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Auto* is a known car and the subject, so it keeps the basic form even in the negative. *Kadulla ei ole autoa* says that there is no car at all.",
+              "contrast": {
+                "a": "Auto ei ole kadulla.",
+                "aGloss": "The car isn’t in the street.",
+                "b": "Kadulla ei ole autoa.",
+                "bGloss": "There’s no car in the street."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Auto ei ole kadulla.",
+                "spoken": "Auto ei oo kadulla.",
+                "regional": null,
+                "gloss": "The car isn’t in the street."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.onko-taalla",
+      "kind": "phrase",
+      "lemma": "onko täällä",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "is there … here?",
+      "detail": {
+        "nuance": "A question can have either form: *onko täällä vessa?* asks plainly, and *onko täällä vessaa?* leaves more room for a no.",
+        "spoken": "onks täällä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko täällä vessaa?",
+            "spoken": "Onks täällä vessaa?",
+            "regional": null,
+            "gloss": "Is there a toilet here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ täällä vessaa?",
+            "cue": "olla",
+            "gloss": "Is there a toilet here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "onko",
+            "accept": [
+              "onko"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "Without *-ko* this is not marked as a question."
+              },
+              {
+                "text": "onks",
+                "reason": "The spoken form of *onko*. This sentence is standard."
+              }
+            ],
+            "lemma": "olla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*olla*, third person singular, *-ko*",
+            "note": {
+              "text": "The verb comes first with *-ko*, then the place, then the thing.",
+              "contrast": {
+                "a": "Onko täällä vessaa?",
+                "aGloss": "Is there a toilet here?",
+                "b": "Missä vessa on?",
+                "bGloss": "Where is the toilet?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko täällä vessaa?",
+                "spoken": "Onks täällä vessaa?",
+                "regional": null,
+                "gloss": "Is there a toilet here?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onko täällä ketään?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is anyone here?",
+            "accept": [
+              "Is anyone here?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ketään* is ‘anyone’, the partitive that goes with questions and negatives.",
+              "contrast": {
+                "a": "Onko täällä ketään?",
+                "aGloss": "Is anyone here?",
+                "b": "Täällä ei ole ketään.",
+                "bGloss": "There’s no one here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko täällä ketään?",
+                "spoken": "Onks täällä ketään?",
+                "regional": null,
+                "gloss": "Is anyone here?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.existential.muut-verbit",
+      "kind": "concept",
+      "lemma": "leikkiä",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "Other verbs in the place of on",
+      "detail": {
+        "nuance": "English often says it with ‘there’ and an ‘-ing’ form.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ovella seisoo mies.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There’s a man standing at the door."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Puistossa ___ lapsia.",
+            "cue": "leikkiä",
+            "gloss": "There are children playing in the park."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leikkii",
+            "accept": [
+              "leikkii"
+            ],
+            "reject": [
+              {
+                "text": "leikkivät",
+                "reason": "This goes with a known subject: *lapset leikkivät puistossa*."
+              }
+            ],
+            "lemma": "leikkiä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*leikkiä*, third person singular",
+            "note": {
+              "text": "*Lapsia* is in the partitive, so it is not a subject that the verb follows. The verb stays singular.",
+              "contrast": {
+                "a": "Puistossa leikkii lapsia.",
+                "aGloss": "There are children playing in the park.",
+                "b": "Lapset leikkivät puistossa.",
+                "bGloss": "The children are playing in the park."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puistossa leikkii lapsia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are children playing in the park."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ovella seisoo mies.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "There’s a man standing at the door.",
+            "accept": [
+              "There’s a man standing at the door."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The man is new, so he comes last. *Mies seisoo ovella* would be about a man already mentioned.",
+              "contrast": {
+                "a": "Ovella seisoo mies.",
+                "aGloss": "There’s a man standing at the door.",
+                "b": "Mies seisoo ovella.",
+                "bGloss": "The man is standing at the door."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ovella seisoo mies.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There’s a man standing at the door."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

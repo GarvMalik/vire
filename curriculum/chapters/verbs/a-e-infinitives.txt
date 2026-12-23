@@ -1,0 +1,141 @@
+key: fi.verbs.a-e-infinitives
+read: yes
+idea: An infinitive names an action without saying when it happens, and it does so partly as a noun would: it can carry case endings. Finnish has three, and the reference grammar VISK names each after the sound that marks it: the A infinitive, *tehdä*; the E infinitive, *tehdessä* and *tehden*; and the MA infinitive, *tekemään*. This chapter is about the first two.
+confused: fi.verbs.ma-infinitive | *Tekemään*, *tekemässä*, *tekemällä*: the forms built on *-ma-* have their own chapter.
+confused: fi.rections.infinitive | Which verb is followed by *tehdä* and which by *tekemään* is sorted out there.
+confused: fi.sentences.substitutes-time | *Tehdessäni* and *tehdäkseni* stand in for a whole clause. How to turn clauses into them is taught there.
+confused: fi.verbs.passive | After *ei* the passive of types 2 to 6 looks like the A infinitive: *ei syödä*.
+
+== The names
+Older books number the infinitives from one to five, and many courses still do. VISK has three, and treats *tekeminen* as a noun made from the verb.
+table: New names and old
+| Name (en) | Older name (en) | Example | Meaning (en)
+| A infinitive | first infinitive | tehdä | to do
+| A infinitive, long form | first infinitive, long form | tehdäkseni | in order for me to do
+| E infinitive with *-ssa* | second infinitive, inessive | tehdessä | when doing, while doing
+| E infinitive with *-n* | second infinitive, instructive | tehden | by doing, doing
+| MA infinitive | third infinitive | tekemään | (going) to do
+| noun in *-minen* | fourth infinitive | tekeminen | doing
+| form in *-maisillaan* | fifth infinitive | tekemäisillään | about to do
+ex: Mitä haluaisit tehdä tänään? | Mitä sä haluisit tehä tänään? | What would you like to do today?
+
+== The A infinitive
+The short form is the one in the dictionary. It follows verbs such as *haluta*, *voida* and *osata*, expressions such as *on hauska*, and nouns such as *aika* and *lupa*. The long form adds *-kse-* and a possessive suffix: *tehdäkseni*, *tehdäksesi*, *tehdäkseen*. It gives the purpose of what the subject does, and is mostly written. A few long forms are fixed phrases that everyone uses in speech as well, above all *tietääkseni* and *muistaakseni*.
+ex: Hän opiskelee saadakseen paremman työn. | ~ Se opiskelee, et se sais paremman työn. | He or she is studying in order to get a better job.
+
+== The E infinitive
+Replace the last vowel of the A infinitive with *e*, and add *-ssa*, *-ssä* or *-n*. If there is already an *e* before that vowel, it becomes *i*: *lukea*, *lukiessa*. With *-ssa* it means ‘when’ or ‘while’. The doer is shown by a possessive suffix if it is the subject of the sentence, and otherwise by a word in the genitive: *tehdessäni*, *lasten nukkuessa*. A personal pronoun in the genitive keeps the suffix: *hänen nukkuessaan*. With *-n* it tells in what manner. There is a passive form with *-ssa* as well: *tehtäessä*, ‘when doing, when it is done’.
+table: From A to E
+| A infinitive | with *-ssa* (en) | With -ssa | With -n
+| puhua | while speaking | puhue|ssa | puhue|n
+| lukea | while reading | lukie|ssa | lukie|n
+| syödä | while eating | syöde|ssä | syöde|n
+| tulla | while coming | tulle|ssa | tulle|n
+| nousta | while rising | nouste|ssa | nouste|n
+| avata | while opening | avate|ssa | avate|n
+ex: Bussia odottaessani tapasin naapurin. | ~ Ku mä ootin bussia, mä tapasin naapurin. | While waiting for the bus I met a neighbour.
+
+# short-a | laittaa | concept | - | B1.1 | The A infinitive after a noun
+nuance: *Aika*, *lupa*, *mahdollisuus* and *tapa* are followed by the A infinitive, as English has ‘to’.
+ex: Minulla ei ole aikaa laittaa ruokaa. | Mulla ei oo aikaa laittaa ruokaa. | I don’t have time to cook.
+> typed | Minulla ei ole aikaa ___ ruokaa. | laittaa | laitan
+no: laittamaan = The *-maan* form follows verbs such as *mennä*. After *aikaa* the verb is in the A infinitive.
+no: laitan = This is ‘I put, I make’. After *aikaa* no person is shown.
+rule: Time, permission or a chance ‘to do’ something takes the A infinitive.
+vs: Minulla ei ole aikaa laittaa ruokaa. | I don’t have time to cook. | Menen laittamaan ruokaa. | I’m going to cook.
+form: *laittaa*, A infinitive
+lemma: laittaa
+is: A-infinitive
+
+# tietaakseni | tietääkseni | phrase | - | B1.1 | as far as I know
+nuance: Close relatives are *muistaakseni*, ‘if I remember rightly’, and *luullakseni*, ‘I should think’.
+spoken: mun tietääkseni
+ex: Tietääkseni hän on lomalla. | Mun tietääkseni se on lomalla. | As far as I know, he or she is on holiday.
+> typed | ___ hän on lomalla. | tietääkseni / minun tietääkseni | tietää
+no: tiedän = *Tiedän* would need *että*, and says that you are sure.
+no: tietäkseni = The whole A infinitive *tietää* is there, with its long *ää*.
+rule: The A infinitive, then *-kse-*, then the suffix for ‘my’, *-ni*.
+vs: Tiedän, että hän on lomalla. | I know that he or she is on holiday. | Tietääkseni hän on lomalla. | As far as I know, he or she is on holiday.
+form: *tietää*, long A infinitive, *-ni*
+lemma: tietää
+> flip | Muistaakseni kokous on tiistaina. | If I remember rightly, the meeting is on Tuesday.
+rule: The form is that of a purpose, ‘in order for me to remember’, but the phrase only softens the statement.
+vs: Muistan, että se on tiistaina. | I remember that it’s on Tuesday. | Muistaakseni se on tiistaina. | I think it’s on Tuesday.
+form: *muistaa*, long A infinitive, *-ni*
+ex: Muistaakseni kokous on tiistaina. | Mun muistaakseni kokous on tiistaina. | If I remember rightly, the meeting is on Tuesday.
+
+# purpose | varata | concept | - | B1.2 | The long A infinitive for a purpose
+nuance: Mostly written. Speech prefers *että* or *jotta* with the conditional, or two verbs joined with *ja*.
+ex: Soitin varatakseni ajan. | ~ Mä soitin ja varasin ajan. | I rang to book an appointment.
+> typed | Soitin ___ ajan. | varatakseni | varata
+no: varata = English ‘to’ hides two things here. A purpose needs the long form.
+no: varaamaan = The *-maan* form gives the purpose after verbs of moving, such as *menin varaamaan*. *Soittaa* is not one of them.
+no: varatakseen = This suffix is for ‘he, she or they’. The one who rang was I.
+rule: *Varata*, *-kse-*, *-ni*. The suffix points to the subject of *soitin*.
+vs: Menin varaamaan ajan. | I went to book an appointment. | Soitin varatakseni ajan. | I rang to book an appointment.
+form: *varata*, long A infinitive, *-ni*
+
+# while-own | juosta | concept | - | B1.1 | While I was doing it
+nuance: The suffix shows whose action it is: *juostessani*, *juostessasi*, *juostessaan*.
+ex: Kaaduin juostessani bussiin. | ~ Mä kaaduin, ku mä juoksin bussiin. | I fell while running for the bus.
+> typed | Kaaduin ___ bussiin. | juostessani | juosta
+no: juostessa = Without a suffix nobody in particular is running: *juostessa tulee kuuma*. Here the runner is the subject, *minä*, and the standard language needs *-ni*. Speech often leaves it out.
+no: juoksessani = The E infinitive is built on the basic form *juosta*, not on *juoksen*.
+no: juoksemassa = This goes with *olla* or *käydä*: *olin juoksemassa*.
+rule: *Juosta* gives *juoste-*, and then come *-ssa* and *-ni*. In speech a *kun* clause is usual.
+vs: Kaaduin juostessani. | I fell while running. | Kaaduin, kun juoksin. | I fell when I was running.
+form: *juosta*, E infinitive, *-ssa*, *-ni*
+> typed | Hän kuuntelee musiikkia ___. | siivotessaan | siivota
+no: siivotessa = Without a suffix nobody in particular is cleaning. Here it is the subject, *hän*, and the standard language needs the suffix. Speech often leaves it out.
+no: siivotessani = This suffix is for ‘I’.
+no: siivoamassa = This goes with *olla*: *hän on siivoamassa*.
+rule: For *hän* and *he* the suffix is *-an* or *-än*, which makes the last vowel long: *siivotessa*, *siivotessaan*.
+vs: siivotessani | while I am cleaning | siivotessaan | while he, she or they are cleaning
+form: *siivota*, E infinitive, *-ssa*, third person suffix
+ex: Hän kuuntelee musiikkia siivotessaan. | ~ Se kuuntelee musiikkii, ku se siivoo. | He or she listens to music while cleaning.
+
+# while-other | nukkua | concept | - | B1.1 | While somebody else was doing it
+nuance: The other doer is in the genitive, before the infinitive.
+ex: Lasten nukkuessa luin lehteä. | ~ Ku lapset nukkui, mä luin lehtee. | While the children were asleep, I read the paper.
+> typed | Lasten ___ luin lehteä. | nukkuessa | nukkua
+no: nukkuessani = This would make me the one asleep. The doer is already there: *lasten*.
+no: nukkuessaan = After a noun such as *lasten* there is no suffix. *Nukkuessaan* goes with *hänen* or *heidän*, or means that the subject of the sentence is asleep.
+no: nukkumassa = This goes with *olla*: *lapset ovat nukkumassa*.
+no: nukkuen = This tells in what manner something is done, not when.
+rule: Two different doers. The one asleep is in the genitive. After a noun the infinitive has no suffix, but after a personal pronoun it has one: *lasten nukkuessa*, *hänen nukkuessaan*.
+vs: lasten nukkuessa | while the children were asleep | nukkuessani | while I was asleep
+form: *nukkua*, E infinitive, *-ssa*
+
+# e-to-i | lukea | concept | - | B1.1 | Lukea gives lukiessa
+nuance: So do *itkeä*, *itkiessä*, and *kulkea*, *kulkiessa*.
+ex: Nukahdin kirjaa lukiessani. | ~ Mä nukahdin, ku mä luin kirjaa. | I fell asleep reading a book.
+> typed | Nukahdin kirjaa ___. | lukiessani | lukea
+no: lukeessani = Two *e*s do not meet here. The first becomes *i*.
+no: lukiessa = The standard language needs the suffix *-ni*, because the reader is the subject.
+rule: Replacing the last *a* of *lukea* would give *ee*. Instead the stem changes its *e* to *i*: *lukie-*.
+vs: lukea : lukiessa | *e* becomes *i* | puhua : puhuessa | nothing changes | remark
+form: *lukea*, E infinitive, *-ssa*, *-ni*
+
+# manner | kävellä | concept | - | B1.1 | How it is done: -en
+nuance: Common for ways of moving and in set phrases: *kävellen*, *juosten*, *hymyillen*.
+ex: Tulin töihin kävellen. | Mä tulin töihin kävellen. | I came to work on foot.
+> typed | Tulin töihin ___. | kävellen | kävellä
+no: kävelemällä = Not wrong, but it stresses the means to a result: *laihduin kävelemällä*. For the way you travelled, *kävellen* is usual.
+no: kävellessä = This is ‘while walking’.
+rule: The E infinitive with *-n* describes the manner. *Kävellä* gives *kävelle-*, and *-n* closes it.
+vs: kävellen | on foot, walking | kävellessäni | while I was walking
+form: *kävellä*, E infinitive, *-n*
+is: E-infinitive
+> flip | suoraan sanoen | to be frank
+rule: *Sanoa* gives *sanoen*: literally ‘saying it straight’.
+vs: suoraan sanoen | to be frank | toisin sanoen | in other words
+form: *sanoa*, E infinitive, *-n*
+ex: Suoraan sanoen en pitänyt siitä. | Suoraan sanoen mä en tykänny siitä. | To be frank, I didn’t like it.
+
+# passive-e | vuokrata | concept | - | B2.1 | When it is done
+nuance: The passive form ends in *-ttaessa* or *-taessa* and belongs to instructions and official language.
+ex: Asuntoa vuokrattaessa on hyvä lukea sopimus tarkasti. | ~ Ku vuokraa asuntoo, on hyvä lukee sopimus tarkasti. | When renting a flat, it’s a good idea to read the contract carefully.
+> flip | asuntoa vuokrattaessa | when renting a flat
+rule: The passive names nobody: this is advice for whoever rents. When you speak of your own action, the active form with a suffix is used.
+vs: vuokrattaessa | when renting, when it is rented | vuokratessani | when I am renting
+form: *vuokrata*, passive E infinitive, *-ssa*

@@ -1,0 +1,166 @@
+key: fi.spoken.numbers
+read: yes
+idea: Written numbers are long, and speech cuts them short. *Kaksikymmentä* becomes *kakskyt*, and a price is said as two bare numbers. Times are told on a twelve-hour clock, and the half hour counts towards the hour that is coming: *puol kolme* is half past two. Learn the short forms from hearing whole prices and times, not from a list.
+confused: fi.spoken.endings | *Yks*, *kaks*, *viis* and *kuus* lose their *-i* by the general rule of that chapter.
+confused: fi.sentences.weather | That chapter has the sentence frame, *kello on*. Here you learn how the time after it is said.
+
+== The basic numbers
+*Yksi*, *kaksi*, *viisi* and *kuusi* lose the *-i*, *seitsemän* has *tt* for *ts*, and *kahdeksan* and *yhdeksän* lose their *d*. The rest are mostly as written. From 11 to 19 the short number stands in front of *-toista*.
+table: One to twelve, where speech differs
+| Number (en) | Standard | Spoken
+| 1 | yksi | yks
+| 2 | kaksi | kaks
+| 5 | viisi | viis
+| 6 | kuusi | kuus
+| 7 | seitsemän | seittemän
+| 8 | kahdeksan | kaheksan
+| 9 | yhdeksän | yheksän
+| 11 | yksitoista | ykstoista
+| 12 | kaksitoista | kakstoista
+ex: Meitä on seitsemän. | Meitä on seittemän. | There are seven of us.
+
+== The tens
+*-kymmentä* is cut to *-kyt*, and the numbers before it may shorten once more: *kolkyt*, *nelkyt*, *seitkyt*. Units follow directly, as in *kakskytviis*. Longer variants such as *kolmekyt* and *kakskymmentä* are heard too.
+table: Twenty to ninety
+| Number (en) | Standard | Spoken
+| 20 | kaksikymmentä | kakskyt
+| 25 | kaksikymmentäviisi | kakskytviis
+| 30 | kolmekymmentä | kolkyt
+| 40 | neljäkymmentä | nelkyt
+| 50 | viisikymmentä | viiskyt
+| 60 | kuusikymmentä | kuuskyt
+| 70 | seitsemänkymmentä | seitkyt
+| 80 | kahdeksankymmentä | kaheksankyt
+| 90 | yhdeksänkymmentä | yheksänkyt
+ex: Bussissa oli viisikymmentä ihmistä. | Bussissa oli viiskyt ihmistä. | There were fifty people on the bus.
+
+== Prices
+At the till the words *euroa* and *senttiä* are often left out: 3,50 is *kolme viiskyt*. Sums in round notes have names of their own, *vitonen* for five euros, *kymppi* for ten and *satanen* for a hundred.
+ex: Paljonko nämä maksavat? | Paljonks nää maksaa? | How much are these?
+
+== Clock times
+Timetables use twenty-four hours and plain numbers. Conversation uses twelve, and counts from the nearest hour: *yli* after it, *vaille* before it. With *vaille* the minutes are in the partitive: *viittä vaille*. ‘At’ a full or half hour is *-lta* or *-ltä*: *viideltä*, *puol viideltä*. With *yli* and *vaille* the hour usually stays bare: *viittä vaille kolme*.
+table: Times in conversation
+| Time (en) | Spoken | Literally (en)
+| 14.00 | kaks | two
+| 14.10 | kymmenen yli kaks | ten past two
+| 14.30 | puol kolme | half to three
+| 14.45 | varttia vaille kolme | a quarter to three
+| 14.55 | viittä vaille kolme | five to three
+ex: Tapaamme puoli viideltä. | ~ Nähään puol viideltä. | We’ll meet at half past four.
+
+# kaks | kaksi | word | number | A2.1 | two
+nuance: Fast counting goes further, *yy, kaa, koo, nee, vii*, as when counting steps or repetitions.
+spoken: kaks
+ex: Kaksi kahvia, kiitos. | Kaks kahvii, kiitos. | Two coffees, please.
+> typed | ___ kahvii, kiitos. | kaks | 2
+no: kaksi = This is the standard form.
+no: kahta = This is the partitive. An order names the whole amount.
+rule: *Kaksi* loses its *-i* after *s*. What is counted stays in the partitive singular, as in writing.
+vs: kaksi kahvia | standard | kaks kahvii | spoken | remark
+reg: spoken
+form: *kaksi*, spoken
+
+# seittemalta | seitsemän | word | number | A2.1 | seven
+nuance: The number as a name is *seiska*, as in bus number 7.
+spoken: seittemän
+ex: Herään seitsemältä. | Mä herään seittemältä. | I wake up at seven.
+> typed | Mä herään ___. | seittemältä | seitsemän
+no: seitsemältä = This is the standard form.
+no: seittemän = This is the bare number. ‘At’ a time takes *-ltä*.
+rule: The *ts* of *seitsemän* is *tt* in speech. The ending *-ltä* says ‘at’.
+vs: seitsemältä | standard | seittemältä | spoken | remark
+reg: spoken
+form: *seitsemän*, ablative, spoken
+
+# kaheksan | kahdeksan | word | number | A2.1 | eight
+nuance: *Yhdeksän*, nine, drops its *d* in the same way: *yheksän*.
+spoken: kaheksan
+ex: Kauppa on auki kahdeksaan. | Kauppa on auki kaheksaan. | The shop is open until eight.
+> typed | Kauppa on auki ___. | kaheksaan | kahdeksan
+no: kahdeksaan = This is the standard form.
+no: kaheksalta = This is ‘at eight’. ‘Until’ is the illative.
+no: kasiin = Good spoken Finnish, from *kasi*, ‘an eight’. The card asks for the form of *kaheksan*.
+rule: The *d* after *h* is not said. ‘Until’ a time is the illative, with a long vowel and *-n*.
+vs: kaheksaan | until eight | kaheksalta | at eight
+reg: spoken
+form: *kahdeksan*, illative, spoken
+
+# kakskyt | kaksikymmentä | word | number | A2.1 | twenty
+spoken: kakskyt
+ex: Lippu maksaa kaksikymmentä euroa. | Lippu maksaa kakskyt euroo. | The ticket costs twenty euros.
+> typed | Lippu maksaa ___ euroo. | kakskyt / kakskymmentä | 20
+no: kaksikymmentä = This is the standard form.
+no: kakstoista = This is twelve.
+rule: *-kymmentä* is worn down to *-kyt* in all the tens.
+vs: kaksikymmentä | standard | kakskyt | spoken | remark
+reg: spoken
+form: 20, spoken
+> flip | Mä oon kakskytviis. | I’m twenty-five.
+rule: The unit follows the ten with nothing between them.
+vs: kakskytviis | 25 | kakstoista | 12
+ex: Olen kaksikymmentäviisi. | Mä oon kakskytviis. | I’m twenty-five.
+
+# kolkyt | kolmekymmentä | word | number | A2.1 | thirty
+spoken: kolkyt
+ex: Täytän kesällä kolmekymmentä. | Mä täytän kesällä kolkyt. | I’m turning thirty in the summer.
+> typed | Mä täytän kesällä ___. | kolkyt / kolmekyt | 30
+no: kolmekymmentä = This is the standard form.
+no: kolmetoista = This is thirteen.
+no: kolmekymppiä = Good spoken Finnish, from *kymppi*. The card asks for the short form of *kolmekymmentä*.
+rule: Thirty and forty lose a syllable of the first number too: *kolkyt*, *nelkyt*.
+vs: kolkyt | 30 | nelkyt | 40
+reg: spoken
+form: 30, spoken
+
+# hinta | hinta | concept | - | A2.1 | saying a price
+nuance: With whole euros the word is usually said: *kolme euroo*.
+ex: Se tekee kolme euroa viisikymmentä senttiä. | Se tekee kolme viiskyt. | That’ll be three fifty.
+> flip | Se tekee kolme viiskyt. | That’ll be three euros fifty.
+rule: Euros first, then cents, both as bare numbers. English does the same in ‘three fifty’.
+vs: kolme viiskyt | 3,50 | viis kakskyt | 5,20 | remark
+> typed | ___ tää maksaa? | paljonks / paljonko / paljon | p…
+no: mitä = *Mitä tää maksaa* is good Finnish and just as common. The card asks for the word that means ‘how much’.
+rule: The question ending *-ko* of *paljonko* is *-ks* in speech, and some leave it out altogether.
+vs: paljonko | standard | paljonks | spoken | remark
+reg: spoken
+form: *paljonko*, spoken
+ex: Paljonko tämä maksaa? | Paljonks tää maksaa? | How much is this?
+
+# kymppi | kymppi | word | noun | A2.1 | a tenner; number ten
+nuance: *Vitonen* is five euros and *satanen* a hundred. The same words name buses, school marks and sizes.
+forms: genitive = kympin; partitive = kymppiä; illative = kymppiin
+ex: Taksi maksoi kymmenen euroa. | Taksi makso kympin. | The taxi cost ten euros.
+> typed | Taksi makso ___. | kympin | kymppi
+no: kymppi = What something costs takes an ending, as one whole sum: *kympin*.
+no: kymmenen = Good Finnish, and also said. The card asks for the form of *kymppi*.
+rule: *Kymppi* is a noun and bends like one, with gradation: *kympin*. A plain number in the same place stays bare: *maksoi kymmenen euroa*.
+vs: kymmenen euroa | standard | kympin | spoken | remark
+reg: spoken
+form: *kymppi*, genitive form
+
+# puol | puoli | word | number | A2.1 | half, half past
+nuance: English ‘half two’ is 2.30 to many people, while *puol kaks* is 1.30. This is the mistake that makes people late.
+spoken: puol
+ex: Kello on puoli kolme. | Kello on puol kolme. | It’s half past two.
+> typed | Kello on ___ kolme. | puol / puoli | 2.30
+no: varttia = A quarter needs *yli* or *vaille* after it.
+rule: *Puol kolme* is half of the third hour, so one half hour is still missing from three.
+vs: puol kolme | 2.30 | kolme | 3.00 | remark
+reg: spoken
+form: *puoli*, spoken
+> flip | Nähään puol viideltä. | See you at half past four.
+rule: Only the hour takes the ending: *puol viideltä*. *Puol* stays as it is.
+vs: puol viideltä | at 4.30 | viideltä | at 5.00 | remark
+ex: Tapaamme puoli viideltä. | ~ Nähään puol viideltä. | We’ll meet at half past four.
+
+# vaille | vaille | word | postposition | A2.1 | to, before the hour
+nuance: After the hour it is *yli*, with the plain number: *kymmenen yli*.
+ex: Kello on viittä vaille yhdeksän. | Kello on viittä vaille yheksän. | It’s five to nine.
+> typed | Kello on ___ vaille yheksän. | viittä | 5
+no: viis = With *vaille* the minutes are in the partitive. The plain number goes with *yli*.
+no: viisi = With *vaille* the minutes are in the partitive. The plain number goes with *yli*.
+rule: *Vaille* means ‘short of’, and what is missing is in the partitive: *viittä*, *kymmentä*, *varttia*.
+vs: viittä vaille | five to | viis yli | five past
+reg: spoken
+form: *viisi*, partitive

@@ -1,0 +1,455 @@
+key: fi.pack.housing
+prefix: fi.housing
+read: yes
+
+# kerrostalo | kerrostalo | word | noun | A2.1 | block of flats
+nuance: *Kerros* is a floor and *talo* a house. A detached house is *omakotitalo*, a terraced house *rivitalo*.
+forms: genitive = kerrostalon; partitive = kerrostaloa; illative = kerrostaloon
+ex: Asumme kerrostalossa Hervannassa. | Me asutaan kerrostalossa Hervannassa. | We live in a block of flats in Hervanta.
+> typed | Asumme ___ Hervannassa. | kerrostalossa | kerrostalo
+no: kerrostalolla = This would be at the building, as a place to meet. Living in one is *-ssa*.
+
+# kerros | kerros | word | noun | A2.1 | floor, storey; layer
+nuance: The floor at street level is usually number one, *ensimmäinen kerros*, so *toinen kerros* is the British first floor.
+forms: genitive = kerroksen; partitive = kerrosta; illative = kerrokseen
+ex: Asun ylimmässä kerroksessa. | Mä asun ylimmässä kerroksessa. | I live on the top floor.
+> typed | Nousimme portaita viidenteen ___. | kerrokseen | kerros
+no: kerroseen = The stem of *kerros* is *kerrokse-*.
+ex: Nousimme portaita viidenteen kerrokseen. | Me noustiin portaita viidenteen kerrokseen. | We climbed the stairs to the fifth floor (the British fourth).
+> flip | Toimisto on toisessa kerroksessa. | The office is one floor up from the street (the British first floor).
+ex: Toimisto on toisessa kerroksessa. | - | The office is on the second floor, counting the street level as the first.
+
+# yksio | yksiö | word | noun | A2.1 | one-room flat, studio
+nuance: Flats are named by their rooms, not counting the kitchen: *yksiö*, *kaksio*, *kolmio*. In advertisements *h* is a room, *k* a kitchen and *kk* a kitchenette.
+forms: genitive = yksiön; partitive = yksiötä; illative = yksiöön
+ex: Muutimme yksiöstä kaksioon. | Me muutettiin yksiöstä kaksioon. | We moved from a one-room flat to a two-room one.
+> typed | Muutimme ___ kaksioon. | yksiöstä | yksiö
+no: yksiöltä = You move out from inside a flat, so it is *-stä*.
+> flip
+
+# hissi | hissi | word | noun | A2.1 | lift
+forms: genitive = hissin; partitive = hissiä; illative = hissiin
+ex: Mennään hissillä. | - | Let’s take the lift.
+> typed | Mennään ___. | hissillä | hissi
+no: hissiin = Good Finnish for stepping into the lift. As a way of getting somewhere it is *-llä*, like *bussilla*.
+
+# parveke | parveke | word | noun | A2.1 | balcony
+nuance: You are on it with *-lla*, and you go out onto it with *-lle*.
+forms: genitive = parvekkeen; partitive = parveketta; illative = parvekkeeseen; gradation = k : kk
+ex: Kasvatan tomaatteja parvekkeella. | Mä kasvatan tomaatteja parvekkeella. | I grow tomatoes on the balcony.
+> typed | Kasvatan tomaatteja ___. | parvekkeella / parvekkeellani | parveke
+no: parvekeella = Before most endings the word is *parvekkee-*, with a long *kk*.
+
+# kylpyhuone | kylpyhuone | word | noun | A2.1 | bathroom
+nuance: Literally ‘bath room’, though most have only a shower. In speech *kylppäri*. The toilet is *vessa* or, on signs, *WC*.
+spoken: kylppäri
+forms: genitive = kylpyhuoneen; partitive = kylpyhuonetta; illative = kylpyhuoneeseen
+ex: Pesukone on kylpyhuoneessa. | Pesukone on kylppärissä. | The washing machine is in the bathroom.
+> typed | Pesukone on ___. | kylpyhuoneessa | kylpyhuone
+no: kylpyhuonessa = *Huone* has a long vowel before most endings: *huonee-*.
+> flip | Missä kylppäri on? | Where’s the bathroom? (informal)
+ex: Missä kylpyhuone on? | Missä kylppäri on? | Where is the bathroom?
+
+# piha | piha | word | noun | A2.1 | yard, courtyard
+nuance: The space around or behind the building, shared in a block of flats. *Pihalla* can also mean simply ‘outdoors’.
+forms: genitive = pihan; partitive = pihaa; illative = pihaan
+ex: Lapset leikkivät pihalla. | Lapset leikkii pihalla. | The children are playing in the yard.
+> typed | Lapset leikkivät ___. | pihalla / pihassa | piha
+no: pihaan = This is the direction, ‘into the yard’, as when a car drives in.
+> flip | Olen ihan pihalla. | I’m completely lost, I have no idea what’s going on (informal).
+ex: Olen ihan pihalla. | Mä oon ihan pihalla. | I’m completely lost.
+
+# varasto | varasto | word | noun | A2.2 | storeroom, storage
+nuance: In a block of flats often in the basement or the attic. *Varastaa*, to steal, comes from another word, *varas*, a thief.
+forms: genitive = varaston; partitive = varastoa; illative = varastoon
+ex: Pyörät ovat varastossa. | Pyörät on varastossa. | The bicycles are in the storeroom.
+> typed | Vien sukset ___. | varastoon | varasto
+no: varastossa = This is where they are already. *Viedä* asks *mihin*.
+ex: Vien sukset varastoon. | Mä vien sukset varastoon. | I’ll take the skis to the storeroom.
+> flip
+
+# pyykki | pyykki | word | noun | A2.1 | laundry, washing
+nuance: Laundry is a mass, so the singular is normal: *pestä pyykkiä*.
+forms: genitive = pyykin; partitive = pyykkiä; illative = pyykkiin; gradation = kk : k
+ex: Pesen pyykkiä sunnuntaisin. | Mä pesen pyykkiä sunnuntaisin. | I do the washing on Sundays.
+> typed | Minulla on paljon ___. | pyykkiä | pyykki
+no: pyykkejä = The plural is also heard, for several loads or items. As a mass the word is singular.
+ex: Minulla on paljon pyykkiä. | Mulla on paljon pyykkiä. | I have a lot of washing to do.
+
+# pyykkitupa | pyykkitupa | word | noun | B1.1 | laundry room
+nuance: Shared by the building. You book a turn, *vuoro*, on a list or online. A *tupa* is the main room of an old farmhouse.
+forms: genitive = pyykkituvan; partitive = pyykkitupaa; illative = pyykkitupaan; gradation = p : v
+ex: Varasin pyykkituvan lauantaiksi. | Mä varasin pyykkituvan lauantaiks. | I booked the laundry room for Saturday.
+> typed | Varasin pyykkituvan ___. | lauantaiksi / lauantaille | lauantai
+is: singular
+no: lauantaina = This is the day on which you made the booking. The day it is booked for is *-ksi*.
+> flip
+
+# saunavuoro | saunavuoro | word | noun | A2.2 | sauna turn
+nuance: Many buildings have one sauna, and a household can book an hour of its own each week. *Lenkkisauna* is a turn open to all the residents.
+forms: genitive = saunavuoron; partitive = saunavuoroa; illative = saunavuoroon
+ex: Meidän saunavuoromme on perjantaisin seitsemältä. | Meiän saunavuoro on perjantaisin seittemältä. | Our sauna turn is at seven on Fridays.
+> typed | Haluaisin varata ___. | saunavuoron | saunavuoro
+form: *saunavuoro*, total object
+no: saunavuoroa = You book the whole turn, so the object is total.
+ex: Haluaisin varata saunavuoron. | Mä haluisin varata saunavuoron. | I’d like to book a sauna turn.
+> flip
+
+# taloyhtio | taloyhtiö | word | noun | B1.1 | housing company
+nuance: The company that owns the building. Those who own a flat hold its shares, and its rules bind tenants as well. In official names it is *asunto-osakeyhtiö*, shortened to *As. Oy*.
+forms: genitive = taloyhtiön; partitive = taloyhtiötä; illative = taloyhtiöön
+ex: Taloyhtiö maksaa remontin. | Taloyhtiö maksaa rempan. | The housing company will pay for the renovation.
+> typed | Kysy siitä ___. | taloyhtiöltä / taloyhtiöstä | taloyhtiö
+no: taloyhtiötä = The one you ask is where the answer comes from: *-ltä*.
+ex: Kysy siitä taloyhtiöltä. | - | Ask the housing company about it.
+> flip
+
+# isannoitsija | isännöitsijä | word | noun | B1.2 | property manager
+nuance: The person or firm that runs the housing company’s affairs, from *isäntä*, master or host. This is not your landlord.
+forms: genitive = isännöitsijän; partitive = isännöitsijää; illative = isännöitsijään
+ex: Isännöitsijä lähetti kirjeen kaikille asukkaille. | - | The property manager sent a letter to all the residents.
+> flip
+> typed | Isännöitsijä lähetti kirjeen kaikille ___. | asukkaille | asukas
+no: asukaille = Before most endings *asukas* is *asukkaa-*, in the plural *asukkai-*, with a long *kk*.
+
+# vuokralainen | vuokralainen | word | noun | A2.2 | tenant
+nuance: The other party is *vuokranantaja*. A subtenant or lodger is *alivuokralainen*.
+spoken: vuokralanen
+forms: genitive = vuokralaisen; partitive = vuokralaista; illative = vuokralaiseen
+ex: Olen vuokralainen, en omistaja. | Mä oon vuokralanen, en omistaja. | I’m a tenant, not an owner.
+> typed | ___ täytyy pitää asunto kunnossa. | vuokralaisen | vuokralainen
+no: vuokralainen = With *täytyy* the person is in the genitive.
+no: vuokralaisten = The plural, ‘tenants’. The gloss has one.
+ex: Vuokralaisen täytyy pitää asunto kunnossa. | - | The tenant has to keep the flat in good order.
+
+# irtisanoa | irtisanoa | word | verb, type 1 | B1.2 | to give notice on, to terminate; to dismiss
+nuance: The object is an agreement or a person: an employee, or a tenant who has to leave. The two parts can also stand apart, above all in speech: *sanoa irti*.
+spoken: sanoa irti
+forms: I, present = irtisanon; I, past = irtisanoin
+ex: Irtisanoin vuokrasopimuksen kirjallisesti. | ~ Mä sanoin vuokrasopimuksen irti kirjallisesti. | I gave written notice on the tenancy.
+> typed | ___ vuokrasopimuksen kirjallisesti. | irtisanoin | irtisanoa, minä
+no: irtisanon = This is the present. The notice has already been given.
+no: sanoin irti = Good Finnish for the same thing. The card asks for the verb as one word.
+> flip
+
+# irtisanomisaika | irtisanomisaika | word | noun | B1.2 | notice period
+nuance: The time an agreement still runs after notice has been given. The same word is used for a home and for a job.
+forms: genitive = irtisanomisajan; partitive = irtisanomisaikaa; illative = irtisanomisaikaan; gradation = k : –
+ex: Kuinka pitkä irtisanomisaika on? | - | How long is the notice period?
+> flip | irtisanomisaika | a notice period
+> typed | Maksan vuokraa ___ loppuun asti. | irtisanomisajan | irtisanomisaika
+no: irtisanomisaikan = In a closed syllable the *k* of *aika* drops, and the *i* is then written *j*: *ajan*.
+ex: Maksan vuokraa irtisanomisajan loppuun asti. | Mä maksan vuokraa irtisanomisajan loppuun asti. | I’ll pay rent until the end of the notice period.
+
+# muuttoilmoitus | muuttoilmoitus | word | noun | B1.1 | notification of a move
+nuance: You tell the population register (*Digi- ja väestötietovirasto*, DVV) and the post where you now live. One online form does both.
+spoken: muuttoilmotus
+forms: genitive = muuttoilmoituksen; partitive = muuttoilmoitusta; illative = muuttoilmoitukseen
+ex: Muista tehdä muuttoilmoitus. | Muista tehä muuttoilmotus. | Remember to report your move.
+> typed | Muista tehdä ___. | muuttoilmoitus | muutto, ilmoitus
+no: muuttoilmoituksen = After an imperative such as *muista* the total object stays in the basic form.
+lemma: muuttoilmoitus
+
+# vuokrankorotus | vuokrankorotus | word | noun | B1.2 | rent increase
+nuance: The verb is *korottaa*, to raise. Before *korotus* the word *vuokra* is in the genitive, as part of the compound.
+forms: genitive = vuokrankorotuksen; partitive = vuokrankorotusta; illative = vuokrankorotukseen
+ex: Sain kirjeen vuokrankorotuksesta. | Mä sain kirjeen vuokrankorotuksesta. | I got a letter about a rent increase.
+> typed | Sain kirjeen ___. | vuokrankorotuksesta | vuokrankorotus
+no: vuokrankorotusta = What a letter is about is in *-sta*.
+> flip | Vuokraa korotetaan keväällä. | The rent will be raised in the spring.
+ex: Vuokraa korotetaan keväällä. | - | The rent will be raised in the spring.
+
+# sahkosopimus | sähkösopimus | word | noun | B1.1 | electricity contract
+nuance: A tenant often makes this contract and is free to choose the seller. The transfer of electricity, *sähkönsiirto*, comes from the local network company and is charged separately.
+forms: genitive = sähkösopimuksen; partitive = sähkösopimusta; illative = sähkösopimukseen
+ex: Tee sähkösopimus ennen muuttoa. | - | Make an electricity contract before you move.
+> typed | Tee sähkösopimus ennen ___. | muuttoa | muutto
+no: muuton = *Ennen* takes the partitive. The genitive goes with *jälkeen*: *muuton jälkeen*.
+
+# kotivakuutus | kotivakuutus | word | noun | B1.1 | home insurance
+nuance: Many tenancy agreements require it. *Vakuutus* is any insurance.
+forms: genitive = kotivakuutuksen; partitive = kotivakuutusta; illative = kotivakuutukseen
+ex: Onko sinulla kotivakuutus? | Onks sulla kotivakuutus? | Do you have home insurance?
+> typed | Minulla ei ole ___. | kotivakuutusta | kotivakuutus
+no: kotivakuutus = After *ei ole* the thing you lack is in the partitive.
+ex: Minulla ei ole kotivakuutusta. | Mulla ei oo kotivakuutusta. | I don’t have home insurance.
+
+# patteri | patteri | word | noun | A2.2 | radiator; battery
+nuance: Context tells which. The precise word for a small battery is *paristo*, and a rechargeable one is *akku*.
+forms: genitive = patterin; partitive = patteria; illative = patteriin
+ex: Patteri on ihan kylmä. | - | The radiator is completely cold.
+> typed | Voisitko laittaa ___ päälle? | patterin | patteri
+form: *patteri*, total object
+no: patteria = Turning it on is one complete act, so the object is total.
+ex: Voisitko laittaa patterin päälle? | Voisitsä laittaa patterin päälle? | Could you turn the radiator on?
+> flip
+
+# hana | hana | word | noun | A2.2 | tap
+nuance: Tap water is *hanavesi* or, more formally, *vesijohtovesi*.
+forms: genitive = hanan; partitive = hanaa; illative = hanaan
+ex: Hana tippuu. | - | The tap is dripping.
+> typed | ___ tulee vain kylmää vettä. | hanasta | hana
+no: hanalta = The water comes from inside the tap, so it is *-sta*.
+ex: Hanasta tulee vain kylmää vettä. | Hanasta tulee vaan kylmää vettä. | Only cold water comes out of the tap.
+> flip | Hana tippuu. | The tap is dripping.
+
+# vuotaa | vuotaa | word | verb, type 1 | B1.1 | to leak
+nuance: Of pipes, roofs and shoes, and also of the body: *nenä vuotaa*, the nose is running, and *haava vuotaa verta*, the wound is bleeding.
+forms: it = vuotaa; it, past = vuoti
+ex: Keittiön hana vuotaa. | - | The kitchen tap leaks.
+> typed | Katto ___ viime talvena. | vuoti | vuotaa
+form: *vuotaa*, it, past
+no: vuosi = This is ‘year’. The verb keeps its *t* in the past.
+ex: Katto vuoti viime talvena. | - | The roof leaked last winter.
+> flip
+
+# viemari | viemäri | word | noun | B1.1 | drain, sewer
+forms: genitive = viemärin; partitive = viemäriä; illative = viemäriin
+ex: Älä kaada rasvaa viemäriin. | - | Don’t pour fat down the drain.
+> flip | Keittiön viemäri on tukossa. | The kitchen drain is blocked.
+ex: Keittiön viemäri on tukossa. | - | The kitchen drain is blocked.
+> typed | Älä kaada rasvaa ___. | viemäriin | viemäri
+no: viemärissä = This is where the fat already is. *Kaataa* here asks *mihin*.
+
+# rikki | rikki | word | adverb | A2.1 | broken
+nuance: Goes with a verb and never changes: *olla rikki*, *mennä rikki*. Before a noun the adjective is *rikkinäinen*.
+ex: Pesukone meni rikki. | - | The washing machine broke.
+> flip
+> typed | Keittiössä on ___ tuoli. | rikkinäinen | rikki
+no: rikki = *Rikki* stands with the verb: *tuoli on rikki*. Before a noun you need the adjective.
+lemma: rikkinäinen
+ex: Keittiössä on rikkinäinen tuoli. | - | There is a broken chair in the kitchen.
+
+# kosteusvaurio | kosteusvaurio | word | noun | B2.1 | moisture damage
+nuance: A word of inspection reports and sale advertisements. The mould that can follow is *home*.
+forms: genitive = kosteusvaurion; partitive = kosteusvauriota; illative = kosteusvaurioon
+ex: Kylpyhuoneen seinässä on kosteusvaurio. | Kylppärin seinässä on kosteusvaurio. | There is moisture damage in the bathroom wall.
+> flip
+> typed | Talosta löytyi ___. | kosteusvaurioita | kosteusvaurio | Moisture damage was found in several places in the building.
+no: kosteusvauriot = This would be all of some known damage. An open number of cases is in the partitive plural.
+no: kosteusvaurio = This would be one case. The gloss has several.
+ex: Talosta löytyi kosteusvaurioita. | - | Moisture damage was found in several places in the building.
+
+# remontti | remontti | word | noun | A2.2 | renovation, repair work
+nuance: Anything from painting a room to a full rebuild. In speech *remppa*.
+spoken: remppa
+forms: genitive = remontin; partitive = remonttia; illative = remonttiin; gradation = tt : t
+ex: Naapurissa on remontti. | Naapurissa on remppa. | They’re having work done next door.
+> flip
+> typed | Olemme tehneet ___ koko kesän. | remonttia | remontti
+no: remontin = This would be a finished job. Something done *koko kesän*, all summer, is not presented as finished.
+ex: Olemme tehneet remonttia koko kesän. | Me ollaan tehty remppaa koko kesän. | We’ve been renovating all summer.
+
+# putkiremontti | putkiremontti | word | noun | B1.2 | pipe renovation
+nuance: The great event in the life of an older block of flats: water pipes and drains are renewed, and the residents often move out for the time. In speech *putkiremppa*.
+spoken: putkiremppa
+forms: genitive = putkiremontin; partitive = putkiremonttia; illative = putkiremonttiin
+ex: Putkiremontti alkaa syksyllä. | Putkiremppa alkaa syksyllä. | The pipe renovation starts in the autumn.
+> flip
+> typed | Muutimme pois ___ ajaksi. | putkiremontin | putkiremontti
+no: putkiremontti = *Ajaksi* is ‘for the time of’, so the word before it is in the genitive.
+ex: Muutimme pois putkiremontin ajaksi. | Me muutettiin pois putkirempan ajaks. | We moved out for the duration of the pipe renovation.
+
+# palovaroitin | palovaroitin | word | noun | B1.1 | smoke alarm
+nuance: Literally ‘fire warner’. Every home must have at least one, and a larger home more. Since 2026 the owner of the building, usually the housing company, has to provide them. Residents should still test them.
+spoken: palovarotin
+forms: genitive = palovaroittimen; partitive = palovaroitinta; illative = palovaroittimeen; gradation = t : tt
+ex: Testaa palovaroitin kerran kuussa. | Testaa palovarotin kerran kuussa. | Test the smoke alarm once a month.
+> typed | Laitoin ___ uuden pariston. | palovaroittimeen | palovaroitin
+no: palovaroitimeen = The stem is *varoittime-*, with a long *tt*.
+ex: Laitoin palovaroittimeen uuden pariston. | Mä laitoin palovarottimeen uuden patterin. | I put a new battery in the smoke alarm.
+> flip
+
+# yleisavain | yleisavain | word | noun | B1.2 | master key
+nuance: A repair request asks whether the maintenance company may let itself in while you are out.
+forms: genitive = yleisavaimen; partitive = yleisavainta; illative = yleisavaimeen
+ex: Saako asuntoon tulla yleisavaimella? | Saaks asuntoon tulla yleisavaimella? | May we enter the flat with the master key?
+> flip | Saako asuntoon tulla yleisavaimella? | May we enter the flat with the master key?
+> typed | Saako asuntoon tulla ___? | yleisavaimella | yleisavain
+no: yleisavaimen kanssa = *Kanssa* is for company. What you use to do something is in *-lla*.
+
+# rappukaytava | rappukäytävä | word | noun | A2.2 | stairwell
+nuance: In speech simply *rappu*, which is also the lettered entrance in an address: *B-rappu*. Official notices say *porrashuone*.
+spoken: rappu
+forms: genitive = rappukäytävän; partitive = rappukäytävää; illative = rappukäytävään
+ex: Rappukäytävässä ei saa tupakoida. | Rapussa ei saa polttaa. | Smoking is not allowed in the stairwell.
+> typed | ___ ei saa tupakoida. | rappukäytävässä | rappukäytävä
+features: SIJAMUOTO=sisaolento NUMBER=singular
+no: rappukäytävään = This is the direction, ‘into the stairwell’.
+> flip | Asumme B-rapussa. | We live in staircase B, through entrance B.
+ex: Asumme B-rapussa. | Me asutaan B-rapussa. | We live in staircase B.
+
+# melu | melu | word | noun | A2.2 | noise
+nuance: Loud and unwelcome. A sound of any kind is *ääni*, and a racket is *meteli*.
+forms: genitive = melun; partitive = melua; illative = meluun
+ex: Yläkerrasta kuuluu melua. | - | There’s noise coming from upstairs.
+> typed | Yläkerrasta kuuluu ___. | melua | melu
+no: melu = With a description, *kova melu* is possible. Noise as such, an amount of it, is in the partitive.
+
+# hairita | häiritä | word | verb, type 5 | B1.1 | to disturb, to bother
+forms: I, present = häiritsen; I, past = häiritsin
+ex: Musiikki häiritsee naapureita. | - | The music disturbs the neighbours.
+> typed | Musiikki häiritsee ___. | naapureita | naapuri
+no: naapurit = *Häiritä* takes the partitive.
+no: naapuria = This is one neighbour. The gloss has several.
+> flip | Anteeksi, häiritsenkö? | Sorry, am I disturbing you?
+ex: Anteeksi, häiritsenkö? | Anteeks, häiritsenks mä? | Sorry, am I disturbing you?
+
+# jarjestyssaannot | järjestyssäännöt | word | noun, plural | B1.2 | house rules
+nuance: The rules of the building, about quiet at night, pets, parking and the like. One rule is *sääntö*.
+forms: genitive = järjestyssääntöjen; partitive = järjestyssääntöjä; illative = järjestyssääntöihin
+ex: Järjestyssäännöt ovat ilmoitustaululla. | Järjestyssäännöt on ilmotustaululla. | The house rules are on the noticeboard.
+> typed | Kaikkien täytyy noudattaa ___. | järjestyssääntöjä | järjestyssäännöt
+no: järjestyssäännöt = *Noudattaa*, to follow, takes the partitive.
+lemma: järjestyssääntö
+ex: Kaikkien täytyy noudattaa järjestyssääntöjä. | - | Everyone has to follow the house rules.
+> flip
+
+# jatekatos | jätekatos | word | noun | B1.2 | bin shelter
+nuance: The roofed place in the yard where the containers stand. The containers are labelled by type of waste.
+forms: genitive = jätekatoksen; partitive = jätekatosta; illative = jätekatokseen
+ex: Vie roskat jätekatokseen. | ~ Vie roskat roskikseen. | Take the rubbish to the bin shelter.
+> typed | Vie roskat ___. | jätekatokseen | jätekatos
+no: jätekatokselle = This takes them up to the shelter, but not into it.
+
+# sekajate | sekajäte | word | noun | B1.1 | mixed waste
+nuance: What is left when the rest has been sorted. The other containers are typically for *biojäte*, *kartonki*, *lasi*, *metalli* and *muovi*.
+forms: genitive = sekajätteen; partitive = sekajätettä; illative = sekajätteeseen; gradation = t : tt
+ex: Tämä kuuluu sekajätteeseen. | Tää kuuluu sekajätteeseen. | This goes in the mixed waste.
+> typed | Tämä kuuluu ___. | sekajätteeseen / sekajätteisiin | sekajäte
+no: sekajätteelle = *Kuulua* with *-lle* is about people: a task or a right is somebody’s. The right place for a thing is *mihin*.
+> flip
+
+# biojate | biojäte | word | noun | B1.1 | organic waste, food waste
+nuance: Peelings, leftovers, coffee grounds. An ordinary plastic bag does not belong with it.
+forms: genitive = biojätteen; partitive = biojätettä; illative = biojätteeseen; gradation = t : tt
+ex: Kahvinporot ovat biojätettä. | Kahvinporot on biojätettä. | Coffee grounds are organic waste.
+> typed | Kahvinporot ovat ___. | biojätettä | biojäte
+no: biojäte = To say what kind of stuff something is, Finnish uses the partitive.
+no: biojätteitä = The plural partitive. Waste as a kind of stuff is singular.
+
+# lajitella | lajitella | word | verb, type 3 | B1.1 | to sort
+nuance: From *laji*, a kind. To recycle is *kierrättää*.
+forms: I, present = lajittelen; I, past = lajittelin; gradation = t : tt
+ex: Lajittelemme jätteet kotona. | Me lajitellaan jätteet kotona. | We sort our waste at home.
+> typed | ___ jätteet kotona. | lajittelemme | lajitella, me
+no: lajitelemme = The basic form has the weak *t*. The personal forms have the long *tt*.
+no: lajitellaan = In speech this goes with *me*. The standard form ends in *-mme*.
+
+# loppusiivous | loppusiivous | word | noun | B1.1 | final clean
+nuance: The thorough cleaning when you move out. If it is not done, its cost can be taken from the deposit. Rented cottages have one too.
+forms: genitive = loppusiivouksen; partitive = loppusiivousta; illative = loppusiivoukseen
+ex: Loppusiivous kuuluu vuokralaiselle. | - | The final clean is the tenant’s job.
+> typed | Loppusiivous kuuluu ___. | vuokralaiselle | vuokralainen
+no: vuokralaiseen = A duty belongs to a person in *-lle*. The illative is for the place where a thing belongs.
+
+# sisaltya | sisältyä | word | verb, type 1 | B1.1 | to be included
+nuance: The part is the subject. Turned round, with the whole as the subject, the verb is *sisältää*: *vuokra sisältää veden*. In speech *kuulua* is usual.
+forms: it = sisältyy; it, past = sisältyi
+ex: Vesi sisältyy vuokraan. | ~ Vesi kuuluu vuokraan. | Water is included in the rent.
+> typed | Vesi sisältyy ___. | vuokraan | vuokra
+no: vuokrassa = English says ‘in’, but *sisältyä* asks *mihin*.
+> flip | Sisältyykö sähkö vuokraan? | Is electricity included in the rent?
+ex: Sisältyykö sähkö vuokraan? | ~ Kuuluuks sähkö vuokraan? | Is electricity included in the rent?
+
+# vapautua | vapautua | word | verb, type 1 | B1.2 | to become free, to become available
+nuance: From *vapaa*, free. Used of flats, seats, tables and jobs, and of people who are released.
+forms: it = vapautuu; it, past = vapautui
+ex: Asunto vapautuu kesäkuun alussa. | Kämppä vapautuu kesäkuun alussa. | The flat becomes available at the beginning of June.
+> typed | Asunto vapautuu kesäkuun ___. | alussa | alku
+no: alkussa = The *k* of *alku* disappears in a closed syllable.
+no: alusta = Good Finnish, ‘from the beginning of June on’. The gloss says at the beginning.
+> flip
+
+# vesikatko | vesikatko | word | noun | B1.2 | water cut
+nuance: Usually announced by a note on the door downstairs. A power cut is *sähkökatko*.
+forms: genitive = vesikatkon; partitive = vesikatkoa; illative = vesikatkoon
+ex: Talossa on tänään vesikatko. | - | The water is off in the building today.
+> flip
+> typed | Ota vettä talteen ___ varten. | vesikatkoa | vesikatko
+no: vesikatkon = *Varten* takes the partitive. The genitive goes with *takia* and *vuoksi*, because of.
+ex: Ota vettä talteen vesikatkoa varten. | - | Put some water aside for the water cut.
+
+# asuntonaytto | asuntonäyttö | word | noun | B1.1 | flat viewing
+nuance: Often only *näyttö*. The same word is a computer screen.
+forms: genitive = asuntonäytön; partitive = asuntonäyttöä; illative = asuntonäyttöön; gradation = tt : t
+ex: Menemme tiistaina asuntonäyttöön. | Me mennään tiistaina asuntonäyttöön. | We’re going to a flat viewing on Tuesday.
+> typed | Menemme tiistaina ___. | asuntonäyttöön | asuntonäyttö
+no: asuntonäytöön = The illative keeps the long *tt*.
+
+# avaimet-jaivat | Avaimet jäivät sisälle | phrase | - | A2.2 | I’ve locked myself out
+nuance: Literally ‘the keys stayed inside’. The keys are the subject, so nobody is blamed. The maintenance company can usually open the door.
+spoken: Avaimet jäi sisälle
+ex: Avaimet jäivät sisälle. | Avaimet jäi sisälle. | The keys got left inside.
+> flip
+> typed | Avaimet ___ sisälle. | jäivät | jäädä
+no: jäi = Right in speech. In the standard language a plural subject takes *-vät*.
+no: jättivät = This is from *jättää*, to leave something behind. The keys themselves stayed: *jäädä*.
+
+# ei-toimi | ei toimi | phrase | - | A2.1 | doesn’t work
+nuance: The verb is *toimia*, to function. A sign on a machine or a lift says *epäkunnossa*, out of order.
+ex: Avain ei toimi. | - | The key doesn’t work.
+> typed | Avain ei ___. | toimi | toimia
+is: imperative
+form: *toimia*, negative form
+no: toimii = After *ei* the verb loses its personal ending.
+> flip | Hissi on epäkunnossa. | The lift is out of order.
+ex: Hissi on epäkunnossa. | ~ Hissi on rikki. | The lift is out of order.
+
+# ei-mainoksia | Ei mainoksia | phrase | - | A2.2 | No junk mail
+nuance: The usual note on a letterbox or a door. It is short for something like ‘advertisements are not wanted’, hence the partitive.
+ex: Ei mainoksia, kiitos. | - | No junk mail, please.
+> typed | Ei ___, kiitos. | mainoksia | mainos
+no: mainosta = This is a single advertisement. The note is about all of them, so it is plural.
+no: mainokset = After *ei* the thing is in the partitive.
+> flip
+
+# voinko-katsoa | Voinko tulla katsomaan asuntoa? | phrase | - | A2.2 | Can I come and see the flat?
+nuance: For a message to a landlord. *Voisinko* is a little softer.
+spoken: Voinks mä tulla kattoon kämppää?
+ex: Voinko tulla katsomaan asuntoa? | Voinks mä tulla kattoon kämppää? | Can I come and see the flat?
+> typed | Voinko tulla ___ asuntoa? | katsomaan | katsoa
+no: katsoa = *Tulla* and *mennä* take the *-maan* form for what you come or go to do.
+
+# lemmikkeja | Saako asunnossa pitää lemmikkejä? | phrase | - | B1.1 | Are pets allowed in the flat?
+nuance: *Saako* with no person asks whether something is allowed at all.
+spoken: Saaks asunnossa pitää lemmikkejä?
+ex: Saako asunnossa pitää lemmikkejä? | Saaks asunnossa pitää lemmikkejä? | Are pets allowed in the flat?
+> typed | Saako asunnossa pitää ___? | lemmikkejä | lemmikki
+no: lemmikit = *Pitää*, to keep animals, takes the partitive.
+no: lemmikkiä = This is one pet. The gloss has the plural.
+> flip
+
+# ilmoittaa-viasta | ilmoittaa viasta | phrase | - | B1.1 | to report a fault
+nuance: What it is about takes *-sta*, and the one you tell takes *-lle*. *Vika* loses its *k*: *vian*, *viasta*.
+spoken: ilmottaa viasta
+ex: Ilmoitin viasta huoltoyhtiölle. | Mä ilmotin viasta huoltoyhtiölle. | I reported the fault to the maintenance company.
+> typed | Ilmoitin viasta ___. | huoltoyhtiölle / huoltoyhtiöön | huoltoyhtiö
+no: huoltoyhtiön = The one you tell is not an object. A person or firm you inform takes *-lle*.
+> flip
+
+# toistaiseksi-voimassa | toistaiseksi voimassa oleva | phrase | - | B1.2 | open-ended, valid until further notice
+nuance: Of agreements, for a home as well as a job. *Toistaiseksi* alone is ‘for the time being’. The opposite is *määräaikainen*.
+spoken: toistaseks voimassa oleva
+ex: Vuokrasopimus on voimassa toistaiseksi. | Vuokrasopimus on voimassa toistaseks. | The tenancy agreement is open-ended.
+> typed | Vuokrasopimus on ___ toistaiseksi. | voimassa | voima
+lemma: voima
+features: SIJAMUOTO=sisaolento NUMBER=singular
+no: voimissa = This is about strength, as in *hyvissä voimissa*, in good shape. An agreement is *voimassa*.
+> flip
+
+# kuun-loppuun | kuun loppuun mennessä | phrase | - | B1.1 | by the end of the month
+nuance: *Mennessä* after the illative gives the latest time. A bill says *eräpäivään mennessä*, by the due date.
+ex: Maksa vuokra kuun loppuun mennessä. | - | Pay the rent by the end of the month.
+> typed | Maksa vuokra kuun ___ mennessä. | loppuun | loppu
+no: lopussa = This is ‘at the end’. With *mennessä* the time is in the illative.
+> flip
+
+# musiikki-pienemmalle | Voisitko laittaa musiikin pienemmälle? | phrase | - | B1.1 | Could you turn the music down?
+nuance: Volume and heat go ‘onto smaller’: *pienemmälle*. Up is *kovemmalle*.
+spoken: Voisitsä laittaa musiikin pienemmälle?
+ex: Voisitko laittaa musiikin pienemmälle? | Voisitsä laittaa musiikin pienemmälle? | Could you turn the music down?
+> typed | Voisitko laittaa musiikin ___? | pienemmälle | pieni
+no: pienemmäksi = Good Finnish too, above all with *säätää* and *ääni*. The card asks for the everyday phrase, *pienemmälle*.
+no: pienelle = This sets it low. The request is for lower than now, so the comparative is needed.
+> flip

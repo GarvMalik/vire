@@ -1,0 +1,1102 @@
+{
+  "key": "fi.spoken.endings",
+  "domain": "spoken",
+  "title": "Sounds dropped at the end of a word",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Speech wears words down from the end. Which sound goes depends on the ending, and the patterns are few: *viisi* loses its *-i*, *tullut* its *-t*, *niin* its *-n*, and for some speakers *talossa* its *-a*. The first three are heard nearly everywhere. The last one is a matter of region and habit, so learn to hear it before you use it.",
+    "sections": [
+      {
+        "heading": "Heard nearly everywhere",
+        "text": "A final *-i* often goes after *s*: in *uusi*, *viisi* and *miksi*, in the case ending *-ksi*, and in past forms such as *putosi*, *putos*. Words of two short syllables, such as *vesi* and *käsi*, keep it. The participle in *-nut* or *-nyt* loses its *-t*, and the little words *niin* and *kun* lose their *-n*.",
+        "examples": [
+          {
+            "standard": "Olen ollut väsynyt koko viikon.",
+            "spoken": "Mä oon ollu väsyny koko viikon.",
+            "regional": null,
+            "gloss": "I’ve been tired all week."
+          },
+          {
+            "standard": "Sinulla on uusi puhelin.",
+            "spoken": "Sulla on uus puhelin.",
+            "regional": null,
+            "gloss": "You have a new phone."
+          }
+        ],
+        "table": {
+          "caption": "What goes, and where",
+          "columns": [
+            {
+              "title": "Lost sound",
+              "lang": "en"
+            },
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "i after s",
+              "viisi",
+              "viis",
+              "five"
+            ],
+            [
+              "i after s",
+              "uusi",
+              "uus",
+              "new"
+            ],
+            [
+              "i of -ksi",
+              "suomeksi",
+              "suomeks",
+              "in Finnish"
+            ],
+            [
+              "t of the participle",
+              "tullut",
+              "tullu",
+              "come"
+            ],
+            [
+              "t of the participle",
+              "väsynyt",
+              "väsyny",
+              "tired"
+            ],
+            [
+              "n of a small word",
+              "niin",
+              "nii",
+              "so, yes"
+            ],
+            [
+              "n of a small word",
+              "kun",
+              "ku",
+              "when"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Heard more in the south: talos, tääl, mul",
+        "text": "The cases in *-ssa*, *-sta*, *-lla* and *-lta* can lose their last vowel, and a double *ss* or *ll* is then short. This is typical of Helsinki, and of the older dialects of the southwest and southeast. In Tampere the short forms occur beside the full ones. The full ending is good spoken Finnish anywhere: *mä asun täällä* is already casual because of the *mä*. This course writes the full endings and accepts the short ones.",
+        "examples": [
+          {
+            "standard": "Onko täällä joku?",
+            "spoken": "Onks tääl joku?",
+            "regional": null,
+            "gloss": "Is anyone here?"
+          }
+        ],
+        "table": {
+          "caption": "Local cases with and without the last vowel",
+          "columns": [
+            {
+              "title": "Full",
+              "lang": "fi"
+            },
+            {
+              "title": "Short",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "talossa",
+              "talos",
+              "in the house"
+            ],
+            [
+              "kaupasta",
+              "kaupast",
+              "from the shop"
+            ],
+            [
+              "täällä",
+              "tääl",
+              "here"
+            ],
+            [
+              "minulla",
+              "mul",
+              "at me, I have"
+            ],
+            [
+              "siitä",
+              "siit",
+              "about it, from it"
+            ],
+            [
+              "vielä",
+              "viel",
+              "still, yet"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What stays",
+        "text": "Some final sounds carry too much meaning to go. The *-t* of the plural stays, *avaimet*, and so does the *-t* of ‘you’, *sä meet*, except before *-ks*. The ‘to’ endings keep their vowels: *mulle*, *taloon*.",
+        "examples": [
+          {
+            "standard": "Laitat avaimet aina väärään paikkaan.",
+            "spoken": "Sä laitat avaimet aina väärään paikkaan.",
+            "regional": null,
+            "gloss": "You always put the keys in the wrong place."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.vowels",
+        "why": "There the change is inside the word or merges two vowels, as in *punanen* and *kauhee*."
+      },
+      {
+        "key": "fi.spoken.questions",
+        "why": "The *-ks* of *onks* comes from *-kos*, the question ending with the particle *-s*. The *-ks* of *suomeks* comes from *-ksi*."
+      },
+      {
+        "key": "fi.nouns.inner-cases",
+        "why": "The case itself does not change. *Talos* is still the ‘in’ form of *talo*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.endings.uus",
+      "kind": "word",
+      "lemma": "uusi",
+      "pos": "adjective",
+      "cefr": "A2.1",
+      "gloss": "new",
+      "detail": {
+        "nuance": "The other forms are the same as in writing: *uuden*, *uutta*, *uudet*.",
+        "spoken": "uus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "uuden"
+          },
+          {
+            "label": "partitive",
+            "form": "uutta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Meillä on uusi naapuri.",
+            "spoken": "Meillä on uus naapuri.",
+            "regional": null,
+            "gloss": "We have a new neighbour."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Meillä on ___ naapuri.",
+            "cue": "uusi",
+            "gloss": "We have a new neighbour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uus",
+            "register": "spoken",
+            "accept": [
+              "uus"
+            ],
+            "reject": [
+              {
+                "text": "uusi",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*uusi*, spoken",
+            "note": {
+              "text": "The *-i* goes after *s*: *uus*, *viis*, *kuus*. Words of two short syllables, such as *vesi* and *käsi*, keep theirs.",
+              "contrast": {
+                "a": "uusi",
+                "aGloss": "standard",
+                "b": "uus",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meillä on uusi naapuri.",
+                "spoken": "Meillä on uus naapuri.",
+                "regional": null,
+                "gloss": "We have a new neighbour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.viis",
+      "kind": "word",
+      "lemma": "viisi",
+      "pos": "number",
+      "cefr": "A2.1",
+      "gloss": "five",
+      "detail": {
+        "nuance": "*Kuusi*, ‘six’, works the same way, *kuus*. The tree *kuusi*, a spruce, keeps its *-i*.",
+        "spoken": "viis",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on viisi.",
+            "spoken": "Kello on viis.",
+            "regional": null,
+            "gloss": "It’s five o’clock."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Kello on ___.",
+            "cue": "viisi",
+            "gloss": "It’s five o’clock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viis",
+            "register": "spoken",
+            "accept": [
+              "viis"
+            ],
+            "reject": [
+              {
+                "text": "viisi",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*viisi*, spoken",
+            "note": {
+              "text": "*Yksi*, *kaksi*, *viisi* and *kuusi* all lose the *-i* in speech.",
+              "contrast": {
+                "a": "viisi",
+                "aGloss": "standard",
+                "b": "viis",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on viisi.",
+                "spoken": "Kello on viis.",
+                "regional": null,
+                "gloss": "It’s five o’clock."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.suomeks",
+      "kind": "concept",
+      "lemma": "suomi",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "the ending -ksi in speech",
+      "detail": {
+        "nuance": "The question below is one of the most useful in a learner’s day.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mitä tämä on suomeksi?",
+            "spoken": "Mitä tää on suomeks?",
+            "regional": null,
+            "gloss": "What is this in Finnish?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mitä tää on ___?",
+            "cue": "suomi",
+            "gloss": "What is this in Finnish?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suomeks",
+            "register": "spoken",
+            "accept": [
+              "suomeks"
+            ],
+            "reject": [
+              {
+                "text": "suomeksi",
+                "reason": "This is the standard form, also heard in speech. The card asks for the short one."
+              },
+              {
+                "text": "suomessa",
+                "reason": "This is ‘in Finland’, the country. For the language in this question the ending is *-ksi*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*suomi*, translative, spoken",
+            "note": {
+              "text": "*-ksi* becomes *-ks*: *suomeks*, *englanniks*, *valmiiks*.",
+              "contrast": {
+                "a": "suomeksi",
+                "aGloss": "standard",
+                "b": "suomeks",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä tämä on suomeksi?",
+                "spoken": "Mitä tää on suomeks?",
+                "regional": null,
+                "gloss": "What is this in Finnish?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.tullu",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "the participle in speech",
+      "detail": {
+        "nuance": "*Ollu*, *menny*, *käyny*, *syöny* and *tehny* are among the ones you will hear daily.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän ei ole vielä tullut.",
+            "spoken": "Se ei oo vielä tullu.",
+            "regional": null,
+            "gloss": "He or she hasn’t come yet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Se ei oo vielä ___.",
+            "cue": "tulla",
+            "gloss": "He or she hasn’t come yet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tullu",
+            "register": "spoken",
+            "accept": [
+              "tullu"
+            ],
+            "reject": [
+              {
+                "text": "tullut",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "tulee",
+                "reason": "After *ei oo* the verb is in the participle."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*tulla*, participle, spoken",
+            "note": {
+              "text": "The participle in *-nut*, *-nyt*, *-lut* and so on drops its *-t* in speech.",
+              "contrast": {
+                "a": "tullut",
+                "aGloss": "standard",
+                "b": "tullu",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän ei ole vielä tullut.",
+                "spoken": "Se ei oo vielä tullu.",
+                "regional": null,
+                "gloss": "He or she hasn’t come yet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä oon tosi ___.",
+            "cue": "väsynyt",
+            "gloss": "I’m really tired."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väsyny",
+            "register": "spoken",
+            "accept": [
+              "väsyny"
+            ],
+            "reject": [
+              {
+                "text": "väsynyt",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*väsynyt*, spoken",
+            "note": {
+              "text": "*Väsynyt* is a participle too, from *väsyä*, although English sees an adjective.",
+              "contrast": {
+                "a": "väsynyt",
+                "aGloss": "standard",
+                "b": "väsyny",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen todella väsynyt.",
+                "spoken": "Mä oon tosi väsyny.",
+                "regional": null,
+                "gloss": "I’m really tired."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.nii",
+      "kind": "word",
+      "lemma": "niin",
+      "pos": "particle",
+      "cefr": "A2.1",
+      "gloss": "so; yes, right",
+      "detail": {
+        "nuance": null,
+        "spoken": "nii",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Se on niin kallis.",
+            "spoken": "Se on nii kallis.",
+            "regional": null,
+            "gloss": "It’s so expensive."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Se on ___ kallis.",
+            "cue": "n…",
+            "gloss": "It’s so expensive."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nii",
+            "register": "spoken",
+            "accept": [
+              "nii",
+              "niin"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*niin*, spoken",
+            "note": {
+              "text": "The *-n* of *niin* is weak in speech and often not heard. Writing keeps it, and many people keep it in messages too.",
+              "contrast": {
+                "a": "niin",
+                "aGloss": "standard",
+                "b": "nii",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se on niin kallis.",
+                "spoken": "Se on nii kallis.",
+                "regional": null,
+                "gloss": "It’s so expensive."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.ku",
+      "kind": "word",
+      "lemma": "kun",
+      "pos": "conjunction",
+      "cefr": "A2.1",
+      "gloss": "when",
+      "detail": {
+        "nuance": "*Ku* also stands for *kuin*, ‘than’, and often means ‘because’. The sentence tells which.",
+        "spoken": "ku",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitan, kun olen kotona.",
+            "spoken": "Mä soitan, ku mä oon kotona.",
+            "regional": null,
+            "gloss": "I’ll ring when I’m at home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä soitan, ___ mä oon kotona.",
+            "cue": "k…",
+            "gloss": "I’ll ring when I’m at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ku",
+            "register": "spoken",
+            "accept": [
+              "ku",
+              "kun"
+            ],
+            "reject": [
+              {
+                "text": "koska",
+                "reason": "As a joining word this is ‘because’."
+              },
+              {
+                "text": "kuin",
+                "reason": "This is ‘than’ or ‘as’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kun*, spoken",
+            "note": {
+              "text": "*Kun* and *kuin* can both sound like *ku*. In writing they stay apart.",
+              "contrast": {
+                "a": "kun",
+                "aGloss": "when",
+                "b": "kuin",
+                "bGloss": "than"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan, kun olen kotona.",
+                "spoken": "Mä soitan, ku mä oon kotona.",
+                "regional": null,
+                "gloss": "I’ll ring when I’m at home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.talos",
+      "kind": "concept",
+      "lemma": "talo",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "in the house, short form",
+      "detail": {
+        "nuance": "*Talos* is typical of Helsinki. *Talossa* is spoken Finnish as well.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asun tässä talossa.",
+            "spoken": "Mä asun tässä talossa.",
+            "regional": null,
+            "gloss": "I live in this building."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Mä asun täs talos.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Asun tässä talossa.",
+            "accept": [
+              "Asun tässä talossa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Both words have lost the *-sa* of *-ssa*. The *-s* that is left still says ‘in’.",
+              "contrast": {
+                "a": "talos",
+                "aGloss": "in the house",
+                "b": "talo",
+                "bGloss": "a house"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asun tässä talossa.",
+                "spoken": "Mä asun täs talos.",
+                "regional": null,
+                "gloss": "I live in this building."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Me asutaan tossa ___.",
+            "cue": "talo",
+            "gloss": "We live in that building."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "talossa",
+            "register": "spoken",
+            "accept": [
+              "talossa",
+              "talos"
+            ],
+            "reject": [
+              {
+                "text": "talo",
+                "reason": "Without an ending this is ‘house’. *Tossa* shows that the noun needs the ‘in’ form."
+              },
+              {
+                "text": "talon",
+                "reason": "This is ‘of the house’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*talo*, inessive",
+            "note": {
+              "text": "*Talossa* and *talos* are the same case. The short one is typical of the south, and the full one is at home everywhere.",
+              "contrast": {
+                "a": "talossa",
+                "aGloss": "everywhere",
+                "b": "talos",
+                "bGloss": "the south above all",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asumme tuossa talossa.",
+                "spoken": "Me asutaan tossa talossa.",
+                "regional": null,
+                "gloss": "We live in that building."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.taal",
+      "kind": "word",
+      "lemma": "täällä",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "here",
+      "detail": {
+        "nuance": "*Siel* is *siellä*, ‘there’, and *tuol* is *tuolla*, ‘over there’.",
+        "spoken": "täällä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä on kylmä.",
+            "spoken": "Täällä on kylmä.",
+            "regional": null,
+            "gloss": "It’s cold here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the standard form",
+            "text": "___ on kylmä.",
+            "cue": "tääl",
+            "gloss": "It’s cold here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "täällä",
+            "accept": [
+              "täällä"
+            ],
+            "reject": [
+              {
+                "text": "täälä",
+                "reason": "One *l* before the final vowel is a regional form. Standard writing has *ll*."
+              },
+              {
+                "text": "tällä",
+                "reason": "This is ‘on this’, a form of *tämä*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*täällä*",
+            "note": {
+              "text": "Give the last vowel back and the *l* is double again: *tääl*, *täällä*.",
+              "contrast": {
+                "a": "tääl",
+                "aGloss": "spoken, southern",
+                "b": "täällä",
+                "bGloss": "spoken and written",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä on kylmä.",
+                "spoken": "Täällä on kylmä.",
+                "regional": null,
+                "gloss": "It’s cold here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.mul",
+      "kind": "concept",
+      "lemma": "minä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "I have, short form",
+      "detail": {
+        "nuance": "*Sul* is *sinulla* and *meil* is *meillä*, in the same way.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on nälkä.",
+            "spoken": "Mulla on nälkä.",
+            "regional": null,
+            "gloss": "I’m hungry."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Mul on kiire.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla on kiire.",
+            "accept": [
+              "Minulla on kiire."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In most spoken Finnish *minulla* is shortened to *mulla*. The south often drops the last vowel as well, *mul*.",
+              "contrast": {
+                "a": "mulla",
+                "aGloss": "widespread",
+                "b": "mul",
+                "bGloss": "the south above all",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kiire.",
+                "spoken": "Mul on kiire.",
+                "regional": null,
+                "gloss": "I’m in a hurry."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ on nälkä.",
+            "cue": "minä",
+            "gloss": "I’m hungry."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mulla",
+            "register": "spoken",
+            "accept": [
+              "mulla",
+              "mul"
+            ],
+            "reject": [
+              {
+                "text": "minulla",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "mun",
+                "reason": "This is ‘my’. The one who has something is in the *-lla* form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*minä*, adessive, spoken",
+            "note": {
+              "text": "*Mulla* and *mul* are the same word. The model answer is the fuller one.",
+              "contrast": {
+                "a": "Mulla on koira.",
+                "aGloss": "I have a dog.",
+                "b": "Mun koira nukkuu.",
+                "bGloss": "My dog is sleeping."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on nälkä.",
+                "spoken": "Mulla on nälkä.",
+                "regional": null,
+                "gloss": "I’m hungry."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.avaimet",
+      "kind": "concept",
+      "lemma": "avain",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "an ending that stays",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avaimet ovat takin taskussa.",
+            "spoken": "Avaimet on takin taskussa.",
+            "regional": null,
+            "gloss": "The keys are in the coat pocket."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ on takin taskussa.",
+            "cue": "avain",
+            "gloss": "The keys are in the coat pocket."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avaimet",
+            "register": "spoken",
+            "accept": [
+              "avaimet"
+            ],
+            "reject": [
+              {
+                "text": "avaime",
+                "reason": "The *-t* of the plural is not dropped. It is the *-t* of the participle that goes."
+              },
+              {
+                "text": "avain",
+                "reason": "This is one key. The gloss has several."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*avain*, t-plural",
+            "note": {
+              "text": "In speech the verb is singular, *on*, but the noun keeps its plural *-t*. Without it nothing would say that there are several.",
+              "contrast": {
+                "a": "Avain on taskussa.",
+                "aGloss": "The key is in the pocket.",
+                "b": "Avaimet on taskussa.",
+                "bGloss": "The keys are in the pocket."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avaimet ovat takin taskussa.",
+                "spoken": "Avaimet on takin taskussa.",
+                "regional": null,
+                "gloss": "The keys are in the coat pocket."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

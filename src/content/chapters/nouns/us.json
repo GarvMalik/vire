@@ -1,0 +1,1158 @@
+{
+  "key": "fi.nouns.us",
+  "domain": "nouns",
+  "title": "Words in -us and -ys",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "Words in *-us* and *-ys* look alike in the dictionary and are two groups underneath. *Kysymys*, ‘question’, has the stem *kysymykse-*, and *sairaus*, ‘illness’, has *sairaude-*. The origin of the word usually tells them apart. An act or its result, made from a verb, has *-kse-*. A quality, made from an adjective, has *-de-*.",
+    "sections": [
+      {
+        "heading": "Two stems behind one ending",
+        "text": "Ask where the word comes from. *Vastaus* is from *vastata*, ‘to answer’, and *kokous* belongs with *kokoontua*, ‘to meet’, so they have *-kse-*. *Sairaus* is from *sairas*, ‘ill’, and *korkeus* from *korkea*, ‘high’, so they have *-de-*. Words in *-uus* and *-yys*, with a long vowel, are of the second kind: *mahdollisuus*, *ystävyys*. Words made from other nouns go both ways: *sormus*, ‘ring’, has *-kse-*, *lapsuus*, ‘childhood’, has *-de-*.",
+        "examples": [
+          {
+            "standard": "En ole saanut vastausta.",
+            "spoken": "En mä oo saanu vastausta.",
+            "regional": null,
+            "gloss": "I haven’t had an answer."
+          },
+          {
+            "standard": "Laulu kertoo rakkaudesta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The song is about love."
+          }
+        ],
+        "table": {
+          "caption": "The two groups side by side",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "kysymys",
+              "lang": "fi"
+            },
+            {
+              "title": "vastaus",
+              "lang": "fi"
+            },
+            {
+              "title": "sairaus",
+              "lang": "fi"
+            },
+            {
+              "title": "oikeus",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "kysymys",
+              "vastaus",
+              "sairaus",
+              "oikeus"
+            ],
+            [
+              "genitive",
+              "kysymykse|n",
+              "vastaukse|n",
+              "sairaude|n",
+              "oikeude|n"
+            ],
+            [
+              "partitive",
+              "kysymys|tä",
+              "vastaus|ta",
+              "sairaut|ta",
+              "oikeut|ta"
+            ],
+            [
+              "inessive",
+              "kysymykse|ssä",
+              "vastaukse|ssa",
+              "sairaude|ssa",
+              "oikeude|ssa"
+            ],
+            [
+              "illative",
+              "kysymykse|en",
+              "vastaukse|en",
+              "sairaute|en",
+              "oikeute|en"
+            ],
+            [
+              "t-plural",
+              "kysymykse|t",
+              "vastaukse|t",
+              "sairaude|t",
+              "oikeude|t"
+            ],
+            [
+              "plural partitive",
+              "kysymyksi|ä",
+              "vastauksi|a",
+              "sairauksi|a",
+              "oikeuksi|a"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where they meet",
+        "text": "In the plural the second group also has *-ks-* before the plural *i*: *sairauksia*, *mahdollisuuksissa*. Only the *t*-plural keeps the *d*: *sairaudet*. So a plural form such as *oikeuksia* does not tell you which group the word is in, while the partitive singular always does: *-sta* or *-stä* in the first, *-tta* or *-ttä* in the second.",
+        "examples": [
+          {
+            "standard": "Täällä on paljon mahdollisuuksia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are a lot of opportunities here."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.nouns.old-new-i",
+        "why": "*Sairaus : sairauden : sairautta* changes like *uusi : uuden : uutta*. Both have an old *t*."
+      },
+      {
+        "key": "fi.nouns.as-ton-in",
+        "why": "*Vieras* also ends in *s*, but there the *s* only disappears: *vieraan*."
+      },
+      {
+        "key": "fi.nouns.comparison",
+        "why": "*Pituus*, ‘length’, is a noun beside the adjective *pitkä*, not a form of it."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.us.kysymys",
+      "kind": "word",
+      "lemma": "kysymys",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "question",
+      "detail": {
+        "nuance": "From *kysyä*, ‘to ask’. *Mistä on kysymys?* is ‘what is it about?’.",
+        "spoken": "kysymys",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kysymyksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kysymystä"
+          },
+          {
+            "label": "illative",
+            "form": "kysymykseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on kaksi kysymystä.",
+            "spoken": "Mulla on kaks kysymystä.",
+            "regional": null,
+            "gloss": "I have two questions."
+          },
+          {
+            "standard": "Vastaa kysymykseen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Answer the question."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on kaksi ___.",
+            "cue": "kysymys",
+            "gloss": "I have two questions."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kysymystä",
+            "accept": [
+              "kysymystä"
+            ],
+            "reject": [
+              {
+                "text": "kysymyttä",
+                "reason": "That would be the *sairautta* kind. *Kysymys* is from a verb and keeps its *s*."
+              },
+              {
+                "text": "kysymykset",
+                "reason": "After a number the noun is in the partitive singular."
+              }
+            ],
+            "lemma": "kysymys",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kysymys*, partitive",
+            "note": {
+              "text": "In the *-kse-* group the partitive adds *-ta* or *-tä* to the dictionary form.",
+              "contrast": {
+                "a": "kysymys : kysymystä",
+                "aGloss": "from a verb",
+                "b": "sairaus : sairautta",
+                "bGloss": "from an adjective",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kaksi kysymystä.",
+                "spoken": "Mulla on kaks kysymystä.",
+                "regional": null,
+                "gloss": "I have two questions."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vastaa ___.",
+            "cue": "kysymys",
+            "gloss": "Answer the question."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kysymykseen",
+            "accept": [
+              "kysymykseen"
+            ],
+            "reject": [
+              {
+                "text": "kysymyseen",
+                "reason": "Before the endings the stem has *-kse-*."
+              },
+              {
+                "text": "kysymyksen",
+                "reason": "This is the genitive. The illative has a long *ee*."
+              }
+            ],
+            "lemma": "kysymys",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kysymys*, illative",
+            "note": {
+              "text": "*Vastata* asks *mihin*: you answer ‘into’ a question.",
+              "contrast": {
+                "a": "kysymykseen",
+                "aGloss": "to the question",
+                "b": "kysymyksiin",
+                "bGloss": "to the questions"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vastaa kysymykseen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Answer the question."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.vastaus",
+      "kind": "word",
+      "lemma": "vastaus",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "answer",
+      "detail": {
+        "nuance": "The answer to something is in the illative: *vastaus kysymykseen*.",
+        "spoken": "vastaus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vastauksen"
+          },
+          {
+            "label": "partitive",
+            "form": "vastausta"
+          },
+          {
+            "label": "illative",
+            "form": "vastaukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En ole saanut vastausta.",
+            "spoken": "En mä oo saanu vastausta.",
+            "regional": null,
+            "gloss": "I haven’t had an answer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ole saanut ___.",
+            "cue": "vastaus",
+            "gloss": "I haven’t had an answer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vastausta",
+            "accept": [
+              "vastausta"
+            ],
+            "reject": [
+              {
+                "text": "vastautta",
+                "reason": "This word is from the verb *vastata*, so it keeps its *s*."
+              },
+              {
+                "text": "vastauksen",
+                "reason": "A negative sentence has its object in the partitive."
+              }
+            ],
+            "lemma": "vastaus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vastaus*, partitive",
+            "note": {
+              "text": "*Vastaus* and *sairaus* end alike, and only their origin separates them.",
+              "contrast": {
+                "a": "vastausta",
+                "aGloss": "from *vastata*",
+                "b": "sairautta",
+                "bGloss": "from *sairas*",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ole saanut vastausta.",
+                "spoken": "En mä oo saanu vastausta.",
+                "regional": null,
+                "gloss": "I haven’t had an answer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.kokous",
+      "kind": "word",
+      "lemma": "kokous",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "meeting",
+      "detail": {
+        "nuance": "An arranged meeting at work or in a club. Meeting a friend is *tapaaminen*.",
+        "spoken": "kokous",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kokouksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kokousta"
+          },
+          {
+            "label": "illative",
+            "form": "kokoukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Olen kokouksessa kahteen asti.",
+            "spoken": "Mä oon kokouksessa kahteen asti.",
+            "regional": null,
+            "gloss": "I’m in a meeting until two."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen ___ kahteen asti.",
+            "cue": "kokous",
+            "gloss": "I’m in a meeting until two."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kokouksessa",
+            "accept": [
+              "kokouksessa"
+            ],
+            "reject": [
+              {
+                "text": "kokoudessa",
+                "reason": "*Kokous* is an event, from a verb, so the stem has *-kse-*."
+              },
+              {
+                "text": "kokoussa",
+                "reason": "No ending can go straight on the *s* except the *-ta* of the partitive."
+              }
+            ],
+            "lemma": "kokous",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kokous*, inessive",
+            "note": {
+              "text": "Events and results have *-kse-*: *kokouksessa*, *kokoukseen*, *kokouksesta*.",
+              "contrast": {
+                "a": "kokouksessa",
+                "aGloss": "in a meeting",
+                "b": "kokoukseen",
+                "bGloss": "to a meeting"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen kokouksessa kahteen asti.",
+                "spoken": "Mä oon kokouksessa kahteen asti.",
+                "regional": null,
+                "gloss": "I’m in a meeting until two."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.rakennus",
+      "kind": "word",
+      "lemma": "rakennus",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "building",
+      "detail": {
+        "nuance": "From *rakentaa*, ‘to build’. A house to live in is *talo*.",
+        "spoken": "rakennus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rakennuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "rakennusta"
+          },
+          {
+            "label": "illative",
+            "form": "rakennukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vanhat rakennukset puretaan.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The old buildings will be demolished."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vanhat ___ puretaan.",
+            "cue": "rakennus",
+            "gloss": "The old buildings will be demolished."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rakennukset",
+            "accept": [
+              "rakennukset"
+            ],
+            "reject": [
+              {
+                "text": "rakennudet",
+                "reason": "The *-de-* stem is for qualities. A building is the result of a verb."
+              },
+              {
+                "text": "rakennuksia",
+                "reason": "*Vanhat* is a *t*-plural, so the noun is too."
+              }
+            ],
+            "lemma": "rakennus",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*rakennus*, basic form, plural",
+            "note": {
+              "text": "The *t*-plural has the stem of the genitive: *rakennuksen*, *rakennukset*.",
+              "contrast": {
+                "a": "rakennukset",
+                "aGloss": "buildings, *-kse-*",
+                "b": "sairaudet",
+                "bGloss": "illnesses, *-de-*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vanhat rakennukset puretaan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The old buildings will be demolished."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.rakkaus",
+      "kind": "word",
+      "lemma": "rakkaus",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "love",
+      "detail": {
+        "nuance": "From *rakas*, ‘dear’. The verb is *rakastaa*.",
+        "spoken": "rakkaus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rakkauden"
+          },
+          {
+            "label": "partitive",
+            "form": "rakkautta"
+          },
+          {
+            "label": "illative",
+            "form": "rakkauteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laulu kertoo rakkaudesta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The song is about love."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laulu kertoo ___.",
+            "cue": "rakkaus",
+            "gloss": "The song is about love."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "rakkaudesta",
+            "accept": [
+              "rakkaudesta"
+            ],
+            "reject": [
+              {
+                "text": "rakkauksesta",
+                "reason": "*Rakkaus* is from the adjective *rakas*, so its stem has *-de-*."
+              },
+              {
+                "text": "rakkaasta",
+                "reason": "This is from *rakas* itself: ‘about a loved one’."
+              }
+            ],
+            "lemma": "rakkaus",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*rakkaus*, elative",
+            "note": {
+              "text": "What a song or a book is about takes *-sta*, here on the stem *rakkaude-*.",
+              "contrast": {
+                "a": "rakkaus : rakkaudesta",
+                "aGloss": "love",
+                "b": "vastaus : vastauksesta",
+                "bGloss": "answer"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Laulu kertoo rakkaudesta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The song is about love."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.terveys",
+      "kind": "word",
+      "lemma": "terveys",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "health",
+      "detail": {
+        "nuance": "The first part of many official words, such as *terveyskeskus*, ‘health centre’.",
+        "spoken": "terveys",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "terveyden"
+          },
+          {
+            "label": "partitive",
+            "form": "terveyttä"
+          },
+          {
+            "label": "illative",
+            "form": "terveyteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Liikunta on hyväksi terveydelle.",
+            "spoken": "Liikunta on hyväks terveydelle.",
+            "regional": null,
+            "gloss": "Exercise is good for your health."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Liikunta on hyväksi ___.",
+            "cue": "terveys",
+            "gloss": "Exercise is good for your health."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "terveydelle",
+            "accept": [
+              "terveydelle",
+              "terveydellesi"
+            ],
+            "reject": [
+              {
+                "text": "terveykselle",
+                "reason": "*Terveys* is a quality, from *terve*, ‘healthy’. The stem is *terveyde-*."
+              }
+            ],
+            "lemma": "terveys",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*terveys*, allative",
+            "note": {
+              "text": "*Olla hyväksi* and *olla pahaksi*, ‘to be good, bad for’, take *-lle*.",
+              "contrast": {
+                "a": "terveydelle",
+                "aGloss": "for health",
+                "b": "terveelle",
+                "bGloss": "for a healthy person"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liikunta on hyväksi terveydelle.",
+                "spoken": "Liikunta on hyväks terveydelle.",
+                "regional": null,
+                "gloss": "Exercise is good for your health."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.mahdollisuus",
+      "kind": "word",
+      "lemma": "mahdollisuus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "possibility, opportunity",
+      "detail": {
+        "nuance": "From *mahdollinen*, ‘possible’. Adjectives in *-nen* make nouns in *-suus* and *-syys*.",
+        "spoken": "mahdollisuus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "mahdollisuuden"
+          },
+          {
+            "label": "partitive",
+            "form": "mahdollisuutta"
+          },
+          {
+            "label": "plural partitive",
+            "form": "mahdollisuuksia"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Meillä ei ole muuta mahdollisuutta.",
+            "spoken": "Meillä ei oo muuta mahdollisuutta.",
+            "regional": null,
+            "gloss": "We have no other option."
+          },
+          {
+            "standard": "Täällä on paljon mahdollisuuksia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are a lot of opportunities here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Meillä ei ole muuta ___.",
+            "cue": "mahdollisuus",
+            "gloss": "We have no other option."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mahdollisuutta",
+            "accept": [
+              "mahdollisuutta"
+            ],
+            "reject": [
+              {
+                "text": "mahdollisuusta",
+                "reason": "Words in *-uus* have *-uutta*: the *s* does not stay."
+              }
+            ],
+            "lemma": "mahdollisuus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*mahdollisuus*, partitive",
+            "note": {
+              "text": "Words in *-uus* and *-yys* belong to the *-de-* group.",
+              "contrast": {
+                "a": "mahdollisuus : mahdollisuutta",
+                "aGloss": "*-de-* group",
+                "b": "rakennus : rakennusta",
+                "bGloss": "*-kse-* group",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meillä ei ole muuta mahdollisuutta.",
+                "spoken": "Meillä ei oo muuta mahdollisuutta.",
+                "regional": null,
+                "gloss": "We have no other option."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä on paljon ___.",
+            "cue": "mahdollisuus",
+            "gloss": "There are a lot of opportunities here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mahdollisuuksia",
+            "accept": [
+              "mahdollisuuksia"
+            ],
+            "reject": [
+              {
+                "text": "mahdollisuutta",
+                "reason": "This is singular. After *paljon* the opportunities, which can be counted, are plural."
+              },
+              {
+                "text": "mahdollisuudet",
+                "reason": "*Paljon* takes the partitive."
+              }
+            ],
+            "lemma": "mahdollisuus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*mahdollisuus*, partitive, plural",
+            "note": {
+              "text": "Before the plural *i* both groups have *-ks-*.",
+              "contrast": {
+                "a": "mahdollisuudet",
+                "aGloss": "the opportunities, with *d*",
+                "b": "mahdollisuuksia",
+                "bGloss": "opportunities, with *ks*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä on paljon mahdollisuuksia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are a lot of opportunities here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.oikeus",
+      "kind": "word",
+      "lemma": "oikeus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "right; court of law",
+      "detail": {
+        "nuance": "‘The right to something’ is *oikeus* with the illative. In *-ssa* it is mostly the court.",
+        "spoken": "oikeus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "oikeuden"
+          },
+          {
+            "label": "partitive",
+            "form": "oikeutta"
+          },
+          {
+            "label": "illative",
+            "form": "oikeuteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asia ratkaistaan oikeudessa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The matter will be settled in court."
+          },
+          {
+            "standard": "Sinulla on oikeus tulkkiin.",
+            "spoken": "Sulla on oikeus tulkkiin.",
+            "regional": null,
+            "gloss": "You have the right to an interpreter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asia ratkaistaan ___.",
+            "cue": "oikeus",
+            "gloss": "The matter will be settled in court."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oikeudessa",
+            "accept": [
+              "oikeudessa"
+            ],
+            "reject": [
+              {
+                "text": "oikeuksessa",
+                "reason": "*Oikeus* is from the adjective *oikea*, ‘right’, so the stem has *-de-*."
+              },
+              {
+                "text": "oikeassa",
+                "reason": "This is from *oikea*: *olla oikeassa* is ‘to be right’."
+              }
+            ],
+            "lemma": "oikeus",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*oikeus*, inessive",
+            "note": {
+              "text": "In *-de-* words the *t* of the stem is weak before *-ssa*: *oikeudessa*, but *oikeuteen*.",
+              "contrast": {
+                "a": "oikeudessa",
+                "aGloss": "in court",
+                "b": "oikeassa",
+                "bGloss": "in the right"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asia ratkaistaan oikeudessa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The matter will be settled in court."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Sinulla on oikeus tulkkiin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You have the right to an interpreter.",
+            "accept": [
+              "You have the right to an interpreter."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "What the right is to stands in the illative: *oikeus työhön*, *oikeus vastaukseen*.",
+              "contrast": {
+                "a": "oikeus tulkkiin",
+                "aGloss": "the right to an interpreter",
+                "b": "tulkin oikeus",
+                "bGloss": "the interpreter’s right"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinulla on oikeus tulkkiin.",
+                "spoken": "Sulla on oikeus tulkkiin.",
+                "regional": null,
+                "gloss": "You have the right to an interpreter."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.us.which-group",
+      "kind": "concept",
+      "lemma": "todistus",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Which group does it belong to",
+      "detail": {
+        "nuance": "Look for the word inside the word.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tarvitsen todistuksen.",
+            "spoken": "Mä tarviin todistuksen.",
+            "regional": null,
+            "gloss": "I need a certificate."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Which stem does this word have?",
+            "text": "todistus",
+            "cue": null,
+            "gloss": "certificate, proof",
+            "options": [
+              "-kse-",
+              "-de-"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "-kse-",
+            "accept": [
+              "-kse-"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It is from the verb *todistaa*, ‘to prove’: *todistuksen*, *todistusta*.",
+              "contrast": {
+                "a": "todistus : todistuksen",
+                "aGloss": "from a verb",
+                "b": "vapaus : vapauden",
+                "bGloss": "from an adjective",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tarvitsen todistuksen.",
+                "spoken": "Mä tarviin todistuksen.",
+                "regional": null,
+                "gloss": "I need a certificate."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Which stem does this word have?",
+            "text": "nuoruus",
+            "cue": null,
+            "gloss": "youth, the time when one is young",
+            "options": [
+              "-kse-",
+              "-de-"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "-de-",
+            "accept": [
+              "-de-"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "It has *-uus* and comes from the adjective *nuori*, ‘young’: *nuoruuden*, *nuoruutta*.",
+              "contrast": {
+                "a": "nuoruus : nuoruuden",
+                "aGloss": "youth",
+                "b": "kokous : kokouksen",
+                "bGloss": "meeting"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vietin nuoruuteni pohjoisessa.",
+                "spoken": "Mä vietin nuoruuden pohjosessa.",
+                "regional": null,
+                "gloss": "I spent my youth in the north."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

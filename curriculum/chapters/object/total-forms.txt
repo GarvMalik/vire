@@ -1,0 +1,169 @@
+key: fi.object.total-forms
+read: yes
+idea: You have decided that the object is total. Its shape now depends on two things. One is what it is: a single thing, several things, a person or a number. The other is whether the verb has a subject of its own to agree with. If it has, a single thing takes *-n*. If it has none, there is nothing to be confused with the object, and the *-n* stays away.
+confused: fi.object.decision | That chapter decides between total and partitive. This one starts after the decision.
+confused: fi.nouns.basic-forms | The *-n* of the object looks like the genitive, and *-t* is the ordinary plural.
+confused: fi.verbs.passive | The passive has no subject, so its total object has no *-n*: *kirje lähetettiin*.
+
+== What the object is
+Only a singular word takes *-n*, and an adjective or *yksi* before it takes it too. Plurals end in *-t* in every kind of sentence. So do the personal pronouns and *kuka*: *hänet*, *kenet*. *Se* behaves like a noun, *sen*, and *ne* does not change at all. After a number above one, the number stays bare and the noun is in the partitive singular. Things that come in pairs are different: *kahdet kengät*, ‘two pairs of shoes’.
+table: The same objects in two sentences
+| Object | With a subject | After an imperative
+| uusi takki | Ostan uude|n taki|n. | Osta uusi takki!
+| uudet kengät | Ostan uude|t kengä|t. | Osta uude|t kengä|t!
+| yksi lippu | Ostan yhde|n lipu|n. | Osta yksi lippu!
+| kaksi lippua | Ostan kaksi lippu|a. | Osta kaksi lippu|a!
+| se | Otan se|n. | Ota se!
+| ne | Otan ne. | Ota ne!
+| hän | Vien häne|t kotiin. | Vie häne|t kotiin!
+ex: Ostin uuden takin. | Mä ostin uuden takin. | I bought a new coat.
+ex: Kenet kutsuit? | Kenet sä kutsuit? | Who did you invite?
+
+== Where the -n stays away
+Four frames have no subject for the verb to agree with: an imperative to *sinä*, *te* or *me*, the passive, a necessity, and *on* with an adjective. The effect reaches a second verb as well: *mene hakemaan avain*. *Haluta* and *voida* have a subject, so there the *-n* is back: *haluan ostaa sohvan*. The unnamed person in *täältä saa lipun*, ‘you can get a ticket here’, counts as a subject too.
+table: Bare or with -n
+| Frame (en) | Example | Object (en)
+| imperative | Maksa lasku! | bare
+| imperative and a second verb | Mene maksamaan lasku! | bare
+| passive | Lasku maksettiin. | bare
+| necessity | Minun täytyy maksaa lasku. | bare
+| on with an adjective | On helppo maksaa lasku. | bare
+| a subject | Maksan lasku|n. | *-n*
+| a subject and a second verb | Haluan maksaa lasku|n. | *-n*
+ex: Lasku maksettiin eilen. | - | The bill was paid yesterday.
+
+== We in speech
+Spoken Finnish says ‘we’ with the passive, and the object follows the verb form: *me ostettiin talo*, but in writing *ostimme talon*. For the same reason a time that has been measured out behaves like an object: *odotin tunnin*, *täytyy odottaa tunti*.
+ex: Ostimme talon. | Me ostettiin talo. | We bought a house.
+
+# n-paate | paketti | concept | - | A2.1 | One thing: -n
+nuance: Reference grammars call this form the genitive; older books call it the accusative. The ending is the same.
+ex: Lähetän paketin illalla. | Mä lähetän paketin illalla. | I’ll send the parcel this evening.
+> typed | Lähetän ___ illalla. | paketin | paketti
+form: *paketti*, total object *-n*
+no: paketti = The bare form is for sentences without a subject: *lähetä paketti!*
+no: pakettia = This would leave the sending unfinished.
+rule: The verb has a subject, *minä*, even when it is not said. So a single total object takes *-n*, on the weak stem: *paketi-*.
+vs: Lähetän paketin. | I’ll send the parcel. | Lähetä paketti! | Send the parcel.
+> typed | Ostin ___. | uuden takin | uusi takki | I bought a new coat.
+no: uusi takin = The adjective takes the same case as the noun.
+no: uusi takki = The verb has a subject, so both words take *-n*.
+rule: Every word that describes the thing takes the *-n* with it.
+vs: Ostin uuden takin. | I bought a new coat. | Osta uusi takki! | Buy a new coat.
+instruction: Type both words in the right form
+form: *uusi takki*, total object *-n*
+ex: Ostin uuden takin. | Mä ostin uuden takin. | I bought a new coat.
+
+# kasky | lasku | concept | - | A2.1 | After an imperative: bare
+ex: Maksa lasku heti! | - | Pay the bill at once!
+> typed | Maksa ___ heti! | lasku | - | Pay the bill at once!
+form: *lasku*, total object after an imperative
+no: laskun = The *-n* goes with a subject: *maksan laskun*.
+no: laskua = This would be paying off part of the bill.
+no: laskusi = Good Finnish for ‘pay your bill’. The gloss says ‘the bill’.
+rule: An imperative to *sinä*, *te* or *me* leaves a single total object in the basic form.
+vs: Maksa lasku! | Pay the bill. | Maksan laskun. | I’ll pay the bill.
+instruction: Type the missing word
+lemma: lasku
+is: nimento
+> typed | Mene hakemaan ___! | avain | - | Go and get the key!
+form: *avain*, total object after an imperative
+no: avaimen = The imperative *mene* decides, although the object belongs to *hakemaan*.
+no: avainta = Possible when only the errand matters. The gloss wants the key brought back.
+rule: The frame reaches over the second verb. *Menen hakemaan avaimen* has a subject and the *-n*.
+vs: Mene hakemaan avain! | Go and get the key. | Menen hakemaan avaimen. | I’ll go and get the key.
+instruction: Type the missing word
+lemma: avain
+is: nimento
+ex: Mene hakemaan avain! | Mee hakeen avain! | Go and get the key!
+
+# passiivi | kirje | concept | - | A2.1 | In the passive: bare
+nuance: English turns the object into a subject here. In Finnish it is still the object, as the persons show: *hänet valittiin*.
+ex: Kirje lähetettiin eilen. | - | The letter was sent yesterday.
+> typed | ___ lähetettiin eilen. | kirje | - | The letter was sent yesterday.
+form: *kirje*, total object in the passive
+no: kirjeen = There is no subject beside the passive, so there is no *-n*.
+no: kirjettä = The letter was sent, a finished act, so the object is total.
+rule: With the passive a single total object is in the basic form.
+vs: Kirje lähetettiin. | The letter was sent. | Lähetin kirjeen. | I sent the letter.
+instruction: Type the missing word
+lemma: kirje
+> flip | Meidät kutsuttiin juhliin. | We were invited to the party.
+rule: A personal pronoun has its *-t* in the passive too.
+vs: Meidät kutsuttiin. | We were invited. | Me kutsuimme heidät. | We invited them.
+ex: Meidät kutsuttiin juhliin. | - | We were invited to the party.
+
+# me-puheessa | talo | concept | - | A2.1 | Me with the passive: bare
+nuance: Heard daily, and a common source of doubt: the *-n* disappears because the verb is a passive form.
+ex: Ostimme talon. | Me ostettiin talo. | We bought a house.
+> typed | Me ostettiin ___. | talo | - | We bought a house.
+no: taloa = This would be ‘we were buying a house’, with the deal not yet done.
+instruction: Type the missing word
+no: talon = This goes with the standard *ostimme*.
+rule: The object follows the form of the verb. *Ostettiin* is a passive, so the object is bare, although *me* is there.
+vs: Ostimme talon. | standard | Me ostettiin talo. | spoken | remark
+reg: spoken
+form: *talo*, total object with a passive form
+
+# toinen-verbi | haluta | concept | - | A2.1 | After haluta and voida: -n
+ex: Haluan ostaa sohvan. | Mä haluun ostaa sohvan. | I want to buy a sofa.
+> typed | Haluan ostaa ___. | sohvan | sohva
+form: *sohva*, total object *-n*
+no: sohva = This would follow *täytyy*, which has no subject to agree with.
+no: sohvaa = This would be looking for one to buy, with no end in sight.
+rule: *Haluan* has the subject *minä*, and the object of *ostaa* takes its *-n* from that.
+vs: Haluan ostaa sohvan. | I want to buy a sofa. | Minun täytyy ostaa sohva. | I have to buy a sofa.
+
+# persoona | sinut | concept | - | A2.1 | Persons: -t
+nuance: *Minut*, *sinut*, *hänet*, *meidät*, *teidät*, *heidät* and *kenet*.
+ex: Vien sinut asemalle. | Mä vien sut asemalle. | I’ll take you to the station.
+> typed | Vien ___ asemalle. | sinut | sinä
+form: *sinä*, accusative *-t*
+no: sinun = This is ‘your’. A pronoun for a person has its own object form.
+no: sinua = This would describe the trip while it goes on.
+no: sut = The spoken form of *sinut*. This sentence is standard.
+rule: The personal pronouns end in *-t* as total objects, whatever the frame.
+vs: Vien sinut asemalle. | I’ll take you to the station. | Autan sinua. | I’ll help you.
+> flip | Kenet kutsuit? | Who did you invite?
+rule: *Kenet* is the object form of *kuka*. English ‘who’ can be either.
+vs: Kenet kutsuit? | Who did you invite? | Kuka kutsui sinut? | Who invited you?
+ex: Kenet kutsuit? | Kenet sä kutsuit? | Who did you invite?
+
+# sen-ne | se | concept | - | A2.1 | Sen and ne
+nuance: In speech *sen* is also ‘him’ and ‘her’.
+ex: Otan sen. | Mä otan sen. | I’ll take it.
+> typed | Otan ___. | sen | se | I’ll take it.
+form: *se*, total object *-n*
+no: se = The basic form goes with an imperative: *ota se!*
+no: sitä = This is ‘I’ll have some of it’.
+rule: *Se* takes *-n* like a noun. Its plural *ne* has no extra ending: *otan ne*.
+vs: Otan sen. | I’ll take it. | Otan ne. | I’ll take them.
+is: omanto
+
+# luvut | kaksi | concept | - | A2.1 | Numbers
+nuance: *Yksi* bends with its noun. The higher numbers stay bare as total objects.
+ex: Tilasin kaksi kahvia. | Mä tilasin kaks kahvii. | I ordered two coffees.
+> typed | Tilasin ___. | yhden kahvin | yksi kahvi | I ordered one coffee.
+no: yksi kahvi = Bare forms go with an imperative: *tilaa yksi kahvi!*
+no: yhden kahvia = *Yksi* does not put its noun in the partitive.
+rule: *Yksi* behaves like an adjective, so both words take the *-n*.
+vs: Tilasin yhden kahvin. | I ordered one coffee. | Tilasin kaksi kahvia. | I ordered two coffees.
+instruction: Type both words in the right form
+form: *yksi kahvi*, total object *-n*
+ex: Tilasin yhden kahvin. | Mä tilasin yhden kahvin. | I ordered one coffee.
+> typed | Tilasin kaksi ___. | kahvia | kahvi
+form: *kahvi*, partitive after a number
+no: kahvin = After *kaksi* the noun is in the partitive.
+no: kahvit = The noun is singular after a number.
+rule: The object as a whole is total. The partitive comes from the number, not from the action.
+vs: Tilasin kaksi kahvia. | I ordered two coffees. | Tilasin kahvia. | I ordered some coffee.
+
+# mitta | tunti | concept | - | A2.1 | A stretch of time behaves like an object
+nuance: The same goes for distances and for times: *kävelin kilometrin*, *kävin siellä kerran*.
+ex: Odotimme tunnin. | Me ootettiin tunti. | We waited for an hour.
+> typed | Odotimme ___. | tunnin | tunti
+form: *tunti*, measure of time in *-n*
+no: tunti = The basic form is for a frame without a subject: *täytyy odottaa tunti*.
+no: tuntia = The partitive follows a number, *kaksi tuntia*, or a negative.
+rule: A measured length of time takes *-n* where a total object would.
+vs: Odotimme tunnin. | We waited for an hour. | Meidän täytyy odottaa tunti. | We have to wait for an hour.

@@ -1,0 +1,146 @@
+@import 'tailwindcss' source(none);
+@import '@fontsource-variable/newsreader/opsz.css';
+@import '@fontsource-variable/newsreader/opsz-italic.css';
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/ibm-plex-mono/600.css';
+@import './tokens.css';
+
+@source '../components';
+@source '../routes';
+
+/* The rail is narrow when the user collapsed it, and always during review. */
+@custom-variant slim (&:where([data-rail='slim'] *, [data-review] *));
+@custom-variant current (&[aria-current='page']);
+/* The margin column of a reading page folds under its paragraph below 1200px. */
+@custom-variant margin (@media (width >= 75rem));
+@custom-variant single-off (&:where([data-single-keys='off'] *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  [data-theme='dark'] {
+    color-scheme: dark;
+  }
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-border);
+  }
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    font-optical-sizing: auto;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  [lang='fi'] {
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+  /* In a table of forms a hyphen would read as a morpheme boundary. */
+  table [lang='fi'] {
+    hyphens: manual;
+  }
+  /* The clear button of a search field, in ink and not in the browser's own colour. */
+  input[type='search']::-webkit-search-cancel-button {
+    appearance: none;
+    width: 0.75rem;
+    height: 0.75rem;
+    background-color: var(--color-ink-muted);
+    clip-path: polygon(10% 0, 50% 40%, 90% 0, 100% 10%, 60% 50%, 100% 90%, 90% 100%, 50% 60%, 10% 100%, 0 90%, 40% 50%, 0 10%);
+  }
+  em,
+  cite {
+    font-family: var(--font-serif);
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-ink-subtle);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-fjord);
+    outline-offset: 2px;
+  }
+
+  /* Places that receive focus from the app but are not controls get a rule in the margin, not a box. */
+  [data-quiet-focus] {
+    position: relative;
+  }
+  [data-quiet-focus]:focus-visible {
+    outline: 2px solid transparent;
+  }
+  [data-quiet-focus]:focus-visible::before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    left: -12px;
+    width: 2px;
+    background: var(--color-fjord);
+  }
+  /* The study sheet is the whole page, so its mark stays beside the progress line. */
+  [data-quiet-focus='sheet']:focus-visible::before {
+    inset-block: 0 auto;
+    height: 4rem;
+    left: 0;
+  }
+  @media (forced-colors: active) {
+    [data-quiet-focus]:focus-visible {
+      outline-color: CanvasText;
+    }
+  }
+
+  /* Room for the fixed bars, so that focus is never hidden under them (WCAG 2.4.11). */
+  html {
+    scroll-padding-block: 4rem 9rem;
+  }
+
+  dialog::backdrop {
+    background: color-mix(in oklab, var(--color-canvas) 78%, transparent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::after,
+    ::before {
+      transition-property: opacity, color, background-color, border-color !important;
+      animation: none !important;
+      scroll-behavior: auto !important;
+    }
+    button:active {
+      scale: none !important;
+    }
+  }
+}
+
+/* A cited form inside Plex text. Newsreader is scaled to Plex's x-height, so the two look one size. */
+@utility cited {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size-adjust: 0.516;
+  hyphens: manual;
+  /* Inside a paragraph that is Newsreader itself there is nothing to match. */
+  .type-reading > & {
+    font-size-adjust: none;
+  }
+}
+
+/* The heading over a gap in a typed card. Its width never depends on the answer. */
+@utility gap-blank {
+  display: inline-block;
+  width: 5ch;
+  border-bottom: 2px solid var(--color-control);
+}
+
+/* Keeps the bottom bars clear of the home indicator. */
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}

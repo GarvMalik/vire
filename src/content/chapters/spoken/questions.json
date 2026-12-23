@@ -1,0 +1,1052 @@
+{
+  "key": "fi.spoken.questions",
+  "domain": "spoken",
+  "title": "Spoken questions",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "A Finnish question shows itself in the first word: either a question word, such as *missä*, or a word, most often the verb, with the ending *-ko* or *-kö*. Speech keeps the order and wears down the ending. *-ko* becomes *-ks*, and together with *sä* it often melts into the verb. The voice does not have to rise, so the start of the sentence is what to listen for.",
+    "sections": [
+      {
+        "heading": "From -ko to -ks",
+        "text": "The verb comes first and carries the ending. In speech *-ko* and *-kö* are often heard as *-ks*, above all before a pronoun or a short word such as *tää*. The full ending is common in speech too, on the short verb: *ootko*, *haluutko*.",
+        "examples": [
+          {
+            "standard": "Pitääkö tämä maksaa nyt?",
+            "spoken": "Pitääks tää maksaa nyt?",
+            "regional": null,
+            "gloss": "Do I have to pay for this now?"
+          }
+        ],
+        "table": {
+          "caption": "Verb and question ending",
+          "columns": [
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Spoken",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "onko",
+              "on|ks",
+              "is, is there"
+            ],
+            [
+              "meneekö",
+              "menee|ks",
+              "does it go"
+            ],
+            [
+              "voiko",
+              "voi|ks",
+              "can one"
+            ],
+            [
+              "saako",
+              "saa|ks",
+              "may one"
+            ],
+            [
+              "pitääkö",
+              "pitää|ks",
+              "does one have to"
+            ],
+            [
+              "mennäänkö",
+              "mennään|ks",
+              "shall we go"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "With sä the verb and the pronoun run together",
+        "text": "The *-t* of the second person disappears before *-ks*: *haluut* and *-ks* give *haluuks sä*. The *-ko* can also vanish altogether, and then only the order of the words shows that it is a question: *haluut sä*. In quick speech either one sounds like a single word, and in messages people write *haluuksä* or *haluutsä*.",
+        "examples": [
+          {
+            "standard": "Menetkö huomenna töihin?",
+            "spoken": "Meeks sä huomenna töihin?",
+            "regional": null,
+            "gloss": "Are you going to work tomorrow?"
+          },
+          {
+            "standard": "Tuletko vai et?",
+            "spoken": "Tuut sä vai et?",
+            "regional": null,
+            "gloss": "Are you coming or not?"
+          }
+        ],
+        "table": {
+          "caption": "Asking one person: the standard form, then speech with -ko, with -ks and with no ending",
+          "columns": [
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "-ko",
+              "lang": "fi"
+            },
+            {
+              "title": "-ks",
+              "lang": "fi"
+            },
+            {
+              "title": "–",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "oletko",
+              "ootko",
+              "ooks sä",
+              "oot sä"
+            ],
+            [
+              "haluatko",
+              "haluutko",
+              "haluuks sä",
+              "haluut sä"
+            ],
+            [
+              "menetkö",
+              "meetkö",
+              "meeks sä",
+              "meet sä"
+            ],
+            [
+              "tuletko",
+              "tuutko",
+              "tuuks sä",
+              "tuut sä"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Negative questions and question words",
+        "text": "The negative verb takes the ending in the same way: *eikö* is *eiks*, and *etkö* is *eks* before *sä*. Of the question words, *miksi* and *milloin* change most, to *miks* and *millon*. *Mitä*, *missä*, *kuka* and *miten* mostly stay as they are.",
+        "examples": [
+          {
+            "standard": "Etkö halua tulla?",
+            "spoken": "Eks sä haluu tulla?",
+            "regional": null,
+            "gloss": "Don’t you want to come?"
+          },
+          {
+            "standard": "Milloin se alkaa?",
+            "spoken": "Millon se alkaa?",
+            "regional": null,
+            "gloss": "When does it start?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.short-verbs",
+        "why": "There the verb itself gets shorter, *olet* to *oot*. Here the question ending does, and the two meet in *ooks sä*."
+      },
+      {
+        "key": "fi.spoken.endings",
+        "why": "*Miks* loses its last vowel by the rule of that chapter. The *-ks* of *onks* is what is left of *-kos*, the question ending with the particle *-s*."
+      },
+      {
+        "key": "fi.sentences.clitics",
+        "why": "*-ko* belongs to a larger family of particles that attach to the first word of a sentence."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.questions.onks",
+      "kind": "phrase",
+      "lemma": "onko",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "is it, is there",
+      "detail": {
+        "nuance": null,
+        "spoken": "onks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko tämä paikka vapaa?",
+            "spoken": "Onks tää paikka vapaa?",
+            "regional": null,
+            "gloss": "Is this seat free?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ tää paikka vapaa?",
+            "cue": "onko",
+            "gloss": "Is this seat free?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "onks",
+            "register": "spoken",
+            "accept": [
+              "onks"
+            ],
+            "reject": [
+              {
+                "text": "onko",
+                "reason": "This is the full ending, right in both registers. The card asks for the short one."
+              },
+              {
+                "text": "on",
+                "reason": "Without the ending this is no longer clearly a question."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*olla*, question, spoken",
+            "note": {
+              "text": "*-ko* is reduced to *-ks*. It still sits on the first word.",
+              "contrast": {
+                "a": "onko",
+                "aGloss": "standard",
+                "b": "onks",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko tämä paikka vapaa?",
+                "spoken": "Onks tää paikka vapaa?",
+                "regional": null,
+                "gloss": "Is this seat free?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.ooks",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "asking one person",
+      "detail": {
+        "nuance": "*Ootko* is just as spoken as *ooks sä*. With *ootko* the pronoun can be left out.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Oletko jo valmis?",
+            "spoken": "Ooks sä jo valmis?",
+            "regional": null,
+            "gloss": "Are you ready yet?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ sä jo valmis?",
+            "cue": "olla",
+            "gloss": "Are you ready yet?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ooks",
+            "register": "spoken",
+            "accept": [
+              "ooks",
+              "oot",
+              "ootko"
+            ],
+            "reject": [
+              {
+                "text": "oletko",
+                "reason": "This is the standard form. The sentence is spoken."
+              },
+              {
+                "text": "onks",
+                "reason": "*On* goes with *se*. With *sä* the verb is *oot*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*olla*, you, question, spoken",
+            "note": {
+              "text": "*Oot* loses its *-t* before *-ks*. *Oot sä* with no ending at all is a question too, because the verb comes before the pronoun.",
+              "contrast": {
+                "a": "Ooks sä valmis?",
+                "aGloss": "Are you ready?",
+                "b": "Sä oot valmis.",
+                "bGloss": "You’re ready."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oletko jo valmis?",
+                "spoken": "Ooks sä jo valmis?",
+                "regional": null,
+                "gloss": "Are you ready yet?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say this in standard Finnish",
+            "text": "Ootko sä kotona?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Oletko kotona?",
+            "accept": [
+              "Oletko kotona?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ootko* is the short stem with the full ending. The standard form has the full stem and needs no pronoun.",
+              "contrast": {
+                "a": "ootko",
+                "aGloss": "spoken",
+                "b": "oletko",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oletko kotona?",
+                "spoken": "Ootko sä kotona?",
+                "regional": null,
+                "gloss": "Are you at home?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.haluuks",
+      "kind": "concept",
+      "lemma": "haluta",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "do you want, would you like",
+      "detail": {
+        "nuance": "Among friends this is the ordinary way to offer something. It is not blunt.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluatko teetä?",
+            "spoken": "Haluuks sä teetä?",
+            "regional": null,
+            "gloss": "Do you want some tea?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ sä teetä?",
+            "cue": "haluta",
+            "gloss": "Do you want some tea?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "haluuks",
+            "register": "spoken",
+            "accept": [
+              "haluuks",
+              "haluut",
+              "haluutko"
+            ],
+            "reject": [
+              {
+                "text": "haluatko",
+                "reason": "This is the standard form. The sentence is spoken."
+              },
+              {
+                "text": "haluu",
+                "reason": "Without *-t* or *-ks* this goes with *se*."
+              },
+              {
+                "text": "haluisitko",
+                "reason": "Good spoken Finnish, and softer: ‘would you like’. The card asks for the plain question."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*haluta*, you, question, spoken",
+            "note": {
+              "text": "*Haluta* has the short stem *haluu-* in speech. *Haluuks sä*, *haluut sä* and *haluutko* are all current.",
+              "contrast": {
+                "a": "haluatko",
+                "aGloss": "standard",
+                "b": "haluuks sä",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluatko teetä?",
+                "spoken": "Haluuks sä teetä?",
+                "regional": null,
+                "gloss": "Do you want some tea?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.meneeks",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "asking about it, him or her",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Meneekö tämä bussi keskustaan?",
+            "spoken": "Meneeks tää bussi keskustaan?",
+            "regional": null,
+            "gloss": "Does this bus go to the centre?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ tää bussi keskustaan?",
+            "cue": "mennä",
+            "gloss": "Does this bus go to the centre?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "meneeks",
+            "register": "spoken",
+            "accept": [
+              "meneeks"
+            ],
+            "reject": [
+              {
+                "text": "meneekö",
+                "reason": "This is the full ending, right in both registers. The card asks for the short one."
+              },
+              {
+                "text": "meeks",
+                "reason": "*Meeks* goes with *sä*. The third person keeps its full stem."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*mennä*, it, question, spoken",
+            "note": {
+              "text": "The third person stays whole before *-ks*, as it does everywhere: *meneeks*, *tuleeks*, *onks*.",
+              "contrast": {
+                "a": "meeks sä",
+                "aGloss": "are you going",
+                "b": "meneeks se",
+                "bGloss": "is it going"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meneekö tämä bussi keskustaan?",
+                "spoken": "Meneeks tää bussi keskustaan?",
+                "regional": null,
+                "gloss": "Does this bus go to the centre?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.saaks",
+      "kind": "concept",
+      "lemma": "saada",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "may I, may one",
+      "detail": {
+        "nuance": "With no person named, the question is general, ‘is it allowed’, and in practice it is a polite way to ask for yourself.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Saako tähän istua?",
+            "spoken": "Saaks tähän istua?",
+            "regional": null,
+            "gloss": "Is it all right to sit here?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ tähän istua?",
+            "cue": "saada",
+            "gloss": "Is it all right to sit here?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saaks",
+            "register": "spoken",
+            "accept": [
+              "saaks",
+              "saanks"
+            ],
+            "reject": [
+              {
+                "text": "saako",
+                "reason": "This is the full ending, right in both registers. The card asks for the short one."
+              },
+              {
+                "text": "saisko",
+                "reason": "This is the conditional, ‘could one’, which is a little politer."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*saada*, no person, question, spoken",
+            "note": {
+              "text": "*Saa* with *-ks*. *Saanks* is ‘may I’, from *saanko*.",
+              "contrast": {
+                "a": "Saaks tähän istua?",
+                "aGloss": "Is it all right to sit here?",
+                "b": "Voiks täällä maksaa kortilla?",
+                "bGloss": "Can you pay by card here?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Saako tähän istua?",
+                "spoken": "Saaks tähän istua?",
+                "regional": null,
+                "gloss": "Is it all right to sit here?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.eiks",
+      "kind": "word",
+      "lemma": "eikö",
+      "pos": "verb",
+      "cefr": "A2.1",
+      "gloss": "doesn’t it, isn’t it",
+      "detail": {
+        "nuance": "*Eiks niin?* asks the listener to agree, like ‘right?’ or ‘isn’t it?’.",
+        "spoken": "eiks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Eikö hän tule tänään?",
+            "spoken": "Eiks se tuu tänään?",
+            "regional": null,
+            "gloss": "Isn’t he or she coming today?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ se tuu tänään?",
+            "cue": "eikö",
+            "gloss": "Isn’t he or she coming today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eiks",
+            "register": "spoken",
+            "accept": [
+              "eiks"
+            ],
+            "reject": [
+              {
+                "text": "eikö",
+                "reason": "This is the full ending, right in both registers. The card asks for the short one."
+              },
+              {
+                "text": "ei",
+                "reason": "Without the ending this is a statement: he or she isn’t coming."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "negative verb, question, spoken",
+            "note": {
+              "text": "The negative verb comes first and takes the question ending like any other verb.",
+              "contrast": {
+                "a": "eikö",
+                "aGloss": "standard",
+                "b": "eiks",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Eikö hän tule tänään?",
+                "spoken": "Eiks se tuu tänään?",
+                "regional": null,
+                "gloss": "Isn’t he or she coming today?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kiva paikka, eiks niin?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Nice place, isn’t it?",
+            "accept": [
+              "Nice place, isn’t it?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Eiks niin* is one fixed phrase for every tense and person, unlike the English tags.",
+              "contrast": {
+                "a": "Eiks niin?",
+                "aGloss": "Right?",
+                "b": "Eiks se tuu?",
+                "bGloss": "Isn’t he or she coming?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kiva paikka, eikö niin?",
+                "spoken": "Kiva paikka, eiks niin?",
+                "regional": null,
+                "gloss": "Nice place, isn’t it?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.eks",
+      "kind": "word",
+      "lemma": "etkö",
+      "pos": "verb",
+      "cefr": "A2.1",
+      "gloss": "don’t you",
+      "detail": {
+        "nuance": null,
+        "spoken": "eks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Etkö tule mukaan?",
+            "spoken": "Eks sä tuu mukaan?",
+            "regional": null,
+            "gloss": "Aren’t you coming along?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ sä tuu mukaan?",
+            "cue": "ei, sinä",
+            "gloss": "Aren’t you coming along?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eks",
+            "register": "spoken",
+            "accept": [
+              "eks",
+              "et",
+              "etkö"
+            ],
+            "reject": [
+              {
+                "text": "eiks",
+                "reason": "This goes with *se*. With *sä* the negative verb is *et*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "negative verb, you, question, spoken",
+            "note": {
+              "text": "*Et* loses its *-t* before *-ks*, just as *oot* does in *ooks*.",
+              "contrast": {
+                "a": "Eks sä tuu?",
+                "aGloss": "Aren’t you coming?",
+                "b": "Eiks se tuu?",
+                "bGloss": "Isn’t he or she coming?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Etkö tule mukaan?",
+                "spoken": "Eks sä tuu mukaan?",
+                "regional": null,
+                "gloss": "Aren’t you coming along?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.miks",
+      "kind": "word",
+      "lemma": "miksi",
+      "pos": "question word",
+      "cefr": "A2.1",
+      "gloss": "why",
+      "detail": {
+        "nuance": "*Miks ei?* is ‘why not?’, also as a cheerful way to accept a suggestion.",
+        "spoken": "miks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Miksi olet noin hiljaa?",
+            "spoken": "Miks sä oot noin hiljaa?",
+            "regional": null,
+            "gloss": "Why are you so quiet?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ sä oot noin hiljaa?",
+            "cue": "miksi",
+            "gloss": "Why are you so quiet?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "miks",
+            "register": "spoken",
+            "accept": [
+              "miks"
+            ],
+            "reject": [
+              {
+                "text": "miksi",
+                "reason": "This is the standard form."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*miksi*, spoken",
+            "note": {
+              "text": "The final *-i* goes after *s*. No question ending is added, because the question word does the job.",
+              "contrast": {
+                "a": "miksi",
+                "aGloss": "standard",
+                "b": "miks",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Miksi olet noin hiljaa?",
+                "spoken": "Miks sä oot noin hiljaa?",
+                "regional": null,
+                "gloss": "Why are you so quiet?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.millon",
+      "kind": "word",
+      "lemma": "milloin",
+      "pos": "question word",
+      "cefr": "A2.1",
+      "gloss": "when",
+      "detail": {
+        "nuance": "*Koska* also asks ‘when’, in both registers.",
+        "spoken": "millon",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Milloin tulet kotiin?",
+            "spoken": "Millon sä tuut kotiin?",
+            "regional": null,
+            "gloss": "When are you coming home?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ sä tuut kotiin?",
+            "cue": "milloin",
+            "gloss": "When are you coming home?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "millon",
+            "register": "spoken",
+            "accept": [
+              "millon",
+              "koska"
+            ],
+            "reject": [
+              {
+                "text": "milloin",
+                "reason": "This is the standard form."
+              },
+              {
+                "text": "kun",
+                "reason": "This is ‘when’ inside a statement, not in a question."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*milloin*, spoken",
+            "note": {
+              "text": "The *i* of the second syllable drops out, as in many longer words.",
+              "contrast": {
+                "a": "milloin",
+                "aGloss": "standard",
+                "b": "millon",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Milloin tulet kotiin?",
+                "spoken": "Millon sä tuut kotiin?",
+                "regional": null,
+                "gloss": "When are you coming home?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.mennaanks",
+      "kind": "phrase",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "shall we go",
+      "detail": {
+        "nuance": null,
+        "spoken": "mennäänks",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mennäänkö ulos?",
+            "spoken": "Mennäänks ulos?",
+            "regional": null,
+            "gloss": "Shall we go out?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "___ ulos?",
+            "cue": "mennä",
+            "gloss": "Shall we go out?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mennäänks",
+            "register": "spoken",
+            "accept": [
+              "mennäänks"
+            ],
+            "reject": [
+              {
+                "text": "mennäänkö",
+                "reason": "This is the full ending, right in both registers. The card asks for the short one."
+              },
+              {
+                "text": "mennään",
+                "reason": "Without the ending this is ‘let’s go’, a suggestion rather than a question."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*mennä*, passive, question, spoken",
+            "note": {
+              "text": "The passive form does the work of ‘we’, and with the question ending it asks for the other person’s opinion.",
+              "contrast": {
+                "a": "Mennään ulos!",
+                "aGloss": "Let’s go out!",
+                "b": "Mennäänks ulos?",
+                "bGloss": "Shall we go out?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennäänkö ulos?",
+                "spoken": "Mennäänks ulos?",
+                "regional": null,
+                "gloss": "Shall we go out?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

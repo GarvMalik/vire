@@ -1,0 +1,1192 @@
+{
+  "key": "fi.nouns.as-ton-in",
+  "domain": "nouns",
+  "title": "Words in -as, -ton and -in",
+  "cefr": "A2.2",
+  "body": {
+    "idea": "Three groups of words end in a consonant that, among the singular forms, only the basic form and the partitive keep. Before other endings *vieras* has *vieraa-*, *koditon* has *kodittoma-* and *avain* has *avaime-*. In all three the partitive singular is the easy form, because *-ta* is simply added to the dictionary form: *vierasta*, *koditonta*, *avainta*.",
+    "sections": [
+      {
+        "heading": "-as: the s goes and the vowel doubles",
+        "text": "*Vieras*, *vieraan*: the final *s* disappears and the vowel before it becomes long. The illative is therefore *-seen*, *vieraaseen*. If there is a *k*, *p* or *t* to grade, it is weak in the basic form and the partitive and strong elsewhere: *asiakas*, *asiakasta*, *asiakkaan*. A few adjectives in *-is* do the same with *ii*: *kaunis : kauniin*, *kallis : kalliin*, *valmis : valmiin*. Not every word in *-as*, *-äs* or *-is* belongs here. Some have *-kse-*: *jänis : jäniksen*, ‘hare’, *teräs : teräksen*, ‘steel’, *ananas : ananaksen*.",
+        "examples": [
+          {
+            "standard": "Vieraat tulevat kuudelta.",
+            "spoken": "Vieraat tulee kuudelta.",
+            "regional": null,
+            "gloss": "The guests are coming at six."
+          }
+        ],
+        "table": {
+          "caption": "The three groups side by side",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "vieras",
+              "lang": "fi"
+            },
+            {
+              "title": "asiakas",
+              "lang": "fi"
+            },
+            {
+              "title": "työtön",
+              "lang": "fi"
+            },
+            {
+              "title": "avain",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "vieras",
+              "asiakas",
+              "työtön",
+              "avain"
+            ],
+            [
+              "genitive",
+              "vieraa|n",
+              "asiakkaa|n",
+              "työttömä|n",
+              "avaime|n"
+            ],
+            [
+              "partitive",
+              "vieras|ta",
+              "asiakas|ta",
+              "työtön|tä",
+              "avain|ta"
+            ],
+            [
+              "allative",
+              "vieraa|lle",
+              "asiakkaa|lle",
+              "työttömä|lle",
+              "avaime|lle"
+            ],
+            [
+              "illative",
+              "vieraa|seen",
+              "asiakkaa|seen",
+              "työttömä|än",
+              "avaime|en"
+            ],
+            [
+              "t-plural",
+              "vieraa|t",
+              "asiakkaa|t",
+              "työttömä|t",
+              "avaime|t"
+            ],
+            [
+              "plural partitive",
+              "vierai|ta",
+              "asiakkai|ta",
+              "työttömi|ä",
+              "avaimi|a"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "-ton: without",
+        "text": "*-ton* and *-tön* make adjectives that mean ‘without’ or English ‘-less’: *koti*, *koditon*, ‘homeless’; *työ*, *työtön*, ‘out of work’. Before endings it is *-ttoma-* or *-ttömä-*, with *tt*. The ending is added to the stem of the genitive, which is why *koti* gives *kodi-*.",
+        "examples": [
+          {
+            "standard": "Onko teillä alkoholitonta olutta?",
+            "spoken": "Onks teillä alkoholitonta olutta?",
+            "regional": null,
+            "gloss": "Do you have alcohol-free beer?"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "-in: tools, and one adjective",
+        "text": "Many words in *-in* are tools made from a verb: *avata*, ‘to open’, gives *avain*, ‘key’, and *keittää*, ‘to boil’, gives *keitin*, ‘cooker’. Their stem is *-ime-*. The common adjective *lämmin*, ‘warm’, looks the same but has *ä* in the stem, and gradation: *lämpimän*, *lämpimät*.",
+        "examples": [
+          {
+            "standard": "Unohdin avaimet kotiin.",
+            "spoken": "Mä unohin avaimet kotiin.",
+            "regional": null,
+            "gloss": "I left the keys at home."
+          },
+          {
+            "standard": "Haluaisin jotain lämmintä.",
+            "spoken": "Mä haluisin jotain lämmintä.",
+            "regional": null,
+            "gloss": "I’d like something warm."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.nouns.gradation",
+        "why": "In these words the basic form is weak and the stem strong: *asiakas : asiakkaan*. That chapter explains why."
+      },
+      {
+        "key": "fi.nouns.us",
+        "why": "*-us* and *-ys* also end in *s*, but their stems are quite different."
+      },
+      {
+        "key": "fi.nouns.marginal-cases",
+        "why": "The ending *-tta* in *rahatta*, ‘without money’, is related to *-ton* in *rahaton*, ‘penniless’."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.as-ton-in.vieras",
+      "kind": "word",
+      "lemma": "vieras",
+      "pos": "noun, adjective",
+      "cefr": "A2.1",
+      "gloss": "guest; strange, foreign",
+      "detail": {
+        "nuance": "As a noun ‘guest’, as an adjective ‘unfamiliar’: *vieras kieli*, ‘a foreign language’.",
+        "spoken": "vieras",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vieraan"
+          },
+          {
+            "label": "partitive",
+            "form": "vierasta"
+          },
+          {
+            "label": "illative",
+            "form": "vieraaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vieraat tulevat kuudelta.",
+            "spoken": "Vieraat tulee kuudelta.",
+            "regional": null,
+            "gloss": "The guests are coming at six."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tulevat kuudelta.",
+            "cue": "vieras",
+            "gloss": "The guests are coming at six."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vieraat",
+            "accept": [
+              "vieraat"
+            ],
+            "reject": [
+              {
+                "text": "vierat",
+                "reason": "The vowel is long before the ending: *vieraa-*."
+              },
+              {
+                "text": "vieraita",
+                "reason": "This is ‘some guests’, and it would go with *tulee*."
+              }
+            ],
+            "lemma": "vieras",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*vieras*, basic form, plural",
+            "note": {
+              "text": "The *s* goes and the *a* doubles. *Sairas*, ‘ill’, and *rikas*, ‘rich’, do the same.",
+              "contrast": {
+                "a": "vieras : vieraat",
+                "aGloss": "*s* goes",
+                "b": "kysymys : kysymykset",
+                "bGloss": "*s* becomes *ks*",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vieraat tulevat kuudelta.",
+                "spoken": "Vieraat tulee kuudelta.",
+                "regional": null,
+                "gloss": "The guests are coming at six."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.asiakas",
+      "kind": "word",
+      "lemma": "asiakas",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "customer, client",
+      "detail": {
+        "nuance": "Used in shops, offices and health care alike.",
+        "spoken": "asiakas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "asiakkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "asiakasta"
+          },
+          {
+            "label": "illative",
+            "form": "asiakkaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Soitan asiakkaalle iltapäivällä.",
+            "spoken": "Mä soitan asiakkaalle iltapäivällä.",
+            "regional": null,
+            "gloss": "I’ll call the customer in the afternoon."
+          },
+          {
+            "standard": "Odotan asiakasta.",
+            "spoken": "Mä ootan asiakasta.",
+            "regional": null,
+            "gloss": "I’m waiting for a customer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitan ___ iltapäivällä.",
+            "cue": "asiakas",
+            "gloss": "I’ll call the customer in the afternoon."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asiakkaalle",
+            "accept": [
+              "asiakkaalle"
+            ],
+            "reject": [
+              {
+                "text": "asiakaalle",
+                "reason": "The stem is strong: *asiakkaa-*, with *kk*."
+              },
+              {
+                "text": "asiakasta",
+                "reason": "The person you call takes *-lle*."
+              }
+            ],
+            "lemma": "asiakas",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*asiakas*, allative",
+            "note": {
+              "text": "Weak *k* in the basic form, strong *kk* before most endings, and a long *aa*.",
+              "contrast": {
+                "a": "asiakas : asiakkaalle",
+                "aGloss": "weak, then strong",
+                "b": "pankki : pankille",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan asiakkaalle iltapäivällä.",
+                "spoken": "Mä soitan asiakkaalle iltapäivällä.",
+                "regional": null,
+                "gloss": "I’ll call the customer in the afternoon."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odotan ___.",
+            "cue": "asiakas",
+            "gloss": "I’m waiting for a customer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asiakasta",
+            "accept": [
+              "asiakasta"
+            ],
+            "reject": [
+              {
+                "text": "asiakkasta",
+                "reason": "The partitive is made from the basic form, with one *k*."
+              },
+              {
+                "text": "asiakkaan",
+                "reason": "*Odottaa* takes the partitive."
+              }
+            ],
+            "lemma": "asiakas",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*asiakas*, partitive",
+            "note": {
+              "text": "The partitive adds *-ta* to the dictionary form, so it stays weak.",
+              "contrast": {
+                "a": "asiakasta",
+                "aGloss": "partitive",
+                "b": "asiakkaan",
+                "bGloss": "genitive"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Odotan asiakasta.",
+                "spoken": "Mä ootan asiakasta.",
+                "regional": null,
+                "gloss": "I’m waiting for a customer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.kaunis",
+      "kind": "word",
+      "lemma": "kaunis",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "beautiful",
+      "detail": {
+        "nuance": "*Kallis*, ‘expensive’, and *valmis*, ‘ready’, decline in the same way.",
+        "spoken": "kaunis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kauniin"
+          },
+          {
+            "label": "partitive",
+            "form": "kaunista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin kauniin maton.",
+            "spoken": "Mä ostin kauniin maton.",
+            "regional": null,
+            "gloss": "I bought a beautiful rug."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ maton.",
+            "cue": "kaunis",
+            "gloss": "I bought a beautiful rug."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kauniin",
+            "accept": [
+              "kauniin"
+            ],
+            "reject": [
+              {
+                "text": "kaunin",
+                "reason": "The *i* is long in the stem: *kaunii-*."
+              },
+              {
+                "text": "kaunis",
+                "reason": "*Maton* ends in *-n*, so the adjective does too."
+              }
+            ],
+            "lemma": "kaunis",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kaunis*, genitive",
+            "note": {
+              "text": "The *s* goes and the *i* doubles: *kauniin*, *kalliin*, *valmiin*.",
+              "contrast": {
+                "a": "kaunis : kauniin",
+                "aGloss": "beautiful",
+                "b": "vieras : vieraan",
+                "bGloss": "strange"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin kauniin maton.",
+                "spoken": "Mä ostin kauniin maton.",
+                "regional": null,
+                "gloss": "I bought a beautiful rug."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.rakas",
+      "kind": "word",
+      "lemma": "rakas",
+      "pos": "adjective",
+      "cefr": "A2.1",
+      "gloss": "dear, beloved",
+      "detail": {
+        "nuance": "Strong and warm. It opens a letter to people who are close to you. To a stranger you write *hyvä*.",
+        "spoken": "rakas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "rakkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "rakasta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Rakkaat ystävät!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Dear friends,"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Rakkaat ystävät!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Dear friends,",
+            "accept": [
+              "Dear friends,"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Rakkaat* is the *t*-plural of *rakas*, with *kk* in the stem.",
+              "contrast": {
+                "a": "rakas ystävä",
+                "aGloss": "a dear friend",
+                "b": "rakkaat ystävät",
+                "bGloss": "dear friends"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Rakkaat ystävät!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Dear friends,"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.koditon",
+      "kind": "word",
+      "lemma": "koditon",
+      "pos": "adjective, noun",
+      "cefr": "B1.1",
+      "gloss": "homeless",
+      "detail": {
+        "nuance": "Also ‘a homeless person’. The word for having no permanent flat, in official language, is *asunnoton*.",
+        "spoken": "koditon",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kodittoman"
+          },
+          {
+            "label": "partitive",
+            "form": "koditonta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Järjestö auttaa kodittomia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The organisation helps homeless people."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Järjestö auttaa ___.",
+            "cue": "koditon",
+            "gloss": "The organisation helps homeless people."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kodittomia",
+            "accept": [
+              "kodittomia"
+            ],
+            "reject": [
+              {
+                "text": "koditonta",
+                "reason": "This is one homeless person."
+              },
+              {
+                "text": "kodittomat",
+                "reason": "*Auttaa* takes the partitive."
+              }
+            ],
+            "lemma": "koditon",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*koditon*, partitive, plural",
+            "note": {
+              "text": "*-ton* is *-ttoma-* before most endings, and in the plural the *a* goes: *kodittomia*.",
+              "contrast": {
+                "a": "koditon",
+                "aGloss": "homeless",
+                "b": "kodittomia",
+                "bGloss": "homeless people"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Järjestö auttaa kodittomia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The organisation helps homeless people."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "koditon",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "homeless",
+            "accept": [
+              "homeless"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*-ton* or *-tön* on a noun means ‘without’. *Rahaton* is without money, *työtön* without work.",
+              "contrast": {
+                "a": "koditon",
+                "aGloss": "homeless",
+                "b": "kodikas",
+                "bGloss": "cosy, like a home"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Järjestö auttaa kodittomia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The organisation helps homeless people."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.sokeriton",
+      "kind": "word",
+      "lemma": "sokeriton",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "sugar-free",
+      "detail": {
+        "nuance": "Labels in shops are full of this ending: *laktoositon*, *gluteeniton*, *maidoton*.",
+        "spoken": "sokeriton",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sokerittoman"
+          },
+          {
+            "label": "partitive",
+            "form": "sokeritonta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ottaisin sokerittoman limonadin.",
+            "spoken": "Mä ottaisin sokerittoman limsan.",
+            "regional": null,
+            "gloss": "I’ll have a sugar-free soft drink."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ottaisin ___ limonadin.",
+            "cue": "sokeriton",
+            "gloss": "I’ll have a sugar-free soft drink."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sokerittoman",
+            "accept": [
+              "sokerittoman"
+            ],
+            "reject": [
+              {
+                "text": "sokeritonen",
+                "reason": "The stem is *sokerittoma-*, with *tt*, and it ends in a vowel."
+              },
+              {
+                "text": "sokeriton",
+                "reason": "*Limonadin* ends in *-n*, so the adjective does too."
+              }
+            ],
+            "lemma": "sokeriton",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sokeriton*, genitive",
+            "note": {
+              "text": "*-ton : -ttoman*. Both the *t* and the end of the word change.",
+              "contrast": {
+                "a": "sokeriton limonadi",
+                "aGloss": "a sugar-free soft drink",
+                "b": "sokerittoman limonadin",
+                "bGloss": "of one, or the whole object"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ottaisin sokerittoman limonadin.",
+                "spoken": "Mä ottaisin sokerittoman limsan.",
+                "regional": null,
+                "gloss": "I’ll have a sugar-free soft drink."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.alkoholiton",
+      "kind": "word",
+      "lemma": "alkoholiton",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "alcohol-free",
+      "detail": {
+        "nuance": null,
+        "spoken": "alkoholiton",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "alkoholittoman"
+          },
+          {
+            "label": "partitive",
+            "form": "alkoholitonta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko teillä alkoholitonta olutta?",
+            "spoken": "Onks teillä alkoholitonta olutta?",
+            "regional": null,
+            "gloss": "Do you have alcohol-free beer?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko teillä ___ olutta?",
+            "cue": "alkoholiton",
+            "gloss": "Do you have alcohol-free beer?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "alkoholitonta",
+            "accept": [
+              "alkoholitonta"
+            ],
+            "reject": [
+              {
+                "text": "alkoholittomaa",
+                "reason": "The partitive is made from the dictionary form with *-ta*."
+              },
+              {
+                "text": "alkoholiton",
+                "reason": "*Olutta* is partitive, so the adjective is too."
+              }
+            ],
+            "lemma": "alkoholiton",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*alkoholiton*, partitive",
+            "note": {
+              "text": "The partitive has one *t* and keeps the *n*: *-tonta*.",
+              "contrast": {
+                "a": "alkoholitonta",
+                "aGloss": "partitive",
+                "b": "alkoholittoman",
+                "bGloss": "genitive"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko teillä alkoholitonta olutta?",
+                "spoken": "Onks teillä alkoholitonta olutta?",
+                "regional": null,
+                "gloss": "Do you have alcohol-free beer?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.avain",
+      "kind": "word",
+      "lemma": "avain",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "key",
+      "detail": {
+        "nuance": "From *avata*, ‘to open’.",
+        "spoken": "avain",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "avaimen"
+          },
+          {
+            "label": "partitive",
+            "form": "avainta"
+          },
+          {
+            "label": "illative",
+            "form": "avaimeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Unohdin avaimet kotiin.",
+            "spoken": "Mä unohin avaimet kotiin.",
+            "regional": null,
+            "gloss": "I left the keys at home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Unohdin ___ kotiin.",
+            "cue": "avain",
+            "gloss": "I left the keys at home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avaimet",
+            "accept": [
+              "avaimet",
+              "avaimeni"
+            ],
+            "reject": [
+              {
+                "text": "avainet",
+                "reason": "The stem is *avaime-*: *n* gives way to *me*."
+              },
+              {
+                "text": "avaimen",
+                "reason": "This is one key."
+              }
+            ],
+            "lemma": "avain",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*avain*, basic form, plural",
+            "note": {
+              "text": "Words in *-in* have *-ime-* before most endings.",
+              "contrast": {
+                "a": "avain : avaimet",
+                "aGloss": "key",
+                "b": "puhelin : puhelimet",
+                "bGloss": "telephone"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Unohdin avaimet kotiin.",
+                "spoken": "Mä unohin avaimet kotiin.",
+                "regional": null,
+                "gloss": "I left the keys at home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.puhelin",
+      "kind": "word",
+      "lemma": "puhelin",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "telephone",
+      "detail": {
+        "nuance": "Everyday speech has other words too, above all *kännykkä* for a mobile.",
+        "spoken": "puhelin",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "puhelimen"
+          },
+          {
+            "label": "partitive",
+            "form": "puhelinta"
+          },
+          {
+            "label": "illative",
+            "form": "puhelimeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Numero on puhelimessa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The number is in my phone."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Numero on ___.",
+            "cue": "puhelin",
+            "gloss": "The number is in my phone."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhelimessa",
+            "accept": [
+              "puhelimessa",
+              "puhelimessani"
+            ],
+            "reject": [
+              {
+                "text": "puhelinssa",
+                "reason": "Before *-ssa* the stem is *puhelime-*."
+              },
+              {
+                "text": "puhelimella",
+                "reason": "This is ‘with the phone’, as a tool."
+              }
+            ],
+            "lemma": "puhelin",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*puhelin*, inessive",
+            "note": {
+              "text": "*-in* becomes *-ime-*, and then comes the ending.",
+              "contrast": {
+                "a": "puhelin : puhelimessa",
+                "aGloss": "in the phone",
+                "b": "puhelin : puhelinta",
+                "bGloss": "partitive, *n* stays",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Numero on puhelimessa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The number is in my phone."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.as-ton-in.lammin",
+      "kind": "word",
+      "lemma": "lämmin",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "warm",
+      "detail": {
+        "nuance": "Also of food where English says ‘hot’: *lämmin ruoka*, ‘a hot meal’.",
+        "spoken": "lämmin",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lämpimän"
+          },
+          {
+            "label": "partitive",
+            "form": "lämmintä"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Haluaisin jotain lämmintä.",
+            "spoken": "Mä haluisin jotain lämmintä.",
+            "regional": null,
+            "gloss": "I’d like something warm."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluaisin jotain ___.",
+            "cue": "lämmin",
+            "gloss": "I’d like something warm."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lämmintä",
+            "accept": [
+              "lämmintä"
+            ],
+            "reject": [
+              {
+                "text": "lämpimää",
+                "reason": "The partitive is made from the dictionary form: *lämmin* and *-tä*."
+              },
+              {
+                "text": "lämpimän",
+                "reason": "After *jotain*, ‘something’, the adjective is partitive as well."
+              }
+            ],
+            "lemma": "lämmin",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lämmin*, partitive",
+            "note": {
+              "text": "The basic form and the partitive have *mm*, the rest of the forms *mp*: *lämpimän*.",
+              "contrast": {
+                "a": "jotain lämmintä",
+                "aGloss": "something warm",
+                "b": "jotain kylmää",
+                "bGloss": "something cold"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluaisin jotain lämmintä.",
+                "spoken": "Mä haluisin jotain lämmintä.",
+                "regional": null,
+                "gloss": "I’d like something warm."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "lämpimät vaatteet",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "warm clothes",
+            "accept": [
+              "warm clothes"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lämpimät* is the *t*-plural of *lämmin*, with the strong *mp*.",
+              "contrast": {
+                "a": "lämmin takki",
+                "aGloss": "a warm coat",
+                "b": "lämpimät vaatteet",
+                "bGloss": "warm clothes"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ota mukaan lämpimät vaatteet.",
+                "spoken": "Ota lämpimät vaatteet mukaan.",
+                "regional": null,
+                "gloss": "Take warm clothes with you."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

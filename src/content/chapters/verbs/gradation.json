@@ -1,0 +1,1208 @@
+{
+  "key": "fi.verbs.gradation",
+  "domain": "verbs",
+  "title": "Gradation across the verb types",
+  "cefr": "A1.3",
+  "body": {
+    "idea": "The changes themselves are the same in every verb type: *kk* and *k*, *t* and *d*, *p* and *v*. What differs is the direction. In type 1 the basic form is strong and some persons weaken. In types 3, 4 and 6 the basic form is the weak one, and every person in the present is strong. Know the type, and you know which way to go.",
+    "sections": [
+      {
+        "heading": "One change, two directions",
+        "text": "In type 1 the endings decide. *-N*, *-t*, *-mme* and *-tte* close the syllable and weaken the consonant, while the *hän* and *he* forms stay strong. In types 3, 4 and 6 the endings do not matter: the basic form is weak, and all six persons are strong. The form after *ei* follows the *minä* form, so it is weak in type 1 and strong in the others.",
+        "examples": [
+          {
+            "standard": "Lapset hyppäävät veteen, mutta minä en hyppää.",
+            "spoken": "Lapset hyppää veteen, mut mä en hyppää.",
+            "regional": null,
+            "gloss": "The children jump into the water, but I don’t."
+          }
+        ],
+        "table": {
+          "caption": "The same question in four types",
+          "columns": [
+            {
+              "title": "Form",
+              "lang": "en"
+            },
+            {
+              "title": "Type 1",
+              "lang": "fi"
+            },
+            {
+              "title": "Type 3",
+              "lang": "fi"
+            },
+            {
+              "title": "Type 4",
+              "lang": "fi"
+            },
+            {
+              "title": "Type 6",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "basic form",
+              "nukkua",
+              "ajatella",
+              "hypätä",
+              "lämmetä"
+            ],
+            [
+              "I",
+              "nuku|n",
+              "ajattele|n",
+              "hyppää|n",
+              "lämpene|n"
+            ],
+            [
+              "he or she",
+              "nukku|u",
+              "ajattele|e",
+              "hyppää",
+              "lämpene|e"
+            ],
+            [
+              "they",
+              "nukku|vat",
+              "ajattele|vat",
+              "hyppää|vät",
+              "lämpene|vät"
+            ],
+            [
+              "after *ei*",
+              "nuku",
+              "ajattele",
+              "hyppää",
+              "lämpene"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "From weak to strong",
+        "text": "Read this table from the basic form to the *minä* form. A *k* that comes back from nothing is the hardest to guess, so *pelätä*, *pelkään* is best learned as a pair.",
+        "examples": [
+          {
+            "standard": "Pakkaamme tavarat huomenna.",
+            "spoken": "Me pakataan kamat huomenna.",
+            "regional": null,
+            "gloss": "We’ll pack our things tomorrow."
+          }
+        ],
+        "table": {
+          "caption": "Changes met in types 3, 4 and 6",
+          "columns": [
+            {
+              "title": "Change",
+              "lang": "fi"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "I",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "k : kk",
+              "pakata",
+              "pakkaa|n",
+              "to pack"
+            ],
+            [
+              "p : pp",
+              "hypätä",
+              "hyppää|n",
+              "to jump"
+            ],
+            [
+              "t : tt",
+              "ajatella",
+              "ajattele|n",
+              "to think"
+            ],
+            [
+              "– : k",
+              "pelätä",
+              "pelkää|n",
+              "to fear"
+            ],
+            [
+              "v : p",
+              "levätä",
+              "lepää|n",
+              "to rest"
+            ],
+            [
+              "d : t",
+              "riidellä",
+              "riitele|n",
+              "to quarrel"
+            ],
+            [
+              "nn : nt",
+              "kuunnella",
+              "kuuntele|n",
+              "to listen"
+            ],
+            [
+              "mm : mp",
+              "ommella",
+              "ompele|n",
+              "to sew"
+            ],
+            [
+              "rr : rt",
+              "kerrata",
+              "kertaa|n",
+              "to revise, to go over"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Verbs where nothing moves",
+        "text": "Types 2 and 5 do not have this pattern, apart from *tehdä* and *nähdä* with their own *k*. Many verbs of the other types have nothing that can change, such as *tulla*, *opiskella* and *haluta*. A *v* is not always a weak *p* either: *avata*, *avaan* and *siivota*, *siivoan* keep their *v*. In type 1, *st* and *tk* stay as they are: *muistan*, *itken*.",
+        "examples": [
+          {
+            "standard": "Osaatko uida?",
+            "spoken": "Osaatsä uida?",
+            "regional": null,
+            "gloss": "Can you swim?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.type-1",
+        "why": "That chapter shows the weakening type step by step. Here it is set against the other types."
+      },
+      {
+        "key": "fi.verbs.types-4-6",
+        "why": "That chapter is about how the stem is built. This one is about its consonants."
+      },
+      {
+        "key": "fi.nouns.gradation",
+        "why": "Nouns have the same two directions: *pöytä*, *pöydän* weakens and *osoite*, *osoitteen* strengthens."
+      },
+      {
+        "key": "fi.verbs.passive",
+        "why": "The passive has the weak grade in every type: *nukutaan*, *tavataan*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.gradation.kuunnella",
+      "kind": "word",
+      "lemma": "kuunnella",
+      "pos": "verb, type 3",
+      "cefr": "A1.3",
+      "gloss": "to listen",
+      "detail": {
+        "nuance": "What you listen to is in the partitive. To hear is *kuulla*, *kuulen*.",
+        "spoken": "kuunnella",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kuuntelen"
+          },
+          {
+            "label": "he or she",
+            "form": "kuuntelee"
+          },
+          {
+            "label": "I, past",
+            "form": "kuuntelin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuuntelen musiikkia töissä.",
+            "spoken": "Mä kuuntelen musiikkii töissä.",
+            "regional": null,
+            "gloss": "I listen to music at work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ musiikkia töissä.",
+            "cue": "kuunnella, minä",
+            "gloss": "I listen to music at work."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuuntelen",
+            "accept": [
+              "kuuntelen"
+            ],
+            "reject": [
+              {
+                "text": "kuunnelen",
+                "reason": "*Nn* is the weak grade. The personal forms have *nt*."
+              },
+              {
+                "text": "kuulen",
+                "reason": "This is from *kuulla*, ‘I hear’."
+              }
+            ],
+            "lemma": "kuunnella",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*kuunnella*, I, present, *nn→nt*",
+            "note": {
+              "text": "Type 3 has a weak basic form. Take away *-la*, add *e*, and *nn* turns back into *nt*.",
+              "contrast": {
+                "a": "kuunnella : kuuntelen",
+                "aGloss": "weak, then strong",
+                "b": "antaa : annan",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kuuntelen musiikkia töissä.",
+                "spoken": "Mä kuuntelen musiikkii töissä.",
+                "regional": null,
+                "gloss": "I listen to music at work."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.ajatella",
+      "kind": "word",
+      "lemma": "ajatella",
+      "pos": "verb, type 3",
+      "cefr": "A1.3",
+      "gloss": "to think",
+      "detail": {
+        "nuance": "To have something in mind, or to intend. Holding an opinion is often *olla sitä mieltä*. Speech shortens it to *aatella*.",
+        "spoken": "aatella",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "ajattelen"
+          },
+          {
+            "label": "he or she",
+            "form": "ajattelee"
+          },
+          {
+            "label": "I, past",
+            "form": "ajattelin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mitä sinä ajattelet?",
+            "spoken": "Mitä sä aattelet?",
+            "regional": null,
+            "gloss": "What are you thinking?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mitä sinä ___?",
+            "cue": "ajatella",
+            "gloss": "What are you thinking?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ajattelet",
+            "accept": [
+              "ajattelet"
+            ],
+            "reject": [
+              {
+                "text": "ajatelet",
+                "reason": "One *t* is the weak grade of the basic form. The persons have *tt*."
+              },
+              {
+                "text": "aattelet",
+                "reason": "The spoken form of *ajattelet*. This sentence is standard."
+              }
+            ],
+            "lemma": "ajatella",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*ajatella*, you, present, *t→tt*",
+            "note": {
+              "text": "All six persons have *tt*. In type 3 the ending makes no difference to the grade.",
+              "contrast": {
+                "a": "ajatella : ajattelet",
+                "aGloss": "weak, then strong",
+                "b": "ottaa : otat",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä sinä ajattelet?",
+                "spoken": "Mitä sä aattelet?",
+                "regional": null,
+                "gloss": "What are you thinking?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ sitä nyt.",
+            "cue": "ajatella",
+            "gloss": "I’m not thinking about it now."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ajattele",
+            "accept": [
+              "ajattele"
+            ],
+            "reject": [
+              {
+                "text": "ajatele",
+                "reason": "The form after *en* has the same consonant as *ajattelen*: *tt*."
+              }
+            ],
+            "lemma": "ajatella",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*ajatella*, stem after *en*, strong",
+            "note": {
+              "text": "Take *ajattelen* and leave out the *-n*. In type 3 the form after *en* is strong.",
+              "contrast": {
+                "a": "en ajattele",
+                "aGloss": "I don’t think",
+                "b": "en ota",
+                "bGloss": "I don’t take"
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ajattele sitä nyt.",
+                "spoken": "En mä aattele sitä nyt.",
+                "regional": null,
+                "gloss": "I’m not thinking about it now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.pelata",
+      "kind": "word",
+      "lemma": "pelätä",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to be afraid of",
+      "detail": {
+        "nuance": "Takes the partitive. Only the vowels keep it apart from *pelata*, to play a game.",
+        "spoken": "pelätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "pelkään"
+          },
+          {
+            "label": "he or she",
+            "form": "pelkää"
+          },
+          {
+            "label": "I, past",
+            "form": "pelkäsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapsi pelkää pimeää.",
+            "spoken": "Lapsi pelkää pimeetä.",
+            "regional": null,
+            "gloss": "The child is afraid of the dark."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapsi ___ pimeää.",
+            "cue": "pelätä",
+            "gloss": "The child is afraid of the dark."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pelkää",
+            "accept": [
+              "pelkää"
+            ],
+            "reject": [
+              {
+                "text": "pelää",
+                "reason": "The *k* that is missing from *pelätä* comes back in every person."
+              },
+              {
+                "text": "pelaa",
+                "reason": "This is from *pelata*, ‘plays’."
+              }
+            ],
+            "lemma": "pelätä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*pelätä*, he or she, present, *k* returns",
+            "note": {
+              "text": "The weak grade of a single *k* is usually nothing, so the *k* is not visible in the basic form. It returns in *pelkää-*.",
+              "contrast": {
+                "a": "pelätä : pelkää",
+                "aGloss": "weak, then strong",
+                "b": "lukea : luen",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsi pelkää pimeää.",
+                "spoken": "Lapsi pelkää pimeetä.",
+                "regional": null,
+                "gloss": "The child is afraid of the dark."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "En pelkää koiria.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m not afraid of dogs.",
+            "accept": [
+              "I’m not afraid of dogs."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*pelätä*, negative",
+            "note": {
+              "text": "The form after *en* is strong as well: *pelkää*.",
+              "contrast": {
+                "a": "En pelkää koiria.",
+                "aGloss": "I’m not afraid of dogs.",
+                "b": "En pelaa tennistä.",
+                "bGloss": "I don’t play tennis."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En pelkää koiria.",
+                "spoken": "En mä pelkää koiria.",
+                "regional": null,
+                "gloss": "I’m not afraid of dogs."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.levata",
+      "kind": "word",
+      "lemma": "levätä",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to rest",
+      "detail": {
+        "nuance": "The noun is *lepo*, ‘rest’, with the same strong *p*.",
+        "spoken": "levätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lepään"
+          },
+          {
+            "label": "he or she",
+            "form": "lepää"
+          },
+          {
+            "label": "I, past",
+            "form": "lepäsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lepään hetken.",
+            "spoken": "Mä lepään hetken.",
+            "regional": null,
+            "gloss": "I’ll rest for a moment."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hetken.",
+            "cue": "levätä, minä",
+            "gloss": "I’ll rest for a moment."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lepään",
+            "accept": [
+              "lepään"
+            ],
+            "reject": [
+              {
+                "text": "levään",
+                "reason": "*V* is the weak grade of *p*. The personal forms have the *p*."
+              }
+            ],
+            "lemma": "levätä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*levätä*, I, present, *v→p*",
+            "note": {
+              "text": "Leave out the *t* and strengthen: *levätä*, *lepää-*.",
+              "contrast": {
+                "a": "levätä : lepään",
+                "aGloss": "weak, then strong",
+                "b": "sopia : sovin",
+                "bGloss": "strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lepään hetken.",
+                "spoken": "Mä lepään hetken.",
+                "regional": null,
+                "gloss": "I’ll rest for a moment."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.luvata",
+      "kind": "word",
+      "lemma": "luvata",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to promise",
+      "detail": {
+        "nuance": "The person you promise something to is in the allative, *-lle*.",
+        "spoken": "luvata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lupaan"
+          },
+          {
+            "label": "he or she",
+            "form": "lupaa"
+          },
+          {
+            "label": "I, past",
+            "form": "lupasin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lupaan auttaa sinua.",
+            "spoken": "Mä lupaan auttaa sua.",
+            "regional": null,
+            "gloss": "I promise to help you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ auttaa sinua.",
+            "cue": "luvata, minä",
+            "gloss": "I promise to help you."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lupaan",
+            "accept": [
+              "lupaan"
+            ],
+            "reject": [
+              {
+                "text": "luvaan",
+                "reason": "*V* is the weak grade. The personal forms have *p*."
+              },
+              {
+                "text": "luvan",
+                "reason": "This is the genitive of the noun *lupa*, ‘permission’."
+              }
+            ],
+            "lemma": "luvata",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*luvata*, I, present, *v→p*",
+            "note": {
+              "text": "*Luvata* and *lupa*, ‘permission’, share one stem. The verb is weak in its basic form, the noun is strong.",
+              "contrast": {
+                "a": "luvata : lupaan",
+                "aGloss": "verb: weak, then strong",
+                "b": "lupa : luvan",
+                "bGloss": "noun: strong, then weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lupaan auttaa sinua.",
+                "spoken": "Mä lupaan auttaa sua.",
+                "regional": null,
+                "gloss": "I promise to help you."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.lahtea",
+      "kind": "word",
+      "lemma": "lähteä",
+      "pos": "verb, type 1",
+      "cefr": "A1.3",
+      "gloss": "to leave, to set off",
+      "detail": {
+        "nuance": "A type 1 verb with *ht : hd*. In speech the *d* is usually dropped: *lähen*.",
+        "spoken": "lähtee",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lähden"
+          },
+          {
+            "label": "he or she",
+            "form": "lähtee"
+          },
+          {
+            "label": "I, past",
+            "form": "lähdin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lähden kotiin.",
+            "spoken": "Mä lähen kotiin.",
+            "regional": null,
+            "gloss": "I’m going home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kotiin.",
+            "cue": "lähteä, minä",
+            "gloss": "I’m going home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähden",
+            "accept": [
+              "lähden"
+            ],
+            "reject": [
+              {
+                "text": "lähten",
+                "reason": "The *-n* closes the syllable, and in type 1 that weakens *ht* to *hd*."
+              },
+              {
+                "text": "lähen",
+                "reason": "The spoken form of *lähden*. This sentence is standard."
+              }
+            ],
+            "lemma": "lähteä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*lähteä*, I, present, *ht→hd*",
+            "note": {
+              "text": "Type 1 weakens. The basic form has *ht*, and *-n* brings out *hd*.",
+              "contrast": {
+                "a": "lähden",
+                "aGloss": "I leave: weak",
+                "b": "lähtee",
+                "bGloss": "he or she leaves: strong",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähden kotiin.",
+                "spoken": "Mä lähen kotiin.",
+                "regional": null,
+                "gloss": "I’m going home."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Bussi ___ kohta.",
+            "cue": "lähteä",
+            "gloss": "The bus is leaving soon."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähtee",
+            "accept": [
+              "lähtee"
+            ],
+            "reject": [
+              {
+                "text": "lähdee",
+                "reason": "The *hän* form has an open syllable, so type 1 keeps the strong *ht*."
+              }
+            ],
+            "lemma": "lähteä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*lähteä*, third person, present, strong",
+            "note": {
+              "text": "In type 1 the forms for *hän* and *he* keep the grade of the basic form.",
+              "contrast": {
+                "a": "bussi lähtee",
+                "aGloss": "the bus leaves",
+                "b": "bussi ei lähde",
+                "bGloss": "the bus doesn’t leave"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Bussi lähtee kohta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The bus is leaving soon."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.after-ei",
+      "kind": "concept",
+      "lemma": "lämmetä",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "After ei, look at the minä form",
+      "detail": {
+        "nuance": "Weak after *ei* in type 1, strong in types 3, 4 and 6.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vesi ei lämpene.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The water isn’t getting warm."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vesi ei ___.",
+            "cue": "lämmetä",
+            "gloss": "The water isn’t getting warm."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lämpene",
+            "accept": [
+              "lämpene"
+            ],
+            "reject": [
+              {
+                "text": "lämmene",
+                "reason": "*Mm* is the weak grade of the basic form. The stem *lämpene-* is strong."
+              },
+              {
+                "text": "lämpenee",
+                "reason": "After *ei* there is no personal ending, so the *e* is short."
+              }
+            ],
+            "lemma": "lämmetä",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*lämmetä*, stem after *ei*, strong",
+            "note": {
+              "text": "Leave the *-n* out of *lämpenen*. Type 6 is strong in every person, and so is the form after *ei*.",
+              "contrast": {
+                "a": "ei lämpene",
+                "aGloss": "type 6, strong",
+                "b": "ei nuku",
+                "bGloss": "type 1, weak",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vesi ei lämpene.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The water isn’t getting warm."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.basic-form",
+      "kind": "concept",
+      "lemma": "hypätä",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "Back to the dictionary form",
+      "detail": {
+        "nuance": "To look a verb up you have to undo the change. If the ending is *-aan* or *-ään*, try a weak basic form in *-ata* or *-ätä*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hyppään veteen.",
+            "spoken": "Mä hyppään veteen.",
+            "regional": null,
+            "gloss": "I’m jumping into the water."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the basic form",
+            "text": "hyppään",
+            "cue": null,
+            "gloss": "I jump"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hypätä",
+            "accept": [
+              "hypätä"
+            ],
+            "reject": [
+              {
+                "text": "hyppätä",
+                "reason": "The basic form of type 4 is the weak one, with a single *p*."
+              },
+              {
+                "text": "hyppää",
+                "reason": "This is the *hän* form."
+              }
+            ],
+            "lemma": "hypätä",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*hypätä*, basic form",
+            "note": {
+              "text": "A long vowel before *-n* suggests type 4, so the strong *pp* has to weaken on the way back.",
+              "contrast": {
+                "a": "hyppään : hypätä",
+                "aGloss": "type 4",
+                "b": "opin : oppia",
+                "bGloss": "type 1",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hyppään veteen.",
+                "spoken": "Mä hyppään veteen.",
+                "regional": null,
+                "gloss": "I’m jumping into the water."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the basic form",
+            "text": "kerromme",
+            "cue": null,
+            "gloss": "we tell"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kertoa",
+            "accept": [
+              "kertoa"
+            ],
+            "reject": [
+              {
+                "text": "kerroa",
+                "reason": "*Rr* is the weak grade. In type 1 the basic form is strong, with *rt*."
+              },
+              {
+                "text": "kerrata",
+                "reason": "This is a different verb, ‘to revise’: *kertaamme*."
+              }
+            ],
+            "lemma": "kertoa",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*kertoa*, basic form",
+            "note": {
+              "text": "A single vowel other than *e* before *-mme*, here *o*, points to type 1. Its basic form is strong, so *rr* goes back to *rt*.",
+              "contrast": {
+                "a": "kerromme : kertoa",
+                "aGloss": "type 1, to tell",
+                "b": "kertaamme : kerrata",
+                "bGloss": "type 4, to revise",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kerromme sen heille.",
+                "spoken": "Me kerrotaan se niille.",
+                "regional": null,
+                "gloss": "We’ll tell them."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.gradation.no-change",
+      "kind": "concept",
+      "lemma": "muistaa",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "Clusters that never change",
+      "detail": {
+        "nuance": "*St*, *sk* and *tk* stay the same in every form: *ostan*, *lasken*, *itken*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Muistan hänen nimensä.",
+            "spoken": "Mä muistan sen nimen.",
+            "regional": null,
+            "gloss": "I remember his or her name."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hänen nimensä.",
+            "cue": "muistaa, minä",
+            "gloss": "I remember his or her name."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muistan",
+            "accept": [
+              "muistan"
+            ],
+            "reject": [
+              {
+                "text": "muisdan",
+                "reason": "After *s* a *t* does not weaken."
+              }
+            ],
+            "lemma": "muistaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*muistaa*, I, present",
+            "note": {
+              "text": "The *-n* closes the syllable as always, but *st* has no weak grade.",
+              "contrast": {
+                "a": "muistaa : muistan",
+                "aGloss": "no change",
+                "b": "tietää : tiedän",
+                "bGloss": "*t* weakens",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Muistan hänen nimensä.",
+                "spoken": "Mä muistan sen nimen.",
+                "regional": null,
+                "gloss": "I remember his or her name."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

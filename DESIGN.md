@@ -1,0 +1,230 @@
+# Vire design system
+
+Status: locked at Gate 1 on 2026-12-23. A change here needs a decision record in `specs/architecture.md`.
+
+This file is the authority for how Vire looks, moves and speaks. `src/styles/tokens.css` implements section 2 exactly. The lint and audit rules named in section 9 enforce it.
+
+## 1. Thesis
+
+**Nordic-editorial paper and ink.** Vire should read like a well-set Finnish grammar that happens to respond to the keyboard. Order comes from type, alignment, space and hairlines. Boxes, shadows, gradients and decorative icons are not part of the vocabulary.
+
+Three tests for any screen:
+
+1. Cover the accents. Is the hierarchy still clear in ink alone?
+2. Is the Finnish (or English) being studied the largest and darkest thing on the page?
+3. Could any element be removed without losing meaning? Then remove it.
+
+## 2. Tokens
+
+### 2.1 Colour
+
+Every contrast figure below was computed from the OKLCH values. The hex equivalents match those in the brief exactly. "Worst" is the lowest ratio across canvas, surface and elevated.
+
+| Token | Light | Worst | Dark | Worst | Role |
+|---|---|---|---|---|---|
+| `canvas` | `oklch(0.970 0.0070 88.6)` | | `oklch(0.198 0.0076 248.2)` | | Page |
+| `surface` | `oklch(0.943 0.0111 89.7)` | | `oklch(0.237 0.0113 254.1)` | | Rail, inset passages |
+| `elevated` | `oklch(0.991 0.0041 91.4)` | | `oklch(0.270 0.0133 253.0)` | | Drawer, palette, fields |
+| `border` | `oklch(0.881 0.0175 84.6)` | 1.21 | `oklch(0.323 0.0165 255.6)` | 1.20 | Hairlines (decorative only) |
+| `border-strong` | `oklch(0.800 0.0196 83.1)` | 1.58 | `oklch(0.413 0.0218 253.5)` | 1.73 | Section rules, table heads (decorative only) |
+| `control` **new** | `oklch(0.600 0.0200 83)` | 3.34 | `oklch(0.560 0.0200 250)` | 3.24 | Edges of inputs, toggles, checkboxes |
+| `ink` | `oklch(0.233 0.0098 248.2)` | 14.18 | `oklch(0.934 0.0112 89.7)` | 12.40 | Text |
+| `ink-muted` | `oklch(0.435 0.0181 251.4)` | 6.71 | `oklch(0.762 0.0164 248.0)` | 7.08 | Secondary text |
+| `ink-subtle` | `oklch(0.496 0.0175 251.3)` | 5.16 | `oklch(0.668 0.0188 248.1)` | 5.00 | Metadata, key hints |
+| `fjord` | `oklch(0.403 0.0680 235.3)` | 7.60 | `oklch(0.715 0.0737 230.8)` | 6.06 | Primary action, kirjakieli |
+| `pine` | `oklch(0.405 0.0564 174.6)` | 7.41 | `oklch(0.714 0.0790 169.9)` | 6.16 | Stable memory, Easy |
+| `ochre` | `oklch(0.509 0.0995 69.3)` | 5.00 | `oklch(0.757 0.1174 73.3)` | 6.82 | Puhekieli, Hard, caution |
+| `terracotta` | `oklch(0.488 0.1353 31.5)` | 5.71 | `oklch(0.689 0.1303 31.2)` | 5.12 | Again, lapse, remediation |
+| `slate-en` | `oklch(0.396 0.0615 264.5)` | 7.97 | `oklch(0.730 0.0625 264.1)` | 6.28 | English track |
+| `on-accent` **new** | same value as `elevated` | 5.75 | same value as `canvas` | 6.18 | Text on a filled accent |
+
+Two tokens are added to the brief's wall:
+
+- `control`: the brief's borders reach at most 2.09:1. WCAG 1.4.11 needs 3:1 for the edge that identifies a form field, and axe does not test for it.
+- `on-accent`: names the brief's rule for filled buttons, so no component has to branch on theme.
+
+Rules:
+
+- Colour never carries meaning alone. Each register, grade and track also has a word or a mark.
+- Tints: an accent at 10 to 14% over the page colour, and only behind `ink` text. Never put accent-coloured text on its own tint.
+- One filled accent button per view at most.
+- `transparent` and `currentColor` are allowed. No other colour outside this table is.
+
+### 2.2 The wall
+
+`@theme` starts by clearing the default scales so generic utilities do not exist: `--color-*`, `--font-*`, `--text-*`, `--radius-*`, `--shadow-*`, `--ease-*`, `--animate-*`, `--blur-*`, each set to `initial`. Dark values are set on `[data-theme="dark"]`. The theme is applied by a small script in the document head, before first paint, from the saved choice or else the system setting.
+
+Spacing base `0.25rem`. Use steps 1, 2, 3, 4, 5, 6, 8, 12, 16, 24. Layout sizes are named tokens, so nothing needs an arbitrary value: `rail` 240px, `rail-slim` 56px, `sheet` 720px, `palette` 640px, `drawer` 440px, `margin-note` 220px, `measure` 68ch, `reading` the measure and the margin column with the gap between them, `palette-top` 12vh, `drawer-tall` 88vh, `target` 44px. Radii: `sm` 4px (fields, buttons), `md` 8px (palette, popover), `lg` 12px (drawer's leading corners only). No shadows, except one for layers above the page: `--shadow-layer: 0 12px 32px -12px oklch(0.233 0.0098 248.2 / 0.25)`.
+
+### 2.3 Type
+
+Self-hosted from `@fontsource-variable/newsreader/opsz.css` (and `opsz-italic.css`), and `@fontsource/ibm-plex-sans` and `@fontsource/ibm-plex-mono` weights 400, 500, 600. The files include Latin and Latin-Ext. Preload Newsreader roman and Plex Sans 400.
+
+| Token | Family | Size / line (390px) | Size / line (1440px) | Used for |
+|---|---|---|---|---|
+| `headword` | Newsreader 500 | 28 / 34 | 36 / 42 | Word or phrase on a card |
+| `title` | Newsreader 500 | 26 / 32 | 32 / 38 | Page and chapter titles |
+| `heading` | Newsreader 500 | 20 / 28 | 22 / 30 | Sections |
+| `reading` | Newsreader 400 | 20 / 30 | 22 / 33 | Sentences, examples, prompts |
+| `body` | Plex Sans 400 | 16 / 25 | 16 / 25 | Explanations; at most 68ch wide |
+| `ui` | Plex Sans 500 | 15 / 22 | 15 / 22 | Buttons, navigation, labels |
+| `data` | Plex Mono 400 | 13 / 20 | 13 / 20 | Intervals, glosses, gradation, counts |
+| `hint` | Plex Mono 400 | 12 / 16 | 12 / 16 | Key hints only |
+
+- `font-optical-sizing: auto`; mono uses `tabular-nums`.
+- Text fields are never below 16px, so iOS does not zoom.
+- Sentence case everywhere. No all-caps, no letterspaced eyebrow labels.
+- Finnish has long words. Finnish text sets `lang="fi"` with `hyphens: auto` and `overflow-wrap: break-word`. Headwords do not hyphenate; they step down one size when longer than 18 characters at 390px.
+- Italic Newsreader marks a cited word form in running text, as in a grammar book. Content marks it with asterisks: `The adessive *-lla* closes the syllable`. English glosses are set in roman, in single quotes.
+
+## 3. Layout
+
+**Desktop, from 1024px.** A 240px rail on `surface` with a hairline on its right edge. It collapses to 56px with `[`. Reading pages use an asymmetrical grid: 24px gutter, text column of at most 68ch, then a 220px margin column for notes, cards and glosses, like the outer margin of a printed grammar. The margin column folds under the paragraph it belongs to below 1200px.
+
+**Mobile, 390px.** 20px side margins. A bottom bar with five labelled items: Today, Finnish, Words, English, Memory. Capture is a labelled button in the top bar. During review the bottom bar gives way to the grade row.
+
+**Study sheet.** At most 720px wide, with at least 48px of clear space on each side on desktop. While reviewing, the rail collapses to 56px and nothing else is on screen except a progress line in `data` type ("12 left, 5 of them coming back"). The first number is the one Today shows. The second is what has been answered and returns through its learning steps, so that every new answer moves one of the two. A total would grow as new cards come back through their learning steps.
+
+Targets are at least 44×44px on touch and 32px high on desktop, with 24px as the absolute floor (WCAG 2.5.8). Nothing scrolls sideways at 320px, and all pages still work at 200% zoom.
+
+## 4. Views
+
+### 4.1 Today
+
+```
+ Today                                        Wed 23 December
+
+ 34 to review, about 12 minutes
+ ─────────────────────────────────────────────────────────
+ Finnish, standard and spoken                          22
+ English nuance                                         8
+ Contrast: partitive or total object                    4
+ ─────────────────────────────────────────────────────────
+ [ Start  Space ]        Practise a chapter     Add something
+
+ Acquiring now
+ Object cases, step 2                       3 of 9 settled
+```
+
+One sentence, one ruled list, one filled button. There are no stat tiles. When nothing is due it says when the next card is and offers a chapter.
+
+### 4.2 Review
+
+Order of the sheet, top to bottom: context line (`data`: chapter, mode, register), prompt (`headword` or `reading`), answer area, grade row.
+
+- Before reveal, the answer area holds one hairline and the hint `Space`. The answer is not in the DOM, and no layout hint gives away its length.
+- After reveal, the answer appears instantly under the hairline, then the note, then the example pair.
+- Grade row: four equal text buttons split by hairlines. Each shows its key, its word and the next interval: `1 Again 10m`, `2 Hard 2d`, `3 Good 5d`, `4 Easy 12d`. Only the word carries the accent. No fill.
+- The buttons keep their position across all modes and are the same width at 390px.
+- Every key has a visible control for touch: "Show answer", "Undo", "Edit", and a close button.
+
+Register block: kirjakieli and puhekieli sit side by side on desktop and stacked on mobile, with their names always written out. The active one is in `ink`, the other in `ink-muted`, with a 2px rule in `fjord` or `ochre`. Regional notes come after both in a separate block headed "Heard around Tampere", with the line "For listening. Not needed in YKI answers."
+
+### 4.3 Remediation drawer
+
+From the right at 440px on desktop, from the bottom at up to 88% height on mobile. The card stays visible beside it on desktop. Contents, in order:
+
+1. What you wrote and what was expected, aligned one above the other. Changed characters are underlined and labelled, for example `kk→k`; colour only supports this.
+2. "What happened?" with two choices: "A slip, I know this" and "I'm unsure of the rule".
+3. The rule, in two or three sentences, and one contrasting pair.
+4. A field with the original prompt. A correct entry closes the drawer and moves on.
+5. "Skip this step", in plain text.
+
+Neutral wording throughout. Never "Wrong", "Oops" or "Incorrect!".
+
+### 4.4 Grammar
+
+The index is a table of contents: domain, then chapters with their CEFR level and a count of settled cards, in one column with leader space and no boxes. A chapter page runs: title, the idea in one paragraph, worked examples, reference table, what it is confused with, cards. Tables use horizontal rules only, and morphemes are marked by weight (stem 400, ending 600).
+
+The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
+
+### 4.5 Capture
+
+A panel 640px wide, 12vh from the top; full height at 390px. One labelled field takes a word, sentence, concept or link. Below it, one line states what was recognised ("Finnish word", "Grammar concept"), which can be changed. A duplicate is shown before anything is sent for enrichment. Results are an editable list of cards, each with a checkbox, and one button: "Add 3 cards". With no AI key, the same panel opens the manual form and says so in one sentence.
+
+### 4.6 Memory
+
+Four figures in one column, each with a one-sentence reading above it written from the data ("You remember a little more than predicted"):
+
+1. Predicted against actual recall: points with a diagonal reference, sized by number of reviews, with bins of fewer than 10 reviews hollow.
+2. Cards by days to 90% recall (`S90`), per track: bars from zero.
+3. Next 30 days: daily bars from zero, today marked by a label.
+4. Weakest areas: a ruled table of chapters with lapses and a "Practise contrast" link.
+
+Chart rules: direct labels instead of legends, at most three gridlines in `border`, axes start at zero for lengths, and every chart has a table view and a text summary for screen readers. With too little data, the chart is replaced by a sentence saying how many reviews are still needed.
+
+## 5. Components
+
+- **Buttons.** Primary: `fjord` fill, `on-accent` text. Secondary: `control` edge, `ink` text. Quiet: text with an underline on hover. Press scale 0.98.
+- **Fields.** `elevated` fill, 1px `control` edge, visible label above, help or error below, linked with `aria-describedby`. Placeholders show example input only and never replace a label.
+- **Focus.** 2px solid `fjord` outline, 2px offset, on `:focus-visible`, for every interactive element. When the app itself moves focus to a passage (prompt, answer), a 2px rule in the margin beside that passage replaces the outline. It is never removed or clipped, and never hidden under the grade row (WCAG 2.4.11).
+- **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail, for audio and for close. Always with a text label or an accessible name.
+- **Loading.** Local reads show nothing for the first 150ms, then hairline skeletons in the shape of the content, not animated. Enrichment shows the panel's real layout with the step being worked on.
+- **Notices.** One line at the bottom of the sheet, in `role="status"`, with an undo where it applies. No toast stacks.
+
+## 6. Motion
+
+| Duration | Easing | Where |
+|---|---|---|
+| 0ms | none | Reveal, grading, next card, capture open and close, register toggle, search |
+| 120ms | `ease-out-snappy` | Button press, focus ring |
+| 180ms | `ease-out-snappy` | Popover, tooltip, tab indicator |
+| 260ms | `ease-drawer` | Remediation drawer, leech wizard |
+
+Transitions name their properties. Hover effects live inside `@media (hover: hover) and (pointer: fine)`. Under `prefers-reduced-motion: reduce`, movement and scale are removed and opacity is kept. Nothing loops.
+
+## 7. Keyboard
+
+| Key | Action | Active when |
+|---|---|---|
+| `Space` | Reveal, or start from Today | Focus is on the sheet or page, not on a control |
+| `Enter` | Submit a typed answer | In the answer field |
+| `1` to `4` | Again, Hard, Good, Easy | After reveal, not in a text field |
+| `1` to `4` | Choose an option in the decision tree or minimal pairs | Before reveal |
+| `A`, `Shift+A` | Play at normal, slow speed | Not in a text field |
+| `R` | Switch register | Not in a text field |
+| `Z`, `Cmd/Ctrl+Z` | Undo the last grade | Not in a text field. `Cmd/Ctrl+Z` also in an answer field nothing has been typed into |
+| `E` | Edit this card | After reveal |
+| `D` | Mark as doubtful, or take the mark off | After reveal, and on a note page |
+| `N`, `Cmd/Ctrl+K` | Capture | `N` outside text fields; `Cmd/Ctrl+K` anywhere |
+| `?` | Shortcut list | Not in a text field |
+| `Esc` | Close the top layer | Anywhere |
+
+- Only the top layer receives shortcuts. With the drawer or capture open, nothing behind it reacts.
+- A focused button, link or checkbox keeps `Space` and `Enter` for itself.
+- On reveal, focus moves to the answer region, whose name is read out. On the next card, it moves to the prompt, or on a typed card straight into the answer field, which is described by the prompt. `Cmd/Ctrl+Z` in an answer field that is still empty undoes the last grade. The progress line is announced politely.
+- In a text field, letters, digits and `Cmd+Z` belong to the field, except as the table says. After a typed answer is submitted, focus moves to the answer, so `1` to `4` work at once.
+- Match on `event.key`, not `event.code`: `?`, `[` and `Z` sit in different places on Finnish and English keyboards.
+- Single-character shortcuts can be turned off in settings (WCAG 2.1.4, level A). The `Cmd/Ctrl` versions keep working.
+- `Cmd+K` is ignored while text is being composed (`event.isComposing`).
+- Opening a layer moves focus into it, focus stays inside, and closing returns focus to where it was.
+
+## 8. Words in the interface
+
+- Name things as the learner would: "cards", "chapters", "days to 90% recall". Technical terms such as FSRS appear only in Memory settings.
+- Buttons say what happens: "Add 3 cards", not "Submit".
+- Errors say what happened and what to do: "Couldn't reach the speech service. Playing the saved recording instead."
+- Kirjakieli and puhekieli are "standard" and "spoken". Neither is "correct".
+- No praise, streaks, exclamation marks or em dashes. No emoji.
+
+## 9. Ban list
+
+`pnpm audit:ui` fails on any of these in `src/`. Rules marked "review" are also checked by eye in the screenshot audit.
+
+| Id | Banned | How it is caught |
+|---|---|---|
+| S01 | Gradients of any kind, blobs, glows | CSS and class scan: `gradient`, `bg-linear`, `bg-radial`, `bg-conic`, coloured `shadow` |
+| S02 | `backdrop-blur`, `backdrop-filter` | Class and CSS scan |
+| S03 | Any font other than the three families (Inter, Roboto, Arial, Open Sans, Montserrat, Space Grotesk by name) | CSS scan and an e2e check of computed fonts |
+| S04 | `#000`, `#fff`, `black`, `white`, any hex, rgb, hsl or oklch outside `tokens.css` | CSS and AST scan |
+| S05 | Emoji in source strings | Scan for `\p{Extended_Pictographic}` (digits do not match) in `src/` outside `src/content` |
+| S06 | Card grids and nested boxes | Review; also flags `shadow-*` except `shadow-layer` |
+| S07 | `transition-all`, `animate-bounce`, `animate-pulse`, `ease-in`, infinite animation | Class and CSS scan |
+| S08 | `outline-none` or `outline: none` with no `:focus-visible` replacement in the same rule | CSS and AST scan |
+| S09 | `uppercase`, `text-transform: uppercase`, `bg-clip-text` | Class and CSS scan |
+| S10 | "Loading" as the only content of an element; spinners | JSX string scan |
+| S11 | `placeholder` on a field without a label | AST rule |
+| S12 | Em dash in interface strings | JSX string scan outside `src/content` |
+| S13 | Tailwind default palette names and arbitrary values (`text-[13px]`, `bg-[...]`) | Class scan |
+
+A new exception needs a line in the audit's allowlist with a reason. The allowlist starts empty.

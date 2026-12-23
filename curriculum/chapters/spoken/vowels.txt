@@ -1,0 +1,160 @@
+key: fi.spoken.vowels
+read: yes
+idea: After the first syllable, speech simplifies vowels. A diphthong in *-i* can lose the *i*, so *punainen* is *punanen*, and two different vowels in a row can become one long vowel, so *kauhea* is *kauhee*. The first syllable, which carries the stress, does not take part. That one condition explains most of what stays unchanged.
+confused: fi.spoken.endings | There a sound is lost from the end of the word. Here a vowel weakens or merges with the one beside it.
+confused: fi.verbs.type-1 | *Lukee* is ‘he or she reads’ in both registers, and also the spoken form of *lukea*. The verb before it tells which.
+confused: fi.sounds.grammatical-length | There a long vowel is an ending. Here it is two vowels that have merged.
+
+== The i that drops: punainen, punanen
+In an unstressed syllable *-ai-*, *-oi-*, *-äi-* and similar pairs often lose their *i*. Adjectives in *-ainen* and *-oinen*, words such as *sellainen*, and verbs in *-oittaa* are the everyday cases. The conditional can lose it too, *ottasin* for *ottaisin*, and so can the past, *makso* for *maksoi*. The *i* of the plural usually stays, as in *kouluissa*, and so does any *i* in the first syllable: *aina*, *laiva*, *poika*.
+table: Words that lose an i
+| Standard | Spoken | Meaning (en)
+| punainen | punanen | red
+| sellainen | sellanen | that kind of
+| tällainen | tällanen | this kind of
+| viimeinen | viimenen | last
+| kirjoittaa | kirjottaa | to write
+| ottaisin | ottasin | I would take
+ex: Tämä on viimeinen bussi. | Tää on viimenen bussi. | This is the last bus.
+
+== Two vowels that merge: kauhea, kauhee
+A vowel followed by *a* or *ä* can turn into one long vowel. With *-ea* and *-eä* this is heard over most of the country. With *-ia* and *-oa* it is common but less even: some people say *kahvii* and *euroo*, others *kahvia* and *euroa*, and one person may do both. Not every word does it: the basic form *asia* stays as it is. In the first syllable nothing merges: *mua* and *sua* stay as they are.
+table: Pairs that merge
+| Change | Standard | Spoken | Meaning (en)
+| ea→ee | kauhea | kauhee | awful
+| eä→ee | tärkeä | tärkee | important
+| ia→ii | kahvia | kahvii | some coffee
+| oa→oo | euroa | euroo | euros
+| ua→uu | puhua | puhuu | to speak
+ex: Tämä on tärkeä asia. | Tää on tärkee asia. | This is an important matter.
+
+== Adjectives in -ee keep their own set of forms
+*Kauhee* and *vaikee* take their endings on the long vowel: *kauheen*, *vaikeeseen*. Their partitive adds *-ta*: *kauheeta*, *vaikeeta*, where writing has *kauheaa*, *vaikeaa*.
+ex: Se on kauhean vaikeaa. | Se on kauheen vaikeeta. | It’s awfully difficult.
+
+# punanen | punainen | word | adjective | A2.2 | red
+nuance: The other forms lose the *i* as well: *punasen*, *punasta*, *punaset*.
+spoken: punanen
+forms: genitive = punaisen; partitive = punaista
+ex: Minulla on punainen takki. | Mulla on punanen takki. | I have a red coat.
+> typed | Mulla on ___ takki. | punanen | punainen
+no: punainen = This is the standard form.
+rule: *Ai* is in the second syllable, which has no stress, so its *i* goes. In *aina* the same pair is stressed and stays.
+vs: punainen | standard | punanen | spoken | remark
+reg: spoken
+form: *punainen*, spoken
+> typed | Missä mun ___ hanskat on? | punaset | punainen
+no: punaiset = This is the standard form.
+no: punanen = This is one red thing. *Hanskat* is plural.
+rule: The stem *punaise-* loses its *i* in every form: *punaset*, *punasia*.
+vs: punaiset | standard | punaset | spoken | remark
+reg: spoken
+form: *punainen*, t-plural, spoken
+ex: Missä punaiset hanskani ovat? | Missä mun punaset hanskat on? | Where are my red gloves?
+
+# sellanen | sellainen | word | pronoun | A2.2 | that kind of, one like that
+nuance: *Semmonen* means the same and is at least as common. *Tällanen* and *tämmönen* are ‘this kind of’.
+spoken: sellanen
+forms: genitive = sellaisen; partitive = sellaista
+ex: Minäkin haluan sellaisen. | Mäkin haluun sellasen. | I want one like that too.
+> typed | Mäkin haluun ___. | sellasen / semmosen | sellainen
+no: sellaisen = This is the standard form.
+no: sellanen = One whole thing as the object of ‘want’ needs the *-n*.
+rule: The *i* goes from the stem *sellaise-*, and the case ending stays: *sellasen*.
+vs: sellaisen | standard | sellasen | spoken | remark
+reg: spoken
+form: *sellainen*, genitive form, spoken
+
+# kauhee | kauhea | word | adjective | A2.2 | awful, terrible
+nuance: *Kauheen* before an adjective is simply ‘very’, also for good things: *kauheen kiva*.
+spoken: kauhee
+forms: genitive = kauhean; partitive = kauheaa
+ex: Minulla oli kauhea päivä. | Mulla oli kauhee päivä. | I had a terrible day.
+> typed | Mulla oli ___ päivä. | kauhee | kauhea
+no: kauhea = This is the standard form.
+rule: *E* and *a* in an unstressed position become one long *ee*. *Vaikea*, *nopea*, *korkea* and *tärkeä* do the same.
+vs: kauhea | standard | kauhee | spoken | remark
+reg: spoken
+form: *kauhea*, spoken
+> flip | Voi kauheeta! | How awful!
+rule: *Kauheeta* is the spoken partitive, for standard *kauheaa*.
+vs: kauheaa | standard | kauheeta | spoken | remark
+ex: Voi kauheaa! | Voi kauheeta! | How awful!
+
+# vaikee | vaikea | word | adjective | A2.2 | difficult
+spoken: vaikee
+forms: genitive = vaikean; partitive = vaikeaa
+ex: Tämä kysymys on liian vaikea. | Tää kysymys on liian vaikee. | This question is too difficult.
+> typed | Tää kysymys on liian ___. | vaikee | vaikea
+no: vaikea = This is the standard form.
+no: vaikeeta = This is the partitive, for something in general: *se on vaikeeta*. One question is *vaikee*.
+rule: *Vaikea* ends in *-ea*, which becomes *-ee*.
+vs: vaikea | standard | vaikee | spoken | remark
+reg: spoken
+form: *vaikea*, spoken
+
+# kahvii | kahvi | concept | - | A2.2 | the partitive -ia in speech
+nuance: The same happens in *tuntii*, *lasii* and in plurals such as *ihmisii*.
+ex: Onko vielä kahvia? | Onks vielä kahvii? | Is there any coffee left?
+> typed | Onks vielä ___? | kahvii / kahvia | kahvi
+no: kahvi = An open amount in a question like this is in the partitive.
+no: kahviin = This is ‘into the coffee’, with *-n*.
+rule: *-ia* can merge into *-ii*. The full *kahvia* is also heard in speech, so both are right here.
+vs: kahvii | some coffee | kahviin | into the coffee
+reg: spoken
+form: *kahvi*, partitive, spoken
+
+# istuu | istua | concept | - | A2.2 | the basic form of a verb in speech
+nuance: *Puhuu*, *lukee*, *sanoo* and *kysyy* can all be the basic form in speech. After *voida*, *haluta* or *saada* you know that it is.
+ex: Voiko tässä istua? | Voiks tässä istuu? | Can one sit here?
+> flip | Mä haluun lukee sen. | Haluan lukea sen.
+rule: After *haluta* comes the basic form, so *lukee* here is *lukea*, although it looks like ‘he or she reads’.
+vs: Mä haluun lukee. | I want to read. | Se lukee. | He or she is reading.
+instruction: Say this in standard Finnish
+to: fi
+ex: Haluan lukea sen. | Mä haluun lukee sen. | I want to read it.
+> flip | Se istuu tossa. | He or she is sitting there.
+rule: Here *istuu* is the ordinary third person, the same in both registers.
+vs: Se istuu tossa. | He or she is sitting there. | Voiks tossa istuu? | Can one sit there?
+form: *istua*, he or she, present
+ex: Hän istuu tuossa. | Se istuu tossa. | He or she is sitting there.
+
+# kirjottaa | kirjoittaa | word | verb, type 1 | A2.2 | to write
+nuance: *Osottaa* and *tarkottaa* lose their *i* too. *Soittaa* has it in the stressed syllable and keeps it.
+spoken: kirjottaa
+forms: I, present = kirjoitan; I, past = kirjoitin
+ex: Voitko kirjoittaa sen tähän? | Voitsä kirjottaa sen tähän? | Could you write it here?
+> typed | Voitsä ___ sen tähän? | kirjottaa | kirjoittaa
+no: kirjoittaa = This is the standard form.
+rule: *Oi* is in the second syllable, so the *i* goes: *kirjottaa*, *mä kirjotan*.
+vs: kirjottaa | to write, i lost | soittaa | to ring, i kept | remark
+reg: spoken
+form: *kirjoittaa*, spoken
+
+# ottasin | ottaa | concept | - | A2.2 | the conditional in speech
+nuance: *Antasin* and *maksasin* are made the same way. *Menisin* and *tulisin* have only the one *i* and keep it. *Haluaisin* loses its *a* instead: *haluisin*.
+ex: Ottaisin yhden pullan. | Mä ottasin yhden pullan. | I’d like one bun.
+> typed | Mä ___ yhden pullan. | ottasin | ottaa
+no: ottaisin = This is the standard form, also heard in speech. The card asks for the short one.
+no: otin = This is the past: ‘I took’.
+rule: The *i* of *-isi-* goes after *a* in an unstressed syllable: *ottaisin*, *ottasin*. The second *i* is still there to mark the conditional.
+vs: Mä ottasin pullan. | I’d like a bun. | Mä otin pullan. | I took a bun.
+reg: spoken
+form: *ottaa*, I, conditional, spoken
+
+# aina | aina | concept | - | A2.2 | the first syllable stays
+ex: Olet aina myöhässä. | Sä oot aina myöhässä. | You’re always late.
+> decide | Which word keeps its *i* in speech? | aina
+options: punainen; aina; sellainen
+instruction: Choose the word
+lang: en
+to: fi
+rule: *Ai* in *aina* is in the first syllable, which has the stress. The other two have it later in the word.
+vs: aina | stays | punainen : punanen | changes | remark
+> typed | Se soittaa ___ illalla. | mulle | minä
+no: minulle = This is the standard form.
+rule: The *i* of *soittaa* is in the first syllable, so the verb is the same in both registers. It is the pronoun that changes.
+vs: Hän soittaa minulle. | standard | Se soittaa mulle. | spoken | remark
+reg: spoken
+form: *minä*, allative, spoken
+ex: Hän soittaa minulle illalla. | Se soittaa mulle illalla. | He or she will ring me in the evening.

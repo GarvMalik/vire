@@ -1,0 +1,538 @@
+key: en.pack.precision
+prefix: en.precision
+read: yes
+
+// Linking phrases
+
+# notwithstanding | notwithstanding | word | preposition | C2 | in spite of
+nuance: It can stand before its noun or, unusually for English, after it: *these doubts notwithstanding*. In contracts it says which clause wins: *notwithstanding clause 4* means that clause 4 does not prevent this.
+register: formal; law, essays
+collocations: notwithstanding the fact that; this notwithstanding; notwithstanding any other provision
+near: despite = *Despite* is the ordinary word and always comes before its noun.
+near: nevertheless = *Nevertheless* links two sentences and takes no noun.
+ex: Notwithstanding its age, the car runs perfectly.
+> typed | The heavy rain ___, the match went ahead. | notwithstanding | not…
+no: despite = *Despite* goes in front: *despite the heavy rain*.
+no: nevertheless = That would need a full sentence before it: *It rained. Nevertheless, the match went ahead.*
+rule: *Notwithstanding* is one of the few English prepositions that can follow their noun.
+instruction: Type the formal word that can follow its noun
+ex: His objections notwithstanding, the vote was held.
+
+# insofar-as | insofar as | phrase | conjunction | C2 | to the extent that
+nuance: It limits a statement: it is true this far and no further. British writers also use four words, *in so far as*.
+strength: Restricts the claim, sometimes to very little.
+register: formal
+collocations: insofar as possible; only insofar as; insofar as it concerns
+near: inasmuch as = *Inasmuch as* mostly gives a reason: ‘because, seeing that’.
+near: as far as = *As far as* is for the limits of knowledge or concern: *as far as I know*.
+ex: The rules matter only insofar as people follow them.
+> typed | The plan was a success only ___ as it bought us some time. | insofar / in so far / in as far | in…
+no: inasmuch = *Inasmuch as* is mostly used to give a reason. This sentence sets a limit.
+rule: *Insofar as* marks how far a statement holds.
+vs: insofar as it works | to the extent that it does | inasmuch as it works | since it does
+instruction: Complete the phrase that sets a limit to the claim
+ex: I am interested in the past insofar as it explains the present.
+> flip | I will help insofar as I can. | I will help as much as I can, and there may be limits to that.
+ex: We will answer your questions insofar as the law allows.
+
+# albeit | albeit | word | conjunction | C1 | although
+nuance: It adds a limit in a few words and is normally followed by an adjective, an adverb or a phrase, not by a full clause. It is said as three words, *all-be-it*.
+register: formal, though now common in the news
+collocations: albeit slowly; albeit briefly; albeit with some reservations
+near: although = *Although* can begin a full clause, and is right in any style.
+near: even if = *Even if* leaves open whether the thing is so. *Albeit* accepts that it is.
+ex: The patient is improving, albeit slowly.
+> typed | It was a useful meeting, ___ a short one. | albeit | alb…
+no: although = Good English here too. The card wants the more formal word.
+no: despite = *Despite* needs a noun or an *-ing* form: *despite being short*.
+rule: Use *albeit* for a short limit added to what you have just said.
+vs: useful, albeit short | a few words follow | useful, although it was short | a clause follows | remark
+instruction: Type the formal link that adds a small limit
+ex: He agreed, albeit with little enthusiasm.
+
+# that-said | that said | phrase | - | C1 | even so; in spite of what I have just said
+nuance: It keeps the previous remark and turns to the other side of it. *Having said that* works in the same way; a few strict readers want its subject to be the person who spoke.
+strength: The first statement stands, but with less weight.
+register: neutral
+near: nevertheless = *Nevertheless* is more formal, and can follow anybody’s statement.
+near: that is to say = *That is to say* explains the same point again. It does not turn.
+ex: The hotel is old and noisy. That said, I would stay there again.
+> typed | The room was tiny and the lift was broken. ___ said, we slept very well. | That | -
+no: This = The fixed phrase looks back with *that*.
+no: Having = *Having said that* needs its last word.
+rule: *That said* does not take anything back. It limits what came before.
+instruction: Complete the two-word phrase that turns to the other side
+ex: The film is far too long. That said, the ending is worth the wait.
+
+# by-the-same-token | by the same token | phrase | - | C1 | for the same reason; following the same logic
+nuance: The second statement has to follow from the same principle as the first. It is not simply another word for *also*.
+register: neutral to formal
+near: likewise = *Likewise* only says that something is similar.
+near: conversely = *Conversely* turns the relation round.
+ex: You may not enter his room without asking. By the same token, he should knock on your door.
+> typed | He expects honesty from others and, by the same ___, never hides his own mistakes. | token | t…
+no: time = *At the same time* is another phrase, with *at*.
+no: logic = *By the same logic* is good English too. The card wants the fixed phrase.
+rule: Use it when one principle leads to both statements.
+instruction: Complete the fixed phrase for ‘following the same logic’
+ex: Fame brings friends and, by the same token, enemies.
+> flip
+
+# conversely | conversely | word | adverb | C1 | looked at the other way round
+nuance: Strictly, the two parts change places: A affects B, and B affects A. In looser use it introduces any opposite case.
+register: formal
+near: on the contrary = *On the contrary* denies what was just said.
+near: on the other hand = *On the other hand* brings a contrasting point, with nothing turned round.
+ex: Tired people make mistakes and, conversely, making mistakes is tiring.
+> typed | Higher wages can push prices up. ___, higher prices can push wages up. | Conversely | Con…
+no: Consequently = That would make the second a result of the first. Here the two change places.
+no: Contrarily = It is rare and means in an opposite or stubborn way.
+rule: Look for a pair that has been turned round: A to B, then B to A.
+instruction: Type the adverb for a relation that is turned round
+ex: A strong currency makes imports cheap. Conversely, a weak one makes them dear.
+
+# to-that-end | to that end | phrase | - | C1 | for that purpose
+nuance: The sentence before states an aim, and the phrase introduces what is done about it. *To this end* is equally common.
+register: formal
+near: to that effect = *To that effect* means ‘with roughly that meaning’: *words to that effect*.
+near: therefore = *Therefore* gives a result. *To that end* gives a step towards a goal.
+ex: We want to cut waste. To that end, we have stopped printing the minutes.
+> typed | The school wants more children to cycle. To that ___, it has built a covered bicycle shed. | end | e…
+no: effect = *To that effect* reports a meaning: *she said something to that effect*.
+no: extent = *To that extent* means as far as that goes.
+rule: Here *end* has its old sense of ‘aim’, as in *the end justifies the means*.
+vs: To that end, he wrote to her. | for that purpose | He wrote words to that effect. | with that meaning
+instruction: Complete the phrase that moves from an aim to an action
+ex: She hopes to study in Japan and, to that end, is saving every penny.
+
+# let-alone | let alone | phrase | conjunction | C1 | and even less; and certainly not
+nuance: It follows a negative or something close to one. The easier or smaller thing comes first, and the harder one after the phrase.
+strength: Makes the second denial stronger than the first.
+register: neutral
+near: much less = *Much less* has the same meaning and is a little more formal.
+near: never mind = *Never mind* can be used in the same way in informal speech.
+ex: I have hardly had time to open the book, let alone finish it.
+> typed | He cannot boil an egg, ___ alone cook dinner for ten. | let | -
+no: leave = *Leave alone* means not to touch or disturb. It is not standard for this meaning.
+no: much = The other phrase is *much less*. The two are not mixed.
+rule: Easy thing, *let alone*, hard thing.
+vs: He cannot walk, let alone run. | right order | He cannot run, let alone walk. | wrong order: walking is easier | remark
+instruction: Complete the phrase that goes on to something even less likely
+ex: Few people have heard of the island, let alone been there.
+
+# for-all | for all | phrase | preposition | C2 | in spite of
+nuance: It stands before a noun, usually with a possessive: *for all her money*. It grants the fact and denies that it made the difference one might expect. *For all I know* is separate: ‘I do not know, and it may be so’.
+register: neutral to formal
+collocations: for all its faults; for all his efforts; for all that
+near: despite = *Despite* is plainer. *For all* suggests that there was a great deal of the thing.
+near: given = *Given* offers a fact as a reason. *For all* says that the fact made less difference than expected.
+ex: For all its faults, the old system was easy to understand.
+> flip | For all his talk of change, he did very little. | In spite of all his talk of change, he did very little.
+rule: Before a possessive and a quality (*its faults*, *his charm*), *for all* usually means ‘in spite of’.
+vs: For all her money, she was lonely. | in spite of it | For all I know, she is rich. | I cannot say that she is not. | remark
+instruction: Say this in other words
+
+# if-anything | if anything | phrase | - | C1 | if there is any difference at all, it is the opposite or more
+nuance: It usually follows a denial and corrects in the other direction, with care: the speaker does not insist that there is a difference.
+strength: Cautious.
+register: neutral
+near: in fact = *In fact* states the correction firmly.
+near: rather = *Rather* replaces one description with a better one.
+ex: The second version is no shorter. If anything, it is longer.
+> typed | He is certainly not shy. If ___, he talks too much. | anything | -
+no: something = The phrase is fixed with *anything*.
+no: so = *If so* means ‘if that is true’. The second sentence goes the other way.
+rule: The usual order is a denial, then *if anything*, then a step the other way.
+instruction: Complete the phrase that corrects in the opposite direction
+ex: The medicine did not help. If anything, she felt worse.
+> flip | Prices have not fallen. If anything, they have risen. | They have certainly not fallen, and if there has been any change, it was a rise.
+
+# as-it-were | as it were | phrase | - | C2 | in a way, though not literally
+nuance: It asks the listener not to take a word or an image too exactly. It stands next to that word, between commas.
+strength: Softens one expression, not the whole claim.
+register: formal, a little old-fashioned
+near: so to speak = *So to speak* has the same function and is less formal.
+near: as if = *As if* introduces a comparison: *as if it were new*.
+ex: The kitchen is, as it were, the engine room of the house.
+> typed | She was, as it ___, the memory of the firm: she had outlasted nine directors. | were | -
+no: was = *As it was* means ‘in the state that it was in’, or ‘in the event’.
+no: is = *As it is* means ‘in the present state of things’.
+rule: The phrase is an old subjunctive and keeps this form in every tense.
+vs: He is, as it were, a king. | not literally | We left it as it was. | unchanged | remark
+instruction: Complete the fixed phrase that marks an image
+ex: He has been put, as it were, out to grass.
+> flip | The village has, as it were, gone to sleep. | The speaker marks ‘gone to sleep’ as an image: the village has become very quiet.
+
+# by-and-large | by and large | phrase | - | C1 | on the whole; in most ways
+nuance: It admits exceptions without naming them. The phrase comes from sailing and has nothing to do with size today.
+strength: Weaker than *always*, about as strong as *mostly*.
+register: neutral
+near: on balance = *On balance* gives a verdict after weighing both sides.
+near: largely = *Largely* goes with one word: *largely empty*.
+ex: By and large, the neighbours get on well.
+> typed | By and ___, the new timetable works, though the late buses are still a problem. | large | -
+no: by = *By and by* is an old phrase meaning ‘before long’.
+no: far = *By far* goes with a comparison: *by far the best*.
+rule: Use it for a statement that holds in general and not in every case.
+instruction: Complete the phrase for ‘generally speaking’
+ex: The reviews were, by and large, kind.
+
+# on-balance | on balance | phrase | - | C1 | after considering both sides
+nuance: It introduces a judgement and tells the reader that there were good points on the other side too.
+strength: A real preference, but not an overwhelming one.
+register: neutral to formal
+near: by and large = *By and large* is about what is generally true, not about a decision.
+near: on reflection = *On reflection* means after thinking again, often with a change of mind.
+ex: On balance, I think that we were right to wait.
+> typed | There is much to be said for both designs, but on ___ I prefer the first. | balance | b…
+no: reflection = *On reflection* means that you have thought again. The card wants the phrase from weighing.
+no: average = *On average* is about numbers.
+rule: Picture a pair of scales: one side is heavier, and the other is not empty.
+instruction: Complete the phrase for a verdict after weighing
+ex: The changes have been, on balance, good for the town.
+
+// Fixed expressions
+
+# beg-the-question | beg the question | phrase | verb | C2 | to assume the very thing that you should prove; also, to raise the question
+nuance: The first sense is the traditional one, from logic. The second, *this begs the question why*, is now the commoner and is in dictionaries, but many careful writers object to it. *Raise the question* offends nobody.
+register: formal in the first sense, neutral in the second
+near: raise the question = *Raise the question* is the safe choice for ‘makes one ask’.
+near: evade the question = To *evade* it is to avoid answering.
+ex: To call a law fair ‘because it is just’ begs the question.
+> typed | If nobody was at home, that ___ the question of who closed the window. | raises / raised | r…
+no: begs = Very common in this sense and in dictionaries, but many careful writers object to it. The card wants the safe verb.
+no: rises = *Rise* takes no object. You *raise* something.
+rule: Keep *beg the question* for circular arguments if you want to please every reader.
+vs: It begs the question. | It assumes its own conclusion (traditional sense). | It raises the question. | It makes us ask. | remark
+instruction: Type the verb that no reader will object to here
+ex: The report raises the question of who knew.
+> flip | ‘You can trust him, because he never lies’ begs the question. | The reason already assumes what it should prove: that he is honest.
+instruction: Explain this in the traditional sense of the phrase
+
+# exception-proves-rule | the exception that proves the rule | phrase | - | C2 | an exception that shows there is a rule for the other cases
+nuance: The idea comes from law: if an exception has to be stated, a rule must cover all the rest. In everyday use the phrase often says only that one odd case does not change the general truth. An exception does not prove a rule by breaking it.
+register: neutral
+near: counter-example = A *counter-example* shows that a general statement is false.
+near: anomaly = An *anomaly* is an odd case that the rule does not explain.
+ex: The men in my family are short. My uncle Tom, at two metres, is the exception that proves the rule. | - | Everyday sense: one odd case does not change the general truth.
+> flip | A sign says ‘Free parking on Sundays’. Which rule does this exception prove? | That on other days you have to pay.
+rule: To state an exception is to admit that there is a rule.
+vs: No entry after ten. | So you may enter before ten. | One black swan. | So not all swans are white. | remark
+instruction: Use the original sense of ‘the exception proves the rule’
+ex: The notice ‘No dogs in August’ is the exception that proves the rule: in other months dogs are welcome. | - | Original sense: a stated exception shows that there is a rule.
+
+# to-all-intents-and-purposes | to all intents and purposes | phrase | - | C1 | in every way that matters, though not officially
+nuance: It says that a difference exists but has no practical effect. American English usually has *for all intents and purposes*.
+strength: Close to *completely*; it allows for a technical difference.
+register: neutral to formal
+near: virtually = *Virtually* is shorter and also works with numbers: *virtually all*.
+near: in effect = *In effect* is shorter, and tells how a thing works in practice.
+ex: The war was, to all intents and purposes, over.
+> typed | He never signed a lease, but the flat was, to all ___ and purposes, his. | intents | in…
+no: intensive = *Intensive purposes* is a mishearing of the phrase.
+no: intentions = The fixed phrase keeps the older word *intents*.
+rule: The phrase is a pair of near-synonyms, *intents* and *purposes*.
+instruction: Complete the fixed pair
+ex: After the merger the old name was, to all intents and purposes, dead.
+
+# in-its-own-right | in its own right | phrase | - | C1 | because of its own qualities, not through a connection with something else
+nuance: It answers a suspicion that the person or thing matters only because of another. The possessive changes: *in her own right*, *in their own right*.
+strength: Gives full credit.
+register: neutral to formal
+near: in its own way = *In its own way* means ‘in a manner special to it’, and may be faint praise.
+near: by right = *By right* or *by rights* is about what is legally or properly due.
+ex: The garden is a work of art in its own right.
+> typed | She is a famous painter’s daughter, but a successful artist in her own ___. | right | r…
+no: way = *In her own way* is about manner. Here the point is that she does not depend on her father’s name.
+no: rights = The phrase has the singular.
+rule: *In her own right* means that the credit is hers and not borrowed.
+instruction: Complete the phrase that says the credit is her own
+ex: The sauce is so good that it is a meal in its own right.
+
+# case-in-point | a case in point | phrase | noun | C1 | an example that shows exactly what has just been said
+nuance: The general statement comes first and the example follows. It usually stands after *be*, or alone between commas.
+register: neutral to formal
+near: the case in question = That is simply the case being discussed.
+near: a point in case = This is a slip: the words have changed places.
+ex: Good intentions can do harm. The new bridge is a case in point.
+> typed | Small shops are closing all over town. Our bakery is a case in ___: it shut last month. | point | -
+no: question = *The case in question* is the one we are talking about. It does not mean an example.
+no: fact = *In fact* and *in point of fact* are different phrases, for ‘really’.
+rule: Statement first, then *a case in point*.
+instruction: Complete the phrase for a fitting example
+ex: Fashions come back. A case in point is the vinyl record.
+
+# per-se | per se | phrase | adverb | C1 | in itself; as such
+nuance: It separates the thing itself from its effects or circumstances, and is most common after a negative. It is Latin and is written as two words.
+register: formal, though now also common in speech
+near: as such = After a negative it means much the same: *not a problem as such*. It can also look back to a noun: *he is a guest and should be treated as such*.
+near: in itself = *In itself* means the same in plain English.
+ex: Money is not evil per se.
+> typed | There is nothing wrong with the idea per ___. The trouble is the cost. | se | -
+no: say = That is how it sounds, but the phrase is Latin.
+rule: *Per se* is Latin for ‘by itself’.
+instruction: Complete the Latin phrase, and mind the spelling
+ex: The law does not forbid gambling per se, only gambling in public places.
+
+# at-face-value | take something at face value | phrase | verb | C1 | to accept it as it appears, without looking for a hidden meaning
+nuance: The picture is of a coin or banknote, whose face states its value. It is most common in advice not to do it.
+register: neutral
+collocations: take at face value; accept at face value
+near: on its merits = To judge something *on its merits* is to look closely at its real quality.
+near: literally = To take words *literally* is to read them in their basic sense.
+ex: I took his apology at face value and thought no more about it.
+> typed | She took the offer ___ face value and never read the small print. | at | -
+no: on = You judge something *on its merits*, but you take it *at face value*.
+no: for = To *take something for granted* is another phrase.
+rule: Values and prices go with *at*: *at face value*, *at a low price*, *at cost*.
+instruction: Type the preposition that belongs in the phrase
+ex: These figures should not be taken at face value.
+> flip | I would not take that story at face value. | I would not simply believe it: there may be more behind it.
+
+# lip-service | pay lip service to | phrase | verb | C1 | to say that you support something but do nothing about it
+nuance: It is always a criticism, and a contrast with real behaviour usually follows.
+strength: Accuses of insincerity, though less directly than *hypocrisy*.
+register: neutral to formal; critical
+collocations: pay lip service to equality; mere lip service; little more than lip service
+near: endorse = To *endorse* is to give real and public support.
+near: feign = To *feign* is to pretend to have a feeling or an illness.
+ex: Every party pays lip service to the environment.
+> typed | The firm ___ lip service to safety but buys the cheapest helmets it can find. | pays | p…
+no: gives = *Give lip service* is found too, but the usual verb is *pay*, as in *pay attention* and *pay a compliment*.
+no: does = You can *do somebody a service*, but lip service is *paid*.
+rule: *Lip service* is paid with the lips and with nothing else.
+instruction: Type the verb that goes with this noun
+ex: They paid lip service to the idea and then forgot it.
+> flip
+
+# table-a-motion | table a motion | phrase | verb | C2 | British: to put forward for discussion; American: to postpone discussion
+nuance: The two meanings are nearly opposite. In British use the paper is laid on the table to be talked about; in American use it is left there. With a mixed audience, choose another verb.
+register: formal; meetings, politics
+collocations: table a motion; table an amendment; table a question
+near: put forward = *Put forward* is understood in the same way everywhere.
+near: shelve = To *shelve* a plan is to put it aside, in both varieties.
+ex: The opposition has tabled a motion of no confidence.
+> flip | The proposal was tabled on Monday. | British: it was put forward for discussion. American: discussion of it was put off.
+rule: For an international audience, write *put forward* or *postpone*.
+vs: to table a plan (British) | open the discussion | to table a plan (American) | put the discussion off
+instruction: Say what a British and an American reader would each understand
+
+# set-great-store-by | set great store by | phrase | verb | C2 | to consider very important
+nuance: *Store* here is an old word for value. The amount can change: *set little store by*, *set such store by*. *Lay* or *put* are sometimes used for *set*.
+register: formal
+collocations: set great store by; set little store by; set much store by
+near: value = *Value* is the plain verb.
+near: take stock of = To *take stock of* a situation is to stop and review it.
+ex: My grandmother set great store by good handwriting.
+> typed | He sets great ___ by punctuality, so do not be late. | store | st…
+no: stock = *Stock* belongs to other phrases: *take stock of*, and *put stock in*, which is mainly American.
+no: stake = What is *at stake* is what may be lost.
+rule: You set *store* by what you value.
+instruction: Complete the phrase with an old word for value
+ex: The school sets great store by its choir.
+> flip | She sets little store by titles. | She does not think that titles are important.
+ex: He sets little store by other people’s opinions.
+
+# short-shrift | give short shrift | phrase | verb | C2 | to treat with little attention or sympathy
+nuance: A *shrift* was a confession to a priest, and a short one was all that a condemned prisoner had time for. People and ideas both *get* and *are given* short shrift.
+strength: Stronger than *ignore*: the rejection is quick and rude.
+register: neutral to formal
+collocations: get short shrift; be given short shrift; receive short shrift from
+near: dismiss = *Dismiss* is wider and may come after proper thought.
+near: make short work of = To *make short work of* something is to finish it quickly.
+ex: Anyone who asked for more time got short shrift.
+> typed | My complaint was given short ___: the manager did not even look up. | shrift | sh…
+no: shift = A frequent slip. A *short shift* would be a few hours of work.
+rule: The word is *shrift*, with an *r*. It hardly occurs outside this phrase.
+instruction: Complete the phrase, and mind the old word at the end
+ex: The idea received short shrift from the committee.
+> flip
+
+// Collocations
+
+# wreak-havoc | wreak havoc | phrase | verb | C1 | to cause great damage or disorder
+nuance: The subject is often a storm, a disease or a mistake. The usual past is *wreaked*. *Wrought havoc* is also found; *wrought* is an old past form of *work*.
+strength: Very strong, unless it is meant humorously.
+register: neutral
+collocations: wreak havoc on; wreak havoc with; wreak revenge
+near: play havoc with = *Play havoc with* is a little lighter: *the damp plays havoc with my hair*.
+near: wreck = To *wreck* something is to destroy that one thing.
+ex: Heavy snow wreaked havoc on the roads.
+> typed | The storm ___ havoc all along the coast. | wreaked / wreaks / wrought | wr…
+no: wrecked = The storm may have *wrecked* boats, but havoc is what it caused, not what it destroyed.
+no: reeked = To *reek* is to smell very bad.
+rule: *Wreak* means to cause harm, and lives mainly with *havoc* and *revenge*.
+instruction: Type the verb that goes with ‘havoc’
+ex: One wrong digit can wreak havoc with the accounts.
+
+# broach-the-subject | broach the subject | phrase | verb | C1 | to begin to talk about something difficult
+nuance: It is used for a first mention, when the topic may embarrass or annoy. To *broach* a barrel is to open it, and the topic is opened in the same way.
+register: neutral to formal
+collocations: broach the subject of; broach the topic; broach the idea with
+near: raise = *Raise* is neutral, and can be used for any topic.
+near: breach = To *breach* is to break through a wall or to break an agreement.
+ex: I did not know how to broach the subject of the rent.
+> typed | Nobody dared to ___ the subject of money at the funeral. | broach | bro…
+no: breach = You *breach* a contract or a defence.
+no: brooch = A *brooch* is a piece of jewellery. It sounds the same.
+rule: *Broach* carries the awkwardness. *Raise* does not.
+instruction: Type the verb for a first, careful mention
+ex: She waited until dessert to broach the idea of moving.
+
+# vested-interest | a vested interest | phrase | noun | C1 | a personal reason, often financial, for wanting a certain result
+nuance: It warns that a person’s opinion may not be neutral. It does not say that the person is dishonest. In the plural, *vested interests* are the powerful groups that gain if nothing changes.
+register: neutral to formal
+collocations: have a vested interest in; powerful vested interests
+near: stake = A *stake* in something is a share or a concern in it, with no hint of bias.
+near: conflict of interest = A *conflict of interest* is a clash between a duty and a private gain.
+ex: The builders have a vested interest in a quick decision.
+> typed | He has a ___ interest in the sale, since his brother owns the land. | vested | v…
+no: invested = To be *invested in* something is to care about it. The fixed phrase has another form.
+no: vast = Possible with *knowledge*, but interest of this kind is not measured by size.
+rule: Someone with a *vested interest* is not *disinterested*.
+instruction: Type the adjective in the phrase for a personal stake
+ex: Teachers have a vested interest in good school buildings.
+> flip | The reform was blocked by vested interests. | It was stopped by powerful groups that gain from things as they are.
+ex: The new law upset several vested interests.
+
+# stark-contrast | in stark contrast to | phrase | - | C1 | completely and strikingly different from
+nuance: *Stark* means hard and bare, and it goes with a small group of nouns: *a stark choice*, *a stark warning*, *a stark reminder*.
+strength: Stronger than *in contrast to*.
+register: neutral to formal
+collocations: in stark contrast to; stand in stark contrast; a stark choice; a stark reminder
+near: in sharp contrast to = Almost the same. *Stark* is a little graver.
+near: unlike = *Unlike* only says that two things differ.
+ex: The quiet square stands in stark contrast to the streets around it.
+> typed | Her calm was in ___ contrast to the panic in the room. | stark | sta…
+no: strong = Understandable, but the usual partners here are *stark*, *sharp* and *marked*.
+no: static = *Static* means not moving.
+rule: Learn *stark* with its nouns: contrast, choice, warning, reminder.
+instruction: Type the adjective that often makes ‘contrast’ stronger
+ex: This year’s profit is in stark contrast to last year’s loss.
+> flip | We face a stark choice. | There are only two options or so, they are very different, and there is no comfortable one between them.
+ex: The stark choice was to sell the house or lose the business.
+
+// Understatement and polite codes
+
+# not-unreasonable | not unreasonable | phrase | adjective | C2 | fairly reasonable; hard to object to
+nuance: Two negatives do not simply make a positive. The speaker accepts the thing but holds something back. *Not unlike*, *not unusual* and *not without merit* work in the same way.
+strength: Usually weaker than *reasonable*.
+register: formal; British understatement
+near: reasonable = *Reasonable* is the direct word, with nothing held back.
+near: not bad = *Not bad* is informal and, said warmly, can be real praise.
+ex: It is not unreasonable to ask for a reply within a week.
+> flip | ‘Her request is not unreasonable.’ | It is fair enough. The speaker accepts it, without much warmth.
+rule: The double negative marks careful approval.
+vs: a reasonable price | I am happy with it. | a not unreasonable price | I cannot really complain. | remark
+instruction: How warm is this approval?
+
+# to-say-the-least | to say the least | phrase | - | C1 | and that is putting it mildly
+nuance: It tells the listener that the word just used is weaker than the truth. It follows the word, usually after a comma.
+strength: Makes a mild word strong.
+register: neutral
+near: at the very least = *At the very least* sets a lowest limit: *it will cost £100 at the very least*.
+near: not to mention = *Not to mention* adds one more thing.
+ex: His explanation was odd, to say the least.
+> flip | The journey was uncomfortable, to say the least. | It was very uncomfortable: the speaker has chosen a mild word on purpose.
+rule: Read the word before the phrase as weaker than what is meant.
+vs: It was odd, to say the least. | It was very odd. | It took an hour, at the very least. | It took an hour or more. | remark
+
+# quite-good | quite good | phrase | adjective | C1 | in British use, usually: fairly good, but not very good
+nuance: British *quite* lowers most ordinary adjectives, and the voice decides how far. With adjectives that are already absolute it means ‘completely’: *quite impossible*, *quite right*. In American use *quite good* is usually stronger praise.
+strength: Below *good* for many British speakers.
+register: neutral
+near: rather good = British *rather good* is warmer, and often shows pleasant surprise.
+near: very good = *Very good* is plain praise in all varieties.
+ex: The soup was quite good, but I would not order it again.
+> flip | ‘Your essay is quite good,’ said the English tutor. | Most likely: it is fairly good, and there is room to improve.
+rule: Before an ordinary adjective, British *quite* usually means ‘fairly’. Before an absolute one, it means ‘completely’.
+vs: quite interesting | fairly interesting | quite extraordinary | altogether extraordinary
+instruction: What does this most likely mean from a British speaker?
+> flip | What you suggest is quite impossible. | It is completely impossible: before an absolute adjective, ‘quite’ means ‘completely’.
+ex: You are quite right, and I apologise.
+
+# with-respect | with respect | phrase | - | C2 | a polite signal that the speaker is about to disagree
+nuance: The politeness is real, but so is the disagreement. *With all due respect* and *with the greatest respect* are usually stronger still. *With respect to* is a different phrase and means ‘concerning’.
+strength: Announces a firm objection.
+register: formal; meetings, law, politics
+near: with respect to = *With respect to* introduces a subject: *with respect to your letter*.
+near: respectfully = *Respectfully* describes how something is done.
+ex: With respect, that is not what the contract says.
+> flip | With the greatest respect, I think you have misread the figures. | You are wrong about the figures. The politeness prepares the listener for a firm objection.
+rule: The more respect is offered, the firmer the disagreement usually is.
+vs: With respect, you are mistaken. | I disagree. | With respect to your question, the answer is no. | concerning your question | remark
+instruction: What is the speaker really telling the listener?
+> flip | I am writing with respect to your order. | I am writing about your order. No disagreement is meant.
+ex: The two plans are similar with respect to cost.
+
+# hear-what-you-say | I hear what you say | phrase | - | C2 | often: I have listened, but I do not agree
+nuance: It confirms that the words arrived and says nothing about accepting them. From some speakers it is sincere, so listen for what follows, which is very often *but*. *I hear what you’re saying* is used in the same way.
+strength: A soft refusal.
+register: neutral; meetings, negotiations
+near: I see your point = *I see your point* admits that the point has some force.
+near: I take your point = *I take your point* goes further: the point is accepted.
+ex: I hear what you say, but the date cannot be changed.
+> flip | ‘I hear what you say,’ said the head of department, and turned to the next item. | Probably: I do not agree, and I do not want to discuss it further.
+rule: Hearing is not agreeing.
+vs: I hear what you say. | I listened. | I take your point. | You are right about that. | remark
+instruction: What has the speaker probably decided?
+
+# brave-decision | a brave decision | phrase | noun | C2 | when said drily: a risky and probably unwise decision
+nuance: The words are praise, but in an office or in politics they are often a warning. *Courageous* and *bold* can be used in the same way. When a real danger has been faced, the phrase means what it says.
+strength: As a code, a serious doubt.
+register: neutral; British understatement
+near: bold = *A bold move* can carry the same doubt, but is more often sincere.
+near: rash = *Rash* says openly that too little thought was given.
+ex: Cutting the training budget in the busiest year was a brave decision.
+> flip | ‘You told the director that her plan was bad? That was brave.’ | Probably: that was unwise, and it may cost you something.
+rule: Ask whether any danger was worth facing. If not, *brave* is likely to mean ‘foolish’.
+instruction: What might a British colleague mean by this?
+
+# not-ideal | not ideal | phrase | adjective | C1 | often: bad, and a real problem
+nuance: Literally it says only that something falls short of perfect. In British understatement the distance can be very great, and the facts around it show how great.
+strength: Often much stronger than it looks, but of a small matter it can mean just what it says.
+register: neutral to informal
+near: less than ideal = The same understatement, a little more formal.
+near: unfortunate = *Unfortunate* can be understatement too, and often avoids saying whose fault it was.
+ex: Both lifts are out of order, which is not ideal in a hospital.
+> flip | ‘The boiler has died, which is not ideal in January.’ | It is a serious problem. The mild words are typical understatement.
+rule: Measure the problem by the facts and not by the adjective.
+instruction: How serious is this for the speaker?
+
+# up-to-a-point | up to a point | phrase | - | C1 | partly, but not completely
+nuance: As a reply it is often a polite no. In Evelyn Waugh’s novel *Scoop* a nervous employee says it to his powerful employer whenever the employer is wrong, and British writers still quote it.
+strength: From ‘partly’ down to ‘not really’.
+register: neutral
+near: to some extent = *To some extent* is neutral, and less likely to hide a no.
+near: to the point = *To the point* means relevant and short.
+ex: I agree with you up to a point, but the costs worry me.
+> flip | ‘Was the meeting useful?’ ‘Up to a point.’ | Only partly, and perhaps not very.
+rule: As a whole answer, *up to a point* draws attention to where the agreement stops.
+instruction: How much of a yes is this answer?
+
+# might-want-to | you might want to | phrase | - | C1 | a polite way to say ‘you should’
+nuance: It looks like a guess about your wishes, but it is advice, and from a superior it can be an instruction. *You may wish to* is the formal version.
+strength: As advice, stronger than it sounds.
+register: neutral
+near: you could = *You could* offers one possibility among several.
+near: you had better = *You had better* warns openly that something bad may follow.
+ex: You might want to save a copy before you change anything.
+> flip | ‘You might want to check those figures again.’ | Please check them. The speaker has probably seen a mistake.
+rule: When someone tells you what you *might want*, look for the reason.
+vs: You might want to call her. | I advise it. | You had better call her. | I am warning you. | remark
+instruction: What is the speaker telling the listener to do, and why?
+
+# leave-to-be-desired | leave a lot to be desired | phrase | verb | C1 | to be far from good enough
+nuance: It criticises without naming a fault. The amount can change: *leave something*, *much* or *a great deal to be desired*. *Leave nothing to be desired* is rare and means ‘be perfect’.
+strength: A clear complaint in polite words.
+register: neutral to formal
+near: fall short = To *fall short of* a standard is not to reach it, and the standard is usually named.
+near: unsatisfactory = *Unsatisfactory* is the direct, official word.
+ex: The food was good, but the service left a lot to be desired.
+> typed | His spelling leaves a lot to be ___. | desired | -
+no: desirable = The phrase needs the participle, after *to be*. *Desirable* means worth having.
+no: wished = *Wish* would need *for*, and the fixed phrase has another verb.
+rule: What is left *to be desired* is what is missing.
+instruction: Complete the polite complaint
+ex: The heating leaves something to be desired.
+> flip | The acoustics leave something to be desired. | They are not good. ‘Something’ is polite, and the complaint may be a serious one.

@@ -1,0 +1,1052 @@
+{
+  "key": "fi.rections.infinitive",
+  "domain": "rections",
+  "title": "Verb after verb: which infinitive",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "When one verb follows another, the first decides the form of the second. English has ‘to do’ and ‘doing’. Finnish has the basic form, *tehdä*, and a set of case forms built on *-ma-*: *tekemään*, *tekemässä*, *tekemästä*. The case forms keep their meaning. You go or begin ‘into’ doing, you are ‘in’ the middle of doing, and you stop or are kept ‘from’ doing.",
+    "sections": [
+      {
+        "heading": "Three questions, three forms",
+        "text": "Verbs of wanting, being able and intending take the basic form. Verbs of moving to an action or getting into it take *-maan*. Verbs of stopping, preventing and forbidding take *-masta*. *Käydä* takes *-massa*, as it takes *-ssa* with places.",
+        "examples": [
+          {
+            "standard": "Osaan uida, mutta en pysty uimaan kilometriä.",
+            "spoken": "Mä osaan uida, mut mä en pysty uimaan kilometrii.",
+            "regional": null,
+            "gloss": "I can swim, but I’m not able to swim a kilometre."
+          }
+        ],
+        "table": {
+          "caption": "Which form follows",
+          "columns": [
+            {
+              "title": "Form",
+              "lang": "fi"
+            },
+            {
+              "title": "After these verbs",
+              "lang": "fi"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "tehdä",
+              "haluta, voida, osata, aikoa, yrittää, päättää, saada, ehtiä, uskaltaa",
+              "Haluan nukkua."
+            ],
+            [
+              "tekemään",
+              "mennä, tulla, lähteä, ruveta, päästä, oppia, joutua, pystyä, pyytää",
+              "Menen nukku|maan."
+            ],
+            [
+              "tekemässä",
+              "käydä, olla",
+              "Käyn ui|massa."
+            ],
+            [
+              "tekemästä",
+              "lakata, estää, kieltää, kieltäytyä, varoa",
+              "Lakkasin itke|mästä."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "To begin: alkaa and ruveta",
+        "text": "Both mean ‘to begin’. *Ruveta* takes *-maan*: *rupesin lukemaan*. *Alkaa* takes the basic form in the older norm, *alkoi sataa*. The form *alkoi satamaan* has been accepted in standard Finnish since 2014, but careful texts still often have the basic form.",
+        "examples": [
+          {
+            "standard": "Alkoi sataa.",
+            "spoken": "Alko sataan.",
+            "regional": null,
+            "gloss": "It started to rain."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Asking, preventing and forbidding someone",
+        "text": "With these verbs the other person is the object, and the action has a case form. The direction shows the meaning: you ask someone ‘into’ doing, and prevent someone ‘from’ doing.",
+        "examples": [
+          {
+            "standard": "Pyydän häntä soittamaan sinulle.",
+            "spoken": "Mä pyydän sitä soittaan sulle.",
+            "regional": null,
+            "gloss": "I’ll ask him or her to ring you."
+          }
+        ],
+        "table": {
+          "caption": "Verb, person and action",
+          "columns": [
+            {
+              "title": "Verb",
+              "lang": "fi"
+            },
+            {
+              "title": "Person",
+              "lang": "fi"
+            },
+            {
+              "title": "Action",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "pyytää",
+              "häntä",
+              "odotta|maan",
+              "ask him or her to wait"
+            ],
+            [
+              "auttaa",
+              "häntä",
+              "muista|maan",
+              "help him or her to remember"
+            ],
+            [
+              "estää",
+              "häntä",
+              "lähte|mästä",
+              "prevent him or her from leaving"
+            ],
+            [
+              "kieltää",
+              "häntä",
+              "tupakoi|masta",
+              "forbid him or her to smoke"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.verbs.ma-infinitive",
+        "why": "How *-maan*, *-massa* and *-masta* are made is explained there. Here you learn which verb asks for which."
+      },
+      {
+        "key": "fi.verbs.a-e-infinitives",
+        "why": "That chapter is about the basic form and its other uses."
+      },
+      {
+        "key": "fi.rections.to",
+        "why": "*Päästä* and *tottua* ask *mihin* with nouns, and so with verbs they take *-maan*."
+      },
+      {
+        "key": "fi.spoken.short-verbs",
+        "why": "In speech *nukkumaan* is often *nukkuun*. The rule for choosing it is the same."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.rections.infinitive.haluta-tehda",
+      "kind": "concept",
+      "lemma": "haluta",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "verbs with the basic form",
+      "detail": {
+        "nuance": "*Haluaisin* is the polite way to say what you want.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluaisin puhua suomea paremmin.",
+            "spoken": "Mä haluisin puhuu suomee paremmin.",
+            "regional": null,
+            "gloss": "I’d like to speak Finnish better."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluaisin ___ suomea paremmin.",
+            "cue": "p…",
+            "gloss": "I’d like to speak Finnish better."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhua",
+            "accept": [
+              "puhua"
+            ],
+            "reject": [
+              {
+                "text": "puhumaan",
+                "reason": "This goes with verbs such as *ruveta* and *oppia*, which move you into the action."
+              },
+              {
+                "text": "puhun",
+                "reason": "Only the first verb shows the person."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*puhua*, A-infinitive",
+            "note": {
+              "text": "*Haluta*, *voida*, *osata*, *aikoa* and *yrittää* are followed by the basic form.",
+              "contrast": {
+                "a": "Haluan puhua.",
+                "aGloss": "I want to speak.",
+                "b": "Rupean puhumaan.",
+                "bGloss": "I’ll start to speak."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluaisin puhua suomea paremmin.",
+                "spoken": "Mä haluisin puhuu suomee paremmin.",
+                "regional": null,
+                "gloss": "I’d like to speak Finnish better."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.alkaa",
+      "kind": "word",
+      "lemma": "alkaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to begin",
+      "detail": {
+        "nuance": "*Alkaa* followed by a noun in *-sta* names the starting point: *loma alkaa maanantaista*.",
+        "spoken": "alkaa",
+        "forms": [
+          {
+            "label": "it",
+            "form": "alkaa"
+          },
+          {
+            "label": "it, past",
+            "form": "alkoi"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Alkoi sataa.",
+            "spoken": "Alko sataan.",
+            "regional": null,
+            "gloss": "It started to rain."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Alkoi ___.",
+            "cue": "s…",
+            "gloss": "It started to rain."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sataa",
+            "accept": [
+              "sataa",
+              "satamaan"
+            ],
+            "reject": [
+              {
+                "text": "satamasta",
+                "reason": "This goes with *lakata*, to stop."
+              }
+            ],
+            "lemma": "sataa",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*sataa*, A-infinitive",
+            "note": {
+              "text": "The basic form is the traditional choice. *Alkoi satamaan* is accepted too, and in speech it is very common.",
+              "contrast": {
+                "a": "Alkoi sataa.",
+                "aGloss": "It started to rain.",
+                "b": "Lakkasi satamasta.",
+                "bGloss": "It stopped raining."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Alkoi sataa.",
+                "spoken": "Alko sataan.",
+                "regional": null,
+                "gloss": "It started to rain."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Lakkasi satamasta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It stopped raining.",
+            "accept": [
+              "It stopped raining."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lakata* takes the opposite direction from *alkaa*: out of the action, *-masta*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Lakkasi satamasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It stopped raining."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.ruveta",
+      "kind": "word",
+      "lemma": "ruveta",
+      "pos": "verb, type 4",
+      "cefr": "B1.1",
+      "gloss": "to begin, to take to",
+      "detail": {
+        "nuance": "Everyday in tone. With a profession in *-ksi* it means to take up that work: *ruveta opettajaksi*.",
+        "spoken": "ruveta",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "rupean"
+          },
+          {
+            "label": "I, past",
+            "form": "rupesin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Rupesin opiskelemaan suomea.",
+            "spoken": "Mä rupesin opiskeleen suomee.",
+            "regional": null,
+            "gloss": "I started studying Finnish."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Rupesin ___ suomea.",
+            "cue": "opiskella",
+            "gloss": "I started studying Finnish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opiskelemaan",
+            "accept": [
+              "opiskelemaan"
+            ],
+            "reject": [
+              {
+                "text": "opiskella",
+                "reason": "The basic form goes with *alkaa*. *Ruveta* always has *-maan*."
+              }
+            ],
+            "lemma": "opiskella",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*opiskella*, MA-infinitive, illative",
+            "note": {
+              "text": "*Opiskella* has the stem *opiskele-*, and *-maan* is added to it.",
+              "contrast": {
+                "a": "Rupesin opiskelemaan.",
+                "aGloss": "I started studying.",
+                "b": "Aloin opiskella.",
+                "bGloss": "I started studying."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Rupesin opiskelemaan suomea.",
+                "spoken": "Mä rupesin opiskeleen suomee.",
+                "regional": null,
+                "gloss": "I started studying Finnish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.lakata",
+      "kind": "word",
+      "lemma": "lakata",
+      "pos": "verb, type 4",
+      "cefr": "B1.1",
+      "gloss": "to stop, to cease",
+      "detail": {
+        "nuance": "*Lopettaa* means nearly the same but takes an object: *lopetin tupakoinnin*.",
+        "spoken": "lakata",
+        "forms": [
+          {
+            "label": "it",
+            "form": "lakkaa"
+          },
+          {
+            "label": "it, past",
+            "form": "lakkasi"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vauva lakkasi itkemästä.",
+            "spoken": "Vauva lakkas itkemästä.",
+            "regional": null,
+            "gloss": "The baby stopped crying."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vauva lakkasi ___.",
+            "cue": "itkeä",
+            "gloss": "The baby stopped crying."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "itkemästä",
+            "accept": [
+              "itkemästä"
+            ],
+            "reject": [
+              {
+                "text": "itkeä",
+                "reason": "English ‘crying’ does not help here. After *lakata* the verb is in *-masta* or *-mästä*."
+              },
+              {
+                "text": "itkemään",
+                "reason": "This is the opposite direction: *rupesi itkemään*, started crying."
+              }
+            ],
+            "lemma": "itkeä",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisaeronto"
+            },
+            "form": "*itkeä*, MA-infinitive, elative",
+            "note": {
+              "text": "Stopping leads out of the action, so the form has the ‘from’ case.",
+              "contrast": {
+                "a": "Vauva lakkasi itkemästä.",
+                "aGloss": "The baby stopped crying.",
+                "b": "Vauva rupesi itkemään.",
+                "bGloss": "The baby started crying."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vauva lakkasi itkemästä.",
+                "spoken": "Vauva lakkas itkemästä.",
+                "regional": null,
+                "gloss": "The baby stopped crying."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.paasta-tekemaan",
+      "kind": "concept",
+      "lemma": "päästä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "to get to do something",
+      "detail": {
+        "nuance": "Used when something stood in the way: work, a queue, a long evening.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pääsin nukkumaan vasta yhdeltä.",
+            "spoken": "Mä pääsin nukkuun vasta yhdeltä.",
+            "regional": null,
+            "gloss": "I didn’t get to bed until one."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pääsin ___ vasta yhdeltä.",
+            "cue": "nukkua",
+            "gloss": "I didn’t get to bed until one."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukkumaan",
+            "accept": [
+              "nukkumaan"
+            ],
+            "reject": [
+              {
+                "text": "nukkua",
+                "reason": "The basic form does not follow *päästä*, although English has ‘get to sleep’."
+              },
+              {
+                "text": "nukkumasta",
+                "reason": "This leads out of the action. It goes with *estää* and *lakata*."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*nukkua*, MA-infinitive, illative",
+            "note": {
+              "text": "*Päästä* asks *mihin*, and with a verb that is *-maan*.",
+              "contrast": {
+                "a": "Pääsin nukkumaan.",
+                "aGloss": "I got to bed.",
+                "b": "Sain nukkua pitkään.",
+                "bGloss": "I was allowed to sleep late."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pääsin nukkumaan vasta yhdeltä.",
+                "spoken": "Mä pääsin nukkuun vasta yhdeltä.",
+                "regional": null,
+                "gloss": "I didn’t get to bed until one."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.pyytaa",
+      "kind": "word",
+      "lemma": "pyytää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to ask someone to do something",
+      "detail": {
+        "nuance": "*Pyytää* is to ask for something, *kysyä* to ask a question. What you ask for is an object, and the one you ask it from is in *-lta*: *pyysin häneltä apua*.",
+        "spoken": "pyytää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "pyydän"
+          },
+          {
+            "label": "I, past",
+            "form": "pyysin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pyysin häntä odottamaan.",
+            "spoken": "Mä pyysin sitä oottaan.",
+            "regional": null,
+            "gloss": "I asked him or her to wait."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pyysin häntä ___.",
+            "cue": "odottaa",
+            "gloss": "I asked him or her to wait."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "odottamaan",
+            "accept": [
+              "odottamaan"
+            ],
+            "reject": [
+              {
+                "text": "odottaa",
+                "reason": "The basic form goes with *haluta*. Asking a person takes *-maan*."
+              }
+            ],
+            "lemma": "odottaa",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*odottaa*, MA-infinitive, illative",
+            "note": {
+              "text": "The person is in the partitive and the action in *-maan*.",
+              "contrast": {
+                "a": "Pyysin häntä odottamaan.",
+                "aGloss": "I asked him or her to wait.",
+                "b": "Pyysin häneltä apua.",
+                "bGloss": "I asked him or her for help."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pyysin häntä odottamaan.",
+                "spoken": "Mä pyysin sitä oottaan.",
+                "regional": null,
+                "gloss": "I asked him or her to wait."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pyysin ___ odottamaan.",
+            "cue": "hän",
+            "gloss": "I asked him or her to wait."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "häntä",
+            "accept": [
+              "häntä"
+            ],
+            "reject": [
+              {
+                "text": "häneltä",
+                "reason": "The person is in *-lta* when you ask for a thing. When you ask for an action the person is the object."
+              },
+              {
+                "text": "hänet",
+                "reason": "*Pyytää* takes the partitive when it means asking someone to act."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, partitive",
+            "note": {
+              "text": "The one who is asked to act is in the partitive.",
+              "contrast": {
+                "a": "pyytää häntä odottamaan",
+                "aGloss": "to ask him or her to wait",
+                "b": "pyytää häneltä kynää",
+                "bGloss": "to ask him or her for a pen"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pyysin häntä odottamaan.",
+                "spoken": "Mä pyysin sitä oottaan.",
+                "regional": null,
+                "gloss": "I asked him or her to wait."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.estaa",
+      "kind": "word",
+      "lemma": "estää",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to prevent, to keep from",
+      "detail": {
+        "nuance": "*Kieltää*, to forbid, follows the same pattern: *lääkäri kielsi minua juomasta*.",
+        "spoken": "estää",
+        "forms": [
+          {
+            "label": "it",
+            "form": "estää"
+          },
+          {
+            "label": "it, past",
+            "form": "esti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Melu estää minua nukkumasta.",
+            "spoken": "Melu estää mua nukkumasta.",
+            "regional": null,
+            "gloss": "The noise keeps me from sleeping."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Melu estää minua ___.",
+            "cue": "nukkua",
+            "gloss": "The noise keeps me from sleeping."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nukkumasta",
+            "accept": [
+              "nukkumasta"
+            ],
+            "reject": [
+              {
+                "text": "nukkumaan",
+                "reason": "This leads into sleep. The noise keeps you out of it."
+              },
+              {
+                "text": "nukkua",
+                "reason": "After *estää* the verb is not in the basic form."
+              }
+            ],
+            "lemma": "nukkua",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisaeronto"
+            },
+            "form": "*nukkua*, MA-infinitive, elative",
+            "note": {
+              "text": "You are kept ‘from’ the action, so the form ends in *-masta*.",
+              "contrast": {
+                "a": "Melu estää minua nukkumasta.",
+                "aGloss": "The noise keeps me from sleeping.",
+                "b": "Musiikki auttaa minua nukkumaan.",
+                "bGloss": "Music helps me to sleep."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Melu estää minua nukkumasta.",
+                "spoken": "Melu estää mua nukkumasta.",
+                "regional": null,
+                "gloss": "The noise keeps me from sleeping."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the verb",
+            "text": "Which verb asks for *-masta* after it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kieltää",
+              "ruveta",
+              "haluta"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kieltää",
+            "accept": [
+              "kieltää"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Forbidding keeps someone out of an action. *Ruveta* leads into it, *-maan*, and *haluta* takes the basic form.",
+              "contrast": {
+                "a": "kieltää tupakoimasta",
+                "aGloss": "to forbid smoking",
+                "b": "ruveta tupakoimaan",
+                "bGloss": "to take up smoking"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Melu estää minua nukkumasta.",
+                "spoken": "Melu estää mua nukkumasta.",
+                "regional": null,
+                "gloss": "The noise keeps me from sleeping."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.kayda-massa",
+      "kind": "concept",
+      "lemma": "käydä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "to go and do something",
+      "detail": {
+        "nuance": "*Mennä uimaan* looks forward. *Käydä uimassa* is the whole trip, there and back.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Käyn uimassa kerran viikossa.",
+            "spoken": "Mä käyn uimassa kerran viikossa.",
+            "regional": null,
+            "gloss": "I go swimming once a week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn ___ kerran viikossa.",
+            "cue": "uida",
+            "gloss": "I go swimming once a week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uimassa",
+            "accept": [
+              "uimassa"
+            ],
+            "reject": [
+              {
+                "text": "uimaan",
+                "reason": "This goes with *mennä*."
+              },
+              {
+                "text": "uida",
+                "reason": "After *käydä* the verb needs a case form."
+              }
+            ],
+            "lemma": "uida",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisaolento"
+            },
+            "form": "*uida*, MA-infinitive, inessive",
+            "note": {
+              "text": "*Käydä* asks *missä*, and with a verb that is *-massa*.",
+              "contrast": {
+                "a": "Käyn uimassa.",
+                "aGloss": "I go swimming, as a habit.",
+                "b": "Menen uimaan.",
+                "bGloss": "I’m going for a swim."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn uimassa kerran viikossa.",
+                "spoken": "Mä käyn uimassa kerran viikossa.",
+                "regional": null,
+                "gloss": "I go swimming once a week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.infinitive.oppia",
+      "kind": "word",
+      "lemma": "oppia",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to learn to do",
+      "detail": {
+        "nuance": "*Osata* is to have the skill, and takes the basic form: *osaan lukea*.",
+        "spoken": "oppia",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "opin"
+          },
+          {
+            "label": "I, past",
+            "form": "opin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opin lukemaan viisivuotiaana.",
+            "spoken": "Mä opin lukeen viisvuotiaana.",
+            "regional": null,
+            "gloss": "I learned to read when I was five."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opin ___ viisivuotiaana.",
+            "cue": "lukea",
+            "gloss": "I learned to read when I was five."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukemaan",
+            "accept": [
+              "lukemaan"
+            ],
+            "reject": [
+              {
+                "text": "lukea",
+                "reason": "This follows *osata*, for a skill you already have."
+              }
+            ],
+            "lemma": "lukea",
+            "features": {
+              "MOOD": "MA-infinitive",
+              "SIJAMUOTO": "sisatulento"
+            },
+            "form": "*lukea*, MA-infinitive, illative",
+            "note": {
+              "text": "Learning leads into a skill: *-maan*. Having it does not move: *osaan lukea*.",
+              "contrast": {
+                "a": "Opin lukemaan.",
+                "aGloss": "I learned to read.",
+                "b": "Osaan lukea.",
+                "bGloss": "I can read."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opin lukemaan viisivuotiaana.",
+                "spoken": "Mä opin lukeen viisvuotiaana.",
+                "regional": null,
+                "gloss": "I learned to read when I was five."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,60 @@
+import { readFileSync } from 'node:fs'
+import { beforeAll, describe, expect, it } from 'vitest'
+import { loadAnalyzer, type FinnishAnalyzer } from '~/lib/nlp/finnish-analyzer'
+import { Manifest, Pack } from '~/lib/shared/content'
+import { composePack } from '../../scripts/compose-content'
+
+let analyzer: FinnishAnalyzer
+beforeAll(async () => {
+  analyzer = await loadAnalyzer()
+})
+const manifest = Manifest.parse(JSON.parse(readFileSync('src/content/manifest.json', 'utf8')))
+const compose = (text: string, top = 'read: yes') => {
+  const { pack, errors } = composePack([{ name: 'a.txt', text: `key: fi.pack.core\nprefix: fi.core\nintro: Words.\n${top}\n${text}` }], manifest, analyzer)
+  return { errors, notes: errors.length > 0 ? [] : Pack.parse(pack).notes }
+}
+const talo = '# talo | talo | word | noun | A1.1 | house\nex: Asun talossa. | Mä asun talossa. | I live in a house.\n'
+
+describe('REQ-026 the course as it is written', () => {
+  it('REQ-026 fills in grammar, gloss and example from the sentence', () => {
+    const [note] = compose(`${talo}> typed | Asun ___. | talossa | talo\nno: talolla = On the roof, or by the house.\n> flip`).notes
+    expect(note?.cards[0]).toMatchObject({
+      prompt: { instruction: 'Type the missing form', cue: 'talo', gloss: 'I live in a house.' },
+      answer: { accept: ['talossa'], lemma: 'talo', features: { SIJAMUOTO: 'sisaolento', NUMBER: 'singular' }, form: '*talo*, inessive', examples: [{ spoken: 'Mä asun talossa.' }] },
+    })
+    expect(note?.cards[1]).toMatchObject({ prompt: { text: 'talo' }, answer: { lang: 'en', display: 'house' } })
+  })
+
+  it('REQ-022 nothing counts as reviewed until the file has been read, or while a doubt stands', () => {
+    const status = (body: string, top?: string) => compose(body, top).notes.map((n) => [n.reviewStatus, n.doubt !== null])
+    expect(status(`${talo}> flip`)).toEqual([['reviewed', false]])
+    expect(status(`${talo}> flip`, '')).toEqual([['needs-review', true]])
+    expect(status(`${talo}doubt: Is this said?\n> flip`)).toEqual([['needs-review', true]])
+  })
+
+  it('REQ-026 a form after the negative verb is not called an imperative or a third person', () => {
+    const made = (sentence: string, form: string, lemma: string) =>
+      compose(`# x | ${lemma} | word | verb | A1.1 | x\nex: ${sentence.replace('___', form)} | - | x\n> typed | ${sentence} | ${form} | ${lemma}`).notes[0]?.cards[0]?.answer
+    expect(made('En ___ sinne.', 'mene', 'mennä')).toMatchObject({ features: { NEGATIVE: 'both', TENSE: 'present_simple' }, form: '*mennä*, form after the negative verb, present' })
+    expect(made('Älä ___ koiraa.', 'pelkää', 'pelätä')?.features).toEqual({ NEGATIVE: 'both', TENSE: 'present_simple' })
+    expect(made('En ___ sitä.', 'uskoisi', 'uskoa')?.features).toEqual({ NEGATIVE: 'both', MOOD: 'conditional' })
+    expect(made('En tiedä, ketä ___.', 'äänestän', 'äänestää')?.features).toMatchObject({ PERSON: '1' })
+  })
+
+  it('REQ-026 says what is wrong and where', () => {
+    const said = (body: string) => compose(body).errors.join()
+    expect(said(`${talo}> typed | Käyn ___. | talossa | talo`)).toContain('no example says "Käyn talossa."')
+    expect(said(`${talo}> typed | Asun ___. | talossa | pöytä`)).toContain('does not read "talossa" as pöytä')
+    expect(said('# talot | talo | word | noun | A1.1 | house\nex: Talot ovat vanhoja. | - | The houses are old.\n> typed | ___ ovat vanhoja. | Talot | talo')).toBe('')
+    expect(said(`${talo}colour: red\n> flip`)).toContain('"colour:" does not belong to a note')
+    expect(said(talo)).toContain('no cards')
+  })
+
+  it('REQ-026 a form with two readings has to be chosen', () => {
+    const body = '# saada | saada | word | verb | A1.2 | to get\nex: Hän sai kirjeen. | Se sai kirjeen. | He or she got a letter.\n> typed | Hän sai ___. | kirjeen | kirje'
+    expect(compose(body).notes[0]?.cards[0]?.answer.features).toMatchObject({ SIJAMUOTO: 'omanto' })
+    const kuusi = '# kuusi | kuusi | word | numeral | A1.1 | six\nex: Kello on kuusi. | - | It is six.\n> typed | Kello on ___. | kuusi | kuusi'
+    const { errors, notes } = compose(kuusi)
+    expect(errors.length === 0 ? notes[0]?.cards[0]?.answer.lemma : errors[0]).toMatch(/kuusi/)
+  })
+})

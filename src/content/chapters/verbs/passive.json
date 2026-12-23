@@ -1,0 +1,1062 @@
+{
+  "key": "fi.verbs.passive",
+  "domain": "verbs",
+  "title": "The passive: present and past",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "The Finnish passive says that some person or people do something, and leaves out who. It is closer to ‘one does’ or ‘people do’ than to the English passive: nothing changes places, and the thing acted on is still the object. There is one form for each tense, with no persons to learn.",
+    "sections": [
+      {
+        "heading": "When it is used",
+        "text": "It is the normal choice when the doers are people in general, are not known or do not matter: *Suomessa juodaan kahvia*, *talo myytiin*. Signs and instructions use it too. If it matters who did it, Finnish usually names the person and uses an ordinary active sentence. The passive implies a human doer, so a tree that falls by itself is not in the passive.",
+        "examples": [
+          {
+            "standard": "Tässä talossa puhutaan kolmea kieltä.",
+            "spoken": "Tässä talossa puhutaan kolmee kieltä.",
+            "regional": null,
+            "gloss": "Three languages are spoken in this house."
+          },
+          {
+            "standard": "Tie korjataan kesällä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The road will be repaired in the summer."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Building it",
+        "text": "In types 2 to 6 the present is made from the basic form: lengthen the last vowel and add *-n*. *Syödä* gives *syödään*, and *tavata* gives *tavataan*. In type 1 take the stem of the *minä* form and add *-taan* or *-tään*; if that stem ends in *a* or *ä*, the vowel becomes *e*: *annan*, *annetaan*. In the past the ending is *-ttiin* after a short vowel, and *-tiin* in types 2 and 3. The grade is weak in all these forms.",
+        "examples": [
+          {
+            "standard": "Koulussa opetetaan myös ruotsia.",
+            "spoken": "Koulussa opetetaan myös ruotsii.",
+            "regional": null,
+            "gloss": "Swedish is taught at school too."
+          }
+        ],
+        "table": {
+          "caption": "The passive in the present and past",
+          "columns": [
+            {
+              "title": "Type",
+              "lang": "fi"
+            },
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "Present",
+              "lang": "fi"
+            },
+            {
+              "title": "Past",
+              "lang": "fi"
+            },
+            {
+              "title": "Present, denied",
+              "lang": "fi"
+            },
+            {
+              "title": "Past, denied",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "1",
+              "puhua",
+              "puhu|taan",
+              "puhu|ttiin",
+              "ei puhuta",
+              "ei puhuttu"
+            ],
+            [
+              "1",
+              "antaa",
+              "anne|taan",
+              "anne|ttiin",
+              "ei anneta",
+              "ei annettu"
+            ],
+            [
+              "2",
+              "syödä",
+              "syö|dään",
+              "syö|tiin",
+              "ei syödä",
+              "ei syöty"
+            ],
+            [
+              "3",
+              "mennä",
+              "men|nään",
+              "men|tiin",
+              "ei mennä",
+              "ei menty"
+            ],
+            [
+              "3",
+              "nousta",
+              "nous|taan",
+              "nous|tiin",
+              "ei nousta",
+              "ei noustu"
+            ],
+            [
+              "4",
+              "tavata",
+              "tava|taan",
+              "tava|ttiin",
+              "ei tavata",
+              "ei tavattu"
+            ],
+            [
+              "5",
+              "valita",
+              "vali|taan",
+              "vali|ttiin",
+              "ei valita",
+              "ei valittu"
+            ],
+            [
+              "6",
+              "vanheta",
+              "vanhe|taan",
+              "vanhe|ttiin",
+              "ei vanheta",
+              "ei vanhettu"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Denying it",
+        "text": "The verb of denial is always *ei*. In the present the main verb loses the lengthened vowel and the *-n*: *puhutaan*, *ei puhuta*. In types 2 to 6 the result looks like the basic form: *ei syödä*, *ei tavata*. In the past it is the passive participle in *-ttu* or *-tu*, with *-tty* or *-ty* after front vowels.",
+        "examples": [
+          {
+            "standard": "Sunnuntaina ei tehdä töitä.",
+            "spoken": "Sunnuntaina ei tehä töitä.",
+            "regional": null,
+            "gloss": "People don’t work on Sundays."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.pronouns",
+        "why": "The same form with *me* is the everyday spoken ‘we’: *me mennään*."
+      },
+      {
+        "key": "fi.verbs.passive-compound",
+        "why": "The perfect, the conditional and the other moods of the passive are in that chapter."
+      },
+      {
+        "key": "fi.sentences.generic",
+        "why": "The generic person, *täällä voi uida*, also leaves people out, but its verb is in the *hän* form."
+      },
+      {
+        "key": "fi.object.total-forms",
+        "why": "A singular total object has no *-n* in the passive: *talo myytiin*."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.verbs.passive.people",
+      "kind": "concept",
+      "lemma": "juoda",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "People in general",
+      "detail": {
+        "nuance": "Where English says ‘people’, ‘they’, ‘you’ or ‘one’, Finnish often has the passive.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Suomessa juodaan paljon kahvia.",
+            "spoken": "Suomessa juodaan paljon kahvii.",
+            "regional": null,
+            "gloss": "People drink a lot of coffee in Finland."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suomessa ___ paljon kahvia.",
+            "cue": "juoda",
+            "gloss": "People drink a lot of coffee in Finland."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "juodaan",
+            "accept": [
+              "juodaan"
+            ],
+            "reject": [
+              {
+                "text": "juovat",
+                "reason": "This is the form for *he*, some particular people. The sentence is about everyone."
+              },
+              {
+                "text": "juo",
+                "reason": "This is the *hän* form, and there is no *hän* here."
+              }
+            ],
+            "lemma": "juoda",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*juoda*, passive, present",
+            "note": {
+              "text": "Type 2: lengthen the last vowel of *juoda* and add *-n*. No subject is named.",
+              "contrast": {
+                "a": "Suomessa juodaan kahvia.",
+                "aGloss": "People drink coffee in Finland.",
+                "b": "He juovat kahvia.",
+                "bGloss": "They are drinking coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suomessa juodaan paljon kahvia.",
+                "spoken": "Suomessa juodaan paljon kahvii.",
+                "regional": null,
+                "gloss": "People drink a lot of coffee in Finland."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.type-one",
+      "kind": "concept",
+      "lemma": "puhua",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Type 1: -taan and -ttiin",
+      "detail": {
+        "nuance": "The stem is that of the *minä* form, so it is weak: *nukun*, *nukutaan*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Täällä puhutaan suomea.",
+            "spoken": "Täällä puhutaan suomee.",
+            "regional": null,
+            "gloss": "Finnish is spoken here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Täällä ___ suomea.",
+            "cue": "puhua",
+            "gloss": "Finnish is spoken here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhutaan",
+            "accept": [
+              "puhutaan"
+            ],
+            "reject": [
+              {
+                "text": "puhuu",
+                "reason": "This is the *hän* form. The passive ends in *-taan*."
+              },
+              {
+                "text": "puhuttiin",
+                "reason": "This is the past, ‘was spoken’."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*puhua*, passive, present",
+            "note": {
+              "text": "*Puhun* without *-n* is *puhu-*. Add *-taan*.",
+              "contrast": {
+                "a": "täällä puhutaan",
+                "aGloss": "people speak here",
+                "b": "hän puhuu",
+                "bGloss": "he or she speaks"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä puhutaan suomea.",
+                "spoken": "Täällä puhutaan suomee.",
+                "regional": null,
+                "gloss": "Finnish is spoken here."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kokouksessa ___ rahasta.",
+            "cue": "puhua",
+            "gloss": "Money was discussed at the meeting."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhuttiin",
+            "accept": [
+              "puhuttiin"
+            ],
+            "reject": [
+              {
+                "text": "puhutiin",
+                "reason": "After a short vowel the past has two *t*s: *-ttiin*."
+              },
+              {
+                "text": "puhutaan",
+                "reason": "This is the present."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*puhua*, passive, past",
+            "note": {
+              "text": "*Puhu-* ends in a short vowel, so the past ending is *-ttiin*.",
+              "contrast": {
+                "a": "puhuttiin",
+                "aGloss": "type 1, short vowel",
+                "b": "juotiin",
+                "bGloss": "type 2, two vowels",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kokouksessa puhuttiin rahasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Money was discussed at the meeting."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.a-to-e",
+      "kind": "concept",
+      "lemma": "ostaa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Type 1: a and ä become e",
+      "detail": {
+        "nuance": "*Ostan*, *ostetaan*; *annan*, *annetaan*; *tiedän*, *tiedetään*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Liput ostetaan verkosta.",
+            "spoken": "Liput ostetaan netistä.",
+            "regional": null,
+            "gloss": "The tickets are bought online."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Liput ___ verkosta.",
+            "cue": "ostaa",
+            "gloss": "The tickets are bought online."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ostetaan",
+            "accept": [
+              "ostetaan"
+            ],
+            "reject": [
+              {
+                "text": "ostataan",
+                "reason": "The last *a* of the stem becomes *e* in the passive."
+              },
+              {
+                "text": "ostavat",
+                "reason": "The tickets do not buy anything. They are the object here."
+              }
+            ],
+            "lemma": "ostaa",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*ostaa*, passive, present",
+            "note": {
+              "text": "*Ostan* gives *osta-*, and before *-taan* its *a* turns into *e*.",
+              "contrast": {
+                "a": "ostetaan",
+                "aGloss": "are bought",
+                "b": "ostamme",
+                "bGloss": "we buy"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Liput ostetaan verkosta.",
+                "spoken": "Liput ostetaan netistä.",
+                "regional": null,
+                "gloss": "The tickets are bought online."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mitä sinulle ___?",
+            "cue": "antaa",
+            "gloss": "What were you given?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "annettiin",
+            "accept": [
+              "annettiin"
+            ],
+            "reject": [
+              {
+                "text": "antettiin",
+                "reason": "The stem comes from *annan*, with the weak *nn*."
+              },
+              {
+                "text": "annetaan",
+                "reason": "This is the present, ‘are you given’."
+              },
+              {
+                "text": "annoin",
+                "reason": "This is ‘I gave’."
+              }
+            ],
+            "lemma": "antaa",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*antaa*, passive, past",
+            "note": {
+              "text": "The past has the same stem as the present, *anne-*, and the ending *-ttiin*.",
+              "contrast": {
+                "a": "annetaan",
+                "aGloss": "is given",
+                "b": "annettiin",
+                "bGloss": "was given"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä sinulle annettiin?",
+                "spoken": "Mitä sulle annettiin?",
+                "regional": null,
+                "gloss": "What were you given?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.type-two",
+      "kind": "concept",
+      "lemma": "myydä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Type 2: -dään and -tiin",
+      "detail": {
+        "nuance": "*Myydään* on a sign means ‘for sale’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Talo myytiin viime viikolla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The house was sold last week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Talo ___ viime viikolla.",
+            "cue": "myydä",
+            "gloss": "The house was sold last week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "myytiin",
+            "accept": [
+              "myytiin"
+            ],
+            "reject": [
+              {
+                "text": "myydiin",
+                "reason": "The *d* belongs to the present. The past ending is *-tiin*."
+              },
+              {
+                "text": "myi",
+                "reason": "This would mean that the house sold something."
+              },
+              {
+                "text": "myydään",
+                "reason": "This is the present, ‘is sold’ or ‘for sale’."
+              }
+            ],
+            "lemma": "myydä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*myydä*, passive, past",
+            "note": {
+              "text": "The stem is *myy-*, and after a long vowel or two vowels the past ending has a single *t*.",
+              "contrast": {
+                "a": "talo myydään",
+                "aGloss": "the house is sold",
+                "b": "talo myytiin",
+                "bGloss": "the house was sold"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Talo myytiin viime viikolla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The house was sold last week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Täällä ei myydä olutta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Beer isn’t sold here.",
+            "accept": [
+              "Beer isn’t sold here."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*myydä*, passive, denied",
+            "note": {
+              "text": "After *ei* the form looks like the basic form. Nobody is named, so it cannot be ‘he doesn’t sell’, which is *ei myy*.",
+              "contrast": {
+                "a": "ei myydä",
+                "aGloss": "isn’t sold",
+                "b": "ei myy",
+                "bGloss": "he or she doesn’t sell"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Täällä ei myydä olutta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Beer isn’t sold here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.type-three",
+      "kind": "concept",
+      "lemma": "ajatella",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Type 3: like the basic form",
+      "detail": {
+        "nuance": "The consonants are those of the basic form: *ajatellaan*, *kuunnellaan*, *noustaan*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Usein ajatellaan, että suomi on vaikeaa.",
+            "spoken": "Usein aatellaan, et suomi on vaikeeta.",
+            "regional": null,
+            "gloss": "People often think that Finnish is difficult."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Usein ___, että suomi on vaikeaa.",
+            "cue": "ajatella",
+            "gloss": "People often think that Finnish is difficult."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ajatellaan",
+            "accept": [
+              "ajatellaan"
+            ],
+            "reject": [
+              {
+                "text": "ajattellaan",
+                "reason": "The passive has the weak grade of the basic form, one *t*."
+              },
+              {
+                "text": "ajattelee",
+                "reason": "This is the *hän* form, which needs a subject here."
+              }
+            ],
+            "lemma": "ajatella",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*ajatella*, passive, present",
+            "note": {
+              "text": "Lengthen the last vowel of *ajatella* and add *-n*. The strong *tt* belongs to the six persons.",
+              "contrast": {
+                "a": "ajatellaan",
+                "aGloss": "people think, weak",
+                "b": "he ajattelevat",
+                "bGloss": "they think, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Usein ajatellaan, että suomi on vaikeaa.",
+                "spoken": "Usein aatellaan, et suomi on vaikeeta.",
+                "regional": null,
+                "gloss": "People often think that Finnish is difficult."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.types-four-to-six",
+      "kind": "concept",
+      "lemma": "valita",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Types 4, 5 and 6",
+      "detail": {
+        "nuance": "There is no *-tse-* and no *-ne-* in the passive: *valitaan*, *vanhetaan*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Uusi johtaja valittiin eilen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The new director was chosen yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Uusi johtaja ___ eilen.",
+            "cue": "valita",
+            "gloss": "The new director was chosen yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "valittiin",
+            "accept": [
+              "valittiin"
+            ],
+            "reject": [
+              {
+                "text": "valitsi",
+                "reason": "This would mean that the director chose something."
+              },
+              {
+                "text": "valitiin",
+                "reason": "After the short *i* the past ending has two *t*s: *-ttiin*."
+              }
+            ],
+            "lemma": "valita",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*valita*, passive, past",
+            "note": {
+              "text": "Take *vali-* and add *-ttiin*. The stem with *-tse-* is only for the persons.",
+              "contrast": {
+                "a": "valittiin",
+                "aGloss": "was chosen",
+                "b": "hän valitsi",
+                "bGloss": "he or she chose"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Uusi johtaja valittiin eilen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The new director was chosen yesterday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the passive form",
+            "text": "Kauppa ___ yhdeksältä.",
+            "cue": "avata",
+            "gloss": "The shop is opened at nine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avataan",
+            "accept": [
+              "avataan"
+            ],
+            "reject": [
+              {
+                "text": "avaa",
+                "reason": "Common in everyday use: *kauppa avaa yhdeksältä*, ‘the shop opens at nine’. The card asks for the passive, ‘is opened’."
+              },
+              {
+                "text": "avattiin",
+                "reason": "This is the past, ‘was opened’."
+              }
+            ],
+            "lemma": "avata",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*avata*, passive, present",
+            "note": {
+              "text": "Lengthen the last vowel of *avata* and add *-n*. The weak grade stays, as in *tavata*, *tavataan*.",
+              "contrast": {
+                "a": "tavataan",
+                "aGloss": "people meet, weak",
+                "b": "tapaan",
+                "bGloss": "I meet, strong"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kauppa avataan yhdeksältä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The shop is opened at nine."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": "How far careful Finnish accepts *kauppa avaa yhdeksältä* is unsure."
+    },
+    {
+      "key": "fi.verbs.passive.denied",
+      "kind": "concept",
+      "lemma": "pitää",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "The passive denied",
+      "detail": {
+        "nuance": "*Ei* never changes here, because there is no person to agree with.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sisällä ei pidetä kenkiä.",
+            "spoken": "Sisällä ei pidetä kenkii.",
+            "regional": null,
+            "gloss": "People don’t wear shoes indoors."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sisällä ei ___ kenkiä.",
+            "cue": "pitää",
+            "gloss": "People don’t wear shoes indoors."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pidetä",
+            "accept": [
+              "pidetä"
+            ],
+            "reject": [
+              {
+                "text": "pidä",
+                "reason": "This is what follows *hän ei*. The passive has *-tä* after the stem *pide-*."
+              },
+              {
+                "text": "pidetään",
+                "reason": "The lengthened vowel and the *-n* are only for positive sentences."
+              }
+            ],
+            "lemma": "pitää",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*pitää*, passive, present",
+            "note": {
+              "text": "*Pidetään* gives *ei pidetä*: the last vowel is short again and the *-n* is gone.",
+              "contrast": {
+                "a": "ei pidetä",
+                "aGloss": "people don’t wear",
+                "b": "hän ei pidä",
+                "bGloss": "he or she doesn’t wear"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sisällä ei pidetä kenkiä.",
+                "spoken": "Sisällä ei pidetä kenkii.",
+                "regional": null,
+                "gloss": "People don’t wear shoes indoors."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Siitä ei ___.",
+            "cue": "puhua",
+            "gloss": "It wasn’t talked about."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhuttu",
+            "accept": [
+              "puhuttu"
+            ],
+            "reject": [
+              {
+                "text": "puhunut",
+                "reason": "This is active: he or she didn’t talk."
+              },
+              {
+                "text": "puhuttiin",
+                "reason": "The form in *-ttiin* is only for positive sentences."
+              },
+              {
+                "text": "puhuta",
+                "reason": "This is the present, ‘isn’t talked about’."
+              }
+            ],
+            "lemma": "puhuttu",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*puhua*, passive participle",
+            "note": {
+              "text": "The denied past takes the passive participle, *puhuttu*.",
+              "contrast": {
+                "a": "ei puhuttu",
+                "aGloss": "wasn’t talked about",
+                "b": "hän ei puhunut",
+                "bGloss": "he or she didn’t talk"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siitä ei puhuttu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It wasn’t talked about."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.passive.suggestion",
+      "kind": "concept",
+      "lemma": "lähteä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Let’s, shall we?",
+      "detail": {
+        "nuance": "The passive present on its own is an invitation that includes the speaker. It is the everyday way to say ‘let’s’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lähdetäänkö?",
+            "spoken": "Lähetäänks?",
+            "regional": null,
+            "gloss": "Shall we go?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Lähdetäänkö?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Shall we go?",
+            "accept": [
+              "Shall we go?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*lähteä*, passive present, question",
+            "note": {
+              "text": "With *-ko* or *-kö* it asks, and without it it proposes: *lähdetään*, ‘let’s go’.",
+              "contrast": {
+                "a": "Lähdetäänkö?",
+                "aGloss": "Shall we go?",
+                "b": "Lähdemmekö?",
+                "bGloss": "Are we leaving?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähdetäänkö?",
+                "spoken": "Lähetäänks?",
+                "regional": null,
+                "gloss": "Shall we go?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

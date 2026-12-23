@@ -1,0 +1,692 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+
+# nyt | nyt | word | adverb | A1.1 | now
+nuance: After an imperative it often does not mean time. It coaxes or shows impatience: *tule nyt!*
+ex: Olen nyt kotona, voit tulla. | Mä oon nyt kotona, voit tulla. | I’m at home now, you can come.
+> typed | Olen ___ kotona, voit tulla. | nyt | -
+instruction: Type the missing word
+no: heti = This is ‘at once’, for something that is about to happen.
+> flip | Tule nyt! | Come on!
+ex: Tule nyt! | Tuu nyt! | Come on!
+
+# heti | heti | word | adverb | A1.2 | at once, right away
+near: kohta = In a moment. *Heti* means that there is no wait at all.
+near: pian = Soon. It can be a matter of days or weeks.
+ex: Tulen heti. | Mä tuun heti. | I’m coming right away.
+ex: Soita heti, kun olet perillä. | Soita heti, ku sä oot perillä. | Call as soon as you have arrived.
+> typed | Tulen ___. | heti | - | I’m coming right away. (one everyday word)
+instruction: Type the missing word
+no: kohta = This is ‘in a moment’, so there is a short wait.
+no: pian = This is ‘soon’, with no promise of how soon.
+no: välittömästi = Good Finnish for the same, but formal. The card asks for the everyday word.
+> flip | Soita heti, kun olet perillä. | Call as soon as you have arrived.
+
+# sitten | sitten | word | adverb | A1.2 | then, after that; ago
+near: silloin = ‘At that time’. *Sitten* is the next thing that happens.
+spoken: sit
+ex: Syödään ensin ja mennään sitten saunaan. | Syödään eka ja mennään sit saunaan. | Let’s eat first and then go to the sauna.
+ex: Muutin tänne kaksi vuotta sitten. | Mä muutin tänne kaks vuotta sitten. | I moved here two years ago.
+> typed | Syödään ensin ja mennään ___ saunaan. | sitten | - | Let’s eat first and then go to the sauna. (one word)
+instruction: Type the missing word
+no: silloin = This is ‘at that time’. Here one thing follows another.
+no: sen jälkeen = Good Finnish for ‘after that’. The card asks for one word.
+> flip | Muutin tänne kaksi vuotta sitten. | I moved here two years ago.
+rule: After a length of time *sitten* is ‘ago’. Before the next event it is ‘then’.
+vs: kaksi vuotta sitten | two years ago | ja sitten | and then
+
+# silloin | silloin | word | adverb | A2.1 | then, at that time
+near: sitten = ‘After that’. English has ‘then’ for both.
+spoken: sillon
+ex: Silloin asuin vielä Oulussa. | Sillon mä asuin vielä Oulussa. | At that time I was still living in Oulu.
+> typed | ___ asuin vielä Oulussa. | silloin | - | At that time I was still living in Oulu. (one everyday word)
+instruction: Type the missing word
+no: sitten = This is ‘after that’, the next thing in a story. Here it is about a point in the past.
+no: tuolloin = Good Finnish for the same, found mostly in writing. The card asks for the everyday word.
+rule: *Silloin* answers ‘when?’. *Sitten* answers ‘what next?’.
+vs: Silloin asuin Oulussa. | At that time I lived in Oulu. | Sitten muutin Ouluun. | Then I moved to Oulu.
+
+# jo | jo | word | adverb | A1.2 | already
+near: vielä = ‘Still’, and with a negative ‘not yet’. *Jo* says that the change has happened.
+ex: Oletko jo syönyt? | Ooks sä jo syöny? | Have you already eaten?
+ex: Joko olet valmis? | Joko sä oot valmis? | Are you ready yet?
+> typed | Oletko ___ syönyt? | jo | -
+instruction: Type the missing word
+no: vielä = This is ‘still’, or ‘yet’ with a negative: *etkö ole vielä syönyt?*
+> flip | Joko olet valmis? | Are you ready yet?
+rule: ‘Yet’ in a question is *jo*, often as *joko* at the beginning. ‘Not yet’ is *ei vielä*.
+vs: Joko olet valmis? | Are you ready yet? | En ole vielä valmis. | I’m not ready yet.
+
+# enaa | enää | word | adverb | A2.1 | any more, any longer
+near: vielä = With a negative, *ei vielä* is ‘not yet’ and *ei enää* ‘no longer’.
+ex: En polta enää. | Mä en polta enää. | I don’t smoke any more.
+ex: Enää kaksi päivää! | Enää kaks päivää! | Only two days left!
+> typed | En polta ___. | enää | -
+instruction: Type the missing word
+no: vielä = With a negative this is ‘not yet’, as if you were going to start.
+no: enään = A common spelling mistake. The word ends in a long *ä* and has no *n*.
+rule: Something has not begun: *ei vielä*. Something has ended: *ei enää*.
+vs: ei vielä | not yet | ei enää | no longer
+> flip | Enää kaksi päivää! | Only two days left!
+rule: Without a negative, *enää* before an amount says that no more than that is left.
+
+# aina | aina | word | adverb | A1.1 | always
+nuance: Words for ‘how often’ usually stand right after the verb that has the personal ending: *käyn aina*, ‘I always go’.
+ex: Hän on aina ajoissa. | Se on aina ajoissa. | He or she is always on time.
+> typed | Hän on ___ ajoissa. | aina | -
+instruction: Type the missing word
+no: ainakin = This is ‘at least’.
+
+# usein | usein | word | adverb | A1.2 | often
+nuance: The comparative is *useammin* and the superlative *useimmin*.
+ex: Kuinka usein käyt saunassa? | Kuinka usein sä käyt saunassa? | How often do you go to the sauna?
+> typed | Kuinka ___ käyt saunassa? | usein | -
+lemma: usea
+is: keinonto
+form: *usein*, adverb
+instruction: Type the missing word
+no: monesti = This is ‘many times, often’, mostly in a statement. After *kuinka* the usual word is *usein*.
+no: monta kertaa = With *kuinka* this asks for a number, ‘how many times’.
+
+# joskus | joskus | word | adverb | A1.2 | sometimes; some day, once
+nuance: Any time that is left open: now and then, in the past or in the future.
+ex: Käymme joskus teatterissa. | Me käydään joskus teatterissa. | We sometimes go to the theatre.
+ex: Haluaisin joskus käydä Islannissa. | Mä haluisin joskus käydä Islannissa. | I’d like to visit Iceland some day.
+> flip | Käymme joskus teatterissa. | We sometimes go to the theatre.
+> flip | Haluaisin joskus käydä Islannissa. | I’d like to visit Iceland some day.
+
+# harvoin | harvoin | word | adverb | A2.1 | seldom, rarely
+nuance: The verb stays positive, as in English.
+ex: Syön harvoin lihaa. | Mä syön harvoin lihaa. | I seldom eat meat.
+> typed | Syön ___ lihaa. | harvoin | -
+instruction: Type the missing word
+no: harva = This is ‘few people’: *harva tietää sen*.
+no: tuskin = This is ‘hardly’ in the sense ‘probably not’.
+
+# ei-koskaan | ei koskaan | phrase | adverb | A1.3 | never
+nuance: The negative verb changes with the person: *en koskaan*, *et koskaan*. In a question without a negative, *koskaan* is ‘ever’.
+ex: En ole koskaan käynyt Lapissa. | Mä en oo koskaan käyny Lapissa. | I have never been to Lapland.
+> typed | En ole ___ käynyt Lapissa. | koskaan / ikinä / milloinkaan | -
+lemma: koskaan
+instruction: Type the missing word
+no: joskus = This is ‘sometimes’ or ‘once’. With a negative verb it is *koskaan*.
+no: aina = This is ‘always’. ‘Never’ is a negative verb with *koskaan*.
+rule: ‘Never’ is made of two parts. The verb itself is negative, and *koskaan* follows.
+vs: En ole koskaan käynyt siellä. | I have never been there. | Oletko koskaan käynyt siellä? | Have you ever been there?
+
+# tanaan | tänään | word | adverb | A1.1 | today
+ex: Mitä teet tänään? | Mitä sä teet tänään? | What are you doing today?
+> typed | Mitä teet ___? | tänään | -
+instruction: Type the missing word
+no: tänä päivänä = This is ‘nowadays’, or with weight on it ‘on this very day’.
+
+# eilen | eilen | word | adverb | A1.1 | yesterday
+nuance: The day before yesterday is *toissa päivänä*.
+ex: Eilen satoi koko päivän. | Eilen sato koko päivän. | It rained all day yesterday.
+> typed | ___ satoi koko päivän. | eilen | -
+instruction: Type the missing word
+no: huomenna = This is ‘tomorrow’.
+no: eilinen = This is an adjective: *eilinen lehti*, ‘yesterday’s paper’.
+
+# kohta | kohta | word | adverb | A2.1 | in a moment, soon
+nuance: Before a length of time it is ‘nearly’: *siitä on kohta vuosi*, ‘it’s nearly a year ago’. The same form is also a noun, ‘spot, point’.
+near: pian = Also ‘soon’, and often the same. When you say that you will come or do something, *kohta* is a matter of minutes or hours, and *pian* can be longer. Of seasons both are used: *kohta on joulu*.
+near: heti = At once, with no wait.
+ex: Ruoka on kohta valmista. | - | The food will be ready in a moment.
+> flip | Ruoka on kohta valmista. | The food will be ready in a moment.
+rule: *Kohta* promises a short wait, *heti* none.
+vs: Tulen kohta. | I’ll be there in a moment. | Tulen heti. | I’m coming right away.
+
+# pian | pian | word | adverb | A2.1 | soon
+near: kohta = Also ‘soon’. When you say that you will come or do something, it means within minutes or hours.
+ex: Toivottavasti tapaamme pian uudelleen. | ~ Toivottavasti nähään taas pian. | I hope we’ll meet again soon.
+ex: Nähdään pian! | Nähään pian! | See you soon!
+> typed | Toivottavasti tapaamme ___ uudelleen. | pian / piakkoin | -
+instruction: Type the missing word
+no: kohta = Also ‘soon’, but of a meeting it sounds like minutes or hours. This hope leaves the time open.
+no: heti = This is ‘at once’.
+> flip | Nähdään pian! | See you soon!
+
+# myohemmin | myöhemmin | word | adverb | A2.1 | later
+nuance: A measure of time goes before it: *kaksi päivää myöhemmin*, ‘two days later’.
+ex: Voinko soittaa sinulle myöhemmin? | Voinks mä soittaa sulle myöhemmin? | Can I call you later?
+> typed | Voinko soittaa sinulle ___? | myöhemmin | -
+instruction: Type the missing word
+no: myöhään = This is ‘late’, with no comparison.
+no: jälkeen = This needs a noun in the genitive before it: *kokouksen jälkeen*.
+
+# aikaisin | aikaisin | word | adverb | A1.3 | early
+near: ajoissa = ‘In time’, not too late. *Aikaisin* is early by the clock.
+spoken: aikasin
+ex: Herään arkisin aikaisin. | Mä herään arkisin aikasin. | I wake up early on weekdays.
+> typed | Herään arkisin ___. | aikaisin | - | I wake up early on weekdays. (everyday word)
+instruction: Type the missing word
+no: aikainen = This is the adjective: *aikainen aamu*, ‘an early morning’.
+no: ajoissa = This is ‘in time’.
+no: varhain = Good Finnish for the same, and rather literary. The card asks for the everyday word.
+
+# myohaan | myöhään | word | adverb | A1.3 | late, at a late hour
+near: myöhässä = ‘Late’ in the sense of delayed: *juna on myöhässä*.
+ex: Kauppa on auki myöhään. | - | The shop is open late.
+> typed | Kauppa on auki ___. | myöhään | -
+lemma: myöhä
+form: *myöhään*, adverb
+instruction: Type the missing word
+no: myöhässä = This is ‘behind time’, of someone or something that should already be here.
+no: myöhäinen = This is the adjective: *myöhäinen ilta*, ‘a late evening’.
+rule: *Myöhään* is late by the clock. *Myöhässä* is later than agreed.
+vs: Tulin myöhään. | I came at a late hour. | Tulin myöhässä. | I came after the agreed time.
+
+# taas | taas | word | adverb | A1.3 | again
+near: uudestaan = ‘Over again’, doing something a second time: *yritä uudestaan*. *Uudelleen* means the same.
+near: jälleen = The same as *taas*, mostly in writing.
+ex: Bussi on taas myöhässä. | - | The bus is late again.
+> typed | Bussi on ___ myöhässä. | taas | - | The bus is late again. (the short everyday word)
+instruction: Type the missing word
+no: uudestaan = This is ‘over again’, for doing something a second time.
+no: jälleen = Good Finnish for the same, mostly in writing. The card asks for the everyday word.
+
+# melkein | melkein | word | adverb | A2.1 | almost, nearly
+ex: Myöhästyin melkein junasta. | Mä melkein myöhästyin junasta. | I nearly missed the train.
+> typed | Myöhästyin ___ junasta. | melkein | -
+instruction: Type the missing word
+no: lähes = Also ‘almost’, but used mainly before amounts and adjectives: *lähes sata*, ‘almost a hundred’.
+
+# vain | vain | word | adverb | A1.2 | only, just
+near: vaan = In standard Finnish ‘but’ after a negative: *ei tänään vaan huomenna*. In speech the same form is also ‘only’.
+near: enää = Before an amount, ‘only … left’.
+spoken: vaan
+ex: Minulla on vain viisi euroa. | Mulla on vaan viis euroo. | I only have five euros.
+> typed | Minulla on ___ viisi euroa. | vain | - | I only have five euros. (the short standard word)
+instruction: Type the missing word
+no: vaan = This is how *vain* is said. In standard writing *vaan* is ‘but’ after a negative.
+no: enää = This would be ‘only five euros left’.
+no: ainoastaan = Good Finnish, more emphatic. The card asks for the short word.
+rule: The two are kept apart in writing, though speech has *vaan* for both.
+vs: vain tänään | only today | ei tänään vaan huomenna | not today but tomorrow
+
+# myos | myös | word | adverb | A1.2 | also, too
+nuance: It mostly stands before the word it adds, and it can also come at the end: *minä tulen myös*. After a negative it is *myöskään*.
+near: -kin = An ending for the same job, on the word that is added, and commoner in speech: *minäkin*. After a negative it is *-kaan* or *-kään*.
+ex: Hän puhuu myös ruotsia. | Se puhuu myös ruotsii. | He or she speaks Swedish too.
+ex: Minäkin tulen. | Mäkin tuun. | I’m coming too.
+> typed | Hän puhuu ___ ruotsia. | myös / myöskin | -
+instruction: Type the missing word
+no: myöskään = This goes with a negative verb: *hän ei puhu myöskään ruotsia*.
+no: liian = This is ‘too’ in the sense of ‘too much’: *liian iso*.
+> flip | Minäkin tulen. | I’m coming too.
+rule: *-kin* goes on the word that is added to the others, and *myös* stands before it.
+vs: Minäkin tulen. | I’m coming too. | Myös minä tulen. | I’m coming too.
+
+# ehka | ehkä | word | adverb | A1.2 | maybe, perhaps
+near: varmaan = ‘Probably’. The speaker is surer than with *ehkä*.
+ex: Ehkä hän on jo kotona. | Ehkä se on jo kotona. | Maybe he or she is already at home.
+> typed | ___ hän on jo kotona. | ehkä | - | Maybe he or she is already at home. (everyday word)
+instruction: Type the missing word
+no: varmaan = This is ‘probably’, surer than ‘maybe’.
+no: kenties = Good Finnish for the same, but literary. The card asks for the everyday word.
+
+# varmasti | varmasti | word | adverb | A2.1 | certainly, definitely
+near: varmaan = Looks as strong, but means only ‘probably’.
+ex: Tulen varmasti ajoissa. | Mä tuun varmasti ajoissa. | I’ll definitely be there on time.
+> typed | Tulen ___ ajoissa. | varmasti | varma
+no: varmaan = This is only ‘probably’.
+no: varma = This is the adjective: *olen varma*, ‘I’m sure’.
+rule: Of a plan or a promise, *varmasti* is certain and *varmaan* is a guess. *Varmasti* can also be a strong guess: *hän on varmasti jo kotona*.
+vs: Tulen varmasti. | I’ll definitely come. | Tulen varmaan. | I’ll probably come.
+
+# todella | todella | word | adverb | A2.1 | really, truly
+nuance: Before an adjective speech has *tosi*: *tosi hyvä*.
+spoken: tosi
+ex: Ruoka oli todella hyvää. | Ruoka oli tosi hyvää. | The food was really good.
+> flip
+> typed | Ruoka oli ___ hyvää. | tosi | todella
+reg: spoken
+form: *todella*, as said before an adjective
+no: tosin = This is ‘though, admittedly’.
+
+# aika-adverb | aika | word | adverb | A2.1 | quite, fairly
+nuance: The noun ‘time’ used as an adverb. It never changes its form, and it is weaker than *todella*.
+near: melko = The same strength, mostly in writing.
+near: liian = ‘Too’, more than is good.
+ex: Matka oli aika pitkä. | - | The journey was quite long.
+> typed | Matka oli ___ pitkä. | aika | - | The journey was quite long. (a word that is also a noun)
+form: *aika* as an adverb
+instruction: Type the missing word
+no: melko = Good Finnish for the same, mostly in writing. The card asks for the word that is also ‘time’.
+no: ajan = As an adverb the word never changes its form.
+
+# liian | liian | word | adverb | A1.3 | too, more than is good
+near: liikaa = ‘Too much’, with a verb or a noun: *syön liikaa*. *Liian* goes before an adjective or an adverb.
+ex: Tämä takki on liian iso. | Tää takki on liian iso. | This coat is too big.
+> typed | Tämä takki on ___ iso. | liian | -
+instruction: Type the missing word
+no: liikaa = This is ‘too much’ and goes with a verb or a noun, not with an adjective.
+no: myös = This is ‘too’ in the sense of ‘also’.
+
+# tarpeeksi | tarpeeksi | word | adverb | A2.1 | enough
+nuance: It stands before the adjective, where English puts ‘enough’ after it.
+near: riittävästi = The same with a verb, more formal. Before an adjective it is *riittävän*.
+spoken: tarpeeks
+ex: Onko vesi tarpeeksi lämmintä? | Onks vesi tarpeeks lämmintä? | Is the water warm enough?
+> typed | Onko vesi ___ lämmintä? | tarpeeksi | tarve
+no: tarpeen = This is ‘needed’: *se on tarpeen*. ‘Enough’ is the translative.
+no: riittävän = Good Finnish, more formal. The card asks for the word made from *tarve*, ‘need’.
+
+# noin | noin | word | adverb | A2.1 | about, roughly; like that
+near: näin = ‘Like this’, the way I am showing. *Noin* is the way you or someone else is doing it.
+near: suunnilleen = The same as *noin* before an amount.
+ex: Matka kestää noin tunnin. | - | The journey takes about an hour.
+ex: Älä tee noin! | - | Don’t do that!
+> flip | Matka kestää noin tunnin. | The journey takes about an hour.
+> flip | Älä tee noin! | Don’t do that!
+rule: *Noin* belongs with *tuo* and *näin* with *tämä*. Before an amount *noin* is ‘about’.
+vs: Tee näin. | Do it like this. | Älä tee noin. | Don’t do it like that.
+
+# hyvin | hyvin | word | adverb | A1.2 | well; very
+nuance: ‘Very’ before an adjective belongs mostly to writing. Speech has *tosi*.
+ex: Nukuin viime yönä hyvin. | Mä nukuin viime yönä hyvin. | I slept well last night.
+ex: Tämä on hyvin tärkeää. | ~ Tää on tosi tärkeetä. | This is very important.
+> typed | Nukuin viime yönä ___. | hyvin | hyvä
+is: keinonto
+form: *hyvä*, adverb
+no: hyvä = This is the adjective ‘good’. How someone sleeps is an adverb.
+> flip | Tämä on hyvin tärkeää. | This is very important.
+rule: With a verb *hyvin* is ‘well’, before an adjective or adverb ‘very’.
+vs: Hän puhuu hyvin. | He or she speaks well. | hyvin tärkeä | very important
+
+# yhdessa | yhdessä | word | adverb | A2.1 | together
+near: yhteen = ‘Together’ when things come together: *muuttaa yhteen*, ‘to move in together’.
+spoken: yhessä
+ex: Tehdään ruokaa yhdessä. | Tehään ruokaa yhessä. | Let’s cook together.
+> typed | Tehdään ruokaa ___. | yhdessä | -
+instruction: Type the missing word
+no: yhteen = This is for coming together, as in *muuttaa yhteen*. Doing something together is *yhdessä*.
+
+# yksin | yksin | word | adverb | A2.1 | alone
+near: yksinäinen = An adjective, ‘lonely’. *Yksin* says only that nobody else is there.
+ex: Asutko yksin? | Asutsä yksin? | Do you live alone?
+> typed | Asutko ___? | yksin | - | Do you live alone? (the word with no suffix)
+instruction: Type the missing word
+no: yksinäsi = Good Finnish for the same, with a possessive suffix. The card asks for the plain word.
+no: yksinäinen = This is ‘lonely’.
+
+# ulkona | ulkona | word | adverb | A1.2 | outside, outdoors
+nuance: Also of an evening out: *syödä ulkona*, ‘to eat out’.
+forms: where = ulkona; from = ulkoa; to = ulos
+ex: Lapset leikkivät ulkona. | Lapset leikkii ulkona. | The children are playing outside.
+> typed | Lapset leikkivät ___. | ulkona | - | The children are playing outside. (from the same word as ulos)
+lemma: ulos
+form: *ulkona*, where
+instruction: Type the missing word
+no: ulos = This is for going out. Playing happens in a place, so the question is *missä*.
+no: ulkoa = This is ‘from outside’.
+no: pihalla = Good Finnish for ‘outdoors’ too, and ‘in the yard’. The card asks for the word that belongs with *ulos*.
+
+# sisalla | sisällä | word | adverb | A1.3 | inside, indoors
+nuance: Also a postposition: *talon sisällä*, ‘inside the house’.
+forms: where = sisällä; from = sisältä; to = sisään / sisälle
+ex: Koira nukkuu sisällä. | - | The dog sleeps indoors.
+> typed | Koira nukkuu ___. | sisällä | -
+lemma: sisä
+form: *sisällä*, where
+instruction: Type the missing word
+no: sisään = This is for going in. Sleeping happens in a place.
+no: sisälle = This is also for going in.
+
+# kotona | kotona | word | adverb | A1.1 | at home
+near: kodissa = ‘In a home’, seen as a place or a building: *turvallisessa kodissa*, ‘in a safe home’.
+forms: where = kotona; from = kotoa; to = kotiin
+ex: Oletko illalla kotona? | Ooks sä illalla kotona? | Will you be at home this evening?
+> typed | Oletko illalla ___? | kotona | koti
+lemma: koto
+form: *koti*, where
+no: kodissa = This is ‘in a home’, seen as a place or a building. For being at home it is *kotona*.
+no: kotiin = This is for going home.
+rule: *Koti* has old forms for ‘at’ and ‘from’, and an ordinary one for ‘to’: *kotona*, *kotoa*, *kotiin*.
+vs: Olen kotona. | I’m at home. | Menen kotiin. | I’m going home.
+
+# lahella | lähellä | word | adverb, postposition | A2.1 | near, close to
+nuance: Before *lähellä* the noun is usually in the genitive, *aseman lähellä*, and after it in the partitive, *lähellä asemaa*. The partitive can also come first, *asemaa lähellä*, but of a place that is less common.
+forms: where = lähellä; from = läheltä; to = lähelle
+ex: Asun keskustan lähellä. | Mä asun keskustan lähellä. | I live near the centre.
+ex: Kauppa on ihan lähellä. | - | The shop is very near.
+> typed | Asun ___ lähellä. | keskustan / keskustaa | keskusta
+no: keskustassa = This is ‘in the centre’. Before *lähellä* the noun is usually in the genitive.
+rule: The usual patterns are the genitive before *lähellä* and the partitive after it. Both mean the same.
+vs: keskustan lähellä | near the centre, genitive before | lähellä keskustaa | near the centre, partitive after | remark
+> flip | Kauppa on ihan lähellä. | The shop is very near.
+
+# kaukana | kaukana | word | adverb | A2.1 | far away
+nuance: The place you measure from is in the *mistä* form: *kaukana keskustasta*, ‘far from the centre’.
+forms: where = kaukana; from = kaukaa; to = kauas
+ex: Järvi ei ole kaukana täältä. | Järvi ei oo kaukana täältä. | The lake isn’t far from here.
+> typed | Järvi ei ole ___ täältä. | kaukana | -
+lemma: kauas
+form: *kaukana*, where
+instruction: Type the missing word
+no: kauas = This is for going far away.
+no: kaukaa = This is ‘from far away’.
+
+# edessa | edessä | word | postposition | A2.1 | in front of
+nuance: The noun before it is in the genitive.
+forms: where = edessä; from = edestä; to = eteen
+ex: Nähdään elokuvateatterin edessä. | Nähään elokuvateatterin edessä. | Let’s meet in front of the cinema.
+> typed | Nähdään elokuvateatterin ___. | edessä | -
+form: *edessä*, where
+instruction: Type the missing word
+no: eteen = This is for movement: *ajoin talon eteen*.
+no: ennen = This is ‘before’ in time.
+
+# takana | takana | word | postposition | A2.1 | behind
+nuance: The noun before it is in the genitive.
+forms: where = takana; from = takaa; to = taakse
+ex: Pyörät ovat talon takana. | Pyörät on talon takana. | The bikes are behind the house.
+> typed | Pyörät ovat ___ takana. | talon | talo
+no: talo = *Takana* takes the genitive before it.
+no: talossa = This is ‘in the house’. *Takana* itself says where, so the noun has only *-n*.
+rule: The place word carries the meaning of place, and its noun is in the genitive. *Edessä*, *vieressä*, *alla*, *päällä* and *välissä* work the same way.
+vs: talon takana | behind the house | talon edessä | in front of the house
+
+# vieressa | vieressä | word | postposition | A2.1 | next to, beside
+nuance: A personal pronoun gives it a possessive suffix: *minun vieressäni*. Speech leaves the suffix out: *mun vieressä*.
+forms: where = vieressä; from = vierestä; to = viereen
+ex: Apteekki on pankin vieressä. | - | The chemist’s is next to the bank.
+ex: Tule istumaan viereeni. | Tuu istuun mun viereen. | Come and sit next to me.
+> typed | Apteekki on pankin ___. | vieressä | - | The chemist’s is next to the bank. (right beside it)
+lemma: vieri
+form: *vieressä*, where
+instruction: Type the missing word
+no: viereen = This is for movement: *istu viereeni*.
+no: lähellä = This is ‘near’, with some distance between.
+> flip | Tule istumaan viereeni. | Come and sit next to me.
+
+# alla | alla | word | postposition | A2.1 | under
+near: alhaalla = ‘Down below’, with no noun before it.
+forms: where = alla; from = alta; to = alle
+ex: Kissa nukkuu sängyn alla. | - | The cat sleeps under the bed.
+> typed | Kissa nukkuu sängyn ___. | alla | -
+form: *alla*, where
+instruction: Type the missing word
+no: alle = This is for movement: *kissa meni sängyn alle*.
+no: alhaalla = This is ‘down below’ and stands without a noun.
+
+# paalla | päällä | word | postposition | A2.1 | on top of; of a machine, on
+nuance: For an ordinary surface *-lla* is enough: *pöydällä*. *Päällä* stresses that something is on top. Of a lamp or a machine it is ‘switched on’.
+forms: where = päällä; from = päältä; to = päälle
+ex: Kirje on jääkaapin päällä. | - | The letter is on top of the fridge.
+ex: Onko uuni päällä? | Onks uuni päällä? | Is the oven on?
+> typed | Kirje on jääkaapin ___. | päällä | -
+lemma: pää
+form: *päällä*, where
+instruction: Type the missing word
+no: päälle = This is for movement: *panin kirjeen jääkaapin päälle*.
+> flip | Onko uuni päällä? | Is the oven on?
+
+# valissa | välissä | word | postposition | A2.2 | between
+near: välillä = Between two points in time or on a route: *kello yhden ja kahden välillä*. Alone it is ‘now and then’.
+forms: where = välissä; from = välistä; to = väliin
+ex: Kioski on koulun ja kirjaston välissä. | - | The kiosk is between the school and the library.
+> typed | Kioski on koulun ja ___ välissä. | kirjaston | kirjasto
+no: kirjasto = Both nouns are in the genitive before *välissä*: *koulun ja kirjaston*.
+> flip
+
+# kanssa | kanssa | word | postposition | A1.2 | with, together with
+nuance: The noun is in the genitive. A personal pronoun gives *kanssa* a possessive suffix: *sinun kanssasi*. Speech has no suffix: *sun kanssa*.
+near: mukana = ‘Along’, in someone’s company or in one’s bag: *onko sinulla avain mukana?*
+ex: Kenen kanssa menit sinne? | Kenen kanssa sä menit sinne? | Who did you go there with?
+ex: Haluaisin puhua kanssasi. | Mä haluisin puhua sun kanssa. | I’d like to talk to you.
+> typed | Kenen ___ menit sinne? | kanssa | -
+instruction: Type the missing word
+no: mukana = Good Finnish for going along with someone who was going anyway. ‘With’ in general is *kanssa*.
+no: ilman = This is ‘without’, and it takes the partitive.
+> flip | Haluaisin puhua kanssasi. | I’d like to talk to you.
+
+# ilman | ilman | word | preposition | A2.1 | without
+nuance: It takes the partitive and usually stands before its noun.
+ex: Juon teen ilman sokeria. | Mä juon teen ilman sokerii. | I drink my tea without sugar.
+> typed | Juon teen ilman ___. | sokeria | sokeri
+no: sokerin = The genitive goes with words that follow their noun, such as *kanssa*. *Ilman* takes the partitive, like *ennen*.
+no: sokeritta = This already means ‘without sugar’, so it does not go with *ilman*.
+rule: *Kanssa* and *ilman* are opposites, but they take different cases and stand on different sides of the noun.
+vs: maidon kanssa | with milk | ilman maitoa | without milk
+
+# jalkeen | jälkeen | word | postposition | A2.1 | after
+nuance: The noun is in the genitive. Before a clause it is *sen jälkeen kun*.
+near: kuluttua = ‘In’, when a length of time has passed: *tunnin kuluttua*, ‘in an hour’. Speech often has *päästä*.
+near: ennen = ‘Before’. It stands in front of its noun, which is in the partitive.
+ex: Mennään töiden jälkeen saunaan. | - | Let’s go to the sauna after work.
+ex: Palaan viikon kuluttua. | ~ Mä tuun takas viikon päästä. | I’ll be back in a week.
+> typed | Mennään töiden ___ saunaan. | jälkeen | -
+lemma: jälkeen
+instruction: Type the missing word
+no: kuluttua = This goes with a length of time: *viikon kuluttua*, ‘in a week’.
+no: sitten = This is ‘then’, or ‘ago’ after a length of time.
+> flip | Palaan viikon kuluttua. | I’ll be back in a week.
+rule: After an event it is *jälkeen*. A length of time has *kuluttua*, counted from now or, in a story, from that moment.
+vs: loman jälkeen | after the holiday | viikon kuluttua | in a week, from now
+
+# ennen | ennen | word | preposition | A2.1 | before
+nuance: It takes the partitive. Alone, as an adverb, it is ‘in the past, formerly’.
+near: ennen kuin = ‘Before’ in front of a clause with a verb.
+near: edessä = ‘In front of’, of a place.
+ex: Soita minulle ennen kokousta. | Soita mulle ennen kokousta. | Call me before the meeting.
+ex: Pese kädet, ennen kuin syöt. | Pese kädet, ennen ku sä syöt. | Wash your hands before you eat.
+> typed | Soita minulle ennen ___. | kokousta | kokous
+no: kokouksen = The genitive goes with *jälkeen*: *kokouksen jälkeen*. *Ennen* takes the partitive.
+no: kokous = *Ennen* takes the partitive.
+> typed | Pese kädet, ennen ___ syöt. | kuin | -
+lemma: kuin
+instruction: Type the missing word
+no: kun = Common in speech. Standard writing has *ennen kuin*.
+rule: Before a noun *ennen* is enough. Before a clause with a verb it is *ennen kuin*.
+vs: ennen ruokaa | before the meal | ennen kuin syöt | before you eat
+
+# aikana | aikana | word | postposition | A2.2 | during
+nuance: The noun is in the genitive.
+near: aikaan = ‘At the time of’, around that point: *joulun aikaan*, *siihen aikaan*.
+ex: Nukahdin elokuvan aikana. | Mä nukahdin leffan aikana. | I fell asleep during the film.
+> typed | Nukahdin elokuvan ___. | aikana | -
+lemma: aika
+form: *aikana*, from *aika*
+instruction: Type the missing word
+no: aikaan = This is ‘at the time of’, for a season or a point in time: *joulun aikaan*.
+no: jälkeen = This is ‘after’.
+
+# takia | takia | word | postposition | A2.1 | because of
+nuance: The noun is in the genitive.
+near: vuoksi = The same, a little more formal.
+near: ansiosta = ‘Thanks to’, for a good result.
+near: koska = ‘Because’, in front of a clause with a verb.
+ex: Juna myöhästyi lumisateen takia. | Juna myöhästy lumisateen takia. | The train was late because of the snowfall.
+> typed | Juna myöhästyi lumisateen ___. | takia / vuoksi / johdosta | -
+instruction: Type the missing word
+no: ansiosta = This is ‘thanks to’, for something good.
+no: koska = This is ‘because’ and begins a clause: *koska satoi lunta*.
+rule: A noun has *takia* after it. A clause with a verb has *koska* before it.
+vs: lumisateen takia | because of the snowfall | koska satoi lunta | because it snowed
+
+# mukaan | mukaan | word | adverb, postposition | A2.2 | along, with one; according to
+near: mukana = The same for being and having, not for taking or coming: *onko sinulla avain mukana?*
+ex: Ota sateenvarjo mukaan. | - | Take an umbrella with you.
+ex: Sääennusteen mukaan huomenna sataa. | - | According to the forecast it will rain tomorrow.
+> typed | Ota sateenvarjo ___. | mukaan / mukaasi | -
+instruction: Type the missing word
+no: mukana = This is for having something with you. Taking is movement, so it is *mukaan*.
+no: kanssa = This needs a noun or pronoun in the genitive: *ystävän kanssa*.
+> flip | Sääennusteen mukaan huomenna sataa. | According to the forecast it will rain tomorrow.
+rule: After a genitive *mukaan* is ‘according to’. With *ottaa*, *tulla* or *lähteä* it is ‘along’.
+vs: ennusteen mukaan | according to the forecast | Tule mukaan! | Come along!
+
+# etta | että | word | conjunction | A1.3 | that
+nuance: English can drop ‘that’. Standard Finnish keeps *että* and puts a comma before it.
+spoken: et
+ex: Luulen, että hän on sairas. | Mä luulen, et se on kipee. | I think that he or she is ill.
+> typed | Luulen, ___ hän on sairas. | että | -
+instruction: Type the missing word
+no: joka = This is ‘that’ in the sense of ‘which’ or ‘who’, after a noun: *talo, joka on vanha*.
+no: jos = This is ‘if’.
+
+# jos | jos | word | conjunction | A1.3 | if
+near: kun = ‘When’, for something that is sure to happen. *Jos* leaves it open.
+ex: Jos sataa, jäämme kotiin. | Jos sataa, me jäädään kotiin. | If it rains, we’ll stay at home.
+ex: En tiedä, tuleeko hän. | Mä en tiiä, tuleeks se. | I don’t know if he or she is coming.
+> typed | ___ sataa, jäämme kotiin. | jos / mikäli | -
+instruction: Type the missing word
+no: kun = This is ‘when’, for something that is sure to happen.
+> flip | En tiedä, tuleeko hän. | I don’t know if he or she is coming.
+rule: Where ‘if’ means ‘whether’, Finnish has no *jos*. The verb takes *-ko* or *-kö* and begins the clause.
+vs: Jos hän tulee, soitan. | If he or she comes, I’ll call. | En tiedä, tuleeko hän. | I don’t know if he or she is coming.
+
+# kun | kun | word | conjunction | A1.3 | when
+near: kuin = ‘Than’ or ‘as’: *isompi kuin*, *yhtä iso kuin*.
+near: milloin = ‘When?’, in questions.
+spoken: ku
+ex: Soita, kun olet kotona. | Soita, ku sä oot kotona. | Call when you’re at home.
+> typed | Soita, ___ olet kotona. | kun | -
+instruction: Type the missing word
+no: kuin = This is ‘than’ or ‘as’, in comparisons. In speech both are often *ku*.
+no: milloin = This asks a question: *milloin olet kotona?*
+no: jos = This is ‘if’, when it is not sure.
+
+# vaikka | vaikka | word | conjunction, adverb | A2.1 | although, even if; say, for instance
+nuance: With the conditional it is ‘even if’: *vaikka sataisi*. In a suggestion it is ‘say, for instance’.
+ex: Menimme ulos, vaikka satoi. | Me mentiin ulos, vaikka sato. | We went out although it was raining.
+ex: Otetaan vaikka pizzaa. | - | Let’s have pizza, for instance.
+> typed | Menimme ulos, ___ satoi. | vaikka | -
+instruction: Type the missing word
+no: mutta = This is ‘but’. The gloss has ‘although’.
+no: koska = This is ‘because’, which would make the rain the reason for going out.
+> flip | Otetaan vaikka pizzaa. | Let’s have pizza, for instance.
+
+# mutta | mutta | word | conjunction | A1.1 | but
+near: vaan = ‘But’ after a negative, when the second thing replaces the first: *ei kahvia vaan teetä*.
+spoken: mut
+ex: Haluaisin tulla, mutta en ehdi. | Mä haluisin tulla, mut mä en ehi. | I’d like to come, but I don’t have time.
+> typed | Haluaisin tulla, ___ en ehdi. | mutta | -
+instruction: Type the missing word
+no: vaan = This is ‘but’ only after a negative, when one thing replaces another: *ei tänään vaan huomenna*.
+
+# eika | eikä | word | conjunction | A2.1 | and not, nor
+nuance: The negative verb with *-kä*, so it changes with the person: *enkä*, *etkä*, *eikä*, *emmekä*, *ettekä*, *eivätkä*.
+ex: Hän ei juo kahvia eikä teetä. | Se ei juo kahvii eikä teetä. | He or she doesn’t drink coffee or tea.
+ex: En syö lihaa enkä kalaa. | Mä en syö lihaa enkä kalaa. | I don’t eat meat or fish.
+> typed | Hän ei juo kahvia ___ teetä. | eikä | ei
+no: tai = Also used, but it can leave open whether both are denied. *Eikä* is clear, and the card asks for the word made from *ei*.
+no: ja = After a negative, ‘and’ joins with the negative verb: *eikä*.
+> typed | En syö lihaa ___ kalaa. | enkä | ei
+no: eikä = Met in speech, and now and then in print. Careful standard Finnish follows the person of *en*: *enkä*.
+no: tai = Also used, but it can leave open whether both are denied. *Enkä* is clear, and the card asks for the word made from *ei*.
+rule: While the subject stays the same, so does the person: *en … enkä*. With a new subject it changes: *minä en tiedä etkä sinäkään*.
+vs: en … enkä | I don’t … or | ei … eikä | he or she doesn’t … or
+
+# seka-etta | sekä … että | phrase | conjunction | B1.1 | both … and
+nuance: There is no comma before this *että*. In conversation a plain *ja* is usual.
+ex: Puhun sekä suomea että englantia. | Mä puhun sekä suomee että englantii. | I speak both Finnish and English.
+> typed | Puhun sekä suomea ___ englantia. | että | -
+lemma: että
+instruction: Type the missing word
+no: ja = *Ja* joins two things by itself. After *sekä* the standard partner is *että*.
+no: tai = This is ‘or’. It goes with *joko*.
+> flip | sekä … että | both … and
+
+# joko-tai | joko … tai | phrase | conjunction | B1.1 | either … or
+near: vai = ‘Or’ in a question that offers a choice: *kahvia vai teetä?*
+ex: Tulen joko lauantaina tai sunnuntaina. | Mä tuun joko lauantaina tai sunnuntaina. | I’ll come on either Saturday or Sunday.
+ex: Otatko kahvia vai teetä? | Otaksä kahvii vai teetä? | Will you have coffee or tea?
+> typed | Tulen ___ lauantaina tai sunnuntaina. | joko | -
+lemma: joko
+form: *joko*, with *tai*
+instruction: Type the missing word
+no: sekä = This is ‘both’, and its partner is *että*.
+> typed | Otatko kahvia ___ teetä? | vai | - | Will you have coffee or tea? (which of the two)
+lemma: vai
+instruction: Type the missing word
+no: tai = Good Finnish, but another question: would you like something hot, one or the other? The answer to that is yes or no.
+rule: *Vai* asks which one. *Tai* leaves the choice open.
+vs: Kahvia vai teetä? | Coffee or tea, which? | kahvia tai teetä | coffee or tea, either will do
+
+# jokainen | jokainen | word | pronoun | A2.2 | every, each; everyone
+near: joka = ‘Every’, only before a noun, and it never changes: *joka päivä*.
+near: kaikki = ‘All’, the whole group together.
+forms: genitive = jokaisen; partitive = jokaista
+ex: Jokaisella lapsella on oma pyyhe. | - | Every child has a towel of their own.
+> typed | ___ lapsella on oma pyyhe. | jokaisella | jokainen
+no: joka = Good Finnish too: *joka lapsella*. The card asks for the form of *jokainen*.
+no: jokainen = *Jokainen* takes the case of its noun: *lapsella*.
+> flip
+
+# joku | joku | word | pronoun | A1.3 | someone; some
+nuance: Both parts change: *jonkun*, *jotakuta*, *jollekulle*.
+near: jokin = ‘Something’, of things. Speech uses *joku* for things too.
+forms: genitive = jonkun; partitive = jotakuta
+ex: Joku soitti ovikelloa. | Joku soitti ovikelloo. | Someone rang the doorbell.
+ex: Tämä on jonkun takki. | Tää on jonkun takki. | This is someone’s coat.
+> typed | ___ soitti ovikelloa. | joku | -
+instruction: Type the missing word
+no: jokin = This is ‘something’, of a thing.
+no: kuka = This is ‘who?’.
+no: kukaan = This is ‘anyone’, with a negative or in a question.
+> typed | Tämä on ___ takki. | jonkun | joku
+no: jokun = Both parts change: *jon-* and *-kun*.
+no: jonkin = This is the genitive of *jokin*, ‘of something’.
+
+# jokin | jokin | word | pronoun | A2.1 | something; some
+nuance: The shorter forms *jotain*, *jossain*, *jostain* are standard beside *jotakin*, *jossakin*, *jostakin*.
+near: joku = ‘Someone’, of people. In speech also of things.
+near: mikään = ‘Anything’, with a negative or in a question.
+spoken: joku
+forms: genitive = jonkin; partitive = jotakin / jotain
+ex: Haluatko jotain juotavaa? | Haluutsä jotain juotavaa? | Would you like something to drink?
+ex: Jokin on vialla. | Joku on vialla. | Something is wrong.
+> typed | Haluatko ___ juotavaa? | jotain / jotakin | jokin
+no: mitään = This goes with a negative, or with a question that expects the answer no.
+no: jokin = *Haluta* needs an object here, an unspecified amount, so the word is partitive.
+> flip | Jokin on vialla. | Something is wrong.
+
+# kukaan | kukaan | word | pronoun | A2.1 | anyone; with a negative, no one
+nuance: ‘No one’ is *kukaan* with a negative verb: *kukaan ei vastaa*. As a short answer it is *ei kukaan*.
+near: joku = ‘Someone’, in a positive sentence.
+forms: genitive = kenenkään; partitive = ketään
+ex: Kukaan ei vastaa. | - | No one is answering.
+ex: En tunne täällä ketään. | Mä en tunne täällä ketään. | I don’t know anyone here.
+> typed | ___ ei vastaa. | kukaan | -
+instruction: Type the missing word
+no: joku = This is ‘someone’. With a negative verb, ‘no one’ is *kukaan*.
+> typed | En tunne täällä ___. | ketään | kukaan
+no: kukaan = The object of a negative verb is in the partitive.
+no: kenenkään = This is the genitive, ‘anyone’s’.
+
+# mikaan | mikään | word | pronoun | A2.1 | anything; with a negative, nothing
+near: jokin = ‘Something’, in a positive sentence.
+forms: genitive = minkään; partitive = mitään
+ex: En näe mitään. | Mä en nää mitään. | I can’t see anything.
+ex: Ei se mitään. | - | Never mind, it’s all right.
+> typed | En näe ___. | mitään | mikään
+no: mikään = The object of a negative verb is in the partitive.
+no: jotakin = This is ‘something’, for a positive sentence.
+> flip | Ei se mitään. | Never mind, it’s all right.
+rule: A fixed phrase, and a common answer to an apology.
+vs: Ei se mitään. | Never mind. | Ei mitään. | Nothing.
+
+# moni | moni | word | pronoun | A2.1 | many
+nuance: Alone, *moni* is ‘many people’, with a verb in the singular.
+near: paljon = ‘A lot of’. It takes the plural of things that can be counted: *paljon lapsia*, but *monta lasta*.
+forms: genitive = monen; partitive = monta
+ex: Kuinka monta lasta teillä on? | - | How many children do you have?
+ex: Moni ei tiedä sitä. | Moni ei tiiä sitä. | Many people don’t know that.
+> typed | Kuinka ___ lasta teillä on? | monta | moni
+no: moni = Before a counted noun in the partitive it is *monta*, which works like a number: *monta lasta*, *kolme lasta*.
+no: monia = This is the partitive plural and goes with *lapsia*.
+> flip | Moni ei tiedä sitä. | Many people don’t know that.
+
+# muu | muu | word | pronoun | A2.1 | other, else
+near: toinen = ‘The other’ of two, ‘another’, or ‘second’.
+forms: genitive = muun; partitive = muuta
+ex: Muut menivät jo kotiin. | Muut meni jo kotiin. | The others went home already.
+ex: Onko muuta kysyttävää? | Onks muuta kysyttävää? | Are there any other questions?
+> typed | ___ menivät jo kotiin. | muut | muu
+no: muu = The verb is plural, so the subject is too.
+no: toiset = Also said for ‘the others’, from *toinen*. The card asks for the form of *muu*.
+> flip | Onko muuta kysyttävää? | Are there any other questions?

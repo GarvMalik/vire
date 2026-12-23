@@ -1,0 +1,140 @@
+key: fi.sentences.clitics
+read: yes
+idea: Finnish hangs small particles on the end of a word to do what English does with tone, word order or phrases such as ‘you know’, ‘after all’ and ‘I wonder’. They come last, after every other ending: *kahviakin*, from *kahvia*. Ask two things of each one: which word it sits on, and what it tells the listener about what was known or expected. *-Kin* and *-kaan* usually concern the word they sit on, while *-han* and *-pa* sit on the first word and colour the whole sentence.
+confused: fi.spoken.questions | In speech *-ko* shrinks to *-ks*, and *sä* joins the verb: *haluutsä*.
+confused: fi.spoken.particles | Words such as *no* and *niinku* do a similar job, but they stand by themselves.
+confused: fi.nouns.possessive | A possessive suffix comes before a particle: *kirjanikin*, ‘my book too’.
+
+== What each one does
+Vowel harmony decides between *-ko* and *-kö*, *-pa* and *-pä*, *-han* and *-hän*, *-kaan* and *-kään*. *-Kin* and *-s* have one form. The glosses below are typical, but a particle is a hint and not a word, and the same one can be warm or sharp according to the voice.
+table: Six particles
+| Particle (en) | Example | Meaning (en) | What it adds (en)
+| *-ko, -kö* | Tuletko? | Are you coming? | a question
+| *-kin* | Minäkin tulen. | I’m coming too. | also; or, against expectation
+| *-kaan, -kään* | En minäkään tule. | I’m not coming either. | *-kin* in the negative
+| *-han, -hän* | Sinähän tulet. | You’re coming, aren’t you. | we both know this; or, surprise
+| *-pa, -pä* | Onpa kaunista! | How beautiful it is! | feeling, emphasis
+| *-s* | Mitäs nyt? | What now, then? | a familiar tone
+ex: Onpa täällä hiljaista! | - | How quiet it is here!
+
+== Where they sit
+*-Ko*, *-han* and *-pa* go on the first word or phrase of the sentence. The word that is asked about moves there: *tulitko autolla?* is a plain question, and *autollako tulit?* asks whether it was by car. *-Kin* and *-kaan* can sit on almost any word, and the meaning moves with them.
+ex: Haluan kahviakin. | Mä haluun kahviikin. | I want coffee as well.
+ex: Minäkin haluan kahvia. | Mäkin haluun kahvii. | I want coffee too, like you.
+
+== On a verb, and in pairs
+On a verb *-kin* and *-kaan* tell how things turned out against what was expected: *hän tulikin*, ‘he or she came after all’. Two particles can follow each other. The commonest pair is *-kohan*, which turns a question into wondering: *onkohan hän kotona?*. *-Pas* on an imperative makes it chatty, sometimes as if to a child: *tulepas tänne*.
+ex: Onkohan hän kotona? | Onkohan se kotona? | I wonder if he or she is at home.
+
+# ko | -ko | concept | - | A2.2 | Asking about one word
+nuance: On the verb, *-ko* asks about the whole statement. On another word it asks about that word only.
+ex: Autollako tulit? | Autollaks sä tulit? | Was it by car that you came?
+> typed | ___ sen teit? | sinäkö | sinä | Was it you who did it?
+form: *sinä* with *-kö*
+no: sinä = Without *-kö* this is a statement, ‘you did it’.
+no: teitkö = This would ask whether it was done: *teitkö sen?*
+rule: The word that is in doubt comes first and carries *-kö*. English uses stress or ‘was it’.
+vs: Sinäkö sen teit? | Was it you who did it? | Teitkö sen? | Did you do it?
+ex: Sinäkö sen teit? | Säkö sen teit? | Was it you who did it?
+is: nimento
+> flip | Autollako tulit? | Was it by car that you came?
+rule: The coming is known. Only the means is asked about.
+vs: Autollako tulit? | Was it by car that you came? | Tulitko autolla? | Did you come by car?
+
+# kin | -kin | concept | - | A2.2 | Also
+nuance: *Myös* means the same and stands before its word: *myös minä*. *-Kin* is lighter and commoner in speech.
+ex: Minäkin haluan kahvia. | Mäkin haluun kahvii. | I want coffee too, like you.
+> typed | ___ haluan kahvia. | minäkin | minä | I want coffee too, like you.
+form: *minä* with *-kin*
+no: minäkään = This is for negative sentences: *en minäkään halua*.
+no: minähän = This would remind the listener: ‘I want coffee, as you know’.
+rule: *-Kin* sits on the word that is added. Here one more person wants coffee.
+vs: Minäkin haluan kahvia. | I want coffee too, like you. | Haluan kahviakin. | I want coffee as well as something else.
+> flip | Haluan kahviakin. | I want coffee as well (as something else).
+rule: The particle is on *kahvia*, after the partitive ending, so it is the coffee that is added.
+vs: Haluan kahviakin. | I want coffee as well. | Minäkin haluan kahvia. | I want coffee too, like you.
+ex: Haluan kahviakin. | Mä haluun kahviikin. | I want coffee as well.
+
+# kaan | -kaan | concept | - | A2.2 | Not either
+nuance: *Kukaan*, *mikään* and *koskaan* contain the same particle, which is why they live in negative sentences and questions.
+ex: En minäkään tiedä. | En mäkään tiiä. | I don’t know either.
+> typed | En ___ tiedä. | minäkään | minä | I don’t know either.
+form: *minä* with *-kään*
+no: minäkin = In a negative sentence *-kin* gives way to *-kään*.
+no: minä = This leaves out ‘either’.
+rule: *-Kaan* or *-kään* is the negative partner of *-kin*. *Myöskään* is the partner of *myös*.
+vs: En minäkään tiedä. | I don’t know either. | Minäkin tiedän. | I know too.
+
+# tulikin | -kin, -kaan | concept | - | B1.1 | After all: on a verb
+nuance: On a verb *-kin* can also mean that things went as planned: *lupasin soittaa, ja soitinkin*, ‘and I did’.
+ex: Hän tulikin. | Se tulikin. | He or she came after all.
+> flip | Hän tulikin. | He or she came after all.
+rule: On the verb *-kin* sets what happened against what was thought.
+vs: Hän tulikin. | He or she came after all. | Hänkin tuli. | He or she came too.
+> typed | Hän ei ___. | tullutkaan | tullut | He or she didn’t come after all.
+no: tullut = This is the plain fact. The gloss sets it against what was expected.
+no: tullutkin = After *ei* the particle is *-kaan*.
+lemma: tullut
+is: past_active
+form: *tullut* with *-kaan*
+rule: In the negative the particle goes on the main verb, not on *ei*.
+vs: Hän ei tullutkaan. | He or she didn’t come after all. | Hänkään ei tullut. | He or she didn’t come either.
+ex: Hän ei tullutkaan. | Se ei tullukaan. | He or she didn’t come after all.
+
+# han | -han | concept | - | B1.1 | As we both know; or, surprise
+nuance: It treats the matter as shared. That can remind, soften or gently disagree. With something just noticed it shows surprise.
+ex: Sinähän asut Tampereella. | Sähän asut Tampereella. | You live in Tampere, don’t you.
+> typed | ___ asut Tampereella. | sinähän | sinä | You live in Tampere, don’t you.
+form: *sinä* with *-hän*
+no: sinä = This states it as plain news. The gloss calls on something already known.
+no: sinäkin = This is ‘you too’.
+no: sinäpä = This would pick you out with emphasis: you, of all people.
+rule: *-Han* or *-hän* on the first word says that the listener knows this as well. English often adds ‘don’t you’, ‘after all’ or ‘you know’.
+vs: Sinähän asut Tampereella. | You live in Tampere, don’t you. | Asutko Tampereella? | Do you live in Tampere?
+is: nimento
+> flip | Täällähän on kylmä! | Why, it’s cold in here!
+rule: About something noticed this moment, *-hän* shows surprise.
+vs: Täällähän on kylmä! | Why, it’s cold in here! | Täällä on kylmä. | It’s cold in here.
+ex: Täällähän on kylmä! | - | Why, it’s cold in here!
+
+# kohan | -kohan | concept | - | B1.1 | I wonder
+nuance: It also makes a request softer: *voisitkohan auttaa?*, ‘could you possibly help?’.
+ex: Onkohan hän kotona? | Onkohan se kotona? | I wonder if he or she is at home.
+> typed | ___ hän kotona? | onkohan | olla | I wonder if he or she is at home.
+form: *on* with *-ko* and *-han*
+no: onko = This asks someone who should know. Wondering needs *-han* as well.
+no: onhan = This has no question in it: ‘he or she is at home, after all’.
+no: onkos = This asks in a familiar tone, but does not wonder.
+no: olisikohan = Good Finnish, and more tentative: ‘might he or she be at home?’. The card asks for the present.
+rule: *-Ko* asks and *-han* takes the edge off, in that order. No answer is demanded.
+vs: Onkohan hän kotona? | I wonder if he or she is at home. | Onko hän kotona? | Is he or she at home?
+
+# pa | -pa | concept | - | B1.1 | How …! Emphasis and feeling
+nuance: With an adjective it is an exclamation. With an imperative it encourages: *tulepa tänne*. As a reply it can contradict: *onpas*, ‘yes, it is’.
+ex: Onpa täällä hiljaista! | - | How quiet it is here!
+> typed | ___ täällä hiljaista! | onpa / onpas | olla | How quiet it is here!
+form: *on* with *-pa*
+no: on = This is a plain statement with its verb first, and lacks the feeling.
+no: onhan = This would remind the listener of something both know.
+no: onko = This would be a question.
+no: onkin = This would say that it is quiet after all.
+rule: *-Pa* on the verb at the start turns a statement into an exclamation. English uses ‘how’ or ‘what a’.
+vs: Onpa täällä hiljaista! | How quiet it is here! | Onko täällä hiljaista? | Is it quiet here?
+> flip | Enpä tiedä. | I’m not so sure.
+rule: On the negative verb *-pä* softens: the speaker doubts more than denies.
+vs: Enpä tiedä. | I’m not so sure. | En tiedä. | I don’t know.
+ex: Enpä tiedä. | Enpä tiiä. | I’m not so sure.
+
+# s | -s | concept | - | B1.1 | A familiar tone
+nuance: Belongs to speech, often after *-pa* or on a question word: *kukas siellä?*, *katsopas tätä*. To a stranger or in an official message it sounds too familiar.
+ex: Mitä kuuluu? | Mitäs kuuluu? | So, how are things?
+> typed | ___ kuuluu? | mitäs | mitä | So, how are things?
+no: mitä = This is the plain question. The gloss has the familiar tone that *-s* gives.
+rule: *-S* adds nothing to the content. It makes the question chattier.
+vs: Mitäs kuuluu? | So, how are things? | Mitä kuuluu? | How are you?
+reg: spoken
+form: *mitä* with *-s*
+> flip | Tulepas tänne! | Come over here, will you?
+rule: *-Pa* encourages and *-s* adds closeness. Among friends it is friendly, and from a parent it can be firm.
+vs: Tulepas tänne! | Come over here, will you? | Tule tänne! | Come here!
+ex: Tulepas tänne! | - | Come over here, will you?

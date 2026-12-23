@@ -1,0 +1,169 @@
+key: fi.verbs.negative
+read: yes
+idea: Finnish has no separate word for ‘not’. It has a verb of denial, and that verb is the one that says who: *en*, *et*, *ei*, *emme*, *ette*, *eivät*. The main verb no longer needs a personal ending, so it stands as a bare stem, the same for every person.
+confused: fi.verbs.type-1 | The stem after *en* is the one in the *minä* form, with its weak grade: *nukun*, *en nuku*.
+confused: fi.verbs.imperative | Telling someone not to do something has its own forms of the verb of denial: *älä* and *älkää*.
+confused: fi.object.decision | A denied action takes its object in the partitive. That is step 1 of the object decision.
+confused: fi.spoken.pronouns | In speech ‘we’ and ‘they’ are denied with plain *ei*: *me ei tiedetä*, *ne ei tiedä*.
+
+== Two verbs share the work
+The verb of denial takes the person, and the main verb gives its stem. To find that stem, take the *minä* form and leave out the *-n*: *puhun*, *en puhu*; *olen*, *en ole*; *syön*, *en syö*. This works in the present for every verb type. Type 1 verbs that grade therefore show the weak grade even with *hän* and *he*: *hän nukkuu*, but *hän ei nuku*.
+table: The present, denied
+| Person | puhua | nukkua | olla | Meaning (en)
+| minä | en puhu | en nuku | en ole | I don’t, I’m not
+| sinä | et puhu | et nuku | et ole | you don’t, you’re not
+| hän | ei puhu | ei nuku | ei ole | he or she doesn’t, isn’t
+| me | emme puhu | emme nuku | emme ole | we don’t, we’re not
+| te | ette puhu | ette nuku | ette ole | you don’t, you’re not
+| he | eivät puhu | eivät nuku | eivät ole | they don’t, they’re not
+ex: En puhu ruotsia. | En mä puhu ruotsii. | I don’t speak Swedish.
+ex: Naapurit eivät ole kotona. | Naapurit ei oo kotona. | The neighbours aren’t at home.
+
+== Questions and short answers
+The question ending goes on the verb of denial, which comes first: *enkö*, *etkö*, *eikö*, *emmekö*, *ettekö*, *eivätkö*. A short answer agrees too. If the question is about you, ‘no’ is *en*. *Ei* answers for *hän* and *se*, and is also the plain ‘no’ for turning something down or disagreeing.
+ex: Tunnetko hänet? – En. | Tunnetsä sen? – En. | Do you know him or her? – No.
+ex: Eikö tämä bussi mene keskustaan? | Eiks tää bussi mee keskustaan? | Doesn’t this bus go to the centre?
+
+== Not anything, not yet, not any more
+Where English has one negative word, as in ‘nobody’ or ‘never’, Finnish has two: the verb of denial, and *kukaan* or *koskaan*. *Vielä* and *enää* go with it as well.
+table: Pairs to learn together
+| Positive | Meaning (en) | Negative | Meaning (en)
+| joku | somebody | ei kukaan | nobody
+| jotain | something | ei mitään | nothing
+| aina | always | ei koskaan | never
+| jo | already | ei vielä | not yet
+| vielä | still | ei enää | not any more
+ex: En juo koskaan kahvia illalla. | Mä en juo koskaan kahvii illalla. | I never drink coffee in the evening.
+
+# en | ei | word | verb of denial | A1.1 | not, no
+nuance: It has a form for each person but none for tense. The past is shown on the main verb.
+forms: I = en; you = et; he or she = ei; we = emme; you, plural = ette; they = eivät
+ex: En ymmärrä. | Mä en ymmärrä. | I don’t understand.
+> typed | ___ ymmärrä. | en | ei, minä
+no: ei = This is the form for *hän* and *se*. With *minä* it is *en*.
+rule: The person is marked on the verb of denial and not on the main verb, so the pronoun can be left out here as well.
+vs: Ymmärrän. | I understand. | En ymmärrä. | I don’t understand.
+form: verb of denial, I
+> typed | He ___ asu täällä. | eivät | ei
+no: ei = This is the singular. In speech *ne ei asu* is usual, but with *he* the standard form is *eivät*.
+rule: *Eivät* has the same *-vät* as *he menevät*. The main verb has no plural ending: *asu*, not *asuvat*.
+vs: He asuvat täällä. | They live here. | He eivät asu täällä. | They don’t live here.
+form: verb of denial, they
+ex: He eivät asu täällä. | Ne ei asu täällä. | They don’t live here.
+> typed | Me ___ tarvitse autoa. | emme | ei
+no: ei = In speech *me* goes with *ei* and a passive form: *me ei tarvita*. Here the main verb is the standard *tarvitse*.
+no: en = This is the form for *minä*.
+rule: *Emme* ends in *-mme*, like every *me* form in the present.
+vs: Me tarvitsemme auton. | We need a car. | Me emme tarvitse autoa. | We don’t need a car.
+form: verb of denial, we
+ex: Me emme tarvitse autoa. | Me ei tarvita autoo. | We don’t need a car.
+
+# stem | nukkua | concept | - | A1.1 | The main verb is a bare stem
+nuance: The stem is what is left of the *minä* form without its *-n*. It is the same for all persons.
+ex: Lapsi ei nuku vielä. | - | The child isn’t asleep yet.
+> typed | Lapsi ei ___ vielä. | nuku | nukkua
+no: nukkuu = After *ei* the verb has no personal ending.
+no: nukku = The stem comes from *nukun*, so it has one *k*.
+rule: Take *nukun* and leave out the *-n*. The weak grade stays, although no consonant closes the syllable any more.
+vs: Lapsi nukkuu. | The child is asleep. | Lapsi ei nuku. | The child isn’t asleep.
+form: *nukkua*, stem after *ei*, *kk→k*
+features: NEGATIVE=both TENSE=present_simple
+> typed | Hän ei ___ lihaa. | syö | syödä
+no: syödä = This is the basic form, ‘to eat’.
+rule: *Syön* without *-n* is *syö*. In this verb the *hän* form happens to look the same as the stem.
+vs: Hän syö lihaa. | He or she eats meat. | Hän ei syö lihaa. | He or she doesn’t eat meat.
+form: *syödä*, stem after *ei*
+lemma: syödä
+features: NEGATIVE=both TENSE=present_simple
+ex: Hän ei syö lihaa. | Se ei syö lihaa. | He or she doesn’t eat meat.
+
+# ei-ole | ei ole | phrase | - | A1.1 | is not, isn’t
+nuance: In speech *ole* is usually *oo*.
+spoken: ei oo
+ex: En ole väsynyt. | En mä oo väsyny. | I’m not tired.
+> typed | En ___ väsynyt. | ole | olla
+no: olen = *En* already says who. The *-n* is not repeated.
+no: on = *On* is the positive form for *hän* and *se*.
+no: oo = The spoken form of *ole*. This sentence is standard.
+rule: *Olla* follows the rule in every person: *olen*, *en ole*; *hän on*, *hän ei ole*.
+vs: Olen väsynyt. | I’m tired. | En ole väsynyt. | I’m not tired.
+form: *olla*, stem after *en*
+lemma: olla
+features: NEGATIVE=both TENSE=present_simple
+
+# minulla-ei-ole | minulla ei ole | phrase | - | A1.1 | I don’t have
+nuance: The thing that is missing goes in the partitive: *aikaa*, *rahaa*, *autoa*.
+spoken: mulla ei oo
+ex: Minulla ei ole aikaa. | Mulla ei oo aikaa. | I don’t have time.
+> typed | Minulla ___ ole aikaa. | ei | -
+no: en = *Minulla* is not the subject. The sentence says that something is not there, so it takes *ei* for every owner.
+rule: *Minulla on* is ‘at me there is’. Its verb stays in the third person whoever the owner is, and so does the verb of denial.
+vs: Minulla ei ole rahaa. | I don’t have any money. | En ole väsynyt. | I’m not tired.
+instruction: Type the missing word
+form: verb of denial, third person
+lemma: ei
+features: PERSON=3 NUMBER=singular
+> flip | Meillä ei ole koiraa. | We don’t have a dog.
+rule: ‘We’ is *meillä*, but the verb of denial is still *ei*, not *emme*.
+vs: Meillä ei ole koiraa. | We don’t have a dog. | Emme ole kotona. | We’re not at home.
+ex: Meillä ei ole koiraa. | Meillä ei oo koiraa. | We don’t have a dog.
+
+# etko | etkö | word | verb of denial | A1.1 | don’t you, aren’t you
+nuance: A negative question often expects ‘yes’, or works as a friendly invitation.
+spoken: etsä
+ex: Etkö sinä tule mukaan? | Etsä tuu mukaan? | Aren’t you coming along?
+> typed | ___ sinä tule mukaan? | etkö | ei
+no: eikö = This is the form for *hän* and *se*.
+no: et = Without *-kö* this is a statement: *et sinä tule*.
+no: tuletko = That asks ‘are you coming?’, and *tule* is already in the sentence.
+rule: The question ending goes on the word that comes first, and in a negative question that is the verb of denial.
+vs: Tuletko mukaan? | Are you coming along? | Etkö tule mukaan? | Aren’t you coming along?
+form: verb of denial, you, question
+> flip | Eikö kauppa ole auki? | Isn’t the shop open?
+rule: *Ei* and *-kö* make *eikö*. In speech it is usually *eiks*.
+vs: Onko kauppa auki? | Is the shop open? | Eikö kauppa ole auki? | Isn’t the shop open?
+ex: Eikö kauppa ole auki? | Eiks kauppa oo auki? | Isn’t the shop open?
+
+# enaa | ei enää | phrase | - | A1.2 | not any more, no longer
+nuance: The partner of *vielä*, ‘still’.
+ex: En asu enää Turussa. | Mä en asu enää Turussa. | I don’t live in Turku any more.
+> typed | En asu ___ Turussa. | enää | -
+no: vielä = *En asu vielä Turussa* is ‘I don’t live in Turku yet’.
+no: koskaan = This means ‘ever’, for something that never happens.
+rule: With a denial, *enää* looks back at something that has ended, and *vielä* looks ahead to something that has not begun.
+vs: en enää | no longer | en vielä | not yet
+instruction: Type the missing word
+form: *ei enää*
+lemma: enää
+> flip | Juna ei ole vielä täällä. | The train isn’t here yet.
+rule: *Vielä* is ‘still’ in a positive sentence and ‘yet’ after a denial.
+vs: Juna on vielä täällä. | The train is still here. | Juna ei ole vielä täällä. | The train isn’t here yet.
+ex: Juna ei ole vielä täällä. | Juna ei oo vielä täällä. | The train isn’t here yet.
+
+# ei-mitaan | ei mitään | phrase | - | A1.2 | nothing, not anything
+nuance: *Ei mitään* on its own also answers a thank-you: ‘don’t mention it’.
+ex: En tarvitse mitään. | En mä tarvii mitään. | I don’t need anything.
+> typed | En tarvitse ___. | mitään | mikään
+no: jotain = *Jotain* is ‘something’, for positive sentences and questions.
+no: mikään = This is the basic form. The object of a denied verb is in the partitive.
+rule: *Mikään* and *kukaan* go with the verb of denial. As the object of a denied verb they are in the partitive: *mitään*, *ketään*.
+vs: Tarvitsen jotain. | I need something. | En tarvitse mitään. | I don’t need anything.
+form: *mikään*, partitive
+> flip | Kukaan ei vastaa. | Nobody is answering.
+rule: *Kukaan* does not deny anything by itself. The verb of denial is needed too.
+vs: Joku vastaa. | Somebody is answering. | Kukaan ei vastaa. | Nobody is answering.
+ex: Kukaan ei vastaa. | - | Nobody is answering.
+
+# enka | enkä | word | verb of denial | A1.2 | and I don’t, nor do I
+nuance: Finnish joins ‘and’ to the verb of denial: *enkä*, *etkä*, *eikä*, *emmekä*, *ettekä*, *eivätkä*.
+ex: En juo olutta enkä viiniä. | Mä en juo olutta enkä viinii. | I don’t drink beer or wine.
+> typed | En juo olutta ___ viiniä. | enkä | -
+no: eikä = This is the form for *hän* and *se*. After *en* the standard form is *enkä*.
+no: en = This denies the wine, but does not join it to the beer. The joining is done by *-kä*.
+no: tai = Good Finnish too: *en juo olutta tai viiniä*. The card asks for the verb of denial with *-kä*.
+no: ja = After *en*, *olutta ja viiniä* is heard as the two together: ‘not both beer and wine’.
+rule: ‘And not’ is the verb of denial with *-kä*. While the subject is the same, it has the same person as the first *en*.
+vs: En juo olutta enkä viiniä. | I don’t drink beer or wine. | Hän ei juo olutta eikä viiniä. | He or she doesn’t drink beer or wine.
+instruction: Type the missing word
+form: verb of denial with *-kä*, I
+lemma: ei

@@ -1,0 +1,141 @@
+key: fi.verbs.passive-compound
+read: yes
+idea: The passive has every tense and mood that the active has, with one form in each. The compound tenses put *olla* in the third person singular beside the participle in *-ttu* or *-tu*: *on tehty*, *oli tehty*. *Olla* never becomes plural here, because the thing that was done to is an object and not a subject.
+confused: fi.verbs.passive | The present and the past, and what the passive is for, are in that chapter.
+confused: fi.verbs.perfect | The active perfect has a person and the other participle: *olen tehnyt*.
+confused: fi.verbs.participles | The same participle can describe a noun and then has cases: *myydyt liput*, ‘the sold tickets’.
+confused: fi.spoken.pronouns | With *me* in speech the perfect is *me ollaan tehty*, not *on tehty*.
+
+== All the forms
+The last three rows belong to news, official language and set phrases. Learn to recognise those, and to use the others.
+table: Tehdä in the passive
+| Form (en) | Positive | Denied | Meaning (en)
+| present | tehdään | ei tehdä | is done
+| past | tehtiin | ei tehty | was done
+| perfect | on tehty | ei ole tehty | has been done
+| pluperfect | oli tehty | ei ollut tehty | had been done
+| conditional | tehtäisiin | ei tehtäisi | would be done
+| conditional perfect | olisi tehty | ei olisi tehty | would have been done
+| potential | tehtäneen | ei tehtäne | is probably done
+| potential perfect | lienee tehty | ei liene tehty | has probably been done
+| imperative | tehtäköön | älköön tehtäkö | let it be done
+ex: Ikkunat on pesty. | - | The windows have been washed.
+ex: Minulle ei ole kerrottu siitä. | Mulle ei oo kerrottu siitä. | I haven’t been told about it.
+
+== Everything from the past form
+If you know the passive past, you can build both the participle and the conditional. Leave out *-iin* and add *-u* or *-y* for the participle, or *-aisiin* or *-äisiin* for the conditional. The number of *t*s is the same throughout.
+table: From the past to the participle and the conditional
+| Basic form | Past | Participle | Conditional
+| puhua | puhutt|iin | puhutt|u | puhutt|aisiin
+| antaa | annett|iin | annett|u | annett|aisiin
+| syödä | syöt|iin | syöt|y | syöt|äisiin
+| tulla | tult|iin | tult|u | tult|aisiin
+| tavata | tavatt|iin | tavatt|u | tavatt|aisiin
+| valita | valitt|iin | valitt|u | valitt|aisiin
+ex: Asiasta puhuttaisiin enemmän, jos se olisi tärkeä. | ~ Siitä puhuttais enemmän, jos se ois tärkee. | People would talk about it more if it were important.
+
+== On, not ovat
+A plural object does not change *olla*: *liput on myyty*. *Liput ovat* would make the tickets a subject, and what follows would then describe them, as in *liput ovat kalliita*. A person who is the object has the form in *-t*: *hänet on kutsuttu*.
+ex: Meidät on kutsuttu häihin. | Meiät on kutsuttu häihin. | We have been invited to a wedding.
+
+# passive-perfect | korjata | concept | - | B1.1 | The passive perfect
+nuance: It reports a result. *Auto korjattiin* tells of the event.
+ex: Auto on korjattu. | - | The car has been repaired.
+> typed | Auto on ___. | korjattu | korjata
+no: korjannut = This is active: the car would have repaired something.
+no: korjattiin = The past stands without *on*: *auto korjattiin*.
+rule: *Korjattiin* without *-iin* and with *-u* gives *korjattu*.
+vs: Auto on korjattu. | The car has been repaired. | Hän on korjannut auton. | He or she has repaired the car.
+form: *korjata*, passive participle
+lemma: korjattu
+> typed | Liput ___ jo myyty. | on | olla
+no: ovat = The tickets are the object, so *olla* does not agree with them.
+no: oli = This is ‘had been sold’.
+rule: In the passive *olla* is always in the third person singular. Nobody is named, so there is nothing for it to agree with.
+vs: Liput on myyty. | The tickets have been sold. | Liput ovat kalliita. | The tickets are expensive.
+form: *olla*, third person, present
+ex: Liput on jo myyty. | - | The tickets have already been sold.
+
+# person-object | hän | concept | - | B1.1 | A person in the passive
+nuance: *Minut*, *sinut*, *hänet*, *meidät*, *teidät* and *heidät* keep their *-t* in the passive. *Se* and *ne* have no such form, so speech has *se on valittu*.
+ex: Hänet on valittu hallitukseen. | Se on valittu hallitukseen. | He or she has been elected to the board.
+> typed | ___ on valittu hallitukseen. | hänet | hän
+no: hän = *Hän on valittu* can only describe a person: ‘he or she is a chosen one’. Here somebody did the electing, so the person is the object: *hänet*.
+no: hänen = This is the genitive, ‘his or her’.
+rule: A personal pronoun as a total object has its own form in *-t*, also when the verb is passive.
+vs: Hänet on valittu. | He or she has been chosen. | Johtaja on valittu. | The director has been chosen.
+form: *hän*, accusative *-t*
+
+# passive-perfect-denied | päättää | concept | - | B1.1 | The passive perfect denied
+nuance: *Ei ole* and the participle, whatever the object.
+ex: Asiasta ei ole vielä päätetty. | ~ Siitä ei oo vielä päätetty. | It hasn’t been decided yet.
+> typed | Asiasta ei ole vielä ___. | päätetty | päättää
+no: päättänyt = This is active: ‘he or she hasn’t decided’.
+no: päättetty = The passive has the weak grade: *päätän*, *päätetään*, *päätetty*.
+rule: Type 1 verbs in *-ää* and *-aa* have *e* before the ending: *päätetty*, *annettu*.
+vs: ei ole päätetty | hasn’t been decided | hän ei ole päättänyt | he or she hasn’t decided
+form: *päättää*, passive participle
+lemma: päätetty
+
+# passive-pluperfect | lukita | concept | - | B1.1 | The passive pluperfect
+nuance: What had been done before the point the story has reached.
+ex: Kun tulimme, ovi oli jo lukittu. | Ku me tultiin, ovi oli jo lukittu. | When we arrived, the door had already been locked.
+> typed | Kun tulimme, ovi ___ jo lukittu. | oli | olla
+no: on = *On lukittu* is ‘has been locked’. *Tulimme* puts the story in the past.
+rule: Put *on* into the past and the whole form moves one step back.
+vs: Ovi on lukittu. | The door has been locked. | Ovi oli lukittu. | The door had been locked.
+form: *olla*, third person, past
+> flip | Meille ei ollut kerrottu mitään. | We hadn’t been told anything.
+rule: The people told are in the *-lle* form, because *kertoa* takes it. They do not become the subject as in English.
+vs: Meille ei kerrottu mitään. | We weren’t told anything. | Meille ei ollut kerrottu mitään. | We hadn’t been told anything.
+form: *kertoa*, passive pluperfect, denied
+ex: Meille ei ollut kerrottu mitään. | Meille ei ollu kerrottu mitään. | We hadn’t been told anything.
+
+# passive-conditional | tehdä | concept | - | B1.1 | The passive conditional
+nuance: On its own it is also a gentle proposal: *mentäisiinkö?*
+ex: Suomessa se tehtäisiin toisin. | Suomessa se tehtäis toisin. | In Finland it would be done differently.
+> typed | Suomessa se ___ toisin. | tehtäisiin | tehdä
+no: tehtiin = This is the past, ‘was done’.
+no: tekisi = This is the *hän* form, ‘would do’, and needs somebody who does it.
+no: tehtäisi = Without the final *-in* this is the form after *ei*.
+rule: *Tehtiin* without *-iin* and with *-äisiin* gives *tehtäisiin*.
+vs: tehtiin | was done | tehtäisiin | would be done
+> flip | Mentäisiinkö kahville? | Shall we go for a coffee?
+rule: *Mennään* proposes, and the conditional with *-ko* or *-kö* asks how the others feel.
+vs: Mennään kahville! | Let’s go for a coffee! | Mentäisiinkö kahville? | Shall we go for a coffee?
+form: *mennä*, passive conditional, question
+ex: Mentäisiinkö kahville? | Mentäiskö kahville? | Shall we go for a coffee?
+
+# passive-would-have | huomata | concept | - | B1.2 | Would have been done
+nuance: Only *olla* carries the conditional: *olisi tehty*.
+ex: Virhe olisi huomattu heti. | Virhe ois huomattu heti. | The mistake would have been noticed at once.
+> typed | Virhe ___ huomattu heti. | olisi | olla | The mistake would have been noticed at once.
+no: oli = *Oli huomattu* is ‘had been noticed’.
+no: ois = The spoken form of *olisi*. This sentence is standard.
+rule: *Olisi* and the passive participle, with no person anywhere.
+vs: Virhe huomattaisiin. | The mistake would be noticed. | Virhe olisi huomattu. | The mistake would have been noticed.
+form: *olla*, third person, conditional
+
+# we-in-speech | syödä | concept | - | B1.1 | Me ollaan syöty
+nuance: This has an *ollaan* that the standard passive perfect does not have.
+ex: Olemme jo syöneet. | Me ollaan jo syöty. | We’ve already eaten.
+> typed | Me ___ jo syöty. | ollaan | olla
+no: olemme = Standard *olemme* goes with *syöneet*. This sentence is spoken.
+no: on = *On syöty* is the standard passive, ‘has been eaten’. With *me*, speech has *ollaan*.
+rule: Speech turns both parts of *olemme syöneet* into the passive: *ollaan* and *syöty*.
+vs: Olemme syöneet. | standard | Me ollaan syöty. | spoken | remark
+reg: spoken
+form: *olla*, passive with *me*
+
+# formal | todeta | concept | - | B2.1 | Forms of formal language
+nuance: The passive potential and imperative are rare in conversation, but not in news, minutes and speeches.
+ex: Todettakoon, että kokous alkoi ajoissa. | - | Let it be noted that the meeting began on time.
+> flip | Todettakoon, että kokous alkoi ajoissa. | Let it be noted that the meeting began on time.
+rule: The passive imperative ends in *-takoon* or *-täköön*. It turns up in fixed openings such as *todettakoon* and *mainittakoon*.
+vs: todetaan | it is noted | todettakoon | let it be noted
+form: *todeta*, passive imperative
+> flip | Asia lienee jo hoidettu. | The matter has probably been dealt with already.
+rule: *Lienee* is the potential of *olla*. It has its own chapter.
+vs: Asia on hoidettu. | The matter has been dealt with. | Asia lienee hoidettu. | The matter has probably been dealt with.
+form: *hoitaa*, passive potential perfect
+ex: Asia lienee jo hoidettu. | ~ Se on varmaan jo hoidettu. | The matter has probably been dealt with already.

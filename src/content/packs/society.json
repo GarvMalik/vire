@@ -1,0 +1,6193 @@
+{
+  "key": "fi.pack.society",
+  "track": "fi",
+  "title": "Society, media and exam instructions",
+  "intro": "The language of news, public life, schools, the environment and opinions, and the verbs that exam instructions use. Levels are editorial estimates.",
+  "notes": [
+    {
+      "key": "fi.society.yliopisto",
+      "kind": "word",
+      "lemma": "yliopisto",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "university",
+      "detail": {
+        "nuance": "A university of applied sciences is *ammattikorkeakoulu*, often shortened to AMK. At the university, as a place, is *yliopistolla*.",
+        "spoken": "yliopisto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yliopiston"
+          },
+          {
+            "label": "partitive",
+            "form": "yliopistoa"
+          },
+          {
+            "label": "illative",
+            "form": "yliopistoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän on töissä yliopistolla.",
+            "spoken": "Se on töissä yliopistolla.",
+            "regional": null,
+            "gloss": "He or she works at the university."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hain ___ opiskelemaan.",
+            "cue": "yliopisto",
+            "gloss": "I applied to study at university."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yliopistoon",
+            "accept": [
+              "yliopistoon"
+            ],
+            "reject": [
+              {
+                "text": "yliopistolle",
+                "reason": "This is right for going to the campus. A place to study there is *yliopistoon*."
+              },
+              {
+                "text": "yliopistossa",
+                "reason": "*Hakea*, to apply, asks *mihin*."
+              }
+            ],
+            "lemma": "yliopisto",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*yliopisto*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hain yliopistoon opiskelemaan.",
+                "spoken": "Mä hain yliopistoon opiskelemaan.",
+                "regional": null,
+                "gloss": "I applied to study at university."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.paivakoti",
+      "kind": "word",
+      "lemma": "päiväkoti",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "day-care centre, nursery",
+      "detail": {
+        "nuance": "In everyday speech also *tarha*, from the older name *lastentarha*. The official term for the service is *varhaiskasvatus*.",
+        "spoken": "päiväkoti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päiväkodin"
+          },
+          {
+            "label": "partitive",
+            "form": "päiväkotia"
+          },
+          {
+            "label": "illative",
+            "form": "päiväkotiin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vien lapsen päiväkotiin kahdeksalta.",
+            "spoken": "Mä vien lapsen päiväkotiin kaheksalta.",
+            "regional": null,
+            "gloss": "I take the child to day care at eight."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haen lapsen ___ neljältä.",
+            "cue": "päiväkoti",
+            "gloss": "I pick the child up from day care at four."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päiväkodista",
+            "accept": [
+              "päiväkodista",
+              "päiväkodilta"
+            ],
+            "reject": [
+              {
+                "text": "päiväkotista",
+                "reason": "The ending closes the syllable, so *t* weakens to *d*, as in *kodista*."
+              }
+            ],
+            "lemma": "päiväkoti",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*päiväkoti*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haen lapsen päiväkodista neljältä.",
+                "spoken": "Mä haen lapsen päiväkodista neljältä.",
+                "regional": null,
+                "gloss": "I pick the child up from day care at four."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.otsikko",
+      "kind": "word",
+      "lemma": "otsikko",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "headline, title",
+      "detail": {
+        "nuance": "The heading of an article, a message or an essay. The subject line of an email is usually *aihe* or *otsikko*.",
+        "spoken": "otsikko",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "otsikon"
+          },
+          {
+            "label": "partitive",
+            "form": "otsikkoa"
+          },
+          {
+            "label": "illative",
+            "form": "otsikkoon"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Luin vain otsikon.",
+            "spoken": "Mä luin vaan otsikon.",
+            "regional": null,
+            "gloss": "I only read the headline."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Luin vain ___.",
+            "cue": "otsikko",
+            "gloss": "I only read the headline."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "otsikon",
+            "accept": [
+              "otsikon"
+            ],
+            "reject": [
+              {
+                "text": "otsikkoa",
+                "reason": "The headline was read to the end, so the object is total."
+              },
+              {
+                "text": "otsikot",
+                "reason": "Good Finnish for ‘the headlines’. The gloss has one."
+              }
+            ],
+            "lemma": "otsikko",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*otsikko*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Luin vain otsikon.",
+                "spoken": "Mä luin vaan otsikon.",
+                "regional": null,
+                "gloss": "I only read the headline."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "otsikko",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "headline, title",
+            "accept": [
+              "headline, title"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Luin vain otsikon.",
+                "spoken": "Mä luin vaan otsikon.",
+                "regional": null,
+                "gloss": "I only read the headline."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.toimittaja",
+      "kind": "word",
+      "lemma": "toimittaja",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "journalist, reporter",
+      "detail": {
+        "nuance": "In business the same word is a supplier, from *toimittaa*, to deliver. The verb also means to edit.",
+        "spoken": "toimittaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "toimittajan"
+          },
+          {
+            "label": "partitive",
+            "form": "toimittajaa"
+          },
+          {
+            "label": "illative",
+            "form": "toimittajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Toimittaja kysyi asukkailta, mitä he ajattelevat suunnitelmasta.",
+            "spoken": "Toimittaja kysy asukkailta, mitä ne ajattelee suunnitelmasta.",
+            "regional": null,
+            "gloss": "The reporter asked the residents what they thought of the plan."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vastasin ___ kysymyksiin.",
+            "cue": "toimittaja",
+            "gloss": "I answered the reporter’s questions."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toimittajan",
+            "accept": [
+              "toimittajan"
+            ],
+            "reject": [
+              {
+                "text": "toimittajalle",
+                "reason": "*Vastata* takes *-lle* for a person, but here it is the questions that are answered. This word says whose they are."
+              },
+              {
+                "text": "toimittajien",
+                "reason": "This is ‘the reporters’’. The gloss has one reporter."
+              }
+            ],
+            "lemma": "toimittaja",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*toimittaja*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vastasin toimittajan kysymyksiin.",
+                "spoken": "Mä vastasin toimittajan kysymyksiin.",
+                "regional": null,
+                "gloss": "I answered the reporter’s questions."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "toimittaja",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "journalist, reporter",
+            "accept": [
+              "journalist, reporter"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Toimittaja kysyi asukkailta, mitä he ajattelevat suunnitelmasta.",
+                "spoken": "Toimittaja kysy asukkailta, mitä ne ajattelee suunnitelmasta.",
+                "regional": null,
+                "gloss": "The reporter asked the residents what they thought of the plan."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.hallitus",
+      "kind": "word",
+      "lemma": "hallitus",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "government; board",
+      "detail": {
+        "nuance": "The ministers of a country, and also the board of a company, an association or a housing company.",
+        "spoken": "hallitus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hallituksen"
+          },
+          {
+            "label": "partitive",
+            "form": "hallitusta"
+          },
+          {
+            "label": "illative",
+            "form": "hallitukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hallitus esittää muutosta lakiin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The government is proposing a change to the law."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ministerit kuuluvat ___.",
+            "cue": "hallitus",
+            "gloss": "The ministers are members of the government."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hallitukseen",
+            "accept": [
+              "hallitukseen"
+            ],
+            "reject": [
+              {
+                "text": "hallitukselle",
+                "reason": "*Kuulua* with *-lle* says whose business or property something is. Being a member of a group takes the illative."
+              }
+            ],
+            "lemma": "hallitus",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*hallitus*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ministerit kuuluvat hallitukseen.",
+                "spoken": "Ministerit kuuluu hallitukseen.",
+                "regional": null,
+                "gloss": "The ministers are members of the government."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "hallitus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "government; board",
+            "accept": [
+              "government; board"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hallitus esittää muutosta lakiin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The government is proposing a change to the law."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.eduskunta",
+      "kind": "word",
+      "lemma": "eduskunta",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "the Finnish Parliament",
+      "detail": {
+        "nuance": "For other countries the word is usually *parlamentti*.",
+        "spoken": "eduskunta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "eduskunnan"
+          },
+          {
+            "label": "partitive",
+            "form": "eduskuntaa"
+          },
+          {
+            "label": "illative",
+            "form": "eduskuntaan"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Eduskunta hyväksyi lain.",
+            "spoken": "Eduskunta hyväksy lain.",
+            "regional": null,
+            "gloss": "Parliament passed the law."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laeista päätetään ___.",
+            "cue": "eduskunta",
+            "gloss": "Laws are decided on in Parliament."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eduskunnassa",
+            "accept": [
+              "eduskunnassa"
+            ],
+            "reject": [
+              {
+                "text": "eduskuntassa",
+                "reason": "The ending *-ssa* closes the syllable, so *nt* weakens to *nn*."
+              }
+            ],
+            "lemma": "eduskunta",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*eduskunta*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laeista päätetään eduskunnassa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Laws are decided on in Parliament."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vaalit",
+      "kind": "word",
+      "lemma": "vaalit",
+      "pos": "noun, plural",
+      "cefr": "B1.1",
+      "gloss": "election",
+      "detail": {
+        "nuance": "Plural even for one election. The compounds are plural too: *kuntavaalit*, local elections, and *eduskuntavaalit*, parliamentary elections.",
+        "spoken": "vaalit",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaalien"
+          },
+          {
+            "label": "partitive",
+            "form": "vaaleja"
+          },
+          {
+            "label": "illative",
+            "form": "vaaleihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vaalit pidetään keväällä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The election will be held in the spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Äänestitkö viime ___?",
+            "cue": "vaalit",
+            "gloss": "Did you vote in the last election?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaaleissa",
+            "accept": [
+              "vaaleissa"
+            ],
+            "reject": [
+              {
+                "text": "vaalissa",
+                "reason": "This is singular. A public election is plural in Finnish: *vaalit*."
+              }
+            ],
+            "lemma": "vaali",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "plural"
+            },
+            "form": "*vaali*, inessive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Äänestitkö viime vaaleissa?",
+                "spoken": "Äänestitsä viime vaaleissa?",
+                "regional": null,
+                "gloss": "Did you vote in the last election?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vaalit",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "election",
+            "accept": [
+              "election"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vaalit pidetään keväällä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The election will be held in the spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.aanestaa",
+      "kind": "word",
+      "lemma": "äänestää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to vote",
+      "detail": {
+        "nuance": "From *ääni*, which is both a voice and a vote. The one you vote for is in the partitive: *äänestää naapuria*.",
+        "spoken": "äänestää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "äänestän"
+          },
+          {
+            "label": "I, past",
+            "form": "äänestin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Äänestän yleensä ennakkoon.",
+            "spoken": "Mä äänestän yleensä ennakkoon.",
+            "regional": null,
+            "gloss": "I usually vote in advance."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En vielä tiedä, ketä ___.",
+            "cue": "äänestää, minä",
+            "gloss": "I don’t know yet who I’ll vote for."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "äänestän",
+            "accept": [
+              "äänestän"
+            ],
+            "reject": [
+              {
+                "text": "äänestää",
+                "reason": "This is ‘he or she votes’, or the basic form."
+              },
+              {
+                "text": "äänestäisin",
+                "reason": "Good Finnish, ‘I would vote for’. The gloss has ‘will’."
+              }
+            ],
+            "lemma": "äänestää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*äänestää*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En vielä tiedä, ketä äänestän.",
+                "spoken": "Mä en vielä tiiä, ketä mä äänestän.",
+                "regional": null,
+                "gloss": "I don’t know yet who I’ll vote for."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.puolue",
+      "kind": "word",
+      "lemma": "puolue",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "political party",
+      "detail": {
+        "nuance": "From *puoli*, a half or a side. A party with guests is *juhlat*.",
+        "spoken": "puolue",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "puolueen"
+          },
+          {
+            "label": "partitive",
+            "form": "puoluetta"
+          },
+          {
+            "label": "illative",
+            "form": "puolueeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä puolue voitti vaalit?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Which party won the election?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En kuulu mihinkään ___.",
+            "cue": "puolue",
+            "gloss": "I’m not a member of any party."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puolueeseen",
+            "accept": [
+              "puolueeseen"
+            ],
+            "reject": [
+              {
+                "text": "puolueen",
+                "reason": "This is the genitive. Words like *puolue : puolueen* have the illative in *-eeseen*."
+              },
+              {
+                "text": "puolueessa",
+                "reason": "This is ‘in a party’. *Kuulua* asks *mihin*."
+              }
+            ],
+            "lemma": "puolue",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*puolue*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En kuulu mihinkään puolueeseen.",
+                "spoken": "Mä en kuulu mihinkään puolueeseen.",
+                "regional": null,
+                "gloss": "I’m not a member of any party."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.laki",
+      "kind": "word",
+      "lemma": "laki",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "law",
+      "detail": {
+        "nuance": "One act or the law as a whole. A lawyer is *juristi* or *lakimies*.",
+        "spoken": "laki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lain"
+          },
+          {
+            "label": "partitive",
+            "form": "lakia"
+          },
+          {
+            "label": "illative",
+            "form": "lakiin"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Uusi laki tulee voimaan tammikuussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The new law comes into force in January."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ mukaan alkoholia ei saa myydä alaikäiselle.",
+            "cue": "laki",
+            "gloss": "By law, alcohol may not be sold to a minor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lain",
+            "accept": [
+              "lain"
+            ],
+            "reject": [
+              {
+                "text": "lakin",
+                "reason": "This is the genitive of *lakki*, a cap."
+              },
+              {
+                "text": "laen",
+                "reason": "This belongs to another *laki*, the top of a hill."
+              }
+            ],
+            "lemma": "laki",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*laki*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lain mukaan alkoholia ei saa myydä alaikäiselle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "By law, alcohol may not be sold to a minor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kunta",
+      "kind": "word",
+      "lemma": "kunta",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "municipality",
+      "detail": {
+        "nuance": "The local authority and its area. A town, *kaupunki*, is also a *kunta* in law.",
+        "spoken": "kunta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kunnan"
+          },
+          {
+            "label": "partitive",
+            "form": "kuntaa"
+          },
+          {
+            "label": "illative",
+            "form": "kuntaan"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kunta vastaa päiväkodeista ja kouluista.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The municipality is responsible for day-care centres and schools."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän on töissä ___.",
+            "cue": "kunta",
+            "gloss": "He or she works for the municipality."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kunnalla",
+            "accept": [
+              "kunnalla",
+              "kunnassa"
+            ],
+            "reject": [
+              {
+                "text": "kuntalla",
+                "reason": "The ending closes the syllable, so *nt* weakens to *nn*."
+              }
+            ],
+            "lemma": "kunta",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kunta*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän on töissä kunnalla.",
+                "spoken": "Se on töissä kunnalla.",
+                "regional": null,
+                "gloss": "He or she works for the municipality."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kunta",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "municipality",
+            "accept": [
+              "municipality"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kunta vastaa päiväkodeista ja kouluista.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The municipality is responsible for day-care centres and schools."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kansalainen",
+      "kind": "word",
+      "lemma": "kansalainen",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "citizen",
+      "detail": {
+        "nuance": "Citizenship is *kansalaisuus*. Forms also use that word for nationality.",
+        "spoken": "kansalanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kansalaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "kansalaista"
+          },
+          {
+            "label": "illative",
+            "form": "kansalaiseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän on Suomen kansalainen.",
+            "spoken": "Se on Suomen kansalanen.",
+            "regional": null,
+            "gloss": "He or she is a Finnish citizen."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaupunki kysyi ___ mielipidettä.",
+            "cue": "kansalainen",
+            "gloss": "The city asked for the citizens’ opinion."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kansalaisten",
+            "accept": [
+              "kansalaisten",
+              "kansalaisien"
+            ],
+            "reject": [
+              {
+                "text": "kansalaisen",
+                "reason": "This is one citizen’s. The gloss has the plural."
+              },
+              {
+                "text": "kansalaisilta",
+                "reason": "Good Finnish, ‘asked the citizens for an opinion’. The gloss has ‘the citizens’ opinion’."
+              }
+            ],
+            "lemma": "kansalainen",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "plural"
+            },
+            "form": "*kansalainen*, genitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaupunki kysyi kansalaisten mielipidettä.",
+                "spoken": "Kaupunki kysy kansalaisten mielipidettä.",
+                "regional": null,
+                "gloss": "The city asked for the citizens’ opinion."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kansalainen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "citizen",
+            "accept": [
+              "citizen"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän on Suomen kansalainen.",
+                "spoken": "Se on Suomen kansalanen.",
+                "regional": null,
+                "gloss": "He or she is a Finnish citizen."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.paatos",
+      "kind": "word",
+      "lemma": "päätös",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "decision",
+      "detail": {
+        "nuance": "Also the letter from an office that tells you what was decided. If you disagree, you may be able to appeal: *valittaa päätöksestä*.",
+        "spoken": "päätös",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päätöksen"
+          },
+          {
+            "label": "partitive",
+            "form": "päätöstä"
+          },
+          {
+            "label": "illative",
+            "form": "päätökseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Päätös tehdään ensi viikolla.",
+            "spoken": "Päätös tehdään ens viikolla.",
+            "regional": null,
+            "gloss": "The decision will be made next week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tein ___ eilen.",
+            "cue": "päätös",
+            "gloss": "I made the decision yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päätöksen",
+            "accept": [
+              "päätöksen",
+              "päätökseni"
+            ],
+            "reject": [
+              {
+                "text": "päätöstä",
+                "reason": "The decision was made, so the object is total."
+              },
+              {
+                "text": "päätösen",
+                "reason": "The stem is *päätökse-*."
+              }
+            ],
+            "lemma": "päätös",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*päätös*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tein päätöksen eilen.",
+                "spoken": "Mä tein päätöksen eilen.",
+                "regional": null,
+                "gloss": "I made the decision yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kannattaa",
+      "kind": "word",
+      "lemma": "kannattaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to support; to be worth doing",
+      "detail": {
+        "nuance": "With a person as subject it is ‘support’, and the object is in the partitive. With no subject and a verb in the basic form it gives advice: *kannattaa varata ajoissa*, ‘it’s a good idea to book early’.",
+        "spoken": "kannattaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kannatan"
+          },
+          {
+            "label": "I, past",
+            "form": "kannatin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kannatan ehdotusta.",
+            "spoken": "Mä kannatan ehdotusta.",
+            "regional": null,
+            "gloss": "I support the proposal."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kannatan ___.",
+            "cue": "ehdotus",
+            "gloss": "I support the proposal."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ehdotusta",
+            "accept": [
+              "ehdotusta"
+            ],
+            "reject": [
+              {
+                "text": "ehdotuksen",
+                "reason": "*Kannattaa*, to support, takes the partitive."
+              }
+            ],
+            "lemma": "ehdotus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ehdotus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kannatan ehdotusta.",
+                "spoken": "Mä kannatan ehdotusta.",
+                "regional": null,
+                "gloss": "I support the proposal."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kannattaako sinne mennä autolla?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is it a good idea to go there by car?",
+            "accept": [
+              "Is it a good idea to go there by car?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kannattaako sinne mennä autolla?",
+                "spoken": "Kannattaaks sinne mennä autolla?",
+                "regional": null,
+                "gloss": "Is it a good idea to go there by car?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vahentaa",
+      "kind": "word",
+      "lemma": "vähentää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to reduce, to cut down on",
+      "detail": {
+        "nuance": "Someone reduces something. When a thing grows less by itself, the verb is *vähentyä* or *vähetä*. The opposite is *lisätä*.",
+        "spoken": "vähentää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "vähennän"
+          },
+          {
+            "label": "I, past",
+            "form": "vähensin"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kaupunki haluaa vähentää liikennettä keskustassa.",
+            "spoken": "Kaupunki haluu vähentää liikennettä keskustassa.",
+            "regional": null,
+            "gloss": "The city wants to reduce traffic in the centre."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sokerin käyttöä viime vuonna.",
+            "cue": "vähentää, minä",
+            "gloss": "I cut down on sugar last year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vähensin",
+            "accept": [
+              "vähensin"
+            ],
+            "reject": [
+              {
+                "text": "vähentin",
+                "reason": "Before the *i* of the past, the *nt* of this verb becomes *ns*: *vähensin*."
+              },
+              {
+                "text": "vähennin",
+                "reason": "The past is not made from *vähennän*. It is *vähensin*."
+              }
+            ],
+            "lemma": "vähentää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*vähentää*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vähensin sokerin käyttöä viime vuonna.",
+                "spoken": "Mä vähensin sokerin käyttöö viime vuonna.",
+                "regional": null,
+                "gloss": "I cut down on sugar last year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.peruskoulu",
+      "kind": "word",
+      "lemma": "peruskoulu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "comprehensive school, basic education",
+      "detail": {
+        "nuance": "The nine years of school meant for every child, from about seven to sixteen. The lower part is *alakoulu* and the upper *yläkoulu*.",
+        "spoken": "peruskoulu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "peruskoulun"
+          },
+          {
+            "label": "partitive",
+            "form": "peruskoulua"
+          },
+          {
+            "label": "illative",
+            "form": "peruskouluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Peruskoulu kestää yhdeksän vuotta.",
+            "spoken": "Peruskoulu kestää yheksän vuotta.",
+            "regional": null,
+            "gloss": "Comprehensive school lasts nine years."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kävin koko ___ Tampereella.",
+            "cue": "peruskoulu",
+            "gloss": "I went to school in Tampere for all nine years."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "peruskoulun",
+            "accept": [
+              "peruskoulun",
+              "peruskouluni"
+            ],
+            "reject": [
+              {
+                "text": "peruskoulua",
+                "reason": "*Koko* means all of it, so the object is total."
+              },
+              {
+                "text": "peruskoulussa",
+                "reason": "A place you visit is in *-ssa*, but a school you go through is the object of *käydä*."
+              }
+            ],
+            "lemma": "peruskoulu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*peruskoulu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kävin koko peruskoulun Tampereella.",
+                "spoken": "Mä kävin koko peruskoulun Tampereella.",
+                "regional": null,
+                "gloss": "I went to school in Tampere for all nine years."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.lukio",
+      "kind": "word",
+      "lemma": "lukio",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "general upper secondary school",
+      "detail": {
+        "nuance": "Usually three years after *peruskoulu*. It ends in the matriculation examination, *ylioppilaskirjoitukset*.",
+        "spoken": "lukio",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lukion"
+          },
+          {
+            "label": "partitive",
+            "form": "lukiota"
+          },
+          {
+            "label": "illative",
+            "form": "lukioon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lukion jälkeen hän muutti Turkuun.",
+            "spoken": "Lukion jälkeen se muutti Turkuun.",
+            "regional": null,
+            "gloss": "After upper secondary school he or she moved to Turku."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Siskoni käy ___.",
+            "cue": "lukio",
+            "gloss": "My sister goes to upper secondary school."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukiota",
+            "accept": [
+              "lukiota"
+            ],
+            "reject": [
+              {
+                "text": "lukiossa",
+                "reason": "Good Finnish with *olla*: *hän on lukiossa*. With *käydä*, the school you attend is the object."
+              },
+              {
+                "text": "lukion",
+                "reason": "This is the whole of it, from start to finish. The gloss says that it is still going on."
+              }
+            ],
+            "lemma": "lukio",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lukio*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Siskoni käy lukiota.",
+                "spoken": "Mun sisko käy lukiota.",
+                "regional": null,
+                "gloss": "My sister goes to upper secondary school."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "lukio",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "general upper secondary school",
+            "accept": [
+              "general upper secondary school"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lukion jälkeen hän muutti Turkuun.",
+                "spoken": "Lukion jälkeen se muutti Turkuun.",
+                "regional": null,
+                "gloss": "After upper secondary school he or she moved to Turku."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.ammattikoulu",
+      "kind": "word",
+      "lemma": "ammattikoulu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "vocational school",
+      "detail": {
+        "nuance": "The everyday word. The schools themselves use *ammattiopisto*. In casual speech it is *amis*.",
+        "spoken": "amis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ammattikoulun"
+          },
+          {
+            "label": "partitive",
+            "form": "ammattikoulua"
+          },
+          {
+            "label": "illative",
+            "form": "ammattikouluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opiskelen kokiksi ammattikoulussa.",
+            "spoken": "Mä opiskelen kokiks amiksessa.",
+            "regional": null,
+            "gloss": "I’m studying to be a cook at a vocational school."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Peruskoulun jälkeen hän meni ___.",
+            "cue": "ammattikoulu",
+            "gloss": "After comprehensive school he or she went to a vocational school."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ammattikouluun",
+            "accept": [
+              "ammattikouluun"
+            ],
+            "reject": [
+              {
+                "text": "ammattikoulussa",
+                "reason": "This is where someone already is. *Mennä* asks *mihin*."
+              }
+            ],
+            "lemma": "ammattikoulu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*ammattikoulu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Peruskoulun jälkeen hän meni ammattikouluun.",
+                "spoken": "Peruskoulun jälkeen se meni amikseen.",
+                "regional": null,
+                "gloss": "After comprehensive school he or she went to a vocational school."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.tutkinto",
+      "kind": "word",
+      "lemma": "tutkinto",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "degree, qualification",
+      "detail": {
+        "nuance": "You *suorittaa* one, in writing at least. Do not mix it up with *tutkimus*, research or an examination by a doctor. A language examination is *kielitutkinto*.",
+        "spoken": "tutkinto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tutkinnon"
+          },
+          {
+            "label": "partitive",
+            "form": "tutkintoa"
+          },
+          {
+            "label": "illative",
+            "form": "tutkintoon"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on ulkomainen tutkinto.",
+            "spoken": "Mulla on ulkomainen tutkinto.",
+            "regional": null,
+            "gloss": "I have a foreign degree."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suoritin ___ ulkomailla.",
+            "cue": "tutkinto",
+            "gloss": "I completed my degree abroad."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tutkinnon",
+            "accept": [
+              "tutkinnon",
+              "tutkintoni"
+            ],
+            "reject": [
+              {
+                "text": "tutkinton",
+                "reason": "The ending closes the syllable, so *nt* weakens to *nn*."
+              },
+              {
+                "text": "tutkintoa",
+                "reason": "In the partitive the degree would be unfinished at the time. The gloss has it completed."
+              }
+            ],
+            "lemma": "tutkinto",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tutkinto*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Suoritin tutkinnon ulkomailla.",
+                "spoken": "Mä suoritin tutkinnon ulkomailla.",
+                "regional": null,
+                "gloss": "I completed my degree abroad."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tutkinto",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "degree, qualification",
+            "accept": [
+              "degree, qualification"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on ulkomainen tutkinto.",
+                "spoken": "Mulla on ulkomainen tutkinto.",
+                "regional": null,
+                "gloss": "I have a foreign degree."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.ymparisto",
+      "kind": "word",
+      "lemma": "ympäristö",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "environment, surroundings",
+      "detail": {
+        "nuance": "From *ympäri*, around. Both nature as something to protect and the area around a place: *Tampereen ympäristö*.",
+        "spoken": "ympäristö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ympäristön"
+          },
+          {
+            "label": "partitive",
+            "form": "ympäristöä"
+          },
+          {
+            "label": "illative",
+            "form": "ympäristöön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Liikenne kuormittaa ympäristöä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Traffic is a burden on the environment."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Meidän pitää suojella ___.",
+            "cue": "ympäristö",
+            "gloss": "We have to protect the environment."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ympäristöä",
+            "accept": [
+              "ympäristöä"
+            ],
+            "reject": [
+              {
+                "text": "ympäristö",
+                "reason": "After *pitää* a total object is in the basic form, but *suojella* takes the partitive."
+              }
+            ],
+            "lemma": "ympäristö",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ympäristö*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meidän pitää suojella ympäristöä.",
+                "spoken": "Meiän pitää suojella ympäristöö.",
+                "regional": null,
+                "gloss": "We have to protect the environment."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ympäristö",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "environment, surroundings",
+            "accept": [
+              "environment, surroundings"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Liikenne kuormittaa ympäristöä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Traffic is a burden on the environment."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kierrattaa",
+      "kind": "word",
+      "lemma": "kierrättää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to recycle",
+      "detail": {
+        "nuance": "Also of passing on things that still work, such as clothes. A *kierrätyskeskus* sells used goods.",
+        "spoken": "kierrättää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kierrätän"
+          },
+          {
+            "label": "I, past",
+            "form": "kierrätin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voiko tämän kierrättää?",
+            "spoken": "Voiks tän kierrättää?",
+            "regional": null,
+            "gloss": "Can this be recycled?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lasin ja metallin.",
+            "cue": "kierrättää, minä",
+            "gloss": "I recycle glass and metal."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kierrätän",
+            "accept": [
+              "kierrätän"
+            ],
+            "reject": [
+              {
+                "text": "kierrättän",
+                "reason": "The ending *-n* closes the syllable, so *tt* weakens: *kierrätän*."
+              },
+              {
+                "text": "kierrän",
+                "reason": "This is from *kiertää*, to go round."
+              }
+            ],
+            "lemma": "kierrättää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*kierrättää*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kierrätän lasin ja metallin.",
+                "spoken": "Mä kierrätän lasin ja metallin.",
+                "regional": null,
+                "gloss": "I recycle glass and metal."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.minun-mielestani",
+      "kind": "phrase",
+      "lemma": "minun mielestäni",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "in my opinion",
+      "detail": {
+        "nuance": "The pronoun can be left out: *mielestäni*. With other people it is *sinun mielestäsi*, *hänen mielestään*, *Liisan mielestä*.",
+        "spoken": "mun mielestä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun mielestäni päätös oli oikea.",
+            "spoken": "Mun mielestä päätös oli oikee.",
+            "regional": null,
+            "gloss": "In my opinion the decision was right."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun ___ päätös oli oikea.",
+            "cue": "mieli",
+            "gloss": "In my opinion the decision was right."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mielestäni",
+            "accept": [
+              "mielestäni"
+            ],
+            "reject": [
+              {
+                "text": "mielestä",
+                "reason": "This is how it is said in speech, *mun mielestä*. In the standard language *minun* calls for the ending *-ni*."
+              },
+              {
+                "text": "mielessäni",
+                "reason": "This is ‘in my mind’, of something you are thinking about."
+              }
+            ],
+            "lemma": "mieli",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*mieli*, elative, possessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minun mielestäni päätös oli oikea.",
+                "spoken": "Mun mielestä päätös oli oikee.",
+                "regional": null,
+                "gloss": "In my opinion the decision was right."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mitä mieltä sinä olet?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What do you think? What’s your opinion?",
+            "accept": [
+              "What do you think? What’s your opinion?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä mieltä sinä olet?",
+                "spoken": "Mitä mieltä sä oot?",
+                "regional": null,
+                "gloss": "What do you think?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.olla-samaa-mielta",
+      "kind": "phrase",
+      "lemma": "olla samaa mieltä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "to agree",
+      "detail": {
+        "nuance": "The person is with *kanssa* and the subject in *-sta*. The opposite is *olla eri mieltä*, where *eri* does not bend.",
+        "spoken": "olla samaa mieltä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen samaa mieltä kanssasi.",
+            "spoken": "Mä oon samaa mieltä sun kanssa.",
+            "regional": null,
+            "gloss": "I agree with you."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen asiasta ___ mieltä.",
+            "cue": "e…",
+            "gloss": "I disagree about it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "eri",
+            "accept": [
+              "eri"
+            ],
+            "reject": [
+              {
+                "text": "eriä",
+                "reason": "*Eri* has the same form in every case: *eri mieltä*."
+              },
+              {
+                "text": "samaa",
+                "reason": "This is the opposite, ‘I agree’."
+              }
+            ],
+            "lemma": "eri",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*eri*, does not bend",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen asiasta eri mieltä.",
+                "spoken": "Mä oon asiasta eri mieltä.",
+                "regional": null,
+                "gloss": "I disagree about it."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "olla samaa mieltä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to agree",
+            "accept": [
+              "to agree"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen samaa mieltä kanssasi.",
+                "spoken": "Mä oon samaa mieltä sun kanssa.",
+                "regional": null,
+                "gloss": "I agree with you."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.mielipide",
+      "kind": "word",
+      "lemma": "mielipide",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "opinion",
+      "detail": {
+        "nuance": "To ask for one in conversation, *Mitä mieltä olet?* is commoner than *Mikä on mielipiteesi?*",
+        "spoken": "mielipide",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "mielipiteen"
+          },
+          {
+            "label": "partitive",
+            "form": "mielipidettä"
+          },
+          {
+            "label": "illative",
+            "form": "mielipiteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "d : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä on sinun mielipiteesi?",
+            "spoken": "Mikä sun mielipide on?",
+            "regional": null,
+            "gloss": "What is your opinion?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En halua kertoa ___.",
+            "cue": "mielipide",
+            "gloss": "I don’t want to give my opinion."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mielipidettäni",
+            "accept": [
+              "mielipidettäni",
+              "mielipidettä"
+            ],
+            "reject": [
+              {
+                "text": "mielipiteeni",
+                "reason": "In a negative sentence the object is in the partitive."
+              },
+              {
+                "text": "mielipiteen",
+                "reason": "In a negative sentence the object is in the partitive."
+              }
+            ],
+            "lemma": "mielipide",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*mielipide*, partitive, possessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En halua kertoa mielipidettäni.",
+                "spoken": "Mä en haluu kertoo mun mielipidettä.",
+                "regional": null,
+                "gloss": "I don’t want to give my opinion."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vaihtoehto",
+      "kind": "word",
+      "lemma": "vaihtoehto",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "option, alternative",
+      "detail": {
+        "nuance": "In an exam, one of the answers to choose from. *Vaihto*, change, and *ehto*, condition.",
+        "spoken": "vaihtoehto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaihtoehdon"
+          },
+          {
+            "label": "partitive",
+            "form": "vaihtoehtoa"
+          },
+          {
+            "label": "illative",
+            "form": "vaihtoehtoon"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valitse oikea vaihtoehto.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Choose the right option."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lue ensin kaikki ___.",
+            "cue": "vaihtoehto",
+            "gloss": "Read all the options first."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaihtoehdot",
+            "accept": [
+              "vaihtoehdot"
+            ],
+            "reject": [
+              {
+                "text": "vaihtoehtot",
+                "reason": "The ending *-t* closes the syllable, so *t* weakens to *d*."
+              },
+              {
+                "text": "vaihtoehtoja",
+                "reason": "*Kaikki* means the whole set, so the object is total."
+              }
+            ],
+            "lemma": "vaihtoehto",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*vaihtoehto*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lue ensin kaikki vaihtoehdot.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Read all the options first."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Valitse oikea vaihtoehto.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Choose the right option.",
+            "accept": [
+              "Choose the right option."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitse oikea vaihtoehto.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Choose the right option."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.merkita",
+      "kind": "word",
+      "lemma": "merkitä",
+      "pos": "verb, type 5",
+      "cefr": "B1.1",
+      "gloss": "to mark; to mean",
+      "detail": {
+        "nuance": "In instructions it is ‘mark’. As ‘mean’ it is used of words and of importance, beside the commoner *tarkoittaa*.",
+        "spoken": "merkitä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "merkitsen"
+          },
+          {
+            "label": "I, past",
+            "form": "merkitsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Merkitse oikea vastaus rastilla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Mark the right answer with a cross."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ vastauksesi oikeaan kohtaan.",
+            "cue": "merkitä, sinä",
+            "gloss": "Mark your answers in the right place."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "merkitse",
+            "accept": [
+              "merkitse"
+            ],
+            "reject": [
+              {
+                "text": "merkitset",
+                "reason": "This is a statement, ‘you mark’. An instruction is in the imperative."
+              },
+              {
+                "text": "merkitkää",
+                "reason": "This is the plural and polite form. *Vastauksesi* is said to one person."
+              }
+            ],
+            "lemma": "merkitä",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*merkitä*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Merkitse vastauksesi oikeaan kohtaan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Mark your answers in the right place."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mitä tämä sana merkitsee?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What does this word mean?",
+            "accept": [
+              "What does this word mean?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä tämä sana merkitsee?",
+                "spoken": "Mitä tää sana tarkottaa?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "What does this word mean?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kuvailla",
+      "kind": "word",
+      "lemma": "kuvailla",
+      "pos": "verb, type 3",
+      "cefr": "B1.1",
+      "gloss": "to describe",
+      "detail": {
+        "nuance": "The object is usually in the partitive. *Kuvata* means the same, and also to film or photograph.",
+        "spoken": "kuvailla",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kuvailen"
+          },
+          {
+            "label": "I, past",
+            "form": "kuvailin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuvaile asuinpaikkaasi.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Describe the place where you live."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuvaile ___.",
+            "cue": "perhe",
+            "gloss": "Describe your family."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "perhettäsi",
+            "accept": [
+              "perhettäsi"
+            ],
+            "reject": [
+              {
+                "text": "perheesi",
+                "reason": "*Kuvailla* takes the partitive, so the ending comes before *-si*: *perhettäsi*."
+              },
+              {
+                "text": "perhettä",
+                "reason": "This is ‘a family’. The gloss has ‘your’, which is *-si* in the standard language."
+              }
+            ],
+            "lemma": "perhe",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "2s"
+            },
+            "form": "*perhe*, partitive, possessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuvaile perhettäsi.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Describe your family."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vahintaan",
+      "kind": "word",
+      "lemma": "vähintään",
+      "pos": "adverb",
+      "cefr": "B1.1",
+      "gloss": "at least",
+      "detail": {
+        "nuance": "The lower limit, before a number or an amount. The upper limit is *enintään* or *korkeintaan*.",
+        "spoken": "vähintään",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirjoita vähintään sata sanaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Write at least a hundred words."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirjoita ___ sata sanaa.",
+            "cue": "v…",
+            "gloss": "Write at least a hundred words."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vähintään",
+            "accept": [
+              "vähintään"
+            ],
+            "reject": [
+              {
+                "text": "vähiten",
+                "reason": "This is ‘least of all’. It does not set a limit."
+              },
+              {
+                "text": "ainakin",
+                "reason": "Good Finnish, and common in speech. The card asks for the word used in instructions."
+              },
+              {
+                "text": "enintään",
+                "reason": "This is the opposite, ‘at most’."
+              }
+            ],
+            "lemma": "vähintään",
+            "features": {},
+            "form": "*vähintään*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kirjoita vähintään sata sanaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Write at least a hundred words."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.tekstin-perusteella",
+      "kind": "phrase",
+      "lemma": "tekstin perusteella",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "on the basis of the text",
+      "detail": {
+        "nuance": "In a reading task: answer from what the text says, not from what you know. *Perusteella* takes the genitive.",
+        "spoken": "tekstin perusteella",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vastaa kysymyksiin tekstin perusteella.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Answer the questions on the basis of the text."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vastaa ___ tekstin perusteella.",
+            "cue": "kysymys",
+            "gloss": "Answer the questions on the basis of the text."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kysymyksiin",
+            "accept": [
+              "kysymyksiin"
+            ],
+            "reject": [
+              {
+                "text": "kysymyksiä",
+                "reason": "*Vastata* asks *mihin*, so what you answer is in the illative."
+              },
+              {
+                "text": "kysymykseen",
+                "reason": "This is one question. The gloss has the plural."
+              }
+            ],
+            "lemma": "kysymys",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "plural"
+            },
+            "form": "*kysymys*, illative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vastaa kysymyksiin tekstin perusteella.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Answer the questions on the basis of the text."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tekstin perusteella",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "on the basis of the text",
+            "accept": [
+              "on the basis of the text"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vastaa kysymyksiin tekstin perusteella.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Answer the questions on the basis of the text."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.puheen-ymmartaminen",
+      "kind": "phrase",
+      "lemma": "puheen ymmärtäminen",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening comprehension",
+      "detail": {
+        "nuance": "The name of a part of the YKI test. Other parts are *tekstin ymmärtäminen*, *kirjoittaminen* and *puhuminen*.",
+        "spoken": "puheen ymmärtäminen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Puheen ymmärtäminen on minulle vaikein osa.",
+            "spoken": "Puheen ymmärtäminen on mulle vaikein osa.",
+            "regional": null,
+            "gloss": "Listening comprehension is the hardest part for me."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ymmärtäminen on minulle vaikein osa.",
+            "cue": "puhe",
+            "gloss": "Listening comprehension is the hardest part for me."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puheen",
+            "accept": [
+              "puheen"
+            ],
+            "reject": [
+              {
+                "text": "puhen",
+                "reason": "The genitive of words like *puhe* has a long *ee*: *puheen*."
+              },
+              {
+                "text": "puhetta",
+                "reason": "With the verb it is *ymmärtää puhetta*. Before a noun in *-minen* the object becomes a genitive."
+              }
+            ],
+            "lemma": "puhe",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*puhe*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Puheen ymmärtäminen on minulle vaikein osa.",
+                "spoken": "Puheen ymmärtäminen on mulle vaikein osa.",
+                "regional": null,
+                "gloss": "Listening comprehension is the hardest part for me."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "puheen ymmärtäminen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "listening comprehension",
+            "accept": [
+              "listening comprehension"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Puheen ymmärtäminen on minulle vaikein osa.",
+                "spoken": "Puheen ymmärtäminen on mulle vaikein osa.",
+                "regional": null,
+                "gloss": "Listening comprehension is the hardest part for me."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.lahde",
+      "kind": "word",
+      "lemma": "lähde",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "source",
+      "detail": {
+        "nuance": "Also a spring, where water comes out of the ground, which is the older sense.",
+        "spoken": "lähde",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lähteen"
+          },
+          {
+            "label": "partitive",
+            "form": "lähdettä"
+          },
+          {
+            "label": "illative",
+            "form": "lähteeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "d : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä on tämän tiedon lähde?",
+            "spoken": "Mikä on tän tiedon lähde?",
+            "regional": null,
+            "gloss": "What is the source of this information?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Artikkelissa ei mainita ___.",
+            "cue": "lähde",
+            "gloss": "The article doesn’t name a source."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähdettä",
+            "accept": [
+              "lähdettä"
+            ],
+            "reject": [
+              {
+                "text": "lähteen",
+                "reason": "After a negative verb the object is in the partitive."
+              },
+              {
+                "text": "lähteitä",
+                "reason": "Good Finnish for ‘any sources’. The gloss has one."
+              }
+            ],
+            "lemma": "lähde",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lähde*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Artikkelissa ei mainita lähdettä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The article doesn’t name a source."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mikä on tämän tiedon lähde?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What is the source of this information?",
+            "accept": [
+              "What is the source of this information?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä on tämän tiedon lähde?",
+                "spoken": "Mikä on tän tiedon lähde?",
+                "regional": null,
+                "gloss": "What is the source of this information?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.haastatella",
+      "kind": "word",
+      "lemma": "haastatella",
+      "pos": "verb, type 3",
+      "cefr": "B1.2",
+      "gloss": "to interview",
+      "detail": {
+        "nuance": "The person interviewed is usually in the partitive. The noun is *haastattelu*.",
+        "spoken": "haastatella",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "haastattelen"
+          },
+          {
+            "label": "I, past",
+            "form": "haastattelin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Häntä haastateltiin radiossa.",
+            "spoken": "Sitä haastateltiin radiossa.",
+            "regional": null,
+            "gloss": "He or she was interviewed on the radio."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Toimittaja ___ kahta opiskelijaa.",
+            "cue": "haastatella",
+            "gloss": "The reporter interviewed two students."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "haastatteli",
+            "accept": [
+              "haastatteli"
+            ],
+            "reject": [
+              {
+                "text": "haastateli",
+                "reason": "The basic form has one *t* here, but the personal forms have two: *haastattelen*, *haastatteli*."
+              },
+              {
+                "text": "haastattelee",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "haastatella",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*haastatella*, he or she, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Toimittaja haastatteli kahta opiskelijaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The reporter interviewed two students."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Häntä haastateltiin radiossa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she was interviewed on the radio.",
+            "accept": [
+              "He or she was interviewed on the radio."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Häntä haastateltiin radiossa.",
+                "spoken": "Sitä haastateltiin radiossa.",
+                "regional": null,
+                "gloss": "He or she was interviewed on the radio."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vaittaa",
+      "kind": "word",
+      "lemma": "väittää",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to claim",
+      "detail": {
+        "nuance": "Like ‘claim’, it leaves open whether the thing is true. The noun is *väite*, a claim, and in an exam a statement to be judged true or false.",
+        "spoken": "väittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "väitän"
+          },
+          {
+            "label": "I, past",
+            "form": "väitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän väittää, että lukuja on muutettu.",
+            "spoken": "Se väittää, et lukuja on muutettu.",
+            "regional": null,
+            "gloss": "He or she claims that the figures have been changed."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kukaan ei ___, että se olisi helppoa.",
+            "cue": "väittää",
+            "gloss": "Nobody claims that it’s easy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väitä",
+            "accept": [
+              "väitä"
+            ],
+            "reject": [
+              {
+                "text": "väittää",
+                "reason": "After *ei* the verb has no personal ending, and *tt* weakens: *ei väitä*."
+              }
+            ],
+            "lemma": "väittää",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*väittää*, form after the negative verb, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kukaan ei väitä, että se olisi helppoa.",
+                "spoken": "Kukaan ei väitä, et se ois helppoo.",
+                "regional": null,
+                "gloss": "Nobody claims that it’s easy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "väittää",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to claim",
+            "accept": [
+              "to claim"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän väittää, että lukuja on muutettu.",
+                "spoken": "Se väittää, et lukuja on muutettu.",
+                "regional": null,
+                "gloss": "He or she claims that the figures have been changed."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.luotettava",
+      "kind": "word",
+      "lemma": "luotettava",
+      "pos": "adjective",
+      "cefr": "B1.2",
+      "gloss": "reliable, trustworthy",
+      "detail": {
+        "nuance": "Of people, sources and machines. The verb behind it is *luottaa*, to trust, which takes the illative: *luotan sinuun*.",
+        "spoken": "luotettava",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "luotettavan"
+          },
+          {
+            "label": "partitive",
+            "form": "luotettavaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko tämä luotettava lähde?",
+            "spoken": "Onks tää luotettava lähde?",
+            "regional": null,
+            "gloss": "Is this a reliable source?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Etsin ___ tietoa aiheesta.",
+            "cue": "luotettava",
+            "gloss": "I’m looking for reliable information on the subject."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luotettavaa",
+            "accept": [
+              "luotettavaa"
+            ],
+            "reject": [
+              {
+                "text": "luotettavan",
+                "reason": "The adjective takes the case of its noun, and *tietoa* is in the partitive."
+              }
+            ],
+            "lemma": "luotettava",
+            "features": {
+              "PARTICIPLE": "present_passive",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*luotettava*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Etsin luotettavaa tietoa aiheesta.",
+                "spoken": "Mä etin luotettavaa tietoo aiheesta.",
+                "regional": null,
+                "gloss": "I’m looking for reliable information on the subject."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.johtua",
+      "kind": "word",
+      "lemma": "johtua",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to be due to, to be caused by",
+      "detail": {
+        "nuance": "The cause is in *-sta*. Mostly used in the third person. *Mistä se johtuu?* is a common question about things that happen by themselves, such as a pain or a noise.",
+        "spoken": "johtua",
+        "forms": [
+          {
+            "label": "it",
+            "form": "johtuu"
+          },
+          {
+            "label": "it, past",
+            "form": "johtui"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mistä se johtuu?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What’s the reason for that?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ruuhka johtui ___.",
+            "cue": "onnettomuus",
+            "gloss": "The traffic jam was caused by an accident."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "onnettomuudesta",
+            "accept": [
+              "onnettomuudesta"
+            ],
+            "reject": [
+              {
+                "text": "onnettomuuden",
+                "reason": "The genitive needs *takia*, ‘because of’. *Johtua* asks *mistä*."
+              },
+              {
+                "text": "onnettomuuteen",
+                "reason": "This is the direction, as with *johtaa*, to lead to. *Johtua* looks back at the cause."
+              }
+            ],
+            "lemma": "onnettomuus",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*onnettomuus*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ruuhka johtui onnettomuudesta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The traffic jam was caused by an accident."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mistä se johtuu?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What’s the reason for that?",
+            "accept": [
+              "What’s the reason for that?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mistä se johtuu?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What’s the reason for that?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.kansanedustaja",
+      "kind": "word",
+      "lemma": "kansanedustaja",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "member of parliament",
+      "detail": {
+        "nuance": "Literally ‘representative of the people’: *kansa*, people, and *edustaa*, to represent.",
+        "spoken": "kansanedustaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kansanedustajan"
+          },
+          {
+            "label": "partitive",
+            "form": "kansanedustajaa"
+          },
+          {
+            "label": "illative",
+            "form": "kansanedustajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Suomessa on kaksisataa kansanedustajaa.",
+            "spoken": "Suomessa on kakssataa kansanedustajaa.",
+            "regional": null,
+            "gloss": "Finland has two hundred members of parliament."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suomessa on kaksisataa ___.",
+            "cue": "kansanedustaja",
+            "gloss": "Finland has two hundred members of parliament."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kansanedustajaa",
+            "accept": [
+              "kansanedustajaa"
+            ],
+            "reject": [
+              {
+                "text": "kansanedustajat",
+                "reason": "After a number other than *yksi* the noun is in the partitive singular."
+              },
+              {
+                "text": "kansanedustajia",
+                "reason": "This is the partitive plural. After a number the partitive is singular."
+              }
+            ],
+            "lemma": "kansanedustaja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kansanedustaja*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Suomessa on kaksisataa kansanedustajaa.",
+                "spoken": "Suomessa on kakssataa kansanedustajaa.",
+                "regional": null,
+                "gloss": "Finland has two hundred members of parliament."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kansanedustaja",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "member of parliament",
+            "accept": [
+              "member of parliament"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Suomessa on kaksisataa kansanedustajaa.",
+                "spoken": "Suomessa on kakssataa kansanedustajaa.",
+                "regional": null,
+                "gloss": "Finland has two hundred members of parliament."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.aanioikeus",
+      "kind": "word",
+      "lemma": "äänioikeus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "the right to vote",
+      "detail": {
+        "nuance": "*Ääni*, vote, and *oikeus*, right. A person who has it is *äänioikeutettu*.",
+        "spoken": "äänioikeus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "äänioikeuden"
+          },
+          {
+            "label": "partitive",
+            "form": "äänioikeutta"
+          },
+          {
+            "label": "illative",
+            "form": "äänioikeuteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sain äänioikeuden, kun täytin 18.",
+            "spoken": "Mä sain äänioikeuden, ku mä täytin 18.",
+            "regional": null,
+            "gloss": "I got the right to vote when I turned 18."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hänellä ei ole ___ näissä vaaleissa.",
+            "cue": "äänioikeus",
+            "gloss": "He or she doesn’t have the right to vote in this election."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "äänioikeutta",
+            "accept": [
+              "äänioikeutta"
+            ],
+            "reject": [
+              {
+                "text": "äänioikeus",
+                "reason": "After *ei ole* the thing one lacks is in the partitive."
+              }
+            ],
+            "lemma": "äänioikeus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*äänioikeus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hänellä ei ole äänioikeutta näissä vaaleissa.",
+                "spoken": "Sillä ei oo äänioikeutta näissä vaaleissa.",
+                "regional": null,
+                "gloss": "He or she doesn’t have the right to vote in this election."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.ehdokas",
+      "kind": "word",
+      "lemma": "ehdokas",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "candidate",
+      "detail": {
+        "nuance": "To stand as a candidate is *olla ehdolla* or *asettua ehdolle*.",
+        "spoken": "ehdokas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ehdokkaan"
+          },
+          {
+            "label": "partitive",
+            "form": "ehdokasta"
+          },
+          {
+            "label": "illative",
+            "form": "ehdokkaaseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ehdokkaita on yli sata.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are over a hundred candidates."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Puolue etsii ___ kevään vaaleihin.",
+            "cue": "ehdokas",
+            "gloss": "The party is looking for candidates for the spring election."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ehdokkaita",
+            "accept": [
+              "ehdokkaita"
+            ],
+            "reject": [
+              {
+                "text": "ehdokaita",
+                "reason": "The plural stem is *ehdokkai-*, with a long *kk*. One *k* is in *ehdokas* and *ehdokasta*."
+              },
+              {
+                "text": "ehdokasta",
+                "reason": "Good Finnish for one candidate. The gloss has the plural."
+              }
+            ],
+            "lemma": "ehdokas",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*ehdokas*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Puolue etsii ehdokkaita kevään vaaleihin.",
+                "spoken": "Puolue ettii ehdokkaita kevään vaaleihin.",
+                "regional": null,
+                "gloss": "The party is looking for candidates for the spring election."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.valtuusto",
+      "kind": "word",
+      "lemma": "valtuusto",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "council",
+      "detail": {
+        "nuance": "The elected council of a municipality, in a town *kaupunginvaltuusto*. It is chosen in *kuntavaalit*.",
+        "spoken": "valtuusto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "valtuuston"
+          },
+          {
+            "label": "partitive",
+            "form": "valtuustoa"
+          },
+          {
+            "label": "illative",
+            "form": "valtuustoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valtuusto päättää kaupungin budjetista.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The council decides on the town’s budget."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hänet valittiin ___.",
+            "cue": "valtuusto",
+            "gloss": "He or she was elected to the council."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "valtuustoon",
+            "accept": [
+              "valtuustoon"
+            ],
+            "reject": [
+              {
+                "text": "valtuustoksi",
+                "reason": "*-ksi* is for the post: *valita puheenjohtajaksi*. The group one is elected to is in the illative."
+              }
+            ],
+            "lemma": "valtuusto",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*valtuusto*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hänet valittiin valtuustoon.",
+                "spoken": "Se valittiin valtuustoon.",
+                "regional": null,
+                "gloss": "He or she was elected to the council."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.oikeus",
+      "kind": "word",
+      "lemma": "oikeus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "right; court",
+      "detail": {
+        "nuance": "What you have a right to is in the illative, or a verb in the basic form: *oikeus tietää*. The building or institution is also *tuomioistuin*, more formally.",
+        "spoken": "oikeus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "oikeuden"
+          },
+          {
+            "label": "partitive",
+            "form": "oikeutta"
+          },
+          {
+            "label": "illative",
+            "form": "oikeuteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sinulla on oikeus tulkkiin.",
+            "spoken": "Sulla on oikeus tulkkiin.",
+            "regional": null,
+            "gloss": "You have the right to an interpreter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaikilla lapsilla on oikeus ___.",
+            "cue": "koulutus",
+            "gloss": "All children have a right to education."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "koulutukseen",
+            "accept": [
+              "koulutukseen"
+            ],
+            "reject": [
+              {
+                "text": "koulutukselle",
+                "reason": "What the right gives you is in the illative: *oikeus koulutukseen*."
+              }
+            ],
+            "lemma": "koulutus",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*koulutus*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaikilla lapsilla on oikeus koulutukseen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "All children have a right to education."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Asia meni oikeuteen.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The matter went to court.",
+            "accept": [
+              "The matter went to court."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asia meni oikeuteen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The matter went to court."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.tasa-arvo",
+      "kind": "word",
+      "lemma": "tasa-arvo",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "equality",
+      "detail": {
+        "nuance": "Often equality between women and men in particular. The law’s word for the equal treatment of all people is *yhdenvertaisuus*.",
+        "spoken": "tasa-arvo",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tasa-arvon"
+          },
+          {
+            "label": "partitive",
+            "form": "tasa-arvoa"
+          },
+          {
+            "label": "illative",
+            "form": "tasa-arvoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laki edistää tasa-arvoa työpaikoilla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The law promotes equality in workplaces."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laki edistää ___ työpaikoilla.",
+            "cue": "tasa-arvo",
+            "gloss": "The law promotes equality in workplaces."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tasa-arvoa",
+            "accept": [
+              "tasa-arvoa"
+            ],
+            "reject": [
+              {
+                "text": "tasa-arvon",
+                "reason": "Promoting something has no end point, so *edistää* takes the partitive."
+              }
+            ],
+            "lemma": "tasa-arvo",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tasa-arvo*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laki edistää tasa-arvoa työpaikoilla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The law promotes equality in workplaces."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tasa-arvo",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "equality",
+            "accept": [
+              "equality"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laki edistää tasa-arvoa työpaikoilla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The law promotes equality in workplaces."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vaikuttaa",
+      "kind": "word",
+      "lemma": "vaikuttaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to influence, to affect; to seem",
+      "detail": {
+        "nuance": "What is affected is in the illative. In the sense ‘seem’ it takes *-lta*, like *näyttää* and *kuulostaa*.",
+        "spoken": "vaikuttaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "vaikutan"
+          },
+          {
+            "label": "I, past",
+            "form": "vaikutin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Miten muutos vaikuttaa opiskelijoihin?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "How does the change affect students?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Miten muutos vaikuttaa ___?",
+            "cue": "opiskelija",
+            "gloss": "How does the change affect students?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opiskelijoihin",
+            "accept": [
+              "opiskelijoihin"
+            ],
+            "reject": [
+              {
+                "text": "opiskelijoita",
+                "reason": "This would be an object. *Vaikuttaa* asks *mihin*."
+              },
+              {
+                "text": "opiskelijaan",
+                "reason": "This is one student. The gloss has the plural."
+              }
+            ],
+            "lemma": "opiskelija",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "plural"
+            },
+            "form": "*opiskelija*, illative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miten muutos vaikuttaa opiskelijoihin?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "How does the change affect students?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se vaikuttaa hyvältä idealta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It seems like a good idea.",
+            "accept": [
+              "It seems like a good idea."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Se vaikuttaa hyvältä idealta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It seems like a good idea."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.yhteiskunta",
+      "kind": "word",
+      "lemma": "yhteiskunta",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "society",
+      "detail": {
+        "nuance": "Society as a whole. A smaller community is *yhteisö*, and a club or association is *seura* or *yhdistys*.",
+        "spoken": "yhteiskunta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yhteiskunnan"
+          },
+          {
+            "label": "partitive",
+            "form": "yhteiskuntaa"
+          },
+          {
+            "label": "illative",
+            "form": "yhteiskuntaan"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Yhteiskunta muuttuu nopeasti.",
+            "spoken": "Yhteiskunta muuttuu nopeesti.",
+            "regional": null,
+            "gloss": "Society is changing fast."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mikä on koulun rooli ___?",
+            "cue": "yhteiskunta",
+            "gloss": "What is the role of school in society?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhteiskunnassa",
+            "accept": [
+              "yhteiskunnassa"
+            ],
+            "reject": [
+              {
+                "text": "yhteiskuntassa",
+                "reason": "The ending closes the syllable, so *nt* weakens to *nn*."
+              }
+            ],
+            "lemma": "yhteiskunta",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*yhteiskunta*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä on koulun rooli yhteiskunnassa?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What is the role of school in society?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "yhteiskunta",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "society",
+            "accept": [
+              "society"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Yhteiskunta muuttuu nopeasti.",
+                "spoken": "Yhteiskunta muuttuu nopeesti.",
+                "regional": null,
+                "gloss": "Society is changing fast."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.maahanmuutto",
+      "kind": "word",
+      "lemma": "maahanmuutto",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "immigration",
+      "detail": {
+        "nuance": "Literally ‘moving into the country’. *Maahan* is already an illative and does not change. A person is *maahanmuuttaja*.",
+        "spoken": "maahanmuutto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maahanmuuton"
+          },
+          {
+            "label": "partitive",
+            "form": "maahanmuuttoa"
+          },
+          {
+            "label": "illative",
+            "form": "maahanmuuttoon"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Artikkeli kertoo maahanmuutosta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The article is about immigration."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Artikkeli kertoo ___.",
+            "cue": "maahanmuutto",
+            "gloss": "The article is about immigration."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maahanmuutosta",
+            "accept": [
+              "maahanmuutosta"
+            ],
+            "reject": [
+              {
+                "text": "maahanmuuttosta",
+                "reason": "The ending closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "maahanmuuttoa",
+                "reason": "What a text is about is in *-sta*."
+              }
+            ],
+            "lemma": "maahanmuutto",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*maahanmuutto*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Artikkeli kertoo maahanmuutosta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The article is about immigration."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "maahanmuutto",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "immigration",
+            "accept": [
+              "immigration"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Artikkeli kertoo maahanmuutosta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The article is about immigration."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vastustaa",
+      "kind": "word",
+      "lemma": "vastustaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to oppose, to be against",
+      "detail": {
+        "nuance": "The object is in the partitive. To be against something is also *olla jotakin vastaan*.",
+        "spoken": "vastustaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "vastustan"
+          },
+          {
+            "label": "I, past",
+            "form": "vastustin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asukkaat vastustavat suunnitelmaa.",
+            "spoken": "Asukkaat vastustaa suunnitelmaa.",
+            "regional": null,
+            "gloss": "The residents oppose the plan."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asukkaat ___ suunnitelmaa.",
+            "cue": "vastustaa",
+            "gloss": "The residents oppose the plan."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vastustavat",
+            "accept": [
+              "vastustavat"
+            ],
+            "reject": [
+              {
+                "text": "vastustaa",
+                "reason": "This is how it is said in speech. In the standard language a plural subject such as *asukkaat* takes *-vat*."
+              },
+              {
+                "text": "vastustivat",
+                "reason": "This is the past. The gloss is in the present."
+              }
+            ],
+            "lemma": "vastustaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "plural",
+              "TENSE": "present_simple"
+            },
+            "form": "*vastustaa*, they, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asukkaat vastustavat suunnitelmaa.",
+                "spoken": "Asukkaat vastustaa suunnitelmaa.",
+                "regional": null,
+                "gloss": "The residents oppose the plan."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vastustaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to oppose, to be against",
+            "accept": [
+              "to oppose, to be against"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asukkaat vastustavat suunnitelmaa.",
+                "spoken": "Asukkaat vastustaa suunnitelmaa.",
+                "regional": null,
+                "gloss": "The residents oppose the plan."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.opintotuki",
+      "kind": "word",
+      "lemma": "opintotuki",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "student financial aid",
+      "detail": {
+        "nuance": "Paid by Kela. It can include a grant, *opintoraha*, a housing supplement, *asumislisä*, and a state guarantee for a student loan, *opintolaina*.",
+        "spoken": "opintotuki",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "opintotuen"
+          },
+          {
+            "label": "partitive",
+            "form": "opintotukea"
+          },
+          {
+            "label": "illative",
+            "form": "opintotukeen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opintotukea haetaan Kelasta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You apply for student financial aid from Kela."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Aion hakea ___ syksyksi.",
+            "cue": "opintotuki",
+            "gloss": "I’m going to apply for student financial aid for the autumn."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintotukea",
+            "accept": [
+              "opintotukea"
+            ],
+            "reject": [
+              {
+                "text": "opintotukia",
+                "reason": "This is plural. The aid is one thing."
+              },
+              {
+                "text": "opintotuen",
+                "reason": "Applying does not yet bring it, so *hakea* in this sense usually takes the partitive."
+              }
+            ],
+            "lemma": "opintotuki",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*opintotuki*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Aion hakea opintotukea syksyksi.",
+                "spoken": "Mä aion hakee opintotukee syksyks.",
+                "regional": null,
+                "gloss": "I’m going to apply for student financial aid for the autumn."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.ilmastonmuutos",
+      "kind": "word",
+      "lemma": "ilmastonmuutos",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "climate change",
+      "detail": {
+        "nuance": "*Ilmasto* is the climate, and the weather on a given day is *sää*.",
+        "spoken": "ilmastonmuutos",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ilmastonmuutoksen"
+          },
+          {
+            "label": "partitive",
+            "form": "ilmastonmuutosta"
+          },
+          {
+            "label": "illative",
+            "form": "ilmastonmuutokseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ilmastonmuutos vaikuttaa koko maailmaan.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Climate change affects the whole world."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ takia talvet ovat lyhyempiä.",
+            "cue": "ilmastonmuutos",
+            "gloss": "Because of climate change, winters are shorter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ilmastonmuutoksen",
+            "accept": [
+              "ilmastonmuutoksen"
+            ],
+            "reject": [
+              {
+                "text": "ilmastonmuutoksesta",
+                "reason": "This goes with *johtua*. *Takia* takes the genitive."
+              }
+            ],
+            "lemma": "ilmastonmuutos",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ilmastonmuutos*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmastonmuutoksen takia talvet ovat lyhyempiä.",
+                "spoken": "Ilmastonmuutoksen takia talvet on lyhyempiä.",
+                "regional": null,
+                "gloss": "Because of climate change, winters are shorter."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ilmastonmuutos",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "climate change",
+            "accept": [
+              "climate change"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmastonmuutos vaikuttaa koko maailmaan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Climate change affects the whole world."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.toisaalta",
+      "kind": "word",
+      "lemma": "toisaalta",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "on the other hand",
+      "detail": {
+        "nuance": "Often used twice, for ‘on the one hand… on the other hand’. Useful in an opinion text, where both sides are weighed.",
+        "spoken": "toisaalta",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Toisaalta auto on kätevä, toisaalta se on kallis.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "On the one hand a car is handy, on the other it’s expensive."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asunto on kallis, mutta ___ se on keskustassa.",
+            "cue": "t…",
+            "gloss": "The flat is expensive, but on the other hand it’s in the centre."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toisaalta",
+            "accept": [
+              "toisaalta"
+            ],
+            "reject": [
+              {
+                "text": "toisaalla",
+                "reason": "This is ‘elsewhere’."
+              },
+              {
+                "text": "toiselta",
+                "reason": "This is ‘from another’, a form of *toinen*."
+              }
+            ],
+            "lemma": "toisaalla",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "adverb, ‘on the other hand’",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Asunto on kallis, mutta toisaalta se on keskustassa.",
+                "spoken": "Asunto on kallis, mut toisaalta se on keskustassa.",
+                "regional": null,
+                "gloss": "The flat is expensive, but on the other hand it’s in the centre."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.muun-muassa",
+      "kind": "phrase",
+      "lemma": "muun muassa",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "among other things",
+      "detail": {
+        "nuance": "Shortened in writing to *mm.* It stands before the examples and does not need *ja niin edelleen* after them.",
+        "spoken": "muun muassa",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Alueella on muun muassa kirjasto ja uimahalli.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The area has a library and a swimming pool, among other things."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Alueella on ___ kirjasto ja uimahalli.",
+            "cue": "m… m…",
+            "gloss": "The area has a library and a swimming pool, among other things."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muun muassa",
+            "accept": [
+              "muun muassa"
+            ],
+            "reject": [
+              {
+                "text": "mm.",
+                "reason": "This is the written short form of the phrase. The card asks for the words."
+              },
+              {
+                "text": "muiden muassa",
+                "reason": "Good Finnish with the same short form, *mm.*, used mostly of people. The card asks for the commoner phrase, with *muun*."
+              },
+              {
+                "text": "muun mukana",
+                "reason": "This is ‘along with the rest’. The phrase is *muun muassa*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Alueella on muun muassa kirjasto ja uimahalli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The area has a library and a swimming pool, among other things."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "mm.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "among other things",
+            "accept": [
+              "among other things"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Alueella on muun muassa kirjasto ja uimahalli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The area has a library and a swimming pool, among other things."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.taydentaa",
+      "kind": "word",
+      "lemma": "täydentää",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to complete, to add to",
+      "detail": {
+        "nuance": "In exams, to fill the gaps in a text. A form is filled in with *täyttää*.",
+        "spoken": "täydentää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "täydennän"
+          },
+          {
+            "label": "I, past",
+            "form": "täydensin"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Täydennä lauseet annetuilla sanoilla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Complete the sentences with the words given."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lauseet annetuilla sanoilla.",
+            "cue": "täydentää, sinä",
+            "gloss": "Complete the sentences with the words given."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "täydennä",
+            "accept": [
+              "täydennä"
+            ],
+            "reject": [
+              {
+                "text": "täydentä",
+                "reason": "The command to one person is the I form without *-n*: *täydennän*, *täydennä*."
+              },
+              {
+                "text": "täytä",
+                "reason": "This is from *täyttää*, to fill in, as with a form or a gap. The card asks for *täydentää*."
+              }
+            ],
+            "lemma": "täydentää",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*täydentää*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Täydennä lauseet annetuilla sanoilla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Complete the sentences with the words given."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "täydentää",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to complete, to add to",
+            "accept": [
+              "to complete, to add to"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Täydennä lauseet annetuilla sanoilla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Complete the sentences with the words given."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.perustella",
+      "kind": "word",
+      "lemma": "perustella",
+      "pos": "verb, type 3",
+      "cefr": "B1.2",
+      "gloss": "to give reasons for, to justify",
+      "detail": {
+        "nuance": "In a writing or speaking task it asks for the ‘because’. The noun is *perustelu*, a reason given.",
+        "spoken": "perustella",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "perustelen"
+          },
+          {
+            "label": "I, past",
+            "form": "perustelin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Perustele mielipiteesi.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Give reasons for your opinion."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ päätöksensä hyvin.",
+            "cue": "perustella",
+            "gloss": "He or she gave good reasons for the decision."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "perusteli",
+            "accept": [
+              "perusteli"
+            ],
+            "reject": [
+              {
+                "text": "perusti",
+                "reason": "This is from *perustaa*, to found."
+              },
+              {
+                "text": "perustelee",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "perustella",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*perustella*, he or she, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän perusteli päätöksensä hyvin.",
+                "spoken": "Se perusteli sen päätöksen hyvin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she gave good reasons for the decision."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Perustele mielipiteesi.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Give reasons for your opinion.",
+            "accept": [
+              "Give reasons for your opinion."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Perustele mielipiteesi.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Give reasons for your opinion."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.vertailla",
+      "kind": "word",
+      "lemma": "vertailla",
+      "pos": "verb, type 3",
+      "cefr": "B1.2",
+      "gloss": "to compare",
+      "detail": {
+        "nuance": "Things are compared with each other as equals: *vertaile kahta kuvaa*. Comparing one thing to another is *verrata* with the illative.",
+        "spoken": "vertailla",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "vertailen"
+          },
+          {
+            "label": "I, past",
+            "form": "vertailin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vertaile näitä kahta kuvaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Compare these two pictures."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vertaile ___ ja kesää.",
+            "cue": "talvi",
+            "gloss": "Compare winter and summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "talvea",
+            "accept": [
+              "talvea"
+            ],
+            "reject": [
+              {
+                "text": "talven",
+                "reason": "*Vertailla* takes the partitive, as *kesää* shows."
+              },
+              {
+                "text": "talvia",
+                "reason": "This is the plural, ‘winters’. The gloss has the singular."
+              }
+            ],
+            "lemma": "talvi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*talvi*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vertaile talvea ja kesää.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Compare winter and summer."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vertaile näitä kahta kuvaa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Compare these two pictures.",
+            "accept": [
+              "Compare these two pictures."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vertaile näitä kahta kuvaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Compare these two pictures."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.pitaa-paikkansa",
+      "kind": "phrase",
+      "lemma": "pitää paikkansa",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "to be true, to be correct",
+      "detail": {
+        "nuance": "Of a statement or a piece of information: it ‘holds its place’. The ending *-nsa* stays in speech too.",
+        "spoken": "pitää paikkansa",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pitääkö väite paikkansa?",
+            "spoken": "Pitääks väite paikkansa?",
+            "regional": null,
+            "gloss": "Is the statement true?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tieto ei pidä ___.",
+            "cue": "paikka",
+            "gloss": "The information isn’t correct."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paikkaansa",
+            "accept": [
+              "paikkaansa"
+            ],
+            "reject": [
+              {
+                "text": "paikkansa",
+                "reason": "This is right without *ei*: *pitää paikkansa*. In a negative sentence the object is in the partitive."
+              }
+            ],
+            "lemma": "paikka",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*paikka*, partitive, possessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tieto ei pidä paikkaansa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The information isn’t correct."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "pitää paikkansa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to be true, to be correct",
+            "accept": [
+              "to be true, to be correct"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pitääkö väite paikkansa?",
+                "spoken": "Pitääks väite paikkansa?",
+                "regional": null,
+                "gloss": "Is the statement true?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.mainita",
+      "kind": "word",
+      "lemma": "mainita",
+      "pos": "verb, type 5",
+      "cefr": "B1.2",
+      "gloss": "to mention",
+      "detail": {
+        "nuance": "*Mainitse kaksi syytä* asks for the reasons only, not for an explanation.",
+        "spoken": "mainita",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "mainitsen"
+          },
+          {
+            "label": "I, past",
+            "form": "mainitsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mainitse kaksi esimerkkiä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Give two examples."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tekstissä ___ kolme syytä.",
+            "cue": "mainita",
+            "gloss": "Three reasons are mentioned in the text."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mainitaan",
+            "accept": [
+              "mainitaan"
+            ],
+            "reject": [
+              {
+                "text": "mainitsee",
+                "reason": "This needs someone who mentions. The text is only the place, *tekstissä*, so the verb is in the passive."
+              }
+            ],
+            "lemma": "mainita",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*mainita*, passive, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tekstissä mainitaan kolme syytä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Three reasons are mentioned in the text."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mainitse kaksi esimerkkiä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Give two examples.",
+            "accept": [
+              "Give two examples."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mainitse kaksi esimerkkiä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Give two examples."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.sananvapaus",
+      "kind": "word",
+      "lemma": "sananvapaus",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "freedom of speech",
+      "detail": {
+        "nuance": "*Sana*, word, and *vapaus*, freedom. It bends like *vapaus : vapauden*.",
+        "spoken": "sananvapaus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sananvapauden"
+          },
+          {
+            "label": "partitive",
+            "form": "sananvapautta"
+          },
+          {
+            "label": "illative",
+            "form": "sananvapauteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sananvapaus kuuluu kaikille.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Freedom of speech belongs to everyone."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laki suojaa ___.",
+            "cue": "sananvapaus",
+            "gloss": "The law protects freedom of speech."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sananvapautta",
+            "accept": [
+              "sananvapautta"
+            ],
+            "reject": [
+              {
+                "text": "sananvapausta",
+                "reason": "Nouns such as *vapaus*, made from an adjective, have the partitive in *-utta*."
+              },
+              {
+                "text": "sananvapauden",
+                "reason": "Protecting something goes on without an end point, so the object is in the partitive."
+              }
+            ],
+            "lemma": "sananvapaus",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sananvapaus*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laki suojaa sananvapautta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The law protects freedom of speech."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "sananvapaus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "freedom of speech",
+            "accept": [
+              "freedom of speech"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sananvapaus kuuluu kaikille.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Freedom of speech belongs to everyone."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.paastot",
+      "kind": "word",
+      "lemma": "päästöt",
+      "pos": "noun, plural",
+      "cefr": "B2.1",
+      "gloss": "emissions",
+      "detail": {
+        "nuance": "Usually plural. Carbon dioxide emissions are *hiilidioksidipäästöt*.",
+        "spoken": "päästöt",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päästöjen"
+          },
+          {
+            "label": "partitive",
+            "form": "päästöjä"
+          },
+          {
+            "label": "illative",
+            "form": "päästöihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Liikenteen päästöt ovat vähentyneet.",
+            "spoken": "Liikenteen päästöt on vähentyny.",
+            "regional": null,
+            "gloss": "Emissions from traffic have gone down."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tavoitteena on vähentää ___.",
+            "cue": "päästöt",
+            "gloss": "The aim is to reduce emissions."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päästöjä",
+            "accept": [
+              "päästöjä"
+            ],
+            "reject": [
+              {
+                "text": "päästöt",
+                "reason": "Reducing something leaves part of it, so *vähentää* usually takes the partitive."
+              },
+              {
+                "text": "päästöä",
+                "reason": "This is the partitive singular. The word is normally plural."
+              }
+            ],
+            "lemma": "päästö",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*päästö*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tavoitteena on vähentää päästöjä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The aim is to reduce emissions."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "päästöt",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "emissions",
+            "accept": [
+              "emissions"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Liikenteen päästöt ovat vähentyneet.",
+                "spoken": "Liikenteen päästöt on vähentyny.",
+                "regional": null,
+                "gloss": "Emissions from traffic have gone down."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.uusiutuva-energia",
+      "kind": "phrase",
+      "lemma": "uusiutuva energia",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "renewable energy",
+      "detail": {
+        "nuance": "*Uusiutua* is to renew itself. Both words take the case ending: *uusiutuvaa energiaa*.",
+        "spoken": "uusiutuva energia",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Talo lämpiää uusiutuvalla energialla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The house is heated with renewable energy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Talo lämpiää ___.",
+            "cue": "uusiutuva energia",
+            "gloss": "The house is heated with renewable energy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uusiutuvalla energialla",
+            "accept": [
+              "uusiutuvalla energialla"
+            ],
+            "reject": [
+              {
+                "text": "uusiutuva energialla",
+                "reason": "The adjective takes the same ending as the noun."
+              },
+              {
+                "text": "uusiutuvassa energiassa",
+                "reason": "What something runs on or is heated with is in *-lla*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talo lämpiää uusiutuvalla energialla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The house is heated with renewable energy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "uusiutuva energia",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "renewable energy",
+            "accept": [
+              "renewable energy"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talo lämpiää uusiutuvalla energialla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The house is heated with renewable energy."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.suhtautua",
+      "kind": "word",
+      "lemma": "suhtautua",
+      "pos": "verb, type 1",
+      "cefr": "B2.1",
+      "gloss": "to take an attitude to, to feel about",
+      "detail": {
+        "nuance": "The attitude is an adverb, such as *myönteisesti*, positively, or *kielteisesti*, negatively. The noun is *suhtautuminen*.",
+        "spoken": "suhtautua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "suhtaudun"
+          },
+          {
+            "label": "I, past",
+            "form": "suhtauduin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Miten suhtaudut ehdotukseen?",
+            "spoken": "Miten sä suhtaudut ehdotukseen?",
+            "regional": null,
+            "gloss": "How do you feel about the proposal?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän suhtautuu ___ myönteisesti.",
+            "cue": "muutos",
+            "gloss": "He or she has a positive attitude to the change."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "muutokseen",
+            "accept": [
+              "muutokseen"
+            ],
+            "reject": [
+              {
+                "text": "muutoksesta",
+                "reason": "*Suhtautua* asks *mihin*, not *mistä*."
+              },
+              {
+                "text": "muutoksiin",
+                "reason": "Good Finnish for several changes. The gloss has one."
+              }
+            ],
+            "lemma": "muutos",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*muutos*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän suhtautuu muutokseen myönteisesti.",
+                "spoken": "Se suhtautuu muutokseen myönteisesti.",
+                "regional": null,
+                "gloss": "He or she has a positive attitude to the change."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Miten suhtaudut ehdotukseen?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "How do you feel about the proposal?",
+            "accept": [
+              "How do you feel about the proposal?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miten suhtaudut ehdotukseen?",
+                "spoken": "Miten sä suhtaudut ehdotukseen?",
+                "regional": null,
+                "gloss": "How do you feel about the proposal?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.ottaa-huomioon",
+      "kind": "phrase",
+      "lemma": "ottaa huomioon",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "to take into account",
+      "detail": {
+        "nuance": "The thing can stand between the two words: *ottaa sää huomioon*. *Huomioida* is a one-word alternative, common in offices.",
+        "spoken": "ottaa huomioon",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Päätöksessä otetaan huomioon lasten tarpeet.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The decision takes the children’s needs into account."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ota ___ myös hinta.",
+            "cue": "huomio",
+            "gloss": "Take the price into account too."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huomioon",
+            "accept": [
+              "huomioon"
+            ],
+            "reject": [
+              {
+                "text": "huomiossa",
+                "reason": "The expression is fixed in the illative, ‘into attention’."
+              },
+              {
+                "text": "huomion",
+                "reason": "*Ottaa huomion* is not this phrase. Without the illative the meaning is lost."
+              }
+            ],
+            "lemma": "huomio",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*huomio*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ota huomioon myös hinta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Take the price into account too."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ottaa huomioon",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to take into account",
+            "accept": [
+              "to take into account"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Päätöksessä otetaan huomioon lasten tarpeet.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The decision takes the children’s needs into account."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.society.yha-useampi",
+      "kind": "phrase",
+      "lemma": "yhä useampi",
+      "pos": null,
+      "cefr": "B2.1",
+      "gloss": "more and more people",
+      "detail": {
+        "nuance": "Singular, with a singular verb, though many are meant. A noun can follow: *yhä useampi suomalainen*. More at home in news than in talk.",
+        "spoken": "yhä useampi",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Yhä useampi opiskelee työn ohella.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "More and more people study alongside work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Yhä ___ opiskelee työn ohella.",
+            "cue": "usea",
+            "gloss": "More and more people study alongside work."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "useampi",
+            "accept": [
+              "useampi"
+            ],
+            "reject": [
+              {
+                "text": "useammat",
+                "reason": "Good Finnish with a plural verb: *yhä useammat opiskelevat*. Here the verb is singular."
+              },
+              {
+                "text": "usein",
+                "reason": "This is ‘often’."
+              }
+            ],
+            "lemma": "usea",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "COMPARISON": "comparative"
+            },
+            "form": "*usea*, basic form, comparative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Yhä useampi opiskelee työn ohella.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "More and more people study alongside work."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "yhä useampi",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "more and more people",
+            "accept": [
+              "more and more people"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Yhä useampi opiskelee työn ohella.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "More and more people study alongside work."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

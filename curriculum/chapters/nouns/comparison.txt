@@ -1,0 +1,157 @@
+key: fi.nouns.comparison
+read: yes
+idea: Finnish compares with endings, like English ‘cheap, cheaper, cheapest’, and it does so for every adjective, however long. The comparative ends in *-mpi* and the superlative in *-in*. Both are still adjectives, so they take the case of their noun, and that is where the real work lies: *isompi takki*, but *ostin isomman takin*.
+confused: fi.nouns.plural-stem | The superlative *-in* changes the vowel before it much as the plural *i* does.
+confused: fi.nouns.as-ton-in | *Puhelin* and *isoin* both end in *-in*, but the first has the stem *puhelime-* and the second *isoimma-*.
+confused: fi.nouns.partitive | *Minua vanhempi*, ‘older than me’, is one more job of the partitive.
+
+== The comparative: -mpi
+*-mpi* goes on the stem of the genitive: *nopean*, *nopeampi*. In a word of two syllables, a final *a* or *ä* becomes *e*: *halvan*, *halvempi*; *vanhan*, *vanhempi*. *Hyvä* has another word altogether: *parempi*. ‘Than’ is *kuin*, with both sides in the same case, or else the thing compared with goes in the partitive before the adjective: *minua vanhempi*.
+table: Comparative and superlative, with their genitives
+| Basic form | Comparative | Genitive | Superlative | Genitive | Meaning (en)
+| iso | iso|mpi | iso|mman | iso|in | iso|imman | big
+| halpa | halve|mpi | halve|mman | halv|in | halv|imman | cheap
+| vanha | vanhe|mpi | vanhe|mman | vanh|in | vanh|imman | old
+| pieni | piene|mpi | piene|mmän | pien|in | pien|immän | small
+| uusi | uude|mpi | uude|mman | uus|in | uus|imman | new
+| nopea | nopea|mpi | nopea|mman | nope|in | nope|imman | fast
+| kaunis | kaunii|mpi | kaunii|mman | kaune|in | kaune|imman | beautiful
+| pitkä | pide|mpi | pide|mmän | pis|in | pis|immän | long
+| hyvä | parempi | paremman | paras | parhaan | good
+ex: Tämä on halvempi kuin tuo. | Tää on halvempi ku toi. | This one is cheaper than that one.
+ex: Hän on minua vanhempi. | Se on mua vanhempi. | He or she is older than me.
+
+== The endings inside a sentence
+The comparative has the stem *-mpa-* or *-mpä-*, and it has gradation: *mp* is strong in *isompaa* and weak in *isomman*, *isommassa*. The superlative does the same with *-impa-*: *isointa* in the partitive, *isoimman*, *isoimmassa*. *Paras* declines like *vieras*: *parhaan*, *parasta*.
+ex: Tarvitsen isomman takin. | Mä tarviin isomman takin. | I need a bigger coat.
+ex: Etsin halvempaa asuntoa. | Mä etin halvempaa asuntoo. | I’m looking for a cheaper flat.
+
+== Comparing how something is done
+Adverbs in *-sti* have *-mmin* in the comparative and *-immin* in the superlative. The commonest adverbs are irregular.
+table: Adverbs
+| Adverb | More | Most | Meaning (en)
+| nopeasti | nopeammin | nopeimmin | quickly
+| hitaasti | hitaammin | hitaimmin | slowly
+| usein | useammin | useimmin | often
+| hyvin | paremmin | parhaiten | well
+| paljon | enemmän | eniten | much
+| vähän | vähemmän | vähiten | little
+ex: Voisitko puhua hitaammin? | Voisitsä puhua hitaammin? | Could you speak more slowly?
+
+# halvempi | halpa | word | adjective | A1.2 | cheap
+nuance: The opposite is *kallis*, ‘expensive’, with *kalliimpi* and *kallein*.
+forms: genitive = halvan; comparative = halvempi; superlative = halvin
+ex: Tämä on halvempi kuin tuo. | Tää on halvempi ku toi. | This one is cheaper than that one.
+ex: Etsin halvempaa asuntoa. | Mä etin halvempaa asuntoo. | I’m looking for a cheaper flat.
+> typed | Tämä on ___ kuin tuo. | halvempi | halpa
+no: halvampi = In a word of two syllables the *a* becomes *e* before *-mpi*.
+no: halpempi = *-mpi* closes the syllable, so *p* weakens to *v*, as in *halvan*.
+rule: Take the genitive stem, change the last *a* to *e* and add *-mpi*.
+vs: halvan : halvempi | *a* becomes *e* | nopean : nopeampi | longer word, *a* stays | remark
+> typed | Etsin ___ asuntoa. | halvempaa | halpa | I’m looking for a cheaper flat.
+no: halvempi = *Asuntoa* is partitive, so the comparative takes *-a* too.
+no: halvemman = This is the genitive. *Etsiä* takes the partitive.
+rule: Before *-a* the syllable is open and *mp* is strong: *halvempaa*.
+vs: halvempaa | partitive, *mp* | halvemman | genitive, *mm*
+
+# isomman | iso | concept | - | A2.2 | The comparative as part of the object
+nuance: *Isompi* can only stand with a noun in the basic form.
+ex: Tarvitsen isomman takin. | Mä tarviin isomman takin. | I need a bigger coat.
+> typed | Tarvitsen ___ takin. | isomman | iso | I need a bigger coat.
+no: isompi = *Takin* ends in *-n*, so the comparative needs *-n* on its own stem.
+no: isompin = The final *i* is *a* in the stem, and *mp* weakens: *isomman*.
+no: ison = This is ‘a big coat’, with no comparison.
+rule: *-mpi* becomes *-mman* or *-mmän* in the genitive.
+vs: isompi takki | a bigger coat | isomman takin | the same as an object, or ‘of a bigger coat’
+
+# parempi | hyvä | concept | - | A1.3 | Better: parempi and paremmin
+nuance: *Parempi* describes a thing, *paremmin* how something is done or how someone feels.
+ex: Sää on tänään parempi kuin eilen. | Sää on tänään parempi ku eilen. | The weather is better today than yesterday.
+ex: Voin jo paremmin. | Mä voin jo paremmin. | I’m already feeling better.
+> typed | Sää on tänään ___ kuin eilen. | parempi | hyvä | The weather is better today than yesterday.
+no: hyvempi = The comparative of *hyvä* is another word, as in English ‘good, better’.
+no: paremmin = This says how something is done. The weather is described, so an adjective is needed.
+rule: *Hyvä*, *parempi*, *paras* are three stems for one meaning.
+vs: parempi | better, of a thing | paremmin | better, of how it is done
+> typed | Voin jo ___. | paremmin | hyvin | I’m already feeling better.
+lemma: hyvä
+no: parempi = This describes a thing. Feeling well is an adverb in Finnish: *voin hyvin*, *voin paremmin*.
+rule: *Hyvin*, *paremmin*, *parhaiten* are the adverbs of *hyvä*.
+vs: Voin hyvin. | I’m well. | Voin paremmin. | I’m feeling better.
+form: *hyvin*, comparative
+
+# paras | paras | word | adjective | A1.3 | best
+nuance: The stem is *parhaa-*: *parhaat ystävät*, ‘best friends’.
+forms: genitive = parhaan; partitive = parasta
+ex: Tämä on kaupungin paras ravintola. | Tää on kaupungin paras ravintola. | This is the best restaurant in town.
+> typed | Tämä on kaupungin ___ ravintola. | paras | hyvä | This is the best restaurant in town.
+no: parempi = This is ‘better’, for one of two.
+no: parhain = An emphatic form of *paras*, found mostly in writing and set phrases. The ordinary word is *paras*.
+no: hyvin = This is the adverb ‘well’.
+rule: The group in which something is best stands in the genitive before it: *kaupungin paras*.
+vs: kaupungin paras | the best in town | maailman paras | the best in the world
+
+# vanhin | vanha | concept | - | A2.1 | Oldest and older
+nuance: As a noun, *vanhempi* is a parent, usually in the plural: *vanhemmat*.
+ex: Kuka teistä on vanhin? | - | Which of you is the oldest?
+> typed | Kuka teistä on ___? | vanhin | vanha | Which of you is the oldest?
+no: vanhoin = The final *a* of *vanha* goes away before *-in*.
+no: vanhempi = This compares two people. Among more than two it is *vanhin*.
+rule: Final *a*, *ä* and *e* go away before the *-in* of the superlative, and *uusi* has *uusin*. The group is in *-sta*: *teistä*, ‘of you’.
+vs: vanhin | the oldest | vanhempi | older; a parent
+
+# pisin | pitkä | word | adjective | A1.2 | long; of a person, tall
+nuance: The comparative is *pidempi* or *pitempi*, both standard.
+forms: genitive = pitkän; comparative = pidempi / pitempi; superlative = pisin
+ex: Mikä on Suomen pisin joki? | - | What is the longest river in Finland?
+> typed | Mikä on Suomen ___ joki? | pisin | pitkä | What is the longest river in Finland?
+no: pitkin = This is a word of its own, ‘along’: *jokea pitkin*, ‘along the river’.
+no: pidempi = This is ‘longer’.
+rule: *Pitkä* is irregular: *pidempi*, *pisin*.
+vs: pitkä : pisin | long, irregular | iso : isoin | big, regular
+
+# than | minä | concept | - | A2.2 | Older than me, without kuin
+nuance: The partitive before the comparative means the same as *kuin* after it. It is common in speech with pronouns too.
+ex: Hän on minua vanhempi. | Se on mua vanhempi. | He or she is older than me.
+> typed | Hän on ___ vanhempi. | minua | minä
+no: minä = The basic form goes with *kuin*: *vanhempi kuin minä*.
+no: minun = This would be possession: *minun vanhempani*, ‘my parent’.
+rule: Without *kuin*, what you compare with stands before the comparative in the partitive.
+vs: minua vanhempi | older than me | vanhempi kuin minä | older than me | remark
+
+# hitaammin | hitaasti | word | adverb | A2.1 | slowly
+nuance: The adjective is *hidas*, with *hitaampi* and *hitain*.
+forms: comparative = hitaammin; superlative = hitaimmin
+ex: Voisitko puhua hitaammin? | Voisitsä puhua hitaammin? | Could you speak more slowly?
+> typed | Voisitko puhua ___? | hitaammin | hitaasti | Could you speak more slowly?
+lemma: hidas
+no: hitaampi = This describes a thing or a person. Here it is about how someone speaks.
+no: hitaasti = This is ‘slowly’, with no comparison.
+rule: The adverb ending *-sti* gives way to *-mmin* in the comparative.
+vs: hitaampi | slower, of a thing | hitaammin | more slowly
+form: *hitaasti*, comparative
+
+# enemman | paljon | word | adverb | A1.2 | much, a lot
+nuance: ‘More’ in the sense of ‘some more’ is *lisää*: *lisää kahvia*.
+forms: comparative = enemmän; superlative = eniten
+ex: Nukun nykyään enemmän kuin ennen. | Mä nukun nykyään enemmän ku ennen. | I sleep more now than I used to.
+ex: Mistä pidit eniten? | Mistä sä tykkäsit eniten? | What did you like most?
+> typed | Nukun nykyään ___ kuin ennen. | enemmän | paljon | I sleep more now than I used to.
+lemma: enemmän
+no: lisää = This is ‘some more’, added to what there is. With *kuin* it is *enemmän*.
+rule: *Paljon*, *enemmän*, *eniten*. A comparison with *kuin* needs *enemmän*.
+vs: enemmän kuin ennen | more than before | lisää kahvia | some more coffee
+form: *paljon*, comparative
+> typed | Mistä pidit ___? | eniten | paljon | What did you like most?
+lemma: eniten
+no: enemmän = This is ‘more’, for a comparison of two.
+rule: *Eniten* is ‘the most’. Its opposite is *vähiten*, ‘the least’.
+vs: eniten | the most | enemmän | more
+form: *paljon*, superlative
+
+# the-the | mitä … sitä | phrase | conjunction | B1.1 | the … the
+nuance: Two comparatives in step: *mitä* with the first, *sitä* with the second.
+ex: Mitä aikaisemmin, sitä parempi. | Mitä aikasemmin, sitä parempi. | The earlier, the better.
+> flip | Mitä aikaisemmin, sitä parempi. | The earlier, the better.
+rule: *Mitä* and *sitä* are partitives and mean ‘by how much’ and ‘by that much’.
+vs: mitä aikaisemmin | the earlier | sitä parempi | the better

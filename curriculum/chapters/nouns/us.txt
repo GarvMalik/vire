@@ -1,0 +1,133 @@
+key: fi.nouns.us
+read: yes
+idea: Words in *-us* and *-ys* look alike in the dictionary and are two groups underneath. *Kysymys*, ‘question’, has the stem *kysymykse-*, and *sairaus*, ‘illness’, has *sairaude-*. The origin of the word usually tells them apart. An act or its result, made from a verb, has *-kse-*. A quality, made from an adjective, has *-de-*.
+confused: fi.nouns.old-new-i | *Sairaus : sairauden : sairautta* changes like *uusi : uuden : uutta*. Both have an old *t*.
+confused: fi.nouns.as-ton-in | *Vieras* also ends in *s*, but there the *s* only disappears: *vieraan*.
+confused: fi.nouns.comparison | *Pituus*, ‘length’, is a noun beside the adjective *pitkä*, not a form of it.
+
+== Two stems behind one ending
+Ask where the word comes from. *Vastaus* is from *vastata*, ‘to answer’, and *kokous* belongs with *kokoontua*, ‘to meet’, so they have *-kse-*. *Sairaus* is from *sairas*, ‘ill’, and *korkeus* from *korkea*, ‘high’, so they have *-de-*. Words in *-uus* and *-yys*, with a long vowel, are of the second kind: *mahdollisuus*, *ystävyys*. Words made from other nouns go both ways: *sormus*, ‘ring’, has *-kse-*, *lapsuus*, ‘childhood’, has *-de-*.
+table: The two groups side by side
+| Case (en) | kysymys | vastaus | sairaus | oikeus
+| basic form | kysymys | vastaus | sairaus | oikeus
+| genitive | kysymykse|n | vastaukse|n | sairaude|n | oikeude|n
+| partitive | kysymys|tä | vastaus|ta | sairaut|ta | oikeut|ta
+| inessive | kysymykse|ssä | vastaukse|ssa | sairaude|ssa | oikeude|ssa
+| illative | kysymykse|en | vastaukse|en | sairaute|en | oikeute|en
+| t-plural | kysymykse|t | vastaukse|t | sairaude|t | oikeude|t
+| plural partitive | kysymyksi|ä | vastauksi|a | sairauksi|a | oikeuksi|a
+ex: En ole saanut vastausta. | En mä oo saanu vastausta. | I haven’t had an answer.
+ex: Laulu kertoo rakkaudesta. | - | The song is about love.
+
+== Where they meet
+In the plural the second group also has *-ks-* before the plural *i*: *sairauksia*, *mahdollisuuksissa*. Only the *t*-plural keeps the *d*: *sairaudet*. So a plural form such as *oikeuksia* does not tell you which group the word is in, while the partitive singular always does: *-sta* or *-stä* in the first, *-tta* or *-ttä* in the second.
+ex: Täällä on paljon mahdollisuuksia. | - | There are a lot of opportunities here.
+
+# kysymys | kysymys | word | noun | A1.2 | question
+nuance: From *kysyä*, ‘to ask’. *Mistä on kysymys?* is ‘what is it about?’.
+forms: genitive = kysymyksen; partitive = kysymystä; illative = kysymykseen
+ex: Minulla on kaksi kysymystä. | Mulla on kaks kysymystä. | I have two questions.
+ex: Vastaa kysymykseen. | - | Answer the question.
+> typed | Minulla on kaksi ___. | kysymystä | kysymys
+no: kysymyttä = That would be the *sairautta* kind. *Kysymys* is from a verb and keeps its *s*.
+no: kysymykset = After a number the noun is in the partitive singular.
+rule: In the *-kse-* group the partitive adds *-ta* or *-tä* to the dictionary form.
+vs: kysymys : kysymystä | from a verb | sairaus : sairautta | from an adjective | remark
+> typed | Vastaa ___. | kysymykseen | kysymys
+no: kysymyseen = Before the endings the stem has *-kse-*.
+no: kysymyksen = This is the genitive. The illative has a long *ee*.
+rule: *Vastata* asks *mihin*: you answer ‘into’ a question.
+vs: kysymykseen | to the question | kysymyksiin | to the questions
+
+# vastaus | vastaus | word | noun | A1.2 | answer
+nuance: The answer to something is in the illative: *vastaus kysymykseen*.
+forms: genitive = vastauksen; partitive = vastausta; illative = vastaukseen
+ex: En ole saanut vastausta. | En mä oo saanu vastausta. | I haven’t had an answer.
+> typed | En ole saanut ___. | vastausta | vastaus
+no: vastautta = This word is from the verb *vastata*, so it keeps its *s*.
+no: vastauksen = A negative sentence has its object in the partitive.
+rule: *Vastaus* and *sairaus* end alike, and only their origin separates them.
+vs: vastausta | from *vastata* | sairautta | from *sairas* | remark
+
+# kokous | kokous | word | noun | A2.2 | meeting
+nuance: An arranged meeting at work or in a club. Meeting a friend is *tapaaminen*.
+forms: genitive = kokouksen; partitive = kokousta; illative = kokoukseen
+ex: Olen kokouksessa kahteen asti. | Mä oon kokouksessa kahteen asti. | I’m in a meeting until two.
+> typed | Olen ___ kahteen asti. | kokouksessa | kokous
+no: kokoudessa = *Kokous* is an event, from a verb, so the stem has *-kse-*.
+no: kokoussa = No ending can go straight on the *s* except the *-ta* of the partitive.
+rule: Events and results have *-kse-*: *kokouksessa*, *kokoukseen*, *kokouksesta*.
+vs: kokouksessa | in a meeting | kokoukseen | to a meeting
+
+# rakennus | rakennus | word | noun | A2.1 | building
+nuance: From *rakentaa*, ‘to build’. A house to live in is *talo*.
+forms: genitive = rakennuksen; partitive = rakennusta; illative = rakennukseen
+ex: Vanhat rakennukset puretaan. | - | The old buildings will be demolished.
+> typed | Vanhat ___ puretaan. | rakennukset | rakennus
+no: rakennudet = The *-de-* stem is for qualities. A building is the result of a verb.
+no: rakennuksia = *Vanhat* is a *t*-plural, so the noun is too.
+rule: The *t*-plural has the stem of the genitive: *rakennuksen*, *rakennukset*.
+vs: rakennukset | buildings, *-kse-* | sairaudet | illnesses, *-de-*
+
+# rakkaus | rakkaus | word | noun | A2.2 | love
+nuance: From *rakas*, ‘dear’. The verb is *rakastaa*.
+forms: genitive = rakkauden; partitive = rakkautta; illative = rakkauteen
+ex: Laulu kertoo rakkaudesta. | - | The song is about love.
+> typed | Laulu kertoo ___. | rakkaudesta | rakkaus
+no: rakkauksesta = *Rakkaus* is from the adjective *rakas*, so its stem has *-de-*.
+no: rakkaasta = This is from *rakas* itself: ‘about a loved one’.
+rule: What a song or a book is about takes *-sta*, here on the stem *rakkaude-*.
+vs: rakkaus : rakkaudesta | love | vastaus : vastauksesta | answer
+
+# terveys | terveys | word | noun | A2.1 | health
+nuance: The first part of many official words, such as *terveyskeskus*, ‘health centre’.
+forms: genitive = terveyden; partitive = terveyttä; illative = terveyteen
+ex: Liikunta on hyväksi terveydelle. | Liikunta on hyväks terveydelle. | Exercise is good for your health.
+> typed | Liikunta on hyväksi ___. | terveydelle / terveydellesi | terveys
+no: terveykselle = *Terveys* is a quality, from *terve*, ‘healthy’. The stem is *terveyde-*.
+rule: *Olla hyväksi* and *olla pahaksi*, ‘to be good, bad for’, take *-lle*.
+vs: terveydelle | for health | terveelle | for a healthy person
+
+# mahdollisuus | mahdollisuus | word | noun | B1.1 | possibility, opportunity
+nuance: From *mahdollinen*, ‘possible’. Adjectives in *-nen* make nouns in *-suus* and *-syys*.
+forms: genitive = mahdollisuuden; partitive = mahdollisuutta; plural partitive = mahdollisuuksia
+ex: Meillä ei ole muuta mahdollisuutta. | Meillä ei oo muuta mahdollisuutta. | We have no other option.
+ex: Täällä on paljon mahdollisuuksia. | - | There are a lot of opportunities here.
+> typed | Meillä ei ole muuta ___. | mahdollisuutta | mahdollisuus
+no: mahdollisuusta = Words in *-uus* have *-uutta*: the *s* does not stay.
+rule: Words in *-uus* and *-yys* belong to the *-de-* group.
+vs: mahdollisuus : mahdollisuutta | *-de-* group | rakennus : rakennusta | *-kse-* group | remark
+> typed | Täällä on paljon ___. | mahdollisuuksia | mahdollisuus | There are a lot of opportunities here.
+no: mahdollisuutta = This is singular. After *paljon* the opportunities, which can be counted, are plural.
+no: mahdollisuudet = *Paljon* takes the partitive.
+rule: Before the plural *i* both groups have *-ks-*.
+vs: mahdollisuudet | the opportunities, with *d* | mahdollisuuksia | opportunities, with *ks*
+
+# oikeus | oikeus | word | noun | B1.1 | right; court of law
+nuance: ‘The right to something’ is *oikeus* with the illative. In *-ssa* it is mostly the court.
+forms: genitive = oikeuden; partitive = oikeutta; illative = oikeuteen
+ex: Asia ratkaistaan oikeudessa. | - | The matter will be settled in court.
+ex: Sinulla on oikeus tulkkiin. | Sulla on oikeus tulkkiin. | You have the right to an interpreter.
+> typed | Asia ratkaistaan ___. | oikeudessa | oikeus
+no: oikeuksessa = *Oikeus* is from the adjective *oikea*, ‘right’, so the stem has *-de-*.
+no: oikeassa = This is from *oikea*: *olla oikeassa* is ‘to be right’.
+rule: In *-de-* words the *t* of the stem is weak before *-ssa*: *oikeudessa*, but *oikeuteen*.
+vs: oikeudessa | in court | oikeassa | in the right
+> flip | Sinulla on oikeus tulkkiin. | You have the right to an interpreter.
+rule: What the right is to stands in the illative: *oikeus työhön*, *oikeus vastaukseen*.
+vs: oikeus tulkkiin | the right to an interpreter | tulkin oikeus | the interpreter’s right
+
+# which-group | todistus | concept | - | B1.1 | Which group does it belong to
+nuance: Look for the word inside the word.
+ex: Tarvitsen todistuksen. | Mä tarviin todistuksen. | I need a certificate.
+> decide | todistus | -kse- | certificate, proof
+rule: It is from the verb *todistaa*, ‘to prove’: *todistuksen*, *todistusta*.
+vs: todistus : todistuksen | from a verb | vapaus : vapauden | from an adjective | remark
+options: -kse-; -de-
+instruction: Which stem does this word have?
+> decide | nuoruus | -de- | youth, the time when one is young
+rule: It has *-uus* and comes from the adjective *nuori*, ‘young’: *nuoruuden*, *nuoruutta*.
+vs: nuoruus : nuoruuden | youth | kokous : kokouksen | meeting
+options: -kse-; -de-
+instruction: Which stem does this word have?
+ex: Vietin nuoruuteni pohjoisessa. | Mä vietin nuoruuden pohjosessa. | I spent my youth in the north.

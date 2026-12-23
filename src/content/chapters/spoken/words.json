@@ -1,0 +1,1122 @@
+{
+  "key": "fi.spoken.words",
+  "domain": "spoken",
+  "title": "Short everyday words in -is and -ari",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "Finnish words are long, so speech makes short ones: it keeps the beginning of the word and adds a light ending, most often *-is* or *-ari*. *Roskakori* becomes *roskis*, and *jälkiruoka* becomes *jälkkäri*. You cannot make them up freely, but once you know the pattern you can often guess the long word behind a short one. They are informal, not childish or rude.",
+    "sections": [
+      {
+        "heading": "How they are made",
+        "text": "The speaker keeps the start of the long word, up to the consonants after the first vowel, and hangs an ending on it. The consonant in the middle is often long, and it need not come from the long word: *kirppis*, *telkkari*, *päikkärit*. Words with front vowels take *-äri*. *Läppäri* is the odd one out in the table, since nothing of the neutral word is left in it. Other endings exist too, as in *jätski* and *matikka*.",
+        "examples": [
+          {
+            "standard": "Roskakori on täynnä.",
+            "spoken": "Roskis on täynnä.",
+            "regional": null,
+            "gloss": "The bin is full."
+          }
+        ],
+        "table": {
+          "caption": "The long word and the short one",
+          "columns": [
+            {
+              "title": "Neutral word",
+              "lang": "fi"
+            },
+            {
+              "title": "Short word",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "roskakori",
+              "roskis",
+              "bin"
+            ],
+            [
+              "kirpputori",
+              "kirppis",
+              "flea market"
+            ],
+            [
+              "julkisuuden henkilö",
+              "julkkis",
+              "celebrity"
+            ],
+            [
+              "jälkiruoka",
+              "jälkkäri",
+              "dessert"
+            ],
+            [
+              "televisio",
+              "telkkari",
+              "television"
+            ],
+            [
+              "kannettava tietokone",
+              "läppäri",
+              "laptop"
+            ],
+            [
+              "syntymäpäivät",
+              "synttärit",
+              "birthday"
+            ],
+            [
+              "päiväunet",
+              "päikkärit",
+              "nap"
+            ],
+            [
+              "jäätelö",
+              "jätski",
+              "ice cream"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How they bend",
+        "text": "Words in *-is* have the stem *-ikse-*, and the partitive in *-ista*. Words in *-ari* and *-äri* are ordinary words in *-i*, and the doubled consonant does not weaken. In the plural the *i* turns into *e* before another *i*: *synttäreitä*.",
+        "examples": [
+          {
+            "standard": "Näin hänet televisiossa.",
+            "spoken": "Mä näin sen telkkarissa.",
+            "regional": null,
+            "gloss": "I saw him or her on television."
+          }
+        ],
+        "table": {
+          "caption": "Three words through the cases",
+          "columns": [
+            {
+              "title": "Case",
+              "lang": "en"
+            },
+            {
+              "title": "roskis",
+              "lang": "fi"
+            },
+            {
+              "title": "telkkari",
+              "lang": "fi"
+            },
+            {
+              "title": "synttärit",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "genitive",
+              "roskikse|n",
+              "telkkari|n",
+              "synttäri|en"
+            ],
+            [
+              "partitive",
+              "roskis|ta",
+              "telkkari|a",
+              "synttäre|itä"
+            ],
+            [
+              "in, on, at",
+              "roskikse|ssa",
+              "telkkari|ssa",
+              "synttäre|illä"
+            ],
+            [
+              "into, onto, to",
+              "roskikse|en",
+              "telkkari|in",
+              "synttäre|ille"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When to use them",
+        "text": "Among friends, at home and at work with colleagues these are the normal words, and some, like *roskis*, are hardly noticed as informal. In an application, a contract or a news text the long word belongs. Some are mostly plural, because the long word is: *synttärit*, *päikkärit*.",
+        "examples": [
+          {
+            "standard": "Käytkö usein kirpputoreilla?",
+            "spoken": "Käyks sä usein kirppiksillä?",
+            "regional": null,
+            "gloss": "Do you often go to flea markets?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.spoken.endings",
+        "why": "There a word loses its last sound by rule. Here a new word is made, with its own inflection."
+      },
+      {
+        "key": "fi.nouns.us",
+        "why": "*Roskis : roskiksen* bends like *vastaus : vastauksen*, with *-ks-* in the stem."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.spoken.words.roskis",
+      "kind": "word",
+      "lemma": "roskis",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "bin",
+      "detail": {
+        "nuance": "*Roskis* can be the bin in the kitchen or the big one in the yard.",
+        "spoken": "roskis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "roskiksen"
+          },
+          {
+            "label": "partitive",
+            "form": "roskista"
+          },
+          {
+            "label": "illative",
+            "form": "roskikseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voitko tyhjentää roskakorin?",
+            "spoken": "Voitsä tyhjentää roskiksen?",
+            "regional": null,
+            "gloss": "Could you empty the bin?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Voitsä tyhjentää ___?",
+            "cue": "roskis",
+            "gloss": "Could you empty the bin?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "roskiksen",
+            "register": "spoken",
+            "accept": [
+              "roskiksen"
+            ],
+            "reject": [
+              {
+                "text": "roskisin",
+                "reason": "The stem is *roskikse-*, so the ending goes on that."
+              },
+              {
+                "text": "roskat",
+                "reason": "Good Finnish for the rubbish itself, but you empty the bin, not the rubbish."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*roskis*, genitive form",
+            "note": {
+              "text": "Every word of this kind in *-is* has the stem *-ikse-*: *roskiksen*, *kirppiksen*, *julkkiksen*.",
+              "contrast": {
+                "a": "roskis : roskiksen",
+                "aGloss": "bin",
+                "b": "kaunis : kauniin",
+                "bGloss": "beautiful, another type",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voitko tyhjentää roskakorin?",
+                "spoken": "Voitsä tyhjentää roskiksen?",
+                "regional": null,
+                "gloss": "Could you empty the bin?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.kirppis",
+      "kind": "word",
+      "lemma": "kirppis",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "flea market",
+      "detail": {
+        "nuance": "As a place it takes the outer cases, *kirppikseltä* and *kirppiksellä*, just like *tori*.",
+        "spoken": "kirppis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kirppiksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kirppistä"
+          },
+          {
+            "label": "illative",
+            "form": "kirppikseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin tämän kirpputorilta.",
+            "spoken": "Mä ostin tän kirppikseltä.",
+            "regional": null,
+            "gloss": "I bought this at a flea market."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä ostin tän ___.",
+            "cue": "kirppis",
+            "gloss": "I bought this at a flea market."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirppikseltä",
+            "register": "spoken",
+            "accept": [
+              "kirppikseltä",
+              "kirppikselt"
+            ],
+            "reject": [
+              {
+                "text": "kirppiksellä",
+                "reason": "Finnish buys things ‘from’ a place, so the ending is *-ltä*."
+              },
+              {
+                "text": "kirpputorilta",
+                "reason": "Good Finnish, and the neutral word. The card asks for *kirppis*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*kirppis*, ablative",
+            "note": {
+              "text": "*Ostaa* asks *mistä*. A market is *torilta*, and so a flea market is *kirppikseltä*.",
+              "contrast": {
+                "a": "kirppiksellä",
+                "aGloss": "at the flea market",
+                "b": "kirppikseltä",
+                "bGloss": "from the flea market"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin tämän kirpputorilta.",
+                "spoken": "Mä ostin tän kirppikseltä.",
+                "regional": null,
+                "gloss": "I bought this at a flea market."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the word",
+            "text": "Which long word is behind *kirppis*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kirpputori",
+              "kirjasto",
+              "kirkko"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirpputori",
+            "accept": [
+              "kirpputori"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kirpp-* is the beginning of *kirpputori*. *Kirppu* is a flea and *tori* a market square.",
+              "contrast": {
+                "a": "kirpputori : kirppis",
+                "aGloss": "flea market",
+                "b": "roskakori : roskis",
+                "bGloss": "bin",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin tämän kirpputorilta.",
+                "spoken": "Mä ostin tän kirppikseltä.",
+                "regional": null,
+                "gloss": "I bought this at a flea market."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.julkkis",
+      "kind": "word",
+      "lemma": "julkkis",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "celebrity",
+      "detail": {
+        "nuance": "A little ironic, as ‘celeb’ is in English. Newspapers use it in headlines.",
+        "spoken": "julkkis",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "julkkiksen"
+          },
+          {
+            "label": "partitive",
+            "form": "julkkista"
+          },
+          {
+            "label": "illative",
+            "form": "julkkikseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän on kai joku julkisuuden henkilö.",
+            "spoken": "Se on kai joku julkkis.",
+            "regional": null,
+            "gloss": "He or she must be some celebrity."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "julkkis",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "celebrity",
+            "accept": [
+              "celebrity"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The beginning of *julkisuus*, ‘being in public’, with *-is* and a doubled *k*.",
+              "contrast": {
+                "a": "julkkis",
+                "aGloss": "celebrity",
+                "b": "julkinen",
+                "bGloss": "public"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän on kai joku julkisuuden henkilö.",
+                "spoken": "Se on kai joku julkkis.",
+                "regional": null,
+                "gloss": "He or she must be some celebrity."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.jalkkari",
+      "kind": "word",
+      "lemma": "jälkkäri",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "dessert",
+      "detail": {
+        "nuance": "*Jälkiruoka* is the word on a menu.",
+        "spoken": "jälkkäri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jälkkärin"
+          },
+          {
+            "label": "partitive",
+            "form": "jälkkäriä"
+          },
+          {
+            "label": "illative",
+            "form": "jälkkäriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otetaanko jälkiruokaa?",
+            "spoken": "Otetaanks jälkkärii?",
+            "regional": null,
+            "gloss": "Shall we have some dessert?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Otetaanks ___?",
+            "cue": "jälkkäri",
+            "gloss": "Shall we have some dessert?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jälkkärii",
+            "register": "spoken",
+            "accept": [
+              "jälkkärii",
+              "jälkkäriä"
+            ],
+            "reject": [
+              {
+                "text": "jälkkäri",
+                "reason": "Good Finnish for one dessert as a whole. The card asks for ‘some’."
+              },
+              {
+                "text": "jälkkärit",
+                "reason": "Good Finnish for one dessert each. The card asks for ‘some’."
+              },
+              {
+                "text": "jälkiruokaa",
+                "reason": "Good Finnish, and the neutral word. The card asks for *jälkkäri*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*jälkkäri*, partitive",
+            "note": {
+              "text": "An open amount is in the partitive, *jälkkäriä*, often said *jälkkärii*.",
+              "contrast": {
+                "a": "jälkiruokaa",
+                "aGloss": "neutral",
+                "b": "jälkkärii",
+                "bGloss": "spoken",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Otetaanko jälkiruokaa?",
+                "spoken": "Otetaanks jälkkärii?",
+                "regional": null,
+                "gloss": "Shall we have some dessert?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.telkkari",
+      "kind": "word",
+      "lemma": "telkkari",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "television, TV",
+      "detail": {
+        "nuance": "*Telkku* is another short word for it. *Televisio* sounds more formal.",
+        "spoken": "telkkari",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "telkkarin"
+          },
+          {
+            "label": "partitive",
+            "form": "telkkaria"
+          },
+          {
+            "label": "illative",
+            "form": "telkkariin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mitä televisiosta tulee tänään?",
+            "spoken": "Mitä telkkarista tulee tänään?",
+            "regional": null,
+            "gloss": "What’s on TV today?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mitä ___ tulee tänään?",
+            "cue": "telkkari",
+            "gloss": "What’s on TV today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "telkkarista",
+            "register": "spoken",
+            "accept": [
+              "telkkarista"
+            ],
+            "reject": [
+              {
+                "text": "telkkarissa",
+                "reason": "English says ‘on’, but a programme ‘comes from’ the television: *telkkarista*."
+              },
+              {
+                "text": "televisiosta",
+                "reason": "Good Finnish, and the neutral word. The card asks for *telkkari*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*telkkari*, elative",
+            "note": {
+              "text": "With *tulla* the case is *-sta*. The *kk* stays long in every form.",
+              "contrast": {
+                "a": "Mitä telkkarista tulee?",
+                "aGloss": "What’s on TV?",
+                "b": "Mä näin sen telkkarissa.",
+                "bGloss": "I saw it on TV."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä televisiosta tulee tänään?",
+                "spoken": "Mitä telkkarista tulee tänään?",
+                "regional": null,
+                "gloss": "What’s on TV today?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.lappari",
+      "kind": "word",
+      "lemma": "läppäri",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "laptop",
+      "detail": {
+        "nuance": "In shops and offices you also read *kannettava*, ‘portable’, on its own.",
+        "spoken": "läppäri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "läppärin"
+          },
+          {
+            "label": "partitive",
+            "form": "läppäriä"
+          },
+          {
+            "label": "illative",
+            "form": "läppäriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kannettavani on rikki.",
+            "spoken": "Mun läppäri on rikki.",
+            "regional": null,
+            "gloss": "My laptop is broken."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "läppäri",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "laptop",
+            "accept": [
+              "laptop"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The short word is not made from the neutral *kannettava tietokone*, so this one has to be learned as it is.",
+              "contrast": {
+                "a": "läppäri",
+                "aGloss": "laptop",
+                "b": "kännykkä",
+                "bGloss": "mobile phone"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kannettavani on rikki.",
+                "spoken": "Mun läppäri on rikki.",
+                "regional": null,
+                "gloss": "My laptop is broken."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä unohdin ___ junaan.",
+            "cue": "läppäri",
+            "gloss": "I left my laptop on the train."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "läppärin",
+            "register": "spoken",
+            "accept": [
+              "läppärin"
+            ],
+            "reject": [
+              {
+                "text": "läpärin",
+                "reason": "Loans and short words of this kind keep the long *pp*."
+              },
+              {
+                "text": "läppäriä",
+                "reason": "Leaving one thing behind is a finished event, so the object is total."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*läppäri*, genitive form",
+            "note": {
+              "text": "*Läppäri* is an ordinary word in *-i*, and its *pp* does not weaken.",
+              "contrast": {
+                "a": "läppäri : läppärin",
+                "aGloss": "no change",
+                "b": "kaappi : kaapin",
+                "bGloss": "weakens",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Unohdin kannettavani junaan.",
+                "spoken": "Mä unohdin läppärin junaan.",
+                "regional": null,
+                "gloss": "I left my laptop on the train."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.synttarit",
+      "kind": "word",
+      "lemma": "synttärit",
+      "pos": "noun, plural",
+      "cefr": "A2.2",
+      "gloss": "birthday, birthday party",
+      "detail": {
+        "nuance": "*Synttärit* is both the day and the party. The greeting is *Hyvää syntymäpäivää* or, more casually, *Hyvää synttäriä*.",
+        "spoken": "synttärit",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "synttärien"
+          },
+          {
+            "label": "partitive",
+            "form": "synttäreitä"
+          },
+          {
+            "label": "illative",
+            "form": "synttäreihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tuletko syntymäpäivilleni?",
+            "spoken": "Tuuks sä mun synttäreille?",
+            "regional": null,
+            "gloss": "Are you coming to my birthday party?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Tuuks sä mun ___?",
+            "cue": "synttärit",
+            "gloss": "Are you coming to my birthday party?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "synttäreille",
+            "register": "spoken",
+            "accept": [
+              "synttäreille"
+            ],
+            "reject": [
+              {
+                "text": "synttäriin",
+                "reason": "The word is plural when it means the party."
+              },
+              {
+                "text": "synttäreillä",
+                "reason": "This is ‘at the party’. *Tulla* needs the ending for ‘to’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*synttärit*, plural allative",
+            "note": {
+              "text": "Parties take the outer cases: *synttäreillä*, *synttäreille*, *synttäreiltä*. The *i* of the stem becomes *e* before the plural *i*.",
+              "contrast": {
+                "a": "Tuutsä mun synttäreille?",
+                "aGloss": "Are you coming to my party?",
+                "b": "Meillä oli kivaa synttäreillä.",
+                "bGloss": "We had fun at the party."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tuletko syntymäpäivilleni?",
+                "spoken": "Tuuks sä mun synttäreille?",
+                "regional": null,
+                "gloss": "Are you coming to my birthday party?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Millon sun synttärit on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "When is your birthday?",
+            "accept": [
+              "When is your birthday?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Synttärit* is plural even for one day, and the verb *on* is singular, as usual in speech.",
+              "contrast": {
+                "a": "synttärit",
+                "aGloss": "birthday",
+                "b": "sun synttäreillä",
+                "bGloss": "at your birthday party"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Milloin sinun syntymäpäiväsi on?",
+                "spoken": "Millon sun synttärit on?",
+                "regional": null,
+                "gloss": "When is your birthday?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.paikkarit",
+      "kind": "word",
+      "lemma": "päikkärit",
+      "pos": "noun, plural",
+      "cefr": "B1.1",
+      "gloss": "nap",
+      "detail": {
+        "nuance": "Said of adults as well as children. The verb is *ottaa* or *nukkua*.",
+        "spoken": "päikkärit",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päikkärien"
+          },
+          {
+            "label": "partitive",
+            "form": "päikkäreitä"
+          },
+          {
+            "label": "illative",
+            "form": "päikkäreihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otin päiväunet.",
+            "spoken": "Mä otin päikkärit.",
+            "regional": null,
+            "gloss": "I had a nap."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä otin ___.",
+            "cue": "p…",
+            "gloss": "I had a nap."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päikkärit",
+            "register": "spoken",
+            "accept": [
+              "päikkärit"
+            ],
+            "reject": [
+              {
+                "text": "päikkäreitä",
+                "reason": "The partitive goes with a negative: *mä en ottanu päikkäreitä*. This nap was had, from start to finish."
+              },
+              {
+                "text": "päiväunet",
+                "reason": "Good Finnish, and the neutral word. The card asks for the short one."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The word follows *päiväunet* in being plural, and *-t* marks the total object.",
+              "contrast": {
+                "a": "Mä otin päikkärit.",
+                "aGloss": "I had a nap.",
+                "b": "Mä en ottanu päikkäreitä.",
+                "bGloss": "I didn’t have a nap."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Otin päiväunet.",
+                "spoken": "Mä otin päikkärit.",
+                "regional": null,
+                "gloss": "I had a nap."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.jatski",
+      "kind": "word",
+      "lemma": "jätski",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "ice cream",
+      "detail": {
+        "nuance": "Shows that *-is* and *-ari* are not the only endings. *Jäde* is a slang word for the same thing.",
+        "spoken": "jätski",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jätskin"
+          },
+          {
+            "label": "partitive",
+            "form": "jätskiä"
+          },
+          {
+            "label": "illative",
+            "form": "jätskiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mennäänkö jäätelölle?",
+            "spoken": "Mennäänks jätskille?",
+            "regional": null,
+            "gloss": "Shall we go for an ice cream?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mennäänks ___?",
+            "cue": "jätski",
+            "gloss": "Shall we go for an ice cream?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jätskille",
+            "register": "spoken",
+            "accept": [
+              "jätskille"
+            ],
+            "reject": [
+              {
+                "text": "jätskiin",
+                "reason": "Going out for something to eat or drink takes *-lle*: *kahville*, *jätskille*."
+              },
+              {
+                "text": "jäätelölle",
+                "reason": "Good Finnish, and the neutral word. The card asks for *jätski*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*jätski*, allative",
+            "note": {
+              "text": "A thing you go out for, to have it there, takes *-lle*. English says ‘for’.",
+              "contrast": {
+                "a": "Mennään jätskille.",
+                "aGloss": "Let’s go for an ice cream.",
+                "b": "Mennään kahville.",
+                "bGloss": "Let’s go for coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennäänkö jäätelölle?",
+                "spoken": "Mennäänks jätskille?",
+                "regional": null,
+                "gloss": "Shall we go for an ice cream?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -1,0 +1,145 @@
+key: fi.sentences.relative
+read: yes
+idea: Finnish has two relative pronouns, and the choice depends on what they point back to. *Joka* points to a noun: *talo, joka on vanha*. *Mikä* points to a whole clause, or to a word such as *se* or *kaikki* that names nothing exact. The case is a separate matter: the pronoun takes the case that its job in its own clause requires, whatever the case of the noun before it.
+confused: fi.sentences.generic | *Joka* is also ‘every’: *joka päivä*. *Joka tekee* can be ‘whoever does’, close to the generic person.
+confused: fi.object.decision | The pronoun can be an object, and then the four steps decide its case: *bussi, jota odotan*.
+confused: fi.verbs.participles | Writing often replaces a relative clause with a participle: *yläkerrassa asuva naapuri*.
+
+== Joka: number from the noun, case from its own clause
+*Joka* is singular or plural after its noun, and its case comes from what it does in its own clause. In *talo, jossa asumme* it is the place where we live, so it has *-ssa*. Its forms are built on *jo-*. The *-ka* is found in *joka*, *jotka* and *jonka*, and is gone in all the others. A comma stands before the relative clause, and another after it if the main clause goes on.
+table: Forms of joka and mikä
+| Role (en) | One | Several | mikä
+| subject | joka | jotka | mikä
+| total object | jonka | jotka | minkä
+| partitive | jota | joita | mitä
+| of whom, of which | jonka | joiden | minkä
+| in | jossa | joissa | missä
+| from | josta | joista | mistä
+| into, to | johon | joihin | mihin
+| at, on | jolla | joilla | millä
+| to someone | jolle | joille | mille
+ex: Talo, jossa asumme, on vanha. | Se talo, missä me asutaan, on vanha. | The house we live in is old.
+ex: Nainen, jonka kanssa puhuin, on opettajani. | Se nainen, jonka kanssa mä puhuin, on mun opettaja. | The woman I was talking to is my teacher.
+
+== Mikä: when there is no noun to point to
+After a whole clause use *mikä*. The difference can be heard in one sentence: *juna, joka oli myöhässä* is about the train, while *juna oli myöhässä, mikä harmitti minua* is about the fact. *Mikä* also follows *se*, *kaikki*, *jokin* and *mikään* when they mean things in general, and a superlative with no noun: *parasta, mitä tiedän*.
+table: What it points back to
+| It points to (en) | Pronoun | Example
+| a noun | joka | Hän osti auton, joka oli kallis.
+| the whole clause | mikä | Hän osti auton, mikä oli järkevää.
+| se, kaikki, jokin | mikä | Se, mitä sanoit, on totta.
+ex: Juna oli myöhässä, mikä harmitti minua. | Juna oli myöhässä, mikä harmitti mua. | The train was late, which annoyed me.
+
+== Speech, and a false friend
+Speech often puts *se* or *ne* before the noun, and *mikä* where writing has *joka*, above all for things and places: *se talo, missä*. In writing *missä*, *mihin* and *mistä* are accepted with places too. English ‘who’ is a trap: *kuka* asks a question, also inside a sentence, as in *tiedän, kuka hän on*. It is not a relative pronoun in the standard language.
+ex: En tiedä, kuka hän on. | Mä en tiiä, kuka se on. | I don’t know who he or she is.
+
+# joka | joka | word | pronoun | A2.2 | who, which, that
+nuance: Before a noun with no comma, *joka* is ‘every’: *joka päivä*.
+forms: plural = jotka; genitive = jonka; partitive = jota
+ex: Naapuri, joka asuu yläkerrassa, on lääkäri. | Se naapuri, joka asuu yläkerrassa, on lääkäri. | The neighbour who lives upstairs is a doctor.
+> typed | Naapuri, ___ asuu yläkerrassa, on lääkäri. | joka | - | The neighbour who lives upstairs is a doctor.
+no: kuka = *Kuka* asks a question. It does not point back to a noun in the standard language.
+no: mikä = After an ordinary noun standard Finnish uses *joka*.
+no: jotka = This would point to several neighbours.
+rule: *Joka* is used for people and things alike. Here it is the subject of *asuu*, so it has the basic form.
+vs: naapuri, joka asuu täällä | the neighbour who lives here | Kuka asuu täällä? | Who lives here?
+instruction: Type the missing word
+lemma: joka
+> flip | Käyn siellä joka päivä. | I go there every day.
+rule: Here *joka* is ‘every’. It does not change its form, and the noun after it carries the case: *joka paikassa*.
+vs: joka päivä | every day | päivä, joka oli lämmin | a day that was warm
+ex: Käyn siellä joka päivä. | Mä käyn siellä joka päivä. | I go there every day.
+
+# jossa | jossa | word | pronoun | B1.1 | in which, where
+nuance: *Missä* is also used with places, and in speech it is the usual one.
+spoken: missä
+ex: Talo, jossa asumme, on vanha. | Se talo, missä me asutaan, on vanha. | The house we live in is old.
+> typed | Talo, ___ asumme, on vanha. | jossa | joka
+no: joka = This would make the house the one who lives.
+no: jonka = You live ‘in’ the house, so the pronoun needs *-ssa*.
+no: missä = Good Finnish with a place, and usual in speech. The card asks for a form of *joka*.
+rule: Turn the clause into a sentence of its own: *asumme talossa*. The pronoun takes the ending that *talo* has there.
+vs: talo, jossa asumme | the house we live in | talo, joka on vanha | a house that is old
+
+# johon | johon | word | pronoun | B1.1 | into which, to which
+spoken: mihin
+ex: Kaupunki, johon muutimme, on pieni. | Se kaupunki, mihin me muutettiin, on pieni. | The town we moved to is small.
+> typed | Kaupunki, ___ muutimme, on pieni. | johon | joka
+no: jossa = *Muuttaa* asks *mihin*, so the case is the illative.
+no: jonne = Good Finnish with a place, and close to *johon*. The card asks for the case form of *joka*.
+no: mihin = Good Finnish with a place, and usual in speech. The card asks for a form of *joka*.
+rule: The verb of the relative clause decides: *muuttaa johonkin*, so *johon*.
+vs: kaupunki, johon muutimme | the town we moved to | kaupunki, jossa asumme | the town we live in
+
+# jonka | jonka | word | pronoun | B1.1 | which, whom (object); whose
+nuance: Two jobs in one form: a total object, and ‘whose’ or the genitive that *kanssa* and other postpositions need.
+ex: Elokuva, jonka näimme eilen, oli pitkä. | Se leffa, minkä me nähtiin eilen, oli pitkä. | The film we saw yesterday was long.
+> typed | Elokuva, ___ näimme eilen, oli pitkä. | jonka | joka
+form: *joka*, total object *-n*
+no: joka = The film did not see anything. It is the object of *näimme*.
+no: jota = This would fit an activity: *elokuva, jota katsoimme*.
+no: minkä = Usual in speech. In writing a film is a noun like any other and takes *joka*.
+rule: *Näimme elokuvan*: a total object, so *jonka*. English can leave the pronoun out. Finnish cannot.
+vs: elokuva, jonka näimme | the film we saw | elokuva, joka oli pitkä | a film that was long
+is: singular
+> flip | Nainen, jonka kanssa puhuin, on opettajani. | The woman I was talking to is my teacher.
+rule: *Kanssa* takes the genitive, and it follows the pronoun: *jonka kanssa*.
+vs: nainen, jonka kanssa puhuin | the woman I was talking to | nainen, jolle puhuin | the woman I was speaking to, one way
+ex: Nainen, jonka kanssa puhuin, on opettajani. | Se nainen, jonka kanssa mä puhuin, on mun opettaja. | The woman I was talking to is my teacher.
+
+# jota | jota | word | pronoun | B1.1 | which, whom (partitive object)
+spoken: mitä
+ex: Bussi, jota odotamme, on myöhässä. | Se bussi, mitä me ootetaan, on myöhässä. | The bus we’re waiting for is late.
+> typed | Bussi, ___ odotamme, on myöhässä. | jota | joka
+no: jonka = *Odottaa* takes the partitive, and the pronoun follows that.
+no: mitä = Usual in speech. In writing a bus is a noun like any other and takes *joka*.
+no: joka = The bus is not the one waiting. It is the object of *odotamme*.
+rule: The case of the object is decided inside the relative clause: *odotamme bussia*, so *jota*.
+vs: bussi, jota odotamme | the bus we’re waiting for | bussi, jonka näimme | the bus we saw
+
+# jotka | jotka | word | pronoun | B1.1 | who, which, that (plural)
+nuance: The plural forms have *joi-*: *joita*, *joissa*, *joille*.
+ex: Ihmiset, jotka asuvat täällä, ovat mukavia. | Ne ihmiset, jotka asuu täällä, on mukavia. | The people who live here are nice.
+> typed | Ihmiset, ___ asuvat täällä, ovat mukavia. | jotka | joka
+no: joka = The noun is plural, so the pronoun is too.
+no: ketkä = This asks a question about several people.
+rule: *Joka* takes its number from the noun. Here *jotka* is also the subject, so its verb is plural: *asuvat*.
+vs: ihmiset, jotka asuvat täällä | the people who live here | ihminen, joka asuu täällä | the person who lives here
+
+# mika-lause | mikä | word | pronoun | B1.1 | which (pointing to a whole clause)
+nuance: English ‘which’ covers both jobs. In Finnish the pronoun itself tells which is meant.
+ex: Juna oli myöhässä, mikä harmitti minua. | Juna oli myöhässä, mikä harmitti mua. | The train was late, which annoyed me.
+> typed | Juna oli myöhässä, ___ harmitti minua. | mikä | - | The train was late, which annoyed me.
+no: joka = This would point to a noun. What annoyed me is the whole fact.
+no: mitä = It is the subject of *harmitti*, so it has the basic form.
+rule: When the pronoun sums up everything that was just said, it is *mikä*.
+vs: Hän osti auton, mikä oli järkevää. | Buying the car was sensible. | Hän osti auton, joka oli kallis. | The car was expensive.
+instruction: Type the missing word
+lemma: mikä
+> flip | Hän myi autonsa, mikä oli järkevää. | He or she sold the car, which was a sensible thing to do.
+rule: *Mikä* points to the selling. *Joka* would point to the car.
+vs: mikä oli järkevää | which was a sensible thing to do | joka oli vanha | which was old, about the car
+ex: Hän myi autonsa, mikä oli järkevää. | Se myi auton, mikä oli järkevää. | He or she sold the car, which was a sensible thing to do.
+
+# minka-takia | minkä takia | phrase | - | B1.1 | because of which; why
+nuance: *Minkä vuoksi* means the same and is more formal. As a question *minkä takia?* is ‘why?’.
+ex: Satoi, minkä takia jäimme kotiin. | Satoi, minkä takia me jäätiin kotiin. | It was raining, which is why we stayed at home.
+> typed | Satoi, ___ takia jäimme kotiin. | minkä | mikä
+no: jonka = This needs a noun to point to: *sade, jonka takia jäimme kotiin*.
+no: mitä = *Takia* takes the genitive.
+rule: The reason is the whole clause, so the pronoun is *mikä*, and *takia* puts it in the genitive.
+vs: minkä takia | because of which, a whole clause | jonka takia | because of which or whom, a noun
+
+# se-mita | se, mitä | phrase | - | B1.1 | what, the thing that
+nuance: The same goes for *kaikki, mitä*, ‘everything that’, and *jotain, mitä*, ‘something that’.
+ex: Tämä on juuri se, mitä odotin. | Tää on just se, mitä mä odotin. | This is exactly what I was waiting for.
+> typed | Tämä on juuri se, ___ odotin. | mitä | mikä | This is exactly what I was waiting for.
+no: jota = This would mean one particular thing or person already named: ‘the one I was waiting for’.
+no: mikä = It is the object of *odotin*, which takes the partitive.
+rule: After *se* that names nothing exact comes *mikä*, in the case its own verb asks for.
+vs: se, mitä odotin | what I was waiting for | bussi, jota odotin | the bus I was waiting for
+> flip | Tämä on parasta, mitä olen syönyt. | This is the best thing I’ve ever eaten.
+rule: A superlative with no noun is followed by *mikä*.
+vs: parasta, mitä olen syönyt | the best thing I’ve eaten | paras keitto, jota olen syönyt | the best soup I’ve eaten
+ex: Tämä on parasta, mitä olen syönyt. | Tää on parasta, mitä mä oon syöny. | This is the best thing I’ve ever eaten.

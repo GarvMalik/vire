@@ -1,0 +1,1066 @@
+{
+  "key": "fi.object.aspect",
+  "domain": "object",
+  "title": "What the object’s case says about the action",
+  "cefr": "B1.2",
+  "body": {
+    "idea": "English changes the verb to show whether an action is going on or complete: ‘I was cleaning’, ‘I cleaned’. Finnish leaves the verb alone and changes the object. The partitive says that the action is under way, stops short or only touches the thing. The total object says that it reaches its end. In the present that end is still ahead, so *siivoan keittiön* usually means ‘I’ll clean the kitchen’.",
+    "sections": [
+      {
+        "heading": "Under way or complete",
+        "text": "Take a verb whose action has an end built into it, such as cleaning, eating, writing or building, and either case is possible. Repeating the action changes nothing by itself: if the whole thing is dealt with every time, the object is total, as in *luen lehden joka aamu*.",
+        "examples": [
+          {
+            "standard": "Siivoan juuri keittiötä.",
+            "spoken": "Mä siivoon just keittiötä.",
+            "regional": null,
+            "gloss": "I’m cleaning the kitchen right now."
+          }
+        ],
+        "table": {
+          "caption": "One verb, two cases",
+          "columns": [
+            {
+              "title": "Partitive",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            },
+            {
+              "title": "Total",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Siivosin keittiö|tä.",
+              "I was cleaning the kitchen.",
+              "Siivosin keittiö|n.",
+              "I cleaned the kitchen."
+            ],
+            [
+              "Kirjoitan viesti|ä.",
+              "I’m writing a message.",
+              "Kirjoitan viesti|n.",
+              "I’ll write a message."
+            ],
+            [
+              "Söin keitto|a.",
+              "I ate some soup.",
+              "Söin keito|n.",
+              "I ate up the soup."
+            ],
+            [
+              "He rakensivat talo|a.",
+              "They were building a house.",
+              "He rakensivat talo|n.",
+              "They built a house."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Clues in the sentence",
+        "text": "Time is the best clue. A length of time in *-n* fits the partitive and tells how long it went on: *maalasin seinää tunnin*. The same time in *-ssa* fits the total object and tells how soon it was done: *maalasin seinän tunnissa*. *Parhaillaan*, and *juuri* with the present, mean ‘right now’ and point to the partitive. With the past *juuri* can also be ‘a moment ago’, and then the object is often total: *siivosin juuri keittiön*, ‘I’ve just cleaned the kitchen’. *Loppuun*, *valmiiksi* and *kokonaan* point to the total object, and so does any word for the state the thing ends up in: *maalasin oven valkoiseksi*.",
+        "examples": [
+          {
+            "standard": "Maalasin seinää tunnin.",
+            "spoken": "Mä maalasin seinää tunnin.",
+            "regional": null,
+            "gloss": "I spent an hour painting the wall."
+          },
+          {
+            "standard": "Maalasin seinän tunnissa.",
+            "spoken": "Mä maalasin seinän tunnissa.",
+            "regional": null,
+            "gloss": "I painted the wall in an hour."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "A little, or at",
+        "text": "With verbs of moving and changing, the partitive can mean ‘a bit’: *siirsin tuolia*. With *ampua* it separates shooting at something from bringing it down.",
+        "examples": [
+          {
+            "standard": "Voitko siirtää tuolia vähän?",
+            "spoken": "Voitsä siirtää tuolia vähän?",
+            "regional": null,
+            "gloss": "Could you move the chair a bit?"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Where the idea of an end does not help",
+        "text": "Some verbs take a total object although nothing is finished: *tietää*, *tuntea*, *muistaa*, *omistaa*. They grasp the thing as a whole. It is easiest to remember them as the opposite of the partitive verbs.",
+        "examples": [
+          {
+            "standard": "Muistan hänet hyvin.",
+            "spoken": "Mä muistan sen hyvin.",
+            "regional": null,
+            "gloss": "I remember him or her well."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.object.decision",
+        "why": "This chapter is step 3 seen from the side of meaning. A negative and a partitive verb still come first."
+      },
+      {
+        "key": "fi.object.partitive-verbs",
+        "why": "With *odottaa* or *rakastaa* the case says nothing about progress, because it is always partitive unless a result is added."
+      },
+      {
+        "key": "fi.verbs.future",
+        "why": "There is no future tense. The total object is one of the signs that the future is meant."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.object.aspect.kesken",
+      "kind": "concept",
+      "lemma": "siivota",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Under way: partitive",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Siivoan juuri keittiötä.",
+            "spoken": "Mä siivoon just keittiötä.",
+            "regional": null,
+            "gloss": "I’m cleaning the kitchen right now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Siivoan juuri ___.",
+            "cue": "keittiö",
+            "gloss": "I’m cleaning the kitchen right now."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keittiötä",
+            "accept": [
+              "keittiötä"
+            ],
+            "reject": [
+              {
+                "text": "keittiön",
+                "reason": "This would promise a clean kitchen. *Juuri* says that you are in the middle of it."
+              }
+            ],
+            "lemma": "keittiö",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*keittiö*, partitive",
+            "note": {
+              "text": "The cleaning has not reached its end, so the object is in the partitive.",
+              "contrast": {
+                "a": "Siivoan keittiötä.",
+                "aGloss": "I’m cleaning the kitchen.",
+                "b": "Siivoan keittiön.",
+                "bGloss": "I’ll clean the kitchen."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siivoan juuri keittiötä.",
+                "spoken": "Mä siivoon just keittiötä.",
+                "regional": null,
+                "gloss": "I’m cleaning the kitchen right now."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Siivosin keittiön.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I cleaned the kitchen (and it is done).",
+            "accept": [
+              "I cleaned the kitchen (and it is done)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The total object carries the result. *Siivosin keittiötä* leaves open whether it ever got clean.",
+              "contrast": {
+                "a": "Siivosin keittiön.",
+                "aGloss": "I cleaned the kitchen.",
+                "b": "Siivosin keittiötä.",
+                "bGloss": "I was cleaning the kitchen."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Siivosin keittiön.",
+                "spoken": "Mä siivosin keittiön.",
+                "regional": null,
+                "gloss": "I cleaned the kitchen."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.tuleva",
+      "kind": "concept",
+      "lemma": "raportti",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "Present and total object: the end is ahead",
+      "detail": {
+        "nuance": "With no time word at all, *kirjoitan raportin* is heard as a plan or a promise.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirjoitan raportin huomenna.",
+            "spoken": "Mä kirjotan raportin huomenna.",
+            "regional": null,
+            "gloss": "I’ll get the report written tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirjoitan ___ huomenna.",
+            "cue": "raportti",
+            "gloss": "I’ll get the report written tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "raportin",
+            "accept": [
+              "raportin"
+            ],
+            "reject": [
+              {
+                "text": "raporttia",
+                "reason": "Good Finnish for ‘I’ll be working on the report’. The gloss promises that it gets written."
+              }
+            ],
+            "lemma": "raportti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*raportti*, total object *-n*",
+            "note": {
+              "text": "The present tense with a total object looks forward to the finished thing.",
+              "contrast": {
+                "a": "Kirjoitan raportin.",
+                "aGloss": "I’ll write the report.",
+                "b": "Kirjoitan raporttia.",
+                "bGloss": "I’m writing the report."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirjoitan raportin huomenna.",
+                "spoken": "Mä kirjotan raportin huomenna.",
+                "regional": null,
+                "gloss": "I’ll get the report written tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Syön keiton loppuun.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’ll finish the soup.",
+            "accept": [
+              "I’ll finish the soup."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Loppuun* names the end, so the object is total and the sentence looks ahead.",
+              "contrast": {
+                "a": "Syön keiton loppuun.",
+                "aGloss": "I’ll finish the soup.",
+                "b": "Syön keittoa.",
+                "bGloss": "I’m having soup."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syön keiton loppuun.",
+                "spoken": "Mä syön keiton loppuun.",
+                "regional": null,
+                "gloss": "I’ll finish the soup."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.tunnin-tunnissa",
+      "kind": "concept",
+      "lemma": "tunnin, tunnissa",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "For an hour, in an hour",
+      "detail": {
+        "nuance": "The same pair works with every measure of time: *viikon* and *viikossa*, *vuoden* and *vuodessa*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maalasin seinää tunnin.",
+            "spoken": "Mä maalasin seinää tunnin.",
+            "regional": null,
+            "gloss": "I spent an hour painting the wall."
+          },
+          {
+            "standard": "Maalasin seinän tunnissa.",
+            "spoken": "Mä maalasin seinän tunnissa.",
+            "regional": null,
+            "gloss": "I painted the wall in an hour."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maalasin ___ tunnin.",
+            "cue": "seinä",
+            "gloss": "I spent an hour painting the wall."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seinää",
+            "accept": [
+              "seinää"
+            ],
+            "reject": [
+              {
+                "text": "seinän",
+                "reason": "This goes with *tunnissa*: the whole wall was done within the hour."
+              }
+            ],
+            "lemma": "seinä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*seinä*, partitive",
+            "note": {
+              "text": "*Tunnin* tells how long the painting went on, not how far it got, so the wall is in the partitive.",
+              "contrast": {
+                "a": "Maalasin seinää tunnin.",
+                "aGloss": "I spent an hour painting the wall.",
+                "b": "Maalasin seinän tunnissa.",
+                "bGloss": "I painted the wall in an hour."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maalasin seinää tunnin.",
+                "spoken": "Mä maalasin seinää tunnin.",
+                "regional": null,
+                "gloss": "I spent an hour painting the wall."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maalasin seinän ___.",
+            "cue": "tunti",
+            "gloss": "I painted the wall in an hour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnissa",
+            "accept": [
+              "tunnissa"
+            ],
+            "reject": [
+              {
+                "text": "tunnin",
+                "reason": "This tells how long you went on, and goes with *seinää*."
+              },
+              {
+                "text": "tunniksi",
+                "reason": "This would set a time planned in advance, as in *lähden tunniksi*, ‘I’m going out for an hour’."
+              }
+            ],
+            "lemma": "tunti",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tunti*, inessive",
+            "note": {
+              "text": "The time within which something gets done takes *-ssa* or *-ssä*.",
+              "contrast": {
+                "a": "tunnissa",
+                "aGloss": "in an hour, done",
+                "b": "tunnin",
+                "bGloss": "for an hour, going on"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maalasin seinän tunnissa.",
+                "spoken": "Mä maalasin seinän tunnissa.",
+                "regional": null,
+                "gloss": "I painted the wall in an hour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.loppuun",
+      "kind": "word",
+      "lemma": "loppuun",
+      "pos": "adverb",
+      "cefr": "B1.2",
+      "gloss": "to the end, up",
+      "detail": {
+        "nuance": "The illative of *loppu*, ‘end’. *Kahvi on loppu* means that the coffee has run out.",
+        "spoken": "loppuun",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Katsoimme elokuvan loppuun.",
+            "spoken": "Me katottiin leffa loppuun.",
+            "regional": null,
+            "gloss": "We watched the film to the end."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Katsoimme ___ loppuun.",
+            "cue": "elokuva",
+            "gloss": "We watched the film to the end."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "elokuvan",
+            "accept": [
+              "elokuvan"
+            ],
+            "reject": [
+              {
+                "text": "elokuvaa",
+                "reason": "*Loppuun* says that the end was reached, so in a positive sentence the object is total."
+              }
+            ],
+            "lemma": "elokuva",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*elokuva*, total object *-n*",
+            "note": {
+              "text": "A word that names the end point makes the object total, even with a verb such as *katsoa*. A negative still takes the partitive: *emme katsoneet elokuvaa loppuun*.",
+              "contrast": {
+                "a": "Katsoimme elokuvan loppuun.",
+                "aGloss": "We watched the film to the end.",
+                "b": "Katsoimme elokuvaa.",
+                "bGloss": "We were watching a film."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Katsoimme elokuvan loppuun.",
+                "spoken": "Me katottiin leffa loppuun.",
+                "regional": null,
+                "gloss": "We watched the film to the end."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.valkoiseksi",
+      "kind": "concept",
+      "lemma": "valkoinen",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "The state it ends up in",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Maalasin oven valkoiseksi.",
+            "spoken": "Mä maalasin oven valkoseks.",
+            "regional": null,
+            "gloss": "I painted the door white."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Maalasin ___ valkoiseksi.",
+            "cue": "ovi",
+            "gloss": "I painted the door white."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oven",
+            "accept": [
+              "oven"
+            ],
+            "reject": [
+              {
+                "text": "ovea",
+                "reason": "The door ends up white. With the result named, the object is total."
+              },
+              {
+                "text": "ovi",
+                "reason": "The verb has a subject, so the bare form does not fit. It would after *maalaa!*"
+              }
+            ],
+            "lemma": "ovi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ovi*, total object *-n*",
+            "note": {
+              "text": "*-Ksi* tells what the door turned into, so the action reached its end.",
+              "contrast": {
+                "a": "Maalasin oven valkoiseksi.",
+                "aGloss": "I painted the door white.",
+                "b": "Maalasin ovea.",
+                "bGloss": "I was painting the door."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maalasin oven valkoiseksi.",
+                "spoken": "Mä maalasin oven valkoseks.",
+                "regional": null,
+                "gloss": "I painted the door white."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.vahan",
+      "kind": "concept",
+      "lemma": "siirtää",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "A bit: partitive of degree",
+      "detail": {
+        "nuance": "The same with *nostaa*, *lyhentää*, *avata* and other verbs of moving or changing.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voitko siirtää tuolia vähän?",
+            "spoken": "Voitsä siirtää tuolia vähän?",
+            "regional": null,
+            "gloss": "Could you move the chair a bit?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voitko siirtää ___ vähän?",
+            "cue": "tuoli",
+            "gloss": "Could you move the chair a bit?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuolia",
+            "accept": [
+              "tuolia"
+            ],
+            "reject": [
+              {
+                "text": "tuolin",
+                "reason": "This suits a move to a new place: *siirrä tuoli ikkunan viereen*. With *vähän* the partitive is the usual choice."
+              }
+            ],
+            "lemma": "tuoli",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tuoli*, partitive",
+            "note": {
+              "text": "A small change could always be continued, so it counts as open, and the object is in the partitive.",
+              "contrast": {
+                "a": "Siirsin tuolia vähän.",
+                "aGloss": "I moved the chair a bit.",
+                "b": "Siirsin tuolin keittiöön.",
+                "bGloss": "I moved the chair to the kitchen."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voitko siirtää tuolia vähän?",
+                "spoken": "Voitsä siirtää tuolia vähän?",
+                "regional": null,
+                "gloss": "Could you move the chair a bit?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.muistaa",
+      "kind": "word",
+      "lemma": "muistaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to remember",
+      "detail": {
+        "nuance": "‘Don’t forget to’ is *muista* with the A infinitive: *muista ostaa maitoa*.",
+        "spoken": "muistaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "muistan"
+          },
+          {
+            "label": "I, past",
+            "form": "muistin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Muistan hänet hyvin.",
+            "spoken": "Mä muistan sen hyvin.",
+            "regional": null,
+            "gloss": "I remember him or her well."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muistan ___ hyvin.",
+            "cue": "hän",
+            "gloss": "I remember him or her well."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hänet",
+            "accept": [
+              "hänet"
+            ],
+            "reject": [
+              {
+                "text": "häntä",
+                "reason": "Remembering is not measured by an end. This verb takes the total object."
+              },
+              {
+                "text": "hänen",
+                "reason": "This is ‘his’ or ‘her’. A person as a total object has *-t*."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "kohdanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, accusative *-t*",
+            "note": {
+              "text": "*Muistaa*, *tietää*, *tuntea* and *omistaa* take the total object although they name states.",
+              "contrast": {
+                "a": "Muistan hänet.",
+                "aGloss": "I remember him or her.",
+                "b": "Ajattelen häntä.",
+                "bGloss": "I’m thinking about him or her."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Muistan hänet hyvin.",
+                "spoken": "Mä muistan sen hyvin.",
+                "regional": null,
+                "gloss": "I remember him or her well."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tunnetko hänet?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do you know him or her?",
+            "accept": [
+              "Do you know him or her?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tuntea* with a total object is knowing a person.",
+              "contrast": {
+                "a": "Tunnetko hänet?",
+                "aGloss": "Do you know him or her?",
+                "b": "Tiedätkö vastauksen?",
+                "bGloss": "Do you know the answer?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tunnetko hänet?",
+                "spoken": "Tunnetsä sen?",
+                "regional": null,
+                "gloss": "Do you know him or her?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.joka-aamu",
+      "kind": "concept",
+      "lemma": "lehti",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "Repeated, but whole each time",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Luen koko lehden joka aamu.",
+            "spoken": "Mä luen koko lehden joka aamu.",
+            "regional": null,
+            "gloss": "I read the whole paper every morning."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Luen koko ___ joka aamu.",
+            "cue": "lehti",
+            "gloss": "I read the whole paper every morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lehden",
+            "accept": [
+              "lehden"
+            ],
+            "reject": [
+              {
+                "text": "lehteä",
+                "reason": "Without *koko* this is good Finnish for reading some of it. *Koko* says that nothing is left out."
+              },
+              {
+                "text": "lehti",
+                "reason": "The verb has a subject, so the total object takes *-n*."
+              }
+            ],
+            "lemma": "lehti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lehti*, total object *-n*",
+            "note": {
+              "text": "What counts is whether each reading is complete, not how many there are.",
+              "contrast": {
+                "a": "Luen koko lehden joka aamu.",
+                "aGloss": "I read the whole paper every morning.",
+                "b": "Luen lehteä joka aamu.",
+                "bGloss": "I read the paper for a while every morning."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luen koko lehden joka aamu.",
+                "spoken": "Mä luen koko lehden joka aamu.",
+                "regional": null,
+                "gloss": "I read the whole paper every morning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.aspect.ampua",
+      "kind": "word",
+      "lemma": "ampua",
+      "pos": "verb, type 1",
+      "cefr": "B1.2",
+      "gloss": "to shoot",
+      "detail": {
+        "nuance": "The classic pair in Finnish grammars. The case decides the fate of the bear.",
+        "spoken": "ampua",
+        "forms": [
+          {
+            "label": "he or she",
+            "form": "ampuu"
+          },
+          {
+            "label": "he or she, past",
+            "form": "ampui"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Metsästäjä ampui karhua.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The hunter shot at the bear."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Metsästäjä ampui ___, mutta ei osunut.",
+            "cue": "karhu",
+            "gloss": "The hunter shot at the bear but missed."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "karhua",
+            "accept": [
+              "karhua"
+            ],
+            "reject": [
+              {
+                "text": "karhun",
+                "reason": "This would mean that the bear was shot dead, which the rest of the sentence denies."
+              }
+            ],
+            "lemma": "karhu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*karhu*, partitive",
+            "note": {
+              "text": "The shot did not reach its result, so the bear is in the partitive.",
+              "contrast": {
+                "a": "ampui karhua",
+                "aGloss": "shot at the bear",
+                "b": "ampui karhun",
+                "bGloss": "shot the bear dead"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Metsästäjä ampui karhua, mutta ei osunut.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The hunter shot at the bear but missed."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Metsästäjä ampui karhua.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The hunter shot at the bear.",
+            "accept": [
+              "The hunter shot at the bear."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The partitive says that the shot was aimed at the bear, not that it brought the bear down.",
+              "contrast": {
+                "a": "Metsästäjä ampui karhua.",
+                "aGloss": "The hunter shot at the bear.",
+                "b": "Metsästäjä ampui karhun.",
+                "bGloss": "The hunter shot the bear dead."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Metsästäjä ampui karhua.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The hunter shot at the bear."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

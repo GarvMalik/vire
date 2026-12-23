@@ -1,0 +1,1130 @@
+{
+  "key": "fi.sounds.length",
+  "domain": "sounds",
+  "title": "Vowel and consonant length",
+  "cefr": "A1.1",
+  "body": {
+    "idea": "In Finnish, how long a sound lasts is part of which word it is, as much as which sound it is. *Tuli*, *tuuli* and *tulli* are three unrelated words. Length is written as it is heard, with one letter or two, and it has nothing to do with stress, which stays on the first syllable.",
+    "sections": [
+      {
+        "heading": "Two lengths, set separately",
+        "text": "Vowels and consonants each come short or long, and the two are chosen independently. Writing shows it directly: one letter is short, two letters are long. There is almost nothing else to learn for reading. The exceptions are *ng*, a long sound in words like *kengät*, and the lengthening at some word boundaries, which is not written.",
+        "examples": [
+          {
+            "standard": "Tuuli sammutti tulen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The wind put out the fire."
+          }
+        ],
+        "table": {
+          "caption": "One frame, different lengths",
+          "columns": [
+            {
+              "title": "Word",
+              "lang": "fi"
+            },
+            {
+              "title": "Vowel",
+              "lang": "en"
+            },
+            {
+              "title": "Consonant",
+              "lang": "en"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "tuli",
+              "short",
+              "short",
+              "fire"
+            ],
+            [
+              "tuuli",
+              "long",
+              "short",
+              "wind"
+            ],
+            [
+              "tulli",
+              "short",
+              "long",
+              "customs"
+            ],
+            [
+              "tuulla",
+              "long",
+              "long",
+              "to be windy"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Length is not stress",
+        "text": "Stress falls on the first syllable of every word, whatever the lengths are. A long vowel later in the word is held long without getting stress, as in *tapaan*. English speakers tend to shorten it there, or to move the stress onto it.",
+        "examples": [
+          {
+            "standard": "Tapaan hänet huomenna.",
+            "spoken": "Mä tapaan sen huomenna.",
+            "regional": null,
+            "gloss": "I’ll meet him or her tomorrow."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Length can change inside one word",
+        "text": "Gradation shortens a long *kk*, *pp* or *tt* when the syllable closes: *matto*, *maton*. So the length you hear depends on the form: *maton* is still the rug, although it begins like *mato*, the worm.",
+        "examples": [
+          {
+            "standard": "Matto on uusi.",
+            "spoken": "Matto on uus.",
+            "regional": null,
+            "gloss": "The rug is new."
+          },
+          {
+            "standard": "Maton väri on kaunis.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The colour of the rug is beautiful."
+          }
+        ],
+        "table": {
+          "caption": "The long consonant before and after gradation",
+          "columns": [
+            {
+              "title": "Basic form",
+              "lang": "fi"
+            },
+            {
+              "title": "Genitive",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "matto",
+              "mato|n",
+              "rug"
+            ],
+            [
+              "mato",
+              "mado|n",
+              "worm"
+            ],
+            [
+              "kukka",
+              "kuka|n",
+              "flower"
+            ],
+            [
+              "takki",
+              "taki|n",
+              "coat"
+            ]
+          ]
+        }
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.grammatical-length",
+        "why": "There the added length is an ending, such as the illative *taloon*. Here it belongs to the word itself."
+      },
+      {
+        "key": "fi.sounds.boundary",
+        "why": "There a consonant sounds long across two words although one letter is written."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.length.tuli",
+      "kind": "word",
+      "lemma": "tuli",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "fire",
+      "detail": {
+        "nuance": "Also the past tense of *tulla*: *hän tuli* means ‘he or she came’.",
+        "spoken": "tuli",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tulen"
+          },
+          {
+            "label": "partitive",
+            "form": "tulta"
+          },
+          {
+            "label": "illative",
+            "form": "tuleen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Takassa on tuli.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is a fire in the fireplace."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Takassa on ___.",
+            "cue": null,
+            "gloss": "There is a fire in the fireplace."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuli",
+            "accept": [
+              "tuli",
+              "tulta"
+            ],
+            "reject": [
+              {
+                "text": "tuuli",
+                "reason": "With a long *uu* this is the wind."
+              },
+              {
+                "text": "tulli",
+                "reason": "With a long *ll* this is customs."
+              }
+            ],
+            "lemma": "tuli",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*tuli*, short vowel, short consonant",
+            "note": {
+              "text": "One short *u* and one short *l*. Making either of them long gives a different word.",
+              "contrast": {
+                "a": "tuli",
+                "aGloss": "fire",
+                "b": "tuuli",
+                "bGloss": "wind"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Takassa on tuli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a fire in the fireplace."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tuli",
+              "tuuli",
+              "tulli"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuli",
+            "accept": [
+              "tuli"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "One short *u* and one short *l*. Making either of them long gives a different word.",
+              "contrast": {
+                "a": "tuli",
+                "aGloss": "fire",
+                "b": "tuuli",
+                "bGloss": "wind"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Takassa on tuli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a fire in the fireplace."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.tuuli",
+      "kind": "word",
+      "lemma": "tuuli",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "wind",
+      "detail": {
+        "nuance": null,
+        "spoken": "tuuli",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tuulen"
+          },
+          {
+            "label": "partitive",
+            "form": "tuulta"
+          },
+          {
+            "label": "illative",
+            "form": "tuuleen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ulkona on kova tuuli.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is a strong wind outside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Ulkona on kova ___.",
+            "cue": null,
+            "gloss": "There is a strong wind outside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuuli",
+            "accept": [
+              "tuuli"
+            ],
+            "reject": [
+              {
+                "text": "tuli",
+                "reason": "With a short *u* this is a fire."
+              },
+              {
+                "text": "tulli",
+                "reason": "This has the long sound in the consonant. It means customs."
+              }
+            ],
+            "lemma": "tuuli",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*tuuli*, long vowel",
+            "note": {
+              "text": "A long *uu* lasts clearly longer than *u*. The quality of the sound stays the same.",
+              "contrast": {
+                "a": "tuuli",
+                "aGloss": "wind",
+                "b": "tuli",
+                "bGloss": "fire"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ulkona on kova tuuli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a strong wind outside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.tulli",
+      "kind": "word",
+      "lemma": "tulli",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "customs",
+      "detail": {
+        "nuance": "The border authority and also the duty it charges.",
+        "spoken": "tulli",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tullin"
+          },
+          {
+            "label": "partitive",
+            "form": "tullia"
+          },
+          {
+            "label": "illative",
+            "form": "tulliin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Paketti on tullissa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The parcel is held at customs."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Paketti on ___.",
+            "cue": null,
+            "gloss": "The parcel is held at customs."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tullissa",
+            "accept": [
+              "tullissa"
+            ],
+            "reject": [
+              {
+                "text": "tulissa",
+                "reason": "With one *l* this belongs to *tuli*, fire: ‘in the fires’."
+              },
+              {
+                "text": "tullessa",
+                "reason": "This is a form of the verb *tulla*: while coming."
+              }
+            ],
+            "lemma": "tulli",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tulli*, inessive",
+            "note": {
+              "text": "A long *ll* lasts longer than a single *l*. The vowel before it stays short.",
+              "contrast": {
+                "a": "tulli",
+                "aGloss": "customs",
+                "b": "tuli",
+                "bGloss": "fire"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Paketti on tullissa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The parcel is held at customs."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tulli",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "customs",
+            "accept": [
+              "customs"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A long *ll* lasts longer than a single *l*. The vowel before it stays short.",
+              "contrast": {
+                "a": "tulli",
+                "aGloss": "customs",
+                "b": "tuli",
+                "bGloss": "fire"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Paketti on tullissa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The parcel is held at customs."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.kukka",
+      "kind": "word",
+      "lemma": "kukka",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "flower",
+      "detail": {
+        "nuance": "Compare *kuka*, ‘who’. Only the length of the *k* separates them.",
+        "spoken": "kukka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kukan"
+          },
+          {
+            "label": "partitive",
+            "form": "kukkaa"
+          },
+          {
+            "label": "illative",
+            "form": "kukkaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maljakossa on punainen kukka.",
+            "spoken": "Maljakossa on punanen kukka.",
+            "regional": null,
+            "gloss": "There is a red flower in the vase."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kuka",
+              "kukka"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kukka",
+            "accept": [
+              "kukka"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In *kukka* the back of the tongue closes for the *k* and stays there for a moment before letting go. In *kuka* it lets go at once.",
+              "contrast": {
+                "a": "kuka",
+                "aGloss": "who",
+                "b": "kukka",
+                "bGloss": "flower"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä kukka on kaunis.",
+                "spoken": "Tää kukka on kaunis.",
+                "regional": null,
+                "gloss": "This flower is beautiful."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Maljakossa on punainen ___.",
+            "cue": null,
+            "gloss": "There is a red flower in the vase."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kukka",
+            "accept": [
+              "kukka"
+            ],
+            "reject": [
+              {
+                "text": "kuka",
+                "reason": "With one *k* this asks ‘who’."
+              }
+            ],
+            "lemma": "kukka",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kukka*, long *kk*",
+            "note": {
+              "text": "A long stop such as *kk* is heard as a short silence inside the word.",
+              "contrast": {
+                "a": "kukka",
+                "aGloss": "flower",
+                "b": "kuka",
+                "bGloss": "who"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Maljakossa on punainen kukka.",
+                "spoken": "Maljakossa on punanen kukka.",
+                "regional": null,
+                "gloss": "There is a red flower in the vase."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.matto",
+      "kind": "word",
+      "lemma": "matto",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "rug, mat",
+      "detail": {
+        "nuance": "*Mato* is a worm. Gradation moves both words, *matolla* from *matto* and *madolla* from *mato*, so the pair stays distinct.",
+        "spoken": "matto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maton"
+          },
+          {
+            "label": "partitive",
+            "form": "mattoa"
+          },
+          {
+            "label": "illative",
+            "form": "mattoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kissa nukkuu matolla.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The cat is sleeping on the rug."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Kissa nukkuu ___.",
+            "cue": null,
+            "gloss": "The cat is sleeping on the rug."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "matolla",
+            "accept": [
+              "matolla"
+            ],
+            "reject": [
+              {
+                "text": "matto",
+                "reason": "This is the basic form. ‘On the rug’ needs *-lla*."
+              },
+              {
+                "text": "madolla",
+                "reason": "This is ‘with the worm’ or ‘on the worm’, from *mato*."
+              }
+            ],
+            "lemma": "matto",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*matto*, adessive, *tt→t*",
+            "note": {
+              "text": "The ending closes the syllable, so the long *tt* of *matto* shortens to *t*. The word still means the rug.",
+              "contrast": {
+                "a": "matto : matolla",
+                "aGloss": "rug",
+                "b": "mato : madolla",
+                "bGloss": "worm",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kissa nukkuu matolla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The cat is sleeping on the rug."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "mato",
+              "matto"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "matto",
+            "accept": [
+              "matto"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Listen for the held *tt*.",
+              "contrast": {
+                "a": "matto",
+                "aGloss": "rug",
+                "b": "mato",
+                "bGloss": "worm"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Matto on lattialla.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The rug is on the floor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.tapaan",
+      "kind": "sentence",
+      "lemma": "tavata",
+      "pos": "verb",
+      "cefr": "A1.2",
+      "gloss": "I meet; compare tapan, I kill",
+      "detail": {
+        "nuance": "The pair differs only in the last vowel. *Tapaan* comes from *tavata*, ‘to meet’, and *tapan* from *tappaa*, ‘to kill’.",
+        "spoken": "tavata",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tapaan hänet huomenna.",
+            "spoken": "Mä tapaan sen huomenna.",
+            "regional": null,
+            "gloss": "I’ll meet him or her tomorrow."
+          },
+          {
+            "standard": "Tapan aikaa.",
+            "spoken": "Mä tapan aikaa.",
+            "regional": null,
+            "gloss": "I’m killing time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ hänet huomenna.",
+            "cue": "tavata",
+            "gloss": "I’ll meet him or her tomorrow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tapaan",
+            "accept": [
+              "tapaan"
+            ],
+            "reject": [
+              {
+                "text": "tapan",
+                "reason": "With a short *a* this is from *tappaa*: I kill."
+              }
+            ],
+            "lemma": "tavata",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tavata*, I, present",
+            "note": {
+              "text": "The long *aa* is in the second syllable, which has no stress. It is still held long.",
+              "contrast": {
+                "a": "Tapaan hänet.",
+                "aGloss": "I’ll meet him or her.",
+                "b": "Tapan aikaa.",
+                "bGloss": "I’m killing time."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tapaan hänet huomenna.",
+                "spoken": "Mä tapaan sen huomenna.",
+                "regional": null,
+                "gloss": "I’ll meet him or her tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.sataa",
+      "kind": "word",
+      "lemma": "sataa",
+      "pos": "verb",
+      "cefr": "A1.1",
+      "gloss": "to rain; compare sata, a hundred",
+      "detail": {
+        "nuance": "Weather verbs have no subject. *Sataa* alone means ‘it is raining’.",
+        "spoken": "sataa",
+        "forms": [
+          {
+            "label": "it, past",
+            "form": "satoi"
+          },
+          {
+            "label": "it, perfect",
+            "form": "on satanut"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ulkona sataa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s raining outside."
+          },
+          {
+            "standard": "Se maksaa sata euroa.",
+            "spoken": "Se maksaa sata euroo.",
+            "regional": null,
+            "gloss": "It costs a hundred euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ulkona ___.",
+            "cue": null,
+            "gloss": "It’s raining outside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sataa",
+            "accept": [
+              "sataa"
+            ],
+            "reject": [
+              {
+                "text": "sata",
+                "reason": "With a short *a* this is the number 100."
+              }
+            ],
+            "lemma": "sataa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*sataa*, it, present",
+            "note": {
+              "text": "A long vowel at the end of a word is as long as anywhere else.",
+              "contrast": {
+                "a": "Ulkona sataa.",
+                "aGloss": "It’s raining outside.",
+                "b": "sata euroa",
+                "bGloss": "a hundred euros"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ulkona sataa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s raining outside."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se maksaa sata euroa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It costs a hundred euros.",
+            "accept": [
+              "It costs a hundred euros."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sata* is a hundred and ends in a short vowel. *Sataa* is ‘it rains’.",
+              "contrast": {
+                "a": "sata",
+                "aGloss": "a hundred",
+                "b": "sataa",
+                "bGloss": "it rains"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se maksaa sata euroa.",
+                "spoken": "Se maksaa sata euroo.",
+                "regional": null,
+                "gloss": "It costs a hundred euros."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.mutta",
+      "kind": "word",
+      "lemma": "mutta",
+      "pos": "conjunction",
+      "cefr": "A1.1",
+      "gloss": "but; compare muta, mud, and muuta, else",
+      "detail": {
+        "nuance": "Three words that differ only in length: *muta* mud, *mutta* but, *muuta* something else.",
+        "spoken": "mut",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluaisin tulla, mutta en ehdi.",
+            "spoken": "Mä haluisin tulla, mut en ehi.",
+            "regional": null,
+            "gloss": "I’d like to come, but I don’t have time."
+          },
+          {
+            "standard": "Haluatko jotain muuta?",
+            "spoken": "Haluutsä jotain muuta?",
+            "regional": null,
+            "gloss": "Would you like anything else?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Haluaisin tulla, ___ en ehdi.",
+            "cue": null,
+            "gloss": "I’d like to come, but I don’t have time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mutta",
+            "accept": [
+              "mutta"
+            ],
+            "reject": [
+              {
+                "text": "muta",
+                "reason": "This is mud."
+              },
+              {
+                "text": "muuta",
+                "reason": "With a long *uu* and a single *t* this means ‘something else’."
+              },
+              {
+                "text": "mut",
+                "reason": "The spoken form of *mutta*. This sentence is standard."
+              }
+            ],
+            "lemma": "mutta",
+            "features": {},
+            "form": "*mutta*, long *tt*",
+            "note": {
+              "text": "*Mutta* joins two clauses. It has a long *tt* and a short *u*.",
+              "contrast": {
+                "a": "mutta",
+                "aGloss": "but",
+                "b": "muuta",
+                "bGloss": "something else"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluaisin tulla, mutta en ehdi.",
+                "spoken": "Mä haluisin tulla, mut en ehi.",
+                "regional": null,
+                "gloss": "I’d like to come, but I don’t have time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Haluatko jotain muuta?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Would you like anything else?",
+            "accept": [
+              "Would you like anything else?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Muuta* is the partitive of *muu*, ‘other’.",
+              "contrast": {
+                "a": "muuta",
+                "aGloss": "else",
+                "b": "muta",
+                "bGloss": "mud"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluatko jotain muuta?",
+                "spoken": "Haluutsä jotain muuta?",
+                "regional": null,
+                "gloss": "Would you like anything else?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

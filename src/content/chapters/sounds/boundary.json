@@ -1,0 +1,902 @@
+{
+  "key": "fi.sounds.boundary",
+  "domain": "sounds",
+  "title": "Boundary gemination",
+  "cefr": "B1.1",
+  "body": {
+    "idea": "*Tule tänne* sounds as if it were written *tulet tänne* with one long *t* across the gap. After certain words the first consonant of the next word is said long, and the spelling never shows it. This is boundary gemination, *rajageminaatio*. It follows from the form of the first word, so you can learn where to expect it. Nobody will misunderstand you without it, but it explains much of what you seem to hear wrongly.",
+    "sections": [
+      {
+        "heading": "Where it happens",
+        "text": "These forms once ended in a consonant, mostly *k* or *h*. The consonant is gone, but its place is still filled: by the first consonant of whatever comes next. If the next word begins with a vowel, many speakers make a small catch in the throat instead.",
+        "examples": [
+          {
+            "standard": "Ota kahvia!",
+            "spoken": "Ota kahvii!",
+            "regional": null,
+            "gloss": "Have some coffee!"
+          }
+        ],
+        "table": {
+          "caption": "Words that cause it",
+          "columns": [
+            {
+              "title": "First word",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            },
+            {
+              "title": "What you hear",
+              "lang": "en"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "command to one person",
+              "Tule tänne!",
+              "long t",
+              "Come here!"
+            ],
+            [
+              "verb after ei",
+              "En mene sinne.",
+              "long s",
+              "I’m not going there."
+            ],
+            [
+              "basic form of the verb",
+              "Haluan nähdä sen.",
+              "long s",
+              "I want to see it."
+            ],
+            [
+              "noun or adjective in -e",
+              "Perhe tulee.",
+              "long t",
+              "The family is coming."
+            ],
+            [
+              "form in -lle",
+              "Kerro minulle kaikki.",
+              "long k",
+              "Tell me everything."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Where it does not",
+        "text": "Most words leave the next one alone: a noun such as *talo*, a form such as *hän tulee*, a question word such as *mikä*. So *tule tänne* has a long *t* and *hän tulee tänne* a short one. Some words in *-e* go their own way: *itse* can cause it, *kolme* varies from speaker to speaker, and *nalle*, a teddy bear, has no effect.",
+        "examples": [
+          {
+            "standard": "Hän tulee tänne.",
+            "spoken": "Se tulee tänne.",
+            "regional": null,
+            "gloss": "He or she is coming here."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Inside one written word",
+        "text": "Compounds and particles are two pieces in one word, and the same thing happens at the seam. *Tervetuloa* is said with a long *t* and *tulepa* with a long *p*. Finns themselves sometimes misspell such words with two letters.",
+        "examples": [
+          {
+            "standard": "Tervetuloa meille!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Welcome to our home!"
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "How far you can rely on it",
+        "text": "It is strong and regular in much of the country, but not everywhere, and after *-lle* and some other forms people vary. Speakers do it without thinking about it. Learn to expect it when you listen. In your own speech, begin with commands and with *en ole*, *en mene*.",
+        "examples": [
+          {
+            "standard": "Mene kotiin!",
+            "spoken": "Mee kotiin!",
+            "regional": null,
+            "gloss": "Go home!"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.length",
+        "why": "There a long consonant is written with two letters and separates words. Here it is not written and separates nothing."
+      },
+      {
+        "key": "fi.sounds.grammatical-length",
+        "why": "That length is an ending and is always written."
+      },
+      {
+        "key": "fi.verbs.imperative",
+        "why": "The command to one person, *tule*, *mene*, is the clearest place to hear it."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.boundary.tule-tanne",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "after a command",
+      "detail": {
+        "nuance": "In negative commands it comes after the last part: *älä mene sinne* has a long *s*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tule tänne!",
+            "spoken": "Tuu tänne!",
+            "regional": null,
+            "gloss": "Come here!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tänne!",
+            "cue": "tulla, sinä",
+            "gloss": "Come here!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tule",
+            "accept": [
+              "tule"
+            ],
+            "reject": [
+              {
+                "text": "tulet",
+                "reason": "This is how it may sound, but *tulet* is ‘you come’. The long *t* belongs to the next word and is not written."
+              },
+              {
+                "text": "tulee",
+                "reason": "This is ‘he or she comes’. A command has a short *e*."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "MOOD": "imperative"
+            },
+            "form": "*tulla*, you, imperative",
+            "note": {
+              "text": "After a command to one person the next consonant is long. You hear a *t* before the gap, and you write only *tule*.",
+              "contrast": {
+                "a": "Tule tänne!",
+                "aGloss": "Come here!",
+                "b": "Sinä tulet tänne.",
+                "bGloss": "You’re coming here."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule tänne!",
+                "spoken": "Tuu tänne!",
+                "regional": null,
+                "gloss": "Come here!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the length",
+            "text": "In *Hän tulee tänne*, how is the first *t* of *tänne* said?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Long",
+              "Short"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Short",
+            "accept": [
+              "Short"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tulee* is not a command. It ends in a vowel and always has, so nothing carries over.",
+              "contrast": {
+                "a": "Tule tänne!",
+                "aGloss": "long t",
+                "b": "Hän tulee tänne.",
+                "bGloss": "short t",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän tulee tänne.",
+                "spoken": "Se tulee tänne.",
+                "regional": null,
+                "gloss": "He or she is coming here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.en-mene",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "after the verb with ei",
+      "detail": {
+        "nuance": "*En ole* followed by a consonant works the same way: *en ole siellä* has a long *s*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En mene sinne.",
+            "spoken": "Mä en mee sinne.",
+            "regional": null,
+            "gloss": "I’m not going there."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ sinne.",
+            "cue": "mennä",
+            "gloss": "I’m not going there."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mene",
+            "accept": [
+              "mene"
+            ],
+            "reject": [
+              {
+                "text": "menes",
+                "reason": "The *s* you hear belongs to *sinne*. The verb is *mene*."
+              },
+              {
+                "text": "menen",
+                "reason": "This is ‘I go’. After *en* the verb has no ending of its own."
+              }
+            ],
+            "lemma": "mennä",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*mennä*, after the negative verb",
+            "note": {
+              "text": "The verb after *ei* has the same form as the command and the same effect on the next word.",
+              "contrast": {
+                "a": "En mene sinne.",
+                "aGloss": "I’m not going there.",
+                "b": "Menen sinne.",
+                "bGloss": "I’m going there."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En mene sinne.",
+                "spoken": "Mä en mee sinne.",
+                "regional": null,
+                "gloss": "I’m not going there."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.haluan-nahda",
+      "kind": "concept",
+      "lemma": "nähdä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "after the basic form of a verb",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluan nähdä sen.",
+            "spoken": "Mä haluun nähä sen.",
+            "regional": null,
+            "gloss": "I want to see it."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluan ___ sen.",
+            "cue": "n…",
+            "gloss": "I want to see it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nähdä",
+            "accept": [
+              "nähdä"
+            ],
+            "reject": [
+              {
+                "text": "näen",
+                "reason": "After *haluan* the verb is in the basic form."
+              }
+            ],
+            "lemma": "nähdä",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both"
+            },
+            "form": "*nähdä*, A-infinitive",
+            "note": {
+              "text": "The basic form of every verb type has this effect: *nähdä sen* has a long *s*.",
+              "contrast": {
+                "a": "nähdä sen",
+                "aGloss": "long s",
+                "b": "näen sen",
+                "bGloss": "short s",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluan nähdä sen.",
+                "spoken": "Mä haluun nähä sen.",
+                "regional": null,
+                "gloss": "I want to see it."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the length",
+            "text": "In *Haluan mennä kotiin*, how is the *k* of *kotiin* said?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Long",
+              "Short"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Long",
+            "accept": [
+              "Long"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mennä* is a basic form, so the *k* after it is held. The spelling shows only one.",
+              "contrast": {
+                "a": "mennä kotiin",
+                "aGloss": "long k",
+                "b": "menen kotiin",
+                "bGloss": "short k",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluan mennä kotiin.",
+                "spoken": "Mä haluun mennä kotiin.",
+                "regional": null,
+                "gloss": "I want to go home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.perhe",
+      "kind": "word",
+      "lemma": "perhe",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "family",
+      "detail": {
+        "nuance": "Words in *-e* of this type have the genitive in *-een*: *perheen*. *Nalle* and *kolme* are of other types.",
+        "spoken": "perhe",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "perheen"
+          },
+          {
+            "label": "partitive",
+            "form": "perhettä"
+          },
+          {
+            "label": "illative",
+            "form": "perheeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Koko perhe tulee juhliin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The whole family is coming to the party."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "Koko ___ tulee juhliin.",
+            "cue": null,
+            "gloss": "The whole family is coming to the party."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "perhe",
+            "accept": [
+              "perhe"
+            ],
+            "reject": [
+              {
+                "text": "perhet",
+                "reason": "There is no such form. The *t* you hear is the beginning of *tulee*, said long."
+              }
+            ],
+            "lemma": "perhe",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*perhe*, basic form",
+            "note": {
+              "text": "*Perhe* once had a consonant after the *-e*. The lengthening in *perhe tulee* is what remains of it.",
+              "contrast": {
+                "a": "perhe tulee",
+                "aGloss": "long t",
+                "b": "isä tulee",
+                "bGloss": "short t",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Koko perhe tulee juhliin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The whole family is coming to the party."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Huone on varattu.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The room is booked.",
+            "accept": [
+              "The room is booked."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Before a vowel there is nothing to lengthen. Many speakers put a small catch in the throat between *huone* and *on*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Huone on varattu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The room is booked."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.tervetuloa",
+      "kind": "word",
+      "lemma": "tervetuloa",
+      "pos": "interjection",
+      "cefr": "A1.1",
+      "gloss": "welcome",
+      "detail": {
+        "nuance": "Made of *terve*, healthy, and *tuloa*, a form of *tulo*, coming.",
+        "spoken": "tervetuloa",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tervetuloa Suomeen!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Welcome to Finland!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing word",
+            "text": "___ Suomeen!",
+            "cue": null,
+            "gloss": "Welcome to Finland!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tervetuloa",
+            "accept": [
+              "tervetuloa"
+            ],
+            "reject": [
+              {
+                "text": "tervettuloa",
+                "reason": "This is just how it is said, but it is written with one *t*."
+              },
+              {
+                "text": "terve tuloa",
+                "reason": "It is one word."
+              }
+            ],
+            "lemma": "tervetuloa",
+            "features": {},
+            "form": "*tervetuloa*",
+            "note": {
+              "text": "*Terve* ends in the kind of *-e* that lengthens what follows, also inside a compound.",
+              "contrast": {
+                "a": "tervetuloa",
+                "aGloss": "said with a long t",
+                "b": "tuloa",
+                "bGloss": "short t",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tervetuloa Suomeen!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Welcome to Finland!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.tulepa",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "a command with -pa",
+      "detail": {
+        "nuance": "*-pa* makes a command friendlier or more coaxing. It is written with one *p*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulepa katsomaan!",
+            "spoken": "Tuuppa kattoon!",
+            "regional": null,
+            "gloss": "Come and have a look!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ katsomaan!",
+            "cue": "tulla, sinä, -pa",
+            "gloss": "Come and have a look!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulepa",
+            "accept": [
+              "tulepa"
+            ],
+            "reject": [
+              {
+                "text": "tuleppa",
+                "reason": "This is how it sounds, and many Finns write it so by mistake. The ending is *-pa*."
+              },
+              {
+                "text": "tulepas",
+                "reason": "Good Finnish, with one more particle, *-s*. The card asks for *-pa* alone."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative",
+              "CLITIC": "pa"
+            },
+            "form": "*tulla*, you, present, imperative, *-pa*",
+            "note": {
+              "text": "The command lengthens the first sound of the particle, just as it does the first sound of a new word.",
+              "contrast": {
+                "a": "tulepa",
+                "aGloss": "said with a long p",
+                "b": "onpa",
+                "bGloss": "no lengthening",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulepa katsomaan!",
+                "spoken": "Tuuppa kattoon!",
+                "regional": null,
+                "gloss": "Come and have a look!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.ala-tulla",
+      "kind": "phrase",
+      "lemma": "ala tulla",
+      "pos": null,
+      "cefr": "B1.2",
+      "gloss": "come on, get moving",
+      "detail": {
+        "nuance": "*Ala* is a command, from *alkaa*. The noun *ala*, a field of work, looks the same but has no effect on the next word.",
+        "spoken": "ala tulla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ala tulla, meillä on kiire!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Come on, we’re in a hurry!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ala tulla!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Come on, let’s get going!",
+            "accept": [
+              "Come on, let’s get going!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ala* is ‘begin’, so the *t* of *tulla* is long.",
+              "contrast": {
+                "a": "Ala tulla!",
+                "aGloss": "long t",
+                "b": "Ala tuntuu oikealta.",
+                "bGloss": "short t: ‘the field feels right’",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ala tulla, meillä on kiire!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Come on, we’re in a hurry!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.minulle",
+      "kind": "concept",
+      "lemma": "minä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "after -lle",
+      "detail": {
+        "nuance": "Here speakers differ more than after commands.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Anna minulle se kirje.",
+            "spoken": "Anna mulle se kirje.",
+            "regional": null,
+            "gloss": "Give me that letter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Anna ___ se kirje.",
+            "cue": "minä",
+            "gloss": "Give me that letter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minulle",
+            "accept": [
+              "minulle"
+            ],
+            "reject": [
+              {
+                "text": "minulles",
+                "reason": "The *s* you may hear is the beginning of *se*."
+              },
+              {
+                "text": "minulla",
+                "reason": "This is ‘at me’. Giving goes ‘to’ someone."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, allative",
+            "note": {
+              "text": "*-lle* often lengthens the next consonant, though not for everybody. Nothing in the spelling tells you.",
+              "contrast": {
+                "a": "minulle se",
+                "aGloss": "often a long s",
+                "b": "minulla se",
+                "bGloss": "short s",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Anna minulle se kirje.",
+                "spoken": "Anna mulle se kirje.",
+                "regional": null,
+                "gloss": "Give me that letter."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

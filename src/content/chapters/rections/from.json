@@ -1,0 +1,1136 @@
+{
+  "key": "fi.rections.from",
+  "domain": "rections",
+  "title": "Verbs that take mistä",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Many Finnish verbs fix the case of what follows them. A large and frequent group takes the ‘from’ cases, mostly the elative *-sta*. You like, enjoy, thank and depend ‘from’ something. Learn each verb together with its question, *mistä* or *keneltä*.",
+    "sections": [
+      {
+        "heading": "What a rection is",
+        "text": "A verb can require a particular case of its complement, much as English verbs require a particular preposition. It has to be learned with the verb. The verbs here ask *mistä*, ‘from what’, where English often says ‘about’, ‘on’, ‘for’ or nothing at all.",
+        "examples": [
+          {
+            "standard": "Mistä sinä pidät?",
+            "spoken": "Mistä sä tykkäät?",
+            "regional": null,
+            "gloss": "What do you like?"
+          }
+        ],
+        "table": {
+          "caption": "Verbs and their question word",
+          "columns": [
+            {
+              "title": "Verb",
+              "lang": "fi"
+            },
+            {
+              "title": "Asks",
+              "lang": "fi"
+            },
+            {
+              "title": "English",
+              "lang": "en"
+            },
+            {
+              "title": "Example",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "pitää",
+              "mistä",
+              "like",
+              "Pidän tee|stä."
+            ],
+            [
+              "nauttia",
+              "mistä",
+              "enjoy",
+              "Nautin loma|sta."
+            ],
+            [
+              "riippua",
+              "mistä",
+              "depend on",
+              "Se riippuu hinna|sta."
+            ],
+            [
+              "kiittää",
+              "mistä",
+              "thank for",
+              "Kiitos ruoa|sta."
+            ],
+            [
+              "myöhästyä",
+              "mistä",
+              "be late for",
+              "Myöhästyin juna|sta."
+            ],
+            [
+              "kiinnostua",
+              "mistä",
+              "get interested in",
+              "Kiinnostuin taitee|sta."
+            ],
+            [
+              "välittää",
+              "mistä",
+              "care about",
+              "Välitän sinu|sta."
+            ],
+            [
+              "kysyä",
+              "keneltä",
+              "ask someone",
+              "Kysy Liisa|lta."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Asking the question keeps the case",
+        "text": "The question word takes the case that the answer will have, so learning the verb with its question gives both at once.",
+        "examples": [
+          {
+            "standard": "Mistä se riippuu?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What does it depend on?"
+          },
+          {
+            "standard": "Keneltä kysyit?",
+            "spoken": "Keltä sä kysyit?",
+            "regional": null,
+            "gloss": "Who did you ask?"
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.rections.to",
+        "why": "Those verbs take the illative: *osallistua kurssiin*. Pairs are easy to swap, so learn each with its question."
+      },
+      {
+        "key": "fi.rections.at",
+        "why": "Verbs of seeming take *-lta*, as in *näyttää hyvältä*, which describes a quality and not a source."
+      },
+      {
+        "key": "fi.object.partitive-verbs",
+        "why": "A verb such as *odottaa* takes an object in the partitive, not a from case."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.rections.from.pitaa",
+      "kind": "word",
+      "lemma": "pitää",
+      "pos": "verb, type 1",
+      "cefr": "A1.3",
+      "gloss": "to like",
+      "detail": {
+        "nuance": "The same verb means ‘to hold’, or ‘to keep’ animals or a shop, with the partitive; ‘to keep for good’ with a total object, as in *saat pitää kirjan*; and ‘to have to’ with a genitive subject. The case tells which one you are hearing. In speech *tykätä* is more usual for liking.",
+        "spoken": "pitää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "pidän"
+          },
+          {
+            "label": "I, past",
+            "form": "pidin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pidän kahvista.",
+            "spoken": "Mä tykkään kahvista.",
+            "regional": null,
+            "gloss": "I like coffee."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pidän ___.",
+            "cue": "kahvi",
+            "gloss": "I like coffee."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahvista",
+            "accept": [
+              "kahvista"
+            ],
+            "reject": [
+              {
+                "text": "kahvia",
+                "reason": "With the partitive, *pitää* means holding or keeping."
+              }
+            ],
+            "lemma": "kahvi",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*kahvi*, elative",
+            "note": {
+              "text": "What you like goes in the elative, *-sta* or *-stä*. Think of the liking as coming out of the thing.",
+              "contrast": {
+                "a": "Pidän kahvista.",
+                "aGloss": "I like coffee.",
+                "b": "Pidän kuppia kädessä.",
+                "bGloss": "I’m holding a cup in my hand."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pidän kahvista.",
+                "spoken": "Mä tykkään kahvista.",
+                "regional": null,
+                "gloss": "I like coffee."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Pidän kissoja.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I keep cats.",
+            "accept": [
+              "I keep cats."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*pitää* with the partitive",
+            "note": {
+              "text": "With the elative the same words would mean liking cats.",
+              "contrast": {
+                "a": "Pidän kissoja.",
+                "aGloss": "I keep cats.",
+                "b": "Pidän kissoista.",
+                "bGloss": "I like cats."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pidän kissoja.",
+                "spoken": "Mä pidän kissoja.",
+                "regional": null,
+                "gloss": "I keep cats."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.tykata",
+      "kind": "word",
+      "lemma": "tykätä",
+      "pos": "verb, type 4",
+      "cefr": "A1.3",
+      "gloss": "to like (informal)",
+      "detail": {
+        "nuance": "Common in speech and informal writing. In formal writing use *pitää*.",
+        "spoken": "tykätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tykkään"
+          },
+          {
+            "label": "I, past",
+            "form": "tykkäsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tykkään tästä kaupungista.",
+            "spoken": "Mä tykkään tästä kaupungista.",
+            "regional": null,
+            "gloss": "I like this town."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tykkään ___ kaupungista.",
+            "cue": "tämä",
+            "gloss": "I like this town."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tästä",
+            "accept": [
+              "tästä"
+            ],
+            "reject": [
+              {
+                "text": "tämän",
+                "reason": "This is the genitive. *Tykätä* needs the elative."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, elative",
+            "note": {
+              "text": "The describing word takes the same case as the noun: *tästä kaupungista*.",
+              "contrast": {
+                "a": "tästä kaupungista",
+                "aGloss": "this town, as what you like",
+                "b": "tämän kaupungin",
+                "bGloss": "of this town"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tykkään tästä kaupungista.",
+                "spoken": "Mä tykkään tästä kaupungista.",
+                "regional": null,
+                "gloss": "I like this town."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tykätä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to like (informal)",
+            "accept": [
+              "to like (informal)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": "*tykätä* with *-sta*",
+            "note": {
+              "text": "*Tykätä* takes the same case as *pitää*: what you like is in the elative.",
+              "contrast": {
+                "a": "Tykkään kahvista.",
+                "aGloss": "I like coffee.",
+                "b": "Pidän kahvista.",
+                "bGloss": "I like coffee, the more usual choice in writing.",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tykkään tästä kaupungista.",
+                "spoken": "Mä tykkään tästä kaupungista.",
+                "regional": null,
+                "gloss": "I like this town."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.nauttia",
+      "kind": "word",
+      "lemma": "nauttia",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to enjoy",
+      "detail": {
+        "nuance": "With the partitive, *nauttia* means to consume food, drink or medicine, a formal use.",
+        "spoken": "nauttia",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "nautin"
+          },
+          {
+            "label": "I, past",
+            "form": "nautin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nautin hiljaisuudesta.",
+            "spoken": "Mä nautin hiljasuudesta.",
+            "regional": null,
+            "gloss": "I enjoy the quiet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nautin ___.",
+            "cue": "hiljaisuus",
+            "gloss": "I enjoy the quiet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hiljaisuudesta",
+            "accept": [
+              "hiljaisuudesta"
+            ],
+            "reject": [
+              {
+                "text": "hiljaisuutta",
+                "reason": "The partitive would make the quiet something you consume."
+              }
+            ],
+            "lemma": "hiljaisuus",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*hiljaisuus*, elative",
+            "note": {
+              "text": "*Hiljaisuus* has the stem *hiljaisuude-* before *-sta*.",
+              "contrast": {
+                "a": "Nautin hiljaisuudesta.",
+                "aGloss": "I enjoy the quiet.",
+                "b": "Nautin lounasta.",
+                "bGloss": "I’m having lunch."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Nautin hiljaisuudesta.",
+                "spoken": "Mä nautin hiljasuudesta.",
+                "regional": null,
+                "gloss": "I enjoy the quiet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.riippua",
+      "kind": "word",
+      "lemma": "riippua",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to depend; to hang",
+      "detail": {
+        "nuance": "For depending, *mistä*. For hanging on a wall, *missä*: *taulu riippuu seinällä*.",
+        "spoken": "riippua",
+        "forms": [
+          {
+            "label": "it",
+            "form": "riippuu"
+          },
+          {
+            "label": "it, past",
+            "form": "riippui"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Se riippuu säästä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It depends on the weather."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Se riippuu ___.",
+            "cue": "sää",
+            "gloss": "It depends on the weather."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "säästä",
+            "accept": [
+              "säästä"
+            ],
+            "reject": [
+              {
+                "text": "säällä",
+                "reason": "This is *-lla*. Depending on something takes *-sta*."
+              },
+              {
+                "text": "säähän",
+                "reason": "Finnish does not use the illative here."
+              }
+            ],
+            "lemma": "sää",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*sää*, elative",
+            "note": {
+              "text": "English says ‘on’, Finnish says ‘from’: the outcome comes out of the condition.",
+              "contrast": {
+                "a": "riippuu säästä",
+                "aGloss": "depends on the weather",
+                "b": "riippuu seinällä",
+                "bGloss": "hangs on the wall"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se riippuu säästä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It depends on the weather."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Riippuu vähän.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It depends (a bit).",
+            "accept": [
+              "It depends (a bit)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The thing depended on can be left out when the talk already shows it.",
+              "contrast": {
+                "a": "Riippuu vähän.",
+                "aGloss": "It depends (a bit).",
+                "b": "Riippuu siitä, milloin.",
+                "bGloss": "It depends on when."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Riippuu vähän.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It depends (a bit)."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.kiittaa",
+      "kind": "word",
+      "lemma": "kiittää",
+      "pos": "verb, type 1",
+      "cefr": "A1.2",
+      "gloss": "to thank",
+      "detail": {
+        "nuance": "The person is the object in the partitive, and the reason is in the elative. *Kiitos* takes the reason the same way, but its person is in the allative: *kiitos sinulle avusta*.",
+        "spoken": "kiittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kiitän"
+          },
+          {
+            "label": "I, past",
+            "form": "kiitin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kiitos avusta!",
+            "spoken": "Kiitti avusta!",
+            "regional": null,
+            "gloss": "Thanks for the help!"
+          },
+          {
+            "standard": "Kiitän teitä kutsusta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "I thank you for the invitation."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kiitos ___!",
+            "cue": "apu",
+            "gloss": "Thanks for the help!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "avusta",
+            "accept": [
+              "avusta",
+              "avustasi",
+              "avustanne"
+            ],
+            "reject": [
+              {
+                "text": "apua",
+                "reason": "This is the partitive. Said alone, *Apua!* means ‘Help!’."
+              }
+            ],
+            "lemma": "apu",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*apu*, elative",
+            "note": {
+              "text": "The reason for thanks is *mistä*. *Apu* grades: *avu-*.",
+              "contrast": {
+                "a": "Kiitos avusta!",
+                "aGloss": "Thanks for the help!",
+                "b": "Apua!",
+                "bGloss": "Help!"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kiitos avusta!",
+                "spoken": "Kiitti avusta!",
+                "regional": null,
+                "gloss": "Thanks for the help!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kiitän teitä ___.",
+            "cue": "kutsu",
+            "gloss": "I thank you for the invitation."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kutsusta",
+            "accept": [
+              "kutsusta",
+              "kutsustanne"
+            ],
+            "reject": [
+              {
+                "text": "kutsun",
+                "reason": "The reason for thanking is not a second object. It takes *-sta*."
+              }
+            ],
+            "lemma": "kutsu",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*kutsu*, elative",
+            "note": {
+              "text": "Person in the partitive, reason in the elative.",
+              "contrast": {
+                "a": "Kiitän teitä kutsusta.",
+                "aGloss": "I thank you for the invitation.",
+                "b": "Kiitän teitä kutsustanne.",
+                "bGloss": "I thank you for your invitation."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kiitän teitä kutsusta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "I thank you for the invitation."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.myohastya",
+      "kind": "word",
+      "lemma": "myöhästyä",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to be late for, to miss",
+      "detail": {
+        "nuance": "Both for a vehicle you miss and for something you arrive late at.",
+        "spoken": "myöhästyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "myöhästyn"
+          },
+          {
+            "label": "I, past",
+            "form": "myöhästyin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Myöhästyin bussista.",
+            "spoken": "Mä myöhästyin bussista.",
+            "regional": null,
+            "gloss": "I missed the bus."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Myöhästyin ___.",
+            "cue": "bussi",
+            "gloss": "I missed the bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "bussista",
+            "accept": [
+              "bussista",
+              "bussistani"
+            ],
+            "reject": [
+              {
+                "text": "bussia",
+                "reason": "*Myöhästyä* does not take an object."
+              },
+              {
+                "text": "bussiin",
+                "reason": "To the bus would be the direction you go, not what you miss."
+              }
+            ],
+            "lemma": "bussi",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*bussi*, elative",
+            "note": {
+              "text": "What you are late for is *mistä*.",
+              "contrast": {
+                "a": "Myöhästyin bussista.",
+                "aGloss": "I missed the bus.",
+                "b": "Myöhästyin kymmenen minuuttia.",
+                "bGloss": "I was ten minutes late."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Myöhästyin bussista.",
+                "spoken": "Mä myöhästyin bussista.",
+                "regional": null,
+                "gloss": "I missed the bus."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Myöhästyin ___.",
+            "cue": "työ",
+            "gloss": "I was late for work."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "töistä",
+            "accept": [
+              "töistä",
+              "työstä"
+            ],
+            "reject": [],
+            "lemma": "työ",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "plural"
+            },
+            "form": "*työ*, plural elative",
+            "note": {
+              "text": "Work is often plural in the local cases: *töissä*, *töistä*, *töihin*.",
+              "contrast": {
+                "a": "Myöhästyin töistä.",
+                "aGloss": "I was late for work.",
+                "b": "Lähden töistä.",
+                "bGloss": "I’m leaving work."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Myöhästyin töistä.",
+                "spoken": "Mä myöhästyin töistä.",
+                "regional": null,
+                "gloss": "I was late for work."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.kiinnostua",
+      "kind": "word",
+      "lemma": "kiinnostua",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to become interested",
+      "detail": {
+        "nuance": "The state is *olla kiinnostunut*, with the same case. The other way round, *kiinnostaa*, makes the thing the subject: *historia kiinnostaa minua*.",
+        "spoken": "kiinnostua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kiinnostun"
+          },
+          {
+            "label": "I, past",
+            "form": "kiinnostuin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kiinnostuin historiasta.",
+            "spoken": "Mä kiinnostuin historiasta.",
+            "regional": null,
+            "gloss": "I got interested in history."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen kiinnostunut ___.",
+            "cue": "historia",
+            "gloss": "I’m interested in history."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "historiasta",
+            "accept": [
+              "historiasta"
+            ],
+            "reject": [
+              {
+                "text": "historiaan",
+                "reason": "English says ‘in’, but the case is *-sta*, not the illative."
+              },
+              {
+                "text": "historiassa",
+                "reason": "The inessive says where something is, not what interests you."
+              }
+            ],
+            "lemma": "historia",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*historia*, elative",
+            "note": {
+              "text": "*Kiinnostunut* keeps the verb’s case.",
+              "contrast": {
+                "a": "Olen kiinnostunut historiasta.",
+                "aGloss": "I’m interested in history.",
+                "b": "Historia kiinnostaa minua.",
+                "bGloss": "History interests me."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen kiinnostunut historiasta.",
+                "spoken": "Mä oon kiinnostunu historiasta.",
+                "regional": null,
+                "gloss": "I’m interested in history."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.valittaa",
+      "kind": "word",
+      "lemma": "välittää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to care about",
+      "detail": {
+        "nuance": "With a total or partitive object the same verb means to pass something on.",
+        "spoken": "välittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "välitän"
+          },
+          {
+            "label": "I, past",
+            "form": "välitin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En välitä siitä.",
+            "spoken": "En mä välitä siitä.",
+            "regional": null,
+            "gloss": "I don’t care about it."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En välitä ___.",
+            "cue": "se",
+            "gloss": "I don’t care about it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siitä",
+            "accept": [
+              "siitä"
+            ],
+            "reject": [
+              {
+                "text": "sitä",
+                "reason": "With the partitive this would be passing it on."
+              }
+            ],
+            "lemma": "se",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*se*, elative",
+            "note": {
+              "text": "*Se* has its own stem: *siitä*, *siinä*, *siihen*.",
+              "contrast": {
+                "a": "En välitä siitä.",
+                "aGloss": "I don’t care about it.",
+                "b": "Välitän viestin eteenpäin.",
+                "bGloss": "I’ll pass the message on."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En välitä siitä.",
+                "spoken": "En mä välitä siitä.",
+                "regional": null,
+                "gloss": "I don’t care about it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.kysya",
+      "kind": "word",
+      "lemma": "kysyä",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to ask",
+      "detail": {
+        "nuance": "The person asked goes in the ablative, *-lta*; the question itself is the object. *Pyytää* and *lainata* work the same way.",
+        "spoken": "kysyä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kysyn"
+          },
+          {
+            "label": "I, past",
+            "form": "kysyin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kysyn opettajalta.",
+            "spoken": "Mä kysyn opettajalta.",
+            "regional": null,
+            "gloss": "I’ll ask the teacher."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kysyn sitä ___.",
+            "cue": "opettaja",
+            "gloss": "I’ll ask the teacher about it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opettajalta",
+            "accept": [
+              "opettajalta"
+            ],
+            "reject": [
+              {
+                "text": "opettajaa",
+                "reason": "The person asked is not the object."
+              },
+              {
+                "text": "opettajasta",
+                "reason": "This would be asking about the teacher."
+              }
+            ],
+            "lemma": "opettaja",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*opettaja*, ablative",
+            "note": {
+              "text": "You get the answer ‘from’ the person, so the person is *keneltä*, in the outer ‘from’ case.",
+              "contrast": {
+                "a": "Kysyn opettajalta.",
+                "aGloss": "I’ll ask the teacher.",
+                "b": "Vastaan opettajalle.",
+                "bGloss": "I’ll answer the teacher."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kysyn sitä opettajalta.",
+                "spoken": "Mä kysyn sitä opettajalta.",
+                "regional": null,
+                "gloss": "I’ll ask the teacher about it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

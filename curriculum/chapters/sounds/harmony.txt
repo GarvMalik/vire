@@ -1,0 +1,128 @@
+key: fi.sounds.harmony
+read: yes
+idea: The vowels *a*, *o*, *u* are made at the back of the mouth and *ä*, *ö*, *y* at the front, and a simple Finnish word uses only one of the two sets. *E* and *i* go with either. Endings follow the word they join: this is why there is both *-ssa* and *-ssä*. You never choose an ending by meaning here, only by looking at the vowels.
+confused: fi.sounds.letters | That chapter is about how *a* and *ä* sound. This one is about which of them may stand in the same word.
+confused: fi.nouns.inner-cases | What *-ssa* means is explained there. Whether it is *-ssa* or *-ssä* is decided here.
+
+== Three groups of vowels
+Look for an *a*, *o* or *u* in the word. If there is one, the ending has a back vowel. If there is none, it has a front one, even when the word has only *e* and *i*.
+table: Which ending the word takes
+| The word has (en) | Word | With the ending | Meaning (en)
+| a, o or u | talo | talo|ssa | in a house
+| a, o or u, with e or i | kahvila | kahvila|ssa | in a café
+| ä, ö or y | kylä | kylä|ssä | in a village
+| only e and i | hissi | hissi|ssä | in a lift
+ex: Lapsi on hississä. | - | The child is in the lift.
+ex: Olemme kahvilassa. | Me ollaan kahvilassa. | We’re in a café.
+
+== Endings with two shapes and with one
+Every ending that contains an *a*, *o* or *u* has a partner with *ä*, *ö* or *y*. Endings with only *e* or *i*, such as *-lle*, *-ksi* and *-mme*, and endings with no vowel, such as *-n* and *-t*, have one shape.
+table: Pairs of endings
+| Ending (en) | After back vowels | After the others
+| in | talo|ssa | kylä|ssä
+| from | talo|sta | kylä|stä
+| on, at | kato|lla | pöydä|llä
+| question | asut|ko | syöt|kö
+| they | he puhu|vat | he syö|vät
+| to, no pair | talo|lle | kylä|lle
+ex: Syövätkö he täällä? | Syöks ne täällä? | Do they eat here?
+
+== Compounds and the exceptions
+A compound is two words, so it may have both sets, and the last part decides: *jääkaappi* has *kaappi* at the end, so *jääkaapissa*. Newer loans may mix the sets as well. Two short words break the rule in one form: *meri*, sea, and *veri*, blood, have the partitive *merta* and *verta*, but otherwise *merellä*, *veressä*.
+ex: Maito on jääkaapissa. | - | The milk is in the fridge.
+
+# espoo | Espoo | word | proper noun | A1.2 | Espoo, a city beside Helsinki
+forms: genitive = Espoon; illative = Espooseen
+ex: Asun Espoossa. | Mä asun Espoossa. | I live in Espoo.
+> typed | Asun ___. | Espoossa | Espoo
+no: Espoossä = The word has *o*, a back vowel, so the ending has *a*.
+no: Espoon = This is ‘of Espoo’. Living somewhere needs ‘in’.
+rule: The *e* does not count when the word also has a back vowel. The *oo* decides, and the ending is *-ssa*.
+vs: Espoossa | back vowel in the word | Kemissä | only e and i | remark
+
+# kemi | Kemi | word | proper noun | A1.2 | Kemi, a town in the north
+forms: genitive = Kemin; illative = Kemiin
+ex: Hän asuu Kemissä. | Se asuu Kemissä. | He or she lives in Kemi.
+> typed | Hän asuu ___. | Kemissä | Kemi
+no: Kemissa = With only *e* and *i* in the word, the ending has a front vowel.
+rule: *E* and *i* mix with everything, but alone they take the front ending: *Kemissä*, *Helsingissä*.
+vs: Kemissä | only e and i | Oulussa | back vowels | remark
+
+# kyla | kylä | word | noun | A1.2 | village
+nuance: *Olla kylässä* also means to be on a visit at someone’s home.
+forms: genitive = kylän; partitive = kylää; illative = kylään
+ex: Kylässä on yksi kauppa. | Kylässä on yks kauppa. | There is one shop in the village.
+> typed | ___ on yksi kauppa. | kylässä | kylä
+no: kylassa = The dots matter in every syllable: *kylä*.
+no: kylässa = *Y* and *ä* are front vowels, so the ending has *ä* as well.
+rule: Front vowels in the word, front vowel in the ending.
+vs: kylässä | in the village | talossa | in the house
+
+# jaakaappi | jääkaappi | word | noun | A1.2 | fridge
+nuance: *Jää* is ice and *kaappi* a cupboard.
+forms: genitive = jääkaapin; partitive = jääkaappia; illative = jääkaappiin
+ex: Maito on jääkaapissa. | - | The milk is in the fridge.
+> typed | Maito on ___. | jääkaapissa | jääkaappi
+no: jääkaapissä = The ending looks only at the last part, *kaappi*, and that has *a*.
+rule: In a compound the last part decides, because the ending is attached to it.
+vs: jääkaapissa | last part *kaappi* | jäässä | *jää* alone: frozen | remark
+
+# syotko | syödä | concept | - | A1.2 | -ko or -kö
+ex: Syötkö lihaa? | Syötsä lihaa? | Do you eat meat?
+> typed | ___ sinä lihaa? | syötkö | syödä
+no: syötko = *Y* and *ö* are front vowels, so the question ending is *-kö*.
+no: syökö = This goes with *hän*. With *sinä* the verb is *syöt*.
+rule: The question ending is *-ko* or *-kö*, by the vowels of the verb.
+vs: Syötkö? | Do you eat? | Asutko? | Do you live?
+ex: Syötkö sinä lihaa? | Syötsä lihaa? | Do you eat meat?
+> typed | ___ sinä täällä? | asutko | asua
+no: asutkö = The word has *a* and *u*, so the ending is *-ko*.
+no: asuuko = This goes with *hän*. With *sinä* the verb is *asut*.
+rule: Back vowels in the verb, *-ko* on the end.
+vs: Asutko täällä? | Do you live here? | Syötkö täällä? | Do you eat here?
+ex: Asutko sinä täällä? | Asutsä täällä? | Do you live here?
+
+# meri | meri | word | noun | A1.3 | sea
+nuance: The exception to remember, with *veri : verta*, blood.
+forms: genitive = meren; partitive = merta; illative = mereen
+ex: Katson merta. | Mä katon merta. | I’m looking at the sea.
+> typed | Katson ___. | merta | meri
+no: mertä = This is what the rule predicts, but *meri* is one of two exceptions.
+no: meriä = This would be several seas.
+rule: *Meri* and *veri* take *-ta* in the partitive singular and front endings elsewhere: *merellä*, *merestä*.
+vs: merta | partitive, back vowel | merellä | adessive, front vowel | remark
+> flip | Laiva on merellä. | The ship is at sea.
+rule: Here the word follows the rule again: only *e*, so *-llä*.
+vs: merellä | at sea | merta | sea, as an object | remark
+ex: Laiva on merellä. | - | The ship is at sea.
+
+# saari | saari | word | noun | A1.2 | island
+nuance: *Sääri* is the lower leg, a shin. The whole word changes its set of vowels, not one letter.
+forms: genitive = saaren; partitive = saarta; illative = saareen
+ex: Saari on pieni. | - | The island is small.
+> listen | Which word is it? | saari
+options: saari; sääri
+lang: en
+rule: In *saari* the long vowel is made at the back of the mouth.
+vs: saari | island | sääri | shin
+> typed | Mökki on ___. | saaressa / saarella | saari
+no: saaressä = The word has *a*, so the ending has *a* too.
+rule: The *i* at the end changes to *e* before endings, but it is the *aa* that decides between *-ssa* and *-ssä*.
+vs: saaressa | on the island | säären | of the shin
+form: *saari*, inessive
+ex: Mökki on saaressa. | - | The cottage is on an island.
+
+# one-shape | äiti | concept | - | A1.2 | endings that never change
+ex: Soitan äidille. | Mä soitan äidille. | I’ll ring Mum.
+> decide | Which ending has only one shape? | -lle
+options: -ssa; -lle; -ko
+instruction: Choose the ending
+lang: en
+to: en
+rule: *-lle* has only *e*, which goes with any word. *-ssa* has the partner *-ssä*, and *-ko* has *-kö*.
+vs: talolle, kylälle | one shape | talossa, kylässä | two shapes | remark
+> typed | Soitan ___. | äidille / äidilleni | äiti
+no: äidillä = This is ‘at Mum’s’, or the one who has something.
+rule: ‘To’ a person is *-lle*, with the same shape after every vowel.
+vs: äidille | to Mum | isälle | to Dad
+form: *äiti*, allative, *t→d*

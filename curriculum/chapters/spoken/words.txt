@@ -1,0 +1,153 @@
+key: fi.spoken.words
+read: yes
+idea: Finnish words are long, so speech makes short ones: it keeps the beginning of the word and adds a light ending, most often *-is* or *-ari*. *Roskakori* becomes *roskis*, and *jälkiruoka* becomes *jälkkäri*. You cannot make them up freely, but once you know the pattern you can often guess the long word behind a short one. They are informal, not childish or rude.
+confused: fi.spoken.endings | There a word loses its last sound by rule. Here a new word is made, with its own inflection.
+confused: fi.nouns.us | *Roskis : roskiksen* bends like *vastaus : vastauksen*, with *-ks-* in the stem.
+
+== How they are made
+The speaker keeps the start of the long word, up to the consonants after the first vowel, and hangs an ending on it. The consonant in the middle is often long, and it need not come from the long word: *kirppis*, *telkkari*, *päikkärit*. Words with front vowels take *-äri*. *Läppäri* is the odd one out in the table, since nothing of the neutral word is left in it. Other endings exist too, as in *jätski* and *matikka*.
+table: The long word and the short one
+| Neutral word | Short word | Meaning (en)
+| roskakori | roskis | bin
+| kirpputori | kirppis | flea market
+| julkisuuden henkilö | julkkis | celebrity
+| jälkiruoka | jälkkäri | dessert
+| televisio | telkkari | television
+| kannettava tietokone | läppäri | laptop
+| syntymäpäivät | synttärit | birthday
+| päiväunet | päikkärit | nap
+| jäätelö | jätski | ice cream
+ex: Roskakori on täynnä. | Roskis on täynnä. | The bin is full.
+
+== How they bend
+Words in *-is* have the stem *-ikse-*, and the partitive in *-ista*. Words in *-ari* and *-äri* are ordinary words in *-i*, and the doubled consonant does not weaken. In the plural the *i* turns into *e* before another *i*: *synttäreitä*.
+table: Three words through the cases
+| Case (en) | roskis | telkkari | synttärit
+| genitive | roskikse|n | telkkari|n | synttäri|en
+| partitive | roskis|ta | telkkari|a | synttäre|itä
+| in, on, at | roskikse|ssa | telkkari|ssa | synttäre|illä
+| into, onto, to | roskikse|en | telkkari|in | synttäre|ille
+ex: Näin hänet televisiossa. | Mä näin sen telkkarissa. | I saw him or her on television.
+
+== When to use them
+Among friends, at home and at work with colleagues these are the normal words, and some, like *roskis*, are hardly noticed as informal. In an application, a contract or a news text the long word belongs. Some are mostly plural, because the long word is: *synttärit*, *päikkärit*.
+ex: Käytkö usein kirpputoreilla? | Käyks sä usein kirppiksillä? | Do you often go to flea markets?
+
+# roskis | roskis | word | noun | A2.1 | bin
+nuance: *Roskis* can be the bin in the kitchen or the big one in the yard.
+forms: genitive = roskiksen; partitive = roskista; illative = roskikseen
+ex: Voitko tyhjentää roskakorin? | Voitsä tyhjentää roskiksen? | Could you empty the bin?
+> typed | Voitsä tyhjentää ___? | roskiksen | roskis
+no: roskisin = The stem is *roskikse-*, so the ending goes on that.
+no: roskat = Good Finnish for the rubbish itself, but you empty the bin, not the rubbish.
+rule: Every word of this kind in *-is* has the stem *-ikse-*: *roskiksen*, *kirppiksen*, *julkkiksen*.
+vs: roskis : roskiksen | bin | kaunis : kauniin | beautiful, another type | remark
+reg: spoken
+form: *roskis*, genitive form
+
+# kirppis | kirppis | word | noun | B1.1 | flea market
+nuance: As a place it takes the outer cases, *kirppikseltä* and *kirppiksellä*, just like *tori*.
+forms: genitive = kirppiksen; partitive = kirppistä; illative = kirppikseen
+ex: Ostin tämän kirpputorilta. | Mä ostin tän kirppikseltä. | I bought this at a flea market.
+> typed | Mä ostin tän ___. | kirppikseltä / kirppikselt | kirppis
+no: kirppiksellä = Finnish buys things ‘from’ a place, so the ending is *-ltä*.
+no: kirpputorilta = Good Finnish, and the neutral word. The card asks for *kirppis*.
+rule: *Ostaa* asks *mistä*. A market is *torilta*, and so a flea market is *kirppikseltä*.
+vs: kirppiksellä | at the flea market | kirppikseltä | from the flea market
+reg: spoken
+form: *kirppis*, ablative
+> decide | Which long word is behind *kirppis*? | kirpputori
+options: kirpputori; kirjasto; kirkko
+instruction: Choose the word
+lang: en
+to: fi
+rule: *Kirpp-* is the beginning of *kirpputori*. *Kirppu* is a flea and *tori* a market square.
+vs: kirpputori : kirppis | flea market | roskakori : roskis | bin | remark
+
+# julkkis | julkkis | word | noun | B1.1 | celebrity
+nuance: A little ironic, as ‘celeb’ is in English. Newspapers use it in headlines.
+forms: genitive = julkkiksen; partitive = julkkista; illative = julkkikseen
+ex: Hän on kai joku julkisuuden henkilö. | Se on kai joku julkkis. | He or she must be some celebrity.
+> flip
+rule: The beginning of *julkisuus*, ‘being in public’, with *-is* and a doubled *k*.
+vs: julkkis | celebrity | julkinen | public
+
+# jalkkari | jälkkäri | word | noun | A2.2 | dessert
+nuance: *Jälkiruoka* is the word on a menu.
+forms: genitive = jälkkärin; partitive = jälkkäriä; illative = jälkkäriin
+ex: Otetaanko jälkiruokaa? | Otetaanks jälkkärii? | Shall we have some dessert?
+> typed | Otetaanks ___? | jälkkärii / jälkkäriä | jälkkäri | Shall we have some dessert?
+no: jälkkäri = Good Finnish for one dessert as a whole. The card asks for ‘some’.
+no: jälkkärit = Good Finnish for one dessert each. The card asks for ‘some’.
+no: jälkiruokaa = Good Finnish, and the neutral word. The card asks for *jälkkäri*.
+rule: An open amount is in the partitive, *jälkkäriä*, often said *jälkkärii*.
+vs: jälkiruokaa | neutral | jälkkärii | spoken | remark
+reg: spoken
+form: *jälkkäri*, partitive
+
+# telkkari | telkkari | word | noun | A2.2 | television, TV
+nuance: *Telkku* is another short word for it. *Televisio* sounds more formal.
+forms: genitive = telkkarin; partitive = telkkaria; illative = telkkariin
+ex: Mitä televisiosta tulee tänään? | Mitä telkkarista tulee tänään? | What’s on TV today?
+> typed | Mitä ___ tulee tänään? | telkkarista | telkkari
+no: telkkarissa = English says ‘on’, but a programme ‘comes from’ the television: *telkkarista*.
+no: televisiosta = Good Finnish, and the neutral word. The card asks for *telkkari*.
+rule: With *tulla* the case is *-sta*. The *kk* stays long in every form.
+vs: Mitä telkkarista tulee? | What’s on TV? | Mä näin sen telkkarissa. | I saw it on TV.
+reg: spoken
+form: *telkkari*, elative
+
+# lappari | läppäri | word | noun | A2.2 | laptop
+nuance: In shops and offices you also read *kannettava*, ‘portable’, on its own.
+forms: genitive = läppärin; partitive = läppäriä; illative = läppäriin
+ex: Kannettavani on rikki. | Mun läppäri on rikki. | My laptop is broken.
+> flip
+rule: The short word is not made from the neutral *kannettava tietokone*, so this one has to be learned as it is.
+vs: läppäri | laptop | kännykkä | mobile phone
+> typed | Mä unohdin ___ junaan. | läppärin | läppäri
+no: läpärin = Loans and short words of this kind keep the long *pp*.
+no: läppäriä = Leaving one thing behind is a finished event, so the object is total.
+rule: *Läppäri* is an ordinary word in *-i*, and its *pp* does not weaken.
+vs: läppäri : läppärin | no change | kaappi : kaapin | weakens | remark
+reg: spoken
+form: *läppäri*, genitive form
+ex: Unohdin kannettavani junaan. | Mä unohdin läppärin junaan. | I left my laptop on the train.
+
+# synttarit | synttärit | word | noun, plural | A2.2 | birthday, birthday party
+nuance: *Synttärit* is both the day and the party. The greeting is *Hyvää syntymäpäivää* or, more casually, *Hyvää synttäriä*.
+forms: genitive = synttärien; partitive = synttäreitä; illative = synttäreihin
+ex: Tuletko syntymäpäivilleni? | Tuuks sä mun synttäreille? | Are you coming to my birthday party?
+> typed | Tuuks sä mun ___? | synttäreille | synttärit
+no: synttäriin = The word is plural when it means the party.
+no: synttäreillä = This is ‘at the party’. *Tulla* needs the ending for ‘to’.
+rule: Parties take the outer cases: *synttäreillä*, *synttäreille*, *synttäreiltä*. The *i* of the stem becomes *e* before the plural *i*.
+vs: Tuutsä mun synttäreille? | Are you coming to my party? | Meillä oli kivaa synttäreillä. | We had fun at the party.
+reg: spoken
+form: *synttärit*, plural allative
+> flip | Millon sun synttärit on? | When is your birthday?
+rule: *Synttärit* is plural even for one day, and the verb *on* is singular, as usual in speech.
+vs: synttärit | birthday | sun synttäreillä | at your birthday party
+ex: Milloin sinun syntymäpäiväsi on? | Millon sun synttärit on? | When is your birthday?
+
+# paikkarit | päikkärit | word | noun, plural | B1.1 | nap
+nuance: Said of adults as well as children. The verb is *ottaa* or *nukkua*.
+forms: genitive = päikkärien; partitive = päikkäreitä; illative = päikkäreihin
+ex: Otin päiväunet. | Mä otin päikkärit. | I had a nap.
+> typed | Mä otin ___. | päikkärit | p…
+no: päikkäreitä = The partitive goes with a negative: *mä en ottanu päikkäreitä*. This nap was had, from start to finish.
+no: päiväunet = Good Finnish, and the neutral word. The card asks for the short one.
+rule: The word follows *päiväunet* in being plural, and *-t* marks the total object.
+vs: Mä otin päikkärit. | I had a nap. | Mä en ottanu päikkäreitä. | I didn’t have a nap.
+reg: spoken
+
+# jatski | jätski | word | noun | A2.2 | ice cream
+nuance: Shows that *-is* and *-ari* are not the only endings. *Jäde* is a slang word for the same thing.
+forms: genitive = jätskin; partitive = jätskiä; illative = jätskiin
+ex: Mennäänkö jäätelölle? | Mennäänks jätskille? | Shall we go for an ice cream?
+> typed | Mennäänks ___? | jätskille | jätski
+no: jätskiin = Going out for something to eat or drink takes *-lle*: *kahville*, *jätskille*.
+no: jäätelölle = Good Finnish, and the neutral word. The card asks for *jätski*.
+rule: A thing you go out for, to have it there, takes *-lle*. English says ‘for’.
+vs: Mennään jätskille. | Let’s go for an ice cream. | Mennään kahville. | Let’s go for coffee.
+reg: spoken
+form: *jätski*, allative

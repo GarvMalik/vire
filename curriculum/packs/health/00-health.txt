@@ -1,0 +1,522 @@
+key: fi.pack.health
+prefix: fi.health
+read: yes
+intro: The body and its complaints, booking and visiting, medicines and sick leave: the words for a call to the health centre and for the label on the packet. Levels are editorial estimates.
+
+# selka | selkä | word | noun | A2.1 | back
+forms: genitive = selän; partitive = selkää; illative = selkään; gradation = k : –
+ex: Selkäni on kipeä. | Mun selkä on kipee. | My back is sore.
+> typed | Nukun ___. | selälläni | selkä, minä
+no: selällä = A posture of the body carries a possessive suffix: *selälläni*, on my back.
+ex: Nukun selälläni. | Mä nukun selälläni. | I sleep on my back.
+> flip | Selkäni on kipeä. | My back is sore.
+
+# vatsa | vatsa | word | noun | A2.1 | stomach, belly
+nuance: In speech *maha*, which adults use as freely as children. A stomach bug is *vatsatauti*.
+spoken: maha
+forms: genitive = vatsan; partitive = vatsaa; illative = vatsaan
+ex: Minua sattuu vatsaan. | Mua sattuu mahaan. | My stomach hurts.
+> typed | Minua sattuu ___. | vatsaan / vatsaani | vatsa
+no: vatsassa = English thinks of pain ‘in’ a place, but *sattua* asks *mihin*.
+
+# kurkku | kurkku | word | noun | A2.1 | throat; cucumber
+nuance: One word for two things, and only the context tells them apart.
+forms: genitive = kurkun; partitive = kurkkua; illative = kurkkuun; gradation = kk : k
+ex: Kurkkuni on kipeä. | Mun kurkku on kipee. | I have a sore throat.
+> flip | Kurkkuni on kipeä. | I have a sore throat.
+> typed | Lääkäri katsoi ___. | kurkkuun / kurkkuuni | kurkku
+no: kurkkua = This would be looking at it. Looking into it asks *mihin*.
+ex: Lääkäri katsoi kurkkuuni. | Lääkäri katto mun kurkkuun. | The doctor looked down my throat.
+
+# hammas | hammas | word | noun | A2.1 | tooth
+nuance: The plural is *hampaat*. Toothache is *hammassärky*.
+forms: genitive = hampaan; partitive = hammasta; illative = hampaaseen; gradation = mm : mp
+ex: Minulta lohkesi hammas. | Multa lohkes hammas. | I chipped a tooth.
+> typed | Harjaan ___ kahdesti päivässä. | hampaat / hampaani | hammas
+form: *hammas*, total object, plural
+no: hammaat = The plural has the strong grade: *mm* turns into *mp* before the long *aa*, *hampaa-*.
+ex: Harjaan hampaat kahdesti päivässä. | ~ Mä pesen hampaat kaks kertaa päivässä. | I brush my teeth twice a day.
+
+# polvi | polvi | word | noun | A2.2 | knee
+nuance: Above it is the thigh, *reisi*, and below it the lower leg, *sääri*. The ankle is *nilkka*.
+forms: genitive = polven; partitive = polvea; illative = polveen
+ex: Kaaduin ja satutin polveni. | Mä kaaduin ja satutin mun polven. | I fell and hurt my knee.
+> typed | Kaaduin ja satutin ___. | polven / polveni | polvi
+no: polvea = The harm is done, so the object is total.
+no: polvin = An old *-i* word changes the vowel before most endings: *polve-*.
+form: *polvi*, total object
+
+# niska | niska | word | noun | A2.2 | back of the neck
+nuance: Finnish divides the neck: *niska* is the back of it, and *kaula* the front and sides, where a scarf goes.
+forms: genitive = niskan; partitive = niskaa; illative = niskaan
+ex: Niskani on jumissa. | Mun niska on jumissa. | My neck is stiff.
+> flip | Niskani on jumissa. | My neck is stiff.
+
+# iho | iho | word | noun | A2.2 | skin
+nuance: Human skin. *Nahka* is leather or an animal’s hide.
+forms: genitive = ihon; partitive = ihoa; illative = ihoon
+ex: Ihoni on talvella kuiva. | Mun iho on talvella kuiva. | My skin is dry in winter.
+> typed | Levitä voidetta ___. | iholle / ihollesi | iho
+no: ihoon = This is ‘into the skin’, as in *hiero ihoon*, rub in. Spreading on a surface is *-lle*.
+ex: Levitä voidetta iholle. | - | Spread some cream on the skin.
+
+# veri | veri | word | noun | A2.2 | blood
+nuance: To bleed is *vuotaa verta*.
+forms: genitive = veren; partitive = verta; illative = vereen
+ex: Nenästä tulee verta. | - | My nose is bleeding.
+> typed | Nenästä tulee ___. | verta | veri
+no: veriä = This is the partitive plural, which this word seldom needs. The singular drops the last vowel: *ver-* and *-ta*.
+
+# flunssa | flunssa | word | noun | A2.1 | cold
+nuance: An ordinary cold, though people also say it loosely of flu. The precise word for flu is *influenssa*.
+forms: genitive = flunssan; partitive = flunssaa; illative = flunssaan
+ex: Minulla on flunssa. | Mulla on flunssa. | I have a cold.
+> typed | Olen ollut ___ koko viikon. | flunssassa | flunssa
+no: flunssalla = You are ‘in’ a cold: *-ssa*.
+ex: Olen ollut flunssassa koko viikon. | Mä oon ollu flunssassa koko viikon. | I’ve had a cold all week.
+> flip
+
+# kuume | kuume | word | noun | A2.1 | fever, a temperature
+nuance: To take someone’s temperature is *mitata kuume*. The adjective *kuuma* is hot.
+forms: genitive = kuumeen; partitive = kuumetta; illative = kuumeeseen
+ex: Minulla on korkea kuume. | Mulla on korkee kuume. | I have a high temperature.
+> typed | Lapsella ei ole enää ___. | kuumetta | kuume
+no: kuumea = Nouns like *kuume : kuumeen* take *-tta* or *-ttä* in the partitive.
+ex: Lapsella ei ole enää kuumetta. | Lapsella ei oo enää kuumetta. | The child no longer has a temperature.
+> flip
+
+# yska | yskä | word | noun | A2.1 | cough
+nuance: The verb is *yskiä*, to cough.
+forms: genitive = yskän; partitive = yskää; illative = yskään
+ex: Yskä ei mene ohi. | Yskä ei mee ohi. | The cough won’t go away.
+> typed | Lapsi ___ koko yön. | yski | yskiä
+no: yskii = This is the present. The night is over.
+features: PERSON=3 NUMBER=singular TENSE=past_imperfective
+lemma: yskiä
+form: *yskiä*, he or she, past
+ex: Lapsi yski koko yön. | - | The child coughed all night.
+
+# nuha | nuha | word | noun | A2.1 | runny nose, head cold
+nuance: Only the nose. The whole illness is *flunssa*.
+forms: genitive = nuhan; partitive = nuhaa; illative = nuhaan
+ex: Minulla on nuha, mutta ei kuumetta. | Mulla on nuha, mut ei kuumetta. | I have a runny nose, but no temperature.
+> flip
+
+# kipu | kipu | word | noun | A2.2 | pain
+nuance: The adjective is *kipeä*, sore, which in speech is also the usual word for ‘ill’.
+forms: genitive = kivun; partitive = kipua; illative = kipuun; gradation = p : v
+ex: Onko sinulla kipuja? | Onks sulla kipuja? | Are you in any pain?
+> typed | Onko sinulla ___? | kipuja / kipua | kipu
+no: kivut = This would be some known pains. Asking about any at all takes the partitive.
+
+# sarkea | särkeä | word | verb, type 1 | A2.2 | to ache; to break
+nuance: For an ache the part that hurts is usually in the partitive, with no subject: *päätäni särkee*. It can also be the subject: *jalat särkevät*. With a subject and an object the verb is ‘to break’, for which *rikkoa* is commoner.
+forms: it = särkee; it, past = särki
+ex: Päätäni särkee. | Mun päätä särkee. | I have a headache.
+> typed | ___ särkee. | päätäni | pää, minä
+no: pääni = With *särkeä* the head is in the partitive, the usual form for a part that aches.
+no: päätä = Good Finnish, when it is clear whose head it is. The cue has *minä*, so the ending is *-ni*.
+> flip | Joka paikkaa särkee. | I ache all over.
+ex: Joka paikkaa särkee. | - | I ache all over.
+
+# sairas | sairas | word | adjective | A2.1 | ill
+nuance: Speech prefers *kipee*, from *kipeä*. As a noun *sairas* is a sick person.
+spoken: kipee
+forms: genitive = sairaan; partitive = sairasta
+ex: En tule töihin, koska olen sairas. | Mä en tuu töihin, ku mä oon kipee. | I’m not coming to work because I’m ill.
+> typed | Olin ___ viime viikolla. | sairaana | sairas
+no: sairas = Also good Finnish. The card asks for the form for a passing state, *-na*.
+ex: Olin sairaana viime viikolla. | Mä olin kipeenä viime viikolla. | I was off ill last week.
+> flip
+
+# terve | terve | word | adjective | A2.1 | healthy, well
+nuance: *Terve!* on its own is a greeting, ‘hi’.
+forms: genitive = terveen; partitive = tervettä
+ex: Lapsi on taas terve. | - | The child is well again.
+> typed | Tulin ___ viikossa. | terveeksi | terve
+no: terveenä = This is being well already. Becoming something is *-ksi*.
+ex: Tulin terveeksi viikossa. | Mä tulin terveeks viikossa. | I got well in a week.
+> flip | Terve! | Hi! (literally ‘healthy’)
+ex: Terve! | - | Hi!
+
+# oksentaa | oksentaa | word | verb, type 1 | B1.1 | to vomit, to be sick
+nuance: The plain word, right for the doctor and at home.
+forms: I, present = oksennan; I, past = oksensin; gradation = nt : nn
+ex: Lapsi oksensi yöllä. | - | The child was sick in the night.
+> typed | Lapsi ___ yöllä. | oksensi | oksentaa
+no: oksenti = In the past *t* turns into *s* here: *oksensi*.
+form: *oksentaa*, he or she, past
+> flip
+
+# huimata | huimata | word | verb, type 4 | B1.1 | to make dizzy
+nuance: There is no subject. The one who feels it is in the partitive, as in *minua väsyttää*, I feel tired.
+forms: it = huimaa; it, past = huimasi
+ex: Minua huimaa. | Mua huimaa. | I feel dizzy.
+> typed | ___ huimaa. | minua | minä
+no: minä = The person is not the subject here, but the one it happens to: partitive.
+no: minulla = This is for having something. The verb *huimata* takes the partitive.
+> flip | Minua huimaa. | I feel dizzy.
+
+# turvota | turvota | word | verb, type 4 | B1.1 | to swell
+nuance: ‘Swollen’ is most often the perfect: *on turvonnut*.
+forms: it = turpoaa; it, past = turposi; gradation = v : p
+ex: Nilkkani on turvonnut. | Mun nilkka on turvonnu. | My ankle is swollen.
+> typed | Nilkkani ___ yön aikana. | turposi | turvota
+no: turvosi = The basic form is weak here, but the personal forms are strong, with *p*.
+form: *turvota*, it, past, *v→p*
+ex: Nilkkani turposi yön aikana. | Mun nilkka turpos yön aikana. | My ankle swelled up during the night.
+> flip | Nilkkani on turvonnut. | My ankle is swollen.
+
+# murtua | murtua | word | verb, type 1 | B1.2 | to break, to fracture
+nuance: What breaks is the subject. *Murtaa* is to break something, and a fracture is *murtuma*.
+forms: it = murtuu; it, past = murtui
+ex: Ranteeni murtui, kun kaaduin. | ~ Multa murtu ranne, ku mä kaaduin. | I broke my wrist when I fell.
+> typed | Ranteeni ___, kun kaaduin. | murtui | murtua
+no: mursi = From *murtaa*, to break something. The wrist did not break anything: it broke.
+form: *murtua*, it, past
+
+# haava | haava | word | noun | A2.2 | wound, cut
+forms: genitive = haavan; partitive = haavaa; illative = haavaan
+ex: Haava täytyy puhdistaa. | - | The wound has to be cleaned.
+> typed | Laita laastari ___. | haavaan / haavalle / haavan päälle / haavaasi | haava
+no: haavassa = This is where the plaster already is. Putting it there asks *mihin*.
+ex: Laita laastari haavaan. | - | Put a plaster on the cut.
+> flip
+
+# oire | oire | word | noun | B1.1 | symptom
+forms: genitive = oireen; partitive = oiretta; illative = oireeseen
+ex: Millaisia oireita sinulla on? | Millasia oireita sulla on? | What symptoms do you have?
+> flip | Millaisia oireita sinulla on? | What symptoms do you have?
+> typed | Soita uudelleen, jos oireet ___. | pahenevat | paheta
+no: pahetavat = Verbs in *-eta* made from an adjective, such as *paheta* from *paha*, have *-ne-* in the personal forms: *pahenevat*.
+no: pahenee = Right in speech. The standard language has the plural after *oireet*.
+ex: Soita uudelleen, jos oireet pahenevat. | ~ Soita uudestaan, jos oireet pahenee. | Ring again if the symptoms get worse.
+
+# tulehdus | tulehdus | word | noun | B1.1 | inflammation, infection
+nuance: Covers both English words. In compounds it names the place: *korvatulehdus*, ear infection.
+forms: genitive = tulehduksen; partitive = tulehdusta; illative = tulehdukseen
+ex: Hampaassa on tulehdus. | - | The tooth is infected.
+> typed | Lääke auttaa ___. | tulehdukseen | tulehdus
+no: tulehdusta = The partitive is for the one who gets help. What a medicine works against asks *mihin*.
+ex: Lääke auttaa tulehdukseen. | - | The medicine helps with the inflammation.
+> flip
+
+# siitepoly | siitepöly | word | noun | B1.2 | pollen
+nuance: *Pöly* is dust. In spring the news reports on the pollen of alder, *leppä*, and birch, *koivu*.
+forms: genitive = siitepölyn; partitive = siitepölyä; illative = siitepölyyn
+ex: Olen allerginen siitepölylle. | Mä oon allerginen siitepölylle. | I’m allergic to pollen.
+> typed | Olen allerginen ___. | siitepölylle | siitepöly
+no: siitepölyyn = English has ‘to’, but *allerginen* takes *-lle*.
+> flip
+
+# laakari | lääkäri | word | noun | A2.1 | doctor
+nuance: The visit uses the inner cases, as if the doctor were a place: *lääkäriin*, *lääkärissä*, *lääkäristä*.
+forms: genitive = lääkärin; partitive = lääkäriä; illative = lääkäriin
+ex: Kävin eilen lääkärissä. | Mä kävin eilen lääkärissä. | I went to the doctor’s yesterday.
+> typed | Menen huomenna ___. | lääkäriin / lääkärille | lääkäri
+no: lääkärissä = This goes with *käydä* and *olla*. *Mennä* asks *mihin*.
+ex: Menen huomenna lääkäriin. | Mä meen huomenna lääkäriin. | I’m going to the doctor’s tomorrow.
+
+# sairaanhoitaja | sairaanhoitaja | word | noun | A2.2 | nurse
+nuance: Often the first person you talk to when you ring. In speech simply *hoitaja*.
+spoken: hoitaja
+forms: genitive = sairaanhoitajan; partitive = sairaanhoitajaa; illative = sairaanhoitajaan
+ex: Sairaanhoitaja mittasi verenpaineen. | Hoitaja mittas verenpaineen. | The nurse took my blood pressure.
+> typed | Puhuin ___ kanssa puhelimessa. | sairaanhoitajan | sairaanhoitaja
+no: sairaanhoitaja = *Kanssa* takes the genitive.
+ex: Puhuin sairaanhoitajan kanssa puhelimessa. | Mä puhuin hoitajan kanssa puhelimessa. | I talked to a nurse on the phone.
+
+# hammaslaakari | hammaslääkäri | word | noun | A2.1 | dentist
+forms: genitive = hammaslääkärin; partitive = hammaslääkäriä; illative = hammaslääkäriin
+ex: Minulla on tänään hammaslääkäri. | Mulla on tänään hammaslääkäri. | I have a dentist’s appointment today.
+> typed | Tulen juuri ___. | hammaslääkäristä / hammaslääkäriltä | hammaslääkäri
+no: hammaslääkärissä = This is being there. Coming from there asks *mistä*.
+ex: Tulen juuri hammaslääkäristä. | Mä tuun just hammaslääkäristä. | I’m just coming from the dentist’s.
+
+# terveysasema | terveysasema | word | noun | A2.2 | health centre
+nuance: Where you go for everyday care in the public system. Many people say *terveyskeskus*. In the Tampere area the official name is now *sote-asema*, short for *sosiaali- ja terveysasema*, social and health centre.
+forms: genitive = terveysaseman; partitive = terveysasemaa; illative = terveysasemaan
+ex: Terveysasema on kirjaston vieressä. | Terveyskeskus on kirjaston vieressä. | The health centre is next to the library.
+> typed | Soitin aamulla ___. | terveysasemalle | terveysasema
+no: terveysasemaan = Places in *-asema* take the outer cases, as in *rautatieasemalle*.
+ex: Soitin aamulla terveysasemalle. | ~ Mä soitin aamulla terveyskeskukseen. | I rang the health centre in the morning.
+> flip
+
+# paivystys | päivystys | word | noun | B1.1 | emergency clinic, out-of-hours service
+nuance: For what cannot wait but does not threaten life. Before you go, ring *Päivystysapu* on 116 117, where you are told what to do. In a real emergency ring 112.
+forms: genitive = päivystyksen; partitive = päivystystä; illative = päivystykseen
+ex: Soita ennen kuin lähdet päivystykseen. | Soita ennen ku sä lähet päivystykseen. | Ring before you set out for the emergency clinic.
+> typed | Jouduimme yöllä ___. | päivystykseen | päivystys
+no: päivystyksessä = *Joutua*, to end up, asks *mihin*.
+ex: Jouduimme yöllä päivystykseen. | Me jouduttiin yöllä päivystykseen. | We ended up at the emergency clinic in the night.
+> flip
+
+# ajanvaraus | ajanvaraus | word | noun | A2.2 | booking an appointment
+nuance: From *varata aika*, to book a time. A menu item on websites and on the phone.
+forms: genitive = ajanvarauksen; partitive = ajanvarausta; illative = ajanvaraukseen
+ex: Vastaanotto on vain ajanvarauksella. | - | Visits are by appointment only.
+> typed | Vastaanotto on vain ___. | ajanvarauksella | ajanvaraus
+no: ajanvarauksen kanssa = *Kanssa* is for company. The way something is done is *-lla*.
+
+# takaisinsoitto | takaisinsoitto | word | noun | B1.1 | call-back
+nuance: When the line is busy, a recorded voice offers one: you leave your number and the health centre rings you.
+spoken: takasinsoitto
+forms: genitive = takaisinsoiton; partitive = takaisinsoittoa; illative = takaisinsoittoon; gradation = tt : t
+ex: Jätä takaisinsoittopyyntö. | - | Leave a call-back request.
+> flip | Jätä takaisinsoittopyyntö. | Leave a call-back request.
+> typed | Paina ykköstä, jos haluat ___. | takaisinsoiton | takaisinsoitto
+no: takaisinsoittoa = One whole call is wanted, so the object is total.
+form: *takaisinsoitto*, total object
+features: SIJAMUOTO=omanto NUMBER=singular
+ex: Paina ykköstä, jos haluat takaisinsoiton. | - | Press one if you would like to be called back.
+
+# lahete | lähete | word | noun | B1.2 | referral
+nuance: What one doctor writes so that you can go to a specialist, a laboratory or an X-ray. From *lähettää*, to send.
+forms: genitive = lähetteen; partitive = lähetettä; illative = lähetteeseen; gradation = t : tt
+ex: Lääkäri kirjoitti lähetteen röntgeniin. | Lääkäri kirjotti lähetteen röntgeniin. | The doctor wrote a referral for an X-ray.
+> typed | Lääkäri kirjoitti ___ röntgeniin. | lähetteen | lähete
+no: läheteen = Before the long *ee* there are two *t*s: *lähettee-*. One *t* is in *lähete* and *lähetettä*.
+form: *lähete*, total object, *t→tt*
+> flip
+
+# verikoe | verikoe | word | noun | B1.1 | blood test
+nuance: The letter may say *ravinnotta*, without food: you come without having eaten.
+forms: genitive = verikokeen; partitive = verikoetta; illative = verikokeeseen; gradation = – : k
+ex: Menen aamulla verikokeeseen. | Mä meen aamulla verikokeeseen. | I’m going for a blood test in the morning.
+> typed | Menen aamulla ___. | verikokeeseen / verikokeisiin | verikoe
+no: verikoeseen = A *k* comes back before the long *ee*: *koe*, but *kokeen*, *kokeeseen*. The partitive *koetta* has none.
+> flip | Tulkaa verikokeeseen ravinnotta. | Come to the blood test without having eaten.
+ex: Tulkaa verikokeeseen ravinnotta. | ~ Tulkaa verikokeeseen syömättä. | Come to the blood test without having eaten.
+
+# apteekki | apteekki | word | noun | A2.1 | pharmacy
+forms: genitive = apteekin; partitive = apteekkia; illative = apteekkiin; gradation = kk : k
+ex: Hain lääkkeet apteekista. | Mä hain lääkkeet apteekista. | I picked up my medicines from the pharmacy.
+> typed | Hain lääkkeet ___. | apteekista | apteekki
+no: apteekissa = English fetches things ‘at’ a place. *Hakea* asks *mistä*.
+no: apteekkista = A closed syllable has the weak grade: one *k*.
+
+# laake | lääke | word | noun | A2.1 | medicine, drug
+nuance: You take it, *ottaa*, or ‘eat’ it, *syödä*, also when it is a tablet that you swallow whole.
+forms: genitive = lääkkeen; partitive = lääkettä; illative = lääkkeeseen; gradation = k : kk
+ex: Otan lääkkeen aamulla. | Mä otan lääkkeen aamulla. | I’ll take the medicine in the morning.
+> typed | Tähän tautiin ei ole ___. | lääkettä | lääke
+no: lääkkettä = The partitive singular is weak like the basic form: one *k*.
+ex: Tähän tautiin ei ole lääkettä. | Tähän tautiin ei oo lääkettä. | There is no medicine for this disease.
+> flip
+
+# sarkylaake | särkylääke | word | noun | A2.2 | painkiller
+nuance: *Särky* is an ache, as in *päänsärky*, headache.
+forms: genitive = särkylääkkeen; partitive = särkylääkettä; illative = särkylääkkeeseen; gradation = k : kk
+ex: Otin särkylääkkeen tunti sitten. | Mä otin särkylääkkeen tunti sitten. | I took a painkiller an hour ago.
+> typed | Otin ___ tunti sitten. | särkylääkkeen | särkylääke
+no: särkylääkettä = This would be some amount of painkiller. One tablet, taken whole, is a total object.
+form: *särkylääke*, total object, *k→kk*
+
+# antibiootti | antibiootti | word | noun | B1.1 | antibiotic
+nuance: A course is a *kuuri*. In Finland antibiotics need a prescription.
+forms: genitive = antibiootin; partitive = antibioottia; illative = antibioottiin; gradation = tt : t
+ex: Syö antibioottikuuri loppuun. | - | Finish the course of antibiotics.
+> flip | Syö antibioottikuuri loppuun. | Finish the course of antibiotics.
+> typed | Söin ___ kaksi viikkoa. | antibiootteja / antibioottia | antibiootti
+no: antibiootit = This would be all of them, eaten up. With *kaksi viikkoa*, for two weeks, it is an activity: partitive.
+ex: Söin antibiootteja kaksi viikkoa. | Mä söin antibiootteja kaks viikkoo. | I was on antibiotics for two weeks.
+
+# annostus | annostus | word | noun | B1.2 | dosage
+nuance: How much and how often. One dose is *annos*, which is also a portion of food.
+forms: genitive = annostuksen; partitive = annostusta; illative = annostukseen
+ex: Tarkista annostus pakkauksesta. | ~ Kato annostus pakkauksesta. | Check the dosage on the packet.
+> flip
+> typed | Tarkista annostus ___. | pakkauksesta | pakkaus
+no: pakkauksessa = English reads it ‘on’ the packet. Finnish gets information from somewhere: *mistä*.
+
+# laastari | laastari | word | noun | A2.2 | plaster
+forms: genitive = laastarin; partitive = laastaria; illative = laastariin
+ex: Onko teillä laastaria? | Onks teillä laastaria? | Do you have a plaster?
+> typed | Onko teillä ___? | laastaria / laastareita | laastari
+no: laastarin = *Olla* takes no total object. A request for any plaster at all is in the partitive.
+no: laastari = Also good Finnish, for one plaster. The card asks for the usual form when any plaster will do: the partitive.
+
+# haittavaikutus | haittavaikutus | word | noun | B1.2 | side effect
+nuance: The word in the leaflet. In conversation usually *sivuvaikutus*.
+spoken: sivuvaikutus
+forms: genitive = haittavaikutuksen; partitive = haittavaikutusta; illative = haittavaikutukseen
+ex: Lääkkeellä voi olla haittavaikutuksia. | Lääkkeellä voi olla sivuvaikutuksia. | The medicine can have side effects.
+> typed | Lääkkeellä voi olla ___. | haittavaikutuksia | haittavaikutus
+no: haittavaikutukset = This would be a known set of them. An open number is in the partitive plural.
+no: haittavaikutusta = The partitive singular. The gloss has several.
+> flip
+
+# rokotus | rokotus | word | noun | B1.1 | vaccination
+nuance: The act. The vaccine itself is *rokote*, and to vaccinate is *rokottaa*.
+forms: genitive = rokotuksen; partitive = rokotusta; illative = rokotukseen
+ex: Sain rokotuksen eilen. | Mä sain rokotuksen eilen. | I was vaccinated yesterday.
+> flip
+> typed | Rokotus annetaan ___. | olkavarteen | olkavarsi | The vaccination is given in the upper arm.
+no: olkavarressa = English says ‘in’, but the injection goes into the arm: *mihin*.
+ex: Rokotus annetaan olkavarteen. | - | The vaccination is given in the upper arm.
+
+# sairausloma | sairausloma | word | noun | B1.1 | sick leave
+nuance: You are *sairauslomalla* and you go *sairauslomalle*. In speech *saikku*.
+spoken: saikku
+forms: genitive = sairausloman; partitive = sairauslomaa; illative = sairauslomaan
+ex: Olen sairauslomalla perjantaihin asti. | Mä oon saikulla perjantaihin asti. | I’m on sick leave until Friday.
+> typed | Olen ___ perjantaihin asti. | sairauslomalla | sairausloma
+no: sairauslomassa = Being on any kind of leave is *-lla*: *lomalla*.
+> flip | saikku | sick leave (informal)
+
+# laakarintodistus | lääkärintodistus | word | noun | B1.1 | medical certificate
+nuance: What an employer or a school may ask for. A plain *todistus* is any certificate, a school report too.
+forms: genitive = lääkärintodistuksen; partitive = lääkärintodistusta; illative = lääkärintodistukseen
+ex: Tarvitsen lääkärintodistuksen työnantajalle. | Mä tarviin lääkärintodistuksen työnantajalle. | I need a medical certificate for my employer.
+> typed | Tarvitsen ___ työnantajalle. | lääkärintodistuksen | lääkärintodistus
+no: lääkärintodistusta = One whole certificate is needed, so the object is total.
+form: *lääkärintodistus*, total object
+
+# hatanumero | hätänumero | word | noun | A2.1 | emergency number
+nuance: It is 112 for ambulance, fire and police alike. Advice on poisoning is given by a separate service, *Myrkytystietokeskus*.
+forms: genitive = hätänumeron; partitive = hätänumeroa; illative = hätänumeroon
+ex: Soita heti hätänumeroon. | - | Ring the emergency number at once.
+> typed | Soita heti ___. | hätänumeroon | hätänumero
+no: hätänumerolle = With *soittaa* a person takes *-lle*. A number asks *mihin*.
+
+# sairaala | sairaala | word | noun | A2.1 | hospital
+nuance: Tampere’s university hospital is known by its short name, *Tays*.
+forms: genitive = sairaalan; partitive = sairaalaa; illative = sairaalaan
+ex: Hän joutui sairaalaan. | Se joutu sairaalaan. | He or she ended up in hospital.
+> typed | Hän on ollut ___ viikon. | sairaalassa | sairaala
+no: sairaalalla = This would be at the building, for instance to meet someone. A patient is *-ssa*.
+ex: Hän on ollut sairaalassa viikon. | Se on ollu sairaalassa viikon. | He or she has been in hospital for a week.
+
+# leikkaus | leikkaus | word | noun | B1.1 | operation, surgery
+nuance: From *leikata*, to cut. The patient is the object: *minut leikataan*, I’m having an operation.
+forms: genitive = leikkauksen; partitive = leikkausta; illative = leikkaukseen
+ex: Hän toipui leikkauksesta nopeasti. | Se toipu leikkauksesta nopeesti. | He or she recovered quickly from the operation.
+> typed | Hän toipui ___ nopeasti. | leikkauksesta / leikkauksestaan | leikkaus
+no: leikkausta = *Toipua*, to recover, takes no object. It asks *mistä*.
+> flip | Minut leikataan huomenna. | I’m having an operation tomorrow.
+ex: Minut leikataan huomenna. | Mut leikataan huomenna. | I’m having an operation tomorrow.
+
+# neuvola | neuvola | word | noun | B1.1 | maternity and child health clinic
+nuance: From *neuvo*, advice. It follows a pregnancy and then the child’s growth until school age. Pregnant is *raskaana*.
+forms: genitive = neuvolan; partitive = neuvolaa; illative = neuvolaan
+ex: Käymme neuvolassa kerran kuussa. | Me käydään neuvolassa kerran kuussa. | We go to the child health clinic once a month.
+> typed | Varasin ajan ___. | neuvolaan / neuvolasta | neuvola
+no: neuvolassa = This is being at the clinic. The appointment is to it, *neuvolaan*, or got from it, *neuvolasta*.
+ex: Varasin ajan neuvolaan. | Mä varasin ajan neuvolaan. | I booked an appointment at the clinic.
+> flip
+
+# verenpaine | verenpaine | word | noun | B1.1 | blood pressure
+nuance: *Veri*, blood, in the genitive, and *paine*, pressure. ‘Raised’ is *koholla*.
+forms: genitive = verenpaineen; partitive = verenpainetta; illative = verenpaineeseen
+ex: Verenpaineeni on koholla. | Mun verenpaine on koholla. | My blood pressure is raised.
+> flip | Verenpaineeni on koholla. | My blood pressure is raised.
+> typed | Liikunta alentaa ___. | verenpainetta | verenpaine
+no: verenpaineen = Lowering something by degrees, with no end point, takes the partitive.
+ex: Liikunta alentaa verenpainetta. | - | Exercise lowers blood pressure.
+
+# parantua | parantua | word | verb, type 1 | B1.1 | to get well, to heal
+nuance: Of a person or a wound. *Parantaa* is to cure or improve something.
+forms: I, present = parannun; I, past = parannuin; gradation = nt : nn
+ex: Haava parantui nopeasti. | Haava parantu nopeesti. | The cut healed quickly.
+> typed | Toivottavasti ___ pian. | parannut | parantua, sinä
+no: parantut = The ending *-t* closes the syllable, so *nt* weakens to *nn*.
+no: paranet = Good Finnish with the same meaning, from the twin verb *parata*. The card asks for *parantua*.
+features: PERSON=2 NUMBER=singular TENSE=present_simple
+lemma: parantua
+form: *parantua*, you, present, *nt→nn*
+ex: Toivottavasti parannut pian. | Toivottavasti sä parannut pian. | I hope you get well soon.
+
+# uupumus | uupumus | word | noun | B1.2 | exhaustion, burnout
+nuance: Stronger and longer than *väsymys*, tiredness. Burnout from work is *työuupumus*.
+forms: genitive = uupumuksen; partitive = uupumusta; illative = uupumukseen
+ex: Hän jäi sairauslomalle uupumuksen takia. | Se jäi saikulle uupumuksen takia. | He or she went on sick leave because of exhaustion.
+> typed | Hän jäi sairauslomalle ___ takia. | uupumuksen / uupumuksensa | uupumus
+no: uupumusta = *Takia* takes the genitive.
+> flip
+
+# varaisin-ajan | Varaisin ajan lääkärille | phrase | - | A2.2 | I’d like to book a doctor’s appointment
+nuance: The conditional makes the request polite, so no word for ‘please’ is needed.
+spoken: Mä varaisin ajan lääkärille
+ex: Hei, varaisin ajan lääkärille. | Hei, mä varaisin ajan lääkärille. | Hello, I’d like to book a doctor’s appointment.
+> typed | Hei, ___ ajan lääkärille. | varaisin | varata, minä
+no: varasin = The past, ‘I booked’. The polite form has *-isi-* after the stem *vara-*.
+no: varaan = Understandable, but blunt on the phone. The gloss has ‘I’d like to’.
+no: haluaisin varata = Good Finnish, and just as polite. The card asks for one word, the conditional of *varata*.
+> flip
+
+# mihin-sattuu | Mihin sattuu? | phrase | - | A2.1 | Where does it hurt?
+nuance: The doctor’s question. The answer is in the same case: *jalkaan*, *päähän*, *selkään*.
+ex: Mihin sattuu? | - | Where does it hurt?
+> typed | ___ sattuu? | mihin | mikä
+no: missä = English asks ‘where’, but *sattua* asks ‘into where’: *mihin*.
+no: mistä = Heard in speech, mostly as *mistä kohtaa sattuu?*, whereabouts. The usual question is *mihin sattuu?*
+> flip
+
+# pikaista-paranemista | Pikaista paranemista! | phrase | - | A2.2 | Get well soon!
+nuance: A wish, and so in the partitive like *hyvää yötä*. For cards and messages, and also said aloud.
+spoken: Pikasta paranemista!
+ex: Pikaista paranemista! | Pikasta paranemista! | Get well soon!
+> flip
+
+# kolme-kertaa | kolme kertaa päivässä | phrase | - | A2.2 | three times a day
+nuance: A common line on medicine labels. After a number other than *yksi*, *kerta* is in the partitive singular.
+ex: Ota yksi tabletti kolme kertaa päivässä. | Ota yks tabletti kolme kertaa päivässä. | Take one tablet three times a day.
+> typed | Ota yksi tabletti kolme kertaa ___. | päivässä | päivä
+no: päivää = ‘A day’ here means ‘within a day’: *-ssä*. So too *viikossa* and *vuodessa*.
+> flip
+
+# tyhjaan-vatsaan | tyhjään vatsaan | phrase | - | B1.1 | on an empty stomach
+nuance: From the medicine label. The opposite is *ruoan kanssa*, with food.
+spoken: tyhjään mahaan
+ex: Ota lääke tyhjään vatsaan. | Ota lääke tyhjään mahaan. | Take the medicine on an empty stomach.
+> typed | Ota lääke ___. | tyhjään vatsaan | tyhjä vatsa
+no: tyhjällä vatsalla = Also said. The usual label has the medicine going into the stomach: *mihin*.
+form: *tyhjä vatsa*, illative
+> flip
+
+# perua-aika | perua aika | phrase | - | A2.2 | to cancel an appointment
+nuance: *Peruuttaa* means the same. An appointment that you neither cancel nor use may be charged for.
+ex: Minun täytyy perua aika. | Mun täytyy perua aika. | I have to cancel my appointment.
+> typed | ___ ajan eilen. | peruin | perua, minä
+no: perun = This is the present. *Eilen* needs the past, with *-i-*.
+no: peruutin = Good Finnish with the same meaning, from *peruuttaa*. The card asks for *perua*.
+ex: Peruin ajan eilen. | Mä peruin ajan eilen. | I cancelled the appointment yesterday.
+> flip
+
+# uusia-resepti | uusia resepti | phrase | - | B1.1 | to renew a prescription
+nuance: *Uusia* is to make *uusi*, new. Prescriptions are electronic. You can see them and ask for a renewal in the national service *OmaKanta*. A *resepti* is also a recipe.
+ex: Haluaisin uusia reseptin. | Mä haluisin uusia reseptin. | I’d like to renew a prescription.
+> typed | Lääkäri ___ reseptin. | uusi | uusia
+no: uusii = This is the present. The gloss has the past.
+no: uusia = This is the basic form. The sentence needs a verb form for *lääkäri*.
+features: PERSON=3 NUMBER=singular TENSE=past_imperfective
+lemma: uusia
+form: *uusia*, he or she, past
+ex: Lääkäri uusi reseptin. | - | The doctor renewed the prescription.
+> flip
+
+# hoidon-tarpeen | hoidon tarpeen arviointi | phrase | - | B1.2 | assessment of the need for care
+nuance: What the first call or contact is for: a nurse asks about your symptoms and decides how soon you need care, and whose.
+ex: Hoidon tarpeen arviointi tehdään usein puhelimessa. | Hoidon tarpeen arviointi tehään usein puhelimessa. | The need for care is often assessed on the phone.
+> typed | Hoidon ___ arviointi tehdään usein puhelimessa. | tarpeen | tarve
+no: tarven = Before the long *ee* the *v* becomes *p*: *tarve*, but *tarpeen*.
+> flip
+
+# hengita-syvaan | Hengitä syvään | phrase | - | B1.1 | Breathe in deeply
+nuance: Said while the doctor listens to your lungs. *Pidätä hengitystä* is ‘hold your breath’.
+ex: Hengitä syvään ja pidätä hengitystä. | - | Breathe in deeply and hold your breath.
+> typed | ___ syvään. | hengitä | hengittää, sinä
+no: hengittää = The basic form is not a command. The command is the *minä* form without *-n*: *hengitän*, *hengitä*.
+is: imperative
+form: *hengittää*, command to one person, *tt→t*
+ex: Hengitä syvään. | - | Breathe in deeply.
+> flip | Pidätä hengitystä. | Hold your breath.
+ex: Pidätä hengitystä. | - | Hold your breath.
+
+# mika-vaivaa | Mikä sinua vaivaa? | phrase | - | B1.1 | What’s the matter?
+nuance: Asked at the doctor’s. *Mikä sinulla on?* means the same.
+spoken: Mikä sua vaivaa?
+ex: Mikä sinua vaivaa? | Mikä sua vaivaa? | What’s the matter with you?
+> typed | Mikä ___ vaivaa? | sinua | sinä
+no: sinulla = This goes with *on*: *mikä sinulla on?* *Vaivata*, to trouble, takes the partitive.
+> flip

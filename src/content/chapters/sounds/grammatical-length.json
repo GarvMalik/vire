@@ -1,0 +1,1063 @@
+{
+  "key": "fi.sounds.grammatical-length",
+  "domain": "sounds",
+  "title": "Length that marks grammar",
+  "cefr": "A1.3",
+  "body": {
+    "idea": "Length also does the work of an ending. *Suomen* is ‘of Finland’ and *Suomeen* is ‘to Finland’, and all that separates them is one long vowel. Such a vowel is at the end of the word, where English speakers tend to let sounds fade. If you do not hear it, you miss who acts, where someone is going, or how much is meant.",
+    "sections": [
+      {
+        "heading": "Three places where a long vowel is the ending",
+        "text": "Many words end in one short vowel. Making it longer, alone or with an *-n*, gives three very common forms. The illative says ‘to’ or ‘into’. The third person says ‘he, she or it’. The partitive of words in *-a* and *-ä* says ‘some’ or marks an object that is not whole.",
+        "examples": [
+          {
+            "standard": "Hän ei puhu paljon, mutta hän puhuu hyvin.",
+            "spoken": "Se ei puhu paljon, mut se puhuu hyvin.",
+            "regional": null,
+            "gloss": "He or she doesn’t speak much, but speaks well."
+          }
+        ],
+        "table": {
+          "caption": "Short and long",
+          "columns": [
+            {
+              "title": "Short",
+              "lang": "fi"
+            },
+            {
+              "title": "What it is",
+              "lang": "en"
+            },
+            {
+              "title": "Long",
+              "lang": "fi"
+            },
+            {
+              "title": "What it is",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Suomen",
+              "of Finland",
+              "Suomeen",
+              "to Finland"
+            ],
+            [
+              "koulun",
+              "of the school",
+              "kouluun",
+              "to school"
+            ],
+            [
+              "puhu",
+              "after ei: not speak",
+              "puhuu",
+              "he or she speaks"
+            ],
+            [
+              "tule",
+              "come!",
+              "tulee",
+              "he or she comes"
+            ],
+            [
+              "kala",
+              "a fish",
+              "kalaa",
+              "some fish"
+            ],
+            [
+              "kylän",
+              "of the village",
+              "kylään",
+              "to the village"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When the vowel is already long",
+        "text": "A word that ends in a long vowel or a diphthong has nothing left to lengthen, so the illative has another shape. One-syllable words take *-h-*, the same vowel and *-n*: *maa : maahan*, *työ : työhön*. Longer ones take *-seen*: *Espooseen*, *huoneeseen*. A verb stem that already ends in a long vowel or a diphthong does not change: *hän syö*, *hän ui*.",
+        "examples": [
+          {
+            "standard": "Bussi menee Espooseen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bus goes to Espoo."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Hearing it",
+        "text": "The stress stays on the first syllable, so the long vowel at the end is not louder, only longer. Give it its full time when you speak. In *kouluun* the second syllable lasts as long as the first, although it is weaker.",
+        "examples": [
+          {
+            "standard": "Lapset menevät kouluun.",
+            "spoken": "Lapset menee kouluun.",
+            "regional": null,
+            "gloss": "The children are going to school."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sounds.length",
+        "why": "There length tells one word from another, *tuli* and *tuuli*. Here it tells two forms of the same word apart."
+      },
+      {
+        "key": "fi.nouns.inner-cases",
+        "why": "When to use the illative is explained there. This chapter is about hearing and saying it."
+      },
+      {
+        "key": "fi.spoken.vowels",
+        "why": "In speech *kahvia* can be *kahvii*, a long vowel that comes from two different ones."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sounds.grammatical-length.suomeen",
+      "kind": "word",
+      "lemma": "Suomi",
+      "pos": "proper noun",
+      "cefr": "A1.3",
+      "gloss": "Finland",
+      "detail": {
+        "nuance": "*Suomi* without a capital is the language.",
+        "spoken": "Suomi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "Suomen"
+          },
+          {
+            "label": "partitive",
+            "form": "Suomea"
+          },
+          {
+            "label": "illative",
+            "form": "Suomeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Muutin Suomeen.",
+            "spoken": "Mä muutin Suomeen.",
+            "regional": null,
+            "gloss": "I moved to Finland."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutin ___.",
+            "cue": "Suomi",
+            "gloss": "I moved to Finland."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Suomeen",
+            "accept": [
+              "Suomeen"
+            ],
+            "reject": [
+              {
+                "text": "Suomen",
+                "reason": "With one *e* this is ‘of Finland’, or ‘Finnish’ as in *Suomen kesä*."
+              },
+              {
+                "text": "Suomessa",
+                "reason": "This is ‘in Finland’. Moving goes ‘to’ a place."
+              }
+            ],
+            "lemma": "Suomi",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*Suomi*, illative",
+            "note": {
+              "text": "The illative makes the last vowel long before *-n*: *Suome-*, *Suomeen*.",
+              "contrast": {
+                "a": "Suomeen",
+                "aGloss": "to Finland",
+                "b": "Suomen",
+                "bGloss": "of Finland"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Muutin Suomeen.",
+                "spoken": "Mä muutin Suomeen.",
+                "regional": null,
+                "gloss": "I moved to Finland."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Suomen",
+              "Suomeen"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Suomen",
+            "accept": [
+              "Suomen"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "One short *e* before the *-n*: the genitive.",
+              "contrast": {
+                "a": "Suomen",
+                "aGloss": "of Finland",
+                "b": "Suomeen",
+                "bGloss": "to Finland"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suomen kesä on lyhyt.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The Finnish summer is short."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.kouluun",
+      "kind": "word",
+      "lemma": "koulu",
+      "pos": "noun",
+      "cefr": "A1.3",
+      "gloss": "school",
+      "detail": {
+        "nuance": null,
+        "spoken": "koulu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "koulun"
+          },
+          {
+            "label": "partitive",
+            "form": "koulua"
+          },
+          {
+            "label": "illative",
+            "form": "kouluun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapset menevät kouluun.",
+            "spoken": "Lapset menee kouluun.",
+            "regional": null,
+            "gloss": "The children are going to school."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapset menevät ___.",
+            "cue": "koulu",
+            "gloss": "The children are going to school."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kouluun",
+            "accept": [
+              "kouluun"
+            ],
+            "reject": [
+              {
+                "text": "koulun",
+                "reason": "With one *u* before the *-n* this is ‘of the school’."
+              },
+              {
+                "text": "koulussa",
+                "reason": "This is ‘at school’. *Mennä* needs the ending for ‘to’."
+              }
+            ],
+            "lemma": "koulu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*koulu*, illative",
+            "note": {
+              "text": "A diphthong and a long vowel in one word, and both get their full time: *-ou-* and then *uu*.",
+              "contrast": {
+                "a": "kouluun",
+                "aGloss": "to school",
+                "b": "koulun piha",
+                "bGloss": "the school yard"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapset menevät kouluun.",
+                "spoken": "Lapset menee kouluun.",
+                "regional": null,
+                "gloss": "The children are going to school."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "koulun",
+              "kouluun"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kouluun",
+            "accept": [
+              "kouluun"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The last vowel is long, so somebody is on the way there.",
+              "contrast": {
+                "a": "kouluun",
+                "aGloss": "to school",
+                "b": "koulun",
+                "bGloss": "of the school"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapset menevät kouluun.",
+                "spoken": "Lapset menee kouluun.",
+                "regional": null,
+                "gloss": "The children are going to school."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.puhuu",
+      "kind": "concept",
+      "lemma": "puhua",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "he or she speaks; not speak",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän puhuu suomea.",
+            "spoken": "Se puhuu suomee.",
+            "regional": null,
+            "gloss": "He or she speaks Finnish."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ suomea.",
+            "cue": "puhua",
+            "gloss": "He or she speaks Finnish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhuu",
+            "accept": [
+              "puhuu"
+            ],
+            "reject": [
+              {
+                "text": "puhu",
+                "reason": "With a short *u* this follows *ei*, or it is a command."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*puhua*, he or she, present",
+            "note": {
+              "text": "The third person has no consonant ending. The long vowel is the ending.",
+              "contrast": {
+                "a": "hän puhuu",
+                "aGloss": "he or she speaks",
+                "b": "hän ei puhu",
+                "bGloss": "he or she doesn’t speak"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän puhuu suomea.",
+                "spoken": "Se puhuu suomee.",
+                "regional": null,
+                "gloss": "He or she speaks Finnish."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ei ___ suomea.",
+            "cue": "puhua",
+            "gloss": "He or she doesn’t speak Finnish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puhu",
+            "accept": [
+              "puhu"
+            ],
+            "reject": [
+              {
+                "text": "puhuu",
+                "reason": "After *ei* the verb has no personal ending, so the vowel is short."
+              }
+            ],
+            "lemma": "puhua",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*puhua*, after the negative verb",
+            "note": {
+              "text": "The person is already in *ei*. What follows is the bare stem, with a short vowel.",
+              "contrast": {
+                "a": "ei puhu",
+                "aGloss": "doesn’t speak",
+                "b": "puhuu",
+                "bGloss": "speaks"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän ei puhu suomea.",
+                "spoken": "Se ei puhu suomee.",
+                "regional": null,
+                "gloss": "He or she doesn’t speak Finnish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.tulee",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "comes; come!",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Bussi tulee.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bus is coming."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Varo, bussi ___!",
+            "cue": "tulla",
+            "gloss": "Watch out, there’s a bus coming!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulee",
+            "accept": [
+              "tulee"
+            ],
+            "reject": [
+              {
+                "text": "tule",
+                "reason": "With a short *e* this is a command: ‘come’."
+              },
+              {
+                "text": "tuli",
+                "reason": "This is the past: the bus came."
+              }
+            ],
+            "lemma": "tulla",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tulla*, he or she, present",
+            "note": {
+              "text": "The long *ee* at the end is the whole difference between a statement and a command.",
+              "contrast": {
+                "a": "Bussi tulee.",
+                "aGloss": "The bus is coming.",
+                "b": "Tule tänne!",
+                "bGloss": "Come here!"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Varo, bussi tulee!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Watch out, there’s a bus coming!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tule ajoissa!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Come on time!",
+            "accept": [
+              "Come on time!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "A short *e*: the command to one person.",
+              "contrast": {
+                "a": "Tule!",
+                "aGloss": "Come!",
+                "b": "Hän tulee.",
+                "bGloss": "He or she is coming."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule ajoissa!",
+                "spoken": "Tuu ajoissa!",
+                "regional": null,
+                "gloss": "Come on time!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.kalaa",
+      "kind": "word",
+      "lemma": "kala",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "fish",
+      "detail": {
+        "nuance": "The partitive of words in *-a* is one more *a*: *pizzaa*, *kanaa*, *omenaa*.",
+        "spoken": "kala",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kalan"
+          },
+          {
+            "label": "partitive",
+            "form": "kalaa"
+          },
+          {
+            "label": "illative",
+            "form": "kalaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syömme usein kalaa.",
+            "spoken": "Me syödään usein kalaa.",
+            "regional": null,
+            "gloss": "We often eat fish."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syömme usein ___.",
+            "cue": "kala",
+            "gloss": "We often eat fish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kalaa",
+            "accept": [
+              "kalaa"
+            ],
+            "reject": [
+              {
+                "text": "kala",
+                "reason": "With a short *a* this is the basic form: ‘a fish’, as a subject."
+              },
+              {
+                "text": "kalan",
+                "reason": "This is one whole fish."
+              }
+            ],
+            "lemma": "kala",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kala*, partitive",
+            "note": {
+              "text": "Fish as food, with no set amount, is in the partitive. After *-a* the partitive ending is one more *a*.",
+              "contrast": {
+                "a": "kalaa",
+                "aGloss": "some fish",
+                "b": "kala",
+                "bGloss": "a fish"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syömme usein kalaa.",
+                "spoken": "Me syödään usein kalaa.",
+                "regional": null,
+                "gloss": "We often eat fish."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kala",
+              "kalaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kalaa",
+            "accept": [
+              "kalaa"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The last vowel is long, so it is an amount and not one fish.",
+              "contrast": {
+                "a": "kalaa",
+                "aGloss": "some fish",
+                "b": "kala",
+                "bGloss": "a fish"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Syömme usein kalaa.",
+                "spoken": "Me syödään usein kalaa.",
+                "regional": null,
+                "gloss": "We often eat fish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.espooseen",
+      "kind": "word",
+      "lemma": "Espoo",
+      "pos": "proper noun",
+      "cefr": "A1.3",
+      "gloss": "Espoo, a city beside Helsinki",
+      "detail": {
+        "nuance": null,
+        "spoken": "Espoo",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "Espoon"
+          },
+          {
+            "label": "partitive",
+            "form": "Espoota"
+          },
+          {
+            "label": "illative",
+            "form": "Espooseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Bussi menee Espooseen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The bus goes to Espoo."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Bussi menee ___.",
+            "cue": "Espoo",
+            "gloss": "The bus goes to Espoo."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Espooseen",
+            "accept": [
+              "Espooseen"
+            ],
+            "reject": [
+              {
+                "text": "Espoon",
+                "reason": "This is ‘of Espoo’. The *oo* is long already, so it cannot show ‘to’."
+              },
+              {
+                "text": "Espoossa",
+                "reason": "This is ‘in Espoo’. The bus is on its way there."
+              }
+            ],
+            "lemma": "Espoo",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*Espoo*, illative",
+            "note": {
+              "text": "A longer word that ends in a long vowel takes *-seen*: *Espooseen*, *Porvooseen*.",
+              "contrast": {
+                "a": "Espooseen",
+                "aGloss": "long vowel already there",
+                "b": "Turkuun",
+                "bGloss": "short vowel made long",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Bussi menee Espooseen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The bus goes to Espoo."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.maahan",
+      "kind": "word",
+      "lemma": "maa",
+      "pos": "noun",
+      "cefr": "A1.3",
+      "gloss": "ground, earth; country",
+      "detail": {
+        "nuance": "*Maalla* is ‘in the countryside’, and *maassa* is ‘on the ground’ or ‘in the country’.",
+        "spoken": "maa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maan"
+          },
+          {
+            "label": "partitive",
+            "form": "maata"
+          },
+          {
+            "label": "illative",
+            "form": "maahan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Puhelin putosi maahan.",
+            "spoken": "Puhelin putos maahan.",
+            "regional": null,
+            "gloss": "The phone fell on the ground."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Puhelin putosi ___.",
+            "cue": "maa",
+            "gloss": "The phone fell on the ground."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maahan",
+            "accept": [
+              "maahan"
+            ],
+            "reject": [
+              {
+                "text": "maaan",
+                "reason": "Finnish does not write three of the same vowel in a row. The *h* comes in between."
+              },
+              {
+                "text": "maassa",
+                "reason": "This is ‘on the ground’, for something already there. Falling goes ‘to’."
+              }
+            ],
+            "lemma": "maa",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*maa*, illative",
+            "note": {
+              "text": "A word of one syllable takes *-h-*, its own vowel and *-n*: *maahan*, *työhön*, *suuhun*.",
+              "contrast": {
+                "a": "maahan",
+                "aGloss": "to the ground",
+                "b": "maan",
+                "bGloss": "of the ground"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Puhelin putosi maahan.",
+                "spoken": "Puhelin putos maahan.",
+                "regional": null,
+                "gloss": "The phone fell on the ground."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.grammatical-length.kylaan",
+      "kind": "word",
+      "lemma": "kylä",
+      "pos": "noun",
+      "cefr": "A1.3",
+      "gloss": "village; a visit",
+      "detail": {
+        "nuance": "*Tulla kylään* is a fixed phrase: to come and visit someone at home.",
+        "spoken": "kylä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kylän"
+          },
+          {
+            "label": "partitive",
+            "form": "kylää"
+          },
+          {
+            "label": "illative",
+            "form": "kylään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tulkaa meille kylään!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Come and visit us!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tulkaa meille ___!",
+            "cue": "kylä",
+            "gloss": "Come and visit us!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kylään",
+            "accept": [
+              "kylään"
+            ],
+            "reject": [
+              {
+                "text": "kylän",
+                "reason": "With one *ä* this is ‘of the village’."
+              },
+              {
+                "text": "kylässä",
+                "reason": "This is ‘on a visit’, for being there. *Tulla* needs ‘to’."
+              }
+            ],
+            "lemma": "kylä",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kylä*, illative",
+            "note": {
+              "text": "The illative again, from *kylä*: a long *ää* and *-n*.",
+              "contrast": {
+                "a": "tulla kylään",
+                "aGloss": "to come for a visit",
+                "b": "olla kylässä",
+                "bGloss": "to be visiting"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulkaa meille kylään!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Come and visit us!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

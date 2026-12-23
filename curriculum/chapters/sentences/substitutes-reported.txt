@@ -1,0 +1,159 @@
+key: fi.sentences.substitutes-reported
+read: yes
+idea: Two more kinds of clause can be packed into a verb form. One tells how something is done or left undone: *tekemällä*, ‘by doing’, *tekemättä*, ‘without doing’. The other reports what is said, thought or seen, and replaces an *että* clause: *hän kertoi tulevansa*. In the reported kind everything hangs on two choices: is it the same person or another, and does the event come before the telling or not.
+confused: fi.sentences.substitutes-time | There a personal pronoun has two marks, *hänen tullessaan*. In reported speech another person has only the genitive: *hänen tulevan*.
+confused: fi.verbs.ma-infinitive | *Tekemällä* and *tekemättä* are cases of the MA infinitive. That chapter shows its other cases.
+confused: fi.verbs.participles | *Tulevan* and *tulleen* are the genitives of participles, and before a noun they describe it: *tulevan viikon*.
+confused: fi.rections.correlates | There the *että* clause stays and leans on a word such as *siitä*.
+
+== How: by doing, without doing, in the manner of
+*-Malla* or *-mällä* names a method: do this and that follows. *-Matta* or *-mättä* says that something is left out, and its object is in the partitive, as in any negative: *sanomatta sanaakaan*. If someone else is the one who does not do it, that person is in the genitive: *kenenkään huomaamatta*. The E infinitive in *-en* paints the manner of moving or speaking: *juosten*, running; *hymyillen*, smiling.
+table: The forms
+| Verb | By doing | Without doing | Report, not earlier | Report, earlier
+| tulla | tule|malla | tule|matta | tuleva|n | tullee|n
+| tehdä | teke|mällä | teke|mättä | tekevä|n | tehnee|n
+| lukea | luke|malla | luke|matta | lukeva|n | lukenee|n
+| avata | avaa|malla | avaa|matta | avaava|n | avannee|n
+| olla | ole|malla | ole|matta | oleva|n | ollee|n
+ex: Opin suomea kuuntelemalla radiota. | Mä opin suomee kuuntelemalla radiota. | I learn Finnish by listening to the radio.
+
+== What was said: whose action, and when
+After verbs such as *kertoa*, *sanoa*, *luulla*, *uskoa*, *väittää*, *kuulla* and *nähdä*, the form in *-van* or *-vän* is for what happens at the same time or later, and the form in *-neen* for what happened before. If the subject reports on itself, the possessive suffix is added and nothing else: *kertoi tulevansa*. If the report is about someone else, that person is in the genitive and there is no suffix.
+table: He or she said that …
+| With että | Packed | Who and when (en)
+| Hän kertoi, että hän tulee. | Hän kertoi tulevansa. | the same person, not yet
+| Hän kertoi, että hän oli tullut. | Hän kertoi tulleensa. | the same person, already
+| Hän kertoi, että Liisa tulee. | Hän kertoi Liisan tulevan. | someone else, not yet
+| Hän kertoi, että Liisa oli tullut. | Hän kertoi Liisan tulleen. | someone else, already
+ex: Hän kertoi tulevansa huomenna. | ~ Se sano, et se tulee huomenna. | He or she said he or she would come tomorrow.
+
+== When a plain clause is better
+The reported forms cannot be negated, so ‘said that he wasn’t coming’ has to be *sanoi, ettei tule*. They do not carry a question either. In speech *että* is the natural choice, and in writing a long or many-sided report is clearer with it. News language, on the other hand, is fond of the passive with these forms: *hänen kerrotaan muuttaneen*, ‘he or she is said to have moved’.
+ex: Hän sanoi, ettei tule. | Se sano, et se ei tuu. | He or she said he or she wasn’t coming.
+
+# kuuntelemalla | kuunnella | concept | - | B2.1 | By doing: -malla
+nuance: English often leaves the ‘by’ out: *säästin rahaa pyöräilemällä*, ‘I saved money cycling’.
+ex: Opin suomea kuuntelemalla radiota. | Mä opin suomee kuuntelemalla radiota. | I learn Finnish by listening to the radio.
+> typed | Opin suomea ___ radiota. | kuuntelemalla | kuunnella | I learn Finnish by listening to the radio.
+no: kuunnellen = Good Finnish, above all after its object: *radiota kuunnellen*. It tells the manner. The card asks for the form that names the method.
+no: kuuntelematta = This is the opposite, ‘without listening’.
+no: kuunnellessani = This is ‘while I listen’: it gives the time and not the method.
+rule: The answer to ‘how do you manage it?’ is the MA infinitive with *-lla* or *-llä*.
+vs: kuuntelemalla radiota | by listening to the radio | radiota kuunnellessani | while I listen to the radio
+form: *kuunnella*, MA infinitive in *-lla*
+
+# sanomatta | sanoa | concept | - | B2.1 | Without doing: -matta
+nuance: With *jättää* it is ‘to leave undone’: *jätin laskun maksamatta*. With *olla* it is ‘not to do’: *olin sanomatta mitään*.
+ex: Hän lähti sanomatta sanaakaan. | Se lähti sanomatta sanaakaan. | He or she left without saying a word.
+> typed | Hän lähti ___ sanaakaan. | sanomatta | sanoa | He or she left without saying a word.
+no: sanomalla = This would be ‘by saying’.
+no: sanoen = This is ‘saying’, and *sanaakaan* needs something negative.
+rule: *-Matta* carries the negative inside it, so its object is in the partitive and *-kaan* fits.
+vs: sanomatta sanaakaan | without saying a word | sanomalla kaiken | by saying everything
+is: MA-infinitive
+form: *sanoa*, MA infinitive in *-tta*
+> flip | En voinut olla nauramatta. | I couldn’t help laughing.
+rule: Literally ‘I could not be without laughing’. The two negatives cancel out.
+vs: En voinut olla nauramatta. | I couldn’t help laughing. | En voinut nauraa. | I couldn’t laugh.
+ex: En voinut olla nauramatta. | Mä en voinu olla nauramatta. | I couldn’t help laughing.
+
+# tietamattani | tietämättäni | word | adverb | B2.2 | without my knowing
+nuance: The one who does not know is in the genitive, in a suffix, or in both: *Liisan tietämättä*, *minun tietämättäni*.
+ex: Hän myi auton tietämättäni. | Se myi auton mun tietämättä. | He or she sold the car without my knowing.
+> typed | Hän myi auton ___. | tietämättäni / minun tietämättäni | tietää, minä | He or she sold the car without my knowing.
+no: tietämättään = With *-än* the one who does not know is the seller: ‘without knowing it’.
+no: tietämättä = This does not say who is unaware, and it would be taken as the seller.
+rule: The subject of the sentence sells, and someone else does not know. That person has to be marked.
+vs: Hän myi auton tietämättäni. | He or she sold the car without my knowing. | Hän loukkasi minua tietämättään. | He or she hurt my feelings without knowing it.
+lemma: tietämä
+form: *tietää*, MA infinitive in *-tta*, *minä*
+> flip | Lähdin kenenkään huomaamatta. | I left without anyone noticing.
+rule: *Kenenkään* is the genitive of *kukaan*: nobody noticed. The leaving is mine.
+vs: kenenkään huomaamatta | without anyone noticing | huomaamatta ketään | without noticing anyone
+ex: Lähdin kenenkään huomaamatta. | Mä lähin kenenkään huomaamatta. | I left without anyone noticing.
+
+# juosten | juosta | concept | - | B2.1 | The manner: -en
+nuance: Common in a few set words: *kävellen*, on foot; *alkaen*, starting from; *johtuen*, owing to.
+ex: Lapset tulivat juosten kotiin. | Lapset tuli juosten kotiin. | The children came running home.
+> typed | Lapset tulivat ___ kotiin. | juosten | juosta | The children came running home.
+no: juoksemalla = This would make running the method by which they managed to get home.
+no: juostessa = This gives a time, ‘when running’.
+no: juoksemaan = This is ‘to run’, as a purpose: *lapset tulivat juoksemaan*.
+rule: With a verb of moving, *-en* tells what the moving looked like.
+vs: Lapset tulivat juosten. | The children came running. | Lapset tulivat juoksemaan. | The children came to run.
+form: *juosta*, E infinitive in *-en*
+
+# tulevansa | tulevansa | word | verb form | B2.2 | that he or she (the same person) is coming
+nuance: With *minä* the suffix is *-ni*: *kerroin tulevani*.
+spoken: et se tulee
+ex: Hän kertoi tulevansa huomenna. | ~ Se sano, et se tulee huomenna. | He or she said he or she would come tomorrow.
+> typed | Hän kertoi ___ huomenna. | tulevansa | tulla | The person said that he or she, the same person, would come tomorrow.
+no: tulevan = Without a suffix this needs another person in the genitive: *kertoi Liisan tulevan*.
+no: tulleensa = This is for something already done, and *huomenna* is still ahead.
+no: tulevani = The suffix must match *hän*.
+rule: The same person tells and comes, so the suffix alone shows the subject. *-Va-* covers the present and the future.
+vs: Hän kertoi tulevansa. | He or she said he or she was coming. | Hän kertoi Liisan tulevan. | He or she said that Liisa was coming.
+lemma: tuleva
+form: *tulla*, *-va* participle, suffix of *hän*
+
+# maksaneensa | maksaneensa | word | verb form | B2.2 | that he or she (the same person) has paid
+ex: Hän väitti maksaneensa laskun. | ~ Se väitti, et se oli maksanu laskun. | He or she claimed to have paid the bill.
+spoken: et se oli maksanu
+> typed | Hän väitti ___ laskun. | maksaneensa | maksaa | He or she claimed to have paid the bill.
+no: maksavansa = This would be a claim about now or later: that he or she will pay.
+no: maksaneen = Without a suffix this needs another person in the genitive.
+no: maksanut = After *väittää* this needs *että* and *olla*: *väitti, että oli maksanut*.
+rule: The paying came before the claiming, so the participle is the one in *-nee-*.
+vs: Hän väitti maksaneensa. | He or she claimed to have paid. | Hän lupasi maksaa. | He or she promised to pay.
+lemma: maksanut
+form: *maksaa*, *-nut* participle, suffix of *hän*
+
+# liisan-muuttaneen | muuttaa | concept | - | C1 | Someone else: genitive, no suffix
+ex: Kuulin Liisan muuttaneen Ruotsiin. | ~ Mä kuulin, et Liisa oli muuttanu Ruotsiin. | I heard that Liisa had moved to Sweden.
+> typed | Kuulin Liisan ___ Ruotsiin. | muuttaneen | muuttaa | I heard that Liisa had moved to Sweden.
+no: muuttaneensa = The suffix would mean that the subject of the main verb is the one who moved. Here it is Liisa.
+no: muuttavan = This is for a move that is going on or still ahead.
+no: muuttanut = After the genitive the participle is in the genitive as well.
+rule: *Liisan* names the one who moved. The participle follows without a suffix, unlike in *Liisan muutettua*, which is about time.
+vs: Kuulin Liisan muuttaneen. | I heard that Liisa had moved. | Kuulin Liisan muuttavan. | I heard that Liisa was going to move.
+lemma: muuttanut
+form: *muuttaa*, *-nut* participle, genitive
+> flip | Luulin sinun olevan lomalla. | I thought you were on holiday.
+rule: *Sinun* is the genitive of the one it is about. The participle is present because both things were true at the same time.
+vs: Luulin sinun olevan lomalla. | I thought you were on holiday. | Luulin sinun olleen lomalla. | I thought you had been on holiday.
+ex: Luulin sinun olevan lomalla. | ~ Mä luulin, et sä oot lomalla. | I thought you were on holiday.
+
+# hanen-tulevan | hänen tulevan | concept | - | C1 | Hänen or a suffix: two different people
+nuance: English ‘she said she was coming’ does not tell the two apart. Finnish does.
+ex: Liisa sanoi hänen tulevan. | ~ Liisa sano, et se tulee. | Liisa said that he or she, someone else, was coming.
+> typed | Liisa sanoi ___ tulevan. | hänen | hän | Liisa said that he or she, someone else, was coming.
+no: hän = The basic form goes with a clause: *että hän tulee*.
+no: hänet = The one who comes is not the object of *sanoi*. The participle needs the genitive.
+rule: The doer of *tulevan* is in the genitive, and the participle has no suffix.
+vs: Liisa sanoi hänen tulevan. | Liisa said that someone else was coming. | hänen tullessaan | when he or she came, with a suffix
+> flip | Liisa sanoi hänen tulevan. | Liisa said that he or she (someone else) was coming.
+rule: *Hänen* without a suffix on the verb points away from the subject. About herself Liisa would have said *tulevansa*.
+vs: Liisa sanoi hänen tulevan. | Liisa said that someone else was coming. | Liisa sanoi tulevansa. | Liisa said that she herself was coming.
+
+# hanen-kerrotaan | hänen kerrotaan | phrase | - | C1 | he or she is said to
+nuance: The language of news and research. *Uskotaan*, is believed; *epäillään*, is suspected; *arvioidaan*, is estimated, are used in the same way.
+ex: Hänen kerrotaan muuttaneen ulkomaille. | - | He or she is said to have moved abroad.
+> typed | ___ kerrotaan muuttaneen ulkomaille. | hänen | hän | He or she is said to have moved abroad.
+no: hän = English makes the person the subject. In Finnish the person belongs to *muuttaneen* and is in the genitive.
+no: hänet = This is the object form. Nobody is moving this person.
+no: hänelle = This would be the one who is told something.
+rule: *Kerrotaan* is a passive with no subject. The one the report is about stays in the genitive.
+vs: Hänen kerrotaan muuttaneen. | He or she is said to have moved. | Hänelle kerrotaan kaikki. | He or she is told everything.
+
+# ettei | ettei | word | conjunction | B2.1 | that … not
+nuance: *Että* and *ei* join into one word, with the personal endings: *etten*, *ettet*, *ettei*, *ettemme*, *ettette*, *etteivät*. *Että ei* is also correct.
+spoken: et ei
+ex: Hän sanoi, ettei tule. | Se sano, et se ei tuu. | He or she said he or she wasn’t coming.
+> typed | Hän sanoi, ___ tule. | ettei / että ei / ettei hän / että hän ei | että + ei | He or she said he or she wasn’t coming.
+no: että = This leaves out the negative.
+no: etten = This is the form for *minä*: ‘that I’m not’.
+rule: The reported participles have no negative of their own, so a negative report needs a clause.
+vs: Hän sanoi, ettei tule. | He or she said he or she wasn’t coming. | Hän sanoi tulevansa. | He or she said he or she was coming.
+instruction: Type the negative conjunction
+lemma: ettei
+form: *että* and *ei*

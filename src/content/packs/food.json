@@ -1,0 +1,5858 @@
+{
+  "key": "fi.pack.food",
+  "track": "fi",
+  "title": "Food, cooking and restaurants",
+  "intro": "Words for the kitchen, the recipe, the lunch queue and the restaurant table, with what you need to ask when something must not be in the food.",
+  "notes": [
+    {
+      "key": "fi.food.leipa",
+      "kind": "word",
+      "lemma": "leipä",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "bread",
+      "detail": {
+        "nuance": "The everyday kind is often dark rye bread, *ruisleipä*. One slice, with something on it, is also *leipä*: *söin kaksi leipää*.",
+        "spoken": "leipä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "leivän"
+          },
+          {
+            "label": "partitive",
+            "form": "leipää"
+          },
+          {
+            "label": "illative",
+            "form": "leipään"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syön aamulla leipää.",
+            "spoken": "Mä syön aamulla leipää.",
+            "regional": null,
+            "gloss": "I eat bread in the morning."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syön aamulla ___.",
+            "cue": "leipä",
+            "gloss": "I eat bread in the morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leipää",
+            "accept": [
+              "leipää"
+            ],
+            "reject": [
+              {
+                "text": "leivän",
+                "reason": "Good Finnish for one whole piece, ‘a sandwich’. Bread as a kind of food is in the partitive."
+              },
+              {
+                "text": "leipä",
+                "reason": "The object of *syön* needs an ending."
+              }
+            ],
+            "lemma": "leipä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*leipä*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syön aamulla leipää.",
+                "spoken": "Mä syön aamulla leipää.",
+                "regional": null,
+                "gloss": "I eat bread in the morning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.maito",
+      "kind": "word",
+      "lemma": "maito",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "milk",
+      "detail": {
+        "nuance": "In the shop it comes as *rasvaton maito*, fat-free, *kevytmaito*, semi-skimmed, and *täysmaito*, whole.",
+        "spoken": "maito",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maidon"
+          },
+          {
+            "label": "partitive",
+            "form": "maitoa"
+          },
+          {
+            "label": "illative",
+            "form": "maitoon"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otan kahviin maitoa.",
+            "spoken": "Mä otan kahviin maitoa.",
+            "regional": null,
+            "gloss": "I take milk in my coffee."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Otan kahviin ___.",
+            "cue": "maito",
+            "gloss": "I take milk in my coffee."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maitoa",
+            "accept": [
+              "maitoa"
+            ],
+            "reject": [
+              {
+                "text": "maidon",
+                "reason": "This would be the whole of some milk. An amount poured from more is in the partitive."
+              },
+              {
+                "text": "maitoo",
+                "reason": "Right in speech, where the last two vowels run together. In the standard language it is *maitoa*."
+              }
+            ],
+            "lemma": "maito",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*maito*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Otan kahviin maitoa.",
+                "spoken": "Mä otan kahviin maitoa.",
+                "regional": null,
+                "gloss": "I take milk in my coffee."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kahvi",
+      "kind": "word",
+      "lemma": "kahvi",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "coffee",
+      "detail": {
+        "nuance": "*Mennä kahville* is to go for a coffee, and *olla kahvilla* to be having one. One cup in a café can be counted: *kaksi kahvia*.",
+        "spoken": "kahvi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kahvin"
+          },
+          {
+            "label": "partitive",
+            "form": "kahvia"
+          },
+          {
+            "label": "illative",
+            "form": "kahviin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Haluatko kupin kahvia?",
+            "spoken": "Haluutsä kupin kahvii?",
+            "regional": null,
+            "gloss": "Would you like a cup of coffee?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluatko kupin ___?",
+            "cue": "kahvi",
+            "gloss": "Would you like a cup of coffee?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahvia",
+            "accept": [
+              "kahvia"
+            ],
+            "reject": [
+              {
+                "text": "kahvin",
+                "reason": "What the cup holds is in the partitive."
+              }
+            ],
+            "lemma": "kahvi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kahvi*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluatko kupin kahvia?",
+                "spoken": "Haluutsä kupin kahvii?",
+                "regional": null,
+                "gloss": "Would you like a cup of coffee?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mennäänkö kahville?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Shall we go for a coffee?",
+            "accept": [
+              "Shall we go for a coffee?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mennäänkö kahville?",
+                "spoken": "Mennäänks kahville?",
+                "regional": null,
+                "gloss": "Shall we go for a coffee?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.juusto",
+      "kind": "word",
+      "lemma": "juusto",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "cheese",
+      "detail": {
+        "nuance": null,
+        "spoken": "juusto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "juuston"
+          },
+          {
+            "label": "partitive",
+            "form": "juustoa"
+          },
+          {
+            "label": "illative",
+            "form": "juustoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pidätkö juustosta?",
+            "spoken": "Tykkäätsä juustosta?",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Do you like cheese?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pidätkö ___?",
+            "cue": "juusto",
+            "gloss": "Do you like cheese?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "juustosta",
+            "accept": [
+              "juustosta"
+            ],
+            "reject": [
+              {
+                "text": "juustoa",
+                "reason": "*Pitää* in the sense ‘to like’ takes *-sta*."
+              }
+            ],
+            "lemma": "juusto",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*juusto*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pidätkö juustosta?",
+                "spoken": "Tykkäätsä juustosta?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Do you like cheese?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.voi",
+      "kind": "word",
+      "lemma": "voi",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "butter",
+      "detail": {
+        "nuance": "The same letters are ‘can’ in *hän voi*, and a sigh: *voi ei*, oh no. The sentence tells which.",
+        "spoken": "voi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "voin"
+          },
+          {
+            "label": "partitive",
+            "form": "voita"
+          },
+          {
+            "label": "illative",
+            "form": "voihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laita leivän päälle voita.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Put some butter on the bread."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laita leivän päälle ___.",
+            "cue": "voi",
+            "gloss": "Put some butter on the bread."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "voita",
+            "accept": [
+              "voita"
+            ],
+            "reject": [
+              {
+                "text": "voin",
+                "reason": "As a noun this is the genitive, and as a verb ‘I can’. Some butter is in the partitive."
+              },
+              {
+                "text": "voia",
+                "reason": "The partitive of a one-syllable word has a *t*: *voita*, like *maata* and *työtä*."
+              }
+            ],
+            "lemma": "voi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*voi*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laita leivän päälle voita.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Put some butter on the bread."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kananmuna",
+      "kind": "word",
+      "lemma": "kananmuna",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "egg",
+      "detail": {
+        "nuance": "Literally ‘hen’s egg’. In speech and in many recipes simply *muna*.",
+        "spoken": "muna",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kananmunan"
+          },
+          {
+            "label": "partitive",
+            "form": "kananmunaa"
+          },
+          {
+            "label": "illative",
+            "form": "kananmunaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Keitä kaksi kananmunaa.",
+            "spoken": "Keitä kaks munaa.",
+            "regional": null,
+            "gloss": "Boil two eggs."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Keitä kaksi ___.",
+            "cue": "kananmuna",
+            "gloss": "Boil two eggs."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kananmunaa",
+            "accept": [
+              "kananmunaa",
+              "munaa"
+            ],
+            "reject": [
+              {
+                "text": "kananmunat",
+                "reason": "After *kaksi* the noun is in the partitive singular."
+              },
+              {
+                "text": "kananmunia",
+                "reason": "This is the partitive plural. After a number the noun is singular."
+              }
+            ],
+            "lemma": "kananmuna",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kananmuna*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keitä kaksi kananmunaa.",
+                "spoken": "Keitä kaks munaa.",
+                "regional": null,
+                "gloss": "Boil two eggs."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.liha",
+      "kind": "word",
+      "lemma": "liha",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "meat",
+      "detail": {
+        "nuance": "Beef is *naudanliha* and pork *sianliha*. Chicken is *kana*, the same word as the bird.",
+        "spoken": "liha",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lihan"
+          },
+          {
+            "label": "partitive",
+            "form": "lihaa"
+          },
+          {
+            "label": "illative",
+            "form": "lihaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "En syö lihaa.",
+            "spoken": "Mä en syö lihaa.",
+            "regional": null,
+            "gloss": "I don’t eat meat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En syö ___.",
+            "cue": "liha",
+            "gloss": "I don’t eat meat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lihaa",
+            "accept": [
+              "lihaa"
+            ],
+            "reject": [
+              {
+                "text": "lihan",
+                "reason": "In a negative sentence the object is in the partitive."
+              }
+            ],
+            "lemma": "liha",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*liha*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En syö lihaa.",
+                "spoken": "Mä en syö lihaa.",
+                "regional": null,
+                "gloss": "I don’t eat meat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.peruna",
+      "kind": "word",
+      "lemma": "peruna",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "potato",
+      "detail": {
+        "nuance": "The first new potatoes, *uudet perunat*, belong to midsummer. Mashed potato is *perunamuusi*.",
+        "spoken": "peruna",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "perunan"
+          },
+          {
+            "label": "partitive",
+            "form": "perunaa"
+          },
+          {
+            "label": "illative",
+            "form": "perunaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syömme usein perunoita.",
+            "spoken": "Me syödään usein perunoita.",
+            "regional": null,
+            "gloss": "We often eat potatoes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syömme usein ___.",
+            "cue": "peruna",
+            "gloss": "We often eat potatoes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "perunoita",
+            "accept": [
+              "perunoita",
+              "perunaa"
+            ],
+            "reject": [
+              {
+                "text": "perunia",
+                "reason": "Heard as well, but the usual form is *perunoita*."
+              },
+              {
+                "text": "perunat",
+                "reason": "This would be all of certain potatoes. Potatoes in general are in the partitive plural."
+              }
+            ],
+            "lemma": "peruna",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*peruna*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syömme usein perunoita.",
+                "spoken": "Me syödään usein perunoita.",
+                "regional": null,
+                "gloss": "We often eat potatoes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.hedelma",
+      "kind": "word",
+      "lemma": "hedelmä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "fruit",
+      "detail": {
+        "nuance": "Finnish counts fruit piece by piece, so ‘some fruit’ is plural.",
+        "spoken": "hedelmä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hedelmän"
+          },
+          {
+            "label": "partitive",
+            "form": "hedelmää"
+          },
+          {
+            "label": "illative",
+            "form": "hedelmään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pöydällä on hedelmiä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is some fruit on the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pöydällä on ___.",
+            "cue": "hedelmä",
+            "gloss": "There is some fruit on the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hedelmiä",
+            "accept": [
+              "hedelmiä"
+            ],
+            "reject": [
+              {
+                "text": "hedelmää",
+                "reason": "Said of fruit as a kind of food: *tarjolla on hedelmää*. For several pieces on a table the plural is usual."
+              },
+              {
+                "text": "hedelmät",
+                "reason": "This would mean that the fruit is all there on the table, as a known set. ‘Some fruit’ is in the partitive."
+              }
+            ],
+            "lemma": "hedelmä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*hedelmä*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pöydällä on hedelmiä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is some fruit on the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.sokeri",
+      "kind": "word",
+      "lemma": "sokeri",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "sugar",
+      "detail": {
+        "nuance": null,
+        "spoken": "sokeri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sokerin"
+          },
+          {
+            "label": "partitive",
+            "form": "sokeria"
+          },
+          {
+            "label": "illative",
+            "form": "sokeriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kahvissa on liikaa sokeria.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is too much sugar in the coffee."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kahvissa on liikaa ___.",
+            "cue": "sokeri",
+            "gloss": "There is too much sugar in the coffee."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sokeria",
+            "accept": [
+              "sokeria"
+            ],
+            "reject": [
+              {
+                "text": "sokeri",
+                "reason": "Words of amount such as *liikaa* take the partitive."
+              }
+            ],
+            "lemma": "sokeri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sokeri*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kahvissa on liikaa sokeria.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is too much sugar in the coffee."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.puuro",
+      "kind": "word",
+      "lemma": "puuro",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "porridge",
+      "detail": {
+        "nuance": "Usually of oats, *kaurapuuro*. Rice porridge, *riisipuuro*, belongs to Christmas.",
+        "spoken": "puuro",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "puuron"
+          },
+          {
+            "label": "partitive",
+            "form": "puuroa"
+          },
+          {
+            "label": "illative",
+            "form": "puuroon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapset syövät puuroa marjojen kanssa.",
+            "spoken": "Lapset syö puuroa marjojen kanssa.",
+            "regional": null,
+            "gloss": "The children eat porridge with berries."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lapset syövät ___ marjojen kanssa.",
+            "cue": "puuro",
+            "gloss": "The children eat porridge with berries."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puuroa",
+            "accept": [
+              "puuroa"
+            ],
+            "reject": [
+              {
+                "text": "puuron",
+                "reason": "Good Finnish for eating up a certain bowl of porridge. A habit is in the partitive."
+              }
+            ],
+            "lemma": "puuro",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*puuro*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lapset syövät puuroa marjojen kanssa.",
+                "spoken": "Lapset syö puuroa marjojen kanssa.",
+                "regional": null,
+                "gloss": "The children eat porridge with berries."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.nalka",
+      "kind": "word",
+      "lemma": "nälkä",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "hunger",
+      "detail": {
+        "nuance": "Finnish has hunger rather than being hungry: *minulla on nälkä*. Thirst works in the same way: *minulla on jano*.",
+        "spoken": "nälkä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "nälän"
+          },
+          {
+            "label": "partitive",
+            "form": "nälkää"
+          },
+          {
+            "label": "illative",
+            "form": "nälkään"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on nälkä.",
+            "spoken": "Mulla on nälkä.",
+            "regional": null,
+            "gloss": "I’m hungry."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Minulla on nälkä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m hungry.",
+            "accept": [
+              "I’m hungry."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on nälkä.",
+                "spoken": "Mulla on nälkä.",
+                "regional": null,
+                "gloss": "I’m hungry."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuolen ___.",
+            "cue": "nälkä",
+            "gloss": "I’m starving."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nälkään",
+            "accept": [
+              "nälkään"
+            ],
+            "reject": [
+              {
+                "text": "nälästä",
+                "reason": "What somebody dies of is in the illative: *kuolla nälkään*."
+              },
+              {
+                "text": "nälkä",
+                "reason": "The verb needs an ending on the cause: *mihin*."
+              }
+            ],
+            "lemma": "nälkä",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*nälkä*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuolen nälkään.",
+                "spoken": "Mä kuolen nälkään.",
+                "regional": null,
+                "gloss": "I’m starving."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.hyvaa-ruokahalua",
+      "kind": "phrase",
+      "lemma": "Hyvää ruokahalua",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Enjoy your meal",
+      "detail": {
+        "nuance": "Said when people start eating, also by the waiter. The answer is *kiitos*, or *kiitos samoin* to somebody who is eating too.",
+        "spoken": "Hyvää ruokahalua",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hyvää ruokahalua!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Enjoy your meal!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ruokahalua!",
+            "cue": "hyvä",
+            "gloss": "Enjoy your meal!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hyvää",
+            "accept": [
+              "hyvää"
+            ],
+            "reject": [
+              {
+                "text": "hyvä",
+                "reason": "Wishes such as this and *hyvää iltaa* are in the partitive."
+              }
+            ],
+            "lemma": "hyvä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hyvä*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hyvää ruokahalua!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Enjoy your meal!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Hyvää ruokahalua",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Enjoy your meal",
+            "accept": [
+              "Enjoy your meal"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hyvää ruokahalua!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Enjoy your meal!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.vihannes",
+      "kind": "word",
+      "lemma": "vihannes",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "vegetable",
+      "detail": {
+        "nuance": "Above all what goes into a salad. Root vegetables are *juurekset*, and *kasvikset* covers them all, fruit and berries included.",
+        "spoken": "vihannes",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vihanneksen"
+          },
+          {
+            "label": "partitive",
+            "form": "vihannesta"
+          },
+          {
+            "label": "illative",
+            "form": "vihannekseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syö paljon vihanneksia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Eat a lot of vegetables."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syö paljon ___.",
+            "cue": "vihannes",
+            "gloss": "Eat a lot of vegetables."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vihanneksia",
+            "accept": [
+              "vihanneksia"
+            ],
+            "reject": [
+              {
+                "text": "vihannekset",
+                "reason": "After *paljon* the noun is in the partitive."
+              },
+              {
+                "text": "vihanneita",
+                "reason": "The stem is *vihannekse-*, so the partitive plural is *vihanneksia*."
+              }
+            ],
+            "lemma": "vihannes",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*vihannes*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syö paljon vihanneksia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Eat a lot of vegetables."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.marja",
+      "kind": "word",
+      "lemma": "marja",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "berry",
+      "detail": {
+        "nuance": "As a rule anyone may pick wild berries in the forest, whoever owns it, away from people’s yards. The commonest are *mustikka*, bilberry, and *puolukka*, lingonberry.",
+        "spoken": "marja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "marjan"
+          },
+          {
+            "label": "partitive",
+            "form": "marjaa"
+          },
+          {
+            "label": "illative",
+            "form": "marjaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Poimimme metsässä marjoja.",
+            "spoken": "Me poimittiin metsässä marjoja.",
+            "regional": null,
+            "gloss": "We picked berries in the forest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Poimimme metsässä ___.",
+            "cue": "marja",
+            "gloss": "We picked berries in the forest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "marjoja",
+            "accept": [
+              "marjoja"
+            ],
+            "reject": [
+              {
+                "text": "marjat",
+                "reason": "This would be all the berries there were. An open amount is in the partitive plural."
+              }
+            ],
+            "lemma": "marja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*marja*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Poimimme metsässä marjoja.",
+                "spoken": "Me poimittiin metsässä marjoja.",
+                "regional": null,
+                "gloss": "We picked berries in the forest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Kävimme eilen marjassa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We went berry picking yesterday.",
+            "accept": [
+              "We went berry picking yesterday."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kävimme eilen marjassa.",
+                "spoken": "Me käytiin eilen marjassa.",
+                "regional": null,
+                "gloss": "We went berry picking yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.suola",
+      "kind": "word",
+      "lemma": "suola",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "salt",
+      "detail": {
+        "nuance": "The adjective is *suolainen*, salty. *Suolaista* on a café counter means savoury things, as against *makeaa*, sweet.",
+        "spoken": "suola",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "suolan"
+          },
+          {
+            "label": "partitive",
+            "form": "suolaa"
+          },
+          {
+            "label": "illative",
+            "form": "suolaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Keitossa on vähän suolaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is a little salt in the soup."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Keitossa on vähän ___.",
+            "cue": "suola",
+            "gloss": "There is a little salt in the soup."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suolaa",
+            "accept": [
+              "suolaa"
+            ],
+            "reject": [
+              {
+                "text": "suola",
+                "reason": "Words of amount such as *vähän* take the partitive."
+              }
+            ],
+            "lemma": "suola",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*suola*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keitossa on vähän suolaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a little salt in the soup."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "jotain suolaista",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "something savoury",
+            "accept": [
+              "something savoury"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluatko jotakin suolaista?",
+                "spoken": "Haluutsä jotain suolasta?",
+                "regional": null,
+                "gloss": "Would you like something savoury?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.keitto",
+      "kind": "word",
+      "lemma": "keitto",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "soup",
+      "detail": {
+        "nuance": "Many lunch places serve pea soup, *hernekeitto*, on Thursdays, with a pancake after it. A broth is *liemi*, and a puréed soup is *sosekeitto*.",
+        "spoken": "keitto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "keiton"
+          },
+          {
+            "label": "partitive",
+            "form": "keittoa"
+          },
+          {
+            "label": "illative",
+            "form": "keittoon"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Haluatko lisää keittoa?",
+            "spoken": "Haluutsä lisää keittoa?",
+            "regional": null,
+            "gloss": "Would you like some more soup?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluatko lisää ___?",
+            "cue": "keitto",
+            "gloss": "Would you like some more soup?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keittoa",
+            "accept": [
+              "keittoa"
+            ],
+            "reject": [
+              {
+                "text": "keiton",
+                "reason": "*Lisää*, more, takes the partitive."
+              }
+            ],
+            "lemma": "keitto",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*keitto*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluatko lisää keittoa?",
+                "spoken": "Haluutsä lisää keittoa?",
+                "regional": null,
+                "gloss": "Would you like some more soup?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.pala",
+      "kind": "word",
+      "lemma": "pala",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "piece, bit",
+      "detail": {
+        "nuance": "A slice is *viipale* or, more informally, *siivu*.",
+        "spoken": "pala",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "palan"
+          },
+          {
+            "label": "partitive",
+            "form": "palaa"
+          },
+          {
+            "label": "illative",
+            "form": "palaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Haluatko palan kakkua?",
+            "spoken": "Haluutsä palan kakkua?",
+            "regional": null,
+            "gloss": "Would you like a piece of cake?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluatko ___ kakkua?",
+            "cue": "pala",
+            "gloss": "Would you like a piece of cake?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palan",
+            "accept": [
+              "palan"
+            ],
+            "reject": [
+              {
+                "text": "pala",
+                "reason": "One whole piece is a total object, and here it needs *-n*."
+              },
+              {
+                "text": "palaa",
+                "reason": "This is the partitive, or the verb ‘burns’. One whole piece is a total object."
+              }
+            ],
+            "lemma": "pala",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pala*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluatko palan kakkua?",
+                "spoken": "Haluutsä palan kakkua?",
+                "regional": null,
+                "gloss": "Would you like a piece of cake?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Haluatko palan ___?",
+            "cue": "kakku",
+            "gloss": "Would you like a piece of cake?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kakkua",
+            "accept": [
+              "kakkua"
+            ],
+            "reject": [
+              {
+                "text": "kakun",
+                "reason": "After a measure or a piece the stuff is in the partitive."
+              }
+            ],
+            "lemma": "kakku",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kakku*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluatko palan kakkua?",
+                "spoken": "Haluutsä palan kakkua?",
+                "regional": null,
+                "gloss": "Would you like a piece of cake?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.uuni",
+      "kind": "word",
+      "lemma": "uuni",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "oven",
+      "detail": {
+        "nuance": "The microwave is *mikroaaltouuni*, in speech *mikro*.",
+        "spoken": "uuni",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "uunin"
+          },
+          {
+            "label": "partitive",
+            "form": "uunia"
+          },
+          {
+            "label": "illative",
+            "form": "uuniin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Laita vuoka uuniin.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Put the dish in the oven."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laita vuoka ___.",
+            "cue": "uuni",
+            "gloss": "Put the dish in the oven."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uuniin",
+            "accept": [
+              "uuniin"
+            ],
+            "reject": [
+              {
+                "text": "uunissa",
+                "reason": "This is where the dish already is. *Laittaa* asks *mihin*."
+              }
+            ],
+            "lemma": "uuni",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*uuni*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laita vuoka uuniin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Put the dish in the oven."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.haarukka",
+      "kind": "word",
+      "lemma": "haarukka",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "fork",
+      "detail": {
+        "nuance": "Knives, forks and spoons together are *aterimet* or *ruokailuvälineet*.",
+        "spoken": "haarukka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "haarukan"
+          },
+          {
+            "label": "partitive",
+            "form": "haarukkaa"
+          },
+          {
+            "label": "illative",
+            "form": "haarukkaan"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Saisinko toisen haarukan?",
+            "spoken": "Saisinks mä toisen haarukan?",
+            "regional": null,
+            "gloss": "Could I have another fork?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Saisinko toisen ___?",
+            "cue": "haarukka",
+            "gloss": "Could I have another fork?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "haarukan",
+            "accept": [
+              "haarukan"
+            ],
+            "reject": [
+              {
+                "text": "haarukkan",
+                "reason": "*-n* closes the syllable, so *kk* weakens to *k*."
+              }
+            ],
+            "lemma": "haarukka",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*haarukka*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saisinko toisen haarukan?",
+                "spoken": "Saisinks mä toisen haarukan?",
+                "regional": null,
+                "gloss": "Could I have another fork?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.jaakaappi",
+      "kind": "word",
+      "lemma": "jääkaappi",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "fridge",
+      "detail": {
+        "nuance": "Literally ‘ice cupboard’. The freezer is *pakastin*.",
+        "spoken": "jääkaappi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jääkaapin"
+          },
+          {
+            "label": "partitive",
+            "form": "jääkaappia"
+          },
+          {
+            "label": "illative",
+            "form": "jääkaappiin"
+          },
+          {
+            "label": "gradation",
+            "form": "pp : p"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maito on jääkaapissa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The milk is in the fridge."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Laita maito ___.",
+            "cue": "jääkaappi",
+            "gloss": "Put the milk in the fridge."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jääkaappiin",
+            "accept": [
+              "jääkaappiin"
+            ],
+            "reject": [
+              {
+                "text": "jääkaapiin",
+                "reason": "The illative keeps the long *pp*."
+              },
+              {
+                "text": "jääkaapissa",
+                "reason": "This is where the milk already is. *Laittaa* asks *mihin*."
+              }
+            ],
+            "lemma": "jääkaappi",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*jääkaappi*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Laita maito jääkaappiin.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Put the milk in the fridge."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.aamupala",
+      "kind": "word",
+      "lemma": "aamupala",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "breakfast",
+      "detail": {
+        "nuance": "Literally ‘morning bite’. *Aamiainen* is the same meal, and the usual word in hotels.",
+        "spoken": "aamupala",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "aamupalan"
+          },
+          {
+            "label": "partitive",
+            "form": "aamupalaa"
+          },
+          {
+            "label": "illative",
+            "form": "aamupalaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syön aamupalan seitsemältä.",
+            "spoken": "Mä syön aamupalan seittemältä.",
+            "regional": null,
+            "gloss": "I have breakfast at seven."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syön ___ puuroa.",
+            "cue": "aamupala",
+            "gloss": "I have porridge for breakfast."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aamupalaksi",
+            "accept": [
+              "aamupalaksi"
+            ],
+            "reject": [
+              {
+                "text": "aamupalana",
+                "reason": "This is ‘as breakfast’. What a food is eaten for is usually in *-ksi*."
+              },
+              {
+                "text": "aamupalalle",
+                "reason": "This is where you go: *mennä aamupalalle*."
+              }
+            ],
+            "lemma": "aamupala",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*aamupala*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syön aamupalaksi puuroa.",
+                "spoken": "Mä syön aamupalaks puuroa.",
+                "regional": null,
+                "gloss": "I have porridge for breakfast."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.keittaa",
+      "kind": "word",
+      "lemma": "keittää",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to boil, to cook in water; to make (coffee, tea)",
+      "detail": {
+        "nuance": "A person does it. What the water does is *kiehua*.",
+        "spoken": "keittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "keitän"
+          },
+          {
+            "label": "I, past",
+            "form": "keitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Keitän perunoita.",
+            "spoken": "Mä keitän perunoita.",
+            "regional": null,
+            "gloss": "I’m boiling some potatoes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ perunoita.",
+            "cue": "keittää, minä",
+            "gloss": "I’m boiling some potatoes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keitän",
+            "accept": [
+              "keitän"
+            ],
+            "reject": [
+              {
+                "text": "kiehun",
+                "reason": "This is from *kiehua*, to be boiling. That is what the water does."
+              },
+              {
+                "text": "keittän",
+                "reason": "*-n* closes the syllable, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "keittää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*keittää*, I, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keitän perunoita.",
+                "spoken": "Mä keitän perunoita.",
+                "regional": null,
+                "gloss": "I’m boiling some potatoes."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vesi kiehuu.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The water is boiling.",
+            "accept": [
+              "The water is boiling."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vesi kiehuu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The water is boiling."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.paistaa",
+      "kind": "word",
+      "lemma": "paistaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to fry; to bake, to roast; to shine",
+      "detail": {
+        "nuance": "In a pan it is frying and in the oven baking or roasting. The sun does it too: *aurinko paistaa*.",
+        "spoken": "paistaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "paistan"
+          },
+          {
+            "label": "I, past",
+            "form": "paistoin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Paistoin kalaa voissa.",
+            "spoken": "Mä paistoin kalaa voissa.",
+            "regional": null,
+            "gloss": "I fried some fish in butter."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kalaa voissa.",
+            "cue": "paistaa, minä",
+            "gloss": "I fried some fish in butter."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paistoin",
+            "accept": [
+              "paistoin"
+            ],
+            "reject": [
+              {
+                "text": "paistin",
+                "reason": "This is a noun form, from *paisti*, a roast. The past has *-oi-*, as in *maksoin*."
+              },
+              {
+                "text": "paistan",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "paistaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*paistaa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paistoin kalaa voissa.",
+                "spoken": "Mä paistoin kalaa voissa.",
+                "regional": null,
+                "gloss": "I fried some fish in butter."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Paista uunissa puoli tuntia.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Bake in the oven for half an hour.",
+            "accept": [
+              "Bake in the oven for half an hour."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Paista uunissa puoli tuntia.",
+                "spoken": "Paista uunissa puol tuntia.",
+                "regional": null,
+                "gloss": "Bake in the oven for half an hour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.lounas",
+      "kind": "word",
+      "lemma": "lounas",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "lunch",
+      "detail": {
+        "nuance": "Eaten early by British habits, often around eleven. The board outside a restaurant says *lounas* with the hours. The same word is ‘south-west’.",
+        "spoken": "lounas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lounaan"
+          },
+          {
+            "label": "partitive",
+            "form": "lounasta"
+          },
+          {
+            "label": "illative",
+            "form": "lounaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syön lounaan yhdeltätoista.",
+            "spoken": "Mä syön lounaan yheltätoista.",
+            "regional": null,
+            "gloss": "I have lunch at eleven."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mennään ___.",
+            "cue": "lounas",
+            "gloss": "Let’s go for lunch."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lounaalle",
+            "accept": [
+              "lounaalle"
+            ],
+            "reject": [
+              {
+                "text": "lounaaseen",
+                "reason": "A meal or a party that you go to is in *-lle*: *kahville*, *lounaalle*, *syntymäpäiville*."
+              },
+              {
+                "text": "lounaalla",
+                "reason": "This is being at lunch. *Mennä* asks where to: *-lle*."
+              }
+            ],
+            "lemma": "lounas",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*lounas*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mennään lounaalle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s go for lunch."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.ruokalista",
+      "kind": "word",
+      "lemma": "ruokalista",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "menu",
+      "detail": {
+        "nuance": "*Lista* is a list. *Menu* is also used, often for a set of courses at one price.",
+        "spoken": "ruokalista",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ruokalistan"
+          },
+          {
+            "label": "partitive",
+            "form": "ruokalistaa"
+          },
+          {
+            "label": "illative",
+            "form": "ruokalistaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mitä ruokalistalla on tänään?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What’s on the menu today?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mitä ___ on tänään?",
+            "cue": "ruokalista",
+            "gloss": "What’s on the menu today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ruokalistalla",
+            "accept": [
+              "ruokalistalla"
+            ],
+            "reject": [
+              {
+                "text": "ruokalistassa",
+                "reason": "Things are ‘on’ a list in Finnish too: *-lla*."
+              }
+            ],
+            "lemma": "ruokalista",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*ruokalista*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä ruokalistalla on tänään?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What’s on the menu today?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.mita-saisi-olla",
+      "kind": "phrase",
+      "lemma": "Mitä saisi olla?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "What would you like?",
+      "detail": {
+        "nuance": "What the person behind a counter asks. You can answer *ottaisin* or *saisinko*, or just name the thing and add *kiitos*.",
+        "spoken": "Mitä saisi olla?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mitä saisi olla?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What would you like?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Mitä saisi olla?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What would you like?",
+            "accept": [
+              "What would you like?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä saisi olla?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What would you like?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kahvin, kiitos.",
+            "cue": "ottaa, minä",
+            "gloss": "I’d like a coffee, please."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ottaisin",
+            "accept": [
+              "ottaisin"
+            ],
+            "reject": [
+              {
+                "text": "otan",
+                "reason": "Good Finnish and quite usual. The gloss says ‘I’d like’, so it is the conditional."
+              },
+              {
+                "text": "ottaisi",
+                "reason": "This is ‘he or she would take’. The form for *minä* ends in *-n*."
+              }
+            ],
+            "lemma": "ottaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "conditional"
+            },
+            "form": "*ottaa*, I, present, conditional",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ottaisin kahvin, kiitos.",
+                "spoken": "Mä ottasin kahvin, kiitos.",
+                "regional": null,
+                "gloss": "I’d like a coffee, please."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.saisimmeko-laskun",
+      "kind": "phrase",
+      "lemma": "Saisimmeko laskun?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Could we have the bill?",
+      "detail": {
+        "nuance": "Alone you say *saisinko laskun?* You may be asked back whether you pay together or separately: *yhdessä vai erikseen?*",
+        "spoken": "Saataisko me lasku?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Saisimmeko laskun?",
+            "spoken": "Saataisko me lasku?",
+            "regional": null,
+            "gloss": "Could we have the bill?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ laskun?",
+            "cue": "saada, me",
+            "gloss": "Could we have the bill?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "saisimmeko",
+            "accept": [
+              "saisimmeko"
+            ],
+            "reject": [
+              {
+                "text": "saammeko",
+                "reason": "Good Finnish, and more direct, ‘can we have’. The gloss says ‘could’, so it is the conditional."
+              },
+              {
+                "text": "saisinko",
+                "reason": "This is what you say when you are alone: ‘could I have’."
+              }
+            ],
+            "lemma": "saada",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "MOOD": "conditional",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*saada*, we, present, conditional",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saisimmeko laskun?",
+                "spoken": "Saataisko me lasku?",
+                "regional": null,
+                "gloss": "Could we have the bill?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Maksatteko yhdessä vai erikseen?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Are you paying together or separately?",
+            "accept": [
+              "Are you paying together or separately?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maksatteko yhdessä vai erikseen?",
+                "spoken": "Maksatteks te yhessä vai erikseen?",
+                "regional": null,
+                "gloss": "Are you paying together or separately?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.onko-maitoa",
+      "kind": "phrase",
+      "lemma": "Onko tässä maitoa?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Is there milk in this?",
+      "detail": {
+        "nuance": "The quickest way to ask about anything you must avoid. For a dish on a list you can say *siinä*: *onko siinä pähkinää?*",
+        "spoken": "Onks tässä maitoa?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko tässä maitoa?",
+            "spoken": "Onks tässä maitoa?",
+            "regional": null,
+            "gloss": "Is there milk in this?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko ___ maitoa?",
+            "cue": "tämä",
+            "gloss": "Is there milk in this?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tässä",
+            "accept": [
+              "tässä"
+            ],
+            "reject": [
+              {
+                "text": "tällä",
+                "reason": "What a food has inside it is in *-ssa*."
+              },
+              {
+                "text": "tämä",
+                "reason": "This would ask whether the thing is milk: *onko tämä maitoa?* ‘In this’ is *tässä*."
+              }
+            ],
+            "lemma": "tämä",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tämä*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tässä maitoa?",
+                "spoken": "Onks tässä maitoa?",
+                "regional": null,
+                "gloss": "Is there milk in this?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.jauheliha",
+      "kind": "word",
+      "lemma": "jauheliha",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "mince, minced meat",
+      "detail": {
+        "nuance": "From *jauhaa*, to grind. The label tells the animal: *naudan jauheliha* is beef, and with *sika* in the name there is pork in it.",
+        "spoken": "jauheliha",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jauhelihan"
+          },
+          {
+            "label": "partitive",
+            "form": "jauhelihaa"
+          },
+          {
+            "label": "illative",
+            "form": "jauhelihaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin puoli kiloa jauhelihaa.",
+            "spoken": "Mä ostin puol kiloo jauhelihaa.",
+            "regional": null,
+            "gloss": "I bought half a kilo of mince."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin puoli kiloa ___.",
+            "cue": "jauheliha",
+            "gloss": "I bought half a kilo of mince."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jauhelihaa",
+            "accept": [
+              "jauhelihaa"
+            ],
+            "reject": [
+              {
+                "text": "jauhelihan",
+                "reason": "After a measure such as *kiloa* the stuff is in the partitive."
+              }
+            ],
+            "lemma": "jauheliha",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*jauheliha*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin puoli kiloa jauhelihaa.",
+                "spoken": "Mä ostin puol kiloo jauhelihaa.",
+                "regional": null,
+                "gloss": "I bought half a kilo of mince."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "jauheliha",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "mince, minced meat",
+            "accept": [
+              "mince, minced meat"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin puoli kiloa jauhelihaa.",
+                "spoken": "Mä ostin puol kiloo jauhelihaa.",
+                "regional": null,
+                "gloss": "I bought half a kilo of mince."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.jauho",
+      "kind": "word",
+      "lemma": "jauho",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "flour",
+      "detail": {
+        "nuance": "Mostly plural, *jauhot*. Wheat flour is *vehnäjauho* and rye flour *ruisjauho*.",
+        "spoken": "jauho",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "jauhon"
+          },
+          {
+            "label": "partitive",
+            "form": "jauhoa"
+          },
+          {
+            "label": "illative",
+            "form": "jauhoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lisää jauhot vähitellen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Add the flour gradually."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Taikinaan tarvitaan lisää ___.",
+            "cue": "jauho",
+            "gloss": "The dough needs more flour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jauhoja",
+            "accept": [
+              "jauhoja",
+              "jauhoa"
+            ],
+            "reject": [
+              {
+                "text": "jauhot",
+                "reason": "*Lisää*, more, takes the partitive."
+              }
+            ],
+            "lemma": "jauho",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*jauho*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Taikinaan tarvitaan lisää jauhoja.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The dough needs more flour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.mustamakkara",
+      "kind": "word",
+      "lemma": "mustamakkara",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "black sausage, a blood sausage from Tampere",
+      "detail": {
+        "nuance": "The city’s own dish, sold hot at market stalls and eaten with lingonberry jam. Both halves of the name usually take the ending: *mustaamakkaraa*.",
+        "spoken": "mustamakkara",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "mustanmakkaran"
+          },
+          {
+            "label": "partitive",
+            "form": "mustaamakkaraa"
+          },
+          {
+            "label": "illative",
+            "form": "mustaanmakkaraan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mustaamakkaraa syödään puolukkahillon kanssa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Black sausage is eaten with lingonberry jam."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mustaamakkaraa syödään ___ kanssa.",
+            "cue": "puolukkahillo",
+            "gloss": "Black sausage is eaten with lingonberry jam."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "puolukkahillon",
+            "accept": [
+              "puolukkahillon"
+            ],
+            "reject": [
+              {
+                "text": "puolukkahilloa",
+                "reason": "*Kanssa* takes the genitive."
+              }
+            ],
+            "lemma": "puolukkahillo",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*puolukkahillo*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mustaamakkaraa syödään puolukkahillon kanssa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Black sausage is eaten with lingonberry jam."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "mustamakkara",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "black sausage, a blood sausage from Tampere",
+            "accept": [
+              "black sausage, a blood sausage from Tampere"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mustaamakkaraa syödään puolukkahillon kanssa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Black sausage is eaten with lingonberry jam."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.pahkina",
+      "kind": "word",
+      "lemma": "pähkinä",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "nut",
+      "detail": {
+        "nuance": "A peanut is *maapähkinä*, and an almond is *manteli*.",
+        "spoken": "pähkinä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pähkinän"
+          },
+          {
+            "label": "partitive",
+            "form": "pähkinää"
+          },
+          {
+            "label": "illative",
+            "form": "pähkinään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko kakussa pähkinöitä?",
+            "spoken": "Onks kakussa pähkinöitä?",
+            "regional": null,
+            "gloss": "Are there nuts in the cake?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko kakussa ___?",
+            "cue": "pähkinä",
+            "gloss": "Are there nuts in the cake?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pähkinöitä",
+            "accept": [
+              "pähkinöitä",
+              "pähkinää"
+            ],
+            "reject": [
+              {
+                "text": "pähkinät",
+                "reason": "This would be certain nuts you both know of. Asking whether there are any, you use the partitive."
+              }
+            ],
+            "lemma": "pähkinä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*pähkinä*, partitive, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko kakussa pähkinöitä?",
+                "spoken": "Onks kakussa pähkinöitä?",
+                "regional": null,
+                "gloss": "Are there nuts in the cake?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.tuore",
+      "kind": "word",
+      "lemma": "tuore",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "fresh",
+      "detail": {
+        "nuance": "Of food, and also of news. Juice squeezed from fruit is *tuoremehu*.",
+        "spoken": "tuore",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tuoreen"
+          },
+          {
+            "label": "partitive",
+            "form": "tuoretta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin tuoretta leipää.",
+            "spoken": "Mä ostin tuoretta leipää.",
+            "regional": null,
+            "gloss": "I bought some fresh bread."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ leipää.",
+            "cue": "tuore",
+            "gloss": "I bought some fresh bread."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuoretta",
+            "accept": [
+              "tuoretta"
+            ],
+            "reject": [
+              {
+                "text": "tuore",
+                "reason": "The adjective takes the same case as its noun, *leipää*."
+              },
+              {
+                "text": "tuorea",
+                "reason": "Adjectives in *-e* have *-tta* in the partitive: *tuoretta*."
+              }
+            ],
+            "lemma": "tuore",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tuore*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin tuoretta leipää.",
+                "spoken": "Mä ostin tuoretta leipää.",
+                "regional": null,
+                "gloss": "I bought some fresh bread."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.desilitra",
+      "kind": "word",
+      "lemma": "desilitra",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "decilitre, a tenth of a litre",
+      "detail": {
+        "nuance": "Finnish recipes measure flour, sugar and milk by volume, in *dl*. In speech *desi*.",
+        "spoken": "desi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "desilitran"
+          },
+          {
+            "label": "partitive",
+            "form": "desilitraa"
+          },
+          {
+            "label": "illative",
+            "form": "desilitraan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lisää kaksi desilitraa vettä.",
+            "spoken": "Lisää kaks desiä vettä.",
+            "regional": null,
+            "gloss": "Add two decilitres of water."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lisää kaksi ___ vettä.",
+            "cue": "dl",
+            "gloss": "Add two decilitres of water."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "desilitraa",
+            "accept": [
+              "desilitraa"
+            ],
+            "reject": [
+              {
+                "text": "desilitrat",
+                "reason": "After *kaksi* the noun is in the partitive singular."
+              },
+              {
+                "text": "desiä",
+                "reason": "Good spoken Finnish. The card asks for the full word."
+              }
+            ],
+            "lemma": "desilitra",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*desilitra*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisää kaksi desilitraa vettä.",
+                "spoken": "Lisää kaks desiä vettä.",
+                "regional": null,
+                "gloss": "Add two decilitres of water."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.ruokalusikka",
+      "kind": "word",
+      "lemma": "ruokalusikka",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "tablespoon",
+      "detail": {
+        "nuance": "In recipes *rkl*. A teaspoon, *teelusikka*, is *tl*. What the spoon holds is *ruokalusikallinen*, a spoonful.",
+        "spoken": "ruokalusikka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ruokalusikan"
+          },
+          {
+            "label": "partitive",
+            "form": "ruokalusikkaa"
+          },
+          {
+            "label": "illative",
+            "form": "ruokalusikkaan"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lisää kaksi ruokalusikallista öljyä.",
+            "spoken": "Lisää kaks ruokalusikallista öljyä.",
+            "regional": null,
+            "gloss": "Add two tablespoonfuls of oil."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lisää kaksi ___ öljyä.",
+            "cue": "ruokalusikallinen",
+            "gloss": "Add two tablespoonfuls of oil."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ruokalusikallista",
+            "accept": [
+              "ruokalusikallista"
+            ],
+            "reject": [
+              {
+                "text": "ruokalusikkaa",
+                "reason": "This is the spoons themselves, though many people say it of the amount too."
+              }
+            ],
+            "lemma": "ruokalusikallinen",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ruokalusikallinen*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisää kaksi ruokalusikallista öljyä.",
+                "spoken": "Lisää kaks ruokalusikallista öljyä.",
+                "regional": null,
+                "gloss": "Add two tablespoonfuls of oil."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "2 rkl sokeria",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "two tablespoonfuls of sugar",
+            "accept": [
+              "two tablespoonfuls of sugar"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisää kaksi ruokalusikallista öljyä.",
+                "spoken": "Lisää kaks ruokalusikallista öljyä.",
+                "regional": null,
+                "gloss": "Add two tablespoonfuls of oil."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kattila",
+      "kind": "word",
+      "lemma": "kattila",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "saucepan, pot",
+      "detail": {
+        "nuance": "A frying pan is *paistinpannu*. Pots, pans and dishes together are *astiat*.",
+        "spoken": "kattila",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kattilan"
+          },
+          {
+            "label": "partitive",
+            "form": "kattilaa"
+          },
+          {
+            "label": "illative",
+            "form": "kattilaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kaada vesi kattilaan.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Pour the water into the saucepan."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kaada vesi ___.",
+            "cue": "kattila",
+            "gloss": "Pour the water into the saucepan."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kattilaan",
+            "accept": [
+              "kattilaan"
+            ],
+            "reject": [
+              {
+                "text": "kattilalle",
+                "reason": "This would be onto the saucepan. The water goes inside: *mihin*."
+              }
+            ],
+            "lemma": "kattila",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kattila*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaada vesi kattilaan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pour the water into the saucepan."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kattila",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "saucepan, pot",
+            "accept": [
+              "saucepan, pot"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kaada vesi kattilaan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Pour the water into the saucepan."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.leipoa",
+      "kind": "word",
+      "lemma": "leipoa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to bake",
+      "detail": {
+        "nuance": "Of bread, buns and cakes, from mixing the dough on. *Pulla* is a sweet bun, often spiced with cardamom.",
+        "spoken": "leipoa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "leivon"
+          },
+          {
+            "label": "I, past",
+            "form": "leivoin"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Leivoin eilen pullaa.",
+            "spoken": "Mä leivoin eilen pullaa.",
+            "regional": null,
+            "gloss": "I baked some buns yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ eilen pullaa.",
+            "cue": "leipoa, minä",
+            "gloss": "I baked some buns yesterday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leivoin",
+            "accept": [
+              "leivoin"
+            ],
+            "reject": [
+              {
+                "text": "leipoin",
+                "reason": "*-in* closes the syllable, so *p* becomes *v*."
+              },
+              {
+                "text": "leivon",
+                "reason": "This is the present. *Eilen* needs the past."
+              }
+            ],
+            "lemma": "leipoa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*leipoa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Leivoin eilen pullaa.",
+                "spoken": "Mä leivoin eilen pullaa.",
+                "regional": null,
+                "gloss": "I baked some buns yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.leikata",
+      "kind": "word",
+      "lemma": "leikata",
+      "pos": "verb, type 4",
+      "cefr": "A2.2",
+      "gloss": "to cut",
+      "detail": {
+        "nuance": "With a knife or scissors. Also used of hair, grass, budgets and, in hospital, of operating on somebody.",
+        "spoken": "leikata",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "leikkaan"
+          },
+          {
+            "label": "I, past",
+            "form": "leikkasin"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Leikkaa sipuli pieniksi paloiksi.",
+            "spoken": "Leikkaa sipuli pieniks paloiks.",
+            "regional": null,
+            "gloss": "Cut the onion into small pieces."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ sipuli pieniksi paloiksi.",
+            "cue": "leikata, sinä",
+            "gloss": "Cut the onion into small pieces."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "leikkaa",
+            "accept": [
+              "leikkaa"
+            ],
+            "reject": [
+              {
+                "text": "leikaa",
+                "reason": "The basic form has the weak *k*. The personal forms and the imperative have the long *kk*."
+              },
+              {
+                "text": "leikkaat",
+                "reason": "This tells what you do. A recipe uses the imperative, without *-t*."
+              }
+            ],
+            "lemma": "leikata",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*leikata*, imperative, *k→kk*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Leikkaa sipuli pieniksi paloiksi.",
+                "spoken": "Leikkaa sipuli pieniks paloiks.",
+                "regional": null,
+                "gloss": "Cut the onion into small pieces."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Leikkaa sipuli pieniksi ___.",
+            "cue": "pala",
+            "gloss": "Cut the onion into small pieces."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "paloiksi",
+            "accept": [
+              "paloiksi"
+            ],
+            "reject": [
+              {
+                "text": "palasiksi",
+                "reason": "Good Finnish, from *palanen*, a little piece. The card asks for *pala*."
+              },
+              {
+                "text": "palat",
+                "reason": "What it is cut into is the result: *-ksi*."
+              }
+            ],
+            "lemma": "pala",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "plural"
+            },
+            "form": "*pala*, translative, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Leikkaa sipuli pieniksi paloiksi.",
+                "spoken": "Leikkaa sipuli pieniks paloiks.",
+                "regional": null,
+                "gloss": "Cut the onion into small pieces."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.sekoittaa",
+      "kind": "word",
+      "lemma": "sekoittaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to mix, to stir",
+      "detail": {
+        "nuance": "Also to mix things up: *sekoitan heidät aina*, I always confuse the two of them.",
+        "spoken": "sekottaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "sekoitan"
+          },
+          {
+            "label": "I, past",
+            "form": "sekoitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sekoita jauhot ja sokeri.",
+            "spoken": "Sekota jauhot ja sokeri.",
+            "regional": null,
+            "gloss": "Mix the flour and the sugar."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ jauhot ja sokeri.",
+            "cue": "sekoittaa, sinä",
+            "gloss": "Mix the flour and the sugar."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sekoita",
+            "accept": [
+              "sekoita"
+            ],
+            "reject": [
+              {
+                "text": "sekoitta",
+                "reason": "The imperative has the weak grade: one *t*."
+              },
+              {
+                "text": "sekota",
+                "reason": "Good spoken Finnish. In the standard language the *i* stays."
+              }
+            ],
+            "lemma": "sekoittaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "singular",
+              "TENSE": "present_simple",
+              "MOOD": "imperative"
+            },
+            "form": "*sekoittaa*, you, present, imperative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sekoita jauhot ja sokeri.",
+                "spoken": "Sekota jauhot ja sokeri.",
+                "regional": null,
+                "gloss": "Mix the flour and the sugar."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.maistaa",
+      "kind": "word",
+      "lemma": "maistaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to taste, to try",
+      "detail": {
+        "nuance": "A person does it. The food itself *maistuu*: *keitto maistuu hyvältä*.",
+        "spoken": "maistaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "maistan"
+          },
+          {
+            "label": "I, past",
+            "form": "maistoin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Maistoin keittoa, mutta se oli liian kuumaa.",
+            "spoken": "Mä maistoin keittoa, mut se oli liian kuumaa.",
+            "regional": null,
+            "gloss": "I tasted the soup, but it was too hot."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ keittoa, mutta se oli liian kuumaa.",
+            "cue": "maistaa, minä",
+            "gloss": "I tasted the soup, but it was too hot."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maistoin",
+            "accept": [
+              "maistoin"
+            ],
+            "reject": [
+              {
+                "text": "maistuin",
+                "reason": "This is from *maistua*, which is what the food does."
+              },
+              {
+                "text": "maistan",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "maistaa",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*maistaa*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Maistoin keittoa, mutta se oli liian kuumaa.",
+                "spoken": "Mä maistoin keittoa, mut se oli liian kuumaa.",
+                "regional": null,
+                "gloss": "I tasted the soup, but it was too hot."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.lisata",
+      "kind": "word",
+      "lemma": "lisätä",
+      "pos": "verb, type 4",
+      "cefr": "A2.2",
+      "gloss": "to add",
+      "detail": {
+        "nuance": "In a recipe *lisää* is the imperative, ‘add’. The same form also means ‘more’: *lisää kahvia*.",
+        "spoken": "lisätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lisään"
+          },
+          {
+            "label": "I, past",
+            "form": "lisäsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lisäsin lopuksi kerman.",
+            "spoken": "Mä lisäsin lopuks kerman.",
+            "regional": null,
+            "gloss": "At the end I added the cream."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lopuksi kerman.",
+            "cue": "lisätä, minä",
+            "gloss": "At the end I added the cream."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lisäsin",
+            "accept": [
+              "lisäsin"
+            ],
+            "reject": [
+              {
+                "text": "lisätin",
+                "reason": "Type 4 verbs have *-si-* in the past: *lisäsin*."
+              },
+              {
+                "text": "lisään",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "lisätä",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*lisätä*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisäsin lopuksi kerman.",
+                "spoken": "Mä lisäsin lopuks kerman.",
+                "regional": null,
+                "gloss": "At the end I added the cream."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Saanko lisää?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Can I have some more?",
+            "accept": [
+              "Can I have some more?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saanko lisää?",
+                "spoken": "Saanks mä lisää?",
+                "regional": null,
+                "gloss": "Can I have some more?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.lammittaa",
+      "kind": "word",
+      "lemma": "lämmittää",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to heat, to warm up",
+      "detail": {
+        "nuance": "You heat food, a house or the sauna. To become warm by itself is *lämmetä*.",
+        "spoken": "lämmittää",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "lämmitän"
+          },
+          {
+            "label": "I, past",
+            "form": "lämmitin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lämmitin keiton mikrossa.",
+            "spoken": "Mä lämmitin keiton mikrossa.",
+            "regional": null,
+            "gloss": "I heated the soup in the microwave."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ keiton mikrossa.",
+            "cue": "lämmittää, minä",
+            "gloss": "I heated the soup in the microwave."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lämmitin",
+            "accept": [
+              "lämmitin"
+            ],
+            "reject": [
+              {
+                "text": "lämpenin",
+                "reason": "This is from *lämmetä*, to get warm yourself. It cannot have the soup as its object."
+              },
+              {
+                "text": "lämmitän",
+                "reason": "This is the present. The gloss is in the past."
+              }
+            ],
+            "lemma": "lämmittää",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*lämmittää*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lämmitin keiton mikrossa.",
+                "spoken": "Mä lämmitin keiton mikrossa.",
+                "regional": null,
+                "gloss": "I heated the soup in the microwave."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Lämmitetäänkö sauna?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Shall we heat the sauna?",
+            "accept": [
+              "Shall we heat the sauna?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lämmitetäänkö sauna?",
+                "spoken": "Lämmitetäänks sauna?",
+                "regional": null,
+                "gloss": "Shall we heat the sauna?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kasvisruoka",
+      "kind": "word",
+      "lemma": "kasvisruoka",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "vegetarian food",
+      "detail": {
+        "nuance": "A person who eats it is *kasvissyöjä*. Without anything from animals it is *vegaaninen*, in speech *vegaani*.",
+        "spoken": "kasvisruoka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kasvisruoan"
+          },
+          {
+            "label": "partitive",
+            "form": "kasvisruokaa"
+          },
+          {
+            "label": "illative",
+            "form": "kasvisruokaan"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Onko teillä kasvisruokaa?",
+            "spoken": "Onks teillä kasvisruokaa?",
+            "regional": null,
+            "gloss": "Do you have vegetarian food?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Onko teillä ___?",
+            "cue": "kasvisruoka",
+            "gloss": "Do you have vegetarian food?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kasvisruokaa",
+            "accept": [
+              "kasvisruokaa"
+            ],
+            "reject": [
+              {
+                "text": "kasvisruoan",
+                "reason": "This is the genitive. Asking whether there is any, you use the partitive."
+              }
+            ],
+            "lemma": "kasvisruoka",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kasvisruoka*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko teillä kasvisruokaa?",
+                "spoken": "Onks teillä kasvisruokaa?",
+                "regional": null,
+                "gloss": "Do you have vegetarian food?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olen kasvissyöjä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m a vegetarian.",
+            "accept": [
+              "I’m a vegetarian."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen kasvissyöjä.",
+                "spoken": "Mä oon kasvissyöjä.",
+                "regional": null,
+                "gloss": "I’m a vegetarian."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.laktoositon",
+      "kind": "word",
+      "lemma": "laktoositon",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "lactose-free",
+      "detail": {
+        "nuance": "Marked *L* on menus. *VL* is *vähälaktoosinen*, low in lactose. Neither is safe for a milk allergy: for that the word is *maidoton*, milk-free, *M*.",
+        "spoken": "laktoositon",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "laktoosittoman"
+          },
+          {
+            "label": "partitive",
+            "form": "laktoositonta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin laktoositonta maitoa.",
+            "spoken": "Mä ostin laktoositonta maitoa.",
+            "regional": null,
+            "gloss": "I bought some lactose-free milk."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ maitoa.",
+            "cue": "laktoositon",
+            "gloss": "I bought some lactose-free milk."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "laktoositonta",
+            "accept": [
+              "laktoositonta"
+            ],
+            "reject": [
+              {
+                "text": "laktoositon",
+                "reason": "The adjective takes the same case as its noun, *maitoa*."
+              },
+              {
+                "text": "laktoosittoman",
+                "reason": "This is the genitive. It would go with *maidon*."
+              }
+            ],
+            "lemma": "laktoositon",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*laktoositon*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin laktoositonta maitoa.",
+                "spoken": "Mä ostin laktoositonta maitoa.",
+                "regional": null,
+                "gloss": "I bought some lactose-free milk."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onko tämä maidoton?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is this milk-free?",
+            "accept": [
+              "Is this milk-free?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko tämä maidoton?",
+                "spoken": "Onks tää maidoton?",
+                "regional": null,
+                "gloss": "Is this milk-free?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.gluteeniton",
+      "kind": "word",
+      "lemma": "gluteeniton",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "gluten-free",
+      "detail": {
+        "nuance": "Marked *G* on menus. The illness that makes it necessary is *keliakia*, coeliac disease.",
+        "spoken": "gluteeniton",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "gluteenittoman"
+          },
+          {
+            "label": "partitive",
+            "form": "gluteenitonta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Otan yhden gluteenittoman pullan.",
+            "spoken": "Mä otan yhen gluteenittoman pullan.",
+            "regional": null,
+            "gloss": "I’ll have one gluten-free bun."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Otan yhden ___ pullan.",
+            "cue": "gluteeniton",
+            "gloss": "I’ll have one gluten-free bun."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "gluteenittoman",
+            "accept": [
+              "gluteenittoman"
+            ],
+            "reject": [
+              {
+                "text": "gluteenitonin",
+                "reason": "Before most endings *-ton* becomes *-ttoma-*: *-ttoman*."
+              },
+              {
+                "text": "gluteeniton",
+                "reason": "The adjective takes the same case as its noun, *pullan*."
+              }
+            ],
+            "lemma": "gluteeniton",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*gluteeniton*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Otan yhden gluteenittoman pullan.",
+                "spoken": "Mä otan yhen gluteenittoman pullan.",
+                "regional": null,
+                "gloss": "I’ll have one gluten-free bun."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.taalla-vai-mukaan",
+      "kind": "phrase",
+      "lemma": "Syöttekö täällä vai otatteko mukaan?",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Eat in or take away?",
+      "detail": {
+        "nuance": "Often cut down to *tähän vai mukaan?* The answers are *syön täällä* and *otan mukaan*.",
+        "spoken": "Syötteks te täällä vai otatteks te mukaan?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Syöttekö täällä vai otatteko mukaan?",
+            "spoken": "Syötteks te täällä vai otatteks te mukaan?",
+            "regional": null,
+            "gloss": "Are you eating here or taking it away?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Syöttekö täällä vai otatteko mukaan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Eat in or take away?",
+            "accept": [
+              "Eat in or take away?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syöttekö täällä vai otatteko mukaan?",
+                "spoken": "Syötteks te täällä vai otatteks te mukaan?",
+                "regional": null,
+                "gloss": "Are you eating here or taking it away?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syöttekö täällä vai ___ mukaan?",
+            "cue": "ottaa, te",
+            "gloss": "Are you eating here or taking it away?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "otatteko",
+            "accept": [
+              "otatteko"
+            ],
+            "reject": [
+              {
+                "text": "ottatteko",
+                "reason": "*-tte* closes the syllable, so *tt* weakens to *t*."
+              },
+              {
+                "text": "otatko",
+                "reason": "This is to one person, as *sinä*. *Syöttekö* is the form for *te*."
+              }
+            ],
+            "lemma": "ottaa",
+            "features": {
+              "PERSON": "2",
+              "NUMBER": "plural",
+              "TENSE": "present_simple",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*ottaa*, you, plural, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syöttekö täällä vai otatteko mukaan?",
+                "spoken": "Syötteks te täällä vai otatteks te mukaan?",
+                "regional": null,
+                "gloss": "Are you eating here or taking it away?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.allerginen-pahkinoille",
+      "kind": "phrase",
+      "lemma": "Olen allerginen pähkinöille",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "I’m allergic to nuts",
+      "detail": {
+        "nuance": "The thing is in *-lle*. An allergy is *allergia*, and in speech one can say *en voi syödä pähkinää*, I can’t eat nuts.",
+        "spoken": "Mä oon allerginen pähkinöille",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen allerginen pähkinöille.",
+            "spoken": "Mä oon allerginen pähkinöille.",
+            "regional": null,
+            "gloss": "I’m allergic to nuts."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen allerginen ___.",
+            "cue": "kala",
+            "gloss": "I’m allergic to fish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kalalle",
+            "accept": [
+              "kalalle",
+              "kaloille"
+            ],
+            "reject": [
+              {
+                "text": "kalaan",
+                "reason": "English says ‘to’, but *allerginen* takes *-lle*."
+              },
+              {
+                "text": "kalasta",
+                "reason": "*Allerginen* takes *-lle*. The cause of being ill can be in *-sta*: *tulin kipeäksi kalasta*."
+              }
+            ],
+            "lemma": "kala",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kala*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen allerginen kalalle.",
+                "spoken": "Mä oon allerginen kalalle.",
+                "regional": null,
+                "gloss": "I’m allergic to fish."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Olen allerginen pähkinöille",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m allergic to nuts",
+            "accept": [
+              "I’m allergic to nuts"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen allerginen pähkinöille.",
+                "spoken": "Mä oon allerginen pähkinöille.",
+                "regional": null,
+                "gloss": "I’m allergic to nuts."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.minulle-riittaa",
+      "kind": "phrase",
+      "lemma": "Minulle riittää, kiitos",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "That’s enough for me, thanks",
+      "detail": {
+        "nuance": "For stopping somebody who is filling your plate or cup.",
+        "spoken": "Mulle riittää, kiitos",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulle riittää, kiitos.",
+            "spoken": "Mulle riittää, kiitos.",
+            "regional": null,
+            "gloss": "That’s enough for me, thanks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ riittää, kiitos.",
+            "cue": "minä",
+            "gloss": "That’s enough for me, thanks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minulle",
+            "accept": [
+              "minulle"
+            ],
+            "reject": [
+              {
+                "text": "minulla",
+                "reason": "This is for having: *minulla on*. The person for whom something is enough is in *-lle*."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulle riittää, kiitos.",
+                "spoken": "Mulle riittää, kiitos.",
+                "regional": null,
+                "gloss": "That’s enough for me, thanks."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Minulle riittää, kiitos",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That’s enough for me, thanks",
+            "accept": [
+              "That’s enough for me, thanks"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulle riittää, kiitos.",
+                "spoken": "Mulle riittää, kiitos.",
+                "regional": null,
+                "gloss": "That’s enough for me, thanks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.raaka",
+      "kind": "word",
+      "lemma": "raaka",
+      "pos": "adjective",
+      "cefr": "B1.1",
+      "gloss": "raw; unripe",
+      "detail": {
+        "nuance": "The opposite of both is *kypsä*: cooked through, or ripe. The genitive is written with an apostrophe where the *k* was: *raa’an*.",
+        "spoken": "raaka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "raa’an"
+          },
+          {
+            "label": "partitive",
+            "form": "raakaa"
+          },
+          {
+            "label": "gradation",
+            "form": "k : ’"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Älä syö raakaa kanaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Don’t eat raw chicken."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Älä syö ___ kanaa.",
+            "cue": "raaka",
+            "gloss": "Don’t eat raw chicken."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "raakaa",
+            "accept": [
+              "raakaa"
+            ],
+            "reject": [
+              {
+                "text": "raa’an",
+                "reason": "The adjective takes the same case as its noun, *kanaa*."
+              }
+            ],
+            "lemma": "raaka",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*raaka*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Älä syö raakaa kanaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Don’t eat raw chicken."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onko liha kypsää?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Is the meat cooked through?",
+            "accept": [
+              "Is the meat cooked through?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko liha kypsää?",
+                "spoken": "Onks liha kypsää?",
+                "regional": null,
+                "gloss": "Is the meat cooked through?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.tulinen",
+      "kind": "word",
+      "lemma": "tulinen",
+      "pos": "adjective",
+      "cefr": "B1.1",
+      "gloss": "hot, spicy",
+      "detail": {
+        "nuance": "From *tuli*, fire. *Kuuma* is hot to the touch, and *mausteinen* is spiced without necessarily burning.",
+        "spoken": "tulinen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tulisen"
+          },
+          {
+            "label": "partitive",
+            "form": "tulista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ruoka on liian tulista.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The food is too spicy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ruoka on liian ___.",
+            "cue": "tulinen",
+            "gloss": "The food is too spicy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tulista",
+            "accept": [
+              "tulista"
+            ],
+            "reject": [
+              {
+                "text": "tulinen",
+                "reason": "Possible, but less usual with *ruoka*. It suits one whole dish: *tämä pizza on tulinen*. Food as a stuff mostly takes the partitive, and the card asks for that."
+              },
+              {
+                "text": "kuumaa",
+                "reason": "This is about temperature. The gloss is about spice."
+              }
+            ],
+            "lemma": "tulinen",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tulinen*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ruoka on liian tulista.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The food is too spicy."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kuoria",
+      "kind": "word",
+      "lemma": "kuoria",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to peel",
+      "detail": {
+        "nuance": "*Kuori* alone is also the noun: a peel, a shell, a crust, or an envelope.",
+        "spoken": "kuoria",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "kuorin"
+          },
+          {
+            "label": "I, past",
+            "form": "kuorin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuori perunat ja keitä ne.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Peel the potatoes and boil them."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuori ___ ja keitä ne.",
+            "cue": "peruna",
+            "gloss": "Peel the potatoes and boil them."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "perunat",
+            "accept": [
+              "perunat"
+            ],
+            "reject": [
+              {
+                "text": "perunoita",
+                "reason": "This is ‘some potatoes’. *Ne* points back to the whole set: *-t*."
+              },
+              {
+                "text": "peruna",
+                "reason": "This is one potato, and *ne* is plural."
+              }
+            ],
+            "lemma": "peruna",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*peruna*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuori perunat ja keitä ne.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Peel the potatoes and boil them."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kuoria",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to peel",
+            "accept": [
+              "to peel"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuori perunat ja keitä ne.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Peel the potatoes and boil them."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.noutopoyta",
+      "kind": "word",
+      "lemma": "noutopöytä",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "buffet",
+      "detail": {
+        "nuance": "Literally ‘fetch table’. At lunch places you usually pay first and then take your own food, with salad, bread and something to drink.",
+        "spoken": "noutopöytä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "noutopöydän"
+          },
+          {
+            "label": "partitive",
+            "form": "noutopöytää"
+          },
+          {
+            "label": "illative",
+            "form": "noutopöytään"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lounas haetaan noutopöydästä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "You get your lunch from the buffet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lounas haetaan ___.",
+            "cue": "noutopöytä",
+            "gloss": "You get your lunch from the buffet."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "noutopöydästä",
+            "accept": [
+              "noutopöydästä",
+              "noutopöydältä"
+            ],
+            "reject": [
+              {
+                "text": "noutopöytästä",
+                "reason": "The ending closes the syllable, so *t* becomes *d*."
+              }
+            ],
+            "lemma": "noutopöytä",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*noutopöytä*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lounas haetaan noutopöydästä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You get your lunch from the buffet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "noutopöytä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "buffet",
+            "accept": [
+              "buffet"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lounas haetaan noutopöydästä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You get your lunch from the buffet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.annos",
+      "kind": "word",
+      "lemma": "annos",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "portion, dish; dose",
+      "detail": {
+        "nuance": "One plateful, or one dish on the menu. Of medicine it is a dose.",
+        "spoken": "annos",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "annoksen"
+          },
+          {
+            "label": "partitive",
+            "form": "annosta"
+          },
+          {
+            "label": "illative",
+            "form": "annokseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Annokset ovat täällä isoja.",
+            "spoken": "Annokset on täällä isoja.",
+            "regional": null,
+            "gloss": "The portions are big here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Otan tämän ___.",
+            "cue": "annos",
+            "gloss": "I’ll have this dish."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "annoksen",
+            "accept": [
+              "annoksen"
+            ],
+            "reject": [
+              {
+                "text": "annosen",
+                "reason": "The stem of *annos* is *annokse-*."
+              },
+              {
+                "text": "annosta",
+                "reason": "*Tämän* shows that the object is total, and the noun has the same ending."
+              }
+            ],
+            "lemma": "annos",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*annos*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Otan tämän annoksen.",
+                "spoken": "Mä otan tän annoksen.",
+                "regional": null,
+                "gloss": "I’ll have this dish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.sisaltaa",
+      "kind": "word",
+      "lemma": "sisältää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to contain, to include",
+      "detail": {
+        "nuance": "The word of labels. In speech people ask *onko tässä maitoa?*",
+        "spoken": "sisältää",
+        "forms": [
+          {
+            "label": "it",
+            "form": "sisältää"
+          },
+          {
+            "label": "it, past",
+            "form": "sisälsi"
+          },
+          {
+            "label": "gradation",
+            "form": "lt : ll"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tuote ei sisällä pähkinää.",
+            "spoken": "Tässä ei oo pähkinää.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The product contains no nuts."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tuote ei ___ pähkinää.",
+            "cue": "sisältää",
+            "gloss": "The product contains no nuts."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sisällä",
+            "accept": [
+              "sisällä"
+            ],
+            "reject": [
+              {
+                "text": "sisältää",
+                "reason": "After *ei* the verb loses its personal ending, and *lt* weakens to *ll*."
+              },
+              {
+                "text": "sisältä",
+                "reason": "This is ‘from inside’. The verb after *ei* has *ll*."
+              }
+            ],
+            "lemma": "sisältää",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*sisältää*, form after the negative verb, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuote ei sisällä pähkinää.",
+                "spoken": "Tässä ei oo pähkinää.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The product contains no nuts."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Saattaa sisältää pieniä määriä pähkinää.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "May contain small amounts of nuts.",
+            "accept": [
+              "May contain small amounts of nuts."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Saattaa sisältää pieniä määriä pähkinää.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "May contain small amounts of nuts."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.parasta-ennen",
+      "kind": "phrase",
+      "lemma": "parasta ennen",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "best before",
+      "detail": {
+        "nuance": "A date for quality: the food is often good after it. *Viimeinen käyttöpäivä*, on fresh meat and fish for example, is about safety, and after it the food should not be eaten.",
+        "spoken": "parasta ennen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Parasta ennen: katso kannesta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Best before: see the lid."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "parasta ennen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "best before",
+            "accept": [
+              "best before"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Parasta ennen: katso kannesta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Best before: see the lid."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "viimeinen käyttöpäivä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "use-by date",
+            "accept": [
+              "use-by date"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kalan viimeinen käyttöpäivä on tänään.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The use-by date of the fish is today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.ojentaa-suolan",
+      "kind": "phrase",
+      "lemma": "Voisitko ojentaa suolan?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Could you pass the salt?",
+      "detail": {
+        "nuance": "Finnish needs no separate ‘please’: the conditional is polite enough.",
+        "spoken": "Voisitsä ojentaa suolan?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voisitko ojentaa suolan?",
+            "spoken": "Voisitsä ojentaa suolan?",
+            "regional": null,
+            "gloss": "Could you pass the salt?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voisitko ojentaa ___?",
+            "cue": "suola",
+            "gloss": "Could you pass the salt?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "suolan",
+            "accept": [
+              "suolan"
+            ],
+            "reject": [
+              {
+                "text": "suola",
+                "reason": "The salt is the object of *ojentaa*, and here it needs *-n*."
+              },
+              {
+                "text": "suolaa",
+                "reason": "Good Finnish for ‘some salt’. The gloss is about the whole salt cellar."
+              }
+            ],
+            "lemma": "suola",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*suola*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voisitko ojentaa suolan?",
+                "spoken": "Voisitsä ojentaa suolan?",
+                "regional": null,
+                "gloss": "Could you pass the salt?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.kuuluuko-hintaan",
+      "kind": "phrase",
+      "lemma": "Kuuluuko kahvi hintaan?",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Is coffee included in the price?",
+      "detail": {
+        "nuance": "*Sisältyykö* is the more formal verb. A thing that is included *kuuluu hintaan*.",
+        "spoken": "Kuuluuks kahvi hintaan?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kuuluuko kahvi hintaan?",
+            "spoken": "Kuuluuks kahvi hintaan?",
+            "regional": null,
+            "gloss": "Is coffee included in the price?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kuuluuko kahvi ___?",
+            "cue": "hinta",
+            "gloss": "Is coffee included in the price?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hintaan",
+            "accept": [
+              "hintaan"
+            ],
+            "reject": [
+              {
+                "text": "hinnassa",
+                "reason": "English says ‘in’, but *kuulua* asks *mihin*."
+              },
+              {
+                "text": "hintaa",
+                "reason": "This is the partitive. The illative has a long vowel and *-n*."
+              }
+            ],
+            "lemma": "hinta",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*hinta*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kuuluuko kahvi hintaan?",
+                "spoken": "Kuuluuks kahvi hintaan?",
+                "regional": null,
+                "gloss": "Is coffee included in the price?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.ainesosa",
+      "kind": "word",
+      "lemma": "ainesosa",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "ingredient, constituent",
+      "detail": {
+        "nuance": "The word on packages, where those that commonly cause allergies stand out from the rest, for example in bold. What you need for a recipe is *ainekset*.",
+        "spoken": "ainesosa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ainesosan"
+          },
+          {
+            "label": "partitive",
+            "form": "ainesosaa"
+          },
+          {
+            "label": "illative",
+            "form": "ainesosaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarkista ainesosat pakkauksesta.",
+            "spoken": "Kato ainesosat paketista.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Check the ingredients on the package."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarkista ___ pakkauksesta.",
+            "cue": "ainesosa",
+            "gloss": "Check the ingredients on the package."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ainesosat",
+            "accept": [
+              "ainesosat"
+            ],
+            "reject": [
+              {
+                "text": "ainekset",
+                "reason": "Good Finnish, above all for what you need when you cook. The card asks for the word on labels."
+              },
+              {
+                "text": "ainesosa",
+                "reason": "This is a single one. The gloss has the plural."
+              }
+            ],
+            "lemma": "ainesosa",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*ainesosa*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarkista ainesosat pakkauksesta.",
+                "spoken": "Kato ainesosat paketista.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Check the ingredients on the package."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ainesosa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "ingredient, constituent",
+            "accept": [
+              "ingredient, constituent"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarkista ainesosat pakkauksesta.",
+                "spoken": "Kato ainesosat paketista.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Check the ingredients on the package."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.food.ripaus",
+      "kind": "word",
+      "lemma": "ripaus",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "a pinch",
+      "detail": {
+        "nuance": "As much as you can take between finger and thumb. Also figuratively: *ripaus huumoria*, a touch of humour.",
+        "spoken": "ripaus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ripauksen"
+          },
+          {
+            "label": "partitive",
+            "form": "ripausta"
+          },
+          {
+            "label": "illative",
+            "form": "ripaukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lisää ripaus suolaa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Add a pinch of salt."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lisää ripaus ___.",
+            "cue": "sokeri",
+            "gloss": "Add a pinch of sugar."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sokeria",
+            "accept": [
+              "sokeria"
+            ],
+            "reject": [
+              {
+                "text": "sokerin",
+                "reason": "After a measure the stuff is in the partitive."
+              }
+            ],
+            "lemma": "sokeri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sokeri*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisää ripaus sokeria.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Add a pinch of sugar."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "ripaus",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a pinch",
+            "accept": [
+              "a pinch"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lisää ripaus suolaa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Add a pinch of salt."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ]
+}

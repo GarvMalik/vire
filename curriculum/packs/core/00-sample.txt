@@ -1,0 +1,193 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+intro: The words that carry everyday Finnish: the commonest verbs, nouns and linking words. Levels are editorial estimates.
+
+# olla | olla | word | verb, type 3 | A1.1 | to be
+nuance: Also carries ‘to have’: *minulla on*. The third person forms are *on* and *ovat*.
+forms: I, present = olen; I, past = olin
+ex: Olen opiskelija. | Mä oon opiskelija. | I’m a student.
+> flip
+form: *olla*, verb type 3
+> typed | ___ opiskelija. | olen | olla, minä
+no: on = *On* goes with *hän* and *se*.
+
+# tulla | tulla | word | verb, type 3 | A1.1 | to come
+nuance: For becoming something, a profession above all, the pattern is *minusta tulee opettaja*. With *-ksi* it also means ‘to become’, mostly of a change of state.
+forms: I, present = tulen; I, past = tulin
+ex: Tulen huomenna. | Mä tuun huomenna. | I’ll come tomorrow.
+> typed | ___ huomenna. | tulen | tulla, minä
+no: tullen = The stem is *tule-*, with one *l*.
+
+# menna | mennä | word | verb, type 3 | A1.1 | to go
+nuance: Also ‘to get on’: *miten menee?* means ‘how is it going?’.
+forms: I, present = menen; I, past = menin
+ex: Menen töihin. | Mä meen töihin. | I’m going to work.
+> typed | ___ töihin. | menen | mennä, minä
+no: mennen = The stem is *mene-*, with one *n*.
+> flip | Miten menee? | How’s it going?
+instruction: What does this mean, and how is it used?
+ex: Miten menee? | - | How’s it going?
+
+# tehda | tehdä | word | verb, type 2 | A1.1 | to do, to make
+nuance: One verb for both ‘do’ and ‘make’. The present is built on *teke-* and *tee-*: *teen*, *teet*, but *tekee*.
+spoken: tehä
+forms: I, present = teen; I, past = tein; gradation = k : –
+ex: Mitä sinä teet? | Mitä sä teet? | What are you doing?
+> typed | Mitä sinä ___? | teet | tehdä
+no: tehdät = The stem of the present is *tee-*.
+> flip | Hän tekee ruokaa. | He or she is cooking.
+form: *tehdä*, he or she
+ex: Hän tekee ruokaa. | Se tekee ruokaa. | He or she is cooking.
+
+# ostaa | ostaa | word | verb, type 1 | A1.1 | to buy
+nuance: The seller goes in the ablative: *ostaa joltakulta*.
+forms: I, present = ostan; I, past = ostin
+ex: Ostan leipää. | Mä ostan leipää. | I’m buying some bread.
+> typed | ___ leipää. | ostan | ostaa, minä
+
+# haluta | haluta | word | verb, type 4 | A1.2 | to want
+nuance: For ordering politely, the conditional *haluaisin* or *saisinko* is softer.
+forms: I, present = haluan; I, past = halusin
+ex: Haluan kahvia. | Mä haluun kahvii. | I want some coffee.
+> typed | ___ kahvia. | haluan | haluta, minä
+no: halutan = Type 4 adds *a* to the stem: *halua-*.
+> flip | Haluaisin kahvia. | I’d like some coffee.
+form: *haluta*, conditional
+ex: Haluaisin kahvia. | Mä haluisin kahvii. | I’d like some coffee.
+
+# voida | voida | word | verb, type 2 | A1.2 | can, may
+nuance: For possibility and permission. Learned skill is *osata*. Also used of health: *miten voit?*
+forms: I, present = voin; I, past = voin
+ex: Voinko maksaa kortilla? | Voinks mä maksaa kortilla? | Can I pay by card?
+> typed | ___ maksaa kortilla? | voinko | voida, minä
+no: voinkö = The harmony of *voida* is back vowel: *-ko*.
+no: osaanko = That asks whether you know how to.
+no: voiko = Good Finnish, and a usual way to ask in general whether one can pay. The cue asks for the form with *minä*.
+form: *voida*, I, question
+features: PERSON=1 NUMBER=singular KYSYMYSLIITE=true
+
+# talo | talo | word | noun | A1.1 | house
+nuance: A building. A home, as the place you belong, is *koti*.
+forms: genitive = talon; partitive = taloa; illative = taloon
+ex: Meillä on kaunis talo. | - | We have a beautiful house.
+> flip | talo | house, building
+> typed | Menemme ___. | taloon | talo
+no: talolle = This is up to the house, not inside.
+ex: Menemme taloon. | Me mennään taloon. | We’re going into the house.
+
+# vesi | vesi | word | noun | A1.1 | water
+nuance: An old *-i* word: *vesi*, *veden*, *vettä*. The plural is *vedet*.
+forms: genitive = veden; partitive = vettä; illative = veteen
+ex: Haluaisitko vettä? | Haluisitsä vettä? | Would you like some water?
+> typed | Juon ___. | vettä | vesi
+no: vesiä = This is the plural partitive.
+no: veteä = The partitive of *vesi* is *vettä*, with no vowel between the two *t* sounds.
+ex: Juon vettä. | Mä juon vettä. | I’m drinking water.
+
+# ruoka | ruoka | word | noun | A1.1 | food
+nuance: *K* disappears in the weak grade: *ruoan*. The spelling *ruuan* is equally accepted.
+forms: genitive = ruoan; partitive = ruokaa; illative = ruokaan
+ex: Ruoka on valmista. | - | The food is ready.
+> flip | ruoka | food, a meal
+> typed | Kiitos ___! | ruoasta / ruuasta | ruoka
+no: ruokasta = The closed syllable takes the weak grade, and *k* drops.
+form: *ruoka*, elative, *k* drops
+ex: Kiitos ruoasta! | - | Thanks for the meal!
+
+# tyo | työ | word | noun | A1.2 | work, a job
+nuance: The local cases are usually plural: *töissä*, *töihin*.
+forms: genitive = työn; partitive = työtä; illative = työhön
+ex: Olen töissä. | Mä oon töissä. | I’m at work.
+> typed | Olen ___. | töissä / työssä | työ
+form: *työ*, plural inessive
+
+# paiva | päivä | word | noun | A1.1 | day
+nuance: *Päivää!* alone is a neutral, slightly formal hello.
+forms: genitive = päivän; partitive = päivää; illative = päivään
+ex: Hyvää päivää! | - | Good afternoon!
+> flip | Hyvää päivää! | Good afternoon, or a formal hello.
+instruction: What does this mean, and how is it used?
+> typed | Hyvää ___! | päivää | päivä
+
+# aika | aika | word | noun | A1.2 | time
+nuance: Also ‘an appointment’: *varata aika*. As an adverb *aika* means ‘fairly’: *aika hyvä*. In the weak grade *k* drops, and the *i* between two vowels becomes *j*: *ajan*.
+forms: genitive = ajan; partitive = aikaa; illative = aikaan
+ex: Minulla ei ole aikaa. | Mulla ei oo aikaa. | I don’t have time.
+> typed | Minulla ei ole ___. | aikaa | aika
+no: aika = The partitive is needed after *ei ole*.
+> flip | aika hyvä | fairly good, pretty good
+instruction: What does this mean, and how is it used?
+form: *aika* as an adverb
+ex: Se on aika hyvä. | - | It’s pretty good.
+
+# ihminen | ihminen | word | noun | A1.2 | human being, person
+nuance: A *-nen* word, with the stem *ihmise-*. *Ihmiset* is the usual way to say ‘people’.
+forms: genitive = ihmisen; partitive = ihmistä; illative = ihmiseen
+ex: Hän on mukava ihminen. | Se on mukava ihminen. | He or she is a nice person.
+> typed | Siellä oli paljon ___. | ihmisiä | ihminen
+no: ihmistä = Heard in speech. Standard Finnish uses the plural after *paljon* for people.
+form: *ihminen*, plural partitive
+ex: Siellä oli paljon ihmisiä. | Siellä oli paljon ihmisii. | There were a lot of people there.
+
+# ystava | ystävä | word | noun | A1.2 | friend
+nuance: A close friend, warmer than *kaveri*, which is also the everyday spoken word.
+forms: genitive = ystävän; partitive = ystävää; illative = ystävään
+ex: Hän on hyvä ystäväni. | Se on mun hyvä ystävä. | He or she is a good friend of mine.
+> flip | ystävä | a close friend
+> typed | Tapaan ___ huomenna. | ystävän / ystäväni | ystävä
+no: ystävää = A meeting planned as a whole takes the total object.
+form: *ystävä*, total object
+ex: Tapaan ystävän huomenna. | Mä tapaan kaverin huomenna. | I’ll meet a friend tomorrow.
+
+# uusi | uusi | word | adjective | A1.2 | new
+nuance: An old *-i* word like *vesi*: *uuden*, *uutta*, *uuteen*. *Uudestaan* and *uudelleen* mean ‘again’.
+spoken: uus
+ex: Meillä on uusi auto. | Meillä on uus auto. | We have a new car.
+> typed | Tarvitsen ___ puhelimen. | uuden | uusi
+no: uusin = This means ‘newest’.
+form: *uusi*, total object, *t→d*
+ex: Tarvitsen uuden puhelimen. | Mä tarviin uuden puhelimen. | I need a new phone.
+
+# hyva | hyvä | word | adjective | A1.1 | good
+nuance: The comparative and superlative are irregular: *parempi*, *paras*. The adverb is *hyvin*.
+ex: Tämä on hyvä. | Tää on hyvä. | This is good.
+> flip | paras | best
+instruction: What does this mean, and how is it used?
+form: *hyvä*, superlative
+ex: Tämä on paras. | Tää on paras. | This is the best one.
+> typed | Hän laulaa ___. | hyvin | hyvä | He or she sings well.
+no: hyvästi = This is a formal farewell.
+instruction: Type the missing form
+lang: fi
+to: fi
+form: *hyvä*, adverb
+lemma: hyvä
+features: 
+ex: Hän laulaa hyvin. | Se laulaa hyvin. | He or she sings well.
+
+# koska | koska | word | conjunction | A1.2 | because
+nuance: In speech *ku* or *kun* very often stands for *koska*. As a question word *koska* also means ‘when’, in the standard language too, although *milloin* is commoner.
+spoken: ku
+ex: En tule, koska olen sairas. | Mä en tuu, ku mä oon kipee. | I’m not coming because I’m ill.
+> typed | Miksi et tule? ___ olen sairas. | koska | -
+no: kun = Common in speech. Standard writing answers *miksi* with *koska*.
+form: *koska*, answering *miksi*
+ex: Miksi et tule? Koska olen sairas. | Miks sä et tuu? Ku mä oon kipee. | Why aren’t you coming? Because I’m ill.
+
+# viela | vielä | word | adverb | A1.2 | still, yet
+nuance: Its partner is *jo*, ‘already’. *Vielä kerran* is ‘once more’.
+ex: Hän ei ole vielä tullut. | Se ei oo vielä tullu. | He or she hasn’t come yet.
+> typed | Hän ei ole ___ tullut. | vielä | -
+no: jo = *Jo* is ‘already’.
+no: vieläkään = Good Finnish for ‘still not’, when it is taking longer than expected. The gloss says only ‘not yet’.
+form: *vielä*
+
+# huomenna | huomenna | word | adverb | A1.1 | tomorrow
+nuance: Yesterday is *eilen*, today *tänään*. *Huomenta!* is ‘good morning’.
+ex: Nähdään huomenna! | - | See you tomorrow!
+> flip | Nähdään huomenna! | See you tomorrow!
+instruction: What does this mean, and how is it used?
+> typed | Nähdään ___! | huomenna | -
+no: huomenta = This is the greeting ‘good morning’.
+form: *huomenna*

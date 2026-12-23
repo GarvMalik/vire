@@ -1,0 +1,149 @@
+key: fi.sentences.idioms
+read: yes
+idea: Finnish often says what you are doing or how you feel with *olla* and a noun in a fixed case: *olen kahvilla*, literally ‘I am on coffee’, is ‘I’m having my coffee break’. The case still means something, so most of these expressions move with you: *lähden kahville*, *tulen kahvilta*. What has to be learned is which nouns do this and whether the ending also shows the person.
+confused: fi.nouns.outer-cases | There *-lla* is a place, *pöydällä*, or an owner, *minulla*. Here it is an activity.
+confused: fi.nouns.marginal-cases | Frozen forms such as *jalan*, ‘on foot’, come from cases that are hardly used otherwise.
+confused: fi.verbs.participles | *Tavattavissa* is built on the *-tava* participle, which that chapter explains.
+
+== Activities that work like places
+Meals, trips and errands take *-lla*, some others *-ssa*. Either way there are three forms: being at it, going to it and coming back from it. The case is a matter of custom: *lomalla* but *kylässä*. Moreover *kylässä*, from *kylä*, ‘village’, means being on a visit at someone’s home.
+table: Being there, going, coming back
+| Being at it | Going | Coming back | Meaning (en)
+| kahvi|lla | kahvi|lle | kahvi|lta | coffee break
+| lounaa|lla | lounaa|lle | lounaa|lta | lunch
+| loma|lla | loma|lle | loma|lta | holiday
+| kävely|llä | kävely|lle | kävely|ltä | a walk
+| sauna|ssa | sauna|an | sauna|sta | sauna
+| kylä|ssä | kylä|än | kylä|stä | a visit
+ex: Olemme kahvilla. | Me ollaan kahvilla. | We’re having our coffee break.
+
+== States that show the person
+Some words for moods are in the plural and carry a possessive suffix that follows the subject. The dictionary gives them with the third person, *pahoillaan*, but you say *olen pahoillani*. The common ones are *pahoillaan*, sorry; *innoissaan*, excited; *iloissaan*, delighted; and *peloissaan*, frightened. Others look similar and have no person in them: *hereillä*, awake.
+table: One state, six persons
+| Person | Olla | State
+| minä | olen | pahoilla|ni
+| sinä | olet | pahoilla|si
+| hän | on | pahoilla|an
+| me | olemme | pahoilla|mme
+| te | olette | pahoilla|nne
+| he | ovat | pahoilla|an
+ex: Olen pahoillani. | Mä oon pahoillani. | I’m sorry.
+
+== What can be done, and what is about to be
+The *-tava* participle in the plural inessive says that something can be done: *tavattavissa*, available to be met; *nähtävissä*, visible; *saatavissa*, obtainable. The tone is that of offices and notices. Quite ordinary, on the other hand, are *tulossa*, *menossa* and *lähdössä*, which say that someone is on the way or about to leave.
+ex: Lääkäri on tavattavissa aamupäivällä. | - | The doctor is available in the morning.
+ex: Bussi on tulossa. | - | The bus is coming.
+
+# kahvilla | olla kahvilla | phrase | - | A2.2 | to be having coffee, to be on a coffee break
+nuance: *Lounaalla*, *päivällisellä* and *oluella* follow the same pattern.
+ex: Olemme kahvilla. | Me ollaan kahvilla. | We’re having our coffee break.
+> typed | Olemme ___. | kahvilla | kahvi
+no: kahvissa = This would be ‘in the coffee’, like the milk.
+no: kahvilassa = This is ‘in a café’, from *kahvila*. The cue is *kahvi*.
+rule: The activity of having coffee takes *-lla*. The drink itself is the object of *juoda*.
+vs: Olemme kahvilla. | We’re having our coffee break. | Juomme kahvia. | We’re drinking coffee.
+lemma: kahvi
+> flip | Lähdetäänkö lounaalle? | Shall we go for lunch?
+rule: *Lounaalle* is the ‘going’ form of *lounaalla*.
+vs: Lähdetäänkö lounaalle? | Shall we go for lunch? | Syödäänkö lounasta? | Shall we have lunch?
+ex: Lähdetäänkö lounaalle? | Lähetäänks lounaalle? | Shall we go for lunch?
+
+# lomalla | olla lomalla | phrase | - | A2.1 | to be on holiday
+ex: Palaan lomalta maanantaina. | ~ Mä tuun lomalta maanantaina. | I’ll be back from holiday on Monday.
+> typed | Palaan ___ maanantaina. | lomalta / lomaltani | loma
+no: lomasta = *Loma* takes the outer cases here: *lomalla*, *lomalle*, *lomalta*.
+no: lomalla = This is being on holiday. Coming back needs the ‘from’ form.
+rule: The three outer cases do the same work for an activity as for a place.
+vs: Palaan lomalta. | I’m coming back from holiday. | Olen lomalla. | I’m on holiday.
+
+# kylassa | olla kylässä | phrase | - | A2.2 | to be on a visit
+nuance: *Kylällä*, with *-llä*, is ‘about the village’. *Luona* tells whose home it is: *kylässä Liisan luona*, or *Liisalla kylässä*.
+ex: Tule meille kylään! | Tuu meille kylään! | Come and visit us!
+> typed | Tule meille ___! | kylään | kylä | Come and visit us!
+no: kylälle = This is ‘into the village’, to its streets and shops.
+no: kylässä = This is being on a visit. *Tule* needs the ‘into’ form.
+rule: A visit to someone’s home takes the inner cases of *kylä*, even in the middle of a city.
+vs: Tule meille kylään! | Come and visit us! | Tule kylälle! | Come into the village!
+> flip | Olimme eilen kylässä. | We were visiting someone yesterday.
+rule: *Kylässä* needs no name. That it was someone’s home is understood.
+vs: Olimme kylässä. | We were visiting someone. | Asumme kylässä. | We live in a village.
+ex: Olimme eilen kylässä. | Me oltiin eilen kylässä. | We were visiting someone yesterday.
+
+# pahoillaan | olla pahoillaan | phrase | - | B1.1 | to be sorry
+nuance: More serious than *anteeksi*, which is enough when you bump into someone. It also expresses sympathy.
+ex: Olen pahoillani. | Mä oon pahoillani. | I’m sorry.
+> typed | Olen ___. | pahoillani | pahoillaan | I’m sorry.
+form: *pahoillaan*, with the suffix of *minä*
+no: pahoillaan = The suffix must match the subject. This is the form for *hän* and *he*.
+no: pahoilla = The word is not used here without its suffix.
+rule: The ending *-ni* belongs to *minä*, *-si* to *sinä* and *-an* to *hän* and *he*.
+vs: Olen pahoillani. | I’m sorry. | Hän on pahoillaan. | He or she is sorry.
+lemma: paha
+> flip | Olemme pahoillamme viivästyksestä. | We are sorry for the delay.
+rule: What you are sorry about takes *-sta* or *-stä*. This is the wording of official notices.
+vs: pahoillamme viivästyksestä | sorry for the delay | pahoillani puolestasi | sorry for you
+ex: Olemme pahoillamme viivästyksestä. | - | We are sorry for the delay.
+
+# innoissaan | olla innoissaan | phrase | - | B1.2 | to be excited, to be keen
+nuance: From *into*, ‘eagerness’. *Iloissaan*, *peloissaan* and *vihoissaan* are made the same way.
+ex: Olen innoissani uudesta työstä. | Mä oon innoissani uudesta työstä. | I’m excited about the new job.
+> typed | Olen ___ uudesta työstä. | innoissani | innoissaan
+form: *innoissaan*, with the suffix of *minä*
+no: innoissaan = This is the form for *hän* and *he*. The subject is *minä*.
+no: innoissasi = This is the form for *sinä*.
+rule: The noun is in the plural inessive and the suffix names the one who feels it.
+vs: Olen innoissani. | I’m excited. | Lapset ovat innoissaan. | The children are excited.
+lemma: into
+
+# hereilla | olla hereillä | phrase | - | A2.2 | to be awake
+nuance: The opposite is *unessa* or *nukkua*. To stay awake is *pysyä hereillä* or *valvoa*.
+ex: Oletko vielä hereillä? | Ootsä vielä hereillä? | Are you still awake?
+> typed | Oletko vielä ___? | hereillä | - | Are you still awake?
+form: *hereillä*, the same for every person
+no: herännyt = This is ‘woken up’, the event and not the state.
+rule: *Hereillä* never changes with the person, unlike *pahoillani*.
+vs: Olen hereillä. | I’m awake. | Heräsin juuri. | I just woke up.
+instruction: Type the missing word
+lemma: hereillä
+
+# tavattavissa | olla tavattavissa | phrase | - | B2.1 | to be available (to meet)
+nuance: Formal. *Paikalla*, ‘present’, is the everyday word. *Saatavilla*, ‘available’, is said of goods.
+ex: Lääkäri on tavattavissa aamupäivällä. | - | The doctor is available in the morning.
+> typed | Lääkäri on ___ aamupäivällä. | tavattavissa | tavata
+form: *tavata*, *-tava* participle, plural inessive
+no: tavattava = This would be an obligation: *hänet on tavattava*, ‘he or she must be met’.
+no: tavannut = This is ‘has met’, with the doctor as the one who met someone.
+rule: *Olla* with *-ttavissa* or *-tavissa* says that something can be done.
+vs: Hän on tavattavissa. | He or she is available. | Hänet on tavattava. | He or she must be met.
+lemma: tavattava
+> flip | Tulokset ovat nähtävissä verkossa. | The results can be seen online.
+rule: *Nähtävissä*, from *nähdä*: it can be seen. The verb *olla* agrees with the subject.
+vs: Tulokset ovat nähtävissä. | The results can be seen. | Tulokset nähdään pian. | We’ll soon see the results.
+ex: Tulokset ovat nähtävissä verkossa. | ~ Tulokset näkee netistä. | The results can be seen online.
+
+# tulossa | olla tulossa | phrase | - | A2.2 | to be coming, to be on the way
+nuance: Also for something ahead in time: *ensi viikolla on tulossa lunta*.
+ex: Bussi on tulossa. | - | The bus is coming.
+> typed | Bussi on ___. | tulossa | tulla | The bus is coming.
+no: tulemassa = Most verbs do use *-massa* for what is going on, as in *syömässä*, but *tulla* has *tulossa*.
+no: tullut = This is ‘has come’. The bus is still on its way.
+rule: *Tulla*, *mennä* and *lähteä* use a noun in *-ssa* here: *tulossa*, *menossa*, *lähdössä*.
+vs: Bussi on tulossa. | The bus is coming. | Bussi on tullut. | The bus has come.
+lemma: tulo
+> flip | Olen juuri lähdössä. | I’m just about to leave.
+rule: *Lähtö* is ‘departure’, and *lähdössä* has the weak grade.
+vs: Olen lähdössä. | I’m about to leave. | Olen lähtenyt. | I have left.
+ex: Olen juuri lähdössä. | Mä oon just lähössä. | I’m just about to leave.
+
+# kunnossa | olla kunnossa | phrase | - | A2.2 | to be all right, to be in order
+nuance: Similar set phrases are *olla voimassa*, to be valid, and *olla käytössä*, to be in use.
+ex: Kaikki on kunnossa. | - | Everything is all right.
+> typed | Kaikki on ___. | kunnossa | kunto | Everything is all right.
+no: kunnolla = This is ‘properly’, about how something is done: *nuku kunnolla*.
+no: kuntoon = This is the way there: *laita se kuntoon*, ‘put it right’.
+rule: Being in order is *kunnossa* and getting there is *kuntoon*. *Nt* weakens to *nn* in the first.
+vs: Kaikki on kunnossa. | Everything is all right. | Kaikki meni hyvin. | Everything went well.
+> flip | Lippu ei ole enää voimassa. | The ticket is no longer valid.
+rule: *Voima* is ‘strength, force’, so this is ‘in force’.
+vs: Lippu on voimassa. | The ticket is valid. | Hän on voimissaan. | He or she is in good shape.
+ex: Lippu ei ole enää voimassa. | Lippu ei oo enää voimassa. | The ticket is no longer valid.
