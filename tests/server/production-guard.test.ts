@@ -15,7 +15,7 @@ if (!built) console.warn('Skipping the production guard test: .output is missing
 // Some reads are POST, so that typed text, searches and files never travel in a URL.
 const POSTS = [
   'startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings',
-  'startContrast', 'startScopedSession', 'buryCard', 'swapCard', 'chooseCause', 'finishRemediation',
+  'startContrast', 'startScopedSession', 'buryCard', 'markIntroduced', 'swapCard', 'chooseCause', 'finishRemediation',
   'startCollection', 'listNotes', 'markDoubt', 'chooseVersion', 'createCollection', 'updateCollection', 'setMembership', 'saveConfusionSet',
   'editNote', 'addCard', 'deleteNote', 'restoreNote', 'deleteCard', 'restoreCard', 'deleteCollection', 'checkExercise',
   'recognise', 'enrich', 'accept', 'discard', 'speak',

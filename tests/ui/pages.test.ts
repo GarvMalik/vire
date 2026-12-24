@@ -4,7 +4,7 @@ import { DECISION_KEY, decisionSteps, decisionTable, walk } from '~/components/f
 import { cellParts } from '~/components/finnish/table'
 import { byDomain } from '~/components/finnish/toc'
 import { commandFor, type KeyPress } from '~/components/keys/keymap'
-import { sayTarget } from '~/components/review/say'
+import { sayTarget, soundPlaces } from '~/components/review/say'
 import { readSettings, readRetention, fieldsOf, isSettingsDirty } from '~/components/settings/form'
 import { editedWords, pageRange, statusWords } from '~/components/words/format'
 import type { Suggestion } from '~/lib/shared/capture'
@@ -64,6 +64,38 @@ describe('REQ-011 what is said on a card', () => {
     expect(sayTarget(card, false, 'spoken')).toBeNull()
     expect(sayTarget(card, true, 'standard')).toEqual({ text: 'Mä oon kotona.', lang: 'fi' })
     expect(sayTarget(card, true, 'spoken')).toEqual({ text: 'Mä oon kotona.', lang: 'fi' })
+  })
+})
+
+describe('REQ-011 each sound stands beside its text', () => {
+  const flip = { mode: 'flip' as const, track: 'fi' as const, prompt: { ...prompt, text: 'olla', cue: null }, answer: { ...answer, lang: 'en' as const, display: 'to be' } }
+  const word = { text: 'olla', lang: 'fi' }
+
+  it('keeps the word of a recognition card beside the word, before and after reveal', () => {
+    expect(soundPlaces(flip, false, 'standard')).toEqual({ prompt: word, answer: null, heard: null, first: 'prompt' })
+    expect(soundPlaces(flip, true, 'standard')).toEqual({ prompt: word, answer: null, heard: null, first: 'prompt' })
+  })
+  it('starts with the spoken sentence once the card is switched to spoken', () => {
+    expect(soundPlaces(flip, true, 'spoken').first).toBe('spoken')
+  })
+  it('gives a gap no sound before reveal, and puts the whole sentence beside the answer', () => {
+    const card = { mode: 'typed' as const, track: 'fi' as const, prompt, answer }
+    expect(soundPlaces(card, false, 'standard')).toEqual({ prompt: null, answer: null, heard: null, first: null })
+    expect(soundPlaces(card, true, 'standard')).toEqual({ prompt: null, answer: { text: 'Kirja on pöydällä.', lang: 'fi' }, heard: null, first: 'answer' })
+  })
+  it('has nothing beside the text of a listening card before reveal, and then beside what was heard', () => {
+    const card = { mode: 'listen' as const, track: 'fi' as const, prompt: { ...prompt, lang: 'en' as const, text: 'What is said?', audio: 'Mä oon kotona.' }, answer: { ...answer, display: 'Minä olen kotona.' } }
+    expect(soundPlaces(card, false, 'standard')).toEqual({ prompt: null, answer: null, heard: null, first: null })
+    expect(soundPlaces(card, true, 'spoken')).toEqual({ prompt: null, answer: null, heard: { text: 'Mä oon kotona.', lang: 'fi' }, first: 'heard' })
+    const plain = { ...card, prompt: { ...card.prompt, audio: undefined } }
+    expect(soundPlaces(plain, false, 'standard').first).toBeNull()
+    expect(soundPlaces(plain, true, 'standard')).toMatchObject({ prompt: null, answer: { text: 'Minä olen kotona.' }, first: 'answer' })
+  })
+  it('follows the register to the side of a register card that is spoken', () => {
+    const card = { mode: 'register' as const, track: 'fi' as const, prompt: { ...prompt, text: 'Se on pöydällä.' }, answer: { ...answer, display: 'Se on pöydäl.', register: 'spoken' as const } }
+    expect(soundPlaces(card, true, 'standard')).toMatchObject({ prompt: { text: 'Se on pöydällä.' }, answer: { text: 'Se on pöydäl.' }, first: 'answer' })
+    const back = { ...card, prompt: { ...card.prompt, text: 'Se on pöydäl.' }, answer: { ...card.answer, display: 'Se on pöydällä.', register: 'standard' as const } }
+    expect(soundPlaces(back, true, 'spoken').first).toBe('prompt')
   })
 })
 

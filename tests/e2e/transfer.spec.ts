@@ -1,7 +1,7 @@
 /** Journey (e), REQ-014 and REQ-020: export, import into another installation, CSV and Anki files, and a backup restored. */
 import { readFileSync } from 'node:fs'
 import type { Page } from '@playwright/test'
-import { answer, asked, createApp, DAY, expect, field, gotoReady, gradeSaved, logs, openReview, prompt, query, reveal, schedule, skip, test, type App } from './helpers'
+import { answer, asked, clearTeach, createApp, DAY, expect, field, gotoReady, gradeSaved, logs, openReview, prompt, query, reveal, schedule, skip, test, type App } from './helpers'
 
 const importing = (page: Page) => page.getByRole('region', { name: 'Import' })
 const backups = (page: Page) => page.getByRole('region', { name: 'Backups' })
@@ -164,6 +164,7 @@ test('REQ-014 CSV and Anki text become decks that can be studied, and bad rows a
       await expect(answer(page)).toContainText('beaver')
     } else await reveal(page)
     await gradeSaved(page, '4')
+    await clearTeach(page)
     expect(texts.length).toBeLessThan(40)
   }
   expect(texts).toEqual(expect.arrayContaining(['majava', 'orava', 'hirvi; iso', 'näätä']))

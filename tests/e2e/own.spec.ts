@@ -1,6 +1,6 @@
 /** Journey (d), REQ-012: a chapter of one's own with an item of one's own, found by search, asked in study, and mixed in a contrast drill. */
 import type { Page } from '@playwright/test'
-import { answer, asked, DAY, expect, findAnywhere, gradeSaved, openReview, prompt, query, reveal, test, type App } from './helpers'
+import { answer, asked, clearTeach, DAY, expect, findAnywhere, gradeSaved, openReview, prompt, query, reveal, test, type App } from './helpers'
 
 const FIRST = 'Oma luku yksi'
 const SECOND = 'Oma luku kaksi'
@@ -89,6 +89,7 @@ test('REQ-012 REQ-005 REQ-015 own chapters, an own item, search, study and a con
     texts.push((await asked(page, app)).text)
     await reveal(page)
     await gradeSaved(page, '4')
+    await clearTeach(page)
   }
   expect(texts).toHaveLength(7)
   expect(texts).toContain(WORD)

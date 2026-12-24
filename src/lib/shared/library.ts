@@ -1,7 +1,7 @@
 /** Chapters, words, search and doubtful items: shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, Cefr, Example, Track } from './card'
-import { Region, Tier, type ChapterBody, type Domain, type NoteCard, type NoteDetail, type NoteKind, type ReviewStatus } from './content'
+import { PronunciationGuide, Region, Tier, type ChapterBody, type Domain, type NoteCard, type NoteDetail, type NoteKind, type ReviewStatus } from './content'
 import type { ExerciseCheck, ExerciseInput } from './practice'
 import type { Result } from './result'
 
@@ -132,6 +132,7 @@ export const EditNoteInput = z.object({
   gloss: z.string().trim().max(600).nullable(),
   nuance: z.string().trim().max(1200).nullable(),
   spoken: z.string().trim().max(300).nullable(),
+  pronunciation: PronunciationGuide.nullable().optional(),
   examples: z.array(Example).max(8),
 })
 export type EditNoteInput = z.input<typeof EditNoteInput>

@@ -130,6 +130,7 @@ export const ROW_SCHEMAS = {
     deleted_at: ms.nullable(),
     author_doubt: short.nullable(),
     pending_update: jsonText(PendingUpdate).nullable(),
+    introduced_at: ms.nullable().default(null),
   }),
   collection_notes: z.strictObject({ collection_id: id, note_id: id, position: whole }),
   cards: z
@@ -504,7 +505,7 @@ async function onlyNew(
   conn: Conn,
   tables: Tables,
   problems: Problem[],
-): Promise<{ rows: Tables; adopted: { id: string; from: Row }[]; revived: Revived }> {
+): Promise<{ rows: Tables; adopted: { id: string; from: Row }[]; introduced: { id: string; at: number }[]; revived: Revived }> {
   const column = async (query: SQL) => new Set((await conn.all<{ k: string | number }>(query)).map((r) => String(r.k)))
   /** Maps each id of the file to the id it has here; `added` are those that are new. */
   const match = async (name: 'collections' | 'notes' | 'confusion_sets') => {
@@ -618,7 +619,10 @@ async function onlyNew(
   const taken = await takenByUndo(conn)
   const back = (list: readonly Row[], to: ReadonlyMap<string, string>, gone: ReadonlySet<string>) =>
     list.filter((r) => r.deleted_at === null).flatMap((r) => to.get(r.id as string) ?? []).filter((id) => gone.has(id))
-  return { rows, adopted, revived: { notes: back(tables.notes, notes.to, taken.notes), cards: back(tables.cards, cardTo, taken.cards) } }
+  const introduced = tables.notes
+    .filter((r) => !notes.added.has(r.id as string) && typeof r.introduced_at === 'number')
+    .map((r) => ({ id: notes.to.get(r.id as string) as string, at: r.introduced_at as number }))
+  return { rows, adopted, introduced, revived: { notes: back(tables.notes, notes.to, taken.notes), cards: back(tables.cards, cardTo, taken.cards) } }
 }
 
 type NoteMatch = { to: Map<string, string>; added: Set<string> }
@@ -704,6 +708,7 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
   const pristine = tables.notes.some((r) => !noteIds.has(r.id as string)) && (await isPristine(conn))
   let adding: Tables
   let adopted: { id: string; from: Row }[] = []
+  let introduced: { id: string; at: number }[] = []
   let revived: Revived = { notes: [], cards: [] }
   if (pristine) {
     adding = tables
@@ -712,7 +717,7 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
     const here = await conn.all<{ content_key: string | null }>(sql`SELECT content_key FROM notes UNION ALL SELECT content_key FROM collections`)
     if (here.some((r) => r.content_key !== null && !keys.has(r.content_key)))
       adding = { ...tables, settings: tables.settings.filter((r) => r.key !== 'content') }
-  } else ({ rows: adding, adopted, revived } = await onlyNew(conn, tables, problems))
+  } else ({ rows: adding, adopted, introduced, revived } = await onlyNew(conn, tables, problems))
 
   const [before, add] = [tally(tables), tally(adding)]
   add.notes += revived.notes.length
@@ -747,6 +752,9 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
       if (pristine) return inserted
       await tx.run(sql`UPDATE notes SET deleted_at = NULL WHERE id IN (SELECT value FROM json_each(${JSON.stringify(revived.notes)}))`)
       await tx.run(sql`UPDATE cards SET deleted_at = NULL WHERE id IN (SELECT value FROM json_each(${JSON.stringify(revived.cards)}))`)
+      for (const { id: noteId, at } of introduced) {
+        await tx.run(sql`UPDATE notes SET introduced_at = COALESCE(introduced_at, ${at}) WHERE id = ${noteId}`)
+      }
       for (const { id: cardId, from } of adopted) {
         const changes = sql.join(SCHEDULE_COLUMNS.map((c) => {
           const column = sql.identifier(c)

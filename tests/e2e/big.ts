@@ -23,8 +23,8 @@ const answer = `iif(i % 2,
   json_object('lang', 'en', 'display', 'word', 'accept', json('["word"]'), 'reject', json('[]'), 'lemma', NULL, 'features', NULL, 'form', NULL, 'note', NULL, 'examples', json('[]')))`
 db.exec('BEGIN')
 db.exec(`INSERT INTO collections (id, kind, track, title, position, origin, started_at) ${many(50)} SELECT ${id(1, 'i')}, 'chapter', 'fi', 'Chapter ' || i, i, 'user', 1 FROM s`)
-db.exec(`INSERT INTO notes (id, track, kind, lemma, data, origin, source, licence, review_status) ${many(5000)}
-  SELECT ${id(2, 'i')}, 'fi', 'word', 'sana' || i, '{"nuance":null,"spoken":null,"forms":[],"examples":[]}', 'user', 'test', 'own', 'reviewed' FROM s`)
+db.exec(`INSERT INTO notes (id, track, kind, lemma, data, origin, source, licence, review_status, introduced_at) ${many(5000)}
+  SELECT ${id(2, 'i')}, 'fi', 'word', 'sana' || i, '{"nuance":null,"spoken":null,"forms":[],"examples":[]}', 'user', 'test', 'own', 'reviewed', 1 FROM s`)
 db.exec(`INSERT INTO collection_notes (collection_id, note_id, position) ${many(5000)} SELECT ${id(1, 'i % 50')}, ${id(2, 'i')}, i FROM s`)
 db.exec(`INSERT INTO cards (id, note_id, mode, prompt, answer, state, schedule_status, stability, stability_fast, difficulty, due_at, last_review_at, reps, success_days, first_rating, scheduled_days)
   ${many(10_000)} SELECT ${id(3, 'i')}, ${id(2, 'i % 5000')}, iif(i % 2, 'typed', 'flip'), ${prompt}, ${answer},

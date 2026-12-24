@@ -6,11 +6,14 @@ import { LEARN_AHEAD_MS } from '~/lib/shared/scheduling'
 const card = (id: string, mode: StudyCard['mode'] = 'flip', version = 0): StudyCard => ({
   id, noteId: id, version, mode, track: 'fi', collection: 'c', collectionAfterReveal: null, stage: 'acquisition',
   prompt: { lang: 'fi', instruction: 'i', text: id, cue: null, gloss: null },
-  answer: { lang: 'en', display: `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null, region: null,
+  promptPronunciation: null,
+  answer: { lang: 'en', display: `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
+  answerPronunciation: { standard: null, spoken: null },
+  picture: null, region: null,
   intervals: { 1: 1, 2: 2, 3: 3, 4: 4 },
 })
 const view = (current: StudyCard | null, upcoming: StudyCard | null, extra: Partial<SessionView> = {}): SessionView => ({
-  sessionId: 's', studyDay: '2026-12-23', practiceMode: 'scheduled', scopedCollection: null, sectionIndex: null, contrast: null, current, upcoming, done: 0, remaining: 3, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
+  sessionId: 's', studyDay: '2026-12-23', practiceMode: 'scheduled', scopedCollection: null, sectionIndex: null, contrast: null, teach: null, current, upcoming, done: 0, remaining: 3, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
 })
 const input = (cardId: string, grade: GradeInput['grade'] = 3, attemptId = 'a1'): GradeInput => ({
   sessionId: 's', attemptId, cardId, version: 0, grade, durationMs: 1, answerText: null,

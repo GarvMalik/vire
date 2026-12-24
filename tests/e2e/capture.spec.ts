@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import type { Page } from '@playwright/test'
 import { conceptAnswer, doorItem, hedgeItem } from '../ai/fixtures'
 import { clean } from './clean'
-import { answer, asked, createApp, expect, field, findAnywhere, finished, gotoReady, gradeSaved, logs, openReview, prompt, query, reveal, test, type App } from './helpers'
+import { answer, asked, clearTeach, createApp, expect, field, findAnywhere, finished, gotoReady, gradeSaved, logs, openReview, prompt, query, reveal, test, type App } from './helpers'
 
 const KEY = 'sk-dummy-e2e-0123456789'
 type Asked = { model: string; system: string; user: string; tools: unknown[]; key: string }
@@ -71,6 +71,7 @@ withModel('REQ-009 REQ-017 an English expression by Cmd+K: suggested, added, stu
   while (await prompt(page).count()) {
     await reveal(page)
     await gradeSaved(page, '4')
+    await clearTeach(page)
   }
   await expect(finished(page)).toBeVisible()
   const before = logs(own.dir).length
@@ -117,6 +118,7 @@ withModel('REQ-009 REQ-017 an English expression by Cmd+K: suggested, added, stu
         await reveal(page)
         await gradeSaved(page, '4')
       }
+      await clearTeach(page)
     }
   }
   expect(modes).toContain('upgrade')

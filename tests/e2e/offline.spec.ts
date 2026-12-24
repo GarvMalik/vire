@@ -1,7 +1,7 @@
 /** Journey (f), REQ-015: no key, and neither the browser nor the server can reach anything outside this computer. */
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { answer, answerWith, asked, createApp, drawer, expect, field, finished, gotoReady, gradeSaved, logs, partOfCourse, prompt, query, reveal, skip, test } from './helpers'
+import { answer, answerWith, asked, clearTeach, createApp, drawer, expect, field, finished, gotoReady, gradeSaved, logs, partOfCourse, prompt, query, reveal, skip, test } from './helpers'
 
 test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking, search, editing, capture, sound and export, with no error', async ({ page }) => {
   test.setTimeout(90_000)
@@ -29,7 +29,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
 
     // Study with a wrong answer, a right one and an edit.
     await page.goto(`${app.url}/review`)
-    await expect(prompt(page)).toBeVisible()
+    await clearTeach(page)
     let wrong = 0
     let right = 0
     while (await prompt(page).count()) {
@@ -40,6 +40,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
           await expect(drawer(page)).toBeVisible()
           await skip(page)
           wrong++
+          await clearTeach(page)
           continue
         }
         await expect(answer(page)).toContainText(/Matches/)
@@ -51,6 +52,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
         }
       } else await reveal(page)
       await gradeSaved(page, '4')
+      await clearTeach(page)
     }
     await expect(finished(page)).toBeVisible()
     expect(right).toBeGreaterThan(1)

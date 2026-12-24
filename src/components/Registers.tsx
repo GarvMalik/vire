@@ -10,11 +10,14 @@ export function Registers({
   lang,
   active = 'standard',
   tools,
+  first,
 }: {
   example: Example
   lang: Track
   active?: Register
   tools?: (text: string, register: Register, name: string) => ReactNode
+  /** The side that `A` plays before anything else on the page. */
+  first?: Register | undefined
 }) {
   if (!example.spoken) {
     return (
@@ -34,7 +37,7 @@ export function Registers({
           ['spoken', 'Spoken', example.spoken, 'border-ochre'],
         ] as const
       ).map(([register, label, text, rule]) => (
-        <div key={register} data-say-scope className={`border-l-2 pl-3 ${rule}`}>
+        <div key={register} data-say-scope={first === register ? 'first' : ''} className={`border-l-2 pl-3 ${rule}`}>
           <dt className="type-data text-ink-muted">{label}</dt>
           <dd lang={lang} className={`type-reading ${active === register ? 'text-ink' : 'text-ink-muted'}`}>
             {text}

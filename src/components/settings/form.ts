@@ -10,6 +10,7 @@ export type SettingsFields = {
   elevenLabsModel: string
   singleKeys: boolean
   regional: boolean
+  introduceBeforeTest: boolean
   mixNewPacks: boolean
 }
 
@@ -22,6 +23,7 @@ export const fieldsOf = (s: Settings): SettingsFields => ({
   elevenLabsModel: s.elevenLabsModel,
   singleKeys: s.singleKeyShortcuts,
   regional: s.regionalNotes,
+  introduceBeforeTest: s.introduceBeforeTest,
   mixNewPacks: s.mixNewPacks,
 })
 
@@ -38,6 +40,7 @@ export function isSettingsDirty(fields: SettingsFields, saved: Settings): boolea
     fields.elevenLabsModel !== base.elevenLabsModel ||
     fields.singleKeys !== base.singleKeys ||
     fields.regional !== base.regional ||
+    fields.introduceBeforeTest !== base.introduceBeforeTest ||
     fields.mixNewPacks !== base.mixNewPacks
   )
 }
@@ -62,6 +65,7 @@ export function readSettings(fields: SettingsFields, current: Settings): { ok: t
     elevenLabsModel: fields.elevenLabsModel,
     singleKeyShortcuts: fields.singleKeys,
     regionalNotes: fields.regional,
+    introduceBeforeTest: fields.introduceBeforeTest,
     mixNewPacks: fields.mixNewPacks,
   })
   if (parsed.success) return { ok: true, data: parsed.data }

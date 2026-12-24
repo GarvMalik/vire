@@ -12,6 +12,8 @@ export type Command =
   | { type: 'play'; slow: boolean }
   | { type: 'register' }
   | { type: 'doubt' }
+  | { type: 'know' }
+  | { type: 'bury' }
   | { type: 'close' }
 
 /**
@@ -74,6 +76,10 @@ export function commandFor(press: KeyPress, focus: FocusKind, singleKeys: boolea
       return { type: 'register' }
     case 'd':
       return { type: 'doubt' }
+    case 'k':
+      return { type: 'know' }
+    case 'b':
+      return { type: 'bury' }
     case '?':
       return { type: 'help' }
     default:
@@ -96,6 +102,8 @@ export const SHORTCUTS: { keys: string[]; action: string; single: boolean }[] = 
   { keys: ['Cmd or Ctrl + Z'], action: 'Undo the last grade', single: false },
   { keys: ['E'], action: 'Edit this card', single: true },
   { keys: ['D'], action: 'Mark as doubtful, or take the mark off', single: true },
+  { keys: ['K'], action: 'Test a new item right away', single: true },
+  { keys: ['B'], action: 'Bury until tomorrow', single: true },
   { keys: ['A'], action: 'Play', single: true },
   { keys: ['Shift + A'], action: 'Play slowly', single: true },
   { keys: ['R'], action: 'Switch between standard and spoken', single: true },

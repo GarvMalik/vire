@@ -1,6 +1,6 @@
 /** Journey (b), REQ-005: chapters in blocks first, then a drill that mixes them and does not say which is which. */
 import type { Page } from '@playwright/test'
-import { answer, asked, choices, DAY, expect, field, findAnywhere, gradeSaved, logs, openReview, prompt, query, reveal, start, test, type App, type Asked } from './helpers'
+import { answer, asked, choices, clearTeach, DAY, expect, field, findAnywhere, gradeSaved, logs, openReview, prompt, query, reveal, start, test, type App, type Asked } from './helpers'
 
 const ASPECT = 'What the object’s case says about the action'
 const VERBS = 'Verbs that take the partitive'
@@ -9,11 +9,13 @@ const chapters = ['fi.object.aspect', 'fi.object.partitive-verbs']
 /** Grade every card shown in the session with `key` ('3' Good or '4' Easy). */
 async function gradeAll(page: Page, app: App, key: '1' | '2' | '3' | '4' = '4'): Promise<Asked[]> {
   const seen: Asked[] = []
+  await clearTeach(page)
   while (await prompt(page).count()) {
     const card = await asked(page, app)
     seen.push(card)
     await reveal(page)
     await gradeSaved(page, key)
+    await clearTeach(page)
     expect(seen.length).toBeLessThan(40)
   }
   return seen
@@ -47,6 +49,7 @@ test('REQ-005 blocks of one chapter, then a contrast drill that names no chapter
   await expect(page.getByRole('link', { name: /contrast drill/ })).toHaveCount(0)
 
   await page.keyboard.press('Space')
+  await clearTeach(page)
   await expect(prompt(page)).toBeVisible()
   // In an ordinary review the chapter is named from the start.
   await expect(page.getByText(`${VERBS} · `)).toBeVisible()

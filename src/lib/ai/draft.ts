@@ -193,6 +193,7 @@ export function englishSuggestion(item: EnglishItem): Suggestion[] {
           answer: { lang: 'en', display: after, accept: [after], reject: [], lemma: null, features: null, form: null, note: null, examples },
         }
       : null
+  const pron = orNull(item.pronunciation, 200)
   return suggestion(
     {
       track: 'en',
@@ -208,6 +209,7 @@ export function englishSuggestion(item: EnglishItem): Suggestion[] {
         register: orNull(item.register),
         collocations: item.collocations.map((c) => clean(c, 200)).filter(Boolean).slice(0, 4),
         near: item.nearSynonyms.map((n) => ({ text: clean(n.text, 200), difference: clean(n.difference) })).filter((n) => n.text && n.difference).slice(0, 4),
+        ...(pron && wordsIn(lemma).length <= 4 ? { pronunciation: { respelling: pron.toLowerCase() } } : {}),
       }),
       cards: cardsOf(item, shared, [upgrade]),
     },

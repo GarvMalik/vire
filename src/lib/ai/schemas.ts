@@ -45,6 +45,11 @@ const englishItem = z.object({
   partOfSpeech: z.string().describe('Part of speech, or "expression".'),
   level: Cefr.describe('Estimated CEFR level.'),
   meaning: z.string().describe('What it means.'),
+  pronunciation: z
+    .string()
+    .nullable()
+    .optional()
+    .describe('For words or short phrases (<= 4 words), syllable-broken pronunciation guide with *stressed* syllable marked in asterisks and middle dots between syllables, never all-caps (e.g. *chuffed*, *knack*·erd). Null for full sentences.'),
   nuance: z.string().describe('What sets it apart and when to use it.'),
   strength: z.string().describe('How strong or certain it is.'),
   register: z.string().describe('Its register, such as formal, neutral or informal.'),

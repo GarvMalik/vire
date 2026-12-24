@@ -295,7 +295,7 @@ describe('Phase 8.2 DB migration 0007, Lane A/B isolation, bury, transfer & reco
 
       // Snapshot integrity check passes inside createSnapshot (VACUUM INTO + integrity + FK + FTS5 + SHA-256 + 0o444).
       const snap = await createSnapshot({ dir: dirA, dbFile: dbA.dbFile, profileId: dbA.profileId, snapshotClass: 'manual', reason: 'p82-check', now: at(2, 10, 5) })
-      expect(snap.migrationCount).toBe(8)
+      expect(snap.migrationCount).toBe(9)
       expect(snap.sha256).toMatch(/^[0-9a-f]{64}$/)
 
       // Export from dbA (epoch 2) and import into non-pristine dbB (on epoch 1 -> epoch_id must remap safely to dbB's epoch 1!).

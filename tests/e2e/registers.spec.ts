@@ -30,7 +30,7 @@ test('REQ-011 REQ-017 R switches the registers after the reveal, and A and Shift
   await page.keyboard.press('r')
   await expect.poll(() => ink(spoken)).toBe(strong)
   expect(await ink(standard)).toBe(weak)
-  await expect(page.getByRole('button', { name: 'Standard' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^Standard/ })).toBeVisible()
 
   // What is played now is the spoken spelling.
   await page.keyboard.press('a')

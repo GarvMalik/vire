@@ -277,6 +277,49 @@ export function useReview(drill: string | null = null) {
   }
 
   /** Puts another card in the place of a listening card that nothing here can play. */
+  const [teachBusy, setTeachBusy] = useState(false)
+
+  const introduce = useCallback(
+    async (testNow: boolean): Promise<boolean> => {
+      const now = latest.current
+      const teach = now.status === 'ready' ? now.view.teach : null
+      if (now.status !== 'ready' || !teach || teachBusy) return false
+      setTeachBusy(true)
+      const result = await call(() =>
+        studyApi.markIntroduced({ data: { sessionId: now.view.sessionId, cardId: teach.cardId, testNow } }),
+      )
+      setTeachBusy(false)
+      if (result.ok) {
+        apply({ type: 'loaded', view: result.data })
+        return true
+      }
+      apply({ type: 'loaded', view: now.view, notice: { kind: 'info', message: result.error.message } })
+      return false
+    },
+    [apply, teachBusy],
+  )
+
+  const buryTeach = useCallback(async (): Promise<boolean> => {
+    const now = latest.current
+    const teach = now.status === 'ready' ? now.view.teach : null
+    if (now.status !== 'ready' || !teach || teachBusy) return false
+    setTeachBusy(true)
+    const buried = await call(() => studyApi.buryCard({ data: { cardId: teach.cardId, days: 1, siblings: true } }))
+    if (!buried.ok) {
+      setTeachBusy(false)
+      apply({ type: 'loaded', view: now.view, notice: { kind: 'info', message: buried.error.message } })
+      return false
+    }
+    const refreshed = await call(() => studyApi.getSession({ data: { sessionId: now.view.sessionId } }))
+    setTeachBusy(false)
+    if (refreshed.ok) {
+      apply({ type: 'loaded', view: refreshed.data, notice: { kind: 'info', message: 'Buried until tomorrow.' } })
+      return true
+    }
+    await load({ kind: 'info', message: 'Buried until tomorrow.' })
+    return true
+  }, [apply, load, teachBusy])
+
   const swap = async (cardId: string): Promise<string | null> => {
     const now = latest.current
     if (now.status !== 'ready' || now.card?.id !== cardId || now.revealed || now.pending || now.undo) return null
@@ -334,6 +377,9 @@ export function useReview(drill: string | null = null) {
     state,
     leaving,
     slowLeave,
+    teachBusy,
+    introduce,
+    buryTeach,
     reload: () => {
       dispatch({ type: 'load' })
       void load()

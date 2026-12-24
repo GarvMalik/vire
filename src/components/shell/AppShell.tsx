@@ -1,5 +1,5 @@
 import { Link, useRouterState } from '@tanstack/react-router'
-import { BookA, Brain, Layers, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
+import { BookA, Brain, Languages, Layers, PanelLeft, Plus, Settings, Sun } from 'lucide-react'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { DEFAULT_SETTINGS } from '~/lib/shared/scheduling'
 import { call } from '../call'
@@ -16,17 +16,11 @@ import { Kbd } from '../ui/Kbd'
 import { RecoveryBanner, RecoveryProvider } from './RecoveryBanner'
 import { ApplySettings, HelpContext, SettingsContext } from './settings'
 
-/** A language has no picture of its own that is clear, so Finnish gets its two letters. */
-const Letters = ({ children }: { children: string }) => (
-  <span aria-hidden="true" className="flex h-5 w-5 shrink-0 items-center justify-center type-data">
-    {children}
-  </span>
-)
 const ICON = { size: 18, strokeWidth: 1.5, 'aria-hidden': true, className: 'shrink-0' } as const
 
 const PLACES = [
   { to: '/', label: 'Today', icon: <Sun {...ICON} /> },
-  { to: '/finnish', label: 'Finnish', icon: <Letters>FI</Letters> },
+  { to: '/finnish', label: 'Finnish', icon: <Languages {...ICON} /> },
   { to: '/words', label: 'Words', icon: <BookA {...ICON} /> },
   { to: '/decks', label: 'Decks', icon: <Layers {...ICON} /> },
   { to: '/memory', label: 'Memory', icon: <Brain {...ICON} /> },

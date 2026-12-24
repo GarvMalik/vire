@@ -43,6 +43,7 @@ export type LightCard = {
   collectionCefr: string | null
   tier: number | null
   buriedUntilDay: string | null
+  introducedAt: number | null
 }
 
 /**
@@ -81,7 +82,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
   // supplied chapter counts as started even if the chapter is not.
   return sql`
     WITH main AS MATERIALIZED (
-      SELECT cn.note_id, col.id, col.title, col.position, col.cefr, cn.position AS note_position,
+      SELECT cn.note_id, col.id, cn.position AS note_position,
              sum(col.started_at IS NOT NULL) AS started, sum(col.origin = 'supplied') AS supplied,
              min((col.started_at IS NULL) || printf('%012d', col.position + 1000000) || col.id) AS first
       FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
@@ -89,9 +90,11 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
     )
     SELECT json_group_array(json_array(
       c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
-      c.success_days, c.first_rating, coalesce(main.id, ''), coalesce(main.title, ''),
-      coalesce(main.position, 0), coalesce(main.note_position, 0), main.cefr,
-      CAST(json_extract(n.data, '$.detail.tier') AS INTEGER), c.buried_until_day
+      c.success_days, c.first_rating, coalesce(main.id, ''),
+      coalesce(main.note_position, 0),
+      CASE WHEN c.state = 0 THEN CAST(json_extract(n.data, '$.detail.tier') AS INTEGER) END,
+      c.buried_until_day,
+      CASE WHEN c.state = 0 THEN n.introduced_at END
     )) AS rows
     FROM cards c
     JOIN notes n ON n.id = c.note_id
@@ -102,10 +105,42 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
 }
 
 export async function lightCards(conn: Conn, dueBy?: { now: number; day: StudyDay }): Promise<LightCard[]> {
-  return packed<LightCard>(conn, lightCardsQuery(dueBy), [
-    'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
-    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier', 'buriedUntilDay',
-  ])
+  const colRows = await conn
+    .select({ id: t.collections.id, title: t.collections.title, position: t.collections.position, cefr: t.collections.cefr })
+    .from(t.collections)
+  const cols = new Map(colRows.map((col) => [col.id, col]))
+  const row = await conn.get<{ rows: string }>(lightCardsQuery(dueBy))
+  const values = JSON.parse(row?.rows ?? '[]') as unknown[][]
+  const out = new Array<LightCard>(values.length)
+  for (let i = 0; i < values.length; i++) {
+    const v = values[i] as [
+      string, string, Track, SchedulerState['state'], number, number, number, number, number | null,
+      number, number | null, string, number, number | null, string | null, number | null,
+    ]
+    const col = cols.get(v[11])
+    out[i] = {
+      id: v[0],
+      noteId: v[1],
+      track: v[2],
+      state: v[3],
+      stability: v[4],
+      stabilityFast: v[5],
+      difficulty: v[6],
+      dueAt: v[7],
+      lastReviewAt: v[8],
+      successDays: v[9],
+      firstRating: v[10],
+      collectionId: v[11],
+      collectionTitle: col?.title ?? '',
+      collectionPosition: col?.position ?? 0,
+      notePosition: v[12],
+      collectionCefr: col?.cefr ?? null,
+      tier: v[13],
+      buriedUntilDay: v[14],
+      introducedAt: v[15],
+    }
+  }
+  return out
 }
 
 export type ScopedLightCard = LightCard & { place: number }
@@ -122,7 +157,7 @@ export async function scopedLightCards(conn: Conn, collectionId: string, itemKey
       SELECT json_group_array(json_array(
         c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
         c.success_days, c.first_rating, col.id, col.title, col.position, cn.position, col.cefr,
-        CAST(json_extract(n.data, '$.detail.tier') AS INTEGER), c.buried_until_day, c.place
+        CAST(json_extract(n.data, '$.detail.tier') AS INTEGER), c.buried_until_day, n.introduced_at, c.place
       )) AS rows
       FROM collection_notes cn
       JOIN collections col ON col.id = cn.collection_id
@@ -133,7 +168,7 @@ export async function scopedLightCards(conn: Conn, collectionId: string, itemKey
     `,
     [
       'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
-      'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier', 'buriedUntilDay', 'place',
+      'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier', 'buriedUntilDay', 'introducedAt', 'place',
     ],
   )
 }
@@ -210,6 +245,9 @@ export async function getCard(conn: Conn, cardId: string): Promise<(CardRow & { 
 export type CardContent = {
   row: CardRow
   track: Track
+  noteKind: typeof t.notes.$inferSelect.kind
+  lemma: string
+  noteData: NoteData
   collection: string | null
   prompt: CardPrompt
   answer: CardAnswer
@@ -227,15 +265,88 @@ export async function cardContent(conn: Conn, cardId: string): Promise<CardConte
     .orderBy(sql`${t.collections.startedAt} IS NULL`, t.collections.position, t.collections.id)
     .limit(1)
     .get()
-  const note = await conn.select({ data: t.notes.data, pending: t.notes.pendingUpdate }).from(t.notes).where(eq(t.notes.id, card.noteId)).get()
+  const note = await conn
+    .select({ kind: t.notes.kind, lemma: t.notes.lemma, data: t.notes.data, pending: t.notes.pendingUpdate })
+    .from(t.notes)
+    .where(eq(t.notes.id, card.noteId))
+    .get()
+  const emptyData: NoteData = {
+    text: '',
+    gloss: null,
+    detail: { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] },
+  }
+  let parsedData: NoteData = emptyData
+  if (note) {
+    try {
+      const checked = NoteData.safeParse(JSON.parse(note.data))
+      if (checked.success) parsedData = checked.data
+    } catch {
+      // Unreadable note.data loses extras/pronunciation, never the review itself (REQ-029).
+    }
+  }
   return {
     row: card,
     track: card.track,
+    noteKind: note?.kind ?? 'word',
+    lemma: note?.lemma ?? '',
+    noteData: parsedData,
     collection: collection?.title ?? null,
     prompt: readJson(CardPrompt, card.prompt),
     answer: readJson(CardAnswer, card.answer),
     ...extrasOf(note?.data ?? '', note?.pending),
   }
+}
+
+/** Sets `notes.introduced_at = now` if not already set. Never writes review_logs or FSRS state (R8.2b.3). */
+export async function markNoteIntroduced(conn: Conn, noteId: string, now: number): Promise<void> {
+  await conn.run(sql`UPDATE notes SET introduced_at = COALESCE(introduced_at, ${now}) WHERE id = ${noteId}`)
+}
+
+export type SessionWaveRow = {
+  id: string
+  state: number
+  reps: number
+  introducedAt: number | null
+  collectionPosition: number
+  tier: number | null
+  notePosition: number
+}
+
+/** Fast indexed metadata for wave-eligible cards in `session.queue` (only state = 0 or first-reviewed this session; R8.2b.2). */
+export async function sessionWaveMeta(
+  conn: Conn,
+  sessionId: string,
+  ids: readonly string[],
+): Promise<{ rows: SessionWaveRow[]; firstReviewedInSession: Set<string> }> {
+  if (ids.length === 0) return { rows: [], firstReviewedInSession: new Set() }
+  const firstReviewed = await conn.all<{ cardId: string }>(sql`
+    SELECT DISTINCT card_id AS cardId FROM review_logs
+    WHERE session_id = ${sessionId} AND state = 0 AND rolled_back_at IS NULL
+  `)
+  const firstSet = new Set(firstReviewed.map((r) => r.cardId))
+  const firstFilter = firstSet.size === 0 ? sql`c.state = 0` : sql`(c.state = 0 OR c.id IN (SELECT value FROM json_each(${JSON.stringify([...firstSet])})))`
+  const rows = await packed<SessionWaveRow>(
+    conn,
+    sql`
+      SELECT json_group_array(json_array(
+        c.id, c.state, c.reps, n.introduced_at,
+        COALESCE((
+          SELECT min(col.position) FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
+          WHERE cn.note_id = c.note_id
+        ), 0),
+        CAST(json_extract(n.data, '$.detail.tier') AS INTEGER),
+        COALESCE((
+          SELECT min(cn.position) FROM collection_notes cn WHERE cn.note_id = c.note_id
+        ), 0)
+      ) ORDER BY q.key) AS rows
+      FROM json_each(${JSON.stringify(ids)}) q
+      CROSS JOIN cards c ON c.id = q.value
+      CROSS JOIN notes n ON n.id = c.note_id
+      WHERE c.deleted_at IS NULL AND n.deleted_at IS NULL AND ${firstFilter}
+    `,
+    ['id', 'state', 'reps', 'introducedAt', 'collectionPosition', 'tier', 'notePosition'],
+  )
+  return { rows, firstReviewedInSession: firstSet }
 }
 
 /** The caller has checked the version. Marks the note as edited, so a content update leaves it alone. */
@@ -411,6 +522,9 @@ export async function saveReview(conn: Conn, scheduler: Scheduler, input: NewRev
       ...(await derived(conn, card.id)),
     })
     .where(eq(t.cards.id, card.id))
+  if (card.state === 0) {
+    await markNoteIntroduced(conn, card.noteId, record.reviewedAt)
+  }
 }
 
 export async function latestSessionLog(conn: Conn, sessionId: string): Promise<LogRow | undefined> {
@@ -740,9 +854,7 @@ export type SetNote = { setId: string; noteId: string; chapterId: string; chapte
 /** Members that are chapters bring their notes; a member that is a note goes by the chapters it is in. */
 export async function setNotes(conn: Conn, only?: { setId: string; noteId: string }): Promise<SetNote[]> {
   const where = only ? sql`AND m.set_id = ${only.setId} AND cn.note_id = ${only.noteId}` : sql``
-  const rows = await packed<SetNote>(
-    conn,
-    sql`SELECT json_group_array(json_array(set_id, note_id, id, title, position)) AS rows FROM (
+  const row = await conn.get<{ rows: string }>(sql`SELECT json_group_array(json_array(set_id, note_id, id, title, position)) AS rows FROM (
           SELECT m.set_id, cn.note_id, col.id, col.title, col.position
           FROM confusion_members m JOIN collection_notes cn ON cn.collection_id = m.collection_id
           JOIN collections col ON col.id = cn.collection_id WHERE 1 ${where}
@@ -750,13 +862,34 @@ export async function setNotes(conn: Conn, only?: { setId: string; noteId: strin
           SELECT m.set_id, cn.note_id, col.id, col.title, col.position
           FROM confusion_members m JOIN collection_notes cn ON cn.note_id = m.note_id
           JOIN collections col ON col.id = cn.collection_id WHERE 1 ${where}
-        )`,
-    ['setId', 'noteId', 'chapterId', 'chapter', 'position'],
-  )
+        )`)
+  const values = JSON.parse(row?.rows ?? '[]') as [string, string, string, string, number][]
+  const rows = new Array<SetNote>(values.length)
+  for (let i = 0; i < values.length; i++) {
+    const v = values[i] as [string, string, string, string, number]
+    rows[i] = { setId: v[0], noteId: v[1], chapterId: v[2], chapter: v[3], position: v[4] }
+  }
   return rows.sort((a, b) => a.position - b.position || (a.chapterId < b.chapterId ? -1 : a.chapterId > b.chapterId ? 1 : 0))
 }
 
 export const confusionSets = (conn: Conn) => conn.select().from(t.confusionSets).orderBy(t.confusionSets.title, t.confusionSets.id)
+
+export const confusionMemberRows = (conn: Conn) =>
+  conn
+    .select({ setId: t.confusionMembers.setId, collectionId: t.confusionMembers.collectionId, noteId: t.confusionMembers.noteId })
+    .from(t.confusionMembers)
+
+export const collectionOrder = (conn: Conn) =>
+  conn.select({ id: t.collections.id, position: t.collections.position }).from(t.collections)
+
+/** Extra collection memberships for notes that appear in more than one collection. */
+export async function multiNoteCollections(conn: Conn): Promise<{ noteId: string; collectionId: string }[]> {
+  return conn.all<{ noteId: string; collectionId: string }>(sql`
+    SELECT cn.note_id AS noteId, cn.collection_id AS collectionId
+    FROM collection_notes cn
+    WHERE cn.note_id IN (SELECT note_id FROM collection_notes GROUP BY note_id HAVING count(*) > 1)
+  `)
+}
 
 /** Sets of which a drill has ever been started. */
 export async function drilledSets(conn: Conn): Promise<Set<string>> {

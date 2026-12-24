@@ -612,7 +612,7 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
   return guard(async () => {
     const parsed = EditNoteInput.safeParse(input)
     if (!parsed.success) return badInput()
-    const { id, lemma, pos, cefr, gloss, nuance, spoken, examples } = parsed.data
+    const { id, lemma, pos, cefr, gloss, nuance, spoken, pronunciation, examples } = parsed.data
     const edit = async (tx: repo.Conn) => {
       const existing = await tx
         .select()
@@ -631,6 +631,10 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
       }
       // It showed the old word (REQ-029).
       if (lemmaChanged) delete detail.picture
+      if (pronunciation !== undefined) {
+        if (pronunciation === null) delete detail.pronunciation
+        else detail.pronunciation = pronunciation
+      }
       // Whoever read it read the other words.
       delete detail.readBy
       const nextData = noteData(gloss || null, detail)

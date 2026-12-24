@@ -1,7 +1,7 @@
 import type { Result } from './result'
 import type { CauseInput, CauseResult, RetryInput, RetryResult } from './remediation'
 import type { Settings } from './scheduling'
-import type { AnswerCheck, BuryInput, BuryResult, EditCardInput, GradeInput, ScopedStudyInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
+import type { AnswerCheck, BuryInput, BuryResult, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
 
 /**
  * The contract between interface and server. `src/server/study.ts` exports one server function
@@ -18,6 +18,8 @@ export interface StudyApi {
   startContrast(args: { data: { setId: string } }): Promise<Result<SessionView>>
   /** Buries a card (and optionally its note siblings) for N study days without changing FSRS state (R8.2.4). */
   buryCard(args: { data: BuryInput }): Promise<Result<BuryResult>>
+  /** Marks a note as introduced without writing review_logs or mutating FSRS state (R8.2b.3). */
+  markIntroduced(args: { data: MarkIntroducedInput }): Promise<Result<SessionView>>
   swapCard(args: { data: { sessionId: string; cardId: string } }): Promise<Result<SessionView>>
   getSession(args: { data: { sessionId: string } }): Promise<Result<SessionView>>
   /** One card as it is now. `not_found` once it is deleted or suspended. */

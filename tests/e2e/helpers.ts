@@ -104,6 +104,13 @@ export const test = base.extend<Own, { shared: App }>({
     // eslint-disable-next-line no-empty-pattern
     async ({}, use) => {
       const app = await createApp()
+      expect((await fetch(`${app.url}/export/csv`)).ok).toBe(true)
+      const db = new DatabaseSync(join(app.dir, 'vire.db'))
+      try {
+        db.prepare('UPDATE notes SET introduced_at = COALESCE(introduced_at, ?)').run(app.now())
+      } finally {
+        db.close()
+      }
       await use(app)
       await app.remove()
     },
@@ -112,6 +119,13 @@ export const test = base.extend<Own, { shared: App }>({
   // eslint-disable-next-line no-empty-pattern
   app: async ({}, use) => {
     const app = await createApp()
+    expect((await fetch(`${app.url}/export/csv`)).ok).toBe(true)
+    const db = new DatabaseSync(join(app.dir, 'vire.db'))
+    try {
+      db.prepare('UPDATE notes SET introduced_at = COALESCE(introduced_at, ?)').run(app.now())
+    } finally {
+      db.close()
+    }
     await use(app)
     await app.remove()
   },
@@ -256,9 +270,21 @@ export const drawer = (page: Page) => page.getByRole('dialog', { name: 'Go over 
 export const undoButton = (page: Page) => page.getByRole('button', { name: /^Undo/ })
 export const finished = (page: Page) => page.getByText('Nothing left to review now.')
 
+export const teachCard = (page: Page) => page.locator('#teach-card')
+
+export async function clearTeach(page: Page) {
+  await expect(prompt(page).or(teachCard(page)).or(finished(page))).toBeVisible()
+  while (await teachCard(page).isVisible()) {
+    const done = page.waitForResponse((r) => r.request().method() === 'POST')
+    await page.getByRole('button', { name: /Got it, test me next/ }).click()
+    await done
+    await expect(prompt(page).or(teachCard(page)).or(finished(page))).toBeVisible()
+  }
+}
+
 export async function openReview(page: Page, url: string) {
   await page.goto(`${url}/review`)
-  await expect(prompt(page).or(finished(page))).toBeVisible()
+  await clearTeach(page)
 }
 
 /** Shows the answer from the keyboard, without answering first, so that nothing is graded. */
@@ -300,8 +326,29 @@ export async function gradeSaved(page: Page, key: '1' | '2' | '3' | '4') {
   await expect(undoButton(page)).toBeVisible()
 }
 
-/** Starts these chapters and packs, by the beginning of their titles, or all of them, as the button on each does. */
+/** Starts these chapters and packs (marking their notes introduced so quiz-only tests go straight to prompts). */
 export function start(app: App, ...titles: string[]) {
+  const db = new DatabaseSync(join(app.dir, 'vire.db'))
+  try {
+    const set = 'UPDATE collections SET started_at = ?'
+    if (titles.length === 0) {
+      db.prepare(set).run(app.now())
+      db.prepare('UPDATE notes SET introduced_at = COALESCE(introduced_at, ?)').run(app.now())
+    }
+    for (const title of titles) {
+      if (Number(db.prepare(`${set} WHERE title LIKE ? || '%'`).run(app.now(), title).changes) === 0) throw new Error(`No chapter or pack is called ${title}.`)
+      db.prepare(
+        `UPDATE notes SET introduced_at = COALESCE(introduced_at, ?)
+         WHERE id IN (SELECT cn.note_id FROM collection_notes cn JOIN collections c ON c.id = cn.collection_id WHERE c.title LIKE ? || '%')`,
+      ).run(app.now(), title)
+    }
+  } finally {
+    db.close()
+  }
+}
+
+/** Starts these chapters and packs leaving notes unintroduced (`introduced_at IS NULL`) to test Learn-Before-Test waves. */
+export function startUnintroduced(app: App, ...titles: string[]) {
   const db = new DatabaseSync(join(app.dir, 'vire.db'))
   try {
     const set = 'UPDATE collections SET started_at = ?'

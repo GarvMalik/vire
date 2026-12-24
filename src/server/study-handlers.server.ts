@@ -6,7 +6,7 @@ import { loadAnalyzer } from '~/lib/nlp/finnish-analyzer'
 import { fail, ok } from '~/lib/shared/result'
 import { Settings } from '~/lib/shared/scheduling'
 import { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
@@ -25,6 +25,7 @@ export const saveSettings = handle('saveSettings', Settings, (input) => withDb((
 export const startContrast = handle('startContrast', ContrastInput, (input) => withDb((db, now) => service.startContrast(db, input, now)))
 export const startScopedSession = handle('startScopedSession', ScopedStudyInput, (input) => withDb((db, now) => service.startScopedSession(db, input, now)))
 export const buryCard = handle('buryCard', BuryInput, (input) => withDb((db, now) => service.buryCard(db, input, now)))
+export const markIntroduced = handle('markIntroduced', MarkIntroducedInput, (input) => withDb((db, now) => service.markIntroduced(db, input, now)))
 export const swapCard = handle('swapCard', SwapInput, (input) => withDb((db, now) => service.swapCard(db, input, now)))
 export const chooseCause = handle('chooseCause', CauseInput, (input) => withDb((db, now) => service.chooseCause(db, input, now)))
 

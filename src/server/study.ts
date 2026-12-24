@@ -6,7 +6,7 @@
 import { createServerFn } from '@tanstack/react-start'
 import type { Settings } from '~/lib/shared/scheduling'
 import type { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import type { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import type { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { unchecked } from './server-fn.server'
 import * as handlers from './study-handlers.server'
 
@@ -49,6 +49,9 @@ export const startScopedSession = createServerFn({ method: 'POST' })
 export const buryCard = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof BuryInput>)
   .handler(handlers.buryCard)
+export const markIntroduced = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof MarkIntroducedInput>)
+  .handler(handlers.markIntroduced)
 export const swapCard = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof SwapInput>)
   .handler(handlers.swapCard)

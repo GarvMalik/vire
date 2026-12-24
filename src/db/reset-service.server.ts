@@ -97,6 +97,7 @@ export async function memoryOnlyReset(
       await tx.update(t.weightSets).set({ active: false }).where(eq(t.weightSets.active, true))
       await tx.delete(t.settings).where(eq(t.settings.key, 'pending_weight_fit'))
       await tx.update(t.sessions).set({ endedAt: now }).where(isNull(t.sessions.endedAt))
+      await tx.run(sql`UPDATE notes SET introduced_at = NULL`)
 
       const logRow = await tx.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs`)
       return {

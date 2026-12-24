@@ -56,6 +56,17 @@ export function Hush({ when }: { when: unknown }) {
 /** Where the item on show belongs. The buttons inside read it in that accent (R7.1.7). */
 export const Accent = createContext<Region | undefined>(undefined)
 
+/** A text with its two sound buttons beside it, or under it where the line is full. */
+export function Said({ sound, name, first, children }: { sound: { text: string; lang: Track } | null; name: string; /** `A` plays this one before the others on the page. */ first: boolean; children: ReactNode }) {
+  if (!sound) return children
+  return (
+    <div data-say-scope={first ? 'first' : ''} className="flex flex-wrap items-center gap-x-6">
+      <div className="min-w-0">{children}</div>
+      <PlayButtons text={sound.text} lang={sound.lang} name={name} />
+    </div>
+  )
+}
+
 /** Play and slow play, side by side. `name` says which passage, for a screen reader. */
 export function PlayButtons({ text, lang, name }: { text: string; lang: Track; name: string }) {
   const { play } = useContext(Context)

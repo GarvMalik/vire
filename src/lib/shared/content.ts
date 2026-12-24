@@ -28,6 +28,14 @@ export type Currency = z.infer<typeof Currency>
 export const Tier = z.union([z.literal(1), z.literal(2), z.literal(3)])
 export type Tier = z.infer<typeof Tier>
 
+/** Offline written pronunciation guide for words and short phrases (R8.2b.4). `*...*` marks stressed syllables. */
+export const PronunciationGuide = z.object({
+  respelling: line,
+  ipa: line.optional(),
+  spokenRespelling: line.optional(),
+})
+export type PronunciationGuide = z.infer<typeof PronunciationGuide>
+
 /** The part of a note that is read, not tested. */
 export const NoteDetail = z.object({
   /** How it is used, and what the gloss does not say. */
@@ -64,6 +72,8 @@ export const NoteDetail = z.object({
   literalMeaning: line.optional(),
   /** Where the expression comes from. Where the item comes from is `source`. */
   origin: line.optional(),
+  /** Optional written pronunciation guide (R8.2b.4). Absent, never null, when unset. */
+  pronunciation: PronunciationGuide.optional(),
 })
 export type NoteDetail = z.infer<typeof NoteDetail>
 

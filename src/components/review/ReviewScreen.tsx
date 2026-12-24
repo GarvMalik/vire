@@ -3,7 +3,7 @@ import { X } from 'lucide-react'
 import { useEffect, useLayoutEffect, useRef, useState, type ChangeEvent, type FormEvent, type Ref, type RefObject } from 'react'
 import type { Register } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
-import { Accent, Heard, Hush, PlayButtons, PlayerProvider } from '../audio/Play'
+import { Accent, Heard, Hush, PlayerProvider } from '../audio/Play'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { restDigits, SETTLE_MS } from '../keys/rest'
 import { useOpenHelp } from '../shell/settings'
@@ -22,7 +22,8 @@ import { Listen } from './Listen'
 import { canGrade, canUndo, GRADE_WORDS, suggestedGrade, type Ready } from './machine'
 import { Options } from './Options'
 import { Prompt } from './Prompt'
-import { hasSpoken, isTalk, sayTarget } from './say'
+import { hasSpoken, isTalk, soundPlaces } from './say'
+import { TeachActions, TeachCard } from './TeachCard'
 import { useReview } from './useReview'
 import { Leeches } from './Leeches'
 
@@ -43,6 +44,7 @@ function Review({ drill }: { drill: string | null }) {
   const [editing, setEditing] = useState(false)
 
   const sheet = useRef<HTMLElement>(null)
+  const teachHeading = useRef<HTMLDivElement>(null)
   const prompt = useRef<HTMLDivElement>(null)
   const answer = useRef<HTMLDivElement>(null)
   const field = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
@@ -50,7 +52,8 @@ function Review({ drill }: { drill: string | null }) {
   const finished = useRef<HTMLDivElement>(null)
 
   const ready = state.status === 'ready' ? state : null
-  const card = ready?.card ?? null
+  const teach = ready?.view.teach ?? null
+  const card = teach ? null : (ready?.card ?? null)
   const turn = ready?.turn ?? 0
   const revealed = ready?.revealed ?? false
   const choosing = Boolean(card?.prompt.options) && !revealed
@@ -72,13 +75,16 @@ function Review({ drill }: { drill: string | null }) {
   const talk = card !== null && isTalk(card)
   const [chosen, setChosen] = useState<{ turn: number; register: Register }>({ turn: 0, register: 'standard' })
   const register = chosen.turn === turn ? chosen.register : talk ? 'spoken' : 'standard'
-  const switchable = card !== null && (revealed || talk) && hasSpoken(card)
+  const switchable = teach
+    ? teach.track === 'fi' && Boolean(teach.spoken) && teach.spoken !== teach.lemma
+    : card !== null && (revealed || talk) && hasSpoken(card)
   const switchRegister = () => setChosen({ turn, register: register === 'standard' ? 'spoken' : 'standard' })
-  // A listening card has its own controls until it is revealed: its sound is the question.
-  const sound = card && !listening ? sayTarget(card, revealed, register) : null
-  // The first example, in the active register. Never before reveal: it may hold the answer.
-  const example = revealed ? card?.answer.examples[0] : undefined
-  const sentence = example && ((register === 'spoken' && example.spoken) || example.standard)
+  const sounds = card && soundPlaces(card, revealed, register)
+  const toggle = switchable && (
+    <Button onClick={switchRegister} aria-keyshortcuts="R">
+      {register === 'standard' ? 'Spoken' : 'Standard'} <Kbd single>R</Kbd>
+    </Button>
+  )
 
   // A new card starts at the top of the sheet. This runs before focus, which may scroll further down.
   useEffect(() => {
@@ -95,18 +101,63 @@ function Review({ drill }: { drill: string | null }) {
     void loadPicture(nextPicture)
   }, [picture, nextPicture])
 
-  // Focus follows the review: the answer field or the prompt on a new card, then the answer.
+  // Focus follows the review: the teach card, the answer field or prompt on a new card, then the answer.
+  const teaching = teach !== null
   useEffect(() => {
     if (turn === 0) return
-    const target = revealed ? answer : field.current ? field : prompt.current ? prompt : finished.current ? finished : sheet
+    const target = teaching ? teachHeading : revealed ? answer : field.current ? field : prompt.current ? prompt : finished.current ? finished : sheet
     target.current?.focus({ preventScroll: true })
     // At high zoom the answer, or the field with its buttons, can start under the bottom bar.
     // The root's scroll padding keeps it clear.
     const shown = target === answer ? answer.current : target === field ? field.current?.form : null
     shown?.scrollIntoView({ block: 'nearest' })
-  }, [turn, revealed, card?.id])
+  }, [turn, revealed, card?.id, teach?.cardId, teaching])
+
+  // Enter also advances a Teach card when focus is not on another button or input (R8.2b.3).
+  useEffect(() => {
+    if (!teach) return
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== 'Enter' || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.repeat || event.isComposing) return
+      const active = document.activeElement
+      if (active instanceof HTMLElement && active.closest('button, a, input, textarea, select, [role="dialog"]')) return
+      event.preventDefault()
+      void review.introduce(false)
+    }
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [teach, review])
 
   useShortcuts((command) => {
+    if (teach) {
+      switch (command.type) {
+        case 'primary':
+          void review.introduce(false)
+          return true
+        case 'know':
+          void review.introduce(true)
+          return true
+        case 'bury':
+          void review.buryTeach()
+          return true
+        case 'register':
+          if (!switchable) return false
+          switchRegister()
+          return true
+        case 'undo':
+          if (!ready || !canUndo(ready)) return false
+          void review.undo()
+          return true
+        case 'grade':
+        case 'edit':
+        case 'play':
+        case 'doubt':
+        case 'capture':
+        case 'close':
+        case 'help':
+        case 'rail':
+          return false
+      }
+    }
     switch (command.type) {
       case 'primary':
         if (!card || revealed) return false
@@ -132,6 +183,8 @@ function Review({ drill }: { drill: string | null }) {
         if (!switchable) return false
         switchRegister()
         return true
+      case 'know':
+      case 'bury':
       case 'play':
       case 'doubt':
       case 'capture':
@@ -143,7 +196,7 @@ function Review({ drill }: { drill: string | null }) {
   })
 
   return (
-    <Accent value={card?.region ?? undefined}>
+    <Accent value={(teach?.region ?? card?.region) ?? undefined}>
     {/* The sheet moves aside for the drawer, so that the card stays in view beside it. */}
     <div className={`flex flex-1 flex-col ${ready?.miss ? 'lg:pr-drawer' : ''}`}>
     <main id="content" ref={sheet} tabIndex={-1} data-quiet-focus="sheet" aria-label="Study sheet" className={SHEET}>
@@ -151,7 +204,7 @@ function Review({ drill }: { drill: string | null }) {
       <div className="flex min-h-16 items-center justify-between gap-4">
         <p aria-live="polite" className="type-data text-ink-muted">
           {/* While a grade is being saved, the counts are those before it: only the server knows the next ones. */}
-          {ready && card ? progressWords(ready.pending?.before ?? ready.view) : ''}
+          {ready && (teach || card) ? progressWords(ready.pending?.before ?? ready.view) : ''}
         </p>
         <div className="flex items-center gap-4">
           {ready && card && revealed && !ready.pending && !ready.undo && (
@@ -184,42 +237,28 @@ function Review({ drill }: { drill: string | null }) {
         </div>
       )}
 
-      {ready && !card && <Finished state={ready} drill={drill !== null} ref={finished} />}
+      {ready && !teach && !card && <Finished state={ready} drill={drill !== null} ref={finished} />}
 
-      {ready && card && (
+      {ready && teach && (
+        <div key={`teach-${turn}`} className="flex flex-1 flex-col">
+          <Hush when={turn} />
+          <TeachCard teach={teach} register={register} onSwitchRegister={switchRegister} headingRef={teachHeading} />
+        </div>
+      )}
+
+      {ready && card && sounds && (
         <div key={turn} className="flex-1 pb-8">
-          <Prompt card={card} chapter={revealed ? (card.collectionAfterReveal ?? card.collection) : card.collection} drill={drill !== null} register={register} ref={prompt} />
+          <Prompt card={card} chapter={revealed ? (card.collectionAfterReveal ?? card.collection) : card.collection} drill={drill !== null} register={register} sounds={sounds} ref={prompt} />
           {listening && <Listen card={card} busy={ready.pending !== null || ready.undo !== null} onUnplayable={review.swap} />}
-          {/* The sound of the card, above the fold and clear of the grade row. `A` plays the first. */}
-          {(sound || (talk && switchable)) && (
-            <div className="mt-4 flex flex-wrap items-center gap-4">
-              {sound && (
-                <span data-say-scope>
-                  <PlayButtons text={sound.text} lang={sound.lang} name={card.prompt.audio ? 'the recording' : register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
-                </span>
-              )}
-              {sound && sentence && sentence !== sound.text && (
-                <span data-say-scope className="flex items-center gap-2">
-                  <span aria-hidden="true" className="type-data text-ink-muted">
-                    Sentence
-                  </span>
-                  <PlayButtons text={sentence} lang={card.track} name="the example sentence" />
-                </span>
-              )}
-              {switchable && (
-                <Button onClick={switchRegister} aria-keyshortcuts="R">
-                  {register === 'standard' ? 'Spoken' : 'Standard'} <Kbd single>R</Kbd>
-                </Button>
-              )}
-            </div>
-          )}
+          {/* A conversation is switched here. Elsewhere the switch stands with the sentence that has two registers. */}
+          {talk && toggle && <div className="mt-4">{toggle}</div>}
           <Heard />
           <Hush when={turn} />
 
           <div className="mt-8 border-t border-border-strong pt-6">
             {revealed ? (
               <>
-                <Answer card={card} typed={ready.typed} register={register} ref={answer} />
+                <Answer card={card} typed={ready.typed} register={register} sounds={sounds} toggle={talk ? null : toggle} ref={answer} />
                 <div className="mt-6">
                   <Doubt key={card.noteId} noteId={card.noteId} />
                 </div>
@@ -245,9 +284,17 @@ function Review({ drill }: { drill: string | null }) {
       {ready && (
         // A rule only when there is something here to divide from the sheet. Empty, it takes no room.
         // Put away while the drawer is open: what it offers is in the drawer.
-        <div className={`sticky bottom-0 mt-auto bg-canvas pb-safe ${ready.miss ? 'invisible' : ''} ${revealed || noticeText(ready, review.slowLeave) || canUndo(ready) ? 'border-t border-border' : ''}`}>
-          <NoticeLine state={ready} slowLeave={review.slowLeave} inField={writes && !revealed} onUndo={() => void review.undo()} onRetry={review.retry} onRetryUndo={review.retryUndo} />
-          {card && revealed && (
+        <div className={`sticky bottom-0 mt-auto bg-canvas pb-safe ${ready.miss ? 'invisible' : ''} ${teach || revealed || noticeText(ready, review.slowLeave) || canUndo(ready) ? 'border-t border-border' : ''}`}>
+          <NoticeLine state={ready} slowLeave={review.slowLeave} inField={!teach && writes && !revealed} onUndo={() => void review.undo()} onRetry={review.retry} onRetryUndo={review.retryUndo} />
+          {teach && (
+            <TeachActions
+              busy={review.teachBusy}
+              onContinue={() => void review.introduce(false)}
+              onKnow={() => void review.introduce(true)}
+              onBury={() => void review.buryTeach()}
+            />
+          )}
+          {!teach && card && revealed && (
             <div className="min-h-24">
               <GradeRow intervals={card.intervals} suggested={suggestedGrade(ready)} chosen={ready.pending?.status === 'failed' ? ready.pending.input.grade : (ready.queued?.grade ?? null)} allowed={(g) => canGrade(ready, g)} onGrade={review.grade} />
             </div>

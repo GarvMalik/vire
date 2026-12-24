@@ -162,6 +162,12 @@ function Sections({ initial }: { initial: Settings }) {
             <Check label="Single-key shortcuts" help="Cmd or Ctrl shortcuts keep working when this is off." checked={fields.singleKeys} onChange={(e) => set({ singleKeys: e.target.checked })} />
             <Check label="Regional notes" help="Forms heard around Tampere, for listening only." checked={fields.regional} onChange={(e) => set({ regional: e.target.checked })} />
             <Check
+              label="Introduce new items before testing"
+              help="Show unseen items in short waves of 3 to 4 before interleaving them into your quiz."
+              checked={fields.introduceBeforeTest}
+              onChange={(e) => set({ introduceBeforeTest: e.target.checked })}
+            />
+            <Check
               label="Mix new cards across started packs"
               help="Take new cards in turn from each started pack instead of finishing one pack first."
               checked={fields.mixNewPacks}

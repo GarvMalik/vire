@@ -64,6 +64,8 @@ export const notes = sqliteTable(
     authorDoubt: text('author_doubt'),
     /** JSON: a newer supplied version of an item the user has edited. Parsed on every read; no CHECK, which would need a table rebuild. */
     pendingUpdate: text('pending_update'),
+    /** Epoch milliseconds when this note was first introduced via Learn-Before-Test or reviewed (R8.2b.1). */
+    introducedAt: integer('introduced_at'),
   },
   (t) => [
     uniqueIndex('notes_content_key').on(t.contentKey),

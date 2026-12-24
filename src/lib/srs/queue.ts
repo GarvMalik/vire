@@ -30,6 +30,10 @@ export type QueueCard = {
   tier?: number | null
   /** Study day (YYYY-MM-DD) when a buried/snoozed card returns to scheduled study (R8.2.4). */
   buriedUntilDay?: StudyDay | null
+  /** Number of prior scheduled reviews on this card (R8.2b.2). */
+  reps?: number
+  /** Timestamp when the card's note was introduced, or null if unseen (R8.2b.2). */
+  introducedAt?: number | null
 }
 
 export type QueueInput = {
@@ -49,6 +53,8 @@ export type QueueInput = {
   a1NewBlockSize?: number
   /** Opt-in round-robin new card selection across started collections per track (R7.5.1). */
   mixNewPacks?: boolean
+  /** Group unseen new items into 3-4 card Teach -> Test -> Mix micro-waves (R8.2b.2). */
+  introduceBeforeTest?: boolean
 }
 
 export type Queue = {
@@ -157,11 +163,13 @@ export function buildQueue(input: QueueInput): Queue {
   const a1Block = clamp(input.a1NewBlockSize ?? DEFAULT_A1_NEW_BLOCK_SIZE, 3, 5)
   const microBlock = clamp(input.languageMicroBlockSize ?? DEFAULT_LANGUAGE_MICRO_BLOCK_SIZE, 5, 10)
   const orderedSettled = orderSettled(settled, microBlock)
+  const ordered = [...blocks(learning, a1Block), ...orderedSettled]
+  const final = input.introduceBeforeTest ? interleaveWaves({ ordered, studyDay: input.studyDay }) : ordered
   const count = (cards: QueueCard[]) => ({
     fi: cards.filter((c) => c.track === 'fi').length,
     en: cards.filter((c) => c.track === 'en').length,
   })
-  return { ids: [...blocks(learning, a1Block), ...orderedSettled].map((c) => c.id), due: count(due), fresh: count(fresh), newHeldBack }
+  return { ids: final.map((c) => c.id), due: count(due), fresh: count(fresh), newHeldBack }
 }
 
 const clamp = (value: number, min: number, max: number) => Math.max(min, Math.min(max, Math.round(value)))
@@ -273,6 +281,7 @@ export type ScopedQueueInput = {
   now: number
   studyDay: StudyDay
   a1NewBlockSize?: number
+  introduceBeforeTest?: boolean
 }
 
 export type ScopedQueue = {
@@ -317,11 +326,247 @@ export function buildScopedQueue(input: ScopedQueueInput): ScopedQueue {
   const learning = [...due.filter((c) => c.stage === 'acquisition'), ...fresh]
   const settled = due.filter((c) => c.stage === 'settled').sort(byRecall)
   const a1Block = clamp(input.a1NewBlockSize ?? DEFAULT_A1_NEW_BLOCK_SIZE, 3, 5)
+  const ordered = [...blocks(learning, a1Block), ...settled]
+  const final = input.introduceBeforeTest ? interleaveWaves({ ordered, studyDay: input.studyDay }) : ordered
   return {
-    ids: [...blocks(learning, a1Block), ...settled].map((c) => c.id),
+    ids: final.map((c) => c.id),
     due: due.length,
     fresh: fresh.length,
   }
+}
+
+/**
+ * Splits `total` unseen items into rhythmic micro-waves of 3 to 4 items (R8.2b.2):
+ * - 1..4 -> [total]
+ * - 5 -> [3, 2]
+ * - 6 -> [3, 3], 7 -> [4, 3], 8 -> [4, 4], 9 -> [3, 3, 3], 10 -> [4, 3, 3]
+ */
+export function waveSizes(total: number): number[] {
+  if (total <= 0) return []
+  if (total <= 4) return [total]
+  if (total <= 9 && total % 3 === 0) return Array.from({ length: total / 3 }, () => 3)
+  const waves = Math.ceil(total / 4)
+  const base = Math.floor(total / waves)
+  const extra = total % waves
+  return Array.from({ length: waves }, (_, i) => base + (i < extra ? 1 : 0))
+}
+
+function hashSeed(text: string): number {
+  let h = 2166136261 >>> 0
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i)
+    h = Math.imul(h, 16777619) >>> 0
+  }
+  return h || 1
+}
+
+/** Deterministic Fisher-Yates shuffle seeded from text (zero Math.random, 100% pure). */
+function deterministicShuffle<T>(items: readonly T[], seedText: string): T[] {
+  const out = [...items]
+  let s = hashSeed(seedText)
+  for (let i = out.length - 1; i > 0; i--) {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0
+    const j = s % (i + 1)
+    const tmp = out[i]
+    const swap = out[j]
+    if (tmp !== undefined && swap !== undefined) {
+      out[i] = swap
+      out[j] = tmp
+    }
+  }
+  return out
+}
+
+const isUnseenCard = (c: QueueCard): boolean => c.state === 0 && (c.reps ?? 0) === 0 && c.introducedAt === null
+
+/**
+ * Splits unseen cards into rhythmic 3-4 card waves while respecting contiguous chapter/pack blocks
+ * (preserving REQ-6206 A1 encoding blocks while splitting larger blocks into 3-4 item micro-waves).
+ */
+function partitionUnseenWaves(unseen: readonly QueueCard[]): QueueCard[][] {
+  const waves: QueueCard[][] = []
+  let i = 0
+  while (i < unseen.length) {
+    const col = unseen[i]?.collectionId
+    let end = i + 1
+    while (end < unseen.length && unseen[end]?.collectionId === col) end++
+    const run = unseen.slice(i, end)
+    let offset = 0
+    for (const size of waveSizes(run.length)) {
+      waves.push(run.slice(offset, offset + size))
+      offset += size
+    }
+    i = end
+  }
+  return waves
+}
+
+/**
+ * Pure wave interleaver (R8.2b.2): partitions unseen new cards (`state = 0, reps = 0, introducedAt = null`)
+ * into micro-waves of 3 to 4, deterministically shuffles each wave's retrieval order (keeping item 0
+ * first for maximum spacing from the last-taught item and shuffling the remaining items), and interleaves
+ * due review cards proportionally across waves.
+ */
+export function interleaveWaves(input: { ordered: readonly QueueCard[]; studyDay: StudyDay }): QueueCard[] {
+  const unseen = input.ordered.filter(isUnseenCard)
+  if (unseen.length === 0) return [...input.ordered]
+  const existing = input.ordered.filter((c) => !isUnseenCard(c))
+  const waves = partitionUnseenWaves(unseen)
+
+  const out: QueueCard[] = []
+  let eIdx = 0
+  for (let w = 0; w < waves.length; w++) {
+    const waveNew = waves[w] ?? []
+    if (waveNew.length === 0) continue
+
+    // Keep waveNew[0] first (longest lag after teaching the wave) and deterministically shuffle the rest.
+    let shuffled: QueueCard[]
+    if (waveNew.length <= 2) {
+      shuffled = [...waveNew]
+    } else {
+      const head = waveNew[0]
+      const tail = waveNew.slice(1)
+      let mixedTail = deterministicShuffle(tail, `wave:${w}:${waveNew.map((c) => c.id).join(',')}`)
+      if (mixedTail.every((c, idx) => c.id === tail[idx]?.id)) {
+        const firstTail = mixedTail[0]
+        if (firstTail) mixedTail = [...mixedTail.slice(1), firstTail]
+      }
+      shuffled = head ? [head, ...mixedTail] : mixedTail
+    }
+
+    // Proportional slice of due/already-introduced cards mixed into this wave.
+    const remainingWaves = waves.length - w
+    const remainingExisting = existing.length - eIdx
+    const dueCount = w === waves.length - 1 ? remainingExisting : Math.floor(remainingExisting / remainingWaves)
+    const waveDue = existing.slice(eIdx, eIdx + dueCount)
+    eIdx += dueCount
+
+    if (waveDue.length === 0) {
+      out.push(...shuffled)
+      continue
+    }
+
+    // Interleave shuffled new items with due cards across the wave.
+    let a = 0
+    let b = 0
+    const step = waveDue.length >= shuffled.length ? 'due' : 'new'
+    while (a < shuffled.length || b < waveDue.length) {
+      if (step === 'due') {
+        const dueCard = waveDue[b]
+        if (dueCard) {
+          out.push(dueCard)
+          b++
+        }
+        const freshCard = shuffled[a]
+        if (freshCard) {
+          out.push(freshCard)
+          a++
+        }
+      } else {
+        const freshCard = shuffled[a]
+        if (freshCard) {
+          out.push(freshCard)
+          a++
+        }
+        const dueCard = waveDue[b]
+        if (dueCard) {
+          out.push(dueCard)
+          b++
+        }
+      }
+    }
+  }
+  return out
+}
+
+export type WaveCardMeta = {
+  id: string
+  state: number
+  reps: number
+  introducedAt: number | null
+  firstReviewedInSession: boolean
+  collectionPosition: number
+  tier: number | null
+  notePosition: number
+}
+
+export type WaveTeachStep = {
+  cardId: string
+  waveIndex: number
+  waveTotal: number
+}
+
+/**
+ * Pure active-wave resolver (R8.2b.2): derives the active micro-wave from the immutable `sessionQueue`
+ * and live note introduction state, returning the next Teach card in Tier/position order or null when
+ * the active wave's items have all been introduced and are ready for retrieval testing.
+ */
+export function nextWaveTeach(input: {
+  sessionQueue: readonly string[]
+  liveIds: ReadonlySet<string>
+  meta: ReadonlyMap<string, WaveCardMeta>
+  sessionStartedAt: number
+}): WaveTeachStep | null {
+  // Identify all cards in this session's queue that entered this session as unseen new items.
+  const waveNewIds: string[] = []
+  for (const id of input.sessionQueue) {
+    const m = input.meta.get(id)
+    if (!m) continue
+    const isUnintroducedNow = m.state === 0 && m.reps === 0 && m.introducedAt === null
+    const introducedThisSession =
+      m.introducedAt !== null && (m.introducedAt >= input.sessionStartedAt || m.firstReviewedInSession) && (m.state === 0 || m.firstReviewedInSession)
+    if (isUnintroducedNow || introducedThisSession) waveNewIds.push(id)
+  }
+  if (waveNewIds.length === 0) return null
+
+  const waves: string[][] = []
+  let i = 0
+  while (i < waveNewIds.length) {
+    const colPos = input.meta.get(waveNewIds[i] ?? '')?.collectionPosition
+    let end = i + 1
+    while (end < waveNewIds.length && input.meta.get(waveNewIds[end] ?? '')?.collectionPosition === colPos) end++
+    const run = waveNewIds.slice(i, end)
+    let offset = 0
+    for (const size of waveSizes(run.length)) {
+      waves.push(run.slice(offset, offset + size))
+      offset += size
+    }
+    i = end
+  }
+
+  for (const wave of waves) {
+    // Find the first wave that still has at least one ungraded card remaining in the live queue.
+    const liveInWave = wave.filter((id) => input.liveIds.has(id))
+    if (liveInWave.length === 0) continue
+
+    const unintroduced = liveInWave.filter((id) => input.meta.get(id)?.introducedAt === null)
+    if (unintroduced.length === 0) return null
+
+    // Teach unintroduced items in natural Tier -> chapter -> note position order.
+    unintroduced.sort((a, b) => {
+      const ma = input.meta.get(a)
+      const mb = input.meta.get(b)
+      if (!ma || !mb) return byText(a, b)
+      return (
+        ma.collectionPosition - mb.collectionPosition ||
+        (ma.tier ?? 99) - (mb.tier ?? 99) ||
+        ma.notePosition - mb.notePosition ||
+        byText(a, b)
+      )
+    })
+
+    // Wave total counts all items in this wave that are still live or already introduced during this wave.
+    const activeWaveCount = wave.filter((id) => input.liveIds.has(id) || input.meta.get(id)?.introducedAt !== null).length
+    const waveIndex = activeWaveCount - unintroduced.length + 1
+    const firstId = unintroduced[0]
+    if (!firstId) return null
+    return {
+      cardId: firstId,
+      waveIndex,
+      waveTotal: activeWaveCount,
+    }
+  }
+  return null
 }
 
 export type CramCard = {

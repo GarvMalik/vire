@@ -1,8 +1,9 @@
 /** Shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
-import { CardAnswer, CardPrompt, type Mode, type Track } from './card'
-import type { Region } from './content'
+import { CardAnswer, CardPrompt, type Example, type Mode, type Track } from './card'
+import type { NoteKind, Region } from './content'
 import type { StudyDay } from './day'
+import type { ResolvedPronunciation } from '../finnish/pronunciation'
 import type { Comparison } from './remediation'
 import { Grade, type Stage } from './scheduling'
 
@@ -18,14 +19,37 @@ export type StudyCard = {
   collectionAfterReveal: string | null
   stage: Stage
   prompt: CardPrompt
+  /** Before-reveal pronunciation ONLY for recognition flip prompts (R8.2b.5). Always null for listen/typed/register/upgrade/decide. */
+  promptPronunciation: ResolvedPronunciation | null
   /** In memory so that reveal is instant. Must not be rendered before reveal (REQ-006). */
   answer: CardAnswer
+  /** After-reveal pronunciation for the revealed target headword (R8.2b.5). Never rendered before reveal. */
+  answerPronunciation: { standard: ResolvedPronunciation | null; spoken: ResolvedPronunciation | null }
   /** The item's picture. Same rule as `answer`: not rendered before reveal (REQ-029). */
   picture: string | null
   /** Where the item belongs, for the voice (R7.1.7). Null for Finnish and for what does not say. */
   region: Region | null
   /** Milliseconds from now to the next review for each grade. */
   intervals: Record<Grade, number>
+}
+
+/** A calm introduction step shown before an unseen item enters its retrieval wave (R8.2b.3). */
+export type TeachCard = {
+  cardId: string
+  noteId: string
+  track: Track
+  kind: NoteKind
+  lemma: string
+  gloss: string | null
+  spoken: string | null
+  pronunciation: { standard: ResolvedPronunciation | null; spoken: ResolvedPronunciation | null }
+  nuance: string | null
+  examples: Example[]
+  picture: string | null
+  region: Region | null
+  collection: string | null
+  waveIndex: number
+  waveTotal: number
 }
 
 export type PracticeMode = 'scheduled' | 'cram'
@@ -49,6 +73,8 @@ export type SessionView = {
   sectionIndex: number | null
   /** The confusion set, in a contrast drill. Null in the day's ordinary session. */
   contrast: { setId: string; title: string } | null
+  /** Non-null when an unseen item in the active micro-wave should be introduced before testing (R8.2b.2, R8.2b.3). */
+  teach: TeachCard | null
   /** Null when nothing is left to study now. */
   current: StudyCard | null
   /** Sent ahead so that the next card appears at once. It can change after a grade. */
@@ -116,6 +142,13 @@ export const BuryInput = z.object({
 })
 export type BuryInput = z.input<typeof BuryInput>
 export type BuryResult = { cardId: string; buriedUntilDay: StudyDay; buriedCount: number }
+export const MarkIntroducedInput = z.object({
+  sessionId: id,
+  cardId: id,
+  /** When true ("I already know this"), immediately pin this card for normal retrieval testing (R8.2b.3). */
+  testNow: z.boolean().default(false),
+})
+export type MarkIntroducedInput = z.input<typeof MarkIntroducedInput>
 /** For a listening card that cannot be played: another card of its note takes its place, or it waits for another day. */
 export const SwapInput = z.object({ sessionId: id, cardId: id })
 /** Names the grade to take back, so that a repeated request cannot take back an earlier one too. */

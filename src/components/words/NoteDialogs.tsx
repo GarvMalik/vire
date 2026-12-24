@@ -16,6 +16,9 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
   const [cefr, setCefr] = useState(note.cefr ?? '')
   const [gloss, setGloss] = useState(note.gloss ?? '')
   const [spoken, setSpoken] = useState(note.detail.spoken ?? '')
+  const [pronRespelling, setPronRespelling] = useState(note.detail.pronunciation?.respelling ?? '')
+  const [pronIpa, setPronIpa] = useState(note.detail.pronunciation?.ipa ?? '')
+  const [pronSpoken, setPronSpoken] = useState(note.detail.pronunciation?.spokenRespelling ?? '')
   const [nuance, setNuance] = useState(note.detail.nuance ?? '')
   const [exStandard, setExStandard] = useState(first?.standard ?? '')
   const [exSpoken, setExSpoken] = useState(first?.spoken ?? '')
@@ -40,6 +43,14 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
           ...restExamples,
         ]
       : restExamples
+    const resp = pronRespelling.trim()
+    const pronunciation = resp
+      ? {
+          respelling: resp,
+          ...(pronIpa.trim() ? { ipa: pronIpa.trim() } : {}),
+          ...(pronSpoken.trim() ? { spokenRespelling: pronSpoken.trim() } : {}),
+        }
+      : null
     setBusy(true)
     setError('')
     const result = await call(() =>
@@ -52,6 +63,7 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
           gloss: gloss.trim() || null,
           nuance: nuance.trim() || null,
           spoken: spoken.trim() || null,
+          pronunciation,
           examples,
         },
       }),
@@ -84,6 +96,19 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
         {note.track === 'fi' && (
           <TextField label="Spoken form" lang="fi" value={spoken} maxLength={300} onChange={(e) => setSpoken(e.target.value)} />
         )}
+        <TextField
+          label="Pronunciation guide"
+          help="Optional. Separate syllables with · and wrap stressed syllables in *asterisks* (no all-caps)."
+          value={pronRespelling}
+          maxLength={300}
+          onChange={(e) => setPronRespelling(e.target.value)}
+        />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <TextField label="IPA (optional)" value={pronIpa} maxLength={200} onChange={(e) => setPronIpa(e.target.value)} />
+          {note.track === 'fi' && (
+            <TextField label="Spoken pronunciation (optional)" value={pronSpoken} maxLength={300} onChange={(e) => setPronSpoken(e.target.value)} />
+          )}
+        </div>
         <TextArea label="Note" rows={3} value={nuance} maxLength={1200} onChange={(e) => setNuance(e.target.value)} />
         <TextField label="Example sentence" lang={note.track} value={exStandard} maxLength={600} onChange={(e) => setExStandard(e.target.value)} />
         {note.track === 'fi' && (

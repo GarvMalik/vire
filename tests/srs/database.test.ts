@@ -103,7 +103,9 @@ describe('R7.1.5 migration 0006', () => {
     const found = (db: Db, q: string) => rows(db, `SELECT note_id FROM search_words WHERE search_words MATCH '"${q}"'`)
     expect(await found(old, 'zebracorn')).toEqual([])
     const all = async (db: Db) => ({
-      notes: await rows(db, 'SELECT * FROM notes ORDER BY id'),
+      notes: (await rows<Record<string, unknown>>(db, 'SELECT * FROM notes ORDER BY id')).map((r) =>
+        Object.fromEntries(Object.entries(r).filter(([k]) => k !== 'introduced_at')),
+      ),
       cards: (await rows<Record<string, unknown>>(db, 'SELECT * FROM cards ORDER BY id')).map((r) =>
         Object.fromEntries(Object.entries(r).filter(([k]) => k !== 'buried_until_day')),
       ),

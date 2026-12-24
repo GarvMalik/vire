@@ -80,6 +80,8 @@ test('REQ-028 a phone signs in, studies and signs out, and nothing is answered b
 
     // A write, through the framework's own check of the origin as well.
     await gotoReady(device, `${site}/review`)
+    const knowBtn = device.getByRole('button', { name: /I already know this/ })
+    if (await knowBtn.isVisible().catch(() => false)) await knowBtn.click()
     await device.getByRole('button', { name: 'Show answer' }).click()
     await device.getByRole('group', { name: 'How well did you remember it?' }).getByRole('button', { name: /Good/ }).click()
     await expect(device.getByRole('button', { name: /^Undo/ })).toBeVisible()

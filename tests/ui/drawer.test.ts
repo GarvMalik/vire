@@ -13,11 +13,14 @@ import type { GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
 const card = (id: string, mode: StudyCard['mode'] = 'typed', options?: string[]): StudyCard => ({
   id, noteId: id, version: 0, mode, track: 'fi', collection: 'c', collectionAfterReveal: null, stage: 'acquisition',
   prompt: { lang: 'fi', instruction: 'i', text: id, cue: null, gloss: null, ...(options ? { options } : {}) },
-  answer: { lang: 'fi', display: options?.[0] ?? `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null, region: null,
+  promptPronunciation: null,
+  answer: { lang: 'fi', display: options?.[0] ?? `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
+  answerPronunciation: { standard: null, spoken: null },
+  picture: null, region: null,
   intervals: { 1: 1, 2: 2, 3: 3, 4: 4 },
 })
 const view = (current: StudyCard | null, upcoming: StudyCard | null = null, extra: Partial<SessionView> = {}): SessionView => ({
-  sessionId: 's', studyDay: '2026-12-23', practiceMode: 'scheduled', scopedCollection: null, sectionIndex: null, contrast: null, current, upcoming, done: 0, remaining: 2, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
+  sessionId: 's', studyDay: '2026-12-23', practiceMode: 'scheduled', scopedCollection: null, sectionIndex: null, contrast: null, teach: null, current, upcoming, done: 0, remaining: 2, returning: 0, lastAttemptId: null, nextDueAt: null, ...extra,
 })
 const input = (grade: GradeInput['grade'] = 1, attemptId = 'a1'): GradeInput => ({ sessionId: 's', attemptId, cardId: 'a', version: 0, grade, durationMs: 1, answerText: 'x' })
 const run = (...actions: Action[]) => actions.reduce<ReviewState>(reduce, initialState) as Ready

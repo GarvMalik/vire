@@ -1,17 +1,20 @@
-import type { Ref } from 'react'
+import type { ReactNode, Ref } from 'react'
 import type { Example, Register, RuleNote } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
+import { PlayButtons, Said } from '../audio/Play'
 import { Registers } from '../Registers'
 import { useSettings } from '../shell/settings'
 import { Dialogue, Line } from '../ui/Dialogue'
 import { Picture } from '../ui/Picture'
+import { Pronunciation } from '../ui/Pronunciation'
 import { differs } from '../remediation/words'
 import { Forms, Gloss } from './Forms'
 import { promptType } from './format'
 import type { Typed } from './machine'
+import type { Sounds } from './say'
 
 /** Rendered only after reveal (REQ-006). Nothing from `card.answer` appears anywhere else. */
-export function Answer({ card, typed, register, ref }: { card: StudyCard; typed: Typed | null; register: Register; ref: Ref<HTMLDivElement> }) {
+export function Answer({ card, typed, register, sounds, toggle, ref }: { card: StudyCard; typed: Typed | null; register: Register; sounds: Sounds; /** Switches the register. It stands under the first sentence that has two. */ toggle: ReactNode; ref: Ref<HTMLDivElement> }) {
   const { answer } = card
   const { regionalNotes } = useSettings()
   const regional = regionalNotes ? answer.examples.flatMap((e) => (e.regional ? [e.regional] : [])) : []
@@ -31,6 +34,10 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
   const talk = card.prompt.turns !== undefined
   const examples = talk ? [] : pair ? answer.examples.filter((e) => e.standard !== pair.standard) : answer.examples
 
+  const activePron = register === 'spoken' ? (card.answerPronunciation.spoken ?? card.answerPronunciation.standard) : card.answerPronunciation.standard
+
+  const twofold = examples.findIndex((e) => e.spoken !== null)
+
   return (
     <>
       <div className="flex items-start gap-4 sm:gap-6">
@@ -39,14 +46,20 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
             Answer
           </span>
           {card.mode === 'upgrade' ? (
-            <Rewrite card={card} typed={typed} models={models} register={register} />
+            <Rewrite card={card} typed={typed} models={models} register={register} sounds={sounds} />
           ) : typed ? (
-            <Comparison card={card} typed={typed} />
+            <>
+              <Comparison card={card} typed={typed} sounds={sounds} />
+              <Pronunciation guide={activePron} lang={answer.lang} className="mt-2" />
+            </>
           ) : (
             <>
-              <p id="answer-text" lang={answer.lang} className={promptType(answer.display)}>
-                {answer.display}
-              </p>
+              <Said sound={sounds.answer} name="the answer" first={sounds.first === 'answer'}>
+                <p id="answer-text" lang={answer.lang} className={promptType(answer.display)}>
+                  {answer.display}
+                </p>
+              </Said>
+              <Pronunciation guide={activePron} lang={answer.lang} className="mt-2" />
               {answer.form && <FormLine text={answer.form} lang={card.track} />}
             </>
           )}
@@ -56,9 +69,11 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
       {card.prompt.audio && card.prompt.audio !== answer.display && (
         <div className="mt-4">
           <p className="type-data text-ink-subtle">You heard</p>
-          <p lang={card.track} className="type-reading">
-            {card.prompt.audio}
-          </p>
+          <Said sound={sounds.heard} name="the recording" first={sounds.first === 'heard'}>
+            <p lang={card.track} className="type-reading">
+              {card.prompt.audio}
+            </p>
+          </Said>
         </div>
       )}
       {card.mode === 'register' && others.length > 0 && (
@@ -74,6 +89,7 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
       {pair && (
         <div className="mt-8 border-t border-border pt-4">
           <Registers example={pair} lang={card.track} active={register} />
+          {toggle && <div className="mt-2 flex justify-end">{toggle}</div>}
         </div>
       )}
       {answer.turns && answer.turns.length > 0 && (
@@ -85,8 +101,8 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
       {answer.note && <Note note={answer.note} lang={card.track} />}
       {examples.length > 0 && (
         <div className="mt-8 flex flex-col gap-6">
-          {examples.map((example) => (
-            <Pair key={example.standard} example={example} lang={card.track} register={register} />
+          {examples.map((example, i) => (
+            <Pair key={example.standard} example={example} lang={card.track} register={register} first={i === twofold && sounds.first === 'spoken'} toggle={!pair && i === twofold ? toggle : null} />
           ))}
         </div>
       )}
@@ -106,7 +122,7 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
 }
 
 /** The learner's version above the model answers. No verdict: the learner grades. */
-function Rewrite({ card, typed, models, register }: { card: StudyCard; typed: Typed | null; models: string[]; register: Register }) {
+function Rewrite({ card, typed, models, register, sounds }: { card: StudyCard; typed: Typed | null; models: string[]; register: Register; sounds: Sounds }) {
   const { answer } = card
   return (
     <>
@@ -128,8 +144,13 @@ function Rewrite({ card, typed, models, register }: { card: StudyCard; typed: Ty
               <Line line={line} register={register} name={`answer ${i + 1}`} first={i === 0} />
             </li>
           ) : (
-            <li key={text} lang={answer.lang} className="type-reading">
-              {text}
+            <li key={text}>
+              {/* Every model answer can be heard, not only the first. */}
+              <Said sound={sounds.answer && { text, lang: sounds.answer.lang }} name={models.length === 1 ? 'the answer' : `answer ${i + 1}`} first={i === 0 && sounds.first === 'answer'}>
+                <p lang={answer.lang} className="type-reading">
+                  {text}
+                </p>
+              </Said>
             </li>
           )
         })}
@@ -140,7 +161,7 @@ function Rewrite({ card, typed, models, register }: { card: StudyCard; typed: Ty
 }
 
 /** What was typed or picked above what was expected, on one left edge. */
-function Comparison({ card, typed }: { card: StudyCard; typed: Typed }) {
+function Comparison({ card, typed, sounds }: { card: StudyCard; typed: Typed; sounds: Sounds }) {
   const { answer } = card
   const match = typed.check?.verdict === 'match'
   const other = match && typed.check?.matched !== answer.display
@@ -167,8 +188,12 @@ function Comparison({ card, typed }: { card: StudyCard; typed: Typed }) {
         </div>
         <div className="sm:contents">
           <dt className="type-data text-ink-subtle sm:mt-3">{match && !other ? 'Matches' : other ? 'Model answer' : 'Expected'}</dt>
-          <dd id="answer-text" lang={answer.lang} className={`sm:mt-3 ${card.mode === 'register' ? 'type-reading' : 'type-headword'}`}>
-            {answer.display}
+          <dd className="sm:mt-3">
+            <Said sound={sounds.answer} name="the answer" first={sounds.first === 'answer'}>
+              <p id="answer-text" lang={answer.lang} className={card.mode === 'register' ? 'type-reading' : 'type-headword'}>
+                {answer.display}
+              </p>
+            </Said>
           </dd>
         </div>
       </dl>
@@ -215,14 +240,19 @@ export function Note({ note, lang }: { note: RuleNote; lang: StudyCard['track'] 
   )
 }
 
-function Pair({ example, lang, register }: { example: Example; lang: StudyCard['track']; register: Register }) {
+function Pair({ example, lang, register, first, toggle }: { example: Example; lang: StudyCard['track']; register: Register; first: boolean; toggle: ReactNode }) {
   return (
     <div className="border-t border-border pt-4">
-      <Registers example={example} lang={lang} active={register} />
-      {example.gloss && (
-        <p className="mt-2 type-body text-ink-muted">
-          <Gloss text={example.gloss} lang={lang} />
-        </p>
+      <Registers example={example} lang={lang} active={register} first={first ? 'spoken' : undefined} tools={(text, _register, name) => <PlayButtons text={text} lang={lang} name={name} />} />
+      {(example.gloss || toggle) && (
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4">
+          {example.gloss && (
+            <p className="type-body text-ink-muted">
+              <Gloss text={example.gloss} lang={lang} />
+            </p>
+          )}
+          {toggle && <span className="ml-auto">{toggle}</span>}
+        </div>
       )}
     </div>
   )

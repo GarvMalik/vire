@@ -333,7 +333,7 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
     const own = firstCard < 0 ? body : body.slice(0, firstCard)
     try {
       const [slug = '', lemma = '', kind = '', pos, cefr = '', gloss] = fields(start.rest)
-      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture', ...(fi ? ['they', 'you'] : Object.keys(ENGLISH))])
+      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture', 'pron', 'ipa', 'spoken-pron', ...(fi ? ['they', 'you'] : Object.keys(ENGLISH))])
       for (const l of own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a note`)
       const get = (name: string) => own.find((l) => l.head === name)?.rest
       const examples = own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
@@ -365,6 +365,17 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
       if (cards.length === 0) continue
       const doubt = orNull(get('doubt'))
       const spoken = get('spoken')
+      const pronRespelling = orNull(get('pron'))
+      const pronIpa = orNull(get('ipa'))
+      const pronSpoken = orNull(get('spoken-pron'))
+      if ((pronIpa || pronSpoken) && !pronRespelling) throw new ComposeError('"ipa:" or "spoken-pron:" requires "pron:"')
+      const pronunciation = pronRespelling
+        ? {
+            respelling: pronRespelling,
+            ...(pronIpa ? { ipa: pronIpa } : {}),
+            ...(pronSpoken ? { spokenRespelling: pronSpoken } : {}),
+          }
+        : undefined
       const made = {
         key: `${prefix}.${slug}`,
         kind,
@@ -394,6 +405,7 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
               return value === null ? [] : [[field, field === 'tier' ? Number(value) : value]]
             }),
           ),
+          ...(pronunciation ? { pronunciation } : {}),
         },
         cards,
         ...SOURCE,

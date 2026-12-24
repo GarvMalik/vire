@@ -57,6 +57,43 @@ export function drillFor(input: DrillInput): string[] | null {
   return interleave(longest(candidates)).map((c) => c.id)
 }
 
+/** Exact count of cards `drillFor` would return (`null` if it cannot start now), in O(N) without sorting. */
+export function drillCountFor(input: {
+  cards: readonly Pick<DrillCard, 'id' | 'noteId' | 'chapterId' | 'stage'>[]
+  gradedNotes: ReadonlySet<string>
+  started: boolean
+}): number | null {
+  const perChapter = input.started ? null : new Map<string, Set<string>>()
+  const chapterOf = new Map<string, string>()
+  for (const c of input.cards) {
+    if (c.stage !== 'settled') continue
+    if (perChapter) {
+      let ids = perChapter.get(c.chapterId)
+      if (!ids) {
+        ids = new Set()
+        perChapter.set(c.chapterId, ids)
+      }
+      ids.add(c.id)
+    }
+    if (!chapterOf.has(c.noteId)) chapterOf.set(c.noteId, c.chapterId)
+  }
+  if (perChapter) {
+    let ready = 0
+    for (const ids of perChapter.values()) if (ids.size >= CHAPTER_MIN_SETTLED) ready++
+    if (ready < CONTRAST_CHAPTERS) return null
+  }
+  let count = 0
+  const chapters = input.started ? null : new Set<string>()
+  for (const [noteId, chapterId] of chapterOf) {
+    if (input.gradedNotes.has(noteId)) continue
+    count++
+    if (chapters) chapters.add(chapterId)
+  }
+  if (count < DRILL_MIN) return null
+  if (chapters && chapters.size < CONTRAST_CHAPTERS) return null
+  return Math.min(count, DRILL_MAX)
+}
+
 /** Up to `DRILL_MAX`, most urgent first, but a few from every chapter, so that one backlog cannot fill the drill. */
 function longest(sorted: readonly DrillCard[]): DrillCard[] {
   const count = new Map<string, number>()

@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { useRef, useState, type ReactNode } from 'react'
+import { resolveNotePronunciation } from '~/lib/finnish/pronunciation'
 import { STUDY_MODES, type Register, type Track, type Turn } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
 import type { NoteView } from '~/lib/shared/library'
@@ -17,6 +18,7 @@ import { Dialogue } from '../ui/Dialogue'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
 import { Picture } from '../ui/Picture'
+import { Pronunciation } from '../ui/Pronunciation'
 import { useLoad, useTitle } from '../useLoad'
 import { Membership } from './Collections'
 import { Doubt } from './Doubt'
@@ -238,6 +240,28 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
   const [saved, setSaved] = useState('')
   const cards = useRef<HTMLUListElement>(null)
   const concept = note.kind === 'concept'
+  const hasDialogue = Boolean(note.detail.dialogue && note.detail.dialogue.length > 0)
+  const pronStandard = resolveNotePronunciation({
+    track: note.track,
+    kind: note.kind,
+    lemma: note.lemma,
+    spoken: note.detail.spoken,
+    pronunciation: note.detail.pronunciation ?? null,
+    hasDialogue,
+    register: 'standard',
+  })
+  const pronSpoken =
+    note.track === 'fi' && note.detail.spoken && note.detail.spoken !== note.lemma
+      ? resolveNotePronunciation({
+          track: note.track,
+          kind: note.kind,
+          lemma: note.lemma,
+          spoken: note.detail.spoken,
+          pronunciation: note.detail.pronunciation ?? null,
+          hasDialogue,
+          register: 'spoken',
+        })
+      : null
 
   async function removeNote() {
     setActionError('')
@@ -273,6 +297,13 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
             {note.pos && <span>{note.pos}</span>}
             {note.cefr && <span>Level {note.cefr}, an estimate</span>}
           </p>
+          <Pronunciation guide={pronStandard} lang={note.track} className="mt-2" />
+          {pronSpoken && pronSpoken.respelling !== pronStandard?.respelling && (
+            <div className="mt-1 flex flex-wrap items-baseline gap-2">
+              <span className="type-data text-ink-subtle">Spoken:</span>
+              <Pronunciation guide={pronSpoken} lang={note.track} />
+            </div>
+          )}
           {note.gloss && <p className="mt-2 type-reading">{concept ? note.gloss : <Gloss text={note.gloss} lang={note.track} />}</p>}
           {/* With a spoken form, the pair below has a button for each register. */}
           {!concept && !note.detail.spoken && (
