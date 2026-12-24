@@ -26,7 +26,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 - Phases 0 to 5 are done and on `main`. Phase 6.1 to 6.6 is committed on `feat/v0.3.0-upgrade`, checked but **not approved, merged or pushed**.
 - `package.json` still says `0.2.0`; the snapshot code calls itself `0.3.0`.
 - The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
-- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit and the lint error. The rest of its P1 to P3 list is open.
+- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error and the study epochs mixed up by an import. The rest of its P1 to P3 list is open.
 
 ## Rules that always hold
 
@@ -34,7 +34,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 2. **One SQLite driver on live databases.** `@libsql/client` only, for reads, writes, migrations and `VACUUM INTO`. `node:sqlite` is allowed for the separate `lock.db` and in tests. Every connection goes through `configureConnection` (WAL, `synchronous=NORMAL`, foreign keys, 5 s busy timeout).
 3. **Never copy a live database file,** and never open the real data folder from development or tests.
 4. **Databases are swapped by generation, not overwritten.** The default profile starts in `vire.db`. A clean reset or a promotion writes `profiles/<id>/gen-NNNN.db`, then replaces `profiles.json` atomically. Any code that touches "the database" must ask which file is active, never assume `vire.db`. The backup functions take a `Whose` (a `Db` is one). Copies of the default profile are in `backups/`, those of others in `backups/profiles/<id>/`.
-5. **A memory-only reset starts a new study epoch.** It adds a `study_epochs` row and resets card state. It never deletes logs. Queue, statistics and the optimiser read the current epoch only.
+5. **A memory-only reset starts a new study epoch.** It adds a `study_epochs` row and resets card state. It never deletes logs. Queue, statistics and the optimiser read the current epoch only. Exactly one epoch is open. An export holds the epochs, and an import maps them (`src/db/import.server.ts`), so never copy an `epoch_id` from another database.
 6. **Recovery mode is read-only in three ways:** a scratch copy with `PRAGMA query_only`, a 409 for every server function not on the allow list, and a banner. Promoting always takes a verified `pre-promote` snapshot first.
 7. **Migrations only add.** Never edit an existing file in `src/db/migrations/`.
 8. **Memory thresholds use `S90`,** the days until predicted recall falls to 90%. In FSRS-7 the raw `stability` field is not that number.

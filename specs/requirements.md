@@ -193,7 +193,8 @@ The app SHALL export everything the user has made or done as JSON, notes and cha
 
 - **Changed:** `.apkg` files are not read in version 1. They are archives holding a stranger's database, and Anki can export any deck as text.
 
-- The JSON export holds every table except the search indexes and the audio cache, which can be rebuilt. Imported into an empty database, it gives the same rows back, including schedules, logs, weights and settings.
+- The JSON export holds every table except the search indexes and the audio cache, which can be rebuilt. Imported into an empty database, it gives the same rows back, including schedules, logs, study epochs, weights and settings.
+- Study epochs stay apart. WHEN a file is imported where reviews exist, the reviews of its current epoch SHALL join the current one here, and those of its past epochs SHALL go to past epochs, so a memory reset on either side still holds. Exactly one epoch is open afterwards. IF the file was made before epochs were exported, THEN they are worked out from its reviews. Added on 2026-12-24.
 - Text that a spreadsheet would run as a formula is escaped in CSV.
 - Undoing an import takes away only what that import added. The course that was here before stays, and so does every review. Importing the same file again brings back what the undo took away, but not what the user deleted. Added on 2026-12-24.
 - Files up to 100 million characters are read, which is about 140,000 reviews. A longer history moves as a backup copy with `pnpm restore`.

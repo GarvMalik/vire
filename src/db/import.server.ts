@@ -9,6 +9,10 @@
  * the file's reviews of it are skipped and counted. A database that holds nothing the user made or
  * did is different: its freshly loaded supplied content is replaced by the file's, so that a new
  * installation gets back the same rows, history included.
+ *
+ * Study epochs stay apart (REQ-6304). Into a database in use, the reviews of the file's current epoch
+ * join the current one here, and those of its past epochs go to past epochs, so a memory reset on
+ * either side still holds. Exactly one epoch is open afterwards.
  */
 import { createHash } from 'node:crypto'
 import { sql, type SQL } from 'drizzle-orm'
@@ -24,7 +28,7 @@ import { columnNames, EXPORTED_TABLES, JSON_FORMAT, JSON_VERSION, tableName, une
 import { LogSettings, NO_DETAIL, NoteData, noteData, PackBody, PendingUpdate, SessionQueue, writeJson } from './json.server'
 import { OwnChapterBody } from './library-service.server'
 import { Metrics, replayCards } from './memory-service.server'
-import type { Conn } from './repo.server'
+import { activeEpochId, type Conn } from './repo.server'
 import * as t from './schema'
 
 /** A file that is refused as a whole. The message is for the user. */
@@ -50,6 +54,7 @@ const short = text(2000)
 const key = text(200).nullable()
 const flag = z.union([z.literal(0), z.literal(1)])
 const day = z.string().regex(/^\d{4}-\d\d-\d\d$/)
+const epochId = z.number().int().min(1).max(1e9)
 
 function hasProto(value: unknown): boolean {
   if (typeof value !== 'object' || value === null) return false
@@ -172,6 +177,16 @@ export const ROW_SCHEMAS = {
     active: flag,
     created_at: ms,
   }),
+  study_epochs: z.strictObject({
+    id: epochId,
+    started_at: ms,
+    ended_at: ms.nullable(),
+    reason: short,
+    pre_reset_snapshot_id: short.nullable(),
+    fsrs_version: short,
+    fsrs_weights_json: jsonText(z.array(z.number().min(-1000).max(1000)).length(WEIGHT_COUNT)).nullable(),
+    desired_retention: z.number().min(0).max(1),
+  }),
   review_logs: z
     .strictObject({
       id,
@@ -190,7 +205,7 @@ export const ROW_SCHEMAS = {
       weights_id: id.nullable(),
       settings: jsonText(LogSettings),
       rolled_back_at: ms.nullable(),
-      epoch_id: z.number().int().min(1).default(1),
+      epoch_id: epochId.default(1),
     })
     .refine(reviewedHasMemory, NO_MEMORY)
     .refine((l) => l.slip === 0 || l.rating === 2, 'is a slip that is not Hard'),
@@ -270,6 +285,7 @@ const UNIQUE: Record<TableName, ((r: Row) => string | null)[]> = {
   confusion_members: [(r) => pair(r.set_id, r.collection_id ?? r.note_id)],
   sessions: [(r) => r.id as string],
   weight_sets: [(r) => r.id as string, (r) => (r.active === 1 ? `active ${String(r.model)}` : null)],
+  study_epochs: [(r) => String(r.id)],
   review_logs: [(r) => r.id as string, (r) => r.attempt_id as string],
   remediations: [(r) => r.id as string],
   captures: [(r) => r.id as string],
@@ -281,8 +297,47 @@ const REFERENCES: Partial<Record<TableName, [string, TableName][]>> = {
   cards: [['note_id', 'notes']],
   confusion_members: [['set_id', 'confusion_sets'], ['collection_id', 'collections'], ['note_id', 'notes']],
   sessions: [['confusion_set_id', 'confusion_sets']],
-  review_logs: [['card_id', 'cards'], ['session_id', 'sessions'], ['weights_id', 'weight_sets']],
+  review_logs: [['card_id', 'cards'], ['session_id', 'sessions'], ['weights_id', 'weight_sets'], ['epoch_id', 'study_epochs']],
   remediations: [['review_log_id', 'review_logs']],
+}
+
+const madeEpoch = (id: number, from: number, to: number | null): Row => ({
+  id,
+  started_at: from,
+  ended_at: to,
+  reason: id === 1 ? 'initial' : 'imported',
+  pre_reset_snapshot_id: null,
+  fsrs_version: 'FSRS-7',
+  fsrs_weights_json: null,
+  desired_retention: DEFAULT_SETTINGS.desiredRetention,
+})
+
+/** The epochs of a file made before they were exported, as far as its reviews and cards show them. */
+function epochsFromLogs(tables: Tables): Row[] {
+  const spans = new Map<number, { from: number; to: number }>()
+  for (const log of tables.review_logs) {
+    const [epoch, time] = [Number(log.epoch_id), Number(log.reviewed_at)]
+    const span = spans.get(epoch)
+    spans.set(epoch, { from: Math.min(span?.from ?? time, time), to: Math.max(span?.to ?? time, time) })
+  }
+  const out = [...spans].sort(([a], [b]) => a - b).map(([epoch, { from, to }]) => madeEpoch(epoch, epoch === 1 ? 0 : from, to))
+  const last = out.at(-1)
+  if (!last) return [madeEpoch(1, 0, null)]
+  // Cards that were reviewed in the last epoch and yet have no last review were reset after it.
+  const live = new Set(tables.review_logs.filter((l) => l.epoch_id === last.id && l.rolled_back_at === null).map((l) => l.card_id))
+  const reset = live.size > 0 && !tables.cards.some((c) => live.has(c.id) && c.last_review_at !== null)
+  if (reset) out.push(madeEpoch(Number(last.id) + 1, Number(last.ended_at), null))
+  else last.ended_at = null
+  return out
+}
+
+/** With exactly one epoch open: the newest open one, or else the newest. */
+function oneOpen(epochs: Row[]): Row[] {
+  if (epochs.length === 0) return [madeEpoch(1, 0, null)]
+  const newest = (list: Row[]) => list.reduce((max, e) => Math.max(max, Number(e.id)), 0)
+  const open = epochs.filter((e) => e.ended_at === null)
+  const current = newest(open.length > 0 ? open : epochs)
+  return epochs.map((e) => ({ ...e, ended_at: e.id === current ? null : (e.ended_at ?? e.started_at ?? 0) }))
 }
 
 function readVire(source: string, problems: Problem[]): Tables {
@@ -299,6 +354,8 @@ function readVire(source: string, problems: Problem[]): Tables {
   for (const name of Object.keys(envelope.data.tables))
     if (!(names as string[]).includes(name)) note(problems, 0, `The table ${name.slice(0, 40)} is not known and is left out.`)
 
+  // Files made before epochs were exported have their numbers on the reviews only.
+  const withEpochs = envelope.data.tables.study_epochs !== undefined
   const out = {} as Tables
   const ids = new Map<TableName, Set<string>>()
   for (const name of names) {
@@ -314,7 +371,9 @@ function readVire(source: string, problems: Problem[]): Tables {
       }
       // The checks add defaults inside JSON texts only, so the row is as it was in the file.
       const row = parsed.data as Row
-      const missing = REFERENCES[name]?.find(([column, table]) => row[column] !== null && !ids.get(table)?.has(row[column] as string))
+      const missing = REFERENCES[name]?.find(
+        ([column, table]) => row[column] !== null && (withEpochs || table !== 'study_epochs') && !ids.get(table)?.has(String(row[column])),
+      )
       if (missing) {
         note(problems, i + 1, `${name}, row ${i + 1}: ${missing[0]} names a row that is not in the file.`)
         continue
@@ -325,12 +384,13 @@ function readVire(source: string, problems: Problem[]): Tables {
         continue
       }
       keys.forEach((k, j) => k !== null && seen[j]?.add(k))
-      if (typeof row.id === 'string') known.add(row.id)
+      if (row.id !== undefined) known.add(String(row.id))
       rows.push(row)
     }
     out[name] = rows
     ids.set(name, known)
   }
+  out.study_epochs = withEpochs ? oneOpen(out.study_epochs) : epochsFromLogs(out)
   return out
 }
 
@@ -394,6 +454,28 @@ async function takenByUndo(conn: Conn): Promise<{ notes: Set<string>; cards: Set
 }
 
 type Revived = { notes: string[]; cards: string[] }
+
+/** The epoch here of each of the file's that `logs` name, and the past epochs that have to be added for it. */
+async function epochsHere(conn: Conn, epochs: readonly Row[], logs: readonly Row[]): Promise<{ to: Map<Row[string] | undefined, number>; added: Row[] }> {
+  const here = await conn.all<{ id: number; started_at: number; ended_at: number | null; reason: string }>(sql`SELECT id, started_at, ended_at, reason FROM study_epochs`)
+  const current = await activeEpochId(conn)
+  const used = new Set(logs.map((l) => l.epoch_id))
+  const to = new Map<Row[string] | undefined, number>()
+  const added: Row[] = []
+  let last = here.reduce((max, e) => Math.max(max, e.id), 0)
+  for (const epoch of epochs) {
+    if (!used.has(epoch.id)) continue
+    if (epoch.ended_at === null) {
+      to.set(epoch.id, current)
+      continue
+    }
+    // The same past epoch, from an export of this very database.
+    const same = here.find((e) => e.started_at === epoch.started_at && e.ended_at === epoch.ended_at && e.reason === epoch.reason)
+    if (!same) added.push({ ...epoch, id: ++last })
+    to.set(epoch.id, same?.id ?? last)
+  }
+  return { to, added }
+}
 
 /** What of `tables` is not in the database yet, with references moved to the rows that are. */
 async function onlyNew(
@@ -464,9 +546,10 @@ async function onlyNew(
 
   const haveLogs = await column(sql`SELECT id AS k FROM review_logs`)
   const haveAttempts = await column(sql`SELECT attempt_id AS k FROM review_logs`)
-  const logs = tables.review_logs
+  const newRows = tables.review_logs
     .filter((r) => takes.has(r.card_id as string) && !haveLogs.has(r.id as string) && !haveAttempts.has(r.attempt_id as string))
-    .map((r): Row => ({ ...r, card_id: takes.get(r.card_id as string) as string }))
+  const epochs = await epochsHere(conn, tables.study_epochs, newRows)
+  const logs = newRows.map((r): Row => ({ ...r, card_id: takes.get(r.card_id as string) as string, epoch_id: epochs.to.get(r.epoch_id) ?? null }))
   const left = tables.review_logs.filter((r) => !haveLogs.has(r.id as string)).length - logs.length
   if (left > 0) note(problems, 0, `${left} reviews belong to cards that are already there, and are not imported.`)
 
@@ -483,6 +566,7 @@ async function onlyNew(
     confusion_members: members,
     sessions,
     weight_sets: weightSets,
+    study_epochs: epochs.added,
     review_logs: logs,
     remediations: tables.remediations.filter((r) => newLogs.has(r.review_log_id) && !haveRemediations.has(r.id as string)),
     captures: tables.captures.filter((r) => !haveCaptures.has(r.id as string)),
@@ -583,13 +667,8 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
         for (const name of SUPPLIED) await tx.run(sql`DELETE FROM ${sql.identifier(name)}`)
         for (const row of adding.settings) await tx.run(sql`DELETE FROM settings WHERE key = ${row.key}`)
         await tx.run(sql`DELETE FROM settings WHERE key = 'content'`)
-      }
-      // Ensure any referenced study_epochs exist before inserting imported review_logs.
-      const maxEpoch = Math.max(1, ...adding.review_logs.map((r) => Number(r.epoch_id ?? 1)))
-      for (let e = 1; e <= maxEpoch; e++) {
-        await tx.run(
-          sql`INSERT OR IGNORE INTO study_epochs (id, started_at, ended_at, reason, fsrs_version, desired_retention) VALUES (${e}, 0, ${e < maxEpoch ? 0 : null}, ${e === 1 ? 'initial' : 'imported'}, 'FSRS-7', 0.9)`,
-        )
+        // Nothing has been reviewed here, so no log names an epoch.
+        await tx.run(sql`DELETE FROM study_epochs`)
       }
       await insertAll(tx, adding)
       const inserted: ImportedIds = {

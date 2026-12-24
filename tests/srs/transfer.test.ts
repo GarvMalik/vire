@@ -109,7 +109,7 @@ describe('export and import', () => {
       expect(columnNames(table).sort(), name).toEqual(real)
     }
     const every = await rows<{ name: string }>(db, "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'search%' AND name NOT LIKE 'sqlite%' AND name NOT LIKE '\\_\\_%' ESCAPE '\\'")
-    expect(every.map((r) => r.name).sort()).toEqual([...EXPORTED_TABLES.map(tableName), 'audio_assets', 'import_batches', 'study_epochs'].sort())
+    expect(every.map((r) => r.name).sort()).toEqual([...EXPORTED_TABLES.map(tableName), 'audio_assets', 'import_batches'].sort())
   })
 
   it('REQ-014 gives back identical rows in an empty database, whatever the text', async () => {
