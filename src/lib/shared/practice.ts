@@ -55,6 +55,9 @@ export type BuildExercise = z.infer<typeof BuildExercise>
 export const Exercise = z.discriminatedUnion('kind', [GapExercise, BuildExercise])
 export type Exercise = z.infer<typeof Exercise>
 
+/** A sentence to practise with: an exercise of the chapter, or a card that is not due soon (R7.3.4). */
+export type Practice = { exercise: Exercise; cardId: string | null }
+
 /** The pieces in the order the learner gave them, with what was typed for the base words. */
 export const BuiltSentence = z.array(z.object({ piece: z.int().min(0).max(MAX_PIECES - 1), form: z.string().max(100).nullable() })).min(1).max(MAX_PIECES)
 export type BuiltSentence = z.infer<typeof BuiltSentence>

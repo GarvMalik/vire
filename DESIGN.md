@@ -150,6 +150,8 @@ One line at the top of Finnish, and one below the buttons on Today, names the ne
 
 The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
 
+A sentence builder stands after the last section of a chapter that has one, one sentence at a time, "1 of 6" (D25). From the top: the meaning, the line of the sentence, the pieces in mixed order, one line that says what to do, "Check" and "Show answer". A piece is a button. Placed, it stands in the sentence without a box, in `reading`, and pressing it again takes it back. A base word shows `…` after it, and gets a field for its form once it is placed. Nothing is dragged, and nothing moves by itself. What is said about an answer stands under the buttons: each form that does not fit with its reason, and then the order. An order that is not on the list is called unknown. The answer shows what was written above what was expected, and other right orders below. No count of right answers, and no praise.
+
 ### 4.5 Capture
 
 A panel 640px wide, 12vh from the top; full height at 390px. One labelled field takes a word, sentence, concept or link. Below it, one line states what was recognised ("Finnish word", "Grammar concept"), which can be changed. A duplicate is shown before anything is sent for enrichment. Results are an editable list of cards, each with a checkbox, and one button: "Add 3 cards". With no AI key, the same panel opens the manual form and says so in one sentence.
@@ -207,6 +209,9 @@ Transitions name their properties. Hover effects live inside `@media (hover: hov
 | `Enter` | Submit a typed answer | In the answer field |
 | `1` to `4` | Again, Hard, Good, Easy | After reveal, not in a text field |
 | `1` to `4` | Choose an option in the decision tree or minimal pairs | Before reveal |
+| `1` to `9` | Put a piece at the end of the sentence | Focus is inside a sentence builder, also in the field of a form |
+| `Backspace` | Take the last piece back, or the one whose field is empty | Focus is inside a sentence builder, not in a field with text |
+| `Enter` | Check the sentence | On the line of the sentence, or in the field of a form |
 | `A`, `Shift+A` | Play at normal, slow speed | Not in a text field |
 | `R` | Switch register | Not in a text field |
 | `Z`, `Cmd/Ctrl+Z` | Undo the last grade | Not in a text field. `Cmd/Ctrl+Z` also in an answer field nothing has been typed into |
@@ -221,7 +226,7 @@ Transitions name their properties. Hover effects live inside `@media (hover: hov
 - Only the top layer receives shortcuts. With the drawer or capture open, nothing behind it reacts.
 - A focused button, link or checkbox keeps `Space` and `Enter` for itself.
 - On reveal, focus moves to the answer region, whose name is read out. On the next card, it moves to the prompt, or on a typed card straight into the answer field, which is described by the prompt. `Cmd/Ctrl+Z` in an answer field that is still empty undoes the last grade. The progress line is announced politely.
-- In a text field, letters, digits and `Cmd+Z` belong to the field, except as the table says. After a typed answer is submitted, focus moves to the answer, so `1` to `4` work at once.
+- In a text field, letters, digits and `Cmd+Z` belong to the field, except as the table says. No Finnish form holds a digit, so a builder may use them. After a typed answer is submitted, focus moves to the answer, so `1` to `4` work at once.
 - Match on `event.key`, not `event.code`: `?`, `[` and `Z` sit in different places on Finnish and English keyboards.
 - Single-character shortcuts can be turned off in settings (WCAG 2.1.4, level A). The `Cmd/Ctrl` versions keep working.
 - `Cmd+K` is ignored while text is being composed (`event.isComposing`).

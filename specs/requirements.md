@@ -357,7 +357,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-022, 026 | T3.2 to T3.5, T3.10, Phase 7.2 | content check, content sync test, unit `reading-log`, `filters` |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-034 | Phase 7.2 | unit `compose`, `validate-finnish`, e2e `conversations.spec.ts` |
-| REQ-035 | Phase 7.3 | unit `build`, `exercise`, `compose`, `validate-finnish` |
+| REQ-035 | Phase 7.3 | unit `build`, `exercise`, `practice-words`, `compose`, `validate-finnish`; e2e `builder.spec.ts` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |

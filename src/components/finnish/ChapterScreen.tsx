@@ -17,8 +17,11 @@ import { OwnControls } from '../words/Collections'
 import { NoteList } from '../words/NoteList'
 import { decisionTable } from './decision'
 import { DecisionTree } from './DecisionTree'
+import { PracticeRun } from './PracticeRun'
 import { ReferenceTable } from './ReferenceTable'
 import { settledWords } from './toc'
+
+const BUILD_HEADING = 'Build the sentence'
 
 /** A line of the text column, with its note in the margin column from 1200px and under it below that. */
 function Row({ note, className = '', children }: { note?: ReactNode; className?: string; children: ReactNode }) {
@@ -55,6 +58,7 @@ export function ChapterScreen({ id }: { id: string }) {
 function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (view: ChapterView) => void; onItems: () => void }) {
   const { body } = view
   const tree = decisionTable(view.key, body)
+  const builds = body?.sections.flatMap((s) => s.exercises ?? []).filter((e) => e.kind === 'build').map((exercise) => ({ exercise, cardId: null })) ?? []
 
   return (
     <article>
@@ -72,6 +76,13 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
                       </a>
                     </li>
                   ))}
+                  {builds.length > 0 && (
+                    <li>
+                      <a href="#build" className="block py-1 type-ui text-ink-muted underline-offset-4 pointer-fine:hover:underline">
+                        {BUILD_HEADING}
+                      </a>
+                    </li>
+                  )}
                 </ul>
               </nav>
             )}
@@ -111,6 +122,17 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
           )}
         </section>
       ))}
+
+      {builds.length > 0 && (
+        <section aria-labelledby="build" className="mt-16">
+          <Row>
+            <h2 id="build" tabIndex={-1} data-quiet-focus className="mb-3 type-heading">
+              {BUILD_HEADING}
+            </h2>
+            <PracticeRun chapterId={view.id} items={builds} />
+          </Row>
+        </section>
+      )}
 
       {view.related.length > 0 && body && (
         <section aria-labelledby="confused" className="mt-16">

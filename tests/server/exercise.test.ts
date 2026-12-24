@@ -1,18 +1,25 @@
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { sql } from 'drizzle-orm'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+import type { Chapter } from '~/lib/shared/content'
 import { closeDb, studyDb } from '~/server/db.server'
 import * as library from '~/server/library-handlers.server'
+import { fixture, writeContent } from '../srs/content-fixtures'
+import { cleanUp } from '../srs/helpers'
 
 const dir = mkdtempSync(join(tmpdir(), 'vire-exercise-'))
 const before = process.env.VIRE_DATA_DIR
+const real = (file: string) => JSON.parse(readFileSync(join(process.cwd(), 'src/content/chapters', file), 'utf8')) as Chapter
 beforeAll(() => {
   process.env.VIRE_DATA_DIR = dir
+  // The two chapters that are asked about, and not the whole course.
+  process.env.VIRE_CONTENT_DIR = writeContent({ ...fixture(), chapters: [real('verbs/past.json'), real('object/decision.json')] })
 })
 afterAll(async () => {
   await closeDb()
+  await cleanUp()
   process.env.VIRE_DATA_DIR = before
   rmSync(dir, { recursive: true, force: true })
 })

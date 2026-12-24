@@ -3,7 +3,8 @@ import type { Register } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
 import { Dialogue } from '../ui/Dialogue'
 import { Picture } from '../ui/Picture'
-import { Forms, Gloss } from './Forms'
+import { Blanks } from './Blanks'
+import { Gloss } from './Forms'
 import { promptType } from './format'
 
 const MODE_NAMES: Record<StudyCard['mode'], string> = {
@@ -30,7 +31,6 @@ export function Prompt({ card, chapter, drill, register, ref }: { card: StudyCar
 /** The question itself. Also shown above the field that asks for it again. */
 export function PromptText({ card, register = 'standard' }: { card: StudyCard; register?: Register }) {
   const { prompt } = card
-  const parts = prompt.text.split('___')
 
   return (
     <>
@@ -46,20 +46,7 @@ export function PromptText({ card, register = 'standard' }: { card: StudyCard; r
         </div>
       )}
       <p lang={prompt.lang} className={`mt-3 ${promptType(prompt.text)}`}>
-        {parts.map((part, i) => (
-          <span key={i}>
-            {i > 0 && (
-              <>
-                <span aria-hidden="true" className="gap-blank" />
-                <span className="sr-only" lang="en">
-                  {' '}
-                  blank{' '}
-                </span>
-              </>
-            )}
-            <Forms text={part} lang={card.track} />
-          </span>
-        ))}
+        <Blanks text={prompt.text} lang={card.track} />
       </p>
       {(prompt.cue || prompt.gloss) && (
         <p className="mt-3 flex flex-wrap gap-x-4 type-body text-ink-muted">
