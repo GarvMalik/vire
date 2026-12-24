@@ -53,6 +53,18 @@ describe('REQ-011 what is said on a card', () => {
     expect(sayTarget(card, false, 'standard')).toEqual({ text: 'pöytä', lang: 'fi' })
     expect(sayTarget(card, true, 'standard')).toEqual({ text: 'pöytä', lang: 'fi' })
   })
+  it('R7.4.2 never leaks prompt.audio before reveal, and replays it after reveal', () => {
+    const card = {
+      mode: 'listen' as const,
+      track: 'fi' as const,
+      prompt: { lang: 'en' as const, instruction: 'Listen', text: 'What does the speaker say?', cue: null, gloss: null, audio: 'Mä oon kotona.', options: ['Minä olen kotona.', 'Minä menen kotiin.'] },
+      answer: { ...answer, lang: 'fi' as const, display: 'Minä olen kotona.', examples: [{ standard: 'Minä olen kotona.', spoken: 'Mä oon kotona.', regional: null, gloss: 'I am at home.' }] },
+    }
+    expect(sayTarget(card, false, 'standard')).toBeNull()
+    expect(sayTarget(card, false, 'spoken')).toBeNull()
+    expect(sayTarget(card, true, 'standard')).toEqual({ text: 'Mä oon kotona.', lang: 'fi' })
+    expect(sayTarget(card, true, 'spoken')).toEqual({ text: 'Mä oon kotona.', lang: 'fi' })
+  })
 })
 
 describe('REQ-005 the object decision tree', () => {

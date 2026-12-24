@@ -13,6 +13,8 @@ export const hasSpoken = (card: Card) => card.answer.examples.some((e) => e.spok
 export function sayTarget({ mode, track, prompt, answer }: Card, revealed: boolean, register: Register): Sound | null {
   // Each line of a conversation has its own buttons.
   if (prompt.turns) return null
+  // A listening card with its own spoken clip never leaks it before reveal, and replays it after reveal.
+  if (prompt.audio) return revealed ? { text: prompt.audio, lang: track } : null
   // `*form*` marks are for the eye.
   const question = splitForms(prompt.text).map((part) => part.text).join('')
   const gaps = question.split('___')

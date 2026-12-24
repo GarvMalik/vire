@@ -18,14 +18,15 @@ export function Listen({ card, busy, onUnplayable }: { card: StudyCard; busy: bo
   const [unplayable, setUnplayable] = useState(false)
   const asked = useRef(false)
 
+  const target = card.prompt.audio ?? card.answer.display
   const say = useCallback(
     async (rate: Rate) => {
-      const outcome = await play(card.answer.display, card.track, rate, { exact: true, region: card.region ?? undefined })
+      const outcome = await play(target, card.track, rate, { exact: true, region: card.region ?? undefined })
       if (outcome === 'none') setUnplayable(true)
       else if (outcome === 'blocked' || outcome === 'unreachable') setState(outcome)
       else if (outcome === 'playing') setState('quiet')
     },
-    [play, card.answer.display, card.track, card.region],
+    [play, target, card.track, card.region],
   )
 
   useEffect(() => {

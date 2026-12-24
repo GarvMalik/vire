@@ -231,6 +231,41 @@ describe('the content check', () => {
     expect(run(spoken()).text).toContain('cards.0.prompt.text')
   })
 
+  it('R7.4.2 validates prompt.audio on listen cards and blocks pre-reveal leaks', () => {
+    const makeListen = (over: Partial<ContentNote['cards'][number]['prompt']> = {}, mode: ContentNote['cards'][number]['mode'] = 'listen') => (f: Fixture) => {
+      f.chapter.notes[0]!.cards[0] = {
+        mode,
+        prompt: {
+          lang: 'en',
+          instruction: 'Listen, and choose what you hear',
+          text: 'Which standard sentence matches what you hear?',
+          cue: null,
+          gloss: null,
+          audio: 'Kirja on pöydäl.',
+          options: ['Kirja on pöydällä.', 'Kirja oli pöydällä.', 'Kirja on pöydältä.'],
+          ...over,
+        },
+        answer: {
+          lang: 'fi',
+          display: 'Kirja on pöydällä.',
+          register: 'spoken',
+          accept: ['Kirja on pöydällä.'],
+          reject: [],
+          lemma: null,
+          features: null,
+          form: null,
+          note: null,
+          examples: [example],
+        },
+      }
+    }
+    expect(run(makeListen()).text).toBe('')
+    expect(run(makeListen({ audio: 'Kirja on blorf.' })).text).toContain('“blorf”')
+    expect(run(makeListen({ text: 'You hear Kirja on pöydäl. here.' })).text).toContain('the spoken clip is visible')
+    expect(run(makeListen({ audio: 'Kirja on *pöydäl*.' })).text).toContain('shown as it is')
+    expect(run(makeListen({}, 'decide')).text).toContain('only a listening card')
+  })
+
   it.each([
     ['<script>alert(1)</script>', 'not a'],
     ['<path d="M0 0" onload="x()" />', 'onload is not allowed'],

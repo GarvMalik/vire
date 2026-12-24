@@ -195,7 +195,7 @@ function Review({ drill }: { drill: string | null }) {
             <div className="mt-4 flex flex-wrap items-center gap-4">
               {sound && (
                 <span data-say-scope>
-                  <PlayButtons text={sound.text} lang={sound.lang} name={register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
+                  <PlayButtons text={sound.text} lang={sound.lang} name={card.prompt.audio ? 'the recording' : register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
                 </span>
               )}
               {sound && sentence && sentence !== sound.text && (

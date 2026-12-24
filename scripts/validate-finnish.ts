@@ -347,9 +347,13 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
     n.cards.forEach((card, i) => {
       const path = `${at}.cards.${i}`
       const { prompt, answer, mode } = card
-      unmarked(file, path, [prompt.instruction, prompt.cue, prompt.options, answer.display, answer.accept, asDrawn(answer.examples)])
-      const heard = new Set(answer.examples.flatMap((e) => words(e.spoken ?? '')).map(lower))
+      unmarked(file, path, [prompt.instruction, prompt.cue, prompt.options, prompt.audio, answer.display, answer.accept, asDrawn(answer.examples)])
+      const heard = new Set(answer.examples.flatMap((e) => [...words(e.spoken ?? ''), ...words(e.regional ?? '')]).map(lower))
       if (fi) prose(file, path, { prompt, note: answer.note, reject: answer.reject, form: answer.form, examples: answer.examples })
+      if (prompt.audio) {
+        if (mode !== 'listen') add(file, `${path}.prompt.audio`, 'only a listening card can have its own audio')
+        if (fi) check(file, `${path}.prompt.audio`, words(prompt.audio), loose || answer.register === 'spoken', heard)
+      }
       if (prompt.lang === 'fi') {
         // The sentence shown to be written out is speech, held against its pair in `registerCard`. So is one with a gap for a spoken word.
         check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' ? answer.register === 'standard' : answer.register === 'spoken'), heard)
@@ -360,7 +364,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       }
       if (answer.lang === 'fi') {
         for (const text of [answer.display, ...answer.accept]) check(file, `${path}.answer`, words(text), loose || answer.register === 'spoken', heard)
-        for (const text of prompt.options ?? []) check(file, `${path}.prompt.options`, words(text), loose)
+        for (const text of prompt.options ?? []) check(file, `${path}.prompt.options`, words(text), loose || answer.register === 'spoken', heard)
         if (answer.lemma) check(file, `${path}.answer.lemma`, words(answer.lemma), loose)
       }
       if (fi && answer.note?.contrast) {
@@ -381,6 +385,10 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         if (shows !== undefined && lower(shows) !== lower(n.lemma)) add(file, `${path}.prompt.picture`, `the picture shows ${shows}, not this word`, n.lemma)
       }
       const shown = [prompt.text, prompt.cue, prompt.gloss, prompt.picture?.alt, ...(prompt.turns ?? []).flatMap((t) => [t.standard, t.spoken])].map((text) => ` ${plain(text ?? '')} `)
+      if (prompt.audio) {
+        const clip = plain(prompt.audio)
+        if (shown.some((s) => s.includes(` ${clip} `))) add(file, `${path}.prompt`, 'the spoken clip is visible in the prompt, cue or gloss', prompt.audio)
+      }
       for (const form of new Set(accepted)) {
         const seen = (text: string) => shown.some((s) => s.includes(` ${text} `))
         // A choice may be named in its question, as long as the others are named too.

@@ -65,6 +65,8 @@ export const CardPrompt = z.object({
   turns: z.array(Turn).max(3).optional(),
   /** A picture that is itself the question (REQ-029). `alt` says in English what it shows, and never the Finnish word. */
   picture: z.object({ name: PictureName, alt: line }).optional(),
+  /** What is spoken aloud on a `listen` card when it differs from `answer.display`. Never shown before reveal (REQ-006). */
+  audio: line.optional(),
 })
 export type CardPrompt = z.infer<typeof CardPrompt>
 

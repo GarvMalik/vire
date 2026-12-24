@@ -53,6 +53,14 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
         </div>
         {card.picture && !card.prompt.picture && <Picture name={card.picture} />}
       </div>
+      {card.prompt.audio && card.prompt.audio !== answer.display && (
+        <div className="mt-4">
+          <p className="type-data text-ink-subtle">You heard</p>
+          <p lang={card.track} className="type-reading">
+            {card.prompt.audio}
+          </p>
+        </div>
+      )}
       {card.mode === 'register' && others.length > 0 && (
         <div className="mt-4">
           <p className="type-data text-ink-subtle">Also accepted</p>

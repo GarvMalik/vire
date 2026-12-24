@@ -250,11 +250,13 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
   if (mode === 'register') return registerCard(draft, note, fi)
   if (mode === 'upgrade') return upgradeCard(draft, note, fi)
   const get = (name: string) => draft.own.find((l) => l.head === name)?.rest
-  const known = new Set(['no', 'rule', 'vs', 'form', 'lemma', 'features', 'is', 'instruction', 'ex', 'reg', 'options', 'lang', 'to', 'picture'])
+  const known = new Set(['no', 'rule', 'vs', 'form', 'lemma', 'features', 'is', 'instruction', 'ex', 'reg', 'options', 'lang', 'to', 'picture', 'audio'])
   for (const l of draft.own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a card`)
 
   const picture = pictured(get('picture'))
   if (picture && (!fi || mode !== 'typed')) throw new ComposeError('only a typed Finnish card can ask with a picture')
+  const audio = orNull(get('audio'))
+  if (audio && mode !== 'listen') throw new ComposeError('only a listen card can have "audio:"')
   const text = orNull(parts[0]) ?? note.lemma
   const accept = (parts[1] ?? '').split(' / ').map((a) => a.trim()).filter((a) => a !== '')
   const display = accept[0]
@@ -297,7 +299,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
       : mode === 'typed'
       ? spoken ? 'Type the spoken form' : 'Type the missing form'
       : mode === 'listen'
-        ? 'Listen, and choose the word you hear'
+        ? audio ? 'Listen, and choose what you hear' : 'Listen, and choose the word you hear'
         : text === note.lemma ? 'What does this mean, and how is it used?' : 'What does this mean?')
   const options = get('options')?.split(/;\s+/u)
   // A decide or listen card carries its gloss only when written: it could give the answer away.
@@ -315,7 +317,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
     note: note_,
     examples,
   }
-  return { mode, prompt: { lang: promptLang, instruction, text, cue, gloss, ...(options ? { options } : {}), ...(picture ? { picture } : {}) }, answer }
+  return { mode, prompt: { lang: promptLang, instruction, text, cue, gloss, ...(options ? { options } : {}), ...(picture ? { picture } : {}), ...(audio ? { audio } : {}) }, answer }
 }
 
 function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: FinnishAnalyzer, errors: string[]): Note[] {

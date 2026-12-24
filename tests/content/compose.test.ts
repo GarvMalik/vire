@@ -86,6 +86,21 @@ describe('REQ-026 the course as it is written', () => {
     expect(compose(`${huivi}> flip\npicture: huivi`).errors[0]).toContain('only a typed Finnish card')
   })
 
+  it('R7.4.2 composes optional audio: on listen cards only and omits it elsewhere', () => {
+    const [withAudio] = compose(
+      `${talo}> listen | Which standard sentence matches what you hear? | Asun talossa.\nlang: en\naudio: Mä asun talossa.\noptions: Asun talossa.; Asuin talossa.; Asut talossa.`,
+    ).notes[0]?.cards ?? []
+    expect(withAudio?.prompt).toMatchObject({
+      instruction: 'Listen, and choose what you hear',
+      audio: 'Mä asun talossa.',
+      options: ['Asun talossa.', 'Asuin talossa.', 'Asut talossa.'],
+    })
+    const [plainListen] = compose(`${talo}> listen | Which word is it? | talo\nlang: en\noptions: talo; palo; tulo`).notes[0]?.cards ?? []
+    expect('audio' in (plainListen?.prompt ?? {})).toBe(false)
+    expect(plainListen?.prompt.instruction).toBe('Listen, and choose the word you hear')
+    expect(compose(`${talo}> flip\naudio: Mä asun talossa.`).errors[0]).toContain('only a listen card')
+  })
+
   it('REQ-022 R7.2.4 only a person, or an early AI reading, makes an item reviewed, and no reader lifts a doubt', () => {
     const status = (readers: ReadersOf, body = `${talo}> flip`) => compose(body, readers).notes.map((n) => [n.reviewStatus, n.doubt, n.detail.readBy])[0]
     expect(status(by())).toEqual(['needs-review', null, undefined])
