@@ -89,7 +89,12 @@ export function Build({ chapterId, build, next, focus = false }: { chapterId: st
 
   const right = check?.right ?? false
   const whole = missing(build, placed) === null
-  const built = sentenceOf(build, placed.map((p) => p.piece), (i) => placed.find((p) => p.piece === i)?.form?.trim() ?? build.pieces[i]?.text ?? '')
+  // A right form is written as it is listed, whatever its capitals and marks. A wrong one stays as it was typed.
+  const formOf = (i: number) => {
+    const found = check?.forms.find((f) => f.piece === i)?.check
+    return (found?.verdict === 'match' ? found.matched : null) ?? placed.find((p) => p.piece === i)?.form?.trim() ?? build.pieces[i]?.text ?? ''
+  }
+  const built = sentenceOf(build, placed.map((p) => p.piece), formOf)
 
   return (
     // The controls inside take the focus; this only listens to what they let through.
@@ -150,6 +155,10 @@ export function Build({ chapterId, build, next, focus = false }: { chapterId: st
               ),
             )}
           </div>
+          {/* The focus stays on the line when a piece is placed or goes back, so its words are said here. */}
+          <p aria-live="polite" lang="fi" className="sr-only">
+            {placed.map(({ piece, form }) => form?.trim() || label(piece)).join(' ')}
+          </p>
           <div role="group" aria-label="Pieces" className="mt-4 flex flex-wrap gap-3">
             {shown.map((piece, i) =>
               placed.some((p) => p.piece === piece) ? null : (

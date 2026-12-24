@@ -34,7 +34,13 @@ export function useReview(drill: string | null = null) {
 
   const load = useCallback(async (notice?: Notice) => {
     const result = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
-    if (result.ok && !notice && parked && canResume(parked, result.data)) dispatch({ type: 'resumed', kept: parked, view: result.data })
+    const kept = parked
+    if (result.ok && !notice && kept?.card && canResume(kept, result.data)) {
+      // It may have been edited, suspended or deleted on the page of the rule, or in another tab.
+      const card = await call(() => studyApi.getCard({ data: { cardId: kept.card?.id ?? '' } }))
+      if (card.ok) dispatch({ type: 'resumed', kept, view: result.data, card: card.data })
+      else dispatch({ type: 'loaded', view: result.data })
+    }
     else if (result.ok) dispatch(notice ? { type: 'loaded', view: result.data, notice } : { type: 'loaded', view: result.data })
     else dispatch({ type: 'loadFailed', error: result.error })
   }, [drill])
@@ -345,8 +351,9 @@ export function useReview(drill: string | null = null) {
     /** Ends the step where it stands: the corrected answer, or the new sentence after it. */
     skip: () => (latest.current.status === 'ready' && latest.current.miss?.extra ? apply({ type: 'next' }) : step({ type: 'finish', retryText: null })),
     /** Keeps the panel for the way back from the rule. */
-    readRule: () => {
-      if (canPark(latest.current)) parked = latest.current
+    readRule: (draft: string) => {
+      const now = latest.current
+      if (canPark(now) && now.miss) parked = { ...now, miss: { ...now.miss, draft } }
     },
     override: () => step({ type: 'override' }),
     suspend: () => step({ type: 'suspend' }),

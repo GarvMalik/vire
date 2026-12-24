@@ -1,4 +1,4 @@
-import { Link } from '@tanstack/react-router'
+import { Link, useRouter } from '@tanstack/react-router'
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Example } from '~/lib/shared/card'
 import type { ChapterView } from '~/lib/shared/library'
@@ -34,6 +34,30 @@ function Row({ note, className = '', children }: { note?: ReactNode; className?:
   )
 }
 
+function show(id: string) {
+  const target = document.getElementById(id)
+  target?.scrollIntoView()
+  target?.focus({ preventScroll: true })
+}
+
+/** A link to a place on this page. It takes the place of the present address, so that "Back" still leads to the page before. */
+function Jump({ to, children }: { to: string; children: string }) {
+  const router = useRouter()
+  return (
+    <a
+      href={`#${to}`}
+      onClick={(event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+        event.preventDefault()
+        void router.navigate({ to: '.', hash: to, replace: true }).then(() => show(to))
+      }}
+      className="block py-1 type-ui text-ink-muted underline-offset-4 pointer-fine:hover:underline"
+    >
+      {children}
+    </a>
+  )
+}
+
 /** A page of a grammar book: the asymmetrical grid of DESIGN.md 3. */
 export function ChapterScreen({ id }: { id: string }) {
   const { state, retry, set, reload } = useLoad(id, () => libraryApi.getChapter({ data: { id } }))
@@ -64,9 +88,7 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
   // A link to a section arrives before the chapter does.
   useEffect(() => {
     if (!/^#(section-\d+|build)$/.test(window.location.hash)) return
-    const target = document.getElementById(window.location.hash.slice(1))
-    target?.scrollIntoView()
-    target?.focus({ preventScroll: true })
+    show(window.location.hash.slice(1))
   }, [])
 
   return (
@@ -80,16 +102,12 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
                 <ul>
                   {body.sections.map((section, i) => (
                     <li key={i}>
-                      <a href={`#section-${i + 1}`} className="block py-1 type-ui text-ink-muted underline-offset-4 pointer-fine:hover:underline">
-                        {section.heading}
-                      </a>
+                      <Jump to={`section-${i + 1}`}>{section.heading}</Jump>
                     </li>
                   ))}
                   {builds.length > 0 && (
                     <li>
-                      <a href="#build" className="block py-1 type-ui text-ink-muted underline-offset-4 pointer-fine:hover:underline">
-                        {BUILD_HEADING}
-                      </a>
+                      <Jump to="build">{BUILD_HEADING}</Jump>
                     </li>
                   )}
                 </ul>

@@ -17,7 +17,7 @@ import type { Practice } from '../lib/shared/practice'
 import { DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { LEARN_AHEAD_MS, Settings } from '../lib/shared/scheduling'
-import {
+import { CardInput,
   ContrastInput,
   EditCardInput,
   GradeInput,
@@ -643,6 +643,18 @@ export function undoGrade(db: Db, input: UndoInput, now: number): Promise<Result
       }),
     )
     return outcome.ok ? ok(await view(db.orm, outcome.data, now)) : outcome
+  })
+}
+
+/** A card as it is now, for a panel that was left and comes back. Reads only. */
+export function getCard(db: Db, input: { cardId: string }, now: number): Promise<Result<StudyCard>> {
+  return guard(async () => {
+    const parsed = CardInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const card = await repo.getCard(db.orm, parsed.data.cardId)
+    if (!card || card.deletedAt !== null || card.noteDeletedAt !== null || card.suspendedAt !== null) return fail('not_found', 'That card is no longer there.')
+    const { scheduler } = await schedulerFor(db.orm)
+    return ok(await studyCard(db.orm, scheduler, card.id, now))
   })
 }
 

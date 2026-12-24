@@ -6,7 +6,7 @@
 import { createServerFn } from '@tanstack/react-start'
 import type { Settings } from '~/lib/shared/scheduling'
 import type { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import type { CheckInput, ContrastInput, EditCardInput, GradeInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import type { CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { unchecked } from './server-fn.server'
 import * as handlers from './study-handlers.server'
 
@@ -17,6 +17,9 @@ export const startSession = createServerFn({ method: 'POST' })
 export const getSession = createServerFn({ method: 'GET' })
   .validator(unchecked<typeof SessionInput>)
   .handler(handlers.getSession)
+export const getCard = createServerFn({ method: 'GET' })
+  .validator(unchecked<typeof CardInput>)
+  .handler(handlers.getCard)
 export const checkAnswer = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof CheckInput>)
   .handler(handlers.checkAnswer)

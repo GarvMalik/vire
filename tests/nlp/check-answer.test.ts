@@ -25,12 +25,12 @@ describe('REQ-010 traps', () => {
     expect(verdict(card('on', 'olla', now), 'onhan')).toBe('mismatch')
     const how = { MOOD: 'E-infinitive', SIJAMUOTO: 'keinonto' }
     expect(verdict(card('juosten', 'juosta', how), 'juostessa')).toBe('mismatch')
-    expect(checkAnswer(card('juosten', 'juosta', how), 'juostessa', analyzer).reason).toBe('*juostessa* is the inessive E infinitive of *juosta*. The card asks for the instructive E infinitive.')
+    expect(checkAnswer(card('juosten', 'juosta', how), 'juostessa', analyzer).reason).toBe('*juostessa* is the inessive E infinitive of *juosta*. What is asked for is the instructive E infinitive.')
   })
 
   it('REQ-010 the form after the negative verb is not called an imperative', () => {
     const { reason } = checkAnswer(card('mene', 'mennä', { NEGATIVE: 'both', TENSE: 'present_simple' }), 'menen', analyzer)
-    expect(reason).toBe('*menen* is the first person singular present of *mennä*. The card asks for the form that follows the negative verb.')
+    expect(reason).toBe('*menen* is the first person singular present of *mennä*. What is asked for is the form that follows the negative verb.')
   })
 
   it('REQ-010 ovea and ovia', () => {
@@ -38,7 +38,7 @@ describe('REQ-010 traps', () => {
     expect(verdict(answer, 'Ovea.')).toBe('match')
     const wrong = checkAnswer(answer, 'ovia', analyzer)
     expect(wrong.verdict).toBe('mismatch')
-    expect(wrong.reason).toBe('*ovia* is the plural partitive of *ovi*. The card asks for the singular partitive.')
+    expect(wrong.reason).toBe('*ovia* is the plural partitive of *ovi*. What is asked for is the singular partitive.')
   })
 
   it('REQ-010 tapaan and tavaan, and a rejected form wins over the analyser', () => {
@@ -124,7 +124,7 @@ describe('REQ-010 spoken rules', () => {
 
   it('REQ-011 the basic form of a verb is called that, and not the passive it also looks like', () => {
     const answer = card('leikkaan', 'leikata', { PERSON: '1', NUMBER: 'singular', TENSE: 'present_simple', MOOD: 'indicative' })
-    expect(checkAnswer(answer, 'leikata', analyzer).reason).toMatch(/^\*leikata\* is the basic form\. The card asks for the first person singular present/u)
+    expect(checkAnswer(answer, 'leikata', analyzer).reason).toMatch(/^\*leikata\* is the basic form\. What is asked for is the first person singular present/u)
   })
 
   it('REQ-011 another word in its basic form is not explained as a form of itself', () => {

@@ -47,6 +47,8 @@ export type Miss = {
   retry: { status: 'checking' } | { status: 'mismatch'; reason: string | null } | null
   /** The section that explains the rule, and sentences to practise it. Null after a slip, and where the course does not say. */
   help: RuleHelp | null
+  /** The corrected answer as far as it was typed when the reader left for the rule. */
+  draft: string
   /** The corrected answer is saved, and a new sentence with the same rule is on screen (R7.3.4). */
   extra: boolean
 }
@@ -95,7 +97,7 @@ export type Action =
   | { type: 'finish'; retryText: string | null }
   | { type: 'finished' }
   | { type: 'next' }
-  | { type: 'resumed'; kept: Ready; view: SessionView }
+  | { type: 'resumed'; kept: Ready; view: SessionView; card: StudyCard }
   | { type: 'override' }
   | { type: 'overridden'; view: SessionView }
   | { type: 'suspend' }
@@ -222,7 +224,13 @@ function moveOn(state: Ready): Ready {
 export function reduce(state: ReviewState, action: Action): ReviewState {
   if (action.type === 'load') return { status: 'loading' }
   if (action.type === 'loaded') return present(action.view, state.status === 'ready' ? state.turn + 1 : 1, action.notice ?? null)
-  if (action.type === 'resumed') return { ...action.kept, view: action.view, turn: state.status === 'ready' ? state.turn + 1 : 1 }
+  if (action.type === 'resumed') {
+    const back: Ready = { ...action.kept, view: action.view, turn: state.status === 'ready' ? state.turn + 1 : 1 }
+    if (action.card.version === back.card?.version) return back
+    // The card was edited meanwhile. What was said about the answer was said about the old one.
+    const typed = back.typed?.check ? { ...back.typed, check: { ...back.typed.check, reason: null, comparison: null } } : back.typed
+    return { ...(reduce({ ...back, typed }, { type: 'edited', card: action.card }) as Ready), notice: back.notice }
+  }
   if (action.type === 'loadFailed') return { status: 'error', message: action.error.message }
   if (state.status !== 'ready') return state
 
@@ -279,7 +287,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
     case 'gradeSaved': {
       if (state.pending?.input.attemptId !== action.attemptId) return state
       if (state.pending.drawer) {
-        const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null, help: null, extra: false }
+        const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null, help: null, draft: '', extra: false }
         return { ...state, view: action.view, card: raised(state.card, 1), pending: null, queued: null, notice: null, miss }
       }
       const shown = state.card

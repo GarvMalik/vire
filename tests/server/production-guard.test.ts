@@ -25,7 +25,7 @@ const POSTS = [
   'memoryReset', 'cleanSeedReset', 'enterRecovery', 'exitRecovery', 'promoteSnapshot',
 ]
 const GETS = [
-  'getToday', 'getSession', 'getSettings',
+  'getToday', 'getSession', 'getCard', 'getSettings',
   'listCollections', 'getChapter', 'getPack', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
   'getMemoryStats', 'getLifetimeMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
   'getAccess', 'listProfiles', 'listSnapshots', 'getRecoveryState',

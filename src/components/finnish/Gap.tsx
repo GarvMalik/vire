@@ -69,10 +69,16 @@ export function Gap({ chapterId, exercise, cardId = null, next = null, focus = f
       ) : (
         <form onSubmit={(e) => void submit(e)} className="mt-3">
           <label htmlFor={id} className="mb-1 block type-ui">
-            The form of{' '}
-            <span lang="fi" className="font-semibold">
-              {prompt.cue}
-            </span>
+            {prompt.cue ? (
+              <>
+                The form of{' '}
+                <span lang="fi" className="font-semibold">
+                  {prompt.cue}
+                </span>
+              </>
+            ) : (
+              prompt.instruction
+            )}
           </label>
           <input
             ref={field}

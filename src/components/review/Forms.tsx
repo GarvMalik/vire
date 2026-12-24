@@ -22,11 +22,14 @@ export function Forms({ text, lang, italic = true }: { text: string; lang: Track
   })
 }
 
+/** No Finnish form in the course comes near this. What is longer was typed, and has to break to stay on the page. */
+const LONGEST_WORD = 30
+
 function Whole({ text }: { text: string }) {
   return text.split(' ').map((word, i) => (
     <Fragment key={i}>
       {i > 0 && ' '}
-      <span className="whitespace-nowrap">{word}</span>
+      <span className={word.length > LONGEST_WORD ? undefined : 'whitespace-nowrap'}>{word}</span>
     </Fragment>
   ))
 }

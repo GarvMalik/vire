@@ -1,6 +1,6 @@
-# Phase 7.3: plan for approval
+# Phase 7.3: plan, approved for parts A to D
 
-Written on 2026-12-24 against `main` at `545d84b`. Nothing in this plan has been built. Requirement ids are those of `docs/PHASE_7_BRIEF.md`.
+Written on 2026-12-24 against `main` at `545d84b`. Parts A to D were approved and built the same day; part E is not started. The table below says how things stood before. Requirement ids are those of `docs/PHASE_7_BRIEF.md`.
 
 **Goal:** you make whole Finnish sentences and not only fill gaps, and a mistake leads to a new sentence with the same rule.
 

@@ -123,4 +123,30 @@ describe('R7.3.4 help with a rule', () => {
     unwrap(await service.chooseCause(db, { sessionId: missed.session.sessionId, attemptId: missed.attemptId, cause: 'gap', replacementId: randomUUID() }, at(1, 10, 5)))
     expect(await kept()).toBe(before)
   })
+
+  it('R7.3.4 the 14 days end on the millisecond', async () => {
+    const { db, cards } = await course()
+    const typed = cards('typed')
+    await miss(db, typed[0]!, 1)
+    await miss(db, typed[1]!, 2)
+    const { session } = await miss(db, typed[2]!, 8)
+    const [{ id }] = (await rows<{ id: string }>(db, 'SELECT attempt_id AS id FROM review_logs ORDER BY reviewed_at DESC LIMIT 1')) as [{ id: string }]
+    const again = async (now: number) => unwrap(await service.chooseCause(db, { sessionId: session.sessionId, attemptId: id, cause: 'gap', replacementId: randomUUID() }, now)).help?.drill.length ?? 0
+    const first = at(1, 10, 1)
+    expect(await again(first + 14 * 86_400_000)).toBeGreaterThan(0)
+    expect(await again(first + 14 * 86_400_000 + 1)).toBe(0)
+  })
+
+  it('R7.3.4 REQ-007 reads one card as it is now, and none that is deleted or suspended', async () => {
+    const { db, cards } = await course()
+    const [one] = cards('typed') as [string]
+    const before = await rows(db, 'SELECT * FROM cards ORDER BY id')
+    expect(unwrap(await service.getCard(db, { cardId: one }, at(1))).id).toBe(one)
+    expect(await rows(db, 'SELECT * FROM cards ORDER BY id')).toEqual(before)
+    await rows(db, `UPDATE cards SET suspended_at = 1 WHERE id = '${one}'`)
+    expect(await service.getCard(db, { cardId: one }, at(1))).toMatchObject({ ok: false, error: { code: 'not_found' } })
+    await rows(db, `UPDATE cards SET suspended_at = NULL, deleted_at = 1 WHERE id = '${one}'`)
+    expect(await service.getCard(db, { cardId: one }, at(1))).toMatchObject({ ok: false, error: { code: 'not_found' } })
+    expect(await service.getCard(db, { cardId: 'x' }, at(1))).toMatchObject({ ok: false, error: { code: 'invalid' } })
+  })
 })

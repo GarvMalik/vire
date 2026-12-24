@@ -93,6 +93,25 @@ test.describe('by touch', () => {
   })
 })
 
+test('R7.3.1 REQ-017 the right form is written as it is listed, each piece is said, and a long word stays on a phone', async ({ page, part }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await open(page, await part(PART), DECISION)
+  await pieces(page).first().focus()
+  for (const word of ['emme', 'myy']) await page.keyboard.press(await key(page, word))
+  await expect(builder(page).locator('[aria-live=polite]')).toHaveText('emme myy')
+  await page.keyboard.press(await key(page, 'asunto'))
+  const field = builder(page).getByRole('textbox', { name: 'The form of asunto' })
+  await field.fill('a'.repeat(90))
+  await page.keyboard.press(await key(page, 'vielä'))
+  await page.keyboard.press('Enter')
+  await expect(status(page)).toContainText('is not the form that fits here')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0)
+  await field.fill('ASUNTOA.')
+  await page.keyboard.press('Enter')
+  await expect(answer(page)).toContainText('Emme myy asuntoa vielä.')
+  await expect(answer(page)).not.toContainText('ASUNTOA')
+})
+
 for (const colorScheme of ['light', 'dark'] as const) {
   test(`REQ-025 the sentence builder is clean in every state: ${colorScheme}`, async ({ page, part }) => {
     await page.emulateMedia({ colorScheme })

@@ -24,7 +24,7 @@ export type DrawerActions = {
   chooseCause: (cause: Cause) => void
   correct: (text: string) => Promise<void>
   skip: () => void
-  readRule: () => void
+  readRule: (draft: string) => void
   override: () => void
   edit: () => void
   suspend: () => void
@@ -201,7 +201,7 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
                 params={{ id: miss.help.chapterId }}
                 hash={`section-${miss.help.section}`}
                 // Another tab leaves this one as it is.
-                onClick={(event) => !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && actions.readRule()}
+                onClick={(event) => !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && actions.readRule(field.current?.value ?? '')}
                 className={BUTTON.quiet}
               >
                 Read the rule: {miss.help.heading}
@@ -280,12 +280,14 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
   )
 }
 
-/** A new sentence with the same rule, and a few more where the rule was missed often (R7.3.4). */
+/** A new sentence from the section of the rule, and a few more where that section was missed often (R7.3.4). */
 function Extra({ help, onEnd }: { help: RuleHelp; onEnd: () => void }) {
   const [drilling, setDrilling] = useState(false)
   const id = useId()
   const end = { label: 'Next card', go: onEnd }
   const top = useRef<HTMLElement>(null)
+  // The answer may have been picked with a digit, and a second press of it is not meant for this field.
+  useEffect(restDigits, [])
   // The field has the focus by now. On a phone its sentence has to be in sight as well, and the button under it.
   useEffect(() => {
     top.current?.scrollIntoView({ block: 'start' })
@@ -293,12 +295,12 @@ function Extra({ help, onEnd }: { help: RuleHelp; onEnd: () => void }) {
   return (
     <section ref={top} aria-labelledby={id}>
       <h3 id={id} className="mb-3 type-ui">
-        {drilling ? 'Practise this rule' : 'The same rule in a new sentence'}
+        {drilling ? 'Practise this rule' : 'A new sentence from the same section'}
       </h3>
       <PracticeRun key={drilling ? 'drill' : 'one'} chapterId={help.chapterId} items={drilling ? help.drill : help.next ? [help.next] : []} end={end} focus />
       {help.drill.length > 0 && !drilling && (
         <div className="mt-6 border-t border-border pt-4">
-          <p className="type-body">You missed several cards with this rule in the last two weeks.</p>
+          <p className="type-body">You missed several cards from this section in the last two weeks.</p>
           <Button variant="secondary" className="mt-3" onClick={() => setDrilling(true)}>
             Practise this rule
           </Button>
@@ -310,8 +312,8 @@ function Extra({ help, onEnd }: { help: RuleHelp; onEnd: () => void }) {
 
 /** The answer once more: typed, or picked again where the card gives choices. */
 function Again({ state, field, busy, onAnswer }: { state: Ready; field: RefObject<HTMLInputElement | null>; busy: boolean; onAnswer: (text: string) => void }) {
-  const [text, setText] = useState('')
-  const [fresh, setFresh] = useState(true)
+  const [text, setText] = useState(state.miss?.draft ?? '')
+  const [fresh, setFresh] = useState(text === '')
   const id = useId()
   const { card, miss, options } = state
   if (!card || !miss) return null

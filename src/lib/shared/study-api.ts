@@ -16,6 +16,8 @@ export interface StudyApi {
   startContrast(args: { data: { setId: string } }): Promise<Result<SessionView>>
   swapCard(args: { data: { sessionId: string; cardId: string } }): Promise<Result<SessionView>>
   getSession(args: { data: { sessionId: string } }): Promise<Result<SessionView>>
+  /** One card as it is now. `not_found` once it is deleted or suspended. */
+  getCard(args: { data: { cardId: string } }): Promise<Result<StudyCard>>
   checkAnswer(args: { data: { cardId: string; text: string } }): Promise<Result<AnswerCheck>>
   gradeCard(args: { data: GradeInput }): Promise<Result<SessionView>>
   /** Undoing the same attempt again changes nothing and succeeds. */

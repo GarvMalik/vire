@@ -90,6 +90,8 @@ export const SHORTCUTS: { keys: string[]; action: string; single: boolean }[] = 
   { keys: ['1', '2'], action: 'A slip, or unsure of the rule, after Again', single: true },
   { keys: ['1', '2', '3', '4'], action: 'Again, Hard, Good, Easy', single: true },
   { keys: ['1', '2'], action: 'Yes or no in the decision tree', single: true },
+  { keys: ['1', '…', '9'], action: 'Put a piece into a sentence you build', single: true },
+  { keys: ['Backspace'], action: 'Take the last piece back', single: false },
   { keys: ['Z'], action: 'Undo the last grade', single: true },
   { keys: ['Cmd or Ctrl + Z'], action: 'Undo the last grade', single: false },
   { keys: ['E'], action: 'Edit this card', single: true },

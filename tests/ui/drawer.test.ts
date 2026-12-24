@@ -212,10 +212,20 @@ describe('R7.3.4 a new sentence after a gap in the rule', () => {
     expect(canResume(kept, after)).toBe(true)
     expect(canResume(kept, { ...after, lastAttemptId: 'later' })).toBe(false)
     expect(canResume(kept, { ...after, sessionId: 'other' })).toBe(false)
-    const back = reduce({ status: 'loading' }, { type: 'resumed', kept, view: after }) as Ready
+    const back = reduce({ status: 'loading' }, { type: 'resumed', kept, view: after, card: kept.card! }) as Ready
     expect(back.card?.id).toBe('a')
     expect(back.miss).toEqual(kept.miss)
     expect(back.typed?.text).toBe('x')
+  })
+
+  it('R7.3.4 REQ-007 a card that was edited meanwhile comes back as it is now, and what was said about the old answer is gone', () => {
+    const kept = run(...gap(help))
+    const now = { ...card('a'), version: kept.card!.version + 1, answer: { ...card('a').answer, display: 'uusi', accept: ['uusi'] } }
+    const back = reduce({ status: 'loading' }, { type: 'resumed', kept, view: after, card: now }) as Ready
+    expect(back.card).toMatchObject({ version: now.version, answer: { display: 'uusi' } })
+    expect(back.typed).toMatchObject({ text: 'x', check: { verdict: 'mismatch', reason: null, comparison: null } })
+    expect(back.miss).toEqual(kept.miss)
+    expect(back.notice).toEqual(kept.notice)
   })
 })
 

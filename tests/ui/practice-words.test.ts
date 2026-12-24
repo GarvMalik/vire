@@ -29,6 +29,10 @@ describe('REQ-035 words of the exercises', () => {
     expect(remarks(check({ knownOrder: false, otherwise: 'That says ‘x’.' }), placed)[1]).toBe('This order is Finnish, but it says something else. That says ‘x’.')
   })
 
+  it('REQ-035 shows an asterisk that was typed, and does not take it for a mark', () => {
+    expect(gapRemark(wrong(null), 'laul*oi*vat')).toBe('*laul∗oi∗vat* is not the form that fits here.')
+  })
+
   it('REQ-035 has no praise, and never calls Finnish order wrong', () => {
     const all = [gapRemark(wrong(null), 'x'), ...remarks(check({ knownOrder: false, forms: [{ piece: 1, check: wrong(null) }] }), placed), ...remarks(check({ knownOrder: false }), placed)].join(' ')
     expect(all).not.toMatch(/great|well done|good job|excellent|perfect|oops|incorrect|\bwrong\b/i)

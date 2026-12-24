@@ -20,6 +20,7 @@ export const unchecked = <S extends z.ZodType>(input: z.input<S>): z.input<S> =>
 const RECOVERY_ALLOWED_FNS = new Set([
   'getToday',
   'getSession',
+  'getCard',
   'getSettings',
   'listCollections',
   'getChapter',

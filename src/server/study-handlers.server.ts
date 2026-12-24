@@ -6,7 +6,7 @@ import { loadAnalyzer } from '~/lib/nlp/finnish-analyzer'
 import { fail, ok } from '~/lib/shared/result'
 import { Settings } from '~/lib/shared/scheduling'
 import { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import { CheckInput, ContrastInput, EditCardInput, GradeInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import { CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
@@ -15,6 +15,7 @@ export const startSession = handleNoInput('startSession', () => withDb((db, now)
 export const getSettings = handleNoInput('getSettings', () => withDb((db, now) => service.getSettings(db, null, now)))
 
 export const getSession = handle('getSession', SessionInput, (input) => withDb((db, now) => service.getSession(db, input, now)))
+export const getCard = handle('getCard', CardInput, (input) => withDb((db, now) => service.getCard(db, input, now)))
 export const gradeCard = handle('gradeCard', GradeInput, (input) => withDb((db, now) => service.gradeCard(db, input, now)))
 export const undoGrade = handle('undoGrade', UndoInput, (input) => withDb((db, now) => service.undoGrade(db, input, now)))
 export const editCard = handle('editCard', EditCardInput, (input) => withDb((db, now) => service.editCard(db, input, now)))

@@ -13,7 +13,8 @@ export function missing(build: BuildExercise, placed: BuiltSentence): string | n
 /** What is wrong with one form: its own reason, or what differs. */
 export function gapRemark(found: AnswerCheck, typed: string): string {
   const why = found.reason ?? found.comparison?.label ?? null
-  return `*${typed.trim()}* is not the form that fits here.${why ? ` ${why.charAt(0).toUpperCase()}${why.slice(1)}${/[.!?]$/u.test(why) ? '' : '.'}` : ''}`
+  // An asterisk would mark a form, so one that was typed is shown with its twin.
+  return `*${typed.trim().replaceAll('*', '∗')}* is not the form that fits here.${why ? ` ${why.charAt(0).toUpperCase()}${why.slice(1)}${/[.!?]$/u.test(why) ? '' : '.'}` : ''}`
 }
 
 /** One line for each thing that is not as expected: the forms, and then the order. */

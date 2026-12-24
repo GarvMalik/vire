@@ -1,9 +1,10 @@
 /** Journey (c), REQ-007 and REQ-008: a wrong answer, the drawer, the way on and every way back, then a card that keeps slipping. */
+import { existsSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import type { Page } from '@playwright/test'
 import { clean } from './clean'
-import { answer, answerWith, asked, choices, DAY, drawer, drawerField, expect, field, finished, grades, gradeSaved, gotoReady, isGrade, logs, openReview, PICKED, pressUntil, prompt, query, reveal, schedule, skip, start, test, undoButton, type App, type Card } from './helpers'
+import { answer, answerWith, asked, choices, createApp, DAY, drawer, drawerField, expect, field, finished, grades, gradeSaved, gotoReady, isGrade, logs, openReview, partOfCourse, PICKED, pressUntil, prompt, query, reveal, schedule, skip, start, test, undoButton, type App, type Card } from './helpers'
 
 type Step = { cause: string | null; kind: string | null; retry: string | null; ok: number | null; skipped: number; rating: number; slip: number; undone: number }
 const steps = (app: App) =>
@@ -380,7 +381,7 @@ test.describe('R7.3.4 after a gap in the rule', () => {
     await pressUntil(page, '2', () => expect(drawerField(page)).toBeVisible({ timeout: 100 }))
     return card
   }
-  const extra = (page: Page) => drawer(page).getByRole('region', { name: /^(The same rule in a new sentence|Practise this rule)$/ })
+  const extra = (page: Page) => drawer(page).getByRole('region', { name: /^(A new sentence from the same section|Practise this rule)$/ })
 
   test('R7.3.4 the same answer once more, then a new sentence of that rule, by keyboard, and nothing about it is kept', async ({ page, part }) => {
     const app = await decision(part)
@@ -441,6 +442,73 @@ test.describe('R7.3.4 after a gap in the rule', () => {
     await expect(drawer(page)).toHaveCount(0)
     expect((await asked(page, app)).id).toBe(card.id)
     expect(logs(app.dir).map((l) => l.undone)).toEqual([1])
+  })
+
+  test('R7.3.4 REQ-007 the way back keeps what was typed, after a link on the page too, and brings the card as it is now', async ({ page, part }) => {
+    await page.setViewportSize({ width: 1440, height: 900 })
+    const app = await decision(part)
+    await openReview(page, app.url)
+    const card = await unsure(page, app)
+    const { heading } = sectionOf(app, card.note)
+    const read = () => drawer(page).getByRole('link', { name: `Read the rule: ${heading}` }).click()
+    const back = () => page.getByRole('link', { name: 'Back', exact: true }).click()
+    await drawerField(page).fill('puoli')
+    await read()
+    await page.getByRole('navigation', { name: 'On this page' }).getByRole('link', { name: 'Build the sentence' }).click()
+    await expect(page).toHaveURL(/#build$/)
+    await expect(page.getByRole('heading', { name: 'Build the sentence' })).toBeFocused()
+    await back()
+    await expect(drawerField(page)).toHaveValue('puoli')
+
+    // Edited while the rule was open, as from another tab.
+    await read()
+    await expect(page.getByRole('heading', { name: heading })).toBeFocused()
+    const db = new DatabaseSync(join(app.dir, 'vire.db'))
+    db.prepare(`UPDATE cards SET version = version + 1, answer = json_set(answer, '$.display', 'muuttunut', '$.accept', json('["muuttunut"]')) WHERE id = ?`).run(card.id)
+    await back()
+    await expect(drawer(page).getByRole('region', { name: 'What was expected' })).toContainText('muuttunut')
+    await drawerField(page).fill('muuttunut')
+    await page.keyboard.press('Enter')
+    await expect(extra(page)).toBeVisible()
+
+    // Suspended meanwhile: the panel does not come back, and the review goes on.
+    await read()
+    await expect(page.getByRole('heading', { name: heading })).toBeFocused()
+    db.prepare('UPDATE cards SET suspended_at = 1 WHERE id = ?').run(card.id)
+    db.close()
+    await back()
+    await expect(prompt(page)).toBeVisible()
+    await expect(drawer(page)).toHaveCount(0)
+    expect(logs(app.dir)).toHaveLength(1)
+  })
+
+  test('REQ-015 the builder, the rule and the new sentence work when neither the browser nor the server can reach anything', async ({ page }) => {
+    const content = partOfCourse({ chapters: ['fi.object.decision'] })
+    const tried = join(content, 'tried.txt')
+    const app = await createApp(content, undefined, { env: { VIRE_E2E_TRIED: tried }, imports: ['./tests/e2e/no-network.ts'] })
+    try {
+      const outside: string[] = []
+      page.on('request', (r) => !r.url().startsWith(app.url) && outside.push(r.url()))
+      await page.route((url) => url.origin !== app.url, (route) => route.abort())
+      // The first thing that is asked of the database opens it, and that loads the content.
+      expect((await fetch(`${app.url}/export/csv`)).ok).toBe(true)
+      await decision(() => Promise.resolve(app))
+      await openReview(page, app.url)
+      const card = await unsure(page, app)
+      await drawerField(page).fill(card.accept[0]!)
+      await page.keyboard.press('Enter')
+      await expect(extra(page).getByRole('textbox')).toBeVisible()
+      await drawer(page).getByRole('link', { name: /^Read the rule/ }).click()
+      const builder = page.getByRole('region', { name: 'Build the sentence' })
+      await builder.getByRole('group', { name: 'Pieces' }).getByRole('button').first().click()
+      await builder.getByRole('button', { name: 'Show answer' }).click()
+      await expect(builder).toContainText('Emme myy asuntoa vielä.')
+      expect(outside).toEqual([])
+      expect(existsSync(tried)).toBe(false)
+    } finally {
+      await app.remove()
+      rmSync(content, { recursive: true, force: true })
+    }
   })
 
   for (const colorScheme of ['light', 'dark'] as const) {

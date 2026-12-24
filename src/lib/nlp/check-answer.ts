@@ -43,11 +43,11 @@ function explain(typed: Analysis[], lemma: string, features: Record<string, stri
   const wanted = describe(features)
   // *leikata* is also what follows *ei* in the passive, which is not what anyone who types it means.
   const basic = typed.find((a) => a.lemma === lemma && a.features.MOOD === 'A-infinitive' && given === lemma)
-  if (basic && wanted) return `*${given}* is the basic form. The card asks for the ${wanted}.`
+  if (basic && wanted) return `*${given}* is the basic form. What is asked for is the ${wanted}.`
   const same = typed.find((a) => a.lemma === lemma)
   if (same) {
     const got = describe(same.features)
-    if (got && wanted && got !== wanted) return `*${given}* is the ${got} of *${lemma}*. The card asks for the ${wanted}.`
+    if (got && wanted && got !== wanted) return `*${given}* is the ${got} of *${lemma}*. What is asked for is the ${wanted}.`
     return `*${given}* is a form of *${lemma}*, but not the one asked for.`
   }
   const other = typed[0]

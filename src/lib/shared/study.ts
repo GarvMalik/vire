@@ -88,6 +88,7 @@ export const SwapInput = z.object({ sessionId: id, cardId: id })
 /** Names the grade to take back, so that a repeated request cannot take back an earlier one too. */
 export const UndoInput = z.object({ sessionId: id, attemptId: id })
 export type UndoInput = z.infer<typeof UndoInput>
+export const CardInput = z.object({ cardId: id })
 export const CheckInput = z.object({ cardId: id, text: z.string().max(600) })
 export const GradeInput = z.object({
   sessionId: id,
