@@ -3,7 +3,7 @@ import { X } from 'lucide-react'
 import { useEffect, useLayoutEffect, useRef, useState, type ChangeEvent, type FormEvent, type Ref, type RefObject } from 'react'
 import type { Register } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
-import { Heard, Hush, PlayButtons, PlayerProvider } from '../audio/Play'
+import { Accent, Heard, Hush, PlayButtons, PlayerProvider } from '../audio/Play'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { restDigits, SETTLE_MS } from '../keys/rest'
 import { useOpenHelp } from '../shell/settings'
@@ -140,7 +140,8 @@ function Review({ drill }: { drill: string | null }) {
   })
 
   return (
-    // The sheet moves aside for the drawer, so that the card stays in view beside it.
+    <Accent value={card?.region ?? undefined}>
+    {/* The sheet moves aside for the drawer, so that the card stays in view beside it. */}
     <div className={`flex flex-1 flex-col ${ready?.miss ? 'lg:pr-drawer' : ''}`}>
     <main id="content" ref={sheet} tabIndex={-1} data-quiet-focus="sheet" aria-label="Study sheet" className={SHEET}>
       <h1 className="sr-only">Review</h1>
@@ -256,6 +257,7 @@ function Review({ drill }: { drill: string | null }) {
       {editing && card && <EditDialog card={card} onClose={() => setEditing(false)} onSaved={review.edited} />}
     </main>
     </div>
+    </Accent>
   )
 }
 

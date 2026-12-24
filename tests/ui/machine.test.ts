@@ -6,7 +6,7 @@ import { LEARN_AHEAD_MS } from '~/lib/shared/scheduling'
 const card = (id: string, mode: StudyCard['mode'] = 'flip', version = 0): StudyCard => ({
   id, noteId: id, version, mode, track: 'fi', collection: 'c', collectionAfterReveal: null, stage: 'acquisition',
   prompt: { lang: 'fi', instruction: 'i', text: id, cue: null, gloss: null },
-  answer: { lang: 'en', display: `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null,
+  answer: { lang: 'en', display: `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null, region: null,
   intervals: { 1: 1, 2: 2, 3: 3, 4: 4 },
 })
 const view = (current: StudyCard | null, upcoming: StudyCard | null, extra: Partial<SessionView> = {}): SessionView => ({

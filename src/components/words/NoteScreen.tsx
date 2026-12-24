@@ -3,7 +3,7 @@ import { useRef, useState, type ReactNode } from 'react'
 import { STUDY_MODES, type Track } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
 import type { NoteView } from '~/lib/shared/library'
-import { PlayButtons, PlayerProvider } from '../audio/Play'
+import { Accent, PlayButtons, PlayerProvider } from '../audio/Play'
 import { BringBack } from '../BringBack'
 import { call } from '../call'
 import { libraryApi } from '../library-client'
@@ -66,7 +66,11 @@ export function NoteScreen({ id, under }: { id: string; under: '/words' | '/deck
           <>
             {state.status === 'loading' && <Skeleton />}
             {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
-            {note && <Note note={note} onChange={set} onEdited={reload} onDeleted={() => setDeleted({ id: note.id, lemma: note.lemma })} />}
+            {note && (
+              <Accent value={note.detail.region}>
+                <Note note={note} onChange={set} onEdited={reload} onDeleted={() => setDeleted({ id: note.id, lemma: note.lemma })} />
+              </Accent>
+            )}
           </>
         )}
       </Page>

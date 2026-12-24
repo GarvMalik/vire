@@ -1,6 +1,8 @@
 import { Volume2 } from 'lucide-react'
 import { createContext, useContext, useEffect, type ReactNode } from 'react'
+import type { Rate } from '~/lib/shared/audio'
 import type { Track } from '~/lib/shared/card'
+import type { Region } from '~/lib/shared/content'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { Button } from '../ui/Button'
 import { usePlayer } from './player'
@@ -51,15 +53,20 @@ export function Hush({ when }: { when: unknown }) {
   return null
 }
 
+/** Where the item on show belongs. The buttons inside read it in that accent (R7.1.7). */
+export const Accent = createContext<Region | undefined>(undefined)
+
 /** Play and slow play, side by side. `name` says which passage, for a screen reader. */
 export function PlayButtons({ text, lang, name }: { text: string; lang: Track; name: string }) {
-  const { play: say } = useContext(Context)
+  const { play } = useContext(Context)
+  const region = useContext(Accent)
+  const say = (rate: Rate) => void play(text, lang, rate, { region })
   return (
     <span className="-ml-3 flex gap-1">
-      <Button data-say="normal" aria-label={`Play ${name}`} aria-keyshortcuts="A" onClick={() => void say(text, lang, 'normal')}>
+      <Button data-say="normal" aria-label={`Play ${name}`} aria-keyshortcuts="A" onClick={() => say('normal')}>
         <Volume2 size={18} strokeWidth={1.5} aria-hidden="true" />
       </Button>
-      <Button data-say="slow" aria-keyshortcuts="Shift+A" onClick={() => void say(text, lang, 'slow')}>
+      <Button data-say="slow" aria-keyshortcuts="Shift+A" onClick={() => say('slow')}>
         Slow<span className="sr-only">, play {name}</span>
       </Button>
     </span>

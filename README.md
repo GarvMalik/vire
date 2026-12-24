@@ -86,6 +86,8 @@ Open `.env` in a text editor, fill in only what you want to use, and start the a
 | Suggestions | `VIRE_AI_PROVIDER` (`anthropic`, `openai` or `google`) and that provider's key |
 | Cloud voices | `AZURE_SPEECH_KEY` and `AZURE_SPEECH_REGION`, or `ELEVENLABS_API_KEY` |
 
+English items are read in the accent they belong to, where a voice for it exists. To hear 30 test clips of the voices you have, run `pnpm exec tsx --env-file-if-exists=.env scripts/audio-audition.ts` and open the page it names.
+
 Without a cloud voice, the app uses the Mac's Finnish voice, Satu. If you have not got it, add it in System Settings, under Accessibility, in the settings for spoken content.
 
 ## Your data

@@ -187,6 +187,35 @@ describe('speech', () => {
     expect(onRecorded.mock.calls).toEqual([[{ hash: first.hash, provider: 'say', voice: 'Satu', rate: 1, bytes: m4a.length }]])
   })
 
+  it.each([
+    [undefined, 'en-GB', 'en-GB-SoniaNeural'],
+    ['global', 'en-GB', 'en-GB-SoniaNeural'],
+    ['british', 'en-GB', 'en-GB-SoniaNeural'],
+    ['american', 'en-US', 'en-US-JennyNeural'],
+    ['australian', 'en-AU', 'en-AU-NatashaNeural'],
+  ] as const)('R7.1.7 an item of region %s is read by a voice of %s', async (region, locale, voice) => {
+    const send = answer()
+    const view = fileOf(await speak({ text: 'schedule', lang: 'en', rate: 'normal', ...(region ? { region } : {}) }, options({ env: AZURE, fetch: send, finnishVoice: 'fi-FI-HarriNeural' })))
+    expect(view.voice).toBe(voice)
+    expect(send.mock.calls[0]?.[1]?.body).toBe(`<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${locale}"><voice name="${voice}">schedule</voice></speak>`)
+  })
+
+  it('R7.1.7 a region changes nothing for Finnish', async () => {
+    const send = answer()
+    expect(fileOf(await speak({ ...hei, region: 'american' }, options({ env: AZURE, fetch: send }))).voice).toBe('fi-FI-NooraNeural')
+    expect(send.mock.calls[0]?.[1]?.body).toContain('xml:lang="fi-FI"')
+  })
+
+  it('R7.1.7 this Mac reads each region in its accent, asked at once too, and in another English voice when it has none', async () => {
+    const full = fakeProgram(root, 'accents', m4a, ['Karen               en_AU    # Hello!', 'Samantha (English (US)) en_US    # Hello!'])
+    const say = (region: 'british' | 'american' | 'australian', program: string) => speak({ text: 'schedule', lang: 'en', rate: 'normal', region }, options({ say: program }))
+    const all = (await Promise.all([say('british', full), say('american', full), say('australian', full)])).map(fileOf)
+    expect(all.map((v) => v.voice)).toEqual(['Daniel', 'Samantha', 'Karen'])
+    expect(new Set(all.map((v) => v.hash)).size).toBe(3)
+    // The other stand-in has no voice but Daniel for English, and never uses a Finnish one.
+    expect(fileOf(await say('american', fakeProgram(root, 'plain', m4a))).voice).toBe('Daniel')
+  })
+
   it('REQ-6403 supports fi-FI-HarriNeural and fi-FI-SelmaNeural with distinct SHA-256 hashes', async () => {
     const send = answer()
     const harri = fileOf(await speak(hei, options({ env: AZURE, fetch: send, finnishVoice: 'fi-FI-HarriNeural' })))

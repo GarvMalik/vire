@@ -12,7 +12,7 @@ import type { GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
 const card = (id: string, mode: StudyCard['mode'] = 'typed', options?: string[]): StudyCard => ({
   id, noteId: id, version: 0, mode, track: 'fi', collection: 'c', collectionAfterReveal: null, stage: 'acquisition',
   prompt: { lang: 'fi', instruction: 'i', text: id, cue: null, gloss: null, ...(options ? { options } : {}) },
-  answer: { lang: 'fi', display: options?.[0] ?? `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null,
+  answer: { lang: 'fi', display: options?.[0] ?? `${id}!`, accept: [], reject: [], lemma: null, features: null, form: null, note: null, examples: [] }, picture: null, region: null,
   intervals: { 1: 1, 2: 2, 3: 3, 4: 4 },
 })
 const view = (current: StudyCard | null, upcoming: StudyCard | null = null, extra: Partial<SessionView> = {}): SessionView => ({

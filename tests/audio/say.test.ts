@@ -7,7 +7,7 @@ import { findRecording } from '~/lib/audio/cache.server'
 import { sayVoice } from '~/lib/audio/local.server'
 import { speak } from '~/lib/audio/speak.server'
 
-const voice = await sayVoice('/usr/bin/say', 'fi')
+const voice = await sayVoice('/usr/bin/say', 'fi-FI')
 if (!voice) console.warn('Skipped: this machine has no `say` with the voice Satu.')
 
 /** From the movie header of an MP4 file. */

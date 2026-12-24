@@ -25,7 +25,8 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 ## Current state (checked 2026-12-24)
 
 - Phases 0 to 6.6 are on `main`. Phase 6 was checked and its serious defects were fixed, then merged from `feat/v0.3.0-upgrade` at the user's request on 2026-12-24.
-- The version is stated in `package.json` only. Phase 7.1 is being built, one part and one commit at a time.
+- Phase 7.1 is built on `main`, one commit for each part. Phases 7.2 to 7.5 are not started, and each needs the user's `APPROVE PHASE 7.X` (`docs/PHASE_7_BRIEF.md`).
+- The version is stated in `package.json` only.
 - The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
 - The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error, the study epochs mixed up by an import, the jumping early gaps, and cards that kept an edited item's old text (`src/lib/shared/follow.ts`). The rest of its P1 to P3 list is open.
 
@@ -45,7 +46,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 12. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device comes through a private HTTPS proxy, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.
 13. **Voikko is server-only.** It is GPL. None of it may reach the client bundle; `pnpm test:build` checks.
 14. **Written Finnish is checked by the analyser** before it ships. That proves a form exists, not that a sentence is natural, so uncertain sentences are `needs-review`. `read: yes` means that a second reader has read it.
-15. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only. Spoken audio is made from spelled-out spoken Finnish.
+15. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only. Spoken audio is made from spelled-out spoken Finnish. English is read in the accent of the item's `region`.
 16. **Never use OpenAI `tts-1`, `tts-1-hd` or `gpt-4o-mini-tts`.**
 17. **No streaks, points or praise.** Nothing may reward pressing Good.
 18. **Only design tokens.** `src/styles/tokens.css` sets every default Tailwind family to `initial`. No arbitrary values, default colours or half steps. Reveal and grade have no animation.
@@ -61,8 +62,10 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 | `pnpm dev`, `pnpm demo` | development server; built app on development data (port 4311) |
 | `pnpm db <command>` | development data |
 | `pnpm content:compose` | makes `src/content` from `curriculum/` |
+| `pnpm exec tsx scripts/audio-audition.ts` | 30 test clips of the voices, in a temporary folder |
 | `pnpm start`, `backups`, `restore <file>`, `phone` | **real data.** Only when the user asks |
 
+- Run `pnpm build` before `pnpm test:unit`: `production-guard.test.ts` tests the server functions of the build it finds.
 - `pnpm build` replaces `.output`, which a running `demo` or `start` is serving. Build in a copy when one is running.
 - Run the heavy suites one at a time. `tests/audio/say.test.ts` and `tests/e2e/speed.spec.ts` fail when the machine is busy; run them alone before calling it a defect.
 

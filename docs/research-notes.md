@@ -158,6 +158,7 @@ Structured output for the GPT-6 ids was not confirmed on the page read. Do not u
 
 **Azure** (recommended cloud voice)
 - Finnish [P]: `fi-FI-SelmaNeural` (F), `fi-FI-NooraNeural` (F), `fi-FI-HarriNeural` (M); also HD `fi-FI-Harper:MAI-Voice-2.1[-Flash]`, `fi-FI-Grant:MAI-Voice-2.1[-Flash]`, and `fi-FI-Selma:DragonLatestNeural`. Confirm with `GET …/tts/cognitiveservices/voices/list`. https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts
+- English [P, 2026-12-24]: `en-GB-SoniaNeural`, `en-US-JennyNeural`, `en-AU-NatashaNeural` (all F, standard neural), on the same page.
 - REST: `POST https://{region}.tts.speech.microsoft.com/cognitiveservices/v1`; headers `Ocp-Apim-Subscription-Key` (or Bearer), `Content-Type: application/ssml+xml`, `X-Microsoft-OutputFormat`, `User-Agent` (generic app name). Formats include `audio-24khz-48kbitrate-mono-mp3`, `ogg-24khz-16bit-mono-opus`, `riff-24khz-16bit-mono-pcm`. Max 10 min audio. `…/rest-text-to-speech` [P].
 - `<prosody rate="…">`: multiplier or percentage, within 0.5-2x. `…/speech-synthesis-markup-voice` [P].
 - Free F0: 0.5M neural characters/month [P] https://azure.microsoft.com/en-us/pricing/details/speech/. Paid about $15-16 per 1M [S].

@@ -1,6 +1,6 @@
 /** Schemas of the JSON columns that are not already in ~/lib/shared. Every read and write parses. */
 import { z } from 'zod'
-import { ContentNote, NoteDetail, PictureName } from '../lib/shared/content'
+import { ContentNote, NoteDetail, PictureName, Region } from '../lib/shared/content'
 
 const SEARCH_TEXT_LIMIT = 20_000
 export const NO_DETAIL: NoteDetail = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
@@ -26,14 +26,15 @@ export function noteData(gloss: string | null, detail: NoteDetail = NO_DETAIL): 
   return { text, gloss, detail }
 }
 
-const Pictured = z.object({ detail: z.object({ picture: PictureName }) })
-/** The item's picture, or null. A picture is an extra, so data that cannot be read must not keep a card from its review (REQ-029). */
-export function pictureOf(data: string): string | null {
+const Extras = z.object({ detail: z.object({ picture: PictureName.optional().catch(undefined), region: Region.optional().catch(undefined) }) })
+export type CardExtras = { picture: string | null; region: Region | null }
+/** What a card takes from its item. These are extras, so data that cannot be read must not keep a card from its review (REQ-029). */
+export function extrasOf(data: string): CardExtras {
   try {
-    const found = Pictured.safeParse(JSON.parse(data))
-    return found.success ? found.data.detail.picture : null
+    const { detail } = Extras.parse(JSON.parse(data))
+    return { picture: detail.picture ?? null, region: detail.region ?? null }
   } catch {
-    return null
+    return { picture: null, region: null }
   }
 }
 

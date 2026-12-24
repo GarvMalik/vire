@@ -1,4 +1,5 @@
 /** Azure and ElevenLabs. Keys go in a header to the one host, and nowhere else. */
+import type { EnglishLocale } from '~/lib/shared/audio'
 import { MAX_BYTES } from './cache.server'
 import { escapeXml } from './text'
 
@@ -10,9 +11,13 @@ const LIMIT_MS = 10_000
 export const AZURE_FI_VOICES = ['fi-FI-NooraNeural', 'fi-FI-HarriNeural', 'fi-FI-SelmaNeural'] as const
 export type AzureFiVoice = (typeof AZURE_FI_VOICES)[number]
 
-export const AZURE_VOICES: Record<Lang, { name: string; locale: string }> = {
-  fi: { name: 'fi-FI-NooraNeural', locale: 'fi-FI' },
-  en: { name: 'en-GB-SoniaNeural', locale: 'en-GB' },
+export type Locale = 'fi-FI' | EnglishLocale
+/** One voice for each accent (R7.1.7). Names from Microsoft's list of voices, read on 2026-12-24. */
+export const AZURE_VOICES: Record<Locale, string> = {
+  'fi-FI': 'fi-FI-NooraNeural',
+  'en-GB': 'en-GB-SoniaNeural',
+  'en-US': 'en-US-JennyNeural',
+  'en-AU': 'en-AU-NatashaNeural',
 }
 /** A premade voice used in ElevenLabs' own API examples. It speaks both languages with this model. */
 export const ELEVEN_VOICE = 'JBFqnCBsd6RMkjVDRZzb'
@@ -20,8 +25,8 @@ export const ELEVEN_MODELS = ['eleven_flash_v2_5', 'eleven_v4'] as const
 export type ElevenModel = (typeof ELEVEN_MODELS)[number]
 export const ELEVEN_MODEL: ElevenModel = 'eleven_flash_v2_5'
 
-export const resolveAzureVoice = (lang: Lang, preferred?: string): string =>
-  lang === 'fi' && preferred && (AZURE_FI_VOICES as readonly string[]).includes(preferred) ? preferred : AZURE_VOICES[lang].name
+export const resolveAzureVoice = (locale: Locale, preferred?: string): string =>
+  locale === 'fi-FI' && preferred && (AZURE_FI_VOICES as readonly string[]).includes(preferred) ? preferred : AZURE_VOICES[locale]
 
 export const resolveElevenModel = (preferred?: string): ElevenModel =>
   preferred && (ELEVEN_MODELS as readonly string[]).includes(preferred) ? (preferred as ElevenModel) : ELEVEN_MODEL
@@ -42,13 +47,12 @@ export function azureRecording(
   send: Fetch,
   key: string,
   region: string,
-  lang: Lang,
+  locale: Locale,
   rate: number,
   text: string,
   preferredVoice?: string,
 ): Promise<Buffer> {
-  const { locale } = AZURE_VOICES[lang]
-  const name = resolveAzureVoice(lang, preferredVoice)
+  const name = resolveAzureVoice(locale, preferredVoice)
   const said = rate === 1 ? escapeXml(text) : `<prosody rate="${rate}">${escapeXml(text)}</prosody>`
   return audioFrom(send, `https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     headers: {

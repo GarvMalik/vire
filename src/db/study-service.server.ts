@@ -122,6 +122,7 @@ async function studyCard(conn: repo.Conn, scheduler: Scheduler, cardId: string, 
     prompt: content.prompt,
     answer: content.answer,
     picture: content.picture,
+    region: content.region,
     intervals: { 1: next[1].dueAt - now, 2: next[2].dueAt - now, 3: next[3].dueAt - now, 4: next[4].dueAt - now },
   }
 }

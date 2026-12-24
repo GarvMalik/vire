@@ -5,7 +5,7 @@
  * its key is gone. Keys are read here and in no other place.
  */
 import { dirname } from 'node:path'
-import type { SpeakInput, SpeakView } from '~/lib/shared/audio'
+import { localeOf, type SpeakInput, type SpeakView } from '~/lib/shared/audio'
 import { audioDir, audioHash, hasRecording, isSound, saveRecording, type AudioExt } from './cache.server'
 import {
   azureRecording,
@@ -45,13 +45,14 @@ type Voice = {
   make: (() => Promise<Buffer>) | null
 }
 
-async function voicesFor({ lang }: SpeakInput, rate: number, text: string, dir: string, options: SpeakOptions): Promise<Voice[]> {
+async function voicesFor({ lang, region: home }: SpeakInput, rate: number, text: string, dir: string, options: SpeakOptions): Promise<Voice[]> {
   const env = options.env ?? process.env
   const send = options.fetch ?? fetch
   const azureKey = env.AZURE_SPEECH_KEY?.trim()
   const region = env.AZURE_SPEECH_REGION?.trim().toLowerCase() ?? ''
   const elevenKey = env.ELEVENLABS_API_KEY?.trim()
-  const azureVoice = resolveAzureVoice(lang, options.finnishVoice)
+  const locale = localeOf(lang, home)
+  const azureVoice = resolveAzureVoice(locale, options.finnishVoice)
   const elevenModel = resolveElevenModel(options.elevenLabsModel)
 
   const voices: Voice[] = [
@@ -59,7 +60,7 @@ async function voicesFor({ lang }: SpeakInput, rate: number, text: string, dir: 
       provider: 'azure',
       voice: azureVoice,
       format: 'mp3',
-      make: azureKey && isRegion(region) ? () => azureRecording(send, azureKey, region, lang, rate, text, azureVoice) : null,
+      make: azureKey && isRegion(region) ? () => azureRecording(send, azureKey, region, locale, rate, text, azureVoice) : null,
     },
     {
       provider: 'elevenlabs',
@@ -73,7 +74,7 @@ async function voicesFor({ lang }: SpeakInput, rate: number, text: string, dir: 
     voices.push({ provider: 'piper', voice: PIPER_VOICE, format: 'wav', make: piper ? () => piperRecording(piper, rate !== 1, text) : null })
   }
   const program = options.say ?? '/usr/bin/say'
-  const name = await sayVoice(program, lang)
+  const name = await sayVoice(program, locale)
   if (name) voices.push({ provider: 'say', voice: name, format: 'm4a', make: () => sayRecording(program, name, rate !== 1, text) })
   return voices
 }
@@ -117,7 +118,7 @@ export function speak(input: SpeakInput, options: SpeakOptions = {}): Promise<Sp
   const text = speechText(input.text)
   if (!hasWords(text)) return Promise.resolve(null)
   const dir = options.dir ?? audioDir()
-  const key = JSON.stringify([dir, input.lang, input.rate, options.finnishVoice ?? '', options.elevenLabsModel ?? '', text])
+  const key = JSON.stringify([dir, localeOf(input.lang, input.region), input.rate, options.finnishVoice ?? '', options.elevenLabsModel ?? '', text])
   let work = pending.get(key)
   if (!work) {
     work = produce(input, text, dir, options).finally(() => pending.delete(key))

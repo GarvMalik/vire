@@ -8,6 +8,7 @@ import { access, mkdtemp, readFile, rm, stat } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { delimiter, isAbsolute, join } from 'node:path'
 import { MAX_BYTES } from './cache.server'
+import type { Locale } from './cloud.server'
 
 const LIMIT_MS = 30_000
 
@@ -51,30 +52,29 @@ export function sayRecording(program: string, voice: string, slow: boolean, text
   return record(program, 'say.m4a', (file) => ['-v', voice, ...(slow ? ['-r', SLOW_WPM] : []), '-o', file, '-f', '-'], text)
 }
 
-/** In order of preference. Only these names are ever passed to `say`. */
-const SAY_VOICES = {
-  fi: [['Satu', 'fi_FI']],
-  en: [
-    ['Daniel', 'en_GB'],
-    ['Kate', 'en_GB'],
-    ['Serena', 'en_GB'],
-    ['Samantha', 'en_US'],
-    ['Alex', 'en_US'],
-  ],
-} as const
+/** Only these names are ever passed to `say`. */
+const SAY_VOICES = [
+  ['Satu', 'fi-FI'],
+  ['Daniel', 'en-GB'],
+  ['Kate', 'en-GB'],
+  ['Serena', 'en-GB'],
+  ['Samantha', 'en-US'],
+  ['Alex', 'en-US'],
+  ['Karen', 'en-AU'],
+] as const
 
 const listings = new Map<string, Promise<string>>()
 
-/** The first listed voice that is installed, or null, also when there is no `say`. */
-export async function sayVoice(program: string, lang: 'fi' | 'en'): Promise<string | null> {
+/** The first installed voice of the accent, else one of another accent of the same language, or null, also when there is no `say`. */
+export async function sayVoice(program: string, locale: Locale): Promise<string | null> {
   let listing = listings.get(program)
   if (!listing) listings.set(program, (listing = run(program, ['-v', '?'], '')))
   const lines = await listing.catch(() => {
     listings.delete(program)
     return ''
   })
-  const found = SAY_VOICES[lang].find(([name, locale]) => new RegExp(`^${name}(?: \\(.*\\))?\\s+${locale}\\s`, 'm').test(lines))
-  return found?.[0] ?? null
+  const installed = SAY_VOICES.filter(([name, own]) => new RegExp(`^${name}(?: \\(.*\\))?\\s+${own.replace('-', '_')}\\s`, 'm').test(lines))
+  return (installed.find(([, own]) => own === locale) ?? installed.find(([, own]) => own.slice(0, 2) === locale.slice(0, 2)))?.[0] ?? null
 }
 
 export const PIPER_VOICE = 'fi_FI-harri-medium'

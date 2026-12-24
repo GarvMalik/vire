@@ -20,12 +20,12 @@ export function Listen({ card, busy, onUnplayable }: { card: StudyCard; busy: bo
 
   const say = useCallback(
     async (rate: Rate) => {
-      const outcome = await play(card.answer.display, card.track, rate, { exact: true })
+      const outcome = await play(card.answer.display, card.track, rate, { exact: true, region: card.region ?? undefined })
       if (outcome === 'none') setUnplayable(true)
       else if (outcome === 'blocked' || outcome === 'unreachable') setState(outcome)
       else if (outcome === 'playing') setState('quiet')
     },
-    [play, card.answer.display, card.track],
+    [play, card.answer.display, card.track, card.region],
   )
 
   useEffect(() => {

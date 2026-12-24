@@ -21,9 +21,9 @@ export const wav = (() => {
 
 /**
  * A stand-in for `say` or Piper. It notes its arguments in `args` and its standard input in `stdin`,
- * and copies a recording to the file named after -o or -f.
+ * and copies a recording to the file named after -o or -f. It has Satu and Daniel, and the voices in `more`.
  */
-export function fakeProgram(folder: string, name: string, recording: Buffer): string {
+export function fakeProgram(folder: string, name: string, recording: Buffer, more: readonly string[] = []): string {
   const program = join(folder, name)
   const source = join(folder, `${name}.recording`)
   writeFileSync(source, recording)
@@ -33,7 +33,7 @@ export function fakeProgram(folder: string, name: string, recording: Buffer): st
 if [ "$2" = '?' ]; then
   echo 'Satu (Finnish (Finland)) fi_FI    # Hei!'
   echo 'Daniel (English (UK)) en_GB    # Hello!'
-  exit 0
+${more.map((voice) => `  echo '${voice}'\n`).join('')}  exit 0
 fi
 printf '%s\\n' "$*" >> '${folder}/args'
 /bin/cat >> '${folder}/stdin'

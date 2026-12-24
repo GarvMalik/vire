@@ -187,21 +187,25 @@ User text is always quoted as a string before it goes into `MATCH`. Triggers on 
 
 ## 8. Audio
 
-`speak(text, lang, rate)` hashes provider, voice, rate and text with SHA-256 and looks for `audio/<first two characters>/<hash>.<ext>`. The browser asks for `/audio/<hash>`, and the server accepts only 64 hexadecimal characters, so no text from outside ever becomes part of a path.
+`speak(text, lang, rate, region)` hashes provider, voice, rate and text with SHA-256 and looks for `audio/<first two characters>/<hash>.<ext>`. The browser asks for `/audio/<hash>`, and the server accepts only 64 hexadecimal characters, so no text from outside ever becomes part of a path.
 
 If there is no saved file, the first available voice makes one:
 
 | Order | Voice | Needs | Notes |
 |---|---|---|---|
-| 1 | Azure Neural: Noora, Harri, Selma; one en-GB or en-US voice | key | Slow speed through SSML `prosody rate`. The free tier is 0.5M characters a month |
+| 1 | Azure Neural: Noora, Harri, Selma; Sonia (en-GB), Jenny (en-US), Natasha (en-AU) | key | Slow speed through SSML `prosody rate`. The free tier is 0.5M characters a month |
 | 1b | ElevenLabs `eleven_flash_v2_5` | its key, and no Azure key | |
 | 2 | Piper `fi_FI-harri-medium` | installed by the user | Run as a separate program, because it is GPL. Text goes through standard input, never through a shell |
-| 3 | macOS voice Satu through `say` | nothing | *Measured:* writes AAC files offline at both speeds |
+| 3 | macOS voices through `say`: Satu; Daniel (en-GB), Samantha (en-US), Karen (en-AU) | nothing | *Measured:* writes AAC files offline at both speeds |
 | 4 | The browser's voice | nothing | Not saved, and labelled as such |
 
 Voice 3 is an addition to the brief. It gives offline sound from the first minute, before any key or installation.
 
 For every local voice: a fixed argument list with no shell, text through standard input only, voice and rate from a fixed list, a length limit and a time limit. *Measured:* text that begins with `-o`, given to `say` as an argument, writes to a file of the text's choosing. `say` also obeys `[[slnc 5000]]` and `<break time="20s"/>` in the text it reads, even from standard input, so square brackets, angle brackets and backslashes are removed before any voice. Text for Azure is escaped as XML. A recording is written under a temporary name and renamed when complete.
+
+An English item is read in the accent of its `region`: American in en-US, Australian in en-AU, and British, global or unstated in en-GB (`localeOf` in `src/lib/shared/audio.ts`). A Mac without that accent uses another English voice, and never a Finnish one. ElevenLabs has one voice for all. The accent is part of the voice's name, so of the hash.
+
+`scripts/audio-audition.ts` makes 30 test clips to listen to, in a temporary folder, before the course gets more sound.
 
 Spoken Finnish is always synthesised from the spoken spelling. OpenAI voices are not supported. The terms of Azure and ElevenLabs on keeping generated audio could not be confirmed, so read them before you add a key.
 

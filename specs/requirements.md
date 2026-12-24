@@ -127,6 +127,7 @@ WHEN a Finnish card or example is on screen, the app SHALL switch between standa
 - The Tampere and Häme notes appear only when turned on in settings, and are marked as for listening.
 - Spoken audio is always made from the spoken spelling.
 - Before reveal, `R` and `A` do nothing if they would give the answer away.
+- WHERE an English item has a region, its text SHALL be read in that accent: American, Australian or British. Without one it is British (R7.1.7).
 - "Slow" is a separately generated recording where the voice supports it, and otherwise slowed playback that keeps the pitch.
 
 ### REQ-017 Keyboard (ubiquitous)
@@ -317,7 +318,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-008 | T2.4, T4.4 | unit, e2e (c) |
 | REQ-009, 016 | T3.6 | unit with mock model, e2e (a), hostile text fixtures |
 | REQ-010 | T3.1 | unit, content check |
-| REQ-011 | T3.7, T4.2 | unit, e2e (b) |
+| REQ-011 | T3.7, T4.2, Phase 7.1 | unit, e2e (b), `accent.spec.ts` |
 | REQ-012 | T3.10, T4.7 | e2e (d); an edited item survives a content update |
 | REQ-014 | T4.8 | round-trip test, e2e (e) |
 | REQ-015 | T3.8 | e2e (f) with the network blocked |

@@ -489,6 +489,19 @@ describe('pictures', () => {
     expect('picture' in unwrap(await library.editNote(db, { ...fields, lemma: 'mökki' }, at(1))).detail).toBe(false)
   })
 
+  it('R7.1.7 a card says where its item belongs, for the voice', async () => {
+    const content = fixture()
+    pictured(content)
+    const db = await open(writeContent(content))
+    await startChapter(db, 'Alpha')
+    expect((await start(db, at(1))).current).toMatchObject({ picture: 'talo', region: null })
+    // What cannot be read costs only itself.
+    await db.orm.run(`UPDATE notes SET data = '{"detail":{"picture":"../x","region":"american"}}' WHERE lemma = 'talo'`)
+    expect((await start(db, at(1))).current).toMatchObject({ picture: null, region: 'american' })
+    await db.orm.run(`UPDATE notes SET data = '{"detail":{"picture":"talo","region":"mars"}}' WHERE lemma = 'talo'`)
+    expect((await start(db, at(1))).current).toMatchObject({ picture: 'talo', region: null })
+  })
+
   it('REQ-029 an item whose data cannot be read loses its picture, not its review', async () => {
     const content = fixture()
     pictured(content)

@@ -1,10 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { Rate } from '~/lib/shared/audio'
+import { localeOf, type Rate } from '~/lib/shared/audio'
 import type { Track } from '~/lib/shared/card'
+import type { Region } from '~/lib/shared/content'
 import { audioApi } from '../audio-client'
 import { call } from '../call'
-
-const LANG: Record<Track, string> = { fi: 'fi-FI', en: 'en-GB' }
 
 /**
  * What became of a request to play. `blocked`: the browser wants a key press or a click first.
@@ -45,9 +44,9 @@ export function usePlayer() {
 
   useEffect(() => silence, [silence])
 
-  /** `exact`: only a voice of the language will do, as when hearing it is the question. */
+  /** `exact`: only a voice of the language will do, as when hearing it is the question. `region` decides the accent. */
   const play = useCallback(
-    async (text: string, lang: Track, rate: Rate, { exact = false } = {}): Promise<Played> => {
+    async (text: string, lang: Track, rate: Rate, { exact = false, region }: { exact?: boolean; region?: Region | undefined } = {}): Promise<Played> => {
       stop()
       const mine = turn.current
       const browser = async (): Promise<Played> => {
@@ -61,7 +60,7 @@ export function usePlayer() {
         const none = !found.some((v) => v.lang.toLowerCase().startsWith(lang))
         if (exact && none) return nothing()
         const speech = new SpeechSynthesisUtterance(text)
-        speech.lang = LANG[lang]
+        speech.lang = localeOf(lang, region)
         speech.rate = rate === 'slow' ? 0.8 : 1
         const heard = new Promise<Played>((resolve) => {
           speech.onstart = () => resolve('playing')
@@ -73,7 +72,7 @@ export function usePlayer() {
         setNote(found.length > 0 && none ? `The browser has no ${lang === 'fi' ? 'Finnish' : 'English'} voice, so this may sound wrong.` : 'Using the browser’s voice.')
         return heard
       }
-      const result = await call(() => audioApi.speak({ data: { text, lang, rate } }), { quiet: true })
+      const result = await call(() => audioApi.speak({ data: { text, lang, rate, ...(region ? { region } : {}) } }), { quiet: true })
       if (mine !== turn.current) return 'replaced'
       if (!result.ok) {
         const own = await browser()

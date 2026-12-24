@@ -1,6 +1,7 @@
 /** Shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, type Mode, type Track } from './card'
+import type { Region } from './content'
 import type { StudyDay } from './day'
 import type { Comparison } from './remediation'
 import { Grade, type Stage } from './scheduling'
@@ -21,6 +22,8 @@ export type StudyCard = {
   answer: CardAnswer
   /** The item's picture. Same rule as `answer`: not rendered before reveal (REQ-029). */
   picture: string | null
+  /** Where the item belongs, for the voice (R7.1.7). Null for Finnish and for what does not say. */
+  region: Region | null
   /** Milliseconds from now to the next review for each grade. */
   intervals: Record<Grade, number>
 }
