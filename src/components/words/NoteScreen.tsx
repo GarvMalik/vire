@@ -18,7 +18,7 @@ import { Skeleton } from '../ui/Loading'
 import { useLoad, useTitle } from '../useLoad'
 import { Membership } from './Collections'
 import { Doubt } from './Doubt'
-import { MODE_LABELS, statusWords } from './format'
+import { editedWords, MODE_LABELS, statusWords } from './format'
 import { AddCardDialog, EditNoteDialog } from './NoteDialogs'
 
 export function NoteScreen({ id, under }: { id: string; under: '/words' | '/decks' }) {
@@ -205,6 +205,7 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
   const [deletedCardId, setDeletedCardId] = useState<string | null>(null)
   const [actionError, setActionError] = useState('')
   const [notice, setNotice] = useState('')
+  const [saved, setSaved] = useState('')
   const cards = useRef<HTMLUListElement>(null)
   const concept = note.kind === 'concept'
 
@@ -267,6 +268,9 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
           </span>
         )}
       </div>
+      <p role="status" className="mt-2 max-w-measure type-body empty:hidden">
+        {saved}
+      </p>
       {actionError && (
         <p role="alert" className="mt-2 type-body text-terracotta">
           {actionError}
@@ -344,7 +348,16 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
       </Section>
 
       {editing && <EditDialog card={editing} onClose={() => setEditing(null)} onSaved={onEdited} />}
-      {editingNote && <EditNoteDialog note={note} onClose={() => setEditingNote(false)} onSaved={onChange} />}
+      {editingNote && (
+        <EditNoteDialog
+          note={note}
+          onClose={() => setEditingNote(false)}
+          onSaved={(next) => {
+            setSaved(editedWords(note, next))
+            onChange(next)
+          }}
+        />
+      )}
       {addingCard && <AddCardDialog note={note} onClose={() => setAddingCard(false)} onSaved={onChange} />}
     </>
   )

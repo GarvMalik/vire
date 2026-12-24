@@ -21,6 +21,17 @@ test('REQ-6601 v0.3.0 lifecycle: review, inline edit, delete+undo card, blank pr
   await editDialog.getByRole('button', { name: 'Save item' }).click()
   await expect(page.getByText('updated gloss in e2e')).toBeVisible()
 
+  // REQ-012: a card that asks for the item's own meaning changes with it.
+  await page.getByRole('button', { name: 'Add card' }).click()
+  await page.getByRole('dialog', { name: 'Add card' }).getByRole('button', { name: 'Add card' }).click()
+  await expect(page.locator('[data-card]').last()).toContainText('Answer: updated gloss in e2e')
+  await page.getByRole('button', { name: 'Edit item' }).click()
+  await editDialog.getByLabel('Meaning', { exact: true }).fill('corrected gloss')
+  await editDialog.getByRole('button', { name: 'Save item' }).click()
+  await expect(page.getByText(/^Saved\. 1 card changed with it\./)).toBeVisible()
+  await expect(page.locator('[data-card]').last()).toContainText('Answer: corrected gloss')
+  await expect(page.getByText('updated gloss in e2e')).toHaveCount(0)
+
   await page.getByRole('button', { name: 'Delete card 1' }).click()
   await expect(page.getByRole('button', { name: 'Undo card delete' })).toBeVisible()
   await page.getByRole('button', { name: 'Undo card delete' }).click()

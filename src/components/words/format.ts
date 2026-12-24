@@ -1,4 +1,5 @@
 /** What the word lists and the note page say in words. Pure. */
+import { mentions } from '~/lib/shared/follow'
 import type { NoteView } from '~/lib/shared/library'
 
 /** No item has been read by a person who speaks the language, and none may seem to have been. */
@@ -17,3 +18,23 @@ export function pageRange(offset: number, shown: number, total: number): string 
 }
 
 export const MODE_LABELS = { flip: 'Recall', typed: 'Typed', register: 'Register', listen: 'Listening', decide: 'Decision', upgrade: 'Rewrite' } as const
+
+type Edited = Pick<NoteView, 'lemma' | 'gloss' | 'detail' | 'cards'>
+
+/** What an edit of an item did to its cards, and which cards still have the old text in a wording of their own (REQ-012). */
+export function editedWords(before: Edited, after: Edited): string {
+  const cards = (n: number) => `${count(n)} ${n === 1 ? 'card' : 'cards'}`
+  const versions = new Map(before.cards.map((c) => [c.id, c.version]))
+  const [changed, same] = [after.cards.filter((c) => c.version !== versions.get(c.id)), after.cards.filter((c) => c.version === versions.get(c.id))]
+  const texts = ({ lemma, gloss, detail }: Edited) => [lemma, gloss, detail.spoken, ...detail.examples.flatMap((e) => [e.standard, e.spoken, e.gloss])]
+  const now = new Set(texts(after))
+  const old = texts(before).filter((text): text is string => text !== null && !now.has(text))
+  const check = same.filter((c) => old.some((text) => mentions(c, text))).length
+  return [
+    'Saved.',
+    changed.length > 0 && `${cards(changed.length)} changed with it.`,
+    check > 0 && `${cards(check)} with wording of ${check === 1 ? 'its' : 'their'} own still ${check === 1 ? 'has' : 'have'} the old text: check ${check === 1 ? 'it' : 'them'} below.`,
+  ]
+    .filter(Boolean)
+    .join(' ')
+}

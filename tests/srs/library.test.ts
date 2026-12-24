@@ -140,6 +140,38 @@ describe('REQ-6107 CRUD and B3/B4 regressions', () => {
     expect((await list(db, 'kirja')).hits.map((h) => h.id)).not.toContain(before.id)
   })
 
+  it('REQ-012 the cards of an edited item change with it, also a deleted one, and keep their schedule', async () => {
+    const db = await loaded()
+    const [hit] = (await list(db, 'kirja')).hits
+    const { id, lemma, gloss } = hit!
+    const base = { instruction: 'What does this mean?', cue: null, gloss: null }
+    const facts = { reject: [], lemma: null, features: null, form: null, note: null, examples: [] }
+    const add = async (lang: 'fi' | 'en', text: string, display: string) =>
+      unwrap(
+        await library.addCard(
+          db,
+          { noteId: id, mode: 'flip', prompt: { ...base, lang, text }, answer: { ...facts, lang: lang === 'fi' ? 'en' : 'fi', display, accept: [display] } },
+          at(1),
+        ),
+      ).cards.at(-1)!.id
+    const [flip, gone, own] = [await add('fi', lemma, gloss!), await add('en', gloss!, lemma), await add('fi', 'Luen kirjaa.', 'I am reading.')]
+    unwrap(await library.deleteCard(db, { id: gone }, at(1)))
+    await rows(db, `UPDATE cards SET state = 2, stability = 7, stability_fast = 9, difficulty = 5, reps = 3, due_at = ${at(9)}, last_review_at = ${at(1)} WHERE id = '${flip}'`)
+    const kept = `SELECT id, state, stability, reps, due_at, last_review_at FROM cards ORDER BY id`
+    const schedule = await rows(db, kept)
+
+    const before = unwrap(await library.getNote(db, { id }, at(1)))
+    const fields = { id, lemma, pos: before.pos, cefr: null, gloss: 'tome', nuance: before.detail.nuance, spoken: before.detail.spoken, examples: before.detail.examples }
+    const after = unwrap(await library.editNote(db, fields, at(2)))
+    const of = (view: typeof after, card: string) => view.cards.find((c) => c.id === card)!
+    expect(of(after, flip).answer).toMatchObject({ display: 'tome', accept: ['tome'] })
+    // A tab that still holds the old card must not grade it.
+    expect(of(after, flip).version).toBe(of(before, flip).version + 1)
+    expect(of(after, own)).toEqual(of(before, own))
+    expect(await rows(db, kept)).toEqual(schedule)
+    expect(of(unwrap(await library.restoreCard(db, { id: gone }, at(2))), gone).prompt.text).toBe('tome')
+  })
+
   it('REQ-6106 REQ-6107 B4 adds a new card to an existing note', async () => {
     const db = await loaded()
     const [hit] = (await list(db, 'kirja')).hits

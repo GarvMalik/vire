@@ -32,6 +32,7 @@ import {
   type NoteList,
   type NoteView,
 } from '../lib/shared/library'
+import { followEdit } from '../lib/shared/follow'
 import { fail, ok, type Result } from '../lib/shared/result'
 import type { SchedulerState } from '../lib/shared/scheduling'
 import type { Scheduler } from '../lib/srs/scheduler'
@@ -551,13 +552,14 @@ export function chooseVersion(db: Db, input: z.input<typeof ChooseVersionInput>,
 
 // ---- B3 & B4: inline note edit, add card, soft delete & undo (REQ-6107) ----
 
+/** Its cards change with it, also deleted ones, which can come back. Schedules stay. See `followEdit`. */
 export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: number): Promise<Result<NoteView>> {
   return guard(async () => {
     const parsed = EditNoteInput.safeParse(input)
     if (!parsed.success) return badInput()
     const { id, lemma, pos, cefr, gloss, nuance, spoken, examples } = parsed.data
-    const updated = await db.write(now, async () => {
-      const existing = await db.orm
+    const edit = async (tx: repo.Conn) => {
+      const existing = await tx
         .select()
         .from(t.notes)
         .where(and(eq(t.notes.id, id), isNull(t.notes.deletedAt)))
@@ -573,7 +575,17 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
         examples,
       }
       const nextData = noteData(gloss || null, detail)
-      await db.orm
+      const before = { track: existing.track, lemma: existing.lemma, gloss: prev.gloss, ...prev.detail }
+      const after = { track: existing.track, lemma, gloss: nextData.gloss, ...detail }
+      for (const card of await tx.select().from(t.cards).where(eq(t.cards.noteId, id))) {
+        const next = followEdit({ prompt: readJson(CardPrompt, card.prompt), answer: readJson(CardAnswer, card.answer) }, before, after)
+        if (next)
+          await tx
+            .update(t.cards)
+            .set({ prompt: writeJson(CardPrompt, next.prompt), answer: writeJson(CardAnswer, next.answer), version: card.version + 1 })
+            .where(eq(t.cards.id, card.id))
+      }
+      await tx
         .update(t.notes)
         .set({
           lemma,
@@ -584,7 +596,8 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
         })
         .where(and(eq(t.notes.id, id), isNull(t.notes.deletedAt)))
       return true
-    })
+    }
+    const updated = await db.write(now, () => db.orm.transaction(edit))
     return updated ? viewOf(db.orm, id) : noNote()
   })
 }

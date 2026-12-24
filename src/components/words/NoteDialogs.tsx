@@ -35,6 +35,7 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
             spoken: exSpoken.trim() || null,
             regional: first?.regional ?? null,
             gloss: exGloss.trim() || null,
+            ...(first?.reworded ? { reworded: true } : {}),
           },
           ...restExamples,
         ]
@@ -89,6 +90,7 @@ export function EditNoteDialog({ note, onSaved, onClose }: { note: NoteView; onS
           <TextField label="Spoken example" lang="fi" value={exSpoken} maxLength={600} onChange={(e) => setExSpoken(e.target.value)} />
         )}
         <TextField label="Example meaning" value={exGloss} maxLength={600} onChange={(e) => setExGloss(e.target.value)} />
+        <p className="type-data text-ink-muted">Cards that ask for this text as it stands here change with it. Their schedule stays.</p>
         <p role="alert" className="type-body text-terracotta">
           {error}
         </p>

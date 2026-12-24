@@ -6,7 +6,7 @@ import { byDomain } from '~/components/finnish/toc'
 import { commandFor, type KeyPress } from '~/components/keys/keymap'
 import { sayTarget } from '~/components/review/say'
 import { readSettings, readRetention, fieldsOf, isSettingsDirty } from '~/components/settings/form'
-import { pageRange, statusWords } from '~/components/words/format'
+import { editedWords, pageRange, statusWords } from '~/components/words/format'
 import type { Suggestion } from '~/lib/shared/capture'
 import type { ChapterBody } from '~/lib/shared/content'
 import type { CollectionSummary } from '~/lib/shared/library'
@@ -156,5 +156,24 @@ describe('REQ-003 settings stay within their limits', () => {
     expect(isSettingsDirty(fieldsOf(DEFAULT_SETTINGS), DEFAULT_SETTINGS)).toBe(false)
     expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '730' }, DEFAULT_SETTINGS)).toBe(true)
     expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), finnishVoice: 'fi-FI-SelmaNeural' }, DEFAULT_SETTINGS)).toBe(true)
+  })
+})
+
+describe('REQ-012 what is said after an item is saved', () => {
+  type View = Parameters<typeof editedWords>[0]
+  const card = (id: string, version: number, text: string, display: string): View['cards'][number] => ({
+    id, version, suspended: false, withdrawn: false, mode: 'flip',
+    prompt: { lang: 'fi', instruction: 'What does this mean?', text, cue: null, gloss: null },
+    answer: { lang: 'en', display, accept: [display], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
+  })
+  const detail: View['detail'] = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
+  const before: View = { lemma: 'talo', gloss: 'house', detail, cards: [card('a', 1, 'talo', 'house'), card('b', 1, 'Tämä on talo.', 'This is a house.'), card('c', 1, 'Talossa', 'indoors')] }
+
+  it('REQ-012 counts the cards that changed and those to check', () => {
+    const after = { ...before, gloss: 'building', cards: [card('a', 2, 'talo', 'building'), ...before.cards.slice(1)] }
+    expect(editedWords(before, after)).toBe('Saved. 1 card changed with it. 1 card with wording of its own still has the old text: check it below.')
+  })
+  it('REQ-012 says no more than that it is saved when no card is concerned', () => {
+    expect(editedWords(before, { ...before, detail: { ...detail, nuance: 'Any building.' } })).toBe('Saved.')
   })
 })

@@ -152,6 +152,7 @@ WHEN the user submits a phrase, sentence, Finnish word, grammar concept or link 
 WHEN the user creates a chapter, concept or deck, the app SHALL store it in the same tables as the supplied content and make its cards available to scheduling and search at once, and to contrast drills as soon as REQ-005 allows.
 
 - Supplied content can be edited. A later content update never overwrites the user's edits; it offers them side by side.
+- WHEN the user edits an item, each of its cards whose question and answer are both the item's own text (the word, its spoken form and its meaning, or the same three of one example) SHALL change with it, together with examples and notes that a card copied from the item. Its schedule and history stay. A card with wording of its own, such as a sentence with a gap, stays as it is, and the page SHALL say how many cards changed and how many to check. Added on 2026-12-24.
 
 ### REQ-027 Filters in the long lists (event) — added on 2026-12-23
 WHEN the user sets a level, a progress or an order on Finnish, Words or Decks, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
