@@ -47,18 +47,20 @@ export function checkPicture(svg: string, known: ReadonlySet<string>): string[] 
 }
 
 /** The names that items may use, each with what it shows, and what is wrong with the files. */
-export function readPictures(dir: string, tokens: string): { names: Map<string, string>; problems: Finding[] } {
+export function readPictures(dir: string, tokens: string): { names: Map<string, string>; words: Map<string, string>; problems: Finding[] } {
   const problems: Finding[] = []
   const add = (file: string, message: string) => problems.push({ file: `pictures/${file}`, path: '', word: null, message })
   const known = new Set([...tokens.matchAll(/^\s*(--pic-[a-z-]+):/gmu)].map((m) => m[1] ?? ''))
   const files = new Set(readdirSync(dir).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)))
   const listed = Pictures.safeParse(JSON.parse(readFileSync(join(dir, 'pictures.json'), 'utf8')))
   const names = new Map<string, string>()
+  const words = new Map<string, string>()
   if (!listed.success) for (const issue of listed.error.issues) add('pictures.json', `${issue.path.join('.')}: ${issue.message}`)
   else
     for (const { name, word, description } of listed.data) {
       if (names.has(name)) add(name, 'is listed twice')
       names.set(name, description)
+      words.set(name, word)
       if (!files.has(name)) add(name, 'has no file')
       if (lower(description).split(/[^\p{L}-]+/u).includes(lower(word)) && !SAME_IN_BOTH.has(word)) add(name, 'the description gives the Finnish word away')
     }
@@ -66,7 +68,7 @@ export function readPictures(dir: string, tokens: string): { names: Map<string, 
     if (!names.has(name)) add(name, 'has no description in pictures.json')
     for (const message of checkPicture(readFileSync(join(dir, `${name}.svg`), 'utf8'), known)) add(name, message)
   }
-  return { names, problems }
+  return { names, words, problems }
 }
 /** Words that are the same in Finnish and English. */
 const SAME_IN_BOTH = new Set(['pasta', 'tennis', 'piano', 'sauna'])
@@ -152,7 +154,7 @@ export const headword = (text: string) =>
     .trim()
     .replace(/^(?:(?:a|an|the|to) )+(?=.)/u, '')
 
-export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlyMap<string, string> } = {}): Report {
+export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlyMap<string, string>; pictureWords?: ReadonlyMap<string, string> } = {}): Report {
   const { content, problems: schema } = readContent(dir)
   const problems: Finding[] = schema.map((p) => ({ ...p, word: null }))
   const pending: string[] = []
@@ -174,7 +176,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
   }
   const spokenForms = list('spoken-forms', SpokenForms)
   const exceptions = list('exceptions', Exceptions)
-  const repeated = new Set(list('repeated-words', z.array(line)).map((w) => w.toLowerCase()))
+  const repeated = new Map(list('repeated-words', z.array(z.strictObject({ word: line, items: z.int().min(2) }))).map((r) => [r.word.toLowerCase(), r.items]))
   const used = new Set<number>()
 
   const listed = new Map<string, typeof spokenForms>()
@@ -351,6 +353,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         // The sentence shown to be written out is speech, held against its pair in `registerCard`. So is one with a gap for a spoken word.
         check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' ? answer.register === 'standard' : answer.register === 'spoken'), heard)
         // *tas…* is the beginning of the answer, not a word.
+        const begins = /^(\p{L}+)…$/u.exec(prompt.cue ?? '')?.[1]
+        if (begins !== undefined && !answer.accept.some((a) => lower(a).startsWith(lower(begins)))) add(file, `${path}.prompt.cue`, 'no accepted answer begins like the cue', prompt.cue)
         check(file, `${path}.prompt.cue`, words((prompt.cue ?? '').replace(/\p{L}+…/gu, '')), loose, heard)
       }
       if (answer.lang === 'fi') {
@@ -372,6 +376,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         if (!fi || mode !== 'typed') add(file, path, 'only a typed Finnish card can ask with a picture')
         const { name, alt } = prompt.picture
         if (options.pictures && options.pictures.get(name) !== alt) add(file, `${path}.prompt.picture`, `there is no picture ${name} that shows “${alt}”`)
+        const shows = options.pictureWords?.get(name)
+        if (shows !== undefined && lower(shows) !== lower(n.lemma)) add(file, `${path}.prompt.picture`, `the picture shows ${shows}, not this word`, n.lemma)
       }
       const shown = [prompt.text, prompt.cue, prompt.gloss, prompt.picture?.alt, ...(prompt.turns ?? []).flatMap((t) => [t.standard, t.spoken])].map((text) => ` ${plain(text ?? '')} `)
       for (const form of new Set(accepted)) {
@@ -467,19 +473,19 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
   }
 
   /**
-   * A Finnish word is taught once (R7.2.1). The pairs that were here before Phase 7.2, such as *kysyä* in a chapter and in
-   * the core pack, stand in `repeated-words.json`: taking one away would take away what was studied on it.
+   * A Finnish word is taught once (R7.2.1). `repeated-words.json` says how many items a word may have: those that were
+   * here twice before Phase 7.2, since taking one away would take away what was studied on it, and words written alike.
    */
-  const senses = (n: ContentNote) => (n.gloss ?? '').toLowerCase().split(/[,;(]/u).map((s) => s.trim().replace(/^(?:to|a|an|the) /u, '')).filter(Boolean)
-  const taught = new Map<string, ContentNote[]>()
+  const taught = new Map<string, string[]>()
   for (const { key, notes } of [...chapters, ...packs]) {
     notes.forEach((n, i) => {
       const word = n.lemma.toLowerCase()
-      if (!n.key.startsWith('fi.') || n.kind === 'concept' || repeated.has(word)) return
+      if (!n.key.startsWith('fi.') || n.kind === 'concept') return
       const before = taught.get(word) ?? []
-      const other = before.find((o) => senses(o).some((s) => senses(n).includes(s)))
-      if (other) add(files.get(key) ?? key, `notes.${i} (${n.key})`, `the same word with the same meaning is already in the course as ${other.key}`, n.lemma)
-      taught.set(word, [...before, n])
+      const may = repeated.get(word) ?? 1
+      if (before.length >= may)
+        add(files.get(key) ?? key, `notes.${i} (${n.key})`, `the word is already in the course as ${before.join(', ')}. If one more item is meant, repeated-words.json says so`, n.lemma)
+      taught.set(word, [...before, n.key])
     })
   }
 
@@ -536,7 +542,7 @@ async function main(args: string[]) {
   const complete = args.includes('--complete')
   const only = args.flatMap((arg, i) => (args[i - 1] === '--only' ? [arg] : []))
   const pictures = readPictures('src/pictures', readFileSync('src/styles/tokens.css', 'utf8'))
-  const checked = validateContent(dir, await loadAnalyzer(), { complete, pictures: pictures.names })
+  const checked = validateContent(dir, await loadAnalyzer(), { complete, pictures: pictures.names, pictureWords: pictures.words })
   const all = { ...checked, problems: [...pictures.problems, ...checked.problems] }
   const { pending, unused } = only.length > 0 ? { pending: [], unused: [] } : all
   const problems = only.length > 0 ? all.problems.filter((p) => only.some((o) => p.file.includes(o))) : all.problems

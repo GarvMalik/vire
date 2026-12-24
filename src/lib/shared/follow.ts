@@ -20,7 +20,8 @@ const PAIRS = [
 ] as const
 
 const NOTE_LIMIT = 900
-const ASK_BY_MEANING = 'Type the word for this'
+/** What a card that asked with a picture says once the picture no longer fits (REQ-029). */
+export const ASK_BY_MEANING = 'Type the word for this'
 
 const sameExample = (a: Example, b: Example): boolean =>
   a.standard === b.standard && a.spoken === b.spoken && a.regional === b.regional && a.gloss === b.gloss && Boolean(a.reworded) === Boolean(b.reworded)

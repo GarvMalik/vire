@@ -23,11 +23,11 @@ const row = (label: string, value: string | null) => (value ? `<p><span class="l
 
 function item({ file, slug, note }: SheetItem): string {
   const { detail } = note
+  const line = (e: Example) => `<li>${[e.standard, e.spoken, e.regional].filter((t) => t !== null).map((t) => `<b>${escape(t)}</b>`).join('<br>')}${e.gloss ? `<br>${escape(e.gloss)}` : ''}</li>`
   const cards = note.cards.map(({ mode, prompt, answer }) => {
     const wrong = answer.reject.map((r) => `<li><b>${escape(r.text)}</b>: ${marked(r.reason)}</li>`).join('')
     return `<li><p><b>${escape(prompt.text)}</b>${prompt.cue ? ` (${escape(prompt.cue)})` : ''}${prompt.picture ? ` [picture: ${escape(prompt.picture.alt)}]` : ''} → <b>${answer.accept.length > 0 ? answer.accept.map(escape).join(' / ') : escape(answer.display)}</b> <span class="label">${mode}</span></p>${prompt.options ? `<p>${prompt.options.map(escape).join(', ')}</p>` : ''}${prompt.turns ? `<ul>${answer.examples.map(line).join('')}</ul>` : ''}${answer.note ? `<p>${marked(answer.note.text)}</p>` : ''}${wrong ? `<p class="label">Marked as wrong</p><ul>${wrong}</ul>` : ''}</li>`
   })
-  const line = (e: Example) => `<li>${[e.standard, e.spoken, e.regional].filter((t) => t !== null).map((t) => `<b>${escape(t)}</b>`).join('<br>')}${e.gloss ? `<br>${escape(e.gloss)}` : ''}</li>`
   const examples = detail.examples.map(line)
   // A conversation is read as a whole, and then each good answer to the turn that is left open.
   const talk = detail.dialogue ? `<ol>${detail.dialogue.map(line).join('')}</ol>` : ''
@@ -74,8 +74,9 @@ document.getElementById('save').addEventListener('click', () => {
   const right = {}, changes = []
   for (const a of articles) {
     const { said, change } = read(a)
-    if (said === 'right') (right[a.dataset.file] ??= []).push(a.dataset.slug)
-    if (said === 'wrong') changes.push(id(a) + ' (' + a.dataset.lemma + '): ' + (change.replace(/\\s+/g, ' ') || 'needs a change'))
+    // Someone who wrote a correction and then chose "Right" still wants it read.
+    if (said === 'right' && !change) (right[a.dataset.file] ??= []).push(a.dataset.slug)
+    if (said === 'wrong' || change) changes.push(id(a) + ' (' + a.dataset.lemma + '): ' + (said === 'right' ? '(marked as right) ' : '') + (change.replace(/\\s+/g, ' ') || 'needs a change'))
   }
   const text = Object.entries(right).map(([file, slugs]) => day + ' | person | ' + file + ' | only ' + slugs.join(' ')).join('\\n') + '\\n\\nTo change:\\n' + changes.join('\\n') + '\\n'
   const link = document.createElement('a')

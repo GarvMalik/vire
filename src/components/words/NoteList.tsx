@@ -21,7 +21,7 @@ export function HitLine({ note, labels = true, now }: { note: NoteHit; labels?: 
         {now !== undefined && <span>{seenWords(note.seenAt, now)}</span>}
         {labels && note.doubtful && <span>doubtful</span>}
         {labels && note.unsure && !note.doubtful && <span>in doubt</span>}
-        {labels && note.reviewStatus === 'needs-review' && !note.unsure && <span>not read yet</span>}
+        {labels && note.reviewStatus === 'needs-review' && !note.unsure && !note.doubtful && <span>not read yet</span>}
         {note.cefr && <span>{note.cefr}</span>}
       </span>
     </>

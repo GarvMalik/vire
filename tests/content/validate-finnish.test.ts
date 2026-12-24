@@ -52,10 +52,10 @@ const fixture = (): Fixture => ({
   },
   pack: { key: 'fi.pack.test', track: 'fi', title: 'Test pack', intro: 'Intro.', notes: [note('fi.test.one')] },
   // Every note here is a table.
-  extra: { 'repeated-words.json': ['pöytä'] },
+  extra: { 'repeated-words.json': [{ word: 'pöytä', items: 9 }] },
 })
 
-function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Map<string, string>) {
+function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Map<string, string>, pictureWords?: Map<string, string>) {
   const f = fixture()
   change(f)
   const dir = mkdtempSync(join(tmpdir(), 'vire-content-'))
@@ -64,7 +64,7 @@ function run(change: (f: Fixture) => void = () => {}, complete = false, pictures
   mkdirSync(join(dir, 'packs'))
   const files = { 'manifest.json': f.manifest, 'confusion.json': [], 'chapters/nouns/test.json': f.chapter, 'packs/test.json': f.pack, ...f.extra }
   for (const [name, value] of Object.entries(files)) writeFileSync(join(dir, name), JSON.stringify(value))
-  const report = validateContent(dir, analyzer, { complete, ...(pictures ? { pictures } : {}) })
+  const report = validateContent(dir, analyzer, { complete, ...(pictures ? { pictures } : {}), ...(pictureWords ? { pictureWords } : {}) })
   return { ...report, text: report.problems.map(line).join('\n') }
 }
 const plain: ContentNote['detail'] = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
@@ -113,6 +113,7 @@ describe('the content check', () => {
     ['R7.1.4 slang that does not say how rude it is', (f) => english(f, { detail: { ...plain, register: 'slang; British' } }), 'slang needs "region:" and "rudeness:"'],
     ['the same word twice in the packs', (f) => void (f.pack.notes = [note('fi.pack.a'), note('fi.pack.b')]), 'already in the packs'],
     ['R7.2.1 a word that a chapter teaches already, with the same meaning', (f) => void (f.extra['repeated-words.json'] = []), 'already in the course as fi.nouns.test.n1'],
+    ['R7.2.1 one item more than a repeated word may have', (f) => void (f.extra['repeated-words.json'] = [{ word: 'pöytä', items: 2 }]), 'already in the course as fi.nouns.test.n1, fi.nouns.test.n2'],
     ['a title unlike the manifest', (f) => void (f.chapter.title = 'Other'), 'differs from the manifest'],
     ['an unknown chapter', (f) => void f.chapter.body.confusedWith.push({ key: 'fi.nouns.none', why: 'x' }), 'unknown chapter key'],
   ])('REQ-022 fails on %s', (_name, change, message) => {
@@ -203,6 +204,7 @@ describe('the content check', () => {
     expect(run(asks('a table'), false, pictures('a table')).problems).toEqual([])
     expect(run(asks('a book on it: pöydällä'), false, pictures('a book on it: pöydällä')).text).toContain('the answer is visible')
     expect(run(asks('a chair'), false, pictures('a table')).text).toContain('there is no picture poyta that shows “a chair”')
+    expect(run(asks('a table'), false, pictures('a table'), new Map([['poyta', 'tuoli']])).text).toContain('the picture shows tuoli, not this word')
   })
 
   it('REQ-010 a genitive may have a possessive ending, which the analyser reads as the basic form', () => {

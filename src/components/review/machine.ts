@@ -116,6 +116,12 @@ export const initialState: ReviewState = { status: 'loading' }
 const optionsOf = (view: SessionView, card: StudyCard | null): string[] =>
   card?.prompt.options ? shuffled(card.prompt.options, `${view.sessionId}:${card.id}:${view.done}`) : []
 
+/**
+ * The card stays on screen in the panel while its grade is saved, and each save raises its version by one. Counted here
+ * and not asked of the server: if another tab changed the card meanwhile, an edit from this one must still be refused.
+ */
+const raised = (card: StudyCard | null, by: number): StudyCard | null => card && { ...card, version: card.version + by }
+
 const present = (view: SessionView, turn: number, notice: Notice | null): Ready => ({
   status: 'ready',
   view,
@@ -258,7 +264,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       if (state.pending?.input.attemptId !== action.attemptId) return state
       if (state.pending.drawer) {
         const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null }
-        return { ...state, view: action.view, pending: null, queued: null, notice: null, miss }
+        return { ...state, view: action.view, card: raised(state.card, 1), pending: null, queued: null, notice: null, miss }
       }
       const shown = state.card
       const now = action.view.current
@@ -302,7 +308,8 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       const step = state.miss?.saving
       if (!state.miss || step?.kind !== 'cause') return state
       const changed = action.attemptId !== state.miss.attemptId
-      return { ...state, view: action.view, miss: { ...state.miss, attemptId: action.attemptId, cause: step.cause, changed, saving: null } }
+      // A slip takes the Again back and saves a Hard: two changes of the card.
+      return { ...state, view: action.view, card: raised(state.card, changed ? 2 : 0), miss: { ...state.miss, attemptId: action.attemptId, cause: step.cause, changed, saving: null } }
     }
 
     case 'retryChecking':

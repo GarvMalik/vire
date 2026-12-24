@@ -1,6 +1,7 @@
 /** Turns the edit form into a card, or says which field is wrong and why. */
 import { CardAnswer, CardPrompt } from '~/lib/shared/card'
 import { normalize } from '~/lib/nlp/normalize'
+import { ASK_BY_MEANING } from '~/lib/shared/follow'
 import type { StudyCard } from '~/lib/shared/study'
 
 export type EditField = 'instruction' | 'text' | 'cue' | 'gloss' | 'display' | 'accept' | 'form' | 'note'
@@ -55,16 +56,20 @@ export function readEdit({ mode, prompt, answer }: Pick<StudyCard, 'mode' | 'pro
   const options = prompt.options?.map((o) => (o === answer.display ? display : o))
   if (options && (!options.includes(display) || new Set(options).size < options.length))
     return refuse('Answer must stay one of the choices, and differ from the others.')
-  // Another answer is another thing, which the picture does not show (REQ-029). Its English stands in.
+  // Another answer is another thing, which the picture does not show (REQ-029). Its English stands in, and the first
+  // letters of the old word go. What the user has written in those fields stays.
   const { picture, ...rest } = prompt
+  const asks = picture !== undefined && changed
+  const instruction = read('instruction')
+  const cue = read('cue') || null
   const nextPrompt = CardPrompt.safeParse({
     ...rest,
     ...(options ? { options } : {}),
     ...(picture && !changed ? { picture } : {}),
-    instruction: read('instruction'),
+    instruction: asks && instruction === prompt.instruction ? ASK_BY_MEANING : instruction,
     text: read('text'),
-    cue: read('cue') || null,
-    gloss: read('gloss') || (picture && changed ? picture.alt : null),
+    cue: asks && cue === prompt.cue ? null : cue,
+    gloss: read('gloss') || (asks ? picture.alt : null),
   })
   const nextAnswer = CardAnswer.safeParse({
     ...answer,

@@ -10,7 +10,7 @@ import * as library from '~/db/library-service.server'
 import { openDatabase, type Db } from '~/db/open.server'
 import * as transfer from '~/db/transfer-service.server'
 import type { ExportFormat } from '~/lib/shared/transfer'
-import { fixture, writeContent } from './content-fixtures'
+import { fixture, writeContent, type Fixture } from './content-fixtures'
 import { at, cleanUp, grade, MINUTE, openTest, rows, seeded, start, tempDir, undo, unwrap } from './helpers'
 
 // Whole histories are written and fitted here, which is slow beside other test files on a busy machine.
@@ -145,6 +145,30 @@ describe('export and import', () => {
     expect(done.problems).toEqual([])
     expect(done.add.reviews).toBe(3)
     expect(await everything(target)).toEqual(await everything(source))
+  })
+
+  it('R7.2.4 a file cannot say that a person has read an item, unless the course here says the same', async () => {
+    const read1 = (f: Fixture) => void (f.chapters[0]!.notes[0]!.detail.readBy = 'person')
+    const withRead = async (change: (f: Fixture) => void) => {
+      const f = fixture()
+      change(f)
+      const db = await openDatabase({ mode: 'test', dir: tempDir(), now: at(1), contentDir: writeContent(f) })
+      extra.push(db)
+      return db
+    }
+    const claims = async (db: Db) => rows<{ lemma: string; review_status: string }>(db, "SELECT lemma, review_status FROM notes WHERE json_extract(data, '$.detail.readBy') IS NOT NULL")
+    const file = await read(await withRead(read1))
+    expect(file).toContain('readBy')
+    // The same course: the claim is its own.
+    const same = await withRead(read1)
+    await importFile(same, file)
+    expect(await claims(same)).toHaveLength(1)
+    // Another course, where nobody has read it.
+    const other = await withContent()
+    await importFile(other, file)
+    expect(await claims(other)).toEqual([])
+    const [row] = await rows<{ review_status: string }>(other, `SELECT review_status FROM notes WHERE lemma = '${fixture().chapters[0]!.notes[0]!.lemma}'`)
+    expect(row?.review_status).toBe('needs-review')
   })
 
   it('REQ-014 only adds, and takes history only with its card', async () => {
@@ -370,6 +394,15 @@ describe('export and import', () => {
     const round = await importFile(into, anki, 'vire.txt')
     expect(round.done.add.cards).toBeGreaterThan(0)
     expect(round.done.chosen).toEqual({ front: 1, back: 2, header: false })
+  })
+
+  it('REQ-034 the Anki file gives what was said before the open turn of a conversation', async () => {
+    const f = fixture()
+    const say = (standard: string) => ({ standard, spoken: null, regional: null, gloss: 'x' })
+    f.chapters[0]!.notes[0]!.cards[0]!.prompt.turns = [{ ...say('Hei! Mitä saisi olla?'), who: 'they' }]
+    const db = await openDatabase({ mode: 'test', dir: tempDir(), now: at(1), contentDir: writeContent(f) })
+    extra.push(db)
+    expect(await read(db, 'anki')).toContain(`[They: Hei! Mitä saisi olla?] ${f.chapters[0]!.notes[0]!.cards[0]!.prompt.text}`)
   })
 
   it('REQ-014 writes chapters and notes as Markdown', async () => {

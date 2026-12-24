@@ -1,5 +1,5 @@
 import { clean } from './clean'
-import { answer, answerWith, expect, field, gotoReady, openReview, PICKED, prompt, reveal, start, test, type Part } from './helpers'
+import { answer, answerWith, expect, field, findAnywhere, gotoReady, openReview, PICKED, prompt, reveal, start, test, type Part } from './helpers'
 
 const KOIRA: Part = { items: [{ find: (n) => n.key === 'fi.core.koira', cards: (c) => c.mode === 'flip' }] }
 
@@ -48,8 +48,8 @@ test('REQ-029 a picture can be the question: it is described without the word, a
   const picture = page.getByRole('img', { name: 'a scarf' })
   await expect(picture.locator('svg')).toBeVisible()
   await expect(prompt(page)).toContainText('Name what the picture shows')
-  // Nothing on the page says the word before it is written.
-  expect((await page.locator('body').innerText()).toLowerCase()).not.toContain('huivi')
+  // Nothing on the page says the word before it is written, not even where it cannot be seen.
+  expect(await findAnywhere(page, ['huivi'])).toEqual([])
   await clean(page, 'a picture as the question')
   await page.setViewportSize({ width: 390, height: 844 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)

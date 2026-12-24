@@ -25,7 +25,7 @@ import { DEFAULT_SETTINGS, Settings } from '../lib/shared/scheduling'
 import type { Columns, ImportPreview } from '../lib/shared/transfer'
 import { Draft } from './capture-service.server'
 import { columnNames, EXPORTED_TABLES, JSON_FORMAT, JSON_VERSION, tableName, unescapeFormula } from './export.server'
-import { LogSettings, NO_DETAIL, NoteData, noteData, PackBody, PendingUpdate, SessionQueue, writeJson } from './json.server'
+import { LogSettings, NO_DETAIL, NoteData, noteData, PackBody, PendingUpdate, readJson, SessionQueue, writeJson } from './json.server'
 import { OwnChapterBody } from './library-service.server'
 import { Metrics, replayCards } from './memory-service.server'
 import { activeEpochId, type Conn } from './repo.server'
@@ -628,9 +628,35 @@ const tally = (tables: Tables) => ({
   collections: tables.collections.length,
 })
 
+/**
+ * "A person has read this" is the course's own word (R7.2.4), and a file can be written by anyone. So it is taken
+ * only for an item that the course here holds in the same words with the same claim.
+ */
+async function withoutClaims(conn: Conn, rows: Row[]): Promise<Row[]> {
+  const claims = (row: Row) => readJson(NoteData, String(row.data)).detail.readBy !== undefined
+  const own = new Map((await conn.all<Row>(sql`SELECT content_key, data FROM notes WHERE origin = 'supplied'`)).map((r) => [r.content_key, r.data]))
+  return rows.map((row) => {
+    let next = row
+    if (claims(row) && (row.content_key === null || own.get(row.content_key) !== row.data)) {
+      const data = readJson(NoteData, String(row.data))
+      delete data.detail.readBy
+      next = { ...next, data: writeJson(NoteData, data), review_status: 'needs-review' }
+    }
+    if (typeof next.pending_update === 'string') {
+      const waiting = readJson(PendingUpdate, next.pending_update)
+      if (waiting.detail.readBy !== undefined) {
+        delete waiting.detail.readBy
+        next = { ...next, pending_update: writeJson(PendingUpdate, { ...waiting, reviewStatus: 'needs-review' }) }
+      }
+    }
+    return next
+  })
+}
+
 async function planVire(conn: Conn, source: string): Promise<Plan> {
   const problems: Problem[] = []
-  const tables = readVire(source, problems)
+  const read = readVire(source, problems)
+  const tables: Tables = { ...read, notes: await withoutClaims(conn, read.notes) }
   // A file whose notes are all here already has nothing to put in the place of anything.
   const noteIds = new Set((await conn.all<{ id: string }>(sql`SELECT id FROM notes`)).map((r) => r.id))
   const pristine = tables.notes.some((r) => !noteIds.has(r.id as string)) && (await isPristine(conn))

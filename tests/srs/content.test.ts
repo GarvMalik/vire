@@ -110,6 +110,29 @@ describe('content sync', () => {
     expect(stale).toMatchObject({ ok: false, error: { code: 'stale_card' } })
   })
 
+  it('REQ-012 a card the user deleted does not come back with a new wording, and can still be brought back', async () => {
+    const { db, folder, content } = await studied()
+    const talo = await noteNamed(db, 'talo')
+    const [gone, other] = talo.cards
+    unwrap(await library.deleteCard(db, { id: gone!.id }, at(1)))
+    const count = async () => (await rows(db, `SELECT id FROM cards WHERE note_id = '${talo.id}'`)).length
+    const before = await count()
+    const report = await update(db, folder, content, (c) => {
+      const [n] = c.chapters[0]!.notes
+      n!.cards = n!.cards.map((x) => ({ ...x, prompt: { ...x.prompt, instruction: 'Answer again' } }))
+    })
+    expect(report).toMatchObject({ replaced: 1, retired: 0 })
+    expect(await count()).toBe(before)
+    expect((await noteNamed(db, 'talo')).cards.map((c) => [c.id, c.prompt.instruction])).toEqual([[other!.id, 'Answer again']])
+    // It is no longer in the course, and then it is again.
+    const [cards] = [content.chapters[0]!.notes[0]!.cards]
+    await update(db, folder, content, (c) => void (c.chapters[0]!.notes[0]!.cards = cards.slice(1)), at(3))
+    await update(db, folder, content, (c) => void (c.chapters[0]!.notes[0]!.cards = cards), at(4))
+    expect((await noteNamed(db, 'talo')).cards.map((c) => c.id)).toEqual([other!.id])
+    unwrap(await library.restoreCard(db, { id: gone!.id }, at(5)))
+    expect((await noteNamed(db, 'talo')).cards.map((c) => [c.id, c.prompt.instruction])).toContainEqual([gone!.id, 'Answer again'])
+  })
+
   it('REQ-012 an edited item is kept with the new version beside it, and either can be chosen', async () => {
     const { db, folder, content } = await studied()
     const edit = async (lemma: string) => {

@@ -11,7 +11,7 @@ const notes = new Map(all.map((n) => [n.key, n]))
 
 describe('R7.2.4 who has read what', () => {
   it('R7.2.4 reads a line, and says what is wrong with one', () => {
-    const { log, errors } = parseReadingLog('// a note\n2026-12-24 | person | packs/a/b | only x y | Fine.\n2026-12-24 | ai | packs/a/b | except x\n2026-12-23 | early-ai | chapters/c | all\n')
+    const { log, errors } = parseReadingLog('// a note\n2026-12-24 | person | packs/a/b | only x y | Fine.\n2026-12-24 | ai | packs/a/b | except x\n2026-12-23 | early-ai | chapters/c | only (text) z\n')
     expect(errors).toEqual([])
     expect([...readersOf(log, 'packs/a/b', 'x')]).toEqual(['person'])
     expect([...readersOf(log, 'packs/a/b', 'y')]).toEqual(['person', 'ai'])
@@ -19,14 +19,16 @@ describe('R7.2.4 who has read what', () => {
     // A list of single items does not cover the chapter's own text.
     expect([...readersOf(log, 'packs/a/b', null)]).toEqual(['ai'])
     expect([...readersOf(log, 'chapters/c', null)]).toEqual(['early-ai'])
+    expect([...readersOf(log, 'chapters/c', 'added-later')]).toEqual([])
     expect(staleLines(log, new Map([['packs/a/b', new Set(['x', 'y'])]]))).toEqual(['line 4: there is no curriculum/chapters/c.txt'])
-    expect(staleLines(log, new Map([['packs/a/b', new Set(['x'])], ['chapters/c', new Set()]]))).toEqual(['line 2: packs/a/b has no item "y"'])
+    expect(staleLines(log, new Map([['packs/a/b', new Set(['x'])], ['chapters/c', new Set(['z'])]]))).toEqual(['line 2: packs/a/b has no item "y"'])
   })
 
   it.each([
     ['today | person | a | all', 'starts with a day'],
     ['2026-12-24 | Matti | a | all', 'the reader is'],
     ['2026-12-25 | early-ai | a | all', 'early-ai is for readings up to'],
+    ['2026-12-24 | early-ai | a | all', 'early-ai names what was read'],
     ['2026-12-24 | person | a | most', 'says what was read'],
     ['2026-12-24 | person | a | only', 'names no items'],
     ['2026-12-24 | person | a | all x', 'names no items'],
@@ -38,10 +40,12 @@ describe('R7.2.4 who has read what', () => {
     const { log, errors } = parseReadingLog(source)
     expect(errors).toEqual([])
     const wait = all.filter((n) => n.reviewStatus === 'needs-review')
-    // Closed for good: 1,553 Finnish and 182 English items were read by an AI before Phase 7.2, less those that were changed since.
+    // Closed for good: 1,731 items were read by an AI before Phase 7.2 and have not changed since.
     const early = all.filter((n) => n.reviewStatus === 'reviewed' && n.detail.readBy === undefined)
-    expect(early.length).toBeLessThanOrEqual(1735)
+    expect(early.length).toBeLessThanOrEqual(1731)
     expect(log.filter((r) => r.reader === 'early-ai' && /tunneverbit|adpositions|ut-nut|osma|20-tampere|campus|short-forms|50-minimal|40-c2/.test(r.file))).toEqual([])
+    // The Finnish page says "No Finnish speaker has read it yet." Change that line of FinnishScreen.tsx with the first such reading.
+    expect(log.filter((r) => r.reader === 'person' && r.file.startsWith('chapters/'))).toEqual([])
     expect(wait.filter((n) => n.doubt !== null).length).toBeLessThan(30)
   })
 
@@ -54,6 +58,11 @@ describe('R7.2.4 who has read what', () => {
     const [one] = unread
     const page = readingSheet([{ ...one!, note: { ...one!.note, lemma: '</article><script>alert(1)</script>' } }], 'fi')
     expect(page).not.toContain('<script>alert')
+    // Every kind of item: conversations, choices, pictures.
+    for (const track of ['fi', 'en'] as const) {
+      const every = toRead('curriculum', notes, log, { track, unread: false })
+      expect(readingSheet(every, track).split('<article').length - 1).toBe(every.length)
+    }
     expect(page).toContain('lang="fi"')
   })
 })

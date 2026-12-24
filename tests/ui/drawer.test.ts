@@ -69,6 +69,13 @@ describe('REQ-007 Again opens the drawer', () => {
     expect(s.miss).toBeNull()
   })
 
+  it('REQ-010 the card in the panel has the version its grade gave it, so that an edit from there is taken', () => {
+    expect(run(...open).card?.version).toBe(1)
+    expect(run(...open, { type: 'chooseCause', cause: 'gap', replacementId: 'r1' }, { type: 'causeSaved', attemptId: 'a1', view: after }).card?.version).toBe(1)
+    // A slip takes the Again back and saves a Hard.
+    expect(run(...open, slip, hard).card?.version).toBe(3)
+  })
+
   it('REQ-007 a slip turns Again into Hard, is chosen once, and says the new interval', () => {
     const s = run(...open, slip, hard)
     expect(s.miss).toMatchObject({ attemptId: 'r1', cause: 'slip', changed: true, saving: null })

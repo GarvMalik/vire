@@ -10,8 +10,11 @@ export async function loadPicture(name: string | null | undefined): Promise<stri
   const ready = loaded.get(name)
   if (ready) return ready
   try {
-    const svg = await files[`../../pictures/${name}.svg`]?.()
-    if (!svg) return null
+    const file = await files[`../../pictures/${name}.svg`]?.()
+    if (!file) return null
+    // The parts of a drawing are named after its word, `huivi-1`. The page may not hold that before the answer (REQ-006).
+    const part = `picture-${loaded.size}-`
+    const svg = file.replaceAll(`id="${name}-`, `id="${part}`).replaceAll(`url(#${name}-`, `url(#${part}`)
     loaded.set(name, svg)
     return svg
   } catch {
@@ -41,5 +44,6 @@ export function Picture({ name, alt }: { name: string; alt?: string }) {
   if (missing) return null
   // Our own files, which `pnpm content:check` allows to hold plain shapes only. The space is kept while one loads.
   const seen = alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true }
-  return <div {...seen} data-picture={name} className="size-24 shrink-0 sm:size-32" {...(svg ? { dangerouslySetInnerHTML: { __html: svg } } : {})} />
+  // The name of the file is the word itself, so the page does not hold it while the picture is the question.
+  return <div {...seen} data-picture={alt ? '' : name} className="size-24 shrink-0 sm:size-32" {...(svg ? { dangerouslySetInnerHTML: { __html: svg } } : {})} />
 }

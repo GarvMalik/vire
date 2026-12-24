@@ -64,6 +64,9 @@ describe('card edit', () => {
     expect(prompt({ note: 'My own rule' })).toMatchObject({ gloss: null, picture: { name: 'poyta' } })
     expect(prompt({ display: 'tuolilla' })).toMatchObject({ gloss: 'a table' })
     expect(prompt({ display: 'tuolilla' })).not.toHaveProperty('picture')
+    // The first letters and "Name what the picture shows" were about the old word. The user's own wording stays.
+    expect(prompt({ display: 'tuolilla' })).toMatchObject({ instruction: 'Type the word for this', cue: null })
+    expect(prompt({ display: 'tuolilla', cue: 'tuo…', instruction: 'Mine' })).toMatchObject({ instruction: 'Mine', cue: 'tuo…' })
   })
 
   it('REQ-010 a form the user starts to accept is no longer refused', () => {

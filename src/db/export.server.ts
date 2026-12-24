@@ -188,9 +188,10 @@ async function* anki(tx: Transaction): AsyncGenerator<string> {
   for await (const cards of cardPages(tx))
     yield cards
       .map((c) => {
-        const { text, cue, picture } = c.prompt
-        // The file holds text only, so a picture is told in words.
-        const front = [text, cue && `(${cue})`, picture && `[picture: ${picture.alt}]`].filter(Boolean).join(' ')
+        const { text, cue, picture, turns } = c.prompt
+        const said = turns?.map((t) => `${t.who === 'you' ? 'You' : 'They'}: ${t.standard}`).join(' / ')
+        // The file holds text only, so a picture is told in words. A conversation comes with what was said before.
+        const front = [said && `[${said}]`, text, cue && `(${cue})`, picture && `[picture: ${picture.alt}]`].filter(Boolean).join(' ')
         return [c.id, front, c.answer.display].map(ankiField).join('\t') + '\n'
       })
       .join('')

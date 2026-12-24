@@ -156,6 +156,7 @@ WHEN the user submits a phrase, sentence, Finnish word, grammar concept or link 
 WHEN the user creates a chapter, concept or deck, the app SHALL store it in the same tables as the supplied content and make its cards available to scheduling and search at once, and to contrast drills as soon as REQ-005 allows.
 
 - Supplied content can be edited. A later content update never overwrites the user's edits; it offers them side by side.
+- A card that the user deleted SHALL stay deleted when a content update changes its item. Added on 2026-12-24.
 - WHEN the user edits an item, each of its cards whose question and answer are both the item's own text (the word, its spoken form and its meaning, or the same three of one example) SHALL change with it, together with examples and notes that a card copied from the item. Its schedule and history stay. A card with wording of its own, such as a sentence with a gap, stays as it is, and the page SHALL say how many cards changed and how many to check. Added on 2026-12-24.
 
 ### REQ-027 Filters in the long lists (event) — added on 2026-12-23
@@ -240,6 +241,7 @@ The app SHALL export everything the user has made or done as JSON, notes and cha
 - Two files help to make one that fits: instructions for any AI the user chooses, to turn the user's own file into a CSV for Vire, and a template to fill in by hand. The app itself sends nothing to an AI for this.
 - A CSV file whose first row names `word` and `meaning` may also have `level`, `note`, `example`, `spoken example` and `example meaning`, in any order. They become the card's level, note and example. A level such as `B1` alone counts as B1.1. IF one of these cannot be used, THEN the row is added without it and the preview says so. The two sides may be swapped in the preview, and the rest comes along. Rows whose word starts with `#` are left out and counted in the preview, and rows a spreadsheet left empty are ignored.
 - An import checks the whole file first, shows what it will add and skip, and then runs in one transaction.
+- An import SHALL NOT take a file's word that a person has read an item. The mark stays only where the course on this machine holds the same item with the same mark (R7.2.4). Added on 2026-12-24.
 
 ### REQ-015 Offline and without keys (unwanted behaviour)
 IF there is no API key, or no network, THEN the app SHALL keep study, manual editing, supplied content, search, answer checking and saved audio working, with no error shown for things the user did not ask for.

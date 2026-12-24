@@ -1,107 +1,108 @@
 // Who has read what (R7.2.4). One line for each reading:
 //   day | reader | file without .txt | all, "only slug slug" or "except slug slug" | remark
+// "(text)" is a chapter's own text.
 // The reader is "person" (someone who speaks the language), "ai" (a second AI reader), or "early-ai" (one from before
 // Phase 7.2, which still counts; no new lines of that kind). Never write a person's name here.
 // Only a person makes a new item "reviewed". What stands in no line is "not read yet". Nobody who speaks Finnish has read
 // any of it so far. The items of Phase 6.4 were marked as read without a record, so they stand in no line.
 
-2026-12-23 | early-ai | chapters/nouns/adverbial-forms | all
-2026-12-23 | early-ai | chapters/nouns/as-ton-in | all
-2026-12-23 | early-ai | chapters/nouns/basic-forms | all
-2026-12-23 | early-ai | chapters/nouns/comparison | except yhta-kuin lampimin
-2026-12-23 | early-ai | chapters/nouns/demonstratives | all
-2026-12-23 | early-ai | chapters/nouns/essive-translative | all
-2026-12-23 | early-ai | chapters/nouns/gradation | all
-2026-12-23 | early-ai | chapters/nouns/inner-cases | all
-2026-12-23 | early-ai | chapters/nouns/marginal-cases | all
-2026-12-23 | early-ai | chapters/nouns/nen-e | all
-2026-12-23 | early-ai | chapters/nouns/old-new-i | all
-2026-12-23 | early-ai | chapters/nouns/outer-cases | all
-2026-12-23 | early-ai | chapters/nouns/partitive | except monta-vs-paljon
-2026-12-23 | early-ai | chapters/nouns/plural-stem | except mansikoita opettajia kiharoita-vs-kiharia
-2026-12-23 | early-ai | chapters/nouns/possessive | all
-2026-12-23 | early-ai | chapters/nouns/us | all
-2026-12-23 | early-ai | chapters/object/aspect | all
-2026-12-23 | early-ai | chapters/object/decision | all
-2026-12-23 | early-ai | chapters/object/partitive-verbs | all
-2026-12-23 | early-ai | chapters/object/total-forms | all
-2026-12-23 | early-ai | chapters/rections/at | all
-2026-12-23 | early-ai | chapters/rections/correlates | all
-2026-12-23 | early-ai | chapters/rections/from | except saada
-2026-12-23 | early-ai | chapters/rections/infinitive | all
-2026-12-23 | early-ai | chapters/rections/to | all
-2026-12-23 | early-ai | chapters/rections/translative | all
-2026-12-23 | early-ai | chapters/sentences/change | all
-2026-12-23 | early-ai | chapters/sentences/clitics | all
-2026-12-23 | early-ai | chapters/sentences/existential | all
-2026-12-23 | early-ai | chapters/sentences/generic | all
-2026-12-24 | early-ai | chapters/sentences/idioms | all
-2026-12-23 | early-ai | chapters/sentences/necessity | except ei-saa-vs-ei-tarvitse tykata-vs-pitaa ei-tarvitse ei-tartte
-2026-12-23 | early-ai | chapters/sentences/on-hauskaa | all
-2026-12-23 | early-ai | chapters/sentences/possession | except ei-ole-kiire kipu-sarkee kipu-sattuu
-2026-12-23 | early-ai | chapters/sentences/relative | all
-2026-12-23 | early-ai | chapters/sentences/substitutes-reported | except finaalirakenne-akseen passiivin-referatiivi temporaalirakenne-tua
-2026-12-23 | early-ai | chapters/sentences/substitutes-time | all
-2026-12-23 | early-ai | chapters/sentences/weather | except vartin-yli tasan toissa-vuonna vuoden-paasta
-2026-12-23 | early-ai | chapters/sounds/boundary | all
-2026-12-23 | early-ai | chapters/sounds/grammatical-length | all
-2026-12-23 | early-ai | chapters/sounds/harmony | all
-2026-12-23 | early-ai | chapters/sounds/length | all
-2026-12-23 | early-ai | chapters/sounds/letters | all
-2026-12-23 | early-ai | chapters/sounds/ng-nk | all
-2026-12-23 | early-ai | chapters/spoken/consonants | all
-2026-12-23 | early-ai | chapters/spoken/endings | all
-2026-12-23 | early-ai | chapters/spoken/numbers | all
-2026-12-23 | early-ai | chapters/spoken/particles | all
-2026-12-23 | early-ai | chapters/spoken/pronouns | all
-2026-12-23 | early-ai | chapters/spoken/questions | all
-2026-12-23 | early-ai | chapters/spoken/short-verbs | all
-2026-12-23 | early-ai | chapters/spoken/tampere | all
-2026-12-23 | early-ai | chapters/spoken/vowels | all
-2026-12-23 | early-ai | chapters/spoken/words | all
-2026-12-23 | early-ai | chapters/verbs/a-e-infinitives | all
-2026-12-23 | early-ai | chapters/verbs/conditional | except wish spoken-conditional suggestion three-steps
-2026-12-23 | early-ai | chapters/verbs/future | all
-2026-12-23 | early-ai | chapters/verbs/gradation | all
-2026-12-23 | early-ai | chapters/verbs/imperative | all
-2026-12-23 | early-ai | chapters/verbs/ma-infinitive | all
-2026-12-23 | early-ai | chapters/verbs/negative | all
-2026-12-23 | early-ai | chapters/verbs/participles | all
-2026-12-23 | early-ai | chapters/verbs/passive-compound | all
-2026-12-23 | early-ai | chapters/verbs/passive | all
-2026-12-23 | early-ai | chapters/verbs/past | except spoken-denied
-2026-12-23 | early-ai | chapters/verbs/perfect | except evidential-lunta evidential-kaynyt
-2026-12-23 | early-ai | chapters/verbs/potential | all
-2026-12-23 | early-ai | chapters/verbs/type-1 | all
-2026-12-23 | early-ai | chapters/verbs/types-2-3 | all
-2026-12-23 | early-ai | chapters/verbs/types-4-6 | all
-2026-12-24 | early-ai | packs/c1-swaps/00-interview | all
-2026-12-23 | early-ai | packs/core/00-sample | all
-2026-12-23 | early-ai | packs/core/10-verbs | all
-2026-12-23 | early-ai | packs/core/20-nouns-people-home | all
-2026-12-23 | early-ai | packs/core/21-nouns-world | all
-2026-12-23 | early-ai | packs/core/30-adjectives | all
-2026-12-23 | early-ai | packs/core/31-small-words | all
-2026-12-23 | early-ai | packs/english/00-sample | all
-2026-12-23 | early-ai | packs/english/10-evidence-and-claims | all
-2026-12-23 | early-ai | packs/english/20-near-synonyms | all
-2026-12-23 | early-ai | packs/english/30-phrases | all
-2026-12-23 | early-ai | packs/food/00-food | all
-2026-12-23 | early-ai | packs/health/00-health | except kipu-valinta
-2026-12-23 | early-ai | packs/housing/00-sample | all
-2026-12-23 | early-ai | packs/housing/10-housing | all
-2026-12-24 | early-ai | packs/idioms/00-places | all
-2026-12-24 | early-ai | packs/rare-finds/00-corners | all
-2026-12-23 | early-ai | packs/shopping/00-shopping | all
-2026-12-24 | early-ai | packs/slang-american/00-everyday | all
-2026-12-24 | early-ai | packs/slang-british/00-everyday | all
-2026-12-24 | early-ai | packs/slang-genz/00-online | all
-2026-12-23 | early-ai | packs/society/00-society | all
-2026-12-23 | early-ai | packs/spoken/00-sample | all
-2026-12-23 | early-ai | packs/spoken/10-words | all
-2026-12-23 | early-ai | packs/spoken/20-talk | all
-2026-12-23 | early-ai | packs/transport/00-transport | all
-2026-12-23 | early-ai | packs/work/00-work | all
+2026-12-23 | early-ai | chapters/nouns/adverbial-forms | only (text) postitse puhelimitse ulos ylhaalta kaukaa lahemmas luokse lauantaisin kuukausittain kahdesti
+2026-12-23 | early-ai | chapters/nouns/as-ton-in | only (text) vieras asiakas kaunis rakas koditon sokeriton alkoholiton avain puhelin lammin
+2026-12-23 | early-ai | chapters/nouns/basic-forms | only (text) naapuri pankki katu kenka suomi lapsi agreement kenen housut groups
+2026-12-23 | early-ai | chapters/nouns/comparison | only (text) halvempi isomman parempi paras vanhin pisin than hitaammin enemman the-the
+2026-12-23 | early-ai | chapters/nouns/demonstratives | only (text) tassa taalla tuolla siella tanne tahan siihen talla
+2026-12-23 | early-ai | chapters/nouns/essive-translative | only (text) opettaja lapsena ill maanantai tana viikoksi perjantaiksi suomeksi avuksi
+2026-12-23 | early-ai | chapters/nouns/gradation | only (text) poyta kauppa ilta osoite ranne hammas tehdas liike
+2026-12-23 | early-ai | chapters/nouns/inner-cases | only (text) kaappi koulu tee huoneeseen espoo turku topic heinakuu koti worn
+2026-12-23 | early-ai | chapters/nouns/marginal-cases | only (text) syytta poikkeuksetta vaikeuksitta ilman lapsineen kalusteineen kasin omin-silmin jalan kaksin
+2026-12-23 | early-ai | chapters/nouns/nen-e | only (text) punainen suomalainen toinen virtanen perhe kirje laake vene nukke
+2026-12-23 | early-ai | chapters/nouns/old-new-i | only (text) ovi kieli pieni uusi vuosi kasi meri lumi toimi tunti
+2026-12-23 | early-ai | chapters/nouns/outer-cases | only (text) lattia asema tampere receiver aiti bussi aamu loma surface
+2026-12-23 | early-ai | chapters/nouns/partitive | only (text) lippu lasta juusto aika voi radio huone nainen vesi substance
+2026-12-23 | early-ai | chapters/nouns/plural-stem | only (text) omena kirja koira kaupoissa lasten ystavia kursseja huoneissa toihin hyvia
+2026-12-23 | early-ai | chapters/nouns/possessive | only (text) nimi puhelimeni autossamme laukkuuni takkinsa huoneessaan noun-owner mielestani kanssani
+2026-12-23 | early-ai | chapters/nouns/us | only (text) kysymys vastaus kokous rakennus rakkaus terveys mahdollisuus oikeus which-group
+2026-12-23 | early-ai | chapters/object/aspect | only (text) kesken tuleva tunnin-tunnissa loppuun valkoiseksi vahan muistaa joka-aamu ampua
+2026-12-23 | early-ai | chapters/object/decision | only (text) negation partitive-verb ongoing amount total-n plural-pronoun bare
+2026-12-23 | early-ai | chapters/object/partitive-verbs | only (text) rakastaa odottaa auttaa pelkaan ajatella ehdottaa kaivata etsia-loytaa harrastaa minua-vasyttaa
+2026-12-23 | early-ai | chapters/object/total-forms | only (text) n-paate kasky passiivi me-puheessa toinen-verbi persoona sen-ne luvut mitta
+2026-12-23 | early-ai | chapters/rections/at | only (text) kayda onnistua nayttaa kuulostaa tuntua maistua tuoksua altistua nauraa soittaa
+2026-12-23 | early-ai | chapters/rections/correlates | only (text) siita-etta siihen-etta silta-etta sita-etta ylpea vihainen tyytyvainen taynna syy
+2026-12-23 | early-ai | chapters/rections/from | only (text) pitaa tykata nauttia riippua kiittaa myohastya kiinnostua valittaa kysya
+2026-12-23 | early-ai | chapters/rections/infinitive | only (text) haluta-tehda alkaa ruveta lakata paasta-tekemaan pyytaa estaa kayda-massa oppia
+2026-12-23 | early-ai | chapters/rections/to | only (text) osallistua unohtaa jaada vasya paasta tutustua luottaa vastata tottua rakastua
+2026-12-23 | early-ai | chapters/rections/translative | only (text) muuttua tulla-ksi minusta-tulee valmistua maalata kaantaa luulla valita kutsua
+2026-12-23 | early-ai | chapters/sentences/change | only (text) hanesta-tuli tulos-perusmuoto ei-tullut heista-tuli vedesta-jaata tulin-iloiseksi itsensa tehda-jostakin
+2026-12-23 | early-ai | chapters/sentences/clitics | only (text) ko kin kaan tulikin han kohan pa s
+2026-12-23 | early-ai | chapters/sentences/existential | only (text) kadulla-on yksi-asia ainetta monta tavallinen ei-ole-siella onko-taalla muut-verbit
+2026-12-23 | early-ai | chapters/sentences/generic | only (text) taalla-voi saako jos-syo siella-oppii nakee-koko puhutaan koskaan-ei-tieda taytyy-ilman
+2026-12-24 | early-ai | chapters/sentences/idioms | only (text) kahvilla lomalla kylassa pahoillaan innoissaan hereilla tavattavissa tulossa kunnossa
+2026-12-23 | early-ai | chapters/sentences/necessity | only (text) taytyy pitaa on-pakko ei-saa pitaisi piti on-mentava
+2026-12-23 | early-ai | chapters/sentences/on-hauskaa | only (text) on-tylsaa uida-verbi on-hyva minusta minun-on-vaikea on-tarkeaa oli-hauskaa ikava hauska-tavata
+2026-12-23 | early-ai | chapters/sentences/possession | only (text) minulla-on hanella-on ei-ole rahaa lapsia avaimet nalka talossa-on
+2026-12-23 | early-ai | chapters/sentences/relative | only (text) joka jossa johon jonka jota jotka mika-lause minka-takia se-mita
+2026-12-23 | early-ai | chapters/sentences/substitutes-reported | only (text) kuuntelemalla sanomatta tietamattani juosten tulevansa maksaneensa liisan-muuttaneen hanen-tulevan hanen-kerrotaan ettei
+2026-12-23 | early-ai | chapters/sentences/substitutes-time | only (text) tullessani laittaessaan liisan-tullessa syotyani vieraiden-lahdettya saadakseni jotta tietaakseni ajaessa
+2026-12-23 | early-ai | chapters/sentences/weather | only (text) sataa sataa-lunta tuulla aurinko on-kylma pakkanen kello-on on-myoha
+2026-12-23 | early-ai | chapters/sounds/boundary | only (text) tule-tanne en-mene haluan-nahda perhe tervetuloa tulepa ala-tulla minulle
+2026-12-23 | early-ai | chapters/sounds/grammatical-length | only (text) suomeen kouluun puhuu tulee kalaa espooseen maahan kylaan
+2026-12-23 | early-ai | chapters/sounds/harmony | only (text) espoo kemi kyla jaakaappi syotko meri saari one-shape
+2026-12-23 | early-ai | chapters/sounds/length | only (text) tuli tuuli tulli kukka matto tapaan sataa mutta
+2026-12-23 | early-ai | chapters/sounds/letters | only (text) vaara syy yo joulu lehti banaani elokuva rautatieasema
+2026-12-23 | early-ai | chapters/sounds/ng-nk | only (text) kenka kaupunki sanky aurinko helsinki kangas kuningas englanti
+2026-12-23 | early-ai | chapters/spoken/consonants | only (text) tiian meian teha lahetaan kahen oottaa kattoo itte viitti d-stays
+2026-12-23 | early-ai | chapters/spoken/endings | only (text) uus viis suomeks tullu nii ku talos taal mul avaimet
+2026-12-23 | early-ai | chapters/spoken/numbers | only (text) kaks seittemalta kaheksan kakskyt kolkyt hinta kymppi puol vaille
+2026-12-23 | early-ai | chapters/spoken/particles | only (text) no-niin niin kylla siis-eli tota silleen et mut sit mentais
+2026-12-23 | early-ai | chapters/spoken/pronouns | only (text) ma sa se ne me-passive me-past mun taa-toi
+2026-12-23 | early-ai | chapters/spoken/questions | only (text) onks ooks haluuks meneeks saaks eiks eks miks millon mennaanks
+2026-12-23 | early-ai | chapters/spoken/short-verbs | only (text) oon ei-oo meen tuun menee-tulee naan tarviin haluun nukkuun
+2026-12-23 | early-ai | chapters/spoken/tampere | only (text) maa-saa r-for-d tehra metta taala nuari moro naas nysse rotvalli
+2026-12-23 | early-ai | chapters/spoken/vowels | only (text) punanen sellanen kauhee vaikee kahvii istuu kirjottaa ottasin aina
+2026-12-23 | early-ai | chapters/spoken/words | only (text) roskis kirppis julkkis jalkkari telkkari lappari synttarit paikkarit jatski
+2026-12-23 | early-ai | chapters/verbs/a-e-infinitives | only (text) short-a tietaakseni purpose while-own while-other e-to-i manner passive-e
+2026-12-23 | early-ai | chapters/verbs/conditional | only (text) polite strong vowels type-two if denied would-have
+2026-12-23 | early-ai | chapters/verbs/future | only (text) plan question total-object aikoa prediction on-tarkoitus denied-future when-clause
+2026-12-23 | early-ai | chapters/verbs/gradation | only (text) kuunnella ajatella pelata levata luvata lahtea after-ei basic-form no-change
+2026-12-23 | early-ai | chapters/verbs/imperative | only (text) one-person tule several ala alkaa ole-hyva lets third-person
+2026-12-23 | early-ai | chapters/verbs/ma-infinitive | only (text) into in-it out-of by-means without minen minen-object about-to
+2026-12-23 | early-ai | chapters/verbs/negative | only (text) en stem ei-ole minulla-ei-ole etko enaa ei-mitaan enka
+2026-12-23 | early-ai | chapters/verbs/participles | only (text) va tava tu agent ing-ed clause
+2026-12-23 | early-ai | chapters/verbs/passive-compound | only (text) passive-perfect person-object passive-perfect-denied passive-pluperfect passive-conditional passive-would-have we-in-speech formal
+2026-12-23 | early-ai | chapters/verbs/passive | only (text) people type-one a-to-e type-two types-four-to-six denied suggestion
+2026-12-23 | early-ai | chapters/verbs/past | only (text) rule-one rule-two rule-three rule-four type-two-past type-three-past type-four-past denied-past
+2026-12-23 | early-ai | chapters/verbs/perfect | only (text) perfect-one perfect-several experience born traces still-going perfect-denied pluperfect pluperfect-denied
+2026-12-23 | early-ai | chapters/verbs/potential | only (text) type-one assimilation type-four lienee denied perfect passive taitaa wondering
+2026-12-23 | early-ai | chapters/verbs/type-1 | only (text) puhua nukkua ottaa antaa tietaa lukea oppia strong-third
+2026-12-23 | early-ai | chapters/verbs/types-2-3 | only (text) juoda vieda kayda tehda nahda opiskella menna nousta juosta olla
+2026-12-23 | early-ai | chapters/verbs/types-4-6 | only (text) siivota avata herata tavata tarvita valita hairita vanheta lammeta kiiveta
+2026-12-24 | early-ai | packs/c1-swaps/00-interview | only staple amalgamation truth-be-told loose-lipped milk-it come-to-fruition
+2026-12-23 | early-ai | packs/core/00-sample | only olla tulla menna tehda ostaa haluta voida talo vesi ruoka tyo paiva aika ihminen ystava uusi hyva koska viela huomenna
+2026-12-23 | early-ai | packs/core/10-verbs | only saada antaa ottaa pitaa tietaa tuntea nahda katsoa kuulla kuunnella sanoa puhua kertoa kysya vastata lukea kirjoittaa oppia opiskella opettaa ymmartaa muistaa unohtaa ajatella luulla uskoa toivoa tarvita taytya osata saattaa aikoa yrittaa alkaa aloittaa lopettaa loppua jatkaa jatkua jaada lahtea saapua palata kayda kavella juosta ajaa matkustaa tuoda vieda hakea lahettaa laittaa panna avata sulkea loytaa etsia kadottaa kayttaa maksaa myyda syoda juoda nukkua herata nousta istua seisoa maata asua elaa syntya kuolla kasvaa auttaa odottaa tavata soittaa pyytaa kiittaa luvata ehdottaa paattaa valita vaihtaa muuttua korjata rakentaa siivota pesta nayttaa tuntua kuulostaa rakastaa pitaa-huolta vihata pelkaan nauraa itkea hymyilla levata leikkia pelata harrastaa laulaa tanssia uida voittaa havita onnistua epaonnistua ehtia jaksaa viitsia sattua tapahtua kuulua riittaa puuttua
+2026-12-23 | early-ai | packs/core/20-nouns-people-home | only mies nainen lapsi poika tytto aiti isa vanhemmat veli sisko perhe vaimo puoliso sukulainen naapuri kaveri vieras nimi ika syntymapaiva elama mieli ajatus tunne ilo suru pelko rakkaus paa silma korva suu kasi jalka sydan hiukset koti huone keittio ovi ikkuna poyta tuoli sanky lamppu lattia seina kuva avain laukku puhelin tietokone kirja lehti kyna paperi lasi kuppi lautanen veitsi vaate kenka takki paita housut lahja leikki peli musiikki elokuva
+2026-12-23 | early-ai | packs/core/21-nouns-world | only maa kaupunki kyla katu tie puisto metsa jarvi meri joki saari ranta puu kukka elain koira kissa lintu kala saa aurinko sade lumi tuuli kesa talvi syksy kevat vuosi kuukausi viikko tunti minuutti hetki aamu ilta yo viikonloppu kello kieli sana lause kysymys vastaus asia juttu syy ongelma apu tapa tarina uutinen totuus virhe muutos mahdollisuus valinta alku loppu osa puoli paikka matka suunta vari koko maara numero raha koulu
+2026-12-23 | early-ai | packs/core/30-adjectives | only vanha nuori iso suuri pieni pitka lyhyt korkea matala levea kapea kylma kuuma lammin viilea huono kaunis ruma helppo vaikea kallis halpa nopea hidas vahva heikko raskas kevyt taysi tyhja puhdas likainen marka kuiva valoisa pimea hiljainen aanekas iloinen surullinen vihainen vasynyt onnellinen ystavallinen tarkea tarpeellinen mahdollinen varma selva tuttu outo tavallinen erilainen sama oma
+2026-12-23 | early-ai | packs/core/31-small-words | only nyt heti sitten silloin jo enaa aina usein joskus harvoin ei-koskaan tanaan eilen kohta pian myohemmin aikaisin myohaan taas melkein vain myos ehka varmasti todella aika-adverb liian tarpeeksi noin hyvin yhdessa yksin ulkona sisalla kotona lahella kaukana edessa takana vieressa alla paalla valissa kanssa ilman jalkeen ennen aikana takia mukaan etta jos kun vaikka mutta eika seka-etta joko-tai jokainen joku jokin kukaan mikaan moni muu
+2026-12-23 | early-ai | packs/english/00-sample | only corroborate contend conflate warrant be-that-as-it-may moot-point
+2026-12-23 | early-ai | packs/english/10-evidence-and-claims | only allege assert maintain posit concede attribute purport insinuate imply infer demonstrate substantiate refute rebut attest belie undermine extrapolate surmise conjecture stipulate caveat anecdotal conclusive tentative tenuous compelling cogent plausible specious ostensibly putative arguably presumably may-well equivocal preclude bear-out
+2026-12-23 | early-ai | packs/english/20-near-synonyms | only disinterested comprise mitigate militate enormity fulsome flout discrete averse ambivalent continual nonplussed bemused elicit exacerbate proscribe historic tortuous disingenuous prevaricate reticent fastidious credulous complacent oblivious tacit candid laconic prevalent perfunctory intractable obviate supersede curtail eschew forgo fewer allude
+2026-12-23 | early-ai | packs/english/30-phrases | only notwithstanding insofar-as albeit that-said by-the-same-token conversely to-that-end let-alone for-all if-anything as-it-were by-and-large on-balance beg-the-question exception-proves-rule to-all-intents-and-purposes in-its-own-right case-in-point per-se at-face-value lip-service table-a-motion set-great-store-by short-shrift wreak-havoc broach-the-subject vested-interest stark-contrast not-unreasonable to-say-the-least quite-good with-respect hear-what-you-say brave-decision not-ideal up-to-a-point might-want-to leave-to-be-desired
+2026-12-23 | early-ai | packs/food/00-food | only leipa maito juusto voi kananmuna liha jauheliha peruna vihannes hedelma marja sokeri suola jauho kahvi puuro keitto mustamakkara pahkina tuore raaka desilitra ruokalusikka ripaus pala uuni kattila haarukka jaakaappi aamupala tulinen keittaa paistaa leipoa leikata sekoittaa maistaa kuoria lisata lammittaa lounas ruokalista noutopoyta annos kasvisruoka laktoositon gluteeniton sisaltaa ainesosa nalka hyvaa-ruokahalua mita-saisi-olla saisimmeko-laskun taalla-vai-mukaan onko-maitoa allerginen-pahkinoille parasta-ennen ojentaa-suolan minulle-riittaa kuuluuko-hintaan
+2026-12-23 | early-ai | packs/health/00-health | only selka vatsa kurkku hammas polvi niska iho veri flunssa kuume yska nuha kipu sarkea sairas terve oksentaa huimata turvota murtua haava oire tulehdus siitepoly laakari sairaanhoitaja hammaslaakari terveysasema paivystys ajanvaraus takaisinsoitto lahete verikoe apteekki laake sarkylaake antibiootti annostus laastari haittavaikutus rokotus sairausloma laakarintodistus hatanumero sairaala leikkaus neuvola verenpaine parantua uupumus varaisin-ajan mihin-sattuu pikaista-paranemista kolme-kertaa tyhjaan-vatsaan perua-aika uusia-resepti hoidon-tarpeen hengita-syvaan mika-vaivaa
+2026-12-23 | early-ai | packs/housing/00-sample | only asunto vuokra vuokrasopimus takuuvuokra vuokranantaja muuttaa huoltomies vikailmoitus
+2026-12-23 | early-ai | packs/housing/10-housing | only kerrostalo kerros yksio hissi parveke kylpyhuone piha varasto pyykki pyykkitupa saunavuoro taloyhtio isannoitsija vuokralainen irtisanoa irtisanomisaika muuttoilmoitus vuokrankorotus sahkosopimus kotivakuutus patteri hana vuotaa viemari rikki kosteusvaurio remontti putkiremontti palovaroitin yleisavain rappukaytava melu hairita jarjestyssaannot jatekatos sekajate biojate lajitella loppusiivous sisaltya vapautua vesikatko asuntonaytto avaimet-jaivat ei-toimi ei-mainoksia voinko-katsoa lemmikkeja ilmoittaa-viasta toistaiseksi-voimassa kuun-loppuun musiikki-pienemmalle
+2026-12-24 | early-ai | packs/idioms/00-places | only french-leave new-york-minute be-switzerland greek-to-me pardon-my-french go-dutch when-in-rome rome-in-a-day
+2026-12-24 | early-ai | packs/rare-finds/00-corners | only dreich swither butchers three-sheets arvo yeah-nah cattywampus peng whole-nine-yards not-my-circus bobs-your-uncle throw-a-wobbly
+2026-12-23 | early-ai | packs/shopping/00-shopping | only kauppa hinta kassa kuitti asiakas myyja jono aukioloaika tarjous alennus tuote valikoima muovikassi sovittaa sovituskoppi sopia sukka pipo farkut kaytetty kirpputori palauttaa takuu viallinen tilata kirje postimerkki paketti noutaa saapumisilmoitus pankki tili pankkitunnukset tunnistautua lasku viitenumero erapaiva lahimaksu tunnusluku kateinen nostaa saastaa kirjasto lainata uusia vuoronumero virasto lomake henkilollisyystodistus asioida paljonko-maksaa saisinko-kuitin tuleeko-muuta katselen-vain voinko-sovittaa onko-isompana haluaisin-palauttaa tilapaisesti-loppu kenen-vuoro tyonna
+2026-12-24 | early-ai | packs/slang-american/00-everyday | only rain-check sketchy bail call-shotgun lemon on-the-fritz jonesing throw-shade bougie monday-morning-quarterback cop-out yall
+2026-12-24 | early-ai | packs/slang-british/00-everyday | only knackered gobsmacked chuffed gutted skint dodgy faff take-the-mickey cant-be-arsed peckish naff cheeky
+2026-12-24 | early-ai | packs/slang-genz/00-online | only no-cap rizz slay lowkey its-giving ate mid the-ick delulu touch-grass crash-out yap
+2026-12-23 | early-ai | packs/society/00-society | only otsikko lahde toimittaja haastatella vaittaa luotettava sananvapaus johtua hallitus eduskunta kansanedustaja vaalit aanestaa aanioikeus ehdokas puolue laki kunta valtuusto kansalainen oikeus tasa-arvo paatos vaikuttaa yhteiskunta maahanmuutto kannattaa vastustaa vahentaa peruskoulu lukio ammattikoulu yliopisto tutkinto opintotuki paivakoti ilmastonmuutos ymparisto kierrattaa paastot uusiutuva-energia minun-mielestani olla-samaa-mielta toisaalta mielipide suhtautua ottaa-huomioon yha-useampi muun-muassa vaihtoehto merkita taydentaa perustella kuvailla vertailla pitaa-paikkansa vahintaan mainita tekstin-perusteella puheen-ymmartaminen
+2026-12-23 | early-ai | packs/spoken/00-sample | only kamppa duuni tota niinku roskis jalkkari
+2026-12-23 | early-ai | packs/spoken/10-words | only kannykka fillari leffa safka kalja rooki lenkkarit verkkarit kamat tyyppi jatka porukka frendi mutsi faija mummo ukki muksu ranskikset limsa ope matikka enkku bileet kanni vessa hima some netti meili tekstari olkkari rillit liksa homma fiilis manse hesa tykata tajuta hengailla jutella moikata heittaa mokata stressata kelata kiva siisti makee poikki helppo-nakki pikku meinata saataa ketuttaa paska
+2026-12-23 | early-ai | packs/spoken/20-talk | only joo okei ai-niin ai-jaa ahaa just tosi ihan ihan-sama vaan kai varmaan kato kuule oikeesti oikeestaan periaatteessa tavallaan muuten meinaan eka toka tai-jotain ei-se-mitaan ei-haittaa ei-voi-olla-totta ala-viitsi no-joo totta-kai tietty jep sori kiitti oho hitto hyi mita-ihmetta ei-hataa tommonen vai kans takas ens emma moikka nahdaan mites hirveesti ihan-kiva eiku sopii anna-olla voi-ei mun-puolesta mikas-siina vai-mita aivan
+2026-12-23 | early-ai | packs/transport/00-transport | only bussi raitiovaunu juna pyora pysakki rautatieasema laituri raide vaunu lippu kertalippu kausilippu matkakortti menopaluu lipuntarkastaja vyohyke aikataulu vuorovali paatepysakki vaihto matkustaja kuljettaja pysahtya kulkea painaa myohassa myohastya peruttu poikkeusreitti ruuhka reitti eksya suoraan oikea vasen risteys liikennevalot suojatie kaantya ylittaa pyoratie kypara liukas ajokortti pysakoida kyyti lentokentta passi matkalaukku perilla seuraava-pysakki jaada-pois meneeko-keskustaan paikka-vapaa milta-raiteelta miten-paasen ei-linjalla paasisinko-ohi kiitos-kyydista kavelymatkan-paassa
+2026-12-23 | early-ai | packs/work/00-work | only tyopaikka tyokaveri toimisto tauko loma kiire viesti sahkoposti kokous palaveri tyoaika ylityo etatyo esihenkilo tyonantaja tyontekija yritys tyosopimus maaraaikainen vakituinen koeaika palkka palkkalaskelma verokortti veroprosentti tyovuoro tyohakemus ansioluettelo tyohaastattelu tyoton irtisanoutua lomauttaa tyottomyyskassa ammattiliitto luottamusmies perehdytys palaute sijainen tyoterveyshuolto poissaolo projekti tehtava vastuu kokemus osaaminen poytakirja asialista liite maaraaika ystavallisin-terveisin liitteena-on voisitko olisiko-mahdollista palaan-asiaan kiitos-etukateen sovitaanko ottaa-yhteytta olisi-kysymys pahoittelut saada-potkut
 
 2026-12-24 | ai | packs/foundations/10-numbers | all
 2026-12-24 | ai | packs/foundations/20-ordinals-dates | all
@@ -146,3 +147,5 @@
 2026-12-24 | ai | chapters/verbs/participles | only agent
 2026-12-24 | ai | chapters/verbs/passive | only types-four-to-six
 2026-12-24 | ai | chapters/verbs/perfect | only evidential-lunta evidential-kaynyt
+2026-12-24 | ai | chapters/verbs/participles | only nut
+2026-12-24 | ai | chapters/verbs/passive | only type-three

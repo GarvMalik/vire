@@ -92,10 +92,10 @@ const storedCard = {
 /**
  * Matches the supplied cards to the stored ones, so that schedules and logs stay with their card: first
  * a card of the same mode with the same text, wherever it now stands; then by mode and place.
+ * A card that the user deleted takes part, so that it is known and not supplied again as a new one. It stays deleted.
  */
 function planCards(plan: Plan, noteId: string, item: ContentNote, stored: readonly StoredCard[], newState: SchedulerState, now: number): number {
-  const open = stored
-    .filter((c) => c.deletedAt === null || c.withdrawnAt !== null)
+  const open = [...stored]
     .sort((a, b) => Number(a.withdrawnAt !== null) - Number(b.withdrawnAt !== null) || a.place - b.place || (a.id < b.id ? -1 : 1))
   const supplied = item.cards.map((c) => ({ mode: c.mode, prompt: writeJson(CardPrompt, c.prompt), answer: writeJson(CardAnswer, c.answer) }))
   const match: (StoredCard | undefined)[] = supplied.map(() => undefined)
@@ -129,9 +129,9 @@ function planCards(plan: Plan, noteId: string, item: ContentNote, stored: readon
           prompt: s.prompt,
           answer: s.answer,
           place,
-          // Only a suspension that the withdrawal made is taken off; the user's own stays.
+          // Only what the withdrawal did is taken back; what the user suspended or deleted stays so.
           ...(back
-            ? { withdrawnAt: null, deletedAt: null, suspendedAt: card.suspendedAt === card.withdrawnAt ? null : card.suspendedAt }
+            ? { withdrawnAt: null, deletedAt: card.deletedAt === card.withdrawnAt ? null : card.deletedAt, suspendedAt: card.suspendedAt === card.withdrawnAt ? null : card.suspendedAt }
             : {}),
           // An open tab holds the old text, so its grade must be refused.
           ...(rewritten || back ? { version: card.version + 1 } : {}),
@@ -142,7 +142,7 @@ function planCards(plan: Plan, noteId: string, item: ContentNote, stored: readon
 
   let retired = 0
   for (const card of open) {
-    if (taken.has(card.id) || card.withdrawnAt !== null) continue
+    if (taken.has(card.id) || card.withdrawnAt !== null || card.deletedAt !== null) continue
     retired++
     plan.changes.push((conn) =>
       conn

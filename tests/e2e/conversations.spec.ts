@@ -1,6 +1,6 @@
 /** REQ-034: a conversation with one turn left for the learner. */
 import { clean } from './clean'
-import { answer, expect, field, findAnywhere, logs, openReview, PICKED, prompt, start, test, undoButton, type Part } from './helpers'
+import { answer, expect, field, findAnywhere, gotoReady, logs, openReview, PICKED, prompt, start, test, undoButton, type Part } from './helpers'
 
 const CAFE: Part = { items: [{ find: (n) => n.key === 'fi.everyday-dialogues.kahvilassa', cards: (c) => c.prompt.text.startsWith('Order') }] }
 const OPEN = ['Kahvi ja korvapuusti, kiitos.', 'Saisinks mä kahvin ja korvapuustin?', 'Tuleeks muuta?', 'Voinks mä maksaa kortilla?']
@@ -57,7 +57,9 @@ test('REQ-034 the turns so far can be read, heard and switched, and nothing of t
 
 test('REQ-034 the page of a conversation shows all of it, and finds it by a word that is said in it', async ({ page, part }) => {
   const app = await part(CAFE)
-  await page.goto(`${app.url}/words?q=korvapuusti`)
+  await gotoReady(page, `${app.url}/words`)
+  await page.getByRole('searchbox').fill('korvapuusti')
+  await expect(page.getByRole('link', { name: /koira|kissa/ })).toHaveCount(0)
   await page.getByRole('link', { name: /kahvilassa/ }).first().click()
   const talk = page.getByRole('list', { name: 'The conversation', exact: true })
   await expect(talk.getByRole('listitem')).toHaveCount(4)

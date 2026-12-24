@@ -335,3 +335,19 @@ test('REQ-010 after an edit the new answer counts and the old one does not', asy
   await answerWith(page, 'lattialla')
   await expect(answer(page)).toContainText(/Matches/)
 })
+
+for (const [name, key, said] of [
+  ['a gap', '2', RULE],
+  ['a slip', '1', 'Counted as Hard instead.'],
+] as const)
+  test(`REQ-010 a card can be edited from the panel after ${name}, and the panel goes on`, async ({ page, app }) => {
+    await wrong(page, app)
+    await pressUntil(page, key, () => expect(drawer(page)).toContainText(said, { timeout: 100 }))
+    await drawer(page).getByRole('button', { name: /^Edit card/ }).press('Enter')
+    const dialog = page.getByRole('dialog', { name: 'Edit card' })
+    await dialog.getByRole('textbox', { name: 'Rule note' }).fill('My own rule about tables.')
+    await dialog.getByRole('button', { name: 'Save card' }).press('Enter')
+    await expect(dialog).toHaveCount(0)
+    await expect(drawer(page)).toBeVisible()
+    expect(query<{ n: number }>(app.dir, "SELECT count(*) AS n FROM cards WHERE answer LIKE '%My own rule about tables.%'")[0]?.n).toBe(1)
+  })
