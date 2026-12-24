@@ -105,11 +105,15 @@ export function loadFigure(sim: LoadSimulation, saved: number) {
   }
 }
 
-/** The notes of REQ-003 under the slider. */
-export function retentionNotes(value: number, typicalInterval: number | null): string[] {
+/** The notes of REQ-003 under the slider. `typicalInterval` is undefined until it is known. */
+export function retentionNotes(value: number, typicalInterval: number | null | undefined): string[] {
   const notes: string[] = []
   if (value > 0.92) notes.push('Above 0.92 the number of reviews grows quickly.')
-  if (value < 0.8 && typicalInterval !== null)
-    notes.push(`Below 0.80 the gaps grow long: a card always graded Good reaches its fourth review after about ${plural(typicalInterval, 'day')}.`)
+  if (value < 0.8 && typicalInterval !== undefined)
+    notes.push(
+      typicalInterval === null
+        ? 'Below 0.80 cards you find hard wait longer, and you forget more of them.'
+        : `Below 0.80 the gaps grow long: a card always graded Good reaches its fourth review after about ${plural(typicalInterval, 'day')}.`,
+    )
   return notes
 }

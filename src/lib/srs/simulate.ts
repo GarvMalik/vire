@@ -1,13 +1,14 @@
 /**
  * Reviews per day for the next 90 days (REQ-003). Pure and seeded: the same input gives the same
- * numbers. It uses the memory model without fuzz, and counts a day's learning steps on that day.
+ * numbers. It uses the memory model without fuzz, with the scheduler's limit on how fast gaps grow,
+ * and counts a day's learning steps on that day.
  */
 import { DAY_MS, studyDayEnd, studyDayOf } from '../shared/day'
 import type { Track } from '../shared/card'
 import type { Grade } from '../shared/scheduling'
 import { studyDayStart } from './due'
 import { BACKLOG_DAYS, MIN_USUAL_LOAD } from './queue'
-import { memoryModel, type Memory } from './scheduler'
+import { longestGap, memoryModel, type Memory } from './scheduler'
 
 export const SIMULATED_DAYS = 90
 const TEN_MINUTES = 10 / 1440
@@ -87,10 +88,10 @@ export function simulateLoad(input: SimulationInput): number[] {
     last[i] = at
     days[day] = (days[day] as number) + 1
   }
-  const nextReview = (i: number, day: number) =>
-    schedule(i, day + clampDays(model.interval(memory[i] as Memory, input.desiredRetention), input.maximumIntervalDays))
+  const nextReview = (i: number, day: number, longest: number) =>
+    schedule(i, day + clampDays(Math.min(longest, model.interval(memory[i] as Memory, input.desiredRetention)), input.maximumIntervalDays))
 
-  /** Cards in their first day of learning, which get the one-day step tomorrow. */
+  /** Cards first learned today with the default weights, which come back tomorrow. */
   const stepping = new Set<number>()
   for (let day = 0; day < SIMULATED_DAYS; day++) {
     const at = day === 0 ? (input.now - today) / DAY_MS : day + 0.25
@@ -99,31 +100,39 @@ export function simulateLoad(input: SimulationInput): number[] {
       const n = seen[i] as number
       seen[i] = n + 1
       const recalled = stepping.delete(i) || random(input.seed, i, n) < model.recall(current, Math.max(0, at - (last[i] as number)))
+      // With personal weights, and after a card is forgotten, gaps grow as the model has them.
+      const longest = recalled && input.weights === null ? longestGap(GOOD, Math.round(at - (last[i] as number))) : Infinity
       grade(i, at, recalled ? GOOD : AGAIN, day)
       // Forgotten: once more after the 10-minute relearning step.
       if (!recalled) grade(i, at + TEN_MINUTES, GOOD, day)
-      nextReview(i, day)
+      nextReview(i, day, longest)
     }
     for (const track of ['fi', 'en'] as const) {
       const room = day === 0 ? (heldBack ? 0 : input.newPerDay[track] - input.newIntroducedToday[track]) : input.newPerDay[track]
       for (let n = 0; n < room && taken[track] < waiting[track].length; n++) {
         const i = waiting[track][taken[track]++] as number
-        // Good at once and after 10 minutes, then the 1-day step.
+        // Good at once and after 10 minutes, then a day with the default weights (REQ-6201).
         grade(i, at, GOOD, day)
         grade(i, at + TEN_MINUTES, GOOD, day)
-        stepping.add(i)
-        schedule(i, day + 1)
+        if (input.weights !== null) nextReview(i, day, Infinity)
+        else {
+          stepping.add(i)
+          schedule(i, day + 1)
+        }
       }
     }
   }
   return days
 }
 
-/** Days from the first to the fourth review of a card that is always graded Good (REQ-003). */
-export function typicalInterval(desiredRetention: number, maximumIntervalDays: number, weights: readonly number[] | null): number {
+/**
+ * Days from the first to the fourth review of a card that is always graded Good (REQ-003). Null without
+ * personal weights, when the limit on growth sets those gaps and retention does not.
+ */
+export function typicalInterval(desiredRetention: number, maximumIntervalDays: number, weights: readonly number[] | null): number | null {
+  if (weights === null) return null
   const model = memoryModel(weights)
-  let memory = model.next(null, 0, GOOD)
-  memory = model.next(memory, TEN_MINUTES, GOOD)
-  memory = model.next(memory, 1, GOOD)
-  return Math.round(1 + Math.min(maximumIntervalDays, model.interval(memory, desiredRetention)))
+  const gap = (memory: Memory) => Math.min(maximumIntervalDays, model.interval(memory, desiredRetention))
+  const learned = model.next(model.next(null, 0, GOOD), TEN_MINUTES, GOOD)
+  return Math.round(gap(learned) + gap(model.next(learned, gap(learned), GOOD)))
 }

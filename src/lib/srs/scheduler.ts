@@ -3,6 +3,7 @@ import { DefaultScheduler } from 'ts-fsrs'
 import { FSRS7_DEFAULT_WEIGHTS, FSRS7_MODEL_BOUNDS, FSRS7Algorithm } from 'ts-fsrs/models/fsrs-7'
 import { DAY_MS } from '../shared/day'
 import { GRADES, type Grade, type SchedulerState } from '../shared/scheduling'
+import { availableAt } from './due'
 
 export type SchedulerOptions = {
   desiredRetention: number
@@ -90,6 +91,16 @@ function fromFsrs(card: FsrsCard): SchedulerState {
 export const COLD_START_GOOD_GRADUATION_DAYS = 1
 export const COLD_START_EASY_GRADUATION_DAYS = 4
 
+/** With the default weights, how many times longer than the days waited the next gap may be (REQ-001). */
+const GROWTH_LIMIT: Record<Grade, number> = { 1: Infinity, 2: 2.5, 3: 5, 4: 7 }
+export const longestGap = (grade: Grade, waitedDays: number): number => Math.round(Math.max(1, waitedDays) * GROWTH_LIMIT[grade])
+
+/** Whole days a review card was waited for. On the study day it is due, that is the gap it was given. */
+function waitedDays(card: SchedulerState, now: number): number {
+  const passed = Math.floor((now - (card.lastReviewAt ?? now)) / DAY_MS)
+  return now >= availableAt(card) ? Math.max(card.scheduledDays, passed) : passed
+}
+
 export async function createScheduler(options: SchedulerOptions): Promise<Scheduler> {
   const fsrs = await DefaultScheduler({
     version: 'FSRS-7',
@@ -115,10 +126,16 @@ export async function createScheduler(options: SchedulerOptions): Promise<Schedu
     const result = fsrs.review({ card: input(card), grade, now: time })
     const { cardId, ...before } = card
     let state = fromFsrs(result.card as FsrsCard)
-    // Cold-start guardrail (REQ-6201): FSRS-7 default weights jump to ~10d on Good graduation and ~53d on first-sight Easy.
-    // Cap only the initial New/Learning -> Review transition when no personal weights are active.
-    if (defaultWeights && (card.state === 0 || card.state === 1) && state.state === 2) {
-      const cap = Math.min(options.maximumIntervalDays, grade === 4 ? COLD_START_EASY_GRADUATION_DAYS : COLD_START_GOOD_GRADUATION_DAYS)
+    // FSRS-7's default weights jump to ~10d on Good graduation, ~53d on first-sight Easy and 23d on the next Good.
+    // While no personal weights are active, the first gap (REQ-6201) and the growth after it (REQ-001) are limited.
+    // Only the date moves. A card relearned after Again has short gaps of its own.
+    if (defaultWeights && state.state === 2 && card.state !== 3) {
+      const cap =
+        card.state === 2
+          ? Math.max(card.scheduledDays, longestGap(grade, waitedDays(card, time.getTime())))
+          : grade === 4
+            ? COLD_START_EASY_GRADUATION_DAYS
+            : COLD_START_GOOD_GRADUATION_DAYS
       if (state.scheduledDays > cap) {
         state = { ...state, scheduledDays: cap, dueAt: time.getTime() + Math.round(cap * DAY_MS) }
       }

@@ -94,7 +94,7 @@ export function Retention({ saved, onSaved }: { saved: Settings; onSaved: (setti
       />
       {value === null && <p className="type-body">Type a number from 0.75 to 0.96.</p>}
       {value !== null &&
-        retentionNotes(value, ready?.typicalInterval ?? null).map((note) => (
+        retentionNotes(value, ready?.typicalInterval).map((note) => (
           <p key={note} className="mt-1 type-body">
             {note}
           </p>

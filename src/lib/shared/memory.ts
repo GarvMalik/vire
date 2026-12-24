@@ -30,8 +30,8 @@ export type LoadSimulation = {
   average: number
   /** The same for the retention that is saved now. */
   currentAverage: number
-  /** Days until the fourth review of a card always graded Good. */
-  typicalInterval: number
+  /** Days until the fourth review of a card always graded Good, or null without personal weights. */
+  typicalInterval: number | null
 }
 
 export type Fit = { logLoss: number; rmse: number }

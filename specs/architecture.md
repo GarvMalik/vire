@@ -94,7 +94,7 @@ Only modes in `STUDY_MODES` reach a queue or a count.
 ```ts
 DefaultScheduler({
   version: 'FSRS-7', desiredRetention, weights,
-  enableShortTerm: true, learningSteps: ['1m', '10m', '1d'], relearningSteps: ['10m'],
+  enableShortTerm: true, learningSteps: ['1m', '10m'], relearningSteps: ['10m'], graduatingInterval: 1,
   allowModelOverride: false,   // D3
   enableFuzz: true,            // seeded with cardId + reps
   maximumInterval: 365,        // D4
@@ -114,7 +114,7 @@ What was *measured* with default weights:
 
 (The first four columns are with the override on. The last column was measured with steps of 1 and 10 minutes.)
 
-With those two steps, a card graded Good twice in its first session would not return for 10 days, too long for something just learned. Adding a 1-day step gives, for Good every time: 10 minutes, 1 day, 23 days, 83 days. `rollback()` returned exactly the previous card, and fuzz gave the same result for the same card id every time.
+With those two steps, a card graded Good twice in its first session would not return for 10 days, too long for something just learned. With the default weights the wrapper therefore limits the first gap to 1 day after Good and 4 after Easy (REQ-6201), and each later one to 5 times the days waited after Good, 7 after Easy and 2.5 after Hard (REQ-001). Good every time gives 10 minutes, then 1, 5, 25 and 125 days; without the second limit it was 1, 23, 83 and 265. The limits change the due date only, so the memory state stays what FSRS worked out. The load simulation uses the same limits. `rollback()` returned exactly the previous card, and fuzz gave the same result for the same card id every time.
 
 **Building the queue** (pure function of cards, settings and time):
 

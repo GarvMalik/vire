@@ -1,7 +1,7 @@
 import * as fc from 'fast-check'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { lightCards, getCard, toCard } from '~/db/repo.server'
-import { createScheduler, pick, type Scheduler, type SchedulerCard } from '~/lib/srs/scheduler'
+import { createScheduler, DEFAULT_WEIGHTS, pick, type Scheduler, type SchedulerCard } from '~/lib/srs/scheduler'
 import { isLeech, isMiss, stageOf, summarise } from '~/lib/srs/stage'
 import { DAY_MS } from '~/lib/shared/day'
 import { DEFAULT_SETTINGS, type Grade } from '~/lib/shared/scheduling'
@@ -112,6 +112,77 @@ describe('scheduler', () => {
     expect(scheduler.s90(card)).not.toBeCloseTo(card.stability, 0)
     expect(scheduler.retrievability(card, card.lastReviewAt! + scheduler.s90(card) * DAY_MS)).toBeCloseTo(0.9, 3)
     expect(scheduler.s90(fresh())).toBe(0)
+  })
+
+  /** The gaps in days of a card graded each time it is due. */
+  const gaps = (s: Scheduler, grades: Grade[], id = 'card-1') => {
+    let card: SchedulerCard = { cardId: id, ...s.newState(at(1)) }
+    let now = at(1)
+    return grades.map((grade) => {
+      card = { ...s.review(card, grade, now).state, cardId: id }
+      const gap = (card.dueAt - now) / DAY_MS
+      expect(gap).toBeCloseTo(card.scheduledDays, 6)
+      now = card.dueAt
+      return gap
+    })
+  }
+
+  it('REQ-001 a later gap is at most 5 times the last after Good, 7 after Easy and 2.5 after Hard', () => {
+    expect(gaps(scheduler, [3, 3, 3, 3, 3]).slice(1)).toEqual([1, 5, 25, 125])
+    expect(gaps(scheduler, [4, 4, 4])).toEqual([4, 28, 196])
+    expect(gaps(scheduler, [3, 3, 2, 2]).slice(1)).toEqual([1, 3, 8])
+    // A forgotten card starts again at a day.
+    expect(gaps(scheduler, [3, 3, 3, 1, 3, 3]).slice(4)[0]).toBe(1)
+  })
+
+  it('REQ-001 the limit holds for any history, keeps the order of the grades and never shortens a gap', async () => {
+    await fc.assert(
+      fc.property(history, (steps) => {
+        const { card, now, records } = run(steps)
+        for (const { record, after } of records) {
+          if (record.before.state !== 2 || after.state !== 2) continue
+          const waited = Math.max(1, record.before.scheduledDays, Math.floor((record.reviewedAt - record.before.lastReviewAt!) / DAY_MS))
+          expect(after.scheduledDays).toBeLessThanOrEqual(Math.round(waited * 7))
+        }
+        const next = scheduler.preview(card, now + DAY_MS)
+        if (card.state !== 2) return
+        expect(next[2].dueAt).toBeLessThanOrEqual(next[3].dueAt)
+        expect(next[3].dueAt).toBeLessThanOrEqual(next[4].dueAt)
+      }),
+    )
+  })
+
+  it('REQ-001 reviews before the due day do not get round the limit, and a late one counts what was waited', () => {
+    let card = fresh()
+    let now = at(1)
+    for (let i = 0; i < 3; i++) {
+      card = { ...scheduler.review(card, 3, now).state, cardId: card.cardId }
+      now = card.dueAt
+    }
+    expect(card.scheduledDays).toBe(5)
+    const last = card.lastReviewAt!
+    let early = card
+    for (let i = 1; i <= 3; i++) {
+      early = { ...scheduler.review(early, 3, last + i * 60_000).state, cardId: card.cardId }
+      expect(early.scheduledDays).toBe(5)
+    }
+    // Two days early: three days were waited.
+    expect(scheduler.review(card, 3, last + 3 * DAY_MS).state.scheduledDays).toBe(15)
+    // In the morning of the day it is due, it was waited for in full.
+    expect(scheduler.review(card, 3, card.dueAt - 4 * 3_600_000).state.scheduledDays).toBe(25)
+    expect(scheduler.review(card, 3, last + 10 * DAY_MS).state.scheduledDays).toBe(50)
+  })
+
+  it('REQ-001 the limit moves the date only, and personal weights have none', async () => {
+    const own = await createScheduler({ ...DEFAULT_SETTINGS, weights: DEFAULT_WEIGHTS })
+    let [a, b] = [fresh(), fresh()]
+    for (const day of [0, 0.01, 1, 6, 30]) {
+      const now = at(1) + day * DAY_MS
+      a = { ...scheduler.review(a, 3, now).state, cardId: 'card-1' }
+      b = { ...own.review(b, 3, now).state, cardId: 'card-1' }
+      expect([a.stability, a.stabilityFast, a.difficulty]).toEqual([b.stability, b.stabilityFast, b.difficulty])
+    }
+    expect(gaps(own, [3, 3, 3]).at(-1)).toBeGreaterThan(20)
   })
 
   it('REQ-6202 fractional sub-day scheduledDays and FSRS-7 memory parameters persist without integer flooring', async () => {

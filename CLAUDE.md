@@ -15,7 +15,7 @@ A personal, keyboard-first study app for one person: C1–C2 English precision, 
 | How content is written | `docs/content-guide.md`. Edit `curriculum/`, never the JSON in `src/content/chapters` or `packs` |
 | Who may write where | `.claude/ownership.json` |
 
-If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart. **They are apart now:** `specs/` does not yet cover profiles, snapshots, recovery mode or study epochs, and its scheduling text (steps, first Easy) is older than the code.
+If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart. **They are apart now:** `specs/` does not yet cover profiles, snapshots, recovery mode or study epochs, and its definition of Acquisition (first Easy) is older than the code.
 
 ### Two agents work on this repository
 
@@ -23,10 +23,10 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 
 ## Current state (checked 2026-12-24)
 
-- Phases 0 to 5 are done and on `main`. Phase 6.1 to 6.6 is committed on `feat/v0.3.0-upgrade`, checked but **not approved, merged or pushed**.
+- Phases 0 to 6.6 are on `main`. Phase 6 was checked and its serious defects were fixed, then merged from `feat/v0.3.0-upgrade` at the user's request on 2026-12-24.
 - `package.json` still says `0.2.0`; the snapshot code calls itself `0.3.0`.
 - The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
-- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error and the study epochs mixed up by an import. The rest of its P1 to P3 list is open.
+- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error, the study epochs mixed up by an import and the jumping early gaps. The rest of its P1 to P3 list is open.
 
 ## Rules that always hold
 
@@ -38,7 +38,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 6. **Recovery mode is read-only in three ways:** a scratch copy with `PRAGMA query_only`, a 409 for every server function not on the allow list, and a banner. Promoting always takes a verified `pre-promote` snapshot first.
 7. **Migrations only add.** Never edit an existing file in `src/db/migrations/`.
 8. **Memory thresholds use `S90`,** the days until predicted recall falls to 90%. In FSRS-7 the raw `stability` field is not that number.
-9. **Scheduling code is pure.** The time is passed in. No clock, database or random source inside `src/lib/srs`. FSRS-7 always, with `allowModelOverride: false`. Never call `computeOptimalSteps`. Days and stability are stored as `REAL`.
+9. **Scheduling code is pure.** The time is passed in. No clock, database or random source inside `src/lib/srs`. FSRS-7 always, with `allowModelOverride: false`. Never call `computeOptimalSteps`. With the default weights the first gap and the growth after it are limited (REQ-6201, REQ-001), in `scheduler.ts` and `simulate.ts` alike. The limits move dates, never memory state. Days and stability are stored as `REAL`.
 10. **Everything works without a network or API keys,** except features that are by nature remote. Those say so plainly.
 11. **Pasted and fetched text is untrusted.** It goes to a model only as delimited data, with no tools, and nothing is saved until the user accepts it. AI SDK 7: `generateText` with `Output.object()`, never `generateObject` or `streamObject`.
 12. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device comes through a private HTTPS proxy, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.

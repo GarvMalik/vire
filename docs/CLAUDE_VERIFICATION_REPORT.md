@@ -2,7 +2,7 @@
 
 Checked by Claude on 2026-12-24. Commit `5e9e090` on `feat/v0.3.0-upgrade`, compared with `26a5af0` on `main`. Tests and builds ran in a scratch copy with practice data. The real data folder was not opened. No application file was changed.
 
-> **Update, later on 2026-12-24:** defects 1, 2, 3 and 8 are fixed, each with tests that failed first (`tests/srs/profile-restore.test.ts`, `tests/srs/transfer.test.ts`, `tests/server/transfer.test.ts`). Defects 6 and 7, the 15-second limit and the lint error, were fixed after them (`tests/ui/time-limits.test.ts`, `capture.spec.ts`, `transfer.spec.ts`). Defects 4 and 11, the mixed study periods and the hang on a hostile epoch number, were fixed next (`tests/srs/import-epochs.test.ts`). The rest of this report describes commit `5e9e090` as it was.
+> **Update, later on 2026-12-24:** defects 1, 2, 3 and 8 are fixed, each with tests that failed first (`tests/srs/profile-restore.test.ts`, `tests/srs/transfer.test.ts`, `tests/server/transfer.test.ts`). Defects 6 and 7, the 15-second limit and the lint error, were fixed after them (`tests/ui/time-limits.test.ts`, `capture.spec.ts`, `transfer.spec.ts`). Defects 4 and 11, the mixed study periods and the hang on a hostile epoch number, were fixed next (`tests/srs/import-epochs.test.ts`). For defect 5, the early intervals, the user chose from a comparison: with the default weights a gap grows at most 5 times after Good (`tests/srs/scheduler.test.ts`). The rest of this report describes commit `5e9e090` as it was.
 
 **Verdict: do not merge yet.** Most of Phase 6 works, and the tests are real. But three paths can lose or hide study data, none of them covered by a test, and the release audit is wrong about lint.
 

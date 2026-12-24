@@ -79,13 +79,37 @@ describe('load simulation', () => {
   })
 
   it('REQ-003 says how long intervals become, as the scheduler has it', async () => {
-    const scheduler = await createScheduler({ ...DEFAULT_SETTINGS, desiredRetention: 0.78, weights: null })
+    const scheduler = await createScheduler({ ...DEFAULT_SETTINGS, desiredRetention: 0.78, weights: DEFAULT_WEIGHTS })
     let state = scheduler.newState(at(1))
     for (let i = 0; i < 3; i++) state = scheduler.review({ ...state, cardId: 'x' }, 3, state.dueAt).state
     const real = (state.dueAt - at(1)) / DAY_MS
-    const said = typicalInterval(0.78, 365, null)
+    const said = typicalInterval(0.78, 365, DEFAULT_WEIGHTS)!
     expect(Math.abs(said - real)).toBeLessThan(Math.max(2, real * 0.15))
-    expect(said).toBeGreaterThan(typicalInterval(0.9, 365, null))
+    expect(said).toBeGreaterThan(typicalInterval(0.9, 365, DEFAULT_WEIGHTS)!)
+    // Without personal weights the growth limit sets the gaps, so a number would be wrong.
+    expect(typicalInterval(0.78, 365, null)).toBeNull()
+  })
+
+  it('REQ-003 has no one-day step with personal weights, as the scheduler', () => {
+    const days = simulateLoad(simulation([card(1)], { weights: DEFAULT_WEIGHTS }))
+    expect(days.slice(0, 9)).toEqual([2, 0, 0, 0, 0, 0, 0, 0, 0])
+  })
+
+  it('REQ-001 REQ-003 brings a card back when the scheduler does', async () => {
+    const scheduler = await createScheduler({ ...DEFAULT_SETTINGS, weights: null })
+    // Never forgotten, as recall is about 1 at this age: started today, then after 1, 5 and 25 days.
+    let state = scheduler.newState(at(1))
+    const real: number[] = []
+    for (let i = 0; i < 5; i++) {
+      real.push(Math.floor((state.dueAt - at(1)) / DAY_MS))
+      state = scheduler.review({ ...state, cardId: 'x' }, 3, state.dueAt).state
+    }
+    expect([...new Set(real)]).toEqual([0, 1, 6, 31])
+    const always = Array.from({ length: 40 }, (_, seed) => simulateLoad(simulation([card(1)], { seed })))
+    const same = always.filter((days) => days.every((n, day) => n === ({ 0: 2, 1: 1, 6: 1, 31: 1 } as Record<number, number>)[day] || (n === 0 && ![0, 1, 6, 31].includes(day))))
+    expect(same.length).toBeGreaterThan(20)
+    // Never after 23 days, as it was without the limit.
+    expect(always.some((days) => days[24]! > 0 && days[6] === 0)).toBe(false)
   })
 })
 

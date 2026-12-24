@@ -32,6 +32,8 @@ The scheduler SHALL compute difficulty, both stability traces, retrievability an
 - The card update and its log row are saved together or not at all.
 - The log keeps the state before the review, the grade, the time, the answer time and the versions of the weights and settings used.
 - No interval is longer than the maximum, 365 days by default. **Changed:** added, because at a desired retention of 0.75 the third Good gives an interval of 6,521 days.
+- WHILE no personal weights are in use, the first gap SHALL be at most 1 day after Good and 4 days after Easy (REQ-6201), and each later gap of a card in the review state SHALL be at most 5 times the days it has waited after Good, 7 times after Easy and 2.5 times after Hard, rounded to whole days. Good every time then gives 1, 5, 25 and 125 days instead of 1, 23, 83 and 265. Added on 2026-12-24, chosen by the user from a comparison: about 5% more reviews.
+- The limit never makes a gap shorter than the one the card had. A review before the due day counts only the days that have passed, so several in a row cannot get round it. It changes the date and not the memory state. Keeping two cards of one note apart (REQ-6204) may still move a date by some days.
 
 ### REQ-002 Undo (event)
 WHEN the user presses `Z` outside a text field, or `Cmd/Ctrl+Z` outside a text field or in an answer field nothing has been typed into, in a study session, the scheduler SHALL restore the card's exact previous state with `rollback()`, mark the log row as rolled back, and show that card again.
@@ -48,7 +50,7 @@ WHEN the user presses `Z` outside a text field, or `Cmd/Ctrl+Z` outside a text f
 WHEN the user changes desired retention, the settings SHALL limit it to 0.75 to 0.96 (0.90 by default), show a simulated number of reviews per day for the next 90 days before saving, and show a warning above 0.92.
 
 - The simulation uses the user's real cards, new-card limit and current weights.
-- Below 0.80 it says how long the resulting intervals become. **Changed:** added, for the reason under REQ-001.
+- Below 0.80 it says how long the resulting intervals become with personal weights, and otherwise, as the growth limit then sets most gaps, that hard cards wait longer. **Changed:** added, for the reason under REQ-001.
 - The new value applies from each card's next review. Existing due dates move only if the user asks for that.
 
 ### REQ-004 Siblings and dispersion (state)

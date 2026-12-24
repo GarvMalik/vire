@@ -80,6 +80,9 @@ describe('REQ-003 what is said before retention is saved', () => {
     expect(retentionNotes(0.93, 40)[0]).toContain('Above 0.92')
     expect(retentionNotes(0.8, 40)).toEqual([])
     expect(retentionNotes(0.79, 40)[0]).toContain('about 40 days')
+    // Without personal weights there is no such number, and nothing is said before the answer is there.
+    expect(retentionNotes(0.79, null)[0]).toContain('cards you find hard')
+    expect(retentionNotes(0.79, undefined)).toEqual([])
   })
 })
 
