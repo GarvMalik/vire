@@ -1,0 +1,158 @@
+key: fi.pack.foundations
+prefix: fi.foundations
+intro: The sets that everything else leans on: numbers, dates, days, months and colours, then family, clothes, hobbies and what people are like. A word that another pack already teaches is not repeated here. Its neighbours name it.
+
+# nolla | nolla | word | numeral | A1.1 | zero
+nuance: Also a nought in a phone number and ‘nil’ in a result: *kaksi–nolla*.
+forms: genitive = nollan; partitive = nollaa
+ex: Ulkona on nolla astetta. | - | It’s zero degrees outside.
+> typed | Ulkona on ___ astetta. | nolla | 0
+lemma: nolla
+no: nollaa = The number is in the basic form here. What it counts is in the partitive.
+
+# yksi | yksi | word | numeral | A1.1 | one
+nuance: *Yksi* is the only number that is followed by the basic form: *yksi sisko*, but *kaksi siskoa*. It changes with the noun: *yhden siskon*.
+spoken: yks
+forms: genitive = yhden; partitive = yhtä; illative = yhteen
+ex: Minulla on yksi sisko. | Mulla on yks sisko. | I have one sister.
+> typed | Minulla on ___ sisko. | yksi | 1
+lemma: yksi
+no: yhtä = This is the partitive. *Yhtä hyvä* is ‘as good’.
+> typed | Olen täällä ___ päivän. | yhden | yksi | I’m here for one day.
+no: yksi = The number has the same case as its noun: *yhden päivän*.
+ex: Olen täällä yhden päivän. | Mä oon täällä yhen päivän. | I’m here for one day.
+
+# kolme | kolme | word | numeral | A1.1 | three
+nuance: *Meitä on kolme*: how many there are of us is told with the partitive *meitä* and *on*.
+forms: genitive = kolmen; partitive = kolmea; illative = kolmeen
+ex: Meitä on kolme. | - | There are three of us.
+> typed | Meitä on ___. | kolme | 3
+lemma: kolme
+no: kolmas = This is ‘third’.
+> flip | Meitä on kolme. | There are three of us.
+
+# nelja | neljä | word | numeral | A1.1 | four
+forms: genitive = neljän; partitive = neljää; illative = neljään
+ex: Pöydän ympärillä on neljä tuolia. | - | There are four chairs around the table.
+> typed | Pöydän ympärillä on ___ tuolia. | neljä | 4
+lemma: neljä
+no: neljäs = This is ‘fourth’.
+> typed | Pöydän ympärillä on neljä ___. | tuolia | tuoli
+no: tuolit = After a number the noun is not in the plural.
+no: tuoleja = After a number it is one chair in the partitive: *tuolia*.
+rule: From two up, a number in the basic form takes the partitive singular.
+vs: yksi tuoli | one chair | neljä tuolia | four chairs
+
+# kuusi | kuusi | word | numeral | A1.1 | six
+nuance: The tree *kuusi*, a spruce, looks the same but has other forms: *kuuden* is ‘of six’, and *kuusen* ‘of a spruce’.
+spoken: kuus
+forms: genitive = kuuden; partitive = kuutta; illative = kuuteen
+ex: Herään kello kuusi. | Mä herään kello kuus. | I wake up at six o’clock.
+> typed | Herään kello ___. | kuusi | 6
+lemma: kuusi
+no: kuudes = This is ‘sixth’.
+> typed | Herään ennen ___. | kuutta | kuusi | I wake up before six.
+no: kuusta = This is ‘from the moon’.
+no: kuusi = *Ennen* takes the partitive.
+rule: *Kuusi*, *kuuden*, *kuutta*, like *uusi*, *uuden*, *uutta*.
+ex: Herään ennen kuutta. | Mä herään ennen kuutta. | I wake up before six.
+
+# yhdeksan | yhdeksän | word | numeral | A1.1 | nine
+nuance: *Kahdeksan* and *yhdeksän* share their ending, so listen to the beginning.
+spoken: yheksän
+forms: genitive = yhdeksän; partitive = yhdeksää; illative = yhdeksään
+ex: Kauppa aukeaa yhdeksältä. | Kauppa aukee yheksältä. | The shop opens at nine.
+> typed | Kauppa aukeaa ___. | yhdeksältä | yhdeksän | The shop opens at nine.
+no: kahdeksalta = This is eight o’clock.
+no: yhdeksänltä = The last *-n* goes away before an ending.
+rule: *Seitsemän*, *kahdeksan*, *yhdeksän* and *kymmenen* lose the *-n* before an ending: *yhdeksältä*, *kymmeneltä*.
+
+# kymmenen | kymmenen | word | numeral | A1.1 | ten
+forms: genitive = kymmenen; partitive = kymmentä; illative = kymmeneen
+ex: Kymmenen ihmistä odottaa bussia. | Kymmenen ihmistä oottaa bussii. | Ten people are waiting for the bus.
+> typed | ___ ihmistä odottaa bussia. | kymmenen | 10
+lemma: kymmenen
+is: nimento
+no: kymmenes = This is ‘tenth’.
+> decide | Kymmenen ihmistä ___ bussia. | odottaa | Ten people are waiting for the bus.
+rule: With a number and the partitive as its subject, the verb is in the third person singular.
+vs: Ihmiset odottavat. | The people are waiting. | Kymmenen ihmistä odottaa. | Ten people are waiting.
+options: odottaa; odottavat; odotan
+
+# yksitoista | yksitoista | word | numeral | A1.2 | eleven
+nuance: *Toista* is ‘of the second’: one of the second ten. It never changes, and the first part does: *yhdeltätoista*, ‘at eleven’.
+spoken: ykstoista
+ex: Kello on yksitoista. | Kello on ykstoista. | It’s eleven o’clock.
+> typed | Kello on ___. | yksitoista | 11
+lemma: yksitoista
+no: yhdestoista = This is ‘eleventh’.
+
+# kaksitoista | kaksitoista | word | numeral | A1.2 | twelve
+spoken: kakstoista
+ex: Vuodessa on kaksitoista kuukautta. | Vuodessa on kakstoista kuukautta. | There are twelve months in a year.
+> typed | Vuodessa on ___ kuukautta. | kaksitoista | 12
+lemma: kaksitoista
+no: kaksikymmentä = This is twenty.
+
+# teens | kolmetoista | concept | - | A1.2 | Thirteen to nineteen
+nuance: The number and *toista*, in one word: *kolmetoista*, *neljätoista*, *viisitoista*, up to *yhdeksäntoista*.
+ex: Hän on viisitoista vuotta vanha. | Se on viistoista vuotta vanha. | He or she is fifteen years old.
+> typed | Hän on ___ vuotta vanha. | viisitoista | 15
+lemma: viisitoista
+no: viisikymmentä = This is fifty.
+rule: *Viisi* and *toista*, with nothing between them. All of 11 to 19 are made this way.
+vs: viisitoista | 15 | viisikymmentä | 50
+> typed | Tänään lämpötila on ___ astetta. | kahdeksantoista | 18
+lemma: kahdeksantoista
+is: nimento
+no: kahdeksankymmentä = This is eighty.
+rule: *Kahdeksan* and *toista*: 18.
+vs: kahdeksantoista | 18 | kahdeksankymmentä | 80
+ex: Tänään lämpötila on kahdeksantoista astetta. | Tänään lämpötila on kaheksantoista astetta. | The temperature is eighteen degrees today.
+
+# tens | kolmekymmentä | concept | - | A1.2 | Thirty to ninety-nine
+nuance: *Kymmentä* is the partitive of *kymmenen*: thirty is ‘three tens’. The units come straight after it, and all of it is one word.
+ex: Lippu maksaa kolmekymmentäviisi euroa. | Lippu maksaa kolkytviis euroo. | The ticket costs thirty-five euros.
+> typed | Lippu maksaa ___ euroa. | kolmekymmentäviisi | 35
+lemma: kolmekymmentäviisi
+no: kolmetoista = This is thirteen.
+rule: Tens, then units, written together: *kolmekymmentäviisi*.
+vs: kolmekymmentä | 30 | kolmetoista | 13
+> typed | Isoäiti täyttää ___ vuotta. | kahdeksankymmentä | 80
+lemma: kahdeksankymmentä
+no: kahdeksantoista = This is eighteen.
+rule: *-Kymmentä* makes tens, and *-toista* makes teens.
+vs: kahdeksankymmentä | 80 | kahdeksantoista | 18
+ex: Isoäiti täyttää kahdeksankymmentä vuotta. | Isoäiti täyttää kaheksankyt vuotta. | Grandmother is turning eighty.
+
+# hundreds | kaksisataa | concept | - | A1.2 | Hundreds and thousands
+nuance: One hundred is *sata*, without *yksi*. After any other number it is in the partitive, like everything that is counted: *kaksisataa*, *kolmetuhatta*.
+ex: Pyörä maksoi kolmesataa euroa. | Pyörä makso kolmesataa euroo. | The bike cost three hundred euros.
+> typed | Pyörä maksoi ___ euroa. | kolmesataa | 300
+lemma: kolmesataa
+no: kolme sata = After *kolme* the word *sata* is in the partitive, and the two are written together.
+rule: *Sata* and *tuhat*, but *kaksisataa* and *kaksituhatta*.
+vs: sata euroa | 100 euros | kolmesataa euroa | 300 euros
+> flip | Vuokra on seitsemänsataaviisikymmentä euroa. | The rent is 750 euros.
+rule: Hundreds, tens and units follow one another in one word.
+ex: Vuokra on seitsemänsataaviisikymmentä euroa. | ~ Vuokra on seittemänsataaviiskyt euroo. | The rent is 750 euros.
+
+# tuhat | tuhat | word | numeral | A1.2 | thousand
+nuance: In speech a thousand euros is *tonni*.
+forms: genitive = tuhannen; partitive = tuhatta; illative = tuhanteen
+ex: Kylässä on tuhat asukasta. | - | The village has a thousand inhabitants.
+> typed | Kylässä on ___ asukasta. | tuhat | 1 000
+lemma: tuhat
+no: tuhatta = After another number it is *kaksituhatta*. One thousand alone is *tuhat*.
+> typed | Muutto maksoi ___ euroa. | kaksituhatta | 2 000 | The move cost two thousand euros.
+lemma: kaksituhatta
+no: kaksi tuhat = After *kaksi* what is counted is in the partitive, and it is one word: *kaksituhatta*.
+ex: Muutto maksoi kaksituhatta euroa. | Muutto makso kakstuhatta euroo. | The move cost two thousand euros.
+
+# miljoona | miljoona | word | numeral | A2.1 | million
+nuance: *Miljardi* is a thousand millions, the English ‘billion’.
+forms: genitive = miljoonan; partitive = miljoonaa; illative = miljoonaan
+ex: Suomessa on yli viisi miljoonaa asukasta. | - | Finland has over five million inhabitants.
+> typed | Suomessa on yli viisi ___ asukasta. | miljoonaa | miljoona
+no: miljoonat = After a number the counted word is in the partitive singular.
+rule: *Miljoona* is written apart from the number before it: *viisi miljoonaa*.

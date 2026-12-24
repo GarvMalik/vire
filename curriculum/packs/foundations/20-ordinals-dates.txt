@@ -1,0 +1,167 @@
+key: fi.pack.foundations
+prefix: fi.foundations
+
+# ensimmainen | ensimmäinen | word | numeral | A1.2 | first
+nuance: ‘Second’ is *toinen*. In speech *eka* and *toka* are the usual words.
+forms: genitive = ensimmäisen; partitive = ensimmäistä; illative = ensimmäiseen
+ex: Tämä on ensimmäinen päiväni töissä. | ~ Tää on mun eka päivä töissä. | This is my first day at work.
+> typed | Tämä on ___ päiväni töissä. | ensimmäinen | 1.
+lemma: ensimmäinen
+no: yksi = This is ‘one’.
+no: ensin = This is ‘first’ in ‘first do this’.
+> typed | Käänny ___ risteyksestä oikealle. | ensimmäisestä | ensimmäinen | Turn right at the first crossing.
+no: ensimmäinen = The number has the same case as its noun: *ensimmäisestä risteyksestä*.
+ex: Käänny ensimmäisestä risteyksestä oikealle. | ~ Käänny ekasta risteyksestä oikeelle. | Turn right at the first crossing.
+
+# kolmas | kolmas | word | numeral | A1.2 | third
+nuance: From three on, an ordinal ends in *-s*, and its stem in *-nte-* or *-nne-*: *kolmas*, *kolmannen*.
+forms: genitive = kolmannen; partitive = kolmatta; illative = kolmanteen
+ex: Asumme kolmannessa kerroksessa. | Me asutaan kolmannessa kerroksessa. | We live on the third floor.
+> typed | Asumme ___ kerroksessa. | kolmannessa | kolmas
+no: kolmessa = This is ‘in three’.
+no: kolmassa = The stem is *kolmanne-*.
+rule: *Kolmas*, *kolmannen*, *kolmannessa*: *nt* weakens to *nn*.
+
+# neljas | neljäs | word | numeral | A1.3 | fourth
+nuance: *Neljättä kertaa* is ‘for the fourth time’. A quarter is *neljännes* or *neljäsosa*.
+forms: genitive = neljännen; partitive = neljättä; illative = neljänteen
+ex: Olen täällä neljättä kertaa. | Mä oon täällä neljättä kertaa. | I’m here for the fourth time.
+> typed | Olen täällä ___ kertaa. | neljättä | neljäs
+no: neljää = This is the partitive of *neljä*, ‘four’.
+no: neljäs = *Kertaa* is in the partitive, so the ordinal is too.
+> flip
+
+# viides | viides | word | numeral | A1.2 | fifth
+nuance: The stem changes from *viisi*: *viides*, *viidennen*, *viidettä*.
+forms: genitive = viidennen; partitive = viidettä; illative = viidenteen
+ex: Vuokra maksetaan kuukauden viides päivä. | - | The rent is paid on the fifth of the month.
+> typed | Vuokra maksetaan kuukauden ___ päivä. | viides | 5.
+lemma: viides
+no: viisi = This is ‘five’. A day of the month has the ordinal.
+no: viisas = This is ‘wise’.
+> flip
+
+# kuudes | kuudes | word | numeral | A1.3 | sixth
+forms: genitive = kuudennen; partitive = kuudetta; illative = kuudenteen
+ex: Hän on kuudennella luokalla. | Se on kuudennella luokalla. | He or she is in year six.
+> typed | Hän on ___ luokalla. | kuudennella | kuudes
+no: kuudella = This is ‘with six’.
+no: kuudeksella = The stem is *kuudenne-*, not like that of *vastaus*.
+
+# seitsemas | seitsemäs | word | numeral | A1.3 | seventh
+spoken: seittemäs
+forms: genitive = seitsemännen; partitive = seitsemättä; illative = seitsemänteen
+ex: Seitsemäs tehtävä on vaikein. | Seittemäs tehtävä on vaikein. | The seventh exercise is the hardest.
+> typed | ___ tehtävä on vaikein. | seitsemäs | 7.
+lemma: seitsemäs
+no: seitsemän = This is ‘seven’.
+
+# kahdeksas | kahdeksas | word | numeral | A1.3 | eighth
+spoken: kaheksas
+forms: genitive = kahdeksannen; partitive = kahdeksatta; illative = kahdeksanteen
+ex: Naistenpäivä on kahdeksas maaliskuuta. | Naistenpäivä on kaheksas maaliskuuta. | Women’s Day is on the eighth of March.
+> typed | Naistenpäivä on ___ maaliskuuta. | kahdeksas | 8.
+lemma: kahdeksas
+no: kahdeksan = This is ‘eight’. A date has the ordinal.
+
+# yhdeksas | yhdeksäs | word | numeral | A1.3 | ninth
+spoken: yheksäs
+forms: genitive = yhdeksännen; partitive = yhdeksättä; illative = yhdeksänteen
+ex: Hissi pysähtyi yhdeksänteen kerrokseen. | Hissi pysähty yheksänteen kerrokseen. | The lift stopped at the ninth floor.
+> typed | Hissi pysähtyi ___ kerrokseen. | yhdeksänteen | yhdeksäs
+no: yhdeksännessä = *Pysähtyä* takes the ‘into’ case: *kerrokseen*.
+no: yhdeksään = This is the illative of *yhdeksän*, ‘nine’.
+rule: The illative is strong, *yhdeksänteen*, and the other cases of place are weak, *yhdeksännessä*.
+
+# kymmenes | kymmenes | word | numeral | A1.3 | tenth
+forms: genitive = kymmenennen; partitive = kymmenettä; illative = kymmenenteen
+ex: Tänään on kymmenes päivä. | - | Today is the tenth.
+> typed | Tänään on ___ päivä. | kymmenes | 10.
+lemma: kymmenes
+no: kymmenen = This is ‘ten’.
+
+# yhdestoista | yhdestoista | word | numeral | A1.3 | eleventh
+nuance: Only the first part changes: *yhdennentoista*. ‘Eleventh’ and ‘twelfth’ are not made from *ensimmäinen* and *toinen*.
+spoken: yhestoista
+forms: genitive = yhdennentoista; partitive = yhdettätoista
+ex: Kokous on yhdestoista päivä. | Kokous on yhestoista päivä. | The meeting is on the eleventh.
+> typed | Kokous on ___ päivä. | yhdestoista | 11.
+lemma: yhdestoista
+no: yksitoista = This is ‘eleven’.
+
+# kahdestoista | kahdestoista | word | numeral | A1.3 | twelfth
+spoken: kahestoista
+forms: genitive = kahdennentoista; partitive = kahdettatoista
+ex: Syntymäpäiväni on kahdestoista toukokuuta. | Mun syntymäpäivä on kahestoista toukokuuta. | My birthday is on the twelfth of May.
+> typed | Syntymäpäiväni on ___ toukokuuta. | kahdestoista | 12.
+lemma: kahdestoista
+no: kaksitoista = This is ‘twelve’.
+
+# kahdeskymmenes | kahdeskymmenes | word | numeral | A2.1 | twentieth
+nuance: Both parts change: *kahdennenkymmenennen*. ‘Twenty-first’ is *kahdeskymmenesensimmäinen*, or *kahdeskymmenesyhdes* in dates. In writing you mostly see *20.* and *21.*
+spoken: kaheskymmenes
+ex: Kahdeskymmenes päivä on liian myöhään. | Kaheskymmenes päivä on liian myöhään. | The twentieth is too late.
+> typed | ___ päivä on liian myöhään. | kahdeskymmenes | 20.
+lemma: kahdeskymmenes
+no: kaksikymmentä = This is ‘twenty’.
+no: kahdestoista = This is ‘twelfth’.
+
+# sadas | sadas | word | numeral | A2.1 | hundredth
+forms: genitive = sadannen; partitive = sadatta
+ex: Sanon tämän nyt sadannen kerran. | Mä sanon tän nyt sadannen kerran. | I’m saying this for the hundredth time.
+> typed | Sanon tämän nyt ___ kerran. | sadannen | sadas
+no: sadan = This is the genitive of *sata*, ‘a hundred’.
+rule: The full list of the ending: *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.
+
+# monesko | monesko | word | pronoun | A1.3 | which, in an order (answered with first, second …)
+nuance: Asks for an ordinal. English has no single word for it. *Kuinka mones* is the same question.
+ex: Monesko päivä tänään on? | - | What’s the date today?
+> typed | ___ päivä tänään on? | monesko / kuinka mones | m…
+lemma: mones
+no: mikä = *Mikä päivä tänään on?* is a good question, and mostly answered with a weekday. The card asks for the number.
+no: mones = Alone it does not ask. Say *monesko* or *kuinka mones*.
+no: montako = This is ‘how many’.
+> flip | Moneskohan kerros tämä on? | I wonder which floor this is.
+ex: Moneskohan kerros tämä on? | Moneskohan kerros tää on? | I wonder which floor this is.
+
+# date-month | viides toukokuuta | concept | - | A1.3 | The date: a day and its month
+nuance: In writing a date is *5.5.* Read it with the ordinal and the month in the partitive: *viides toukokuuta*. *Viides päivä toukokuuta* is longer and just as good.
+ex: Tänään on viides toukokuuta. | - | Today is the fifth of May.
+> typed | Tänään on viides ___. | toukokuuta | toukokuu
+no: toukokuu = The day is part ‘of’ the month, and that is the partitive.
+no: toukokuussa = This is ‘in May’, without a day.
+rule: Day in the basic form, month in the partitive: *viides toukokuuta*.
+vs: toukokuussa | in May | viides toukokuuta | the fifth of May
+
+# date-on | kolmantena heinäkuuta | concept | - | A2.1 | On a date
+nuance: ‘On’ a date is the essive, *kolmantena heinäkuuta*. The basic form is used too, above all in speech: *kolmas heinäkuuta*.
+ex: Lomani alkaa kolmantena heinäkuuta. | ~ Mun loma alkaa kolmas heinäkuuta. | My holiday starts on the third of July.
+> typed | Lomani alkaa ___ heinäkuuta. | kolmantena | 3.
+lemma: kolmas
+instruction: Type the essive
+no: kolmas = Good Finnish, above all in speech. The card asks for the essive.
+no: kolmannessa = Days take the essive, *-na*: *maanantaina*, *kolmantena*.
+no: kolmannella = Days take the essive, *-na*, and not *-lla*.
+rule: A day when something happens is in the essive, like *maanantaina*.
+vs: kolmas heinäkuuta | the third of July | kolmantena heinäkuuta | on the third of July
+
+# date-numbers | kolmas yhdeksättä | concept | - | A2.1 | The month as a number
+nuance: In appointments the month is often said as a number too, in the partitive: *3.9.* is *kolmas yhdeksättä*, ‘the third of the ninth’.
+ex: Kurssi alkaa kolmas yhdeksättä. | Kurssi alkaa kolmas yheksättä. | The course starts on the third of September (3.9.).
+> flip | Kurssi alkaa kolmas yhdeksättä. | The course starts on the third of September (3.9.).
+rule: Day first, then month: *kolmas yhdeksättä* is 3.9.
+vs: kolmas yhdeksättä | 3 September | yhdeksäs kolmatta | 9 March
+> decide | Which date is it: aikasi on viides kuudetta? | 5.6.
+rule: The first number is the day, in the basic form. The second is the month, in the partitive.
+vs: viides kuudetta | 5 June | kuudes viidettä | 6 May
+options: 5.6.; 6.5.; 5.7.
+instruction: Choose the date you hear
+lang: en
+
+# vuonna | vuonna | word | adverb | A2.1 | in (a year)
+nuance: A year needs the word *vuonna* before it: *vuonna 2021*. English ‘in 2021’ has only a preposition.
+ex: Muutin tänne vuonna 2021. | Mä muutin tänne vuonna 2021. | I moved here in 2021.
+> typed | Muutin tänne ___ 2021. | vuonna | vuosi
+no: vuodessa = This is ‘within a year’.
+no: vuosi = A time when something happens is in the essive: *vuonna*.
+rule: *Vuonna* is an old essive of *vuosi*. The newer *vuotena* is used in *tänä vuotena*, beside *tänä vuonna*.

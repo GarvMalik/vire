@@ -1,0 +1,6132 @@
+{
+  "key": "fi.pack.foundations",
+  "track": "fi",
+  "title": "Foundations",
+  "intro": "The sets that everything else leans on: numbers, dates, days, months and colours, then family, clothes, hobbies and what people are like. A word that another pack already teaches is not repeated here. Its neighbours name it.",
+  "notes": [
+    {
+      "key": "fi.foundations.nolla",
+      "kind": "word",
+      "lemma": "nolla",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "zero",
+      "detail": {
+        "nuance": "Also a nought in a phone number and ‘nil’ in a result: *kaksi–nolla*.",
+        "spoken": "nolla",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "nollan"
+          },
+          {
+            "label": "partitive",
+            "form": "nollaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ulkona on nolla astetta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s zero degrees outside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ulkona on ___ astetta.",
+            "cue": "0",
+            "gloss": "It’s zero degrees outside."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nolla",
+            "accept": [
+              "nolla"
+            ],
+            "reject": [
+              {
+                "text": "nollaa",
+                "reason": "The number is in the basic form here. What it counts is in the partitive."
+              }
+            ],
+            "lemma": "nolla",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*nolla*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ulkona on nolla astetta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s zero degrees outside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.yksi",
+      "kind": "word",
+      "lemma": "yksi",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "one",
+      "detail": {
+        "nuance": "*Yksi* is the only number that is followed by the basic form: *yksi sisko*, but *kaksi siskoa*. It changes with the noun: *yhden siskon*.",
+        "spoken": "yks",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yhden"
+          },
+          {
+            "label": "partitive",
+            "form": "yhtä"
+          },
+          {
+            "label": "illative",
+            "form": "yhteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on yksi sisko.",
+            "spoken": "Mulla on yks sisko.",
+            "regional": null,
+            "gloss": "I have one sister."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on ___ sisko.",
+            "cue": "1",
+            "gloss": "I have one sister."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yksi",
+            "accept": [
+              "yksi"
+            ],
+            "reject": [
+              {
+                "text": "yhtä",
+                "reason": "This is the partitive. *Yhtä hyvä* is ‘as good’."
+              }
+            ],
+            "lemma": "yksi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*yksi*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on yksi sisko.",
+                "spoken": "Mulla on yks sisko.",
+                "regional": null,
+                "gloss": "I have one sister."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen täällä ___ päivän.",
+            "cue": "yksi",
+            "gloss": "I’m here for one day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhden",
+            "accept": [
+              "yhden"
+            ],
+            "reject": [
+              {
+                "text": "yksi",
+                "reason": "The number has the same case as its noun: *yhden päivän*."
+              }
+            ],
+            "lemma": "yksi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*yksi*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen täällä yhden päivän.",
+                "spoken": "Mä oon täällä yhen päivän.",
+                "regional": null,
+                "gloss": "I’m here for one day."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kolme",
+      "kind": "word",
+      "lemma": "kolme",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "three",
+      "detail": {
+        "nuance": "*Meitä on kolme*: how many there are of us is told with the partitive *meitä* and *on*.",
+        "spoken": "kolme",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kolmen"
+          },
+          {
+            "label": "partitive",
+            "form": "kolmea"
+          },
+          {
+            "label": "illative",
+            "form": "kolmeen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Meitä on kolme.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are three of us."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Meitä on ___.",
+            "cue": "3",
+            "gloss": "There are three of us."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolme",
+            "accept": [
+              "kolme"
+            ],
+            "reject": [
+              {
+                "text": "kolmas",
+                "reason": "This is ‘third’."
+              }
+            ],
+            "lemma": "kolme",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kolme*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meitä on kolme.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are three of us."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Meitä on kolme.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "There are three of us.",
+            "accept": [
+              "There are three of us."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Meitä on kolme.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are three of us."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.nelja",
+      "kind": "word",
+      "lemma": "neljä",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "four",
+      "detail": {
+        "nuance": null,
+        "spoken": "neljä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "neljän"
+          },
+          {
+            "label": "partitive",
+            "form": "neljää"
+          },
+          {
+            "label": "illative",
+            "form": "neljään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Pöydän ympärillä on neljä tuolia.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There are four chairs around the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pöydän ympärillä on ___ tuolia.",
+            "cue": "4",
+            "gloss": "There are four chairs around the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "neljä",
+            "accept": [
+              "neljä"
+            ],
+            "reject": [
+              {
+                "text": "neljäs",
+                "reason": "This is ‘fourth’."
+              }
+            ],
+            "lemma": "neljä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*neljä*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Pöydän ympärillä on neljä tuolia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are four chairs around the table."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pöydän ympärillä on neljä ___.",
+            "cue": "tuoli",
+            "gloss": "There are four chairs around the table."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuolia",
+            "accept": [
+              "tuolia"
+            ],
+            "reject": [
+              {
+                "text": "tuolit",
+                "reason": "After a number the noun is not in the plural."
+              },
+              {
+                "text": "tuoleja",
+                "reason": "After a number it is one chair in the partitive: *tuolia*."
+              }
+            ],
+            "lemma": "tuoli",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tuoli*, partitive",
+            "note": {
+              "text": "From two up, a number in the basic form takes the partitive singular.",
+              "contrast": {
+                "a": "yksi tuoli",
+                "aGloss": "one chair",
+                "b": "neljä tuolia",
+                "bGloss": "four chairs"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pöydän ympärillä on neljä tuolia.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There are four chairs around the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kuusi",
+      "kind": "word",
+      "lemma": "kuusi",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "six",
+      "detail": {
+        "nuance": "The tree *kuusi*, a spruce, looks the same but has other forms: *kuuden* is ‘of six’, and *kuusen* ‘of a spruce’.",
+        "spoken": "kuus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuuden"
+          },
+          {
+            "label": "partitive",
+            "form": "kuutta"
+          },
+          {
+            "label": "illative",
+            "form": "kuuteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Herään kello kuusi.",
+            "spoken": "Mä herään kello kuus.",
+            "regional": null,
+            "gloss": "I wake up at six o’clock."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Herään kello ___.",
+            "cue": "6",
+            "gloss": "I wake up at six o’clock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuusi",
+            "accept": [
+              "kuusi"
+            ],
+            "reject": [
+              {
+                "text": "kuudes",
+                "reason": "This is ‘sixth’."
+              }
+            ],
+            "lemma": "kuusi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kuusi*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Herään kello kuusi.",
+                "spoken": "Mä herään kello kuus.",
+                "regional": null,
+                "gloss": "I wake up at six o’clock."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Herään ennen ___.",
+            "cue": "kuusi",
+            "gloss": "I wake up before six."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuutta",
+            "accept": [
+              "kuutta"
+            ],
+            "reject": [
+              {
+                "text": "kuusta",
+                "reason": "This is ‘from the moon’."
+              },
+              {
+                "text": "kuusi",
+                "reason": "*Ennen* takes the partitive."
+              }
+            ],
+            "lemma": "kuusi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuusi*, partitive",
+            "note": {
+              "text": "*Kuusi*, *kuuden*, *kuutta*, like *uusi*, *uuden*, *uutta*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Herään ennen kuutta.",
+                "spoken": "Mä herään ennen kuutta.",
+                "regional": null,
+                "gloss": "I wake up before six."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.yhdeksan",
+      "kind": "word",
+      "lemma": "yhdeksän",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "nine",
+      "detail": {
+        "nuance": "*Kahdeksan* and *yhdeksän* share their ending, so listen to the beginning.",
+        "spoken": "yheksän",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yhdeksän"
+          },
+          {
+            "label": "partitive",
+            "form": "yhdeksää"
+          },
+          {
+            "label": "illative",
+            "form": "yhdeksään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kauppa aukeaa yhdeksältä.",
+            "spoken": "Kauppa aukee yheksältä.",
+            "regional": null,
+            "gloss": "The shop opens at nine."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kauppa aukeaa ___.",
+            "cue": "yhdeksän",
+            "gloss": "The shop opens at nine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhdeksältä",
+            "accept": [
+              "yhdeksältä"
+            ],
+            "reject": [
+              {
+                "text": "kahdeksalta",
+                "reason": "This is eight o’clock."
+              },
+              {
+                "text": "yhdeksänltä",
+                "reason": "The last *-n* goes away before an ending."
+              }
+            ],
+            "lemma": "yhdeksän",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*yhdeksän*, ablative",
+            "note": {
+              "text": "*Seitsemän*, *kahdeksan*, *yhdeksän* and *kymmenen* lose the *-n* before an ending: *yhdeksältä*, *kymmeneltä*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Kauppa aukeaa yhdeksältä.",
+                "spoken": "Kauppa aukee yheksältä.",
+                "regional": null,
+                "gloss": "The shop opens at nine."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kymmenen",
+      "kind": "word",
+      "lemma": "kymmenen",
+      "pos": "numeral",
+      "cefr": "A1.1",
+      "gloss": "ten",
+      "detail": {
+        "nuance": null,
+        "spoken": "kymmenen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kymmenen"
+          },
+          {
+            "label": "partitive",
+            "form": "kymmentä"
+          },
+          {
+            "label": "illative",
+            "form": "kymmeneen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kymmenen ihmistä odottaa bussia.",
+            "spoken": "Kymmenen ihmistä oottaa bussii.",
+            "regional": null,
+            "gloss": "Ten people are waiting for the bus."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ ihmistä odottaa bussia.",
+            "cue": "10",
+            "gloss": "Ten people are waiting for the bus."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kymmenen",
+            "accept": [
+              "kymmenen"
+            ],
+            "reject": [
+              {
+                "text": "kymmenes",
+                "reason": "This is ‘tenth’."
+              }
+            ],
+            "lemma": "kymmenen",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kymmenen*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kymmenen ihmistä odottaa bussia.",
+                "spoken": "Kymmenen ihmistä oottaa bussii.",
+                "regional": null,
+                "gloss": "Ten people are waiting for the bus."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kymmenen ihmistä ___ bussia.",
+            "cue": null,
+            "gloss": "Ten people are waiting for the bus.",
+            "options": [
+              "odottaa",
+              "odottavat",
+              "odotan"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "odottaa",
+            "accept": [
+              "odottaa"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With a number and the partitive as its subject, the verb is in the third person singular.",
+              "contrast": {
+                "a": "Ihmiset odottavat.",
+                "aGloss": "The people are waiting.",
+                "b": "Kymmenen ihmistä odottaa.",
+                "bGloss": "Ten people are waiting."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kymmenen ihmistä odottaa bussia.",
+                "spoken": "Kymmenen ihmistä oottaa bussii.",
+                "regional": null,
+                "gloss": "Ten people are waiting for the bus."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.tiistai",
+      "kind": "word",
+      "lemma": "tiistai",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Tuesday",
+      "detail": {
+        "nuance": "The days have no capital letter. The week starts on Monday, *maanantai*.",
+        "spoken": "tiistai",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tiistain"
+          },
+          {
+            "label": "partitive",
+            "form": "tiistaita"
+          },
+          {
+            "label": "illative",
+            "form": "tiistaihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Nähdään tiistaina!",
+            "spoken": "Nähään tiistaina!",
+            "regional": null,
+            "gloss": "See you on Tuesday!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Nähdään ___!",
+            "cue": "tiistai",
+            "gloss": "See you on Tuesday!"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiistaina",
+            "accept": [
+              "tiistaina"
+            ],
+            "reject": [
+              {
+                "text": "tiistailla",
+                "reason": "A day when something happens is in the essive, *-na*."
+              },
+              {
+                "text": "tiistaissa",
+                "reason": "Months have *-ssa*. Days have *-na*."
+              }
+            ],
+            "lemma": "tiistai",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*tiistai*, essive",
+            "note": {
+              "text": "Days: *tiistaina*. Months: *tammikuussa*. Seasons: *kesällä*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Nähdään tiistaina!",
+                "spoken": "Nähään tiistaina!",
+                "regional": null,
+                "gloss": "See you on Tuesday!"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tiistai",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Tuesday",
+            "accept": [
+              "Tuesday"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nähdään tiistaina!",
+                "spoken": "Nähään tiistaina!",
+                "regional": null,
+                "gloss": "See you on Tuesday!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.keskiviikko",
+      "kind": "word",
+      "lemma": "keskiviikko",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Wednesday",
+      "detail": {
+        "nuance": "Word for word ‘the middle of the week’.",
+        "spoken": "keskiviikko",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "keskiviikon"
+          },
+          {
+            "label": "partitive",
+            "form": "keskiviikkoa"
+          },
+          {
+            "label": "illative",
+            "form": "keskiviikkoon"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vastaan viimeistään keskiviikkona.",
+            "spoken": "Mä vastaan viimeistään keskiviikkona.",
+            "regional": null,
+            "gloss": "I’ll answer on Wednesday at the latest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vastaan viimeistään ___.",
+            "cue": "keskiviikko",
+            "gloss": "I’ll answer on Wednesday at the latest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keskiviikkona",
+            "accept": [
+              "keskiviikkona"
+            ],
+            "reject": [
+              {
+                "text": "keskiviikona",
+                "reason": "The essive has the strong grade, *kk*."
+              }
+            ],
+            "lemma": "keskiviikko",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*keskiviikko*, essive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vastaan viimeistään keskiviikkona.",
+                "spoken": "Mä vastaan viimeistään keskiviikkona.",
+                "regional": null,
+                "gloss": "I’ll answer on Wednesday at the latest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "keskiviikko",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Wednesday",
+            "accept": [
+              "Wednesday"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vastaan viimeistään keskiviikkona.",
+                "spoken": "Mä vastaan viimeistään keskiviikkona.",
+                "regional": null,
+                "gloss": "I’ll answer on Wednesday at the latest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.torstai",
+      "kind": "word",
+      "lemma": "torstai",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Thursday",
+      "detail": {
+        "nuance": null,
+        "spoken": "torstai",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "torstain"
+          },
+          {
+            "label": "partitive",
+            "form": "torstaita"
+          },
+          {
+            "label": "illative",
+            "form": "torstaihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kurssi kestää torstaihin asti.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The course lasts until Thursday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kurssi kestää ___ asti.",
+            "cue": "torstai",
+            "gloss": "The course lasts until Thursday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "torstaihin",
+            "accept": [
+              "torstaihin"
+            ],
+            "reject": [
+              {
+                "text": "torstaina",
+                "reason": "This is ‘on Thursday’. *Asti* goes with the illative."
+              }
+            ],
+            "lemma": "torstai",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*torstai*, illative",
+            "note": {
+              "text": "*Asti* and *saakka*, ‘until’, take the illative.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Kurssi kestää torstaihin asti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The course lasts until Thursday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "torstai",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Thursday",
+            "accept": [
+              "Thursday"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kurssi kestää torstaihin asti.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The course lasts until Thursday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.lauantai",
+      "kind": "word",
+      "lemma": "lauantai",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Saturday",
+      "detail": {
+        "nuance": "‘The weekend’ is *viikonloppu*, and it is made of *lauantai* and *sunnuntai*. Before it comes *perjantai*.",
+        "spoken": "lauantai",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lauantain"
+          },
+          {
+            "label": "partitive",
+            "form": "lauantaita"
+          },
+          {
+            "label": "illative",
+            "form": "lauantaihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käyn saunassa lauantaisin.",
+            "spoken": "Mä käyn saunassa lauantaisin.",
+            "regional": null,
+            "gloss": "I go to the sauna on Saturdays."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn saunassa ___.",
+            "cue": "lauantai",
+            "gloss": "I go to the sauna on Saturdays."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lauantaisin",
+            "accept": [
+              "lauantaisin"
+            ],
+            "reject": [
+              {
+                "text": "lauantaina",
+                "reason": "This is one Saturday. For every Saturday the ending is *-sin*."
+              }
+            ],
+            "lemma": "lauantaisin",
+            "features": {},
+            "form": "*lauantaisin*",
+            "note": {
+              "text": "*-Sin* makes a habit of a day: *lauantaisin*, *iltaisin*, *kesäisin*.",
+              "contrast": {
+                "a": "lauantaina",
+                "aGloss": "on Saturday",
+                "b": "lauantaisin",
+                "bGloss": "on Saturdays"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn saunassa lauantaisin.",
+                "spoken": "Mä käyn saunassa lauantaisin.",
+                "regional": null,
+                "gloss": "I go to the sauna on Saturdays."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mitä teet lauantaina?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What are you doing on Saturday?",
+            "accept": [
+              "What are you doing on Saturday?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä teet lauantaina?",
+                "spoken": "Mitä sä teet lauantaina?",
+                "regional": null,
+                "gloss": "What are you doing on Saturday?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.sunnuntai",
+      "kind": "word",
+      "lemma": "sunnuntai",
+      "pos": "noun",
+      "cefr": "A1.1",
+      "gloss": "Sunday",
+      "detail": {
+        "nuance": null,
+        "spoken": "sunnuntai",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sunnuntain"
+          },
+          {
+            "label": "partitive",
+            "form": "sunnuntaita"
+          },
+          {
+            "label": "illative",
+            "form": "sunnuntaihin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tarvitsen auton sunnuntaiksi.",
+            "spoken": "Mä tarviin auton sunnuntaiks.",
+            "regional": null,
+            "gloss": "I need a car for Sunday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarvitsen auton ___.",
+            "cue": "sunnuntai",
+            "gloss": "I need a car for Sunday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sunnuntaiksi",
+            "accept": [
+              "sunnuntaiksi"
+            ],
+            "reject": [
+              {
+                "text": "sunnuntaina",
+                "reason": "Good Finnish for needing it on that day. The card asks for the form that means ‘for Sunday’."
+              }
+            ],
+            "lemma": "sunnuntai",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sunnuntai*, translative",
+            "note": {
+              "text": "The time something is meant for is in the translative, *-ksi*: *huomiseksi*, *sunnuntaiksi*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Tarvitsen auton sunnuntaiksi.",
+                "spoken": "Mä tarviin auton sunnuntaiks.",
+                "regional": null,
+                "gloss": "I need a car for Sunday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "sunnuntai",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Sunday",
+            "accept": [
+              "Sunday"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarvitsen auton sunnuntaiksi.",
+                "spoken": "Mä tarviin auton sunnuntaiks.",
+                "regional": null,
+                "gloss": "I need a car for Sunday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.sininen",
+      "kind": "word",
+      "lemma": "sininen",
+      "pos": "adjective",
+      "cefr": "A1.1",
+      "gloss": "blue",
+      "detail": {
+        "nuance": "The flag of Finland is *sinivalkoinen*. In compounds the colour is *sini-*.",
+        "spoken": "sininen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sinisen"
+          },
+          {
+            "label": "partitive",
+            "form": "sinistä"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hänellä on siniset silmät.",
+            "spoken": "Sillä on siniset silmät.",
+            "regional": null,
+            "gloss": "He or she has blue eyes."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hänellä on ___ silmät.",
+            "cue": "sininen",
+            "gloss": "He or she has blue eyes."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siniset",
+            "accept": [
+              "siniset"
+            ],
+            "reject": [
+              {
+                "text": "sininen",
+                "reason": "*Silmät* is plural, so the colour is too."
+              },
+              {
+                "text": "sinisiä",
+                "reason": "This would be ‘some blue ones’. *Silmät* has *-t*, so the colour has it too."
+              }
+            ],
+            "lemma": "sininen",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*sininen*, basic form, plural",
+            "note": {
+              "text": "A colour has the number and the case of its noun.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Hänellä on siniset silmät.",
+                "spoken": "Sillä on siniset silmät.",
+                "regional": null,
+                "gloss": "He or she has blue eyes."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.keltainen",
+      "kind": "word",
+      "lemma": "keltainen",
+      "pos": "adjective",
+      "cefr": "A1.1",
+      "gloss": "yellow",
+      "detail": {
+        "nuance": null,
+        "spoken": "keltanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "keltaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "keltaista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin keltaisen sateenvarjon.",
+            "spoken": "Mä ostin keltasen sateenvarjon.",
+            "regional": null,
+            "gloss": "I bought a yellow umbrella."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin ___ sateenvarjon.",
+            "cue": "keltainen",
+            "gloss": "I bought a yellow umbrella."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "keltaisen",
+            "accept": [
+              "keltaisen"
+            ],
+            "reject": [
+              {
+                "text": "keltainen",
+                "reason": "The umbrella ends in *-n*, and the colour follows it."
+              }
+            ],
+            "lemma": "keltainen",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*keltainen*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ostin keltaisen sateenvarjon.",
+                "spoken": "Mä ostin keltasen sateenvarjon.",
+                "regional": null,
+                "gloss": "I bought a yellow umbrella."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.vihrea",
+      "kind": "word",
+      "lemma": "vihreä",
+      "pos": "adjective",
+      "cefr": "A1.1",
+      "gloss": "green",
+      "detail": {
+        "nuance": null,
+        "spoken": "vihree",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vihreän"
+          },
+          {
+            "label": "partitive",
+            "form": "vihreää"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valo vaihtui vihreäksi.",
+            "spoken": "Valo vaihtu vihreeks.",
+            "regional": null,
+            "gloss": "The light turned green."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valo vaihtui ___.",
+            "cue": "vihreä",
+            "gloss": "The light turned green."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vihreäksi",
+            "accept": [
+              "vihreäksi"
+            ],
+            "reject": [
+              {
+                "text": "vihreä",
+                "reason": "With *vaihtua*, ‘to change’, the new colour is in the translative, *-ksi*."
+              }
+            ],
+            "lemma": "vihreä",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vihreä*, translative",
+            "note": {
+              "text": "What something changes into is in the translative: *vihreäksi*, *punaiseksi*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Valo vaihtui vihreäksi.",
+                "spoken": "Valo vaihtu vihreeks.",
+                "regional": null,
+                "gloss": "The light turned green."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.musta",
+      "kind": "word",
+      "lemma": "musta",
+      "pos": "adjective",
+      "cefr": "A1.1",
+      "gloss": "black",
+      "detail": {
+        "nuance": "In speech *musta* is also short for *minusta*, ‘in my opinion’: *musta se on kiva*.",
+        "spoken": "musta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "mustan"
+          },
+          {
+            "label": "partitive",
+            "form": "mustaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Juon kahvini mustana.",
+            "spoken": "Mä juon mun kahvin mustana.",
+            "regional": null,
+            "gloss": "I drink my coffee black."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juon kahvini ___.",
+            "cue": "musta",
+            "gloss": "I drink my coffee black."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mustana",
+            "accept": [
+              "mustana"
+            ],
+            "reject": [
+              {
+                "text": "mustan",
+                "reason": "How the coffee is when you drink it is in the essive: *mustana*."
+              }
+            ],
+            "lemma": "musta",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*musta*, essive",
+            "note": {
+              "text": "The state something is in is in the essive: *mustana*, *kylmänä*, *raakana*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Juon kahvini mustana.",
+                "spoken": "Mä juon mun kahvin mustana.",
+                "regional": null,
+                "gloss": "I drink my coffee black."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "musta",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "black",
+            "accept": [
+              "black"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juon kahvini mustana.",
+                "spoken": "Mä juon mun kahvin mustana.",
+                "regional": null,
+                "gloss": "I drink my coffee black."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.valkoinen",
+      "kind": "word",
+      "lemma": "valkoinen",
+      "pos": "adjective",
+      "cefr": "A1.1",
+      "gloss": "white",
+      "detail": {
+        "nuance": "White wine is *valkoviini*, and the white of an egg *valkuainen*. The opposite is *musta*.",
+        "spoken": "valkonen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "valkoisen"
+          },
+          {
+            "label": "partitive",
+            "form": "valkoista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lunta tuli, ja kaikki on valkoista.",
+            "spoken": "Lunta tuli, ja kaikki on valkosta.",
+            "regional": null,
+            "gloss": "It snowed, and everything is white."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lunta tuli, ja kaikki on ___.",
+            "cue": "valkoinen",
+            "gloss": "It snowed, and everything is white."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "valkoista",
+            "accept": [
+              "valkoista"
+            ],
+            "reject": [
+              {
+                "text": "valkoinen",
+                "reason": "*Kaikki* here is all of it, with no one thing to count, so the colour is in the partitive."
+              }
+            ],
+            "lemma": "valkoinen",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*valkoinen*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lunta tuli, ja kaikki on valkoista.",
+                "spoken": "Lunta tuli, ja kaikki on valkosta.",
+                "regional": null,
+                "gloss": "It snowed, and everything is white."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "valkoinen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "white",
+            "accept": [
+              "white"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lunta tuli, ja kaikki on valkoista.",
+                "spoken": "Lunta tuli, ja kaikki on valkosta.",
+                "regional": null,
+                "gloss": "It snowed, and everything is white."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.yksitoista",
+      "kind": "word",
+      "lemma": "yksitoista",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "eleven",
+      "detail": {
+        "nuance": "*Toista* is ‘of the second’: one of the second ten. It never changes, and the first part does: *yhdeltätoista*, ‘at eleven’.",
+        "spoken": "ykstoista",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on yksitoista.",
+            "spoken": "Kello on ykstoista.",
+            "regional": null,
+            "gloss": "It’s eleven o’clock."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kello on ___.",
+            "cue": "11",
+            "gloss": "It’s eleven o’clock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yksitoista",
+            "accept": [
+              "yksitoista"
+            ],
+            "reject": [
+              {
+                "text": "yhdestoista",
+                "reason": "This is ‘eleventh’."
+              }
+            ],
+            "lemma": "yksitoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*yksitoista*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kello on yksitoista.",
+                "spoken": "Kello on ykstoista.",
+                "regional": null,
+                "gloss": "It’s eleven o’clock."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kaksitoista",
+      "kind": "word",
+      "lemma": "kaksitoista",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "twelve",
+      "detail": {
+        "nuance": null,
+        "spoken": "kakstoista",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vuodessa on kaksitoista kuukautta.",
+            "spoken": "Vuodessa on kakstoista kuukautta.",
+            "regional": null,
+            "gloss": "There are twelve months in a year."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vuodessa on ___ kuukautta.",
+            "cue": "12",
+            "gloss": "There are twelve months in a year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaksitoista",
+            "accept": [
+              "kaksitoista"
+            ],
+            "reject": [
+              {
+                "text": "kaksikymmentä",
+                "reason": "This is twenty."
+              }
+            ],
+            "lemma": "kaksitoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kaksitoista*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuodessa on kaksitoista kuukautta.",
+                "spoken": "Vuodessa on kakstoista kuukautta.",
+                "regional": null,
+                "gloss": "There are twelve months in a year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.teens",
+      "kind": "concept",
+      "lemma": "kolmetoista",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Thirteen to nineteen",
+      "detail": {
+        "nuance": "The number and *toista*, in one word: *kolmetoista*, *neljätoista*, *viisitoista*, up to *yhdeksäntoista*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän on viisitoista vuotta vanha.",
+            "spoken": "Se on viistoista vuotta vanha.",
+            "regional": null,
+            "gloss": "He or she is fifteen years old."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän on ___ vuotta vanha.",
+            "cue": "15",
+            "gloss": "He or she is fifteen years old."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viisitoista",
+            "accept": [
+              "viisitoista"
+            ],
+            "reject": [
+              {
+                "text": "viisikymmentä",
+                "reason": "This is fifty."
+              }
+            ],
+            "lemma": "viisitoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*viisitoista*, basic form",
+            "note": {
+              "text": "*Viisi* and *toista*, with nothing between them. All of 11 to 19 are made this way.",
+              "contrast": {
+                "a": "viisitoista",
+                "aGloss": "15",
+                "b": "viisikymmentä",
+                "bGloss": "50"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän on viisitoista vuotta vanha.",
+                "spoken": "Se on viistoista vuotta vanha.",
+                "regional": null,
+                "gloss": "He or she is fifteen years old."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tänään lämpötila on ___ astetta.",
+            "cue": "18",
+            "gloss": "The temperature is eighteen degrees today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahdeksantoista",
+            "accept": [
+              "kahdeksantoista"
+            ],
+            "reject": [
+              {
+                "text": "kahdeksankymmentä",
+                "reason": "This is eighty."
+              }
+            ],
+            "lemma": "kahdeksantoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kahdeksantoista*, basic form",
+            "note": {
+              "text": "*Kahdeksan* and *toista*: 18.",
+              "contrast": {
+                "a": "kahdeksantoista",
+                "aGloss": "18",
+                "b": "kahdeksankymmentä",
+                "bGloss": "80"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tänään lämpötila on kahdeksantoista astetta.",
+                "spoken": "Tänään lämpötila on kaheksantoista astetta.",
+                "regional": null,
+                "gloss": "The temperature is eighteen degrees today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.tens",
+      "kind": "concept",
+      "lemma": "kolmekymmentä",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Thirty to ninety-nine",
+      "detail": {
+        "nuance": "*Kymmentä* is the partitive of *kymmenen*: thirty is ‘three tens’. The units come straight after it, and all of it is one word.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lippu maksaa kolmekymmentäviisi euroa.",
+            "spoken": "Lippu maksaa kolkytviis euroo.",
+            "regional": null,
+            "gloss": "The ticket costs thirty-five euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lippu maksaa ___ euroa.",
+            "cue": "35",
+            "gloss": "The ticket costs thirty-five euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolmekymmentäviisi",
+            "accept": [
+              "kolmekymmentäviisi"
+            ],
+            "reject": [
+              {
+                "text": "kolmetoista",
+                "reason": "This is thirteen."
+              }
+            ],
+            "lemma": "kolmekymmentäviisi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kolmekymmentäviisi*, basic form",
+            "note": {
+              "text": "Tens, then units, written together: *kolmekymmentäviisi*.",
+              "contrast": {
+                "a": "kolmekymmentä",
+                "aGloss": "30",
+                "b": "kolmetoista",
+                "bGloss": "13"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lippu maksaa kolmekymmentäviisi euroa.",
+                "spoken": "Lippu maksaa kolkytviis euroo.",
+                "regional": null,
+                "gloss": "The ticket costs thirty-five euros."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Isoäiti täyttää ___ vuotta.",
+            "cue": "80",
+            "gloss": "Grandmother is turning eighty."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahdeksankymmentä",
+            "accept": [
+              "kahdeksankymmentä"
+            ],
+            "reject": [
+              {
+                "text": "kahdeksantoista",
+                "reason": "This is eighteen."
+              }
+            ],
+            "lemma": "kahdeksankymmentä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kahdeksankymmentä*, basic form",
+            "note": {
+              "text": "*-Kymmentä* makes tens, and *-toista* makes teens.",
+              "contrast": {
+                "a": "kahdeksankymmentä",
+                "aGloss": "80",
+                "b": "kahdeksantoista",
+                "bGloss": "18"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Isoäiti täyttää kahdeksankymmentä vuotta.",
+                "spoken": "Isoäiti täyttää kaheksankyt vuotta.",
+                "regional": null,
+                "gloss": "Grandmother is turning eighty."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.hundreds",
+      "kind": "concept",
+      "lemma": "kaksisataa",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Hundreds and thousands",
+      "detail": {
+        "nuance": "One hundred is *sata*, without *yksi*. After any other number it is in the partitive, like everything that is counted: *kaksisataa*, *kolmetuhatta*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pyörä maksoi kolmesataa euroa.",
+            "spoken": "Pyörä makso kolmesataa euroo.",
+            "regional": null,
+            "gloss": "The bike cost three hundred euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pyörä maksoi ___ euroa.",
+            "cue": "300",
+            "gloss": "The bike cost three hundred euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolmesataa",
+            "accept": [
+              "kolmesataa"
+            ],
+            "reject": [
+              {
+                "text": "kolme sata",
+                "reason": "After *kolme* the word *sata* is in the partitive, and the two are written together."
+              }
+            ],
+            "lemma": "kolmesataa",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kolmesataa*, basic form",
+            "note": {
+              "text": "*Sata* and *tuhat*, but *kaksisataa* and *kaksituhatta*.",
+              "contrast": {
+                "a": "sata euroa",
+                "aGloss": "100 euros",
+                "b": "kolmesataa euroa",
+                "bGloss": "300 euros"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pyörä maksoi kolmesataa euroa.",
+                "spoken": "Pyörä makso kolmesataa euroo.",
+                "regional": null,
+                "gloss": "The bike cost three hundred euros."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vuokra on seitsemänsataaviisikymmentä euroa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The rent is 750 euros.",
+            "accept": [
+              "The rent is 750 euros."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Hundreds, tens and units follow one another in one word.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Vuokra on seitsemänsataaviisikymmentä euroa.",
+                "spoken": "Vuokra on seittemänsataaviiskyt euroo.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The rent is 750 euros."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.tuhat",
+      "kind": "word",
+      "lemma": "tuhat",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "thousand",
+      "detail": {
+        "nuance": "In speech a thousand euros is *tonni*.",
+        "spoken": "tuhat",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tuhannen"
+          },
+          {
+            "label": "partitive",
+            "form": "tuhatta"
+          },
+          {
+            "label": "illative",
+            "form": "tuhanteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kylässä on tuhat asukasta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The village has a thousand inhabitants."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kylässä on ___ asukasta.",
+            "cue": "1 000",
+            "gloss": "The village has a thousand inhabitants."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuhat",
+            "accept": [
+              "tuhat"
+            ],
+            "reject": [
+              {
+                "text": "tuhatta",
+                "reason": "After another number it is *kaksituhatta*. One thousand alone is *tuhat*."
+              }
+            ],
+            "lemma": "tuhat",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*tuhat*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kylässä on tuhat asukasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The village has a thousand inhabitants."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutto maksoi ___ euroa.",
+            "cue": "2 000",
+            "gloss": "The move cost two thousand euros."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaksituhatta",
+            "accept": [
+              "kaksituhatta"
+            ],
+            "reject": [
+              {
+                "text": "kaksi tuhat",
+                "reason": "After *kaksi* what is counted is in the partitive, and it is one word: *kaksituhatta*."
+              }
+            ],
+            "lemma": "kaksituhatta",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kaksituhatta*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutto maksoi kaksituhatta euroa.",
+                "spoken": "Muutto makso kakstuhatta euroo.",
+                "regional": null,
+                "gloss": "The move cost two thousand euros."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.ensimmainen",
+      "kind": "word",
+      "lemma": "ensimmäinen",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "first",
+      "detail": {
+        "nuance": "‘Second’ is *toinen*. In speech *eka* and *toka* are the usual words.",
+        "spoken": "ensimmäinen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ensimmäisen"
+          },
+          {
+            "label": "partitive",
+            "form": "ensimmäistä"
+          },
+          {
+            "label": "illative",
+            "form": "ensimmäiseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä on ensimmäinen päiväni töissä.",
+            "spoken": "Tää on mun eka päivä töissä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "This is my first day at work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tämä on ___ päiväni töissä.",
+            "cue": "1.",
+            "gloss": "This is my first day at work."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ensimmäinen",
+            "accept": [
+              "ensimmäinen"
+            ],
+            "reject": [
+              {
+                "text": "yksi",
+                "reason": "This is ‘one’."
+              },
+              {
+                "text": "ensin",
+                "reason": "This is ‘first’ in ‘first do this’."
+              }
+            ],
+            "lemma": "ensimmäinen",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*ensimmäinen*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä on ensimmäinen päiväni töissä.",
+                "spoken": "Tää on mun eka päivä töissä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "This is my first day at work."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käänny ___ risteyksestä oikealle.",
+            "cue": "ensimmäinen",
+            "gloss": "Turn right at the first crossing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ensimmäisestä",
+            "accept": [
+              "ensimmäisestä"
+            ],
+            "reject": [
+              {
+                "text": "ensimmäinen",
+                "reason": "The number has the same case as its noun: *ensimmäisestä risteyksestä*."
+              }
+            ],
+            "lemma": "ensimmäinen",
+            "features": {
+              "SIJAMUOTO": "sisaeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*ensimmäinen*, elative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käänny ensimmäisestä risteyksestä oikealle.",
+                "spoken": "Käänny ekasta risteyksestä oikeelle.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Turn right at the first crossing."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kolmas",
+      "kind": "word",
+      "lemma": "kolmas",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "third",
+      "detail": {
+        "nuance": "From three on, an ordinal ends in *-s*, and its stem in *-nte-* or *-nne-*: *kolmas*, *kolmannen*.",
+        "spoken": "kolmas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kolmannen"
+          },
+          {
+            "label": "partitive",
+            "form": "kolmatta"
+          },
+          {
+            "label": "illative",
+            "form": "kolmanteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Asumme kolmannessa kerroksessa.",
+            "spoken": "Me asutaan kolmannessa kerroksessa.",
+            "regional": null,
+            "gloss": "We live on the third floor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asumme ___ kerroksessa.",
+            "cue": "kolmas",
+            "gloss": "We live on the third floor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolmannessa",
+            "accept": [
+              "kolmannessa"
+            ],
+            "reject": [
+              {
+                "text": "kolmessa",
+                "reason": "This is ‘in three’."
+              },
+              {
+                "text": "kolmassa",
+                "reason": "The stem is *kolmanne-*."
+              }
+            ],
+            "lemma": "kolmas",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kolmas*, inessive",
+            "note": {
+              "text": "*Kolmas*, *kolmannen*, *kolmannessa*: *nt* weakens to *nn*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Asumme kolmannessa kerroksessa.",
+                "spoken": "Me asutaan kolmannessa kerroksessa.",
+                "regional": null,
+                "gloss": "We live on the third floor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.viides",
+      "kind": "word",
+      "lemma": "viides",
+      "pos": "numeral",
+      "cefr": "A1.2",
+      "gloss": "fifth",
+      "detail": {
+        "nuance": "The stem changes from *viisi*: *viides*, *viidennen*, *viidettä*.",
+        "spoken": "viides",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "viidennen"
+          },
+          {
+            "label": "partitive",
+            "form": "viidettä"
+          },
+          {
+            "label": "illative",
+            "form": "viidenteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vuokra maksetaan kuukauden viides päivä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The rent is paid on the fifth of the month."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Vuokra maksetaan kuukauden ___ päivä.",
+            "cue": "5.",
+            "gloss": "The rent is paid on the fifth of the month."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viides",
+            "accept": [
+              "viides"
+            ],
+            "reject": [
+              {
+                "text": "viisi",
+                "reason": "This is ‘five’. A day of the month has the ordinal."
+              },
+              {
+                "text": "viisas",
+                "reason": "This is ‘wise’."
+              }
+            ],
+            "lemma": "viides",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*viides*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokra maksetaan kuukauden viides päivä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The rent is paid on the fifth of the month."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "viides",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "fifth",
+            "accept": [
+              "fifth"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Vuokra maksetaan kuukauden viides päivä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The rent is paid on the fifth of the month."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.tammikuu",
+      "kind": "word",
+      "lemma": "tammikuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "January",
+      "detail": {
+        "nuance": "The coldest part of the year in most of Finland.",
+        "spoken": "tammikuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tammikuun"
+          },
+          {
+            "label": "partitive",
+            "form": "tammikuuta"
+          },
+          {
+            "label": "illative",
+            "form": "tammikuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tammikuussa on usein kova pakkanen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "It’s often freezing cold in January."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on usein kova pakkanen.",
+            "cue": "tammikuu",
+            "gloss": "It’s often freezing cold in January."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tammikuussa",
+            "accept": [
+              "tammikuussa"
+            ],
+            "reject": [
+              {
+                "text": "tammikuuna",
+                "reason": "Days have *-na*. Months have *-ssa*."
+              }
+            ],
+            "lemma": "tammikuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tammikuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tammikuussa on usein kova pakkanen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s often freezing cold in January."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "tammikuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "January",
+            "accept": [
+              "January"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tammikuussa on usein kova pakkanen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s often freezing cold in January."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.helmikuu",
+      "kind": "word",
+      "lemma": "helmikuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "February",
+      "detail": {
+        "nuance": null,
+        "spoken": "helmikuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "helmikuun"
+          },
+          {
+            "label": "partitive",
+            "form": "helmikuuta"
+          },
+          {
+            "label": "illative",
+            "form": "helmikuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hiihtoloma on helmikuussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The winter holiday is in February."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hiihtoloma on ___.",
+            "cue": "helmikuu",
+            "gloss": "The winter holiday is in February."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "helmikuussa",
+            "accept": [
+              "helmikuussa"
+            ],
+            "reject": [
+              {
+                "text": "helmikuuna",
+                "reason": "Days have *-na*. Months have *-ssa*."
+              }
+            ],
+            "lemma": "helmikuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*helmikuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hiihtoloma on helmikuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The winter holiday is in February."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "helmikuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "February",
+            "accept": [
+              "February"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hiihtoloma on helmikuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The winter holiday is in February."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.maaliskuu",
+      "kind": "word",
+      "lemma": "maaliskuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "March",
+      "detail": {
+        "nuance": null,
+        "spoken": "maaliskuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maaliskuun"
+          },
+          {
+            "label": "partitive",
+            "form": "maaliskuuta"
+          },
+          {
+            "label": "illative",
+            "form": "maaliskuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lumi sulaa maaliskuun lopussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The snow melts at the end of March."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lumi sulaa ___ lopussa.",
+            "cue": "maaliskuu",
+            "gloss": "The snow melts at the end of March."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maaliskuun",
+            "accept": [
+              "maaliskuun"
+            ],
+            "reject": [
+              {
+                "text": "maaliskuussa",
+                "reason": "*Lopussa* already says ‘in’. The month before it is in the genitive."
+              }
+            ],
+            "lemma": "maaliskuu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*maaliskuu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lumi sulaa maaliskuun lopussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The snow melts at the end of March."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "maaliskuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "March",
+            "accept": [
+              "March"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lumi sulaa maaliskuun lopussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The snow melts at the end of March."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.huhtikuu",
+      "kind": "word",
+      "lemma": "huhtikuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "April",
+      "detail": {
+        "nuance": null,
+        "spoken": "huhtikuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "huhtikuun"
+          },
+          {
+            "label": "partitive",
+            "form": "huhtikuuta"
+          },
+          {
+            "label": "illative",
+            "form": "huhtikuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Järvet ovat jäässä huhtikuuhun asti.",
+            "spoken": "Järvet on jäässä huhtikuuhun asti.",
+            "regional": null,
+            "gloss": "The lakes are frozen until April."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Järvet ovat jäässä ___ asti.",
+            "cue": "huhtikuu",
+            "gloss": "The lakes are frozen until April."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huhtikuuhun",
+            "accept": [
+              "huhtikuuhun"
+            ],
+            "reject": [
+              {
+                "text": "huhtikuussa",
+                "reason": "*Asti* goes with the illative: *huhtikuuhun asti*."
+              }
+            ],
+            "lemma": "huhtikuu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*huhtikuu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Järvet ovat jäässä huhtikuuhun asti.",
+                "spoken": "Järvet on jäässä huhtikuuhun asti.",
+                "regional": null,
+                "gloss": "The lakes are frozen until April."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "huhtikuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "April",
+            "accept": [
+              "April"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Järvet ovat jäässä huhtikuuhun asti.",
+                "spoken": "Järvet on jäässä huhtikuuhun asti.",
+                "regional": null,
+                "gloss": "The lakes are frozen until April."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.toukokuu",
+      "kind": "word",
+      "lemma": "toukokuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "May",
+      "detail": {
+        "nuance": null,
+        "spoken": "toukokuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "toukokuun"
+          },
+          {
+            "label": "partitive",
+            "form": "toukokuuta"
+          },
+          {
+            "label": "illative",
+            "form": "toukokuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Toukokuun alussa on vappu.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Vappu, May Day, is at the beginning of May."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ alussa on vappu.",
+            "cue": "toukokuu",
+            "gloss": "Vappu, May Day, is at the beginning of May."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toukokuun",
+            "accept": [
+              "toukokuun"
+            ],
+            "reject": [
+              {
+                "text": "toukokuussa",
+                "reason": "*Alussa* already says ‘in’. The month before it is in the genitive."
+              }
+            ],
+            "lemma": "toukokuu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*toukokuu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Toukokuun alussa on vappu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Vappu, May Day, is at the beginning of May."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "toukokuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "May",
+            "accept": [
+              "May"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Toukokuun alussa on vappu.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Vappu, May Day, is at the beginning of May."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kesakuu",
+      "kind": "word",
+      "lemma": "kesäkuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "June",
+      "detail": {
+        "nuance": "*Kesä* is summer, so this is the summer month. The next one is *heinäkuu*, July.",
+        "spoken": "kesäkuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kesäkuun"
+          },
+          {
+            "label": "partitive",
+            "form": "kesäkuuta"
+          },
+          {
+            "label": "illative",
+            "form": "kesäkuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Juhannus on kesäkuussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Midsummer is in June."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juhannus on ___.",
+            "cue": "kesäkuu",
+            "gloss": "Midsummer is in June."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kesäkuussa",
+            "accept": [
+              "kesäkuussa"
+            ],
+            "reject": [
+              {
+                "text": "kesäkuuna",
+                "reason": "Days have *-na*. Months have *-ssa*."
+              }
+            ],
+            "lemma": "kesäkuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kesäkuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juhannus on kesäkuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Midsummer is in June."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kesäkuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "June",
+            "accept": [
+              "June"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juhannus on kesäkuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Midsummer is in June."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.elokuu",
+      "kind": "word",
+      "lemma": "elokuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "August",
+      "detail": {
+        "nuance": null,
+        "spoken": "elokuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "elokuun"
+          },
+          {
+            "label": "partitive",
+            "form": "elokuuta"
+          },
+          {
+            "label": "illative",
+            "form": "elokuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Koulu alkaa elokuussa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "School starts in August."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Koulu alkaa ___.",
+            "cue": "elokuu",
+            "gloss": "School starts in August."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "elokuussa",
+            "accept": [
+              "elokuussa"
+            ],
+            "reject": [
+              {
+                "text": "elokuuna",
+                "reason": "Days have *-na*. Months have *-ssa*."
+              }
+            ],
+            "lemma": "elokuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*elokuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Koulu alkaa elokuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "School starts in August."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "elokuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "August",
+            "accept": [
+              "August"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Koulu alkaa elokuussa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "School starts in August."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.syyskuu",
+      "kind": "word",
+      "lemma": "syyskuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "September",
+      "detail": {
+        "nuance": "The month of autumn: *syksy*, in compounds *syys-*.",
+        "spoken": "syyskuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "syyskuun"
+          },
+          {
+            "label": "partitive",
+            "form": "syyskuuta"
+          },
+          {
+            "label": "illative",
+            "form": "syyskuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syyskuussa lehdet muuttuvat keltaisiksi.",
+            "spoken": "Syyskuussa lehdet muuttuu keltasiks.",
+            "regional": null,
+            "gloss": "In September the leaves turn yellow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ lehdet muuttuvat keltaisiksi.",
+            "cue": "syyskuu",
+            "gloss": "In September the leaves turn yellow."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syyskuussa",
+            "accept": [
+              "syyskuussa"
+            ],
+            "reject": [
+              {
+                "text": "syksyssä",
+                "reason": "Autumn is *syksy*, and ‘in autumn’ is *syksyllä*."
+              }
+            ],
+            "lemma": "syyskuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*syyskuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syyskuussa lehdet muuttuvat keltaisiksi.",
+                "spoken": "Syyskuussa lehdet muuttuu keltasiks.",
+                "regional": null,
+                "gloss": "In September the leaves turn yellow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "syyskuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "September",
+            "accept": [
+              "September"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syyskuussa lehdet muuttuvat keltaisiksi.",
+                "spoken": "Syyskuussa lehdet muuttuu keltasiks.",
+                "regional": null,
+                "gloss": "In September the leaves turn yellow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.lokakuu",
+      "kind": "word",
+      "lemma": "lokakuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "October",
+      "detail": {
+        "nuance": null,
+        "spoken": "lokakuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lokakuun"
+          },
+          {
+            "label": "partitive",
+            "form": "lokakuuta"
+          },
+          {
+            "label": "illative",
+            "form": "lokakuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lokakuu oli tänä vuonna sateinen.",
+            "spoken": "Lokakuu oli tänä vuonna satenen.",
+            "regional": null,
+            "gloss": "October was rainy this year."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ oli tänä vuonna sateinen.",
+            "cue": "l…",
+            "gloss": "October was rainy this year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lokakuu",
+            "accept": [
+              "lokakuu"
+            ],
+            "reject": [],
+            "lemma": "lokakuu",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*lokakuu*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lokakuu oli tänä vuonna sateinen.",
+                "spoken": "Lokakuu oli tänä vuonna satenen.",
+                "regional": null,
+                "gloss": "October was rainy this year."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "lokakuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "October",
+            "accept": [
+              "October"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lokakuu oli tänä vuonna sateinen.",
+                "spoken": "Lokakuu oli tänä vuonna satenen.",
+                "regional": null,
+                "gloss": "October was rainy this year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.marraskuu",
+      "kind": "word",
+      "lemma": "marraskuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "November",
+      "detail": {
+        "nuance": null,
+        "spoken": "marraskuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "marraskuun"
+          },
+          {
+            "label": "partitive",
+            "form": "marraskuuta"
+          },
+          {
+            "label": "illative",
+            "form": "marraskuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Marraskuussa on pimeää.",
+            "spoken": "Marraskuussa on pimeetä.",
+            "regional": null,
+            "gloss": "It’s dark in November."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ on pimeää.",
+            "cue": "marraskuu",
+            "gloss": "It’s dark in November."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "marraskuussa",
+            "accept": [
+              "marraskuussa"
+            ],
+            "reject": [
+              {
+                "text": "marraskuuna",
+                "reason": "Days have *-na*. Months have *-ssa*."
+              }
+            ],
+            "lemma": "marraskuu",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*marraskuu*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Marraskuussa on pimeää.",
+                "spoken": "Marraskuussa on pimeetä.",
+                "regional": null,
+                "gloss": "It’s dark in November."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "marraskuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "November",
+            "accept": [
+              "November"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Marraskuussa on pimeää.",
+                "spoken": "Marraskuussa on pimeetä.",
+                "regional": null,
+                "gloss": "It’s dark in November."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.joulukuu",
+      "kind": "word",
+      "lemma": "joulukuu",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "December",
+      "detail": {
+        "nuance": "The month of Christmas, *joulu*.",
+        "spoken": "joulukuu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "joulukuun"
+          },
+          {
+            "label": "partitive",
+            "form": "joulukuuta"
+          },
+          {
+            "label": "illative",
+            "form": "joulukuuhun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Itsenäisyyspäivä on kuudes joulukuuta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Independence Day is on the sixth of December."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Itsenäisyyspäivä on kuudes ___.",
+            "cue": "joulukuu",
+            "gloss": "Independence Day is on the sixth of December."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "joulukuuta",
+            "accept": [
+              "joulukuuta"
+            ],
+            "reject": [
+              {
+                "text": "joulukuu",
+                "reason": "In a date the month is in the partitive."
+              }
+            ],
+            "lemma": "joulukuu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*joulukuu*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Itsenäisyyspäivä on kuudes joulukuuta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Independence Day is on the sixth of December."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "joulukuu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "December",
+            "accept": [
+              "December"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Itsenäisyyspäivä on kuudes joulukuuta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Independence Day is on the sixth of December."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.vuodenaika",
+      "kind": "word",
+      "lemma": "vuodenaika",
+      "pos": "noun",
+      "cefr": "A1.2",
+      "gloss": "season",
+      "detail": {
+        "nuance": "The four are *kevät*, spring; *kesä*, summer; *syksy*, autumn; *talvi*, winter. ‘In spring’ is *keväällä*, with *-lla* or *-llä* like the others.",
+        "spoken": "vuodenaika",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vuodenajan"
+          },
+          {
+            "label": "partitive",
+            "form": "vuodenaikaa"
+          },
+          {
+            "label": "illative",
+            "form": "vuodenaikaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mikä vuodenaika on paras?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Which season is the best?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mikä ___ on paras?",
+            "cue": "v…",
+            "gloss": "Which season is the best?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuodenaika",
+            "accept": [
+              "vuodenaika"
+            ],
+            "reject": [
+              {
+                "text": "vuosiaika",
+                "reason": "The first part is in the genitive: *vuoden aika*, ‘a time of the year’."
+              }
+            ],
+            "lemma": "vuodenaika",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuodenaika*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä vuodenaika on paras?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Which season is the best?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuodenaika",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "season",
+            "accept": [
+              "season"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä vuodenaika on paras?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Which season is the best?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.violetti",
+      "kind": "word",
+      "lemma": "violetti",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "purple, violet",
+      "detail": {
+        "nuance": "*Liila* is a lighter, bluish purple. In everyday talk the two are mixed.",
+        "spoken": "violetti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "violetin"
+          },
+          {
+            "label": "partitive",
+            "form": "violettia"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valitsin violetin paidan.",
+            "spoken": "Mä valitsin violetin paidan.",
+            "regional": null,
+            "gloss": "I chose a purple shirt."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valitsin ___ paidan.",
+            "cue": "violetti",
+            "gloss": "I chose a purple shirt."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "violetin",
+            "accept": [
+              "violetin"
+            ],
+            "reject": [
+              {
+                "text": "violettin",
+                "reason": "The *-n* closes the syllable, so *tt* weakens to *t*."
+              }
+            ],
+            "lemma": "violetti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*violetti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitsin violetin paidan.",
+                "spoken": "Mä valitsin violetin paidan.",
+                "regional": null,
+                "gloss": "I chose a purple shirt."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.oranssi",
+      "kind": "word",
+      "lemma": "oranssi",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "orange",
+      "detail": {
+        "nuance": "Only the colour. The fruit is *appelsiini*.",
+        "spoken": "oranssi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "oranssin"
+          },
+          {
+            "label": "partitive",
+            "form": "oranssia"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Oranssi takki näkyy hyvin pimeässä.",
+            "spoken": "Oranssi takki näkyy hyvin pimeessä.",
+            "regional": null,
+            "gloss": "An orange coat is easy to see in the dark."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ takki näkyy hyvin pimeässä.",
+            "cue": "o…",
+            "gloss": "An orange coat is easy to see in the dark."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oranssi",
+            "accept": [
+              "oranssi"
+            ],
+            "reject": [
+              {
+                "text": "appelsiini",
+                "reason": "This is the fruit."
+              }
+            ],
+            "lemma": "oranssi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*oranssi*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Oranssi takki näkyy hyvin pimeässä.",
+                "spoken": "Oranssi takki näkyy hyvin pimeessä.",
+                "regional": null,
+                "gloss": "An orange coat is easy to see in the dark."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "oranssi",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "orange",
+            "accept": [
+              "orange"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Oranssi takki näkyy hyvin pimeässä.",
+                "spoken": "Oranssi takki näkyy hyvin pimeessä.",
+                "regional": null,
+                "gloss": "An orange coat is easy to see in the dark."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.ruskea",
+      "kind": "word",
+      "lemma": "ruskea",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "brown",
+      "detail": {
+        "nuance": "*Ruska*, the autumn colours, is a word of its own, and *ruskettua* is to get a tan.",
+        "spoken": "ruskee",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ruskean"
+          },
+          {
+            "label": "partitive",
+            "form": "ruskeaa"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hänellä on ruskeat hiukset.",
+            "spoken": "Sillä on ruskeet hiukset.",
+            "regional": null,
+            "gloss": "He or she has brown hair."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hänellä on ___ hiukset.",
+            "cue": "ruskea",
+            "gloss": "He or she has brown hair."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ruskeat",
+            "accept": [
+              "ruskeat"
+            ],
+            "reject": [
+              {
+                "text": "ruskea",
+                "reason": "*Hiukset* is plural in Finnish, so the colour is too."
+              }
+            ],
+            "lemma": "ruskea",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "plural"
+            },
+            "form": "*ruskea*, basic form, plural",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hänellä on ruskeat hiukset.",
+                "spoken": "Sillä on ruskeet hiukset.",
+                "regional": null,
+                "gloss": "He or she has brown hair."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.harmaa",
+      "kind": "word",
+      "lemma": "harmaa",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "grey",
+      "detail": {
+        "nuance": null,
+        "spoken": "harmaa",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "harmaan"
+          },
+          {
+            "label": "partitive",
+            "form": "harmaata"
+          },
+          {
+            "label": "illative",
+            "form": "harmaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän pukeutuu aina harmaaseen.",
+            "spoken": "Se pukeutuu aina harmaaseen.",
+            "regional": null,
+            "gloss": "He or she always wears grey."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän pukeutuu aina ___.",
+            "cue": "harmaa",
+            "gloss": "He or she always wears grey."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "harmaaseen",
+            "accept": [
+              "harmaaseen"
+            ],
+            "reject": [
+              {
+                "text": "harmaahan",
+                "reason": "After a long vowel the illative is *-seen*."
+              },
+              {
+                "text": "harmaassa",
+                "reason": "*Pukeutua* takes the ‘into’ case."
+              }
+            ],
+            "lemma": "harmaa",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*harmaa*, illative",
+            "note": {
+              "text": "*Pukeutua* asks *mihin*: *harmaaseen*, *mustaan*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Hän pukeutuu aina harmaaseen.",
+                "spoken": "Se pukeutuu aina harmaaseen.",
+                "regional": null,
+                "gloss": "He or she always wears grey."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.vaaleanpunainen",
+      "kind": "word",
+      "lemma": "vaaleanpunainen",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "pink",
+      "detail": {
+        "nuance": "Word for word ‘light red’. In speech *pinkki* is common, and for some people it is a stronger pink. The full colour is *punainen*.",
+        "spoken": "vaaleenpunanen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vaaleanpunaisen"
+          },
+          {
+            "label": "partitive",
+            "form": "vaaleanpunaista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Talo maalattiin vaaleanpunaiseksi.",
+            "spoken": "Talo maalattiin vaaleenpunaseks.",
+            "regional": null,
+            "gloss": "The house was painted pink."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Talo maalattiin ___.",
+            "cue": "vaaleanpunainen",
+            "gloss": "The house was painted pink."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vaaleanpunaiseksi",
+            "accept": [
+              "vaaleanpunaiseksi"
+            ],
+            "reject": [
+              {
+                "text": "vaaleanpunaisen",
+                "reason": "The colour it gets is in the translative, *-ksi*."
+              }
+            ],
+            "lemma": "vaaleanpunainen",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vaaleanpunainen*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Talo maalattiin vaaleanpunaiseksi.",
+                "spoken": "Talo maalattiin vaaleenpunaseks.",
+                "regional": null,
+                "gloss": "The house was painted pink."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.minkavarinen",
+      "kind": "word",
+      "lemma": "minkävärinen",
+      "pos": "adjective",
+      "cefr": "A1.2",
+      "gloss": "what colour",
+      "detail": {
+        "nuance": "An adjective, so it has the case of what it asks about. It can be written apart, *minkä värinen*.",
+        "spoken": "minkävärinen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "minkävärisen"
+          },
+          {
+            "label": "partitive",
+            "form": "minkäväristä"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minkävärinen autosi on?",
+            "spoken": "Minkävärinen sun auto on?",
+            "regional": null,
+            "gloss": "What colour is your car?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ autosi on?",
+            "cue": "m…",
+            "gloss": "What colour is your car?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minkävärinen",
+            "accept": [
+              "minkävärinen",
+              "minkä värinen"
+            ],
+            "reject": [
+              {
+                "text": "mikä väri",
+                "reason": "*Mikä väri autosi on?* is English word order. A thing is *jonkin värinen*, ‘of some colour’."
+              }
+            ],
+            "lemma": "minkävärinen",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*minkävärinen*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minkävärinen autosi on?",
+                "spoken": "Minkävärinen sun auto on?",
+                "regional": null,
+                "gloss": "What colour is your car?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "minkävärinen",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "what colour",
+            "accept": [
+              "what colour"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minkävärinen autosi on?",
+                "spoken": "Minkävärinen sun auto on?",
+                "regional": null,
+                "gloss": "What colour is your car?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.neljas",
+      "kind": "word",
+      "lemma": "neljäs",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "fourth",
+      "detail": {
+        "nuance": "*Neljättä kertaa* is ‘for the fourth time’. A quarter is *neljännes* or *neljäsosa*.",
+        "spoken": "neljäs",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "neljännen"
+          },
+          {
+            "label": "partitive",
+            "form": "neljättä"
+          },
+          {
+            "label": "illative",
+            "form": "neljänteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Olen täällä neljättä kertaa.",
+            "spoken": "Mä oon täällä neljättä kertaa.",
+            "regional": null,
+            "gloss": "I’m here for the fourth time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olen täällä ___ kertaa.",
+            "cue": "neljäs",
+            "gloss": "I’m here for the fourth time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "neljättä",
+            "accept": [
+              "neljättä"
+            ],
+            "reject": [
+              {
+                "text": "neljää",
+                "reason": "This is the partitive of *neljä*, ‘four’."
+              },
+              {
+                "text": "neljäs",
+                "reason": "*Kertaa* is in the partitive, so the ordinal is too."
+              }
+            ],
+            "lemma": "neljäs",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*neljäs*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen täällä neljättä kertaa.",
+                "spoken": "Mä oon täällä neljättä kertaa.",
+                "regional": null,
+                "gloss": "I’m here for the fourth time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "neljäs",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "fourth",
+            "accept": [
+              "fourth"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen täällä neljättä kertaa.",
+                "spoken": "Mä oon täällä neljättä kertaa.",
+                "regional": null,
+                "gloss": "I’m here for the fourth time."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kuudes",
+      "kind": "word",
+      "lemma": "kuudes",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "sixth",
+      "detail": {
+        "nuance": null,
+        "spoken": "kuudes",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuudennen"
+          },
+          {
+            "label": "partitive",
+            "form": "kuudetta"
+          },
+          {
+            "label": "illative",
+            "form": "kuudenteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän on kuudennella luokalla.",
+            "spoken": "Se on kuudennella luokalla.",
+            "regional": null,
+            "gloss": "He or she is in year six."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän on ___ luokalla.",
+            "cue": "kuudes",
+            "gloss": "He or she is in year six."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuudennella",
+            "accept": [
+              "kuudennella"
+            ],
+            "reject": [
+              {
+                "text": "kuudella",
+                "reason": "This is ‘with six’."
+              },
+              {
+                "text": "kuudeksella",
+                "reason": "The stem is *kuudenne-*, not like that of *vastaus*."
+              }
+            ],
+            "lemma": "kuudes",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*kuudes*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän on kuudennella luokalla.",
+                "spoken": "Se on kuudennella luokalla.",
+                "regional": null,
+                "gloss": "He or she is in year six."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.seitsemas",
+      "kind": "word",
+      "lemma": "seitsemäs",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "seventh",
+      "detail": {
+        "nuance": null,
+        "spoken": "seittemäs",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "seitsemännen"
+          },
+          {
+            "label": "partitive",
+            "form": "seitsemättä"
+          },
+          {
+            "label": "illative",
+            "form": "seitsemänteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Seitsemäs tehtävä on vaikein.",
+            "spoken": "Seittemäs tehtävä on vaikein.",
+            "regional": null,
+            "gloss": "The seventh exercise is the hardest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ tehtävä on vaikein.",
+            "cue": "7.",
+            "gloss": "The seventh exercise is the hardest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seitsemäs",
+            "accept": [
+              "seitsemäs"
+            ],
+            "reject": [
+              {
+                "text": "seitsemän",
+                "reason": "This is ‘seven’."
+              }
+            ],
+            "lemma": "seitsemäs",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*seitsemäs*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Seitsemäs tehtävä on vaikein.",
+                "spoken": "Seittemäs tehtävä on vaikein.",
+                "regional": null,
+                "gloss": "The seventh exercise is the hardest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kahdeksas",
+      "kind": "word",
+      "lemma": "kahdeksas",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "eighth",
+      "detail": {
+        "nuance": null,
+        "spoken": "kaheksas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kahdeksannen"
+          },
+          {
+            "label": "partitive",
+            "form": "kahdeksatta"
+          },
+          {
+            "label": "illative",
+            "form": "kahdeksanteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Naistenpäivä on kahdeksas maaliskuuta.",
+            "spoken": "Naistenpäivä on kaheksas maaliskuuta.",
+            "regional": null,
+            "gloss": "Women’s Day is on the eighth of March."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Naistenpäivä on ___ maaliskuuta.",
+            "cue": "8.",
+            "gloss": "Women’s Day is on the eighth of March."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahdeksas",
+            "accept": [
+              "kahdeksas"
+            ],
+            "reject": [
+              {
+                "text": "kahdeksan",
+                "reason": "This is ‘eight’. A date has the ordinal."
+              }
+            ],
+            "lemma": "kahdeksas",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kahdeksas*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Naistenpäivä on kahdeksas maaliskuuta.",
+                "spoken": "Naistenpäivä on kaheksas maaliskuuta.",
+                "regional": null,
+                "gloss": "Women’s Day is on the eighth of March."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.yhdeksas",
+      "kind": "word",
+      "lemma": "yhdeksäs",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "ninth",
+      "detail": {
+        "nuance": null,
+        "spoken": "yheksäs",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yhdeksännen"
+          },
+          {
+            "label": "partitive",
+            "form": "yhdeksättä"
+          },
+          {
+            "label": "illative",
+            "form": "yhdeksänteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hissi pysähtyi yhdeksänteen kerrokseen.",
+            "spoken": "Hissi pysähty yheksänteen kerrokseen.",
+            "regional": null,
+            "gloss": "The lift stopped at the ninth floor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hissi pysähtyi ___ kerrokseen.",
+            "cue": "yhdeksäs",
+            "gloss": "The lift stopped at the ninth floor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhdeksänteen",
+            "accept": [
+              "yhdeksänteen"
+            ],
+            "reject": [
+              {
+                "text": "yhdeksännessä",
+                "reason": "*Pysähtyä* takes the ‘into’ case: *kerrokseen*."
+              },
+              {
+                "text": "yhdeksään",
+                "reason": "This is the illative of *yhdeksän*, ‘nine’."
+              }
+            ],
+            "lemma": "yhdeksäs",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*yhdeksäs*, illative",
+            "note": {
+              "text": "The illative is strong, *yhdeksänteen*, and the other cases of place are weak, *yhdeksännessä*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Hissi pysähtyi yhdeksänteen kerrokseen.",
+                "spoken": "Hissi pysähty yheksänteen kerrokseen.",
+                "regional": null,
+                "gloss": "The lift stopped at the ninth floor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kymmenes",
+      "kind": "word",
+      "lemma": "kymmenes",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "tenth",
+      "detail": {
+        "nuance": null,
+        "spoken": "kymmenes",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kymmenennen"
+          },
+          {
+            "label": "partitive",
+            "form": "kymmenettä"
+          },
+          {
+            "label": "illative",
+            "form": "kymmenenteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tänään on kymmenes päivä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Today is the tenth."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tänään on ___ päivä.",
+            "cue": "10.",
+            "gloss": "Today is the tenth."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kymmenes",
+            "accept": [
+              "kymmenes"
+            ],
+            "reject": [
+              {
+                "text": "kymmenen",
+                "reason": "This is ‘ten’."
+              }
+            ],
+            "lemma": "kymmenes",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kymmenes*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tänään on kymmenes päivä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Today is the tenth."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.yhdestoista",
+      "kind": "word",
+      "lemma": "yhdestoista",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "eleventh",
+      "detail": {
+        "nuance": "Only the first part changes: *yhdennentoista*. ‘Eleventh’ and ‘twelfth’ are not made from *ensimmäinen* and *toinen*.",
+        "spoken": "yhestoista",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "yhdennentoista"
+          },
+          {
+            "label": "partitive",
+            "form": "yhdettätoista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kokous on yhdestoista päivä.",
+            "spoken": "Kokous on yhestoista päivä.",
+            "regional": null,
+            "gloss": "The meeting is on the eleventh."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kokous on ___ päivä.",
+            "cue": "11.",
+            "gloss": "The meeting is on the eleventh."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhdestoista",
+            "accept": [
+              "yhdestoista"
+            ],
+            "reject": [
+              {
+                "text": "yksitoista",
+                "reason": "This is ‘eleven’."
+              }
+            ],
+            "lemma": "yhdestoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*yhdestoista*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kokous on yhdestoista päivä.",
+                "spoken": "Kokous on yhestoista päivä.",
+                "regional": null,
+                "gloss": "The meeting is on the eleventh."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kahdestoista",
+      "kind": "word",
+      "lemma": "kahdestoista",
+      "pos": "numeral",
+      "cefr": "A1.3",
+      "gloss": "twelfth",
+      "detail": {
+        "nuance": null,
+        "spoken": "kahestoista",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kahdennentoista"
+          },
+          {
+            "label": "partitive",
+            "form": "kahdettatoista"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Syntymäpäiväni on kahdestoista toukokuuta.",
+            "spoken": "Mun syntymäpäivä on kahestoista toukokuuta.",
+            "regional": null,
+            "gloss": "My birthday is on the twelfth of May."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Syntymäpäiväni on ___ toukokuuta.",
+            "cue": "12.",
+            "gloss": "My birthday is on the twelfth of May."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahdestoista",
+            "accept": [
+              "kahdestoista"
+            ],
+            "reject": [
+              {
+                "text": "kaksitoista",
+                "reason": "This is ‘twelve’."
+              }
+            ],
+            "lemma": "kahdestoista",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kahdestoista*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Syntymäpäiväni on kahdestoista toukokuuta.",
+                "spoken": "Mun syntymäpäivä on kahestoista toukokuuta.",
+                "regional": null,
+                "gloss": "My birthday is on the twelfth of May."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.monesko",
+      "kind": "word",
+      "lemma": "monesko",
+      "pos": "pronoun",
+      "cefr": "A1.3",
+      "gloss": "which, in an order (answered with first, second …)",
+      "detail": {
+        "nuance": "Asks for an ordinal. English has no single word for it. *Kuinka mones* is the same question.",
+        "spoken": "monesko",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Monesko päivä tänään on?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "What’s the date today?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ päivä tänään on?",
+            "cue": "m…",
+            "gloss": "What’s the date today?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "monesko",
+            "accept": [
+              "monesko",
+              "kuinka mones"
+            ],
+            "reject": [
+              {
+                "text": "mikä",
+                "reason": "*Mikä päivä tänään on?* is a good question, and mostly answered with a weekday. The card asks for the number."
+              },
+              {
+                "text": "mones",
+                "reason": "Alone it does not ask. Say *monesko* or *kuinka mones*."
+              },
+              {
+                "text": "montako",
+                "reason": "This is ‘how many’."
+              }
+            ],
+            "lemma": "mones",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*mones*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Monesko päivä tänään on?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What’s the date today?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Moneskohan kerros tämä on?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I wonder which floor this is.",
+            "accept": [
+              "I wonder which floor this is."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Moneskohan kerros tämä on?",
+                "spoken": "Moneskohan kerros tää on?",
+                "regional": null,
+                "gloss": "I wonder which floor this is."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.date-month",
+      "kind": "concept",
+      "lemma": "viides toukokuuta",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "The date: a day and its month",
+      "detail": {
+        "nuance": "In writing a date is *5.5.* Read it with the ordinal and the month in the partitive: *viides toukokuuta*. *Viides päivä toukokuuta* is longer and just as good.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tänään on viides toukokuuta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Today is the fifth of May."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tänään on viides ___.",
+            "cue": "toukokuu",
+            "gloss": "Today is the fifth of May."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toukokuuta",
+            "accept": [
+              "toukokuuta"
+            ],
+            "reject": [
+              {
+                "text": "toukokuu",
+                "reason": "The day is part ‘of’ the month, and that is the partitive."
+              },
+              {
+                "text": "toukokuussa",
+                "reason": "This is ‘in May’, without a day."
+              }
+            ],
+            "lemma": "toukokuu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*toukokuu*, partitive",
+            "note": {
+              "text": "Day in the basic form, month in the partitive: *viides toukokuuta*.",
+              "contrast": {
+                "a": "toukokuussa",
+                "aGloss": "in May",
+                "b": "viides toukokuuta",
+                "bGloss": "the fifth of May"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tänään on viides toukokuuta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Today is the fifth of May."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.miljoona",
+      "kind": "word",
+      "lemma": "miljoona",
+      "pos": "numeral",
+      "cefr": "A2.1",
+      "gloss": "million",
+      "detail": {
+        "nuance": "*Miljardi* is a thousand millions, the English ‘billion’.",
+        "spoken": "miljoona",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "miljoonan"
+          },
+          {
+            "label": "partitive",
+            "form": "miljoonaa"
+          },
+          {
+            "label": "illative",
+            "form": "miljoonaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Suomessa on yli viisi miljoonaa asukasta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Finland has over five million inhabitants."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suomessa on yli viisi ___ asukasta.",
+            "cue": "miljoona",
+            "gloss": "Finland has over five million inhabitants."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "miljoonaa",
+            "accept": [
+              "miljoonaa"
+            ],
+            "reject": [
+              {
+                "text": "miljoonat",
+                "reason": "After a number the counted word is in the partitive singular."
+              }
+            ],
+            "lemma": "miljoona",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*miljoona*, partitive",
+            "note": {
+              "text": "*Miljoona* is written apart from the number before it: *viisi miljoonaa*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Suomessa on yli viisi miljoonaa asukasta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Finland has over five million inhabitants."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.kahdeskymmenes",
+      "kind": "word",
+      "lemma": "kahdeskymmenes",
+      "pos": "numeral",
+      "cefr": "A2.1",
+      "gloss": "twentieth",
+      "detail": {
+        "nuance": "Both parts change: *kahdennenkymmenennen*. ‘Twenty-first’ is *kahdeskymmenesensimmäinen*, or *kahdeskymmenesyhdes* in dates. In writing you mostly see *20.* and *21.*",
+        "spoken": "kaheskymmenes",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kahdeskymmenes päivä on liian myöhään.",
+            "spoken": "Kaheskymmenes päivä on liian myöhään.",
+            "regional": null,
+            "gloss": "The twentieth is too late."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ päivä on liian myöhään.",
+            "cue": "20.",
+            "gloss": "The twentieth is too late."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kahdeskymmenes",
+            "accept": [
+              "kahdeskymmenes"
+            ],
+            "reject": [
+              {
+                "text": "kaksikymmentä",
+                "reason": "This is ‘twenty’."
+              },
+              {
+                "text": "kahdestoista",
+                "reason": "This is ‘twelfth’."
+              }
+            ],
+            "lemma": "kahdeskymmenes",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kahdeskymmenes*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kahdeskymmenes päivä on liian myöhään.",
+                "spoken": "Kaheskymmenes päivä on liian myöhään.",
+                "regional": null,
+                "gloss": "The twentieth is too late."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.sadas",
+      "kind": "word",
+      "lemma": "sadas",
+      "pos": "numeral",
+      "cefr": "A2.1",
+      "gloss": "hundredth",
+      "detail": {
+        "nuance": null,
+        "spoken": "sadas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sadannen"
+          },
+          {
+            "label": "partitive",
+            "form": "sadatta"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sanon tämän nyt sadannen kerran.",
+            "spoken": "Mä sanon tän nyt sadannen kerran.",
+            "regional": null,
+            "gloss": "I’m saying this for the hundredth time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sanon tämän nyt ___ kerran.",
+            "cue": "sadas",
+            "gloss": "I’m saying this for the hundredth time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sadannen",
+            "accept": [
+              "sadannen"
+            ],
+            "reject": [
+              {
+                "text": "sadan",
+                "reason": "This is the genitive of *sata*, ‘a hundred’."
+              }
+            ],
+            "lemma": "sadas",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sadas*, genitive",
+            "note": {
+              "text": "The full list of the ending: *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Sanon tämän nyt sadannen kerran.",
+                "spoken": "Mä sanon tän nyt sadannen kerran.",
+                "regional": null,
+                "gloss": "I’m saying this for the hundredth time."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.date-on",
+      "kind": "concept",
+      "lemma": "kolmantena heinäkuuta",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "On a date",
+      "detail": {
+        "nuance": "‘On’ a date is the essive, *kolmantena heinäkuuta*. The basic form is used too, above all in speech: *kolmas heinäkuuta*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lomani alkaa kolmantena heinäkuuta.",
+            "spoken": "Mun loma alkaa kolmas heinäkuuta.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "My holiday starts on the third of July."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the essive",
+            "text": "Lomani alkaa ___ heinäkuuta.",
+            "cue": "3.",
+            "gloss": "My holiday starts on the third of July."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kolmantena",
+            "accept": [
+              "kolmantena"
+            ],
+            "reject": [
+              {
+                "text": "kolmas",
+                "reason": "Good Finnish, above all in speech. The card asks for the essive."
+              },
+              {
+                "text": "kolmannessa",
+                "reason": "Days take the essive, *-na*: *maanantaina*, *kolmantena*."
+              },
+              {
+                "text": "kolmannella",
+                "reason": "Days take the essive, *-na*, and not *-lla*."
+              }
+            ],
+            "lemma": "kolmas",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*kolmas*, essive",
+            "note": {
+              "text": "A day when something happens is in the essive, like *maanantaina*.",
+              "contrast": {
+                "a": "kolmas heinäkuuta",
+                "aGloss": "the third of July",
+                "b": "kolmantena heinäkuuta",
+                "bGloss": "on the third of July"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lomani alkaa kolmantena heinäkuuta.",
+                "spoken": "Mun loma alkaa kolmas heinäkuuta.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "My holiday starts on the third of July."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.date-numbers",
+      "kind": "concept",
+      "lemma": "kolmas yhdeksättä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "The month as a number",
+      "detail": {
+        "nuance": "In appointments the month is often said as a number too, in the partitive: *3.9.* is *kolmas yhdeksättä*, ‘the third of the ninth’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kurssi alkaa kolmas yhdeksättä.",
+            "spoken": "Kurssi alkaa kolmas yheksättä.",
+            "regional": null,
+            "gloss": "The course starts on the third of September (3.9.)."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kurssi alkaa kolmas yhdeksättä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The course starts on the third of September (3.9.).",
+            "accept": [
+              "The course starts on the third of September (3.9.)."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Day first, then month: *kolmas yhdeksättä* is 3.9.",
+              "contrast": {
+                "a": "kolmas yhdeksättä",
+                "aGloss": "3 September",
+                "b": "yhdeksäs kolmatta",
+                "bGloss": "9 March"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kurssi alkaa kolmas yhdeksättä.",
+                "spoken": "Kurssi alkaa kolmas yheksättä.",
+                "regional": null,
+                "gloss": "The course starts on the third of September (3.9.)."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the date you hear",
+            "text": "Which date is it: aikasi on viides kuudetta?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "5.6.",
+              "6.5.",
+              "5.7."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "5.6.",
+            "accept": [
+              "5.6."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The first number is the day, in the basic form. The second is the month, in the partitive.",
+              "contrast": {
+                "a": "viides kuudetta",
+                "aGloss": "5 June",
+                "b": "kuudes viidettä",
+                "bGloss": "6 May"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kurssi alkaa kolmas yhdeksättä.",
+                "spoken": "Kurssi alkaa kolmas yheksättä.",
+                "regional": null,
+                "gloss": "The course starts on the third of September (3.9.)."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.vuonna",
+      "kind": "word",
+      "lemma": "vuonna",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "in (a year)",
+      "detail": {
+        "nuance": "A year needs the word *vuonna* before it: *vuonna 2021*. English ‘in 2021’ has only a preposition.",
+        "spoken": "vuonna",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Muutin tänne vuonna 2021.",
+            "spoken": "Mä muutin tänne vuonna 2021.",
+            "regional": null,
+            "gloss": "I moved here in 2021."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutin tänne ___ 2021.",
+            "cue": "vuosi",
+            "gloss": "I moved here in 2021."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuonna",
+            "accept": [
+              "vuonna"
+            ],
+            "reject": [
+              {
+                "text": "vuodessa",
+                "reason": "This is ‘within a year’."
+              },
+              {
+                "text": "vuosi",
+                "reason": "A time when something happens is in the essive: *vuonna*."
+              }
+            ],
+            "lemma": "vuosi",
+            "features": {
+              "SIJAMUOTO": "olento",
+              "NUMBER": "singular"
+            },
+            "form": "*vuosi*, essive",
+            "note": {
+              "text": "*Vuonna* is an old essive of *vuosi*. The newer *vuotena* is used in *tänä vuotena*, beside *tänä vuonna*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Muutin tänne vuonna 2021.",
+                "spoken": "Mä muutin tänne vuonna 2021.",
+                "regional": null,
+                "gloss": "I moved here in 2021."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.foundations.shades",
+      "kind": "concept",
+      "lemma": "tummansininen",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Light and dark colours",
+      "detail": {
+        "nuance": "*Vaalean-* and *tumman-* go in front of any colour, in one word, and do not change: *vaaleanvihreä*, *tummanharmaa*. White, *valkoinen*, has no shades of this kind.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Etsin tummansinistä takkia.",
+            "spoken": "Mä etin tummansinistä takkia.",
+            "regional": null,
+            "gloss": "I’m looking for a dark blue coat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Etsin ___ takkia.",
+            "cue": "tummansininen",
+            "gloss": "I’m looking for a dark blue coat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tummansinistä",
+            "accept": [
+              "tummansinistä"
+            ],
+            "reject": [
+              {
+                "text": "tummaasinistä",
+                "reason": "Only the last part changes. *Tumman-* stays as it is."
+              }
+            ],
+            "lemma": "tummansininen",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tummansininen*, partitive",
+            "note": {
+              "text": "*Tumman-* and *vaalean-* are genitives inside the word, so they stay as they are.",
+              "contrast": {
+                "a": "tummansininen",
+                "aGloss": "dark blue",
+                "b": "vaaleansininen",
+                "bGloss": "light blue"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Etsin tummansinistä takkia.",
+                "spoken": "Mä etin tummansinistä takkia.",
+                "regional": null,
+                "gloss": "I’m looking for a dark blue coat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    }
+  ]
+}

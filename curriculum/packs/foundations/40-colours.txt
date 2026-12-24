@@ -1,0 +1,101 @@
+key: fi.pack.foundations
+prefix: fi.foundations
+
+# sininen | sininen | word | adjective | A1.1 | blue
+nuance: The flag of Finland is *sinivalkoinen*. In compounds the colour is *sini-*.
+forms: genitive = sinisen; partitive = sinistä
+ex: Hänellä on siniset silmät. | Sillä on siniset silmät. | He or she has blue eyes.
+> typed | Hänellä on ___ silmät. | siniset | sininen
+no: sininen = *Silmät* is plural, so the colour is too.
+no: sinisiä = This would be ‘some blue ones’. *Silmät* has *-t*, so the colour has it too.
+rule: A colour has the number and the case of its noun.
+
+# keltainen | keltainen | word | adjective | A1.1 | yellow
+spoken: keltanen
+forms: genitive = keltaisen; partitive = keltaista
+ex: Ostin keltaisen sateenvarjon. | Mä ostin keltasen sateenvarjon. | I bought a yellow umbrella.
+> typed | Ostin ___ sateenvarjon. | keltaisen | keltainen
+no: keltainen = The umbrella ends in *-n*, and the colour follows it.
+
+# vihrea | vihreä | word | adjective | A1.1 | green
+spoken: vihree
+forms: genitive = vihreän; partitive = vihreää
+ex: Valo vaihtui vihreäksi. | Valo vaihtu vihreeks. | The light turned green.
+> typed | Valo vaihtui ___. | vihreäksi | vihreä
+no: vihreä = With *vaihtua*, ‘to change’, the new colour is in the translative, *-ksi*.
+rule: What something changes into is in the translative: *vihreäksi*, *punaiseksi*.
+
+# musta | musta | word | adjective | A1.1 | black
+nuance: In speech *musta* is also short for *minusta*, ‘in my opinion’: *musta se on kiva*.
+forms: genitive = mustan; partitive = mustaa
+ex: Juon kahvini mustana. | Mä juon mun kahvin mustana. | I drink my coffee black.
+> typed | Juon kahvini ___. | mustana | musta
+no: mustan = How the coffee is when you drink it is in the essive: *mustana*.
+rule: The state something is in is in the essive: *mustana*, *kylmänä*, *raakana*.
+> flip
+
+# valkoinen | valkoinen | word | adjective | A1.1 | white
+nuance: White wine is *valkoviini*, and the white of an egg *valkuainen*. The opposite is *musta*.
+spoken: valkonen
+forms: genitive = valkoisen; partitive = valkoista
+ex: Lunta tuli, ja kaikki on valkoista. | Lunta tuli, ja kaikki on valkosta. | It snowed, and everything is white.
+> typed | Lunta tuli, ja kaikki on ___. | valkoista | valkoinen
+no: valkoinen = *Kaikki* here is all of it, with no one thing to count, so the colour is in the partitive.
+> flip
+
+# violetti | violetti | word | adjective | A1.2 | purple, violet
+nuance: *Liila* is a lighter, bluish purple. In everyday talk the two are mixed.
+forms: genitive = violetin; partitive = violettia
+ex: Valitsin violetin paidan. | Mä valitsin violetin paidan. | I chose a purple shirt.
+> typed | Valitsin ___ paidan. | violetin | violetti
+no: violettin = The *-n* closes the syllable, so *tt* weakens to *t*.
+
+# oranssi | oranssi | word | adjective | A1.2 | orange
+nuance: Only the colour. The fruit is *appelsiini*.
+forms: genitive = oranssin; partitive = oranssia
+ex: Oranssi takki näkyy hyvin pimeässä. | Oranssi takki näkyy hyvin pimeessä. | An orange coat is easy to see in the dark.
+> typed | ___ takki näkyy hyvin pimeässä. | oranssi | o…
+lemma: oranssi
+no: appelsiini = This is the fruit.
+> flip
+
+# ruskea | ruskea | word | adjective | A1.2 | brown
+nuance: *Ruska*, the autumn colours, is a word of its own, and *ruskettua* is to get a tan.
+spoken: ruskee
+forms: genitive = ruskean; partitive = ruskeaa
+ex: Hänellä on ruskeat hiukset. | Sillä on ruskeet hiukset. | He or she has brown hair.
+> typed | Hänellä on ___ hiukset. | ruskeat | ruskea
+no: ruskea = *Hiukset* is plural in Finnish, so the colour is too.
+
+# harmaa | harmaa | word | adjective | A1.2 | grey
+forms: genitive = harmaan; partitive = harmaata; illative = harmaaseen
+ex: Hän pukeutuu aina harmaaseen. | Se pukeutuu aina harmaaseen. | He or she always wears grey.
+> typed | Hän pukeutuu aina ___. | harmaaseen | harmaa
+no: harmaahan = After a long vowel the illative is *-seen*.
+no: harmaassa = *Pukeutua* takes the ‘into’ case.
+rule: *Pukeutua* asks *mihin*: *harmaaseen*, *mustaan*.
+
+# vaaleanpunainen | vaaleanpunainen | word | adjective | A1.2 | pink
+nuance: Word for word ‘light red’. In speech *pinkki* is common, and for some people it is a stronger pink. The full colour is *punainen*.
+spoken: vaaleenpunanen
+forms: genitive = vaaleanpunaisen; partitive = vaaleanpunaista
+ex: Talo maalattiin vaaleanpunaiseksi. | Talo maalattiin vaaleenpunaseks. | The house was painted pink.
+> typed | Talo maalattiin ___. | vaaleanpunaiseksi | vaaleanpunainen
+no: vaaleanpunaisen = The colour it gets is in the translative, *-ksi*.
+
+# shades | tummansininen | concept | - | A2.1 | Light and dark colours
+nuance: *Vaalean-* and *tumman-* go in front of any colour, in one word, and do not change: *vaaleanvihreä*, *tummanharmaa*. White, *valkoinen*, has no shades of this kind.
+ex: Etsin tummansinistä takkia. | Mä etin tummansinistä takkia. | I’m looking for a dark blue coat.
+> typed | Etsin ___ takkia. | tummansinistä | tummansininen
+no: tummaasinistä = Only the last part changes. *Tumman-* stays as it is.
+rule: *Tumman-* and *vaalean-* are genitives inside the word, so they stay as they are.
+vs: tummansininen | dark blue | vaaleansininen | light blue
+
+# minkavarinen | minkävärinen | word | adjective | A1.2 | what colour
+nuance: An adjective, so it has the case of what it asks about. It can be written apart, *minkä värinen*.
+forms: genitive = minkävärisen; partitive = minkäväristä
+ex: Minkävärinen autosi on? | Minkävärinen sun auto on? | What colour is your car?
+> typed | ___ autosi on? | minkävärinen / minkä värinen | m…
+lemma: minkävärinen
+no: mikä väri = *Mikä väri autosi on?* is English word order. A thing is *jonkin värinen*, ‘of some colour’.
+> flip
