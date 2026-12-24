@@ -159,12 +159,13 @@ WHEN the user creates a chapter, concept or deck, the app SHALL store it in the 
 - WHEN the user edits an item, each of its cards whose question and answer are both the item's own text (the word, its spoken form and its meaning, or the same three of one example) SHALL change with it, together with examples and notes that a card copied from the item. Its schedule and history stay. A card with wording of its own, such as a sentence with a gap, stays as it is, and the page SHALL say how many cards changed and how many to check. Added on 2026-12-24.
 
 ### REQ-027 Filters in the long lists (event) — added on 2026-12-23
-WHEN the user sets a level, a progress or an order on Finnish, Words or Decks, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
+WHEN the user sets a level, a progress, an order or a reading on Finnish, Words or Decks, the list SHALL show only what fits all of them, say how much that is, and keep the choice until the app is reloaded.
 
 - Level: A1 to C2. What has no level shows only under all levels.
 - Progress puts every chapter and item in exactly one of three: not started or not seen; in progress; settled, when everything studied in it has left Acquisition.
 - Order: as in the course or by the alphabet, or recently seen first, with the study day it was last reviewed. What has never been seen comes after, in the usual order.
 - A search puts the best match first unless recently seen first is chosen. A page that study or a filter has emptied gives way to the last one there is.
+- Reading: not read yet, or in doubt (R7.2.4). On Finnish it shows the chapters that hold at least one such item.
 - Filters work together with search and with a shown pack, and one button takes them all off.
 - On Decks there are three more: region, rudeness and how common an item is (R7.1.5). "Safe at work" leaves out what is mildly rude or worse, and what nobody has judged: items of the user's own, and an edited item whose newer supplied version the user declined. While such a version waits, its region, rudeness and tier count. A deck of the user's own does not show the three.
 - A pack opens with its introduction and its first 50 items, never with all of them.
@@ -185,6 +186,10 @@ Every supplied item SHALL carry its source, its licence and a review status, and
 
 - CEFR levels on vocabulary are editorial estimates and are labelled that way in the item's details.
 - Marked items are listed in one place, and can be exported.
+- A new item is `needs-review` until `curriculum/reading-log.txt` holds a reading by a person who speaks the language. Another AI reading does not change that (R7.2.4). What an AI read before Phase 7.2 stays `reviewed`, and the app says that no person has checked it.
+- An item that has not been read is not the same as one in doubt. Only the second, where the user, the author or a reader has a question, stands under "Doubtful items".
+- WHEN only the reading of an item changes, THE SYSTEM SHALL keep its cards and schedules, and offer no new version of it to a user who has edited it.
+- An edit takes the word of the person who read the item off it.
 
 ### REQ-029 Teaching pictures (ubiquitous) — added on 2026-12-24
 Where a picture makes a supplied word clearer, the app SHALL show it beside the answer and on the word's own page.
@@ -327,7 +332,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-028 | T5.7 | unit, e2e `access.spec.ts` with a proxy in front |
 | REQ-020 | T2.3, T4.8 | integration test: back up, damage, restore |
 | REQ-021 | T3.6 | unit with private addresses and redirects |
-| REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |
+| REQ-022, 026 | T3.2 to T3.5, T3.10, Phase 7.2 | content check, content sync test, unit `reading-log`, `filters` |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |

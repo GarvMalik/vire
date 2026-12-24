@@ -25,7 +25,18 @@ What the first seven chapters taught, for everything that follows. The course is
 
 ## Status
 
-`reviewed` means that a second AI reader has read the item and its corrections and had no open objection. It never means that a Finnish speaker has. Everything else is `needs-review` with a `doubt` that says what is unsure.
+`curriculum/reading-log.txt` holds who has read what, one line for each reading. The status follows from it (R7.2.4):
+
+| In the log | Status | The app says |
+|---|---|---|
+| `person`: someone who speaks the language | `reviewed` | Read by a person who speaks Finnish |
+| `early-ai`: a second AI, before Phase 7.2. Closed, no new lines | `reviewed` | Checked by a second AI reader. No Finnish speaker has checked it |
+| `ai`: a second AI since then | `needs-review` | not read yet |
+| nothing | `needs-review` | not read yet |
+
+An item with a `doubt:` is `needs-review` whoever has read it, and the app lists it under "Doubtful items". Write a doubt only for a real question, not because nobody has read the item.
+
+When an item is changed after a reading, the reading no longer holds: take its slug out of the line (`except slug`). `scripts/reading-sheet.ts` makes a page for a person to fill in, and its answers are lines for the log. Only the orchestrator writes the log, and a `person` line only from what a person sent.
 
 ## The format
 
@@ -101,7 +112,5 @@ vs: teen | I do | tekee | he or she does
 - `> register | sentence shown | answer / another answer`, then `to: spoken` or `to: standard`. The two sentences are the two sides of one `ex` of the note, not a `~` line, and they differ. The gloss and instruction come by themselves. `no:`, `rule:`, `vs:` and `form:` are optional. Another spoken answer must follow from the sentence shown by the spoken rules.
 - `> upgrade | weak sentence | model / model` (English, 2 to 4 models), with `instruction:` naming the aim and `rule:` saying what the better version does. The weak sentence is correct grammar; its fault is precision, strength of claim, register or collocation. Every model uses the item. The user compares and grades.
 - Register and upgrade cards go last in their note, so that the places of earlier cards, and their schedules, do not move.
-
-`read: yes` at the top of a file means that a second reader has passed it. Only the orchestrator writes it. Without it everything in the file is `needs-review`.
 
 Words the analyser does not know go in `src/content/exceptions.<name>.json`, spoken forms that no rule explains in `src/content/spoken-forms.<name>.json`, one file for each writer, each entry with its reason. An entry holds in every file, so it is for the same word in another form or its everyday synonym (*leffa* for *elokuva*), never for a sentence built differently.

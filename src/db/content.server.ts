@@ -163,6 +163,13 @@ function planCards(plan: Plan, noteId: string, item: ContentNote, stored: readon
 
 const noteHash = (item: ContentNote, track: Track): string => sha(`${track} ${JSON.stringify(item)}`)
 
+/** The item as it would hash with another word on who has read it, to tell a change of that alone from a change of the item. */
+const readings = (item: ContentNote): ContentNote[] => {
+  const detail = { ...item.detail }
+  delete detail.readBy
+  return (['reviewed', 'needs-review'] as const).map((reviewStatus) => ({ ...item, detail, reviewStatus, doubt: null }))
+}
+
 const noteColumns = (item: ContentNote, track: Track) => ({
   track,
   kind: item.kind,
@@ -250,7 +257,7 @@ async function planContent(conn: Conn, content: Content, newState: SchedulerStat
   const notes = new Map(
     (
       await conn
-        .select({ id: t.notes.id, key: t.notes.contentKey, hash: t.notes.contentHash, editedAt: t.notes.editedAt, deletedAt: t.notes.deletedAt })
+        .select({ id: t.notes.id, key: t.notes.contentKey, hash: t.notes.contentHash, editedAt: t.notes.editedAt, deletedAt: t.notes.deletedAt, waits: isNotNull(t.notes.pendingUpdate) })
         .from(t.notes)
         .where(isNotNull(t.notes.contentKey))
     ).map((n) => [n.key, n]),
@@ -312,9 +319,16 @@ async function planContent(conn: Conn, content: Content, newState: SchedulerStat
         plan.changes.push((c) => c.update(t.notes).set(noteColumns(item, supplied.track)).where(eq(t.notes.id, noteId)))
         report.retired += planCards(plan, noteId, item, cards.get(noteId) ?? [], newState, now)
       } else {
-        report.kept++
-        const pendingUpdate = writeJson(PendingUpdate, item)
-        plan.changes.push((c) => c.update(t.notes).set({ pendingUpdate, contentHash: hash }).where(eq(t.notes.id, noteId)))
+        // Another reading is no new version, so there is nothing to choose (R7.2.4). One that waits already gets it.
+        const same = !note.waits && readings(item).some((r) => noteHash(r, supplied.track) === note.hash)
+        if (!same) report.kept++
+        const change = {
+          contentHash: hash,
+          ...(same ? {} : { pendingUpdate: writeJson(PendingUpdate, item) }),
+          // The user's own words have not been read either way, so an edited item is never raised to `reviewed`.
+          ...(item.reviewStatus === 'needs-review' ? { reviewStatus: item.reviewStatus } : {}),
+        }
+        plan.changes.push((c) => c.update(t.notes).set(change).where(eq(t.notes.id, noteId)))
       }
     }
   }

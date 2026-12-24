@@ -301,7 +301,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
 
   const note = (file: string, at: string, n: ContentNote, spokenItem: boolean) => {
     const fi = n.key.startsWith('fi.')
-    if (n.reviewStatus === 'needs-review' && !n.doubt) add(file, at, 'needs-review without a doubt')
+    if (n.reviewStatus === 'reviewed' && n.doubt) add(file, at, 'reviewed, although a doubt stands')
     const { picture } = n.detail
     if (picture !== undefined && options.pictures && !options.pictures.has(picture)) add(file, at, `there is no picture called ${picture}`)
     if (picture !== undefined && (!fi || n.kind === 'concept')) add(file, at, 'a picture is for a Finnish word, not for a rule or an English item')
@@ -415,7 +415,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         if (entry[field] !== chapter[field]) add(file, field, `differs from the manifest, which says “${entry[field]}”`, chapter[field])
       }
     }
-    if (chapter.reviewStatus === 'needs-review' && !chapter.doubt) add(file, 'doubt', 'needs-review without a doubt')
+    if (chapter.reviewStatus === 'reviewed' && chapter.doubt) add(file, 'doubt', 'reviewed, although a doubt stands')
     const spokenItem = chapter.domain === 'spoken'
     const { body } = chapter
     prose(file, 'body', body)

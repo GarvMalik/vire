@@ -21,6 +21,9 @@ export type CollectionSummary = {
   total: number
   /** When one of its cards was last reviewed. */
   seenAt: number | null
+  /** How many items nobody has read, and how many are in doubt (R7.2.4). */
+  unread: number
+  inDoubt: number
 }
 
 /** The filters of the long lists (REQ-027). */
@@ -30,15 +33,18 @@ export const PROGRESS = ['new', 'learning', 'settled'] as const
 export const ORDERS = ['usual', 'seen'] as const
 /** `safe` is what may be said at work. `rude` takes in what is offensive. For Decks only (R7.1.5). */
 export const RUDENESS = ['safe', 'mild', 'rude'] as const
+/** `unread`: `needs-review`, with nothing that anyone is unsure of. `doubt`: what "Doubtful items" lists (R7.2.4). */
+export const READING = ['unread', 'doubt'] as const
 export type Filters = {
   level: (typeof LEVELS)[number] | null
   progress: (typeof PROGRESS)[number] | null
   order: (typeof ORDERS)[number]
+  reading: (typeof READING)[number] | null
   region: Region | null
   rudeness: (typeof RUDENESS)[number] | null
   tier: Tier | null
 }
-export const NO_FILTERS: Filters = { level: null, progress: null, order: 'usual', region: null, rudeness: null, tier: null }
+export const NO_FILTERS: Filters = { level: null, progress: null, order: 'usual', reading: null, region: null, rudeness: null, tier: null }
 
 export type NoteHit = {
   id: string
@@ -50,6 +56,8 @@ export type NoteHit = {
   reviewStatus: ReviewStatus
   /** The user's own mark (REQ-022). */
   doubtful: boolean
+  /** A supplied item whose author or reader was not sure. */
+  unsure: boolean
   /** When one of its cards was last reviewed. */
   seenAt: number | null
 }
@@ -95,6 +103,7 @@ export const ListNotesInput = z.object({
   level: z.enum(LEVELS).nullable().default(null),
   progress: z.enum(PROGRESS).nullable().default(null),
   order: z.enum(ORDERS).default('usual'),
+  reading: z.enum(READING).nullable().default(null),
   region: Region.nullable().default(null),
   rudeness: z.enum(RUDENESS).nullable().default(null),
   tier: Tier.nullable().default(null),

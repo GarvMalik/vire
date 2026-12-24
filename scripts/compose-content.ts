@@ -12,6 +12,7 @@ import type { z } from 'zod'
 import { loadAnalyzer, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
 import type { CardAnswer, Example, Mode, RuleNote } from '../src/lib/shared/card'
 import { Chapter, ContentNote, Manifest, Pack, type ReferenceTable } from '../src/lib/shared/content'
+import { CHAPTER_TEXT, parseReadingLog, readersOf, staleLines, type Reader } from './reading-log'
 
 type Note = z.input<typeof ContentNote>
 type Card = Note['cards'][number]
@@ -19,7 +20,13 @@ type Features = Record<string, string>
 
 export class ComposeError extends Error {}
 const SOURCE = { source: 'Written for Vire', licence: 'Vire original content' }
-const UNREAD = 'Not yet read by a second reader.'
+
+/** The readers of an item, or with null of the chapter's own text (reading-log.ts). */
+export type ReadersOf = (slug: string | null) => ReadonlySet<Reader>
+const NOBODY: ReadersOf = () => new Set()
+/** What only a second AI has read since Phase 7.2 is not reviewed (R7.2.4). Without a doubt it is just unread. */
+const statusOf = (readers: ReadonlySet<Reader>, doubt: string | null) =>
+  ({ reviewStatus: doubt === null && (readers.has('person') || readers.has('early-ai')) ? 'reviewed' : 'needs-review', doubt }) as const
 
 const fields = (text: string) => text.split(/\s\|(?:\s|$)/u).map((part) => part.trim())
 const orNull = (text: string | undefined) => (text === undefined || text === '' || text === '-' ? null : text)
@@ -269,7 +276,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
   return { mode, prompt: { lang: promptLang, instruction, text, cue, gloss, ...(options ? { options } : {}) }, answer }
 }
 
-function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnalyzer, errors: string[]): Note[] {
+function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: FinnishAnalyzer, errors: string[]): Note[] {
   const fi = prefix.startsWith('fi.')
   const out: Note[] = []
   for (let i = 0; i < all.length; i++) {
@@ -333,6 +340,7 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
             return [{ text: l.rest.slice(0, at).trim(), difference: l.rest.slice(at + 3).trim() }]
           }),
           ...(get('picture') ? { picture: get('picture') } : {}),
+          ...(readers(slug).has('person') ? { readBy: 'person' as const } : {}),
           ...Object.fromEntries(
             Object.entries(ENGLISH).flatMap(([name, field]) => {
               const value = orNull(get(name))
@@ -342,8 +350,7 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
         },
         cards,
         ...SOURCE,
-        reviewStatus: doubt === null && read ? 'reviewed' : 'needs-review',
-        doubt: doubt ?? (read ? null : UNREAD),
+        ...statusOf(readers(slug), doubt),
       }
       const parsed = ContentNote.safeParse(made)
       if (parsed.success) out.push(made as Note)
@@ -375,7 +382,7 @@ function chapterBody(all: Line[]) {
       if (section.table.columns.length === 0) {
         section.table.columns = cells.map((c) => (c.endsWith(' (en)') ? { title: c.slice(0, -5), lang: 'en' } : { title: c, lang: 'fi' }))
       } else section.table.rows.push(cells)
-    } else if (!['key', 'read', 'doubt', 'prefix'].includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head || l.rest.slice(0, 40)}" is not expected here`)
+    } else if (!['key', 'doubt', 'prefix'].includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head || l.rest.slice(0, 40)}" is not expected here`)
   }
   return { idea, sections, confusedWith }
 }
@@ -384,14 +391,13 @@ function chapterBody(all: Line[]) {
 
 const CEFR = ['A1.1', 'A1.2', 'A1.3', 'A2.1', 'A2.2', 'B1.1', 'B1.2', 'B2.1', 'B2.2', 'C1', 'C2']
 
-export function composeChapter(source: string, manifest: Manifest, analyzer: FinnishAnalyzer): { chapter: unknown; errors: string[] } {
+export function composeChapter(source: string, manifest: Manifest, analyzer: FinnishAnalyzer, readers: ReadersOf = NOBODY): { chapter: unknown; errors: string[] } {
   const all = lines(source)
   const errors: string[] = []
   const head = (name: string) => all.find((l) => l.head === name)?.rest
   const key = head('key') ?? ''
   const entry = manifest.chapters.find((c) => c.key === key)
   if (!entry) return { chapter: null, errors: [`"${key}" is not a chapter in the manifest`] }
-  const read = head('read') === 'yes'
   const headDoubt = orNull(all.slice(0, all.findIndex((l) => l.head === '==')).find((l) => l.head === 'doubt')?.rest)
   let body
   try {
@@ -400,9 +406,8 @@ export function composeChapter(source: string, manifest: Manifest, analyzer: Fin
     return { chapter: null, errors: [error instanceof Error ? error.message : String(error)] }
   }
   const chapter = {
-    key, domain: entry.domain, title: entry.title, cefr: entry.cefr, body, notes: notes(all, key, read, analyzer, errors), ...SOURCE,
-    reviewStatus: read && headDoubt === null ? 'reviewed' : 'needs-review',
-    doubt: headDoubt ?? (read ? null : UNREAD),
+    key, domain: entry.domain, title: entry.title, cefr: entry.cefr, body, notes: notes(all, key, readers, analyzer, errors), ...SOURCE,
+    ...statusOf(readers(CHAPTER_TEXT), headDoubt),
   }
   if (errors.length === 0) {
     const parsed = Chapter.safeParse(chapter)
@@ -412,7 +417,7 @@ export function composeChapter(source: string, manifest: Manifest, analyzer: Fin
 }
 
 /** A pack is one folder of files, so that several can be written at the same time. Notes are ordered by level. */
-export function composePack(sources: { name: string; text: string }[], manifest: Manifest, analyzer: FinnishAnalyzer): { pack: unknown; errors: string[] } {
+export function composePack(sources: { name: string; text: string; readers?: ReadersOf }[], manifest: Manifest, analyzer: FinnishAnalyzer): { pack: unknown; errors: string[] } {
   const errors: string[] = []
   const all: Note[] = []
   let key = ''
@@ -423,7 +428,8 @@ export function composePack(sources: { name: string; text: string }[], manifest:
     key ||= head('key') ?? ''
     intro ||= head('intro') ?? ''
     const own: string[] = []
-    all.push(...notes(parsed, head('prefix') ?? key, head('read') === 'yes', analyzer, own))
+    if (head('read') !== undefined) own.push('"read:" is no longer used; readings go in curriculum/reading-log.txt')
+    all.push(...notes(parsed, head('prefix') ?? key, source.readers ?? NOBODY, analyzer, own))
     errors.push(...own.map((e) => `${source.name}: ${e}`))
   }
   const entry = manifest.packs.find((p) => p.key === key)
@@ -443,6 +449,15 @@ function main(args: string[], analyzer: FinnishAnalyzer) {
   const from = resolve('curriculum')
   const to = resolve('src/content')
   const manifest = Manifest.parse(JSON.parse(readFileSync(join(to, 'manifest.json'), 'utf8')))
+  const { log, errors: logErrors } = parseReadingLog(readFileSync(join(from, 'reading-log.txt'), 'utf8'))
+  const readersIn = (file: string): ReadersOf => (slug) => readersOf(log, file, slug)
+  const written = readdirSync(from, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.txt') && f !== 'reading-log.txt')
+  logErrors.push(...staleLines(log, new Map(written.map((f) => [f.slice(0, -4), new Set(lines(readFileSync(join(from, f), 'utf8')).flatMap((l) => (l.head === '#' ? [fields(l.rest)[0] ?? ''] : [])))]))))
+  if (logErrors.length > 0) {
+    console.error(`reading-log.txt: ${logErrors.length} problem(s), nothing written\n  ${logErrors.join('\n  ')}`)
+    process.exitCode = 1
+    return
+  }
   let failed = 0
   const finish = (name: string, value: unknown, errors: string[]) => {
     if (errors.length > 0) {
@@ -468,13 +483,13 @@ function main(args: string[], analyzer: FinnishAnalyzer) {
   for (const name of readdirSync(join(from, 'chapters'), { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.txt')).sort()) {
     const path = `chapters/${name.slice(0, -4)}`
     if (!wanted(path)) continue
-    const { chapter, errors } = composeChapter(readFileSync(join(from, 'chapters', name), 'utf8'), manifest, analyzer)
+    const { chapter, errors } = composeChapter(readFileSync(join(from, 'chapters', name), 'utf8'), manifest, analyzer, readersIn(path))
     finish(path, chapter, errors)
   }
   for (const folder of readdirSync(join(from, 'packs')).sort()) {
     const parts = readdirSync(join(from, 'packs', folder)).filter((f) => f.endsWith('.txt')).sort()
     if (parts.length === 0 || !wanted(`packs/${folder}`)) continue
-    const { pack, errors } = composePack(parts.map((p) => ({ name: p, text: readFileSync(join(from, 'packs', folder, p), 'utf8') })), manifest, analyzer)
+    const { pack, errors } = composePack(parts.map((p) => ({ name: p, text: readFileSync(join(from, 'packs', folder, p), 'utf8'), readers: readersIn(`packs/${folder}/${p.slice(0, -4)}`) })), manifest, analyzer)
     finish(`packs/${folder}`, pack, errors)
   }
   process.exitCode = failed > 0 ? 1 : 0

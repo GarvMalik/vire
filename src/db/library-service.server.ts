@@ -63,6 +63,11 @@ const isSettled = (scheduler: Scheduler, c: CardStanding): boolean => {
   return stageOf({ state: c.state, s90: scheduler.s90(state), successDays: c.successDays, firstRating: c.firstRating }) === 'settled'
 }
 
+/** On `n`: marked by the user, or supplied by an author who was not sure. The page of doubtful items lists the same. */
+const inDoubt = sql`(n.doubt_note IS NOT NULL OR (n.author_doubt IS NOT NULL AND n.origin = 'supplied'))`
+/** On `n`: nobody has read it, and nobody has a question about it either (R7.2.4). */
+const unread = sql`(n.review_status = 'needs-review' AND NOT ${inDoubt})`
+
 /** All chapters and decks in order, or the one with `id`, with its settled and total cards. */
 async function summaries(conn: repo.Conn, id?: string): Promise<(CollectionSummary & { body: string | null })[]> {
   const rows = await conn
@@ -87,6 +92,15 @@ async function summaries(conn: repo.Conn, id?: string): Promise<(CollectionSumma
         GROUP BY cn.collection_id`)
     ).map((r) => [r.id, r.seenAt]),
   )
+  const reading = new Map(
+    (
+      await conn.all<{ id: string; unread: number; inDoubt: number }>(sql`
+        SELECT cn.collection_id AS id, sum(${unread}) AS unread, sum(${inDoubt}) AS inDoubt
+        FROM collection_notes cn JOIN notes n ON n.id = cn.note_id
+        WHERE n.deleted_at IS NULL ${one}
+        GROUP BY cn.collection_id`)
+    ).map(({ id, ...count }) => [id, count]),
+  )
   const { scheduler } = await schedulerFor(conn)
   const counts = new Map<string, { settled: number; total: number }>()
   for (const card of cards) {
@@ -106,6 +120,7 @@ async function summaries(conn: repo.Conn, id?: string): Promise<(CollectionSumma
     started: r.startedAt !== null,
     ...(counts.get(r.id) ?? { settled: 0, total: 0 }),
     seenAt: seen.get(r.id) ?? null,
+    ...(reading.get(r.id) ?? { unread: 0, inDoubt: 0 }),
     body: r.body,
   }))
 }
@@ -335,7 +350,7 @@ const hits = (conn: repo.Conn, from: SQL): Promise<HitRow[]> =>
     ${from}
   `)
 
-const toHit = ({ doubtNote: _doubtNote, authorDoubt: _authorDoubt, doubtful, ...rest }: HitRow): NoteHit => ({ ...rest, doubtful: doubtful === 1 })
+const toHit = ({ doubtNote: _doubtNote, authorDoubt, doubtful, ...rest }: HitRow): NoteHit => ({ ...rest, doubtful: doubtful === 1, unsure: authorDoubt !== null })
 
 /** The notes of `ids` that are there, in the order of `ids`. */
 export const noteHits = async (conn: repo.Conn, ids: readonly string[]): Promise<NoteHit[]> => (await filtered(conn, ids, sql``)).map(toHit)
@@ -452,9 +467,9 @@ export function listNotes(db: Db, input: z.input<typeof ListNotesInput>, _now: n
   return guard(async () => {
     const parsed = ListNotesInput.safeParse(input)
     if (!parsed.success) return badInput()
-    const { track, collectionId, query, offset, level, progress, order, region, rudeness, tier } = parsed.data
+    const { track, collectionId, query, offset, level, progress, order, reading, region, rudeness, tier } = parsed.data
     const inTrack = track === null ? sql`` : sql`AND n.track = ${track}`
-    const only = sql`${inTrack} ${level === null ? sql`` : sql`AND n.cefr LIKE ${`${level}%`}`} ${await ofProgress(db.orm, progress)} ${ofEnglish({ region, rudeness, tier })}`
+    const only = sql`${inTrack} ${level === null ? sql`` : sql`AND n.cefr LIKE ${`${level}%`}`} ${await ofProgress(db.orm, progress)} ${reading === null ? sql`` : sql`AND ${reading === 'unread' ? unread : inDoubt}`} ${ofEnglish({ region, rudeness, tier })}`
     const page = (rows: HitRow[]) => rows.slice(offset, offset + PAGE_SIZE).map(toHit)
 
     if (query !== '') {
@@ -506,6 +521,7 @@ export async function noteView(conn: repo.Conn, id: string): Promise<NoteView | 
     cefr: note.cefr as Cefr | null,
     reviewStatus: note.reviewStatus,
     doubtful: note.doubtNote !== null,
+    unsure: note.origin === 'supplied' && note.authorDoubt !== null,
     seenAt: cards.reduce<number | null>((last, c) => (c.lastReviewAt !== null && c.lastReviewAt > (last ?? 0) ? c.lastReviewAt : last), null),
     pos: note.pos,
     origin: note.origin,
@@ -555,7 +571,7 @@ export function markDoubt(db: Db, input: z.input<typeof MarkDoubtInput>, now: nu
 
 export function listDoubtful(db: Db, _input: unknown, _now: number): Promise<Result<DoubtfulHit[]>> {
   return guard(async () => {
-    const rows = await hits(db.orm, sql`FROM notes n WHERE (n.doubt_note IS NOT NULL OR (n.author_doubt IS NOT NULL AND n.origin = 'supplied')) AND n.deleted_at IS NULL ORDER BY n.lemma COLLATE NOCASE, n.id`)
+    const rows = await hits(db.orm, sql`FROM notes n WHERE ${inDoubt} AND n.deleted_at IS NULL ORDER BY n.lemma COLLATE NOCASE, n.id`)
     return ok(rows.map((row) => ({ ...toHit(row), doubtNote: row.doubtNote, authorDoubt: row.authorDoubt })))
   })
 }
@@ -606,6 +622,8 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
       }
       // It showed the old word (REQ-029).
       if (lemmaChanged) delete detail.picture
+      // Whoever read it read the other words.
+      delete detail.readBy
       const nextData = noteData(gloss || null, detail)
       const before = { track: existing.track, lemma: existing.lemma, gloss: prev.gloss, ...prev.detail }
       const after = { track: existing.track, lemma, gloss: nextData.gloss, ...detail }

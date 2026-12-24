@@ -4,8 +4,8 @@ import { filterCount, fitting, isFiltered, progressOf, seenWords } from '~/compo
 import { packGroups } from '~/components/words/groups'
 import { NO_FILTERS, type CollectionSummary } from '~/lib/shared/library'
 
-const chapter = (id: string, more: Partial<{ cefr: 'A1.1' | 'A2.1' | 'C1' | null; started: boolean; settled: number; total: number; seenAt: number | null }> = {}) => ({
-  id, cefr: null, started: false, settled: 0, total: 4, seenAt: null, ...more,
+const chapter = (id: string, more: Partial<{ cefr: 'A1.1' | 'A2.1' | 'C1' | null; started: boolean; settled: number; total: number; seenAt: number | null; unread: number; inDoubt: number }> = {}) => ({
+  id, cefr: null, started: false, settled: 0, total: 4, seenAt: null, unread: 0, inDoubt: 0, ...more,
 })
 const ids = (list: { id: string }[]) => list.map((c) => c.id).join('')
 
@@ -27,8 +27,14 @@ describe('REQ-027 filters on chapters', () => {
     expect(ids(fitting(all, { ...NO_FILTERS, order: 'seen' }))).toBe('dcabe')
     expect(ids(all)).toBe('abcde')
   })
+  it('R7.2.4 shows the chapters that hold an item nobody has read, or one in doubt', () => {
+    const some = [chapter('a', { unread: 2 }), chapter('b', { inDoubt: 1, cefr: 'C1' }), chapter('c', { unread: 1, inDoubt: 1 }), chapter('d')]
+    expect(ids(fitting(some, { ...NO_FILTERS, reading: 'unread' }))).toBe('ac')
+    expect(ids(fitting(some, { ...NO_FILTERS, reading: 'doubt' }))).toBe('bc')
+    expect(ids(fitting(some, { ...NO_FILTERS, reading: 'doubt', level: 'C1' }))).toBe('b')
+  })
   it('knows when nothing is chosen', () => {
-    expect([filterCount(NO_FILTERS), filterCount({ ...NO_FILTERS, level: 'A1', rudeness: 'safe', tier: 1 })]).toEqual([0, 3])
+    expect([filterCount(NO_FILTERS), filterCount({ ...NO_FILTERS, level: 'A1', reading: 'unread', rudeness: 'safe', tier: 1 })]).toEqual([0, 4])
     expect([isFiltered(NO_FILTERS), isFiltered({ ...NO_FILTERS, order: 'seen' })]).toEqual([false, true])
   })
 })
@@ -56,7 +62,7 @@ describe('REQ-027 when something was last seen', () => {
 
 describe('R7.1.6 what is offered next, and the headings over the packs', () => {
   const one = (id: string, more: Partial<CollectionSummary> = {}): CollectionSummary => ({
-    id, key: `fi.verbs.${id}`, kind: 'chapter', track: 'fi', domain: 'verbs', title: id, cefr: 'A1.1', started: false, settled: 0, total: 4, seenAt: null, ...more,
+    id, key: `fi.verbs.${id}`, kind: 'chapter', track: 'fi', domain: 'verbs', title: id, cefr: 'A1.1', started: false, settled: 0, total: 4, seenAt: null, unread: 0, inDoubt: 0, ...more,
   })
   it('R7.1.6 the next chapter is the easiest that has not been opened, in the order of the course', () => {
     const next = (...all: CollectionSummary[]) => nextChapter(all)?.id

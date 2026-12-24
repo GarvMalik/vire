@@ -47,6 +47,8 @@ export const NoteDetail = z.object({
   near: z.array(z.object({ text: line, difference: line })).max(4).default([]),
   /** Shows the meaning (REQ-029). Absent, never null, when there is none: a default would change the hash of every item. */
   picture: PictureName.optional(),
+  /** Someone who speaks the language has read it (R7.2.4). Absent otherwise, also after an edit. */
+  readBy: z.literal('person').optional(),
   /** English items (R7.1.4). Absent, never null, for the same reason. */
   region: Region.optional(),
   rudeness: Rudeness.optional(),
@@ -73,7 +75,7 @@ const provenance = {
   source: line,
   licence: line,
   reviewStatus: ReviewStatus,
-  /** What the author or the second reader is unsure of. Required when the status is `needs-review`. */
+  /** What the author or a reader is unsure of. `needs-review` without one has only not been read (R7.2.4). */
   doubt: line.nullable(),
 }
 

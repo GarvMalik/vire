@@ -92,6 +92,35 @@ test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page
   await expect(page.getByLabel('Region')).toHaveCount(0)
 })
 
+test('R7.2.4 lists what nobody has read apart from what is in doubt', async ({ page, course }) => {
+  await gotoReady(page, `${course.url}/words`)
+  const status = page.locator('#content p[role=status]')
+  await expect(status).toContainText('1 to 50 of', { timeout: 20_000 })
+  const reading = page.getByLabel('Reading')
+  const list = page.getByRole('list', { name: 'Words' }).getByRole('link')
+  await reading.selectOption('Not read yet')
+  await expect(status).toHaveText(/^1 to 50 of \d+$/)
+  await expect(list).toHaveCount(50)
+  for (const text of await list.allInnerTexts()) expect(text).toContain('not read yet')
+  await reading.selectOption('In doubt')
+  await expect(status).toHaveText(/^\d+ items$/)
+  const inDoubt = await list.count()
+  for (const text of await list.allInnerTexts()) expect(text).toContain('in doubt')
+  await clean(page, 'words in doubt')
+  // The page of doubtful items holds the same ones, and none of the many that only wait for a reader.
+  await page.getByRole('link', { name: 'Doubtful items' }).click()
+  await expect(page.getByRole('heading', { name: 'The author was not sure' })).toBeVisible()
+  await expect(page.locator('#content li')).toHaveCount(inDoubt)
+  expect(inDoubt).toBeLessThan(30)
+
+  await gotoReady(page, `${course.url}/finnish`)
+  await reading.selectOption('Not read yet')
+  await expect(status).toHaveText(/^\d+ of 74 chapters$/)
+  const chapters = page.locator('#content section li a')
+  await expect(chapters.filter({ hasText: 'Feeling causatives' })).toHaveCount(1)
+  await expect(chapters.filter({ hasText: 'The past tense' })).toHaveCount(0)
+})
+
 test('REQ-027 QA5-19 a list that got shorter through study does not come back empty', async ({ page, part }) => {
   const flip = (c: Card) => c.mode === 'flip'
   const app = await part({ items: Array.from({ length: 52 }, () => ({ find: (n: { key: string; cards: Card[] }) => n.key.startsWith('fi.') && n.cards.some(flip), cards: flip })) })

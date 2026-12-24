@@ -14,7 +14,7 @@ beforeAll(async () => {
 })
 const manifest = Manifest.parse(JSON.parse(readFileSync('src/content/manifest.json', 'utf8')))
 const compose = (body: string, key = 'fi.pack.core') => {
-  const { pack, errors } = composePack([{ name: 'a.txt', text: `key: ${key}\nprefix: ${key.replace('.pack', '')}\nintro: Words.\nread: yes\n${body}` }], manifest, analyzer)
+  const { pack, errors } = composePack([{ name: 'a.txt', text: `key: ${key}\nprefix: ${key.replace('.pack', '')}\nintro: Words.\n${body}`, readers: () => new Set(['early-ai'] as const) }], manifest, analyzer)
   return { errors: errors.join('\n'), notes: errors.length > 0 ? [] : Pack.parse(pack).notes }
 }
 const talo = '# talo | talo | word | noun | A1.1 | house\nex: Minä asun talossa. | Mä asun talossa. | I live in a house.\nex: Talo on vanha. | Talo on vanha. | The house is old.\n'

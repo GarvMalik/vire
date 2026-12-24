@@ -2,15 +2,16 @@ import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { loadAnalyzer, type FinnishAnalyzer } from '~/lib/nlp/finnish-analyzer'
 import { Manifest, Pack } from '~/lib/shared/content'
-import { composePack } from '../../scripts/compose-content'
+import { composePack, type ReadersOf } from '../../scripts/compose-content'
 
 let analyzer: FinnishAnalyzer
 beforeAll(async () => {
   analyzer = await loadAnalyzer()
 })
 const manifest = Manifest.parse(JSON.parse(readFileSync('src/content/manifest.json', 'utf8')))
-const compose = (text: string, top = 'read: yes') => {
-  const { pack, errors } = composePack([{ name: 'a.txt', text: `key: fi.pack.core\nprefix: fi.core\nintro: Words.\n${top}\n${text}` }], manifest, analyzer)
+const by = (...readers: ('person' | 'ai' | 'early-ai')[]): ReadersOf => () => new Set(readers)
+const compose = (text: string, readers = by('early-ai')) => {
+  const { pack, errors } = composePack([{ name: 'a.txt', text: `key: fi.pack.core\nprefix: fi.core\nintro: Words.\n${text}`, readers }], manifest, analyzer)
   return { errors, notes: errors.length > 0 ? [] : Pack.parse(pack).notes }
 }
 const talo = '# talo | talo | word | noun | A1.1 | house\nex: Asun talossa. | Mä asun talossa. | I live in a house.\n'
@@ -31,11 +32,14 @@ describe('REQ-026 the course as it is written', () => {
     expect(compose(`${talo}picture: ../talo.svg\n> flip`).errors).toHaveLength(1)
   })
 
-  it('REQ-022 nothing counts as reviewed until the file has been read, or while a doubt stands', () => {
-    const status = (body: string, top?: string) => compose(body, top).notes.map((n) => [n.reviewStatus, n.doubt !== null])
-    expect(status(`${talo}> flip`)).toEqual([['reviewed', false]])
-    expect(status(`${talo}> flip`, '')).toEqual([['needs-review', true]])
-    expect(status(`${talo}doubt: Is this said?\n> flip`)).toEqual([['needs-review', true]])
+  it('REQ-022 R7.2.4 only a person, or an early AI reading, makes an item reviewed, and no reader lifts a doubt', () => {
+    const status = (readers: ReadersOf, body = `${talo}> flip`) => compose(body, readers).notes.map((n) => [n.reviewStatus, n.doubt, n.detail.readBy])[0]
+    expect(status(by())).toEqual(['needs-review', null, undefined])
+    expect(status(by('ai'))).toEqual(['needs-review', null, undefined])
+    expect(status(by('early-ai'))).toEqual(['reviewed', null, undefined])
+    expect(status(by('ai', 'person'))).toEqual(['reviewed', null, 'person'])
+    expect(status(by('person'), `${talo}doubt: Is this said?\n> flip`)).toEqual(['needs-review', 'Is this said?', 'person'])
+    expect(composePack([{ name: 'a.txt', text: `key: fi.pack.core\nintro: Words.\nread: yes\n${talo}> flip` }], manifest, analyzer).errors.join()).toContain('reading-log.txt')
   })
 
   it('REQ-026 a form after the negative verb is not called an imperative or a third person', () => {

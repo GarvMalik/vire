@@ -8,7 +8,7 @@ import { filterCount, REGION_NAMES, TIER_NAMES } from './filters'
 
 type Words = { fresh: string; usual: string }
 
-/** Level, progress and order above a long list, and below them how much fits (DESIGN.md 4.4). On a phone they open with one button. */
+/** Level, progress, order and reading above a long list, and below them how much fits (DESIGN.md 4.4). On a phone they open with one button. */
 export function FilterBar({
   value,
   onChange,
@@ -39,7 +39,7 @@ export function FilterBar({
         {chosen === 0 ? 'Filters' : `Filters, ${chosen} on`}
         <ChevronDown size={18} strokeWidth={1.5} aria-hidden="true" className={open ? 'rotate-180' : ''} />
       </Button>
-      <div id={id} className={`${open ? 'grid' : 'hidden'} my-3 w-full grid-cols-1 gap-x-3 gap-y-4 sm:my-0 sm:grid sm:grid-cols-3 sm:gap-x-4`}>
+      <div id={id} className={`${open ? 'grid' : 'hidden'} my-3 w-full grid-cols-1 gap-x-3 gap-y-4 sm:my-0 sm:grid sm:grid-cols-2 sm:gap-x-4 lg:grid-cols-4`}>
         <Choice label="Level" value={value.level ?? ''} onChange={(v) => onChange({ ...value, level: LEVELS.find((l) => l === v) ?? null })}>
           <option value="">All levels</option>
           {LEVELS.map((level) => (
@@ -55,6 +55,11 @@ export function FilterBar({
         <Choice label="Order" value={value.order} onChange={(v) => onChange({ ...value, order: v === 'seen' ? v : 'usual' })}>
           <option value="usual">{words.usual}</option>
           <option value="seen">Recently seen</option>
+        </Choice>
+        <Choice label="Reading" value={value.reading ?? ''} onChange={(v) => onChange({ ...value, reading: v === 'unread' || v === 'doubt' ? v : null })}>
+          <option value="">Any</option>
+          <option value="unread">Not read yet</option>
+          <option value="doubt">In doubt</option>
         </Choice>
         {english && (
           <>

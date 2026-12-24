@@ -1,6 +1,6 @@
 # Vire: Agent Engineering Guide
 
-Vire is a local-first, keyboard-first spaced-repetition study application for Finnish (A1-C2, standard kirjakieli and spoken puhekieli) and precise English (C1-C2). It runs locally on Node with TanStack Start, Nitro 3, Drizzle ORM, `@libsql/client`, `ts-fsrs` (FSRS-7), `@yongsk0066/voikko`, AI SDK 7, and Tailwind CSS v4.
+Vire is a local-first, keyboard-first spaced-repetition study application for Finnish (strong through B1, introductory B2-C1; standard kirjakieli and spoken puhekieli) and precise English (C1-C2). It runs locally on Node with TanStack Start, Nitro 3, Drizzle ORM, `@libsql/client`, `ts-fsrs` (FSRS-7), `@yongsk0066/voikko`, AI SDK 7, and Tailwind CSS v4.
 
 `CLAUDE.md` and `.claude/` are the current rules for Claude Code, which works on this repository too. Keep both sets, and keep them saying the same. For Antigravity sessions, modular domain rules live in `.agents/rules/*.md` and repeatable verification workflows live in `.agents/skills/*/SKILL.md`.
 

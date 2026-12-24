@@ -103,7 +103,7 @@ describe('the content check', () => {
     ['an unexplained spoken form', (f) => void (first(f).detail.examples = [{ ...example, spoken: 'Kirja on tuolilla.' }]), '“tuolilla”: no spoken rule'],
     ['an unexplained regional form', (f) => void (first(f).detail.examples = [{ ...example, regional: 'Kirja on lauralla.' }]), 'no regional rule'],
     ['no spoken form', (f) => void (first(f).detail.spoken = null), 'needs its spoken form'],
-    ['a doubt missing', (f) => void (first(f).reviewStatus = 'needs-review'), 'needs-review without a doubt'],
+    ['a doubt that stands', (f) => void (first(f).doubt = 'Is this said?'), 'reviewed, although a doubt stands'],
     ['no licence', (f) => void (first(f).licence = ''), 'licence'],
     ['too few notes', (f) => void f.chapter.notes.splice(0, 1), 'notes'],
     ['a duplicate key', (f) => void (f.pack.notes = [note('fi.nouns.test.n1')]), 'duplicate key'],

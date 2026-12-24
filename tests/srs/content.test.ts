@@ -141,6 +141,34 @@ describe('content sync', () => {
     expect((await noteNamed(db, 'talo')).update).toBeNull()
   })
 
+  it('R7.2.4 another word on who has read an item offers no new version of one that was edited, and moves no schedule', async () => {
+    const { db, folder, content } = await studied()
+    const [first] = (await noteNamed(db, 'talo')).cards
+    unwrap(await service.editCard(db, { cardId: first!.id, version: first!.version, prompt: { ...first!.prompt, text: 'mine' }, answer: first!.answer }, at(1)))
+    const before = await schedules(db)
+    const versions = () => rows(db, 'SELECT id, version, prompt FROM cards ORDER BY id')
+    const cards = await versions()
+    const unread = (c: typeof content) => {
+      for (const n of c.chapters[0]!.notes.slice(0, 2)) n.reviewStatus = 'needs-review'
+    }
+    expect(await update(db, folder, content, unread)).toMatchObject({ replaced: 1, kept: 0, retired: 0 })
+    const talo = await noteNamed(db, 'talo')
+    expect([talo.reviewStatus, talo.edited, talo.update, talo.cards[0]!.prompt.text]).toEqual(['needs-review', true, null, 'mine'])
+    expect((await noteNamed(db, 'pöytä')).reviewStatus).toBe('needs-review')
+    // A person has read both. The user's own words are not what they read.
+    await update(db, folder, content, (c) => {
+      for (const n of c.chapters[0]!.notes.slice(0, 2)) Object.assign(n, { reviewStatus: 'reviewed', detail: { ...n.detail, readBy: 'person' } })
+    })
+    const [mine, theirs] = [await noteNamed(db, 'talo'), await noteNamed(db, 'pöytä')]
+    expect([mine.reviewStatus, mine.detail.readBy, mine.update]).toEqual(['needs-review', undefined, null])
+    expect([theirs.reviewStatus, theirs.detail.readBy]).toEqual(['reviewed', 'person'])
+    expect(await schedules(db)).toEqual(before)
+    expect(await versions()).toEqual(cards)
+    // A real change is still offered.
+    expect(await update(db, folder, content, (c) => void (c.chapters[0]!.notes[0]!.gloss = 'new talo'))).toMatchObject({ kept: 1 })
+    expect((await noteNamed(db, 'talo')).update?.gloss).toBe('new talo')
+  })
+
   it('R7.1.5 R7.1.7 an edited item is judged and heard by the supplied version that waits, and never called safe once that is declined', async () => {
     const { db, folder, content } = await studied()
     for (const lemma of ['talo', 'pöytä']) {

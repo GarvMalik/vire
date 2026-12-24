@@ -60,6 +60,9 @@ export function FinnishScreen() {
           </section>
         ))}
       </div>
+      {total > 0 && (
+        <p className="mt-12 max-w-measure type-body text-ink-muted">The course is strong through B1 and introduces B2 to C1. No Finnish speaker has read it yet.</p>
+      )}
     </Page>
   )
 }

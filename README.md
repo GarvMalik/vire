@@ -1,8 +1,8 @@
 # Vire
 
-A keyboard-first study app for one person: precise English at C1 to C2, and Finnish from A1 to C2, both standard (*kirjakieli*) and spoken (*puhekieli*). It runs on your own Mac and keeps everything in one file there. No account is needed, and no network unless you use an AI service, a cloud voice or a link.
+A keyboard-first study app for one person: precise English at C1 to C2, and Finnish, both standard (*kirjakieli*) and spoken (*puhekieli*). The Finnish course is strong from A1 through B1 and introduces B2 to C1. It runs on your own Mac and keeps everything in one file there. No account is needed, and no network unless you use an AI service, a cloud voice or a link.
 
-It comes with 70 Finnish grammar chapters, nine Finnish word packs and seven English packs: precise English at C1 to C2, idioms, C1 phrases, British, American and Gen Z slang, and rare finds.
+It comes with 74 Finnish grammar chapters, nine Finnish word packs and seven English packs: precise English at C1 to C2, idioms, C1 phrases, British, American and Gen Z slang, and rare finds.
 
 ## Start
 
@@ -118,7 +118,15 @@ After many years the export can be too large to import (above about 140,000 revi
 
 ## How far to trust the Finnish
 
-A Finnish word analyser checked that the written forms exist, and a second AI read every sentence. No native speaker has read the course yet. Cards marked as unchecked say so. If something looks wrong, press `D`.
+A Finnish word analyser checked that the written forms exist, and a second AI read most of the sentences. No Finnish speaker has read the course yet. Items that say *not read yet* have had no second reader that counts, and the filter *Reading* on Finnish, Words and Decks lists them. If something looks wrong, press `D`.
+
+Do you know someone who speaks Finnish? This makes a page they can fill in without the app. Their answers come back as a file, and the lines at its top go into `curriculum/reading-log.txt`.
+
+```bash
+pnpm exec tsx scripts/reading-sheet.ts --unread
+```
+
+Add part of a file name, such as `health`, for a shorter one.
 
 ## For development
 

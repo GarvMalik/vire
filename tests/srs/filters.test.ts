@@ -50,6 +50,22 @@ describe('REQ-027 filters in the long lists', () => {
     expect(await names(db, { progress: 'learning' })).toContain(seen[0]!.lemma)
   })
 
+  it('R7.2.4 tells what nobody has read from what is in doubt, and chapters count both', async () => {
+    const { db, seen } = await studied()
+    const [a, b, c] = seen.map((n) => n.lemma)
+    const [x, y, z] = seen.map((n) => n.id)
+    await rows(db, `UPDATE notes SET review_status = 'needs-review' WHERE id IN ('${x}', '${y}') RETURNING id`)
+    await rows(db, `UPDATE notes SET author_doubt = 'Is this said?' WHERE id = '${y}' RETURNING id`)
+    await rows(db, `UPDATE notes SET doubt_note = 'odd' WHERE id = '${z}' RETURNING id`)
+    expect(await names(db, { reading: 'unread' })).toEqual([a])
+    expect((await names(db, { reading: 'doubt' })).sort()).toEqual([b, c].sort())
+    // The page of doubtful items lists exactly what is in doubt, however much has not been read.
+    expect(unwrap(await library.listDoubtful(db, null, at(20))).map((h) => h.lemma).sort()).toEqual([b, c].sort())
+    expect((await list(db, {})).hits.filter((h) => h.unsure).map((h) => h.lemma)).toEqual([b])
+    const all = unwrap(await library.listCollections(db, null, at(20)))
+    expect([all.reduce((n, one) => n + one.unread, 0), all.reduce((n, one) => n + one.inDoubt, 0)]).toEqual([1, 2])
+  })
+
   it('REQ-027 lists by level, and leaves out what has none', async () => {
     const { db, seen } = await studied()
     await rows(db, 'UPDATE notes SET cefr = NULL RETURNING id')

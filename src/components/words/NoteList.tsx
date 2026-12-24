@@ -20,7 +20,8 @@ export function HitLine({ note, labels = true, now }: { note: NoteHit; labels?: 
       <span className="flex flex-wrap gap-x-3 type-data text-ink-muted">
         {now !== undefined && <span>{seenWords(note.seenAt, now)}</span>}
         {labels && note.doubtful && <span>doubtful</span>}
-        {labels && note.reviewStatus === 'needs-review' && <span>unchecked</span>}
+        {labels && note.unsure && !note.doubtful && <span>in doubt</span>}
+        {labels && note.reviewStatus === 'needs-review' && !note.unsure && <span>not read yet</span>}
         {note.cefr && <span>{note.cefr}</span>}
       </span>
     </>

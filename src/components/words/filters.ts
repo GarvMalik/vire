@@ -18,9 +18,11 @@ export const REGION_NAMES: Record<Region, string> = { british: 'British', americ
 export const TIER_NAMES: Record<Tier, string> = { 1: 'Very common', 2: 'Common', 3: 'Rare' }
 export const RUDENESS_NAMES: Record<Rudeness, string> = { none: 'Not rude', mild: 'Mildly rude', rude: 'Rude', offensive: 'Offensive, to know but not to say' }
 
-/** The chapters that fit, in the order asked for. Those never seen stay in the usual order, at the end. */
-export function fitting<C extends Standing & Pick<CollectionSummary, 'cefr'>>(chapters: readonly C[], { level, progress, order }: Filters): C[] {
-  const fit = chapters.filter((c) => (level === null || c.cefr?.startsWith(level)) && (progress === null || progressOf(c) === progress))
+/** The chapters that fit, by reading those that hold such an item, in the order asked for. Those never seen stay in the usual order, at the end. */
+export function fitting<C extends Standing & Pick<CollectionSummary, 'cefr' | 'unread' | 'inDoubt'>>(chapters: readonly C[], { level, progress, order, reading }: Filters): C[] {
+  const fit = chapters.filter(
+    (c) => (level === null || c.cefr?.startsWith(level)) && (progress === null || progressOf(c) === progress) && (reading === null || (reading === 'unread' ? c.unread : c.inDoubt) > 0),
+  )
   return order === 'seen' ? fit.sort((a, b) => (b.seenAt ?? 0) - (a.seenAt ?? 0)) : fit
 }
 

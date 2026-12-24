@@ -73,12 +73,16 @@ describe('REQ-026 the table of contents and reference cells', () => {
     expect(endings('Vie auto!')).toBe('Vie auto!')
   })
   it('groups Finnish chapters by domain in curriculum order', () => {
-    const chapter = (id: string, domain: CollectionSummary['domain']): CollectionSummary => ({ id, key: null, kind: 'chapter', track: 'fi', domain, title: id, cefr: null, started: false, settled: 0, total: 0, seenAt: null })
+    const chapter = (id: string, domain: CollectionSummary['domain']): CollectionSummary => ({ id, key: null, kind: 'chapter', track: 'fi', domain, title: id, cefr: null, started: false, settled: 0, total: 0, seenAt: null, unread: 0, inDoubt: 0 })
     expect(byDomain([chapter('b', 'object'), chapter('a', 'sounds'), { ...chapter('d', null), kind: 'deck' }]).map((g) => g.title)).toEqual(['Sounds and length', 'The object'])
   })
 })
 
 describe('REQ-022 honest words about checking', () => {
+  it('R7.2.4 says a person has read an item only where one has', () => {
+    expect(statusWords({ reviewStatus: 'reviewed', origin: 'supplied', track: 'fi', detail: { readBy: 'person' } })).toBe('Read by a person who speaks Finnish.')
+    expect(statusWords({ reviewStatus: 'reviewed', origin: 'supplied', track: 'fi', detail: {} })).toContain('No Finnish speaker has checked it.')
+  })
   it('never says a person has read a supplied item', () => {
     expect(statusWords({ reviewStatus: 'reviewed', origin: 'supplied', track: 'fi' })).toBe('Checked by a second AI reader. No Finnish speaker has checked it.')
     expect(statusWords({ reviewStatus: 'needs-review', origin: 'supplied', track: 'fi' })).toBe('No Finnish speaker has checked this yet. Treat it with some care.')

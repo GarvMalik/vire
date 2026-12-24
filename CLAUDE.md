@@ -1,6 +1,6 @@
 # Vire
 
-A personal, keyboard-first study app for one person: C1–C2 English precision, and Finnish from A1 to C2 in both standard (kirjakieli) and spoken (puhekieli) registers. It runs on the user's own machine, on local SQLite files.
+A personal, keyboard-first study app for one person: C1–C2 English precision, and Finnish in both standard (kirjakieli) and spoken (puhekieli) registers, strong through B1 with an introduction to B2 to C1. It runs on the user's own machine, on local SQLite files.
 
 ## Where things are decided
 
@@ -45,7 +45,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 11. **Pasted and fetched text is untrusted.** It goes to a model only as delimited data, with no tools, and nothing is saved until the user accepts it. AI SDK 7: `generateText` with `Output.object()`, never `generateObject` or `streamObject`.
 12. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device comes through a private HTTPS proxy, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.
 13. **Voikko is server-only.** It is GPL. None of it may reach the client bundle; `pnpm test:build` checks.
-14. **Written Finnish is checked by the analyser** before it ships. That proves a form exists, not that a sentence is natural, so uncertain sentences are `needs-review`. `read: yes` means that a second reader has read it.
+14. **Written Finnish is checked by the analyser** before it ships. That proves a form exists, not that a sentence is natural, so every new item is `needs-review` until `curriculum/reading-log.txt` has a **person** for it. An AI reading corrects, but does not lift it. Never write a `person` line that no person gave.
 15. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only. Spoken audio is made from spelled-out spoken Finnish. English is read in the accent of the item's `region`.
 16. **Never use OpenAI `tts-1`, `tts-1-hd` or `gpt-4o-mini-tts`.**
 17. **No streaks, points or praise.** Nothing may reward pressing Good.

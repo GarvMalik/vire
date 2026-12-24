@@ -3,8 +3,9 @@ import type { Currency } from '~/lib/shared/content'
 import { mentions } from '~/lib/shared/follow'
 import type { NoteView } from '~/lib/shared/library'
 
-/** No item has been read by a person who speaks the language, and none may seem to have been. */
-export function statusWords({ reviewStatus, origin, track }: Pick<NoteView, 'reviewStatus' | 'origin' | 'track'>): string {
+/** An item may not seem to have been read by a person who speaks the language unless one has (R7.2.4). */
+export function statusWords({ reviewStatus, origin, track, detail }: Pick<NoteView, 'reviewStatus' | 'origin' | 'track'> & { detail?: Pick<NoteView['detail'], 'readBy'> }): string {
+  if (detail?.readBy === 'person') return `Read by a person who speaks ${track === 'fi' ? 'Finnish' : 'English'}.`
   const reader = track === 'fi' ? 'No Finnish speaker has checked it.' : 'No person has checked it.'
   if (reviewStatus === 'needs-review') return `${reader.replace('checked it.', 'checked this yet.')} Treat it with some care.`
   return origin === 'user' ? 'Your own item.' : `Checked by a second AI reader. ${reader}`
