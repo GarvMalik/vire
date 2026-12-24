@@ -265,7 +265,9 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         continue
       }
       const wanted = Object.entries(answer.features)
-      const fits = analyse(form).some((a) => a.lemma === answer.lemma && wanted.every(([k, v]) => a.features[k] === v))
+      // With a possessive ending the basic form and the genitive are one form, *sykkeeni*, and the analyser names only the first.
+      const same = (a: Analysis, k: string, v: string) => a.features[k] === v || (k === 'SIJAMUOTO' && v === 'omanto' && a.features.POSSESSIVE !== undefined && a.features[k] === 'nimento')
+      const fits = analyse(form).some((a) => a.lemma === answer.lemma && wanted.every(([k, v]) => same(a, k, v)))
       if (!fits && !excepted(file, form)) add(file, path, `the analyser does not read this as ${answer.lemma} ${JSON.stringify(answer.features)}`, form)
     }
   }
@@ -348,7 +350,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       if (prompt.lang === 'fi') {
         // The sentence shown to be written out is speech, held against its pair in `registerCard`. So is one with a gap for a spoken word.
         check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' ? answer.register === 'standard' : answer.register === 'spoken'), heard)
-        check(file, `${path}.prompt.cue`, words(prompt.cue ?? ''), loose, heard)
+        // *tas…* is the beginning of the answer, not a word.
+        check(file, `${path}.prompt.cue`, words((prompt.cue ?? '').replace(/\p{L}+…/gu, '')), loose, heard)
       }
       if (answer.lang === 'fi') {
         for (const text of [answer.display, ...answer.accept]) check(file, `${path}.answer`, words(text), loose || answer.register === 'spoken', heard)

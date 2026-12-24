@@ -205,6 +205,19 @@ describe('the content check', () => {
     expect(run(asks('a chair'), false, pictures('a table')).text).toContain('there is no picture poyta that shows “a chair”')
   })
 
+  it('REQ-010 a genitive may have a possessive ending, which the analyser reads as the basic form', () => {
+    const accepts = (form: string) => run((f) => void Object.assign(first(f).cards[0]!.answer, { display: 'pöydän', accept: ['pöydän', form], features: { SIJAMUOTO: 'omanto', NUMBER: 'singular' } })).text
+    expect(accepts('pöytäni')).not.toContain('does not read this as')
+    expect(accepts('pöytä')).toContain('does not read this as')
+    expect(accepts('pöydälläni')).toContain('does not read this as')
+  })
+
+  it('REQ-010 a cue can give the first letters of the answer, and any other cue is a word', () => {
+    const cue = (text: string) => run((f) => void (first(f).cards[0]!.prompt.cue = text)).text
+    expect(cue('pöyd…')).not.toContain('prompt.cue')
+    expect(cue('pöyd')).toContain('prompt.cue')
+  })
+
   it('REQ-012 R7.2.2 a card that asks for a spoken form may stand in a spoken sentence', () => {
     const spoken = (register?: 'spoken') => (f: Fixture) => {
       const { answer, prompt } = first(f).cards[0]!

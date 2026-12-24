@@ -1363,7 +1363,7 @@
       "cefr": "A2.1",
       "gloss": "to ache (partitive body part + särkee)",
       "detail": {
-        "nuance": "Pain frame 2: aching pain uses partitive body part + 3rd sg *särkee* (*päätä särkee*, *hammasta särkee*).",
+        "nuance": "Pain frame 2: aching pain uses a body part in the partitive and *särkee*, in the *hän* form: (*päätä särkee*, *hammasta särkee*).",
         "spoken": "särkeä",
         "forms": [
           {
@@ -1377,10 +1377,10 @@
         ],
         "examples": [
           {
-            "standard": "Minulla särkee päätä koko illan.",
-            "spoken": "Mulla särkee päätä koko illan.",
+            "standard": "Minulla on särkenyt päätä koko illan.",
+            "spoken": "Mulla on särkeny päätä koko illan.",
             "regional": null,
-            "gloss": "My head is aching all evening."
+            "gloss": "My head has been aching all evening."
           }
         ],
         "strength": null,
@@ -1395,9 +1395,9 @@
           "prompt": {
             "lang": "fi",
             "instruction": "Type the missing form",
-            "text": "Minulla särkee ___ koko illan.",
+            "text": "Minulla on särkenyt ___ koko illan.",
             "cue": "pää",
-            "gloss": "My head is aching all evening."
+            "gloss": "My head has been aching all evening."
           },
           "answer": {
             "lang": "fi",
@@ -1432,10 +1432,10 @@
             },
             "examples": [
               {
-                "standard": "Minulla särkee päätä koko illan.",
-                "spoken": "Mulla särkee päätä koko illan.",
+                "standard": "Minulla on särkenyt päätä koko illan.",
+                "spoken": "Mulla on särkeny päätä koko illan.",
                 "regional": null,
-                "gloss": "My head is aching all evening."
+                "gloss": "My head has been aching all evening."
               }
             ]
           }
@@ -1475,10 +1475,10 @@
             },
             "examples": [
               {
-                "standard": "Minulla särkee päätä koko illan.",
-                "spoken": "Mulla särkee päätä koko illan.",
+                "standard": "Minulla on särkenyt päätä koko illan.",
+                "spoken": "Mulla on särkeny päätä koko illan.",
                 "regional": null,
-                "gloss": "My head is aching all evening."
+                "gloss": "My head has been aching all evening."
               }
             ]
           }
@@ -1497,7 +1497,7 @@
       "cefr": "A2.1",
       "gloss": "to hurt (illative body part + sattuu)",
       "detail": {
-        "nuance": "Pain frame 3: sharp or localized pain uses illative body part + 3rd sg *sattuu* (*jalkaan sattuu*, *vatsaan sattuu*).",
+        "nuance": "Pain frame 3: sharp or localised pain uses a body part in the illative and *sattuu*, in the *hän* form (*jalkaan sattuu*, *vatsaan sattuu*).",
         "spoken": "sattua",
         "forms": [
           {
@@ -1511,10 +1511,10 @@
         ],
         "examples": [
           {
-            "standard": "Minulla sattuu jalkaan kävellessä.",
-            "spoken": "Mulla sattuu jalkaan kävellessä.",
+            "standard": "Minua sattuu jalkaan kävellessä.",
+            "spoken": "Mua sattuu jalkaan kävellessä.",
             "regional": null,
-            "gloss": "My leg hurts when walking."
+            "gloss": "My leg hurts when I walk."
           }
         ],
         "strength": null,
@@ -1528,15 +1528,16 @@
           "prompt": {
             "lang": "fi",
             "instruction": "Type the missing form",
-            "text": "Minulla sattuu ___ kävellessä.",
+            "text": "Minua sattuu ___ kävellessä.",
             "cue": "jalka",
-            "gloss": "My leg hurts when walking."
+            "gloss": "My leg hurts when I walk."
           },
           "answer": {
             "lang": "fi",
             "display": "jalkaan",
             "accept": [
-              "jalkaan"
+              "jalkaan",
+              "jalkaani"
             ],
             "reject": [
               {
@@ -1565,10 +1566,10 @@
             },
             "examples": [
               {
-                "standard": "Minulla sattuu jalkaan kävellessä.",
-                "spoken": "Mulla sattuu jalkaan kävellessä.",
+                "standard": "Minua sattuu jalkaan kävellessä.",
+                "spoken": "Mua sattuu jalkaan kävellessä.",
                 "regional": null,
-                "gloss": "My leg hurts when walking."
+                "gloss": "My leg hurts when I walk."
               }
             ]
           }

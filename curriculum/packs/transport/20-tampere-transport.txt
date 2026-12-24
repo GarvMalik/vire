@@ -21,6 +21,7 @@ forms: genitive = opiskelija-alennuksen; partitive = opiskelija-alennusta; illat
 ex: Saako tällä kortilla opiskelija-alennusta? | Saaks tällä kortilla opiskelija-alennusta? | Can you get a student discount with this card?
 > typed | Saako tällä kortilla ___? | opiskelija-alennusta | opiskelija-alennus
 no: opiskelijaalennusta = When a compound meets two identical vowels, Finnish puts a hyphen between them: *opiskelija-alennusta*.
+no: opiskelija-alennuksen = Good Finnish too, for one particular discount. The card asks for the partitive: is there any discount at all?
 > listen | Which word is it? | opiskelija-alennus
 rule: Identical vowels across a compound join take a hyphen: *opiskelija-alennus*.
 vs: opiskelija-alennus | student discount | matkalippu | travel ticket
@@ -29,7 +30,7 @@ lang: en
 
 # lahijuna | lähijuna | word | noun | A2.1 | commuter train, local train
 picture: juna
-nuance: Short-distance regional trains such as the M and R lines linking Tampere with Nokia, Lempäälä, and Toijala.
+nuance: Short-distance regional trains such as those linking Tampere with Nokia, Lempäälä, and Toijala.
 forms: genitive = lähijunan; partitive = lähijunaa; illative = lähijunaan
 ex: Lähijuna Nokiaan lähtee raiteelta kolme. | Lähijuna Nokiaan lähtee raiteelta kolme. | The local train to Nokia leaves from track three.
 > typed | Menin ___ Lempäälään. | lähijunalla | lähijuna
@@ -45,9 +46,10 @@ lang: en
 picture: juna
 nuance: InterCity and Pendolino trains between Finnish cities, where you usually reserve a seat.
 forms: genitive = kaukojunan; partitive = kaukojunaa; illative = kaukojunaan
-ex: Kaukojuna Helsinkiin kestää alle kaksi tuntia. | Kaukojuna Helsinkiin kestää alle kaks tuntia. | The long-distance train to Helsinki takes under two hours.
+ex: Kaukojunalla Helsinkiin kestää alle kaksi tuntia. | Kaukojunalla Helsinkiin kestää alle kaks tuntia. | It takes under two hours to get to Helsinki by long-distance train.
 > typed | Varasin paikan ___. | kaukojunasta | kaukojuna
 no: kaukojunassa = Reserving a seat from a train uses *-sta* in Finnish: *varasin paikan kaukojunasta*.
+no: kaukojunaan = Good Finnish too: *varasin paikan junaan*. The card asks for the *-sta* form.
 ex: Varasin paikan kaukojunasta. | Mä varasin paikan kaukojunasta. | I reserved a seat on the long-distance train.
 > listen | Which word is it? | kaukojuna
 rule: *Kauko* (long-distance) + *juna* (train).
@@ -74,11 +76,11 @@ picture: polkupyora
 nuance: Literally ‘pedal wheel’. Everyday speech uses *pyörä* or *fillari*, while rules and signs write *polkupyörä*.
 forms: genitive = polkupyörän; partitive = polkupyörää; illative = polkupyörään
 ex: Polkupyörän valon pitää toimia pimeällä. | ~ Pyörän valon pitää toimia pimeällä. | A bicycle light has to work in the dark.
-> typed | Korjasin ___ renkaan itse. | polkupyörän | polkupyörä
+> typed | Korjasin ___ renkaan itse. | polkupyörän / polkupyöräni | polkupyörä
 no: polkupyörää = Possessive modifier (‘the bicycle’s tyre’) takes the genitive *polkupyörän*.
 ex: Korjasin polkupyörän renkaan itse. | ~ Mä korjasin pyörän renkaan itte. | I repaired the bicycle tyre myself.
 > listen | Which word is it? | polkupyörä
-rule: *Polku* (pedal) + *pyörä* (wheel).
+rule: *Polkea* (to pedal) + *pyörä* (wheel).
 vs: polkupyörä | bicycle | potkulauta | scooter
 options: polkupyörä; potkulauta; kävelytie
 lang: en
@@ -98,7 +100,7 @@ lang: en
 
 # kavelytie | kävelytie | word | noun | A2.1 | footpath, walkway
 nuance: A path for pedestrians, often separated from cars in Finnish suburbs and parks.
-forms: genitive = kävelytien; partitive = kävelytietä; illative = kävelytielle
+forms: genitive = kävelytien; partitive = kävelytietä; illative = kävelytiehen
 ex: Kävelytie kulkee järven rantaa pitkin. | Kävelytie kulkee järven rantaa pitkin. | The footpath runs along the lakeshore.
 > typed | Kävelimme rauhallista ___ pitkin. | kävelytietä | kävelytie
 no: kävelytieä = *Tie* is a monosyllabic stem that takes *-tä* in the partitive: *kävelytietä*.
@@ -111,7 +113,7 @@ lang: en
 
 # jalkakaytava | jalkakäytävä | word | noun | A2.2 | pavement, sidewalk
 nuance: The pedestrian strip along a street. Cycling is normally forbidden on a *jalkakäytävä* for adults.
-forms: genitive = jalkakäytävän; partitive = jalkakäytävää; illative = jalkakäytävälle
+forms: genitive = jalkakäytävän; partitive = jalkakäytävää; illative = jalkakäytävään
 ex: Jalkakäytävä on tänään erittäin liukas. | ~ Jalkakäytävä on tänään tosi liukas. | The pavement is very slippery today.
 > flip | Älä pyöräile jalkakäytävällä. | Do not cycle on the pavement.
 ex: Älä pyöräile jalkakäytävällä. | Älä pyöräile jalkakäytävällä. | Do not cycle on the pavement.
@@ -147,7 +149,7 @@ lang: en
 
 # pysakointialue | pysäköintialue | word | noun | A2.2 | car park, parking area
 nuance: Marked with the blue *P* sign. In everyday speech often *parkkipaikka*.
-forms: genitive = pysäköintialueen; partitive = pysäköintialuetta; illative = pysäköintialueelle
+forms: genitive = pysäköintialueen; partitive = pysäköintialuetta; illative = pysäköintialueeseen
 ex: Pysäköintialue on talon takana. | ~ Parkkipaikka on talon takana. | The parking area is behind the building.
 > typed | Jätin auton ___ reunalle. | pysäköintialueen | pysäköintialue
 no: pysäköintialuen = *Alue* is a *-e* noun, so its stem has a long *-ee-*: *pysäköintialueen*.
@@ -159,7 +161,7 @@ options: pysäköintialue; pysäköintikiekko; taksitolppa
 lang: en
 
 # pysakointikiekko | pysäköintikiekko | word | noun | B1.1 | parking disc
-nuance: Required behind the windscreen wherever a Finnish parking sign shows a clock symbol; set it to the next half-hour.
+nuance: Required where the plate under a Finnish parking sign shows the parking-disc symbol; you may set it to the next full or half hour after you arrive.
 forms: genitive = pysäköintikiekon; partitive = pysäköintikiekkoa; illative = pysäköintikiekkoon; gradation = kk : k
 ex: Muista laittaa pysäköintikiekko näkyville. | ~ Muista laittaa parkkikiekko näkyville. | Remember to put the parking disc on display.
 > typed | Laitoin ___ näkyville tuulilasiin. | pysäköintikiekon | pysäköintikiekko
@@ -173,7 +175,7 @@ lang: en
 
 # taksitolppa | taksitolppa | word | noun | A2.2 | taxi rank, taxi stand
 nuance: Literally ‘taxi post’, named after the roadside post where taxis queue outside stations and squares.
-forms: genitive = taksitolpan; partitive = taksitolppaa; illative = taksitolpalle; gradation = pp : p
+forms: genitive = taksitolpan; partitive = taksitolppaa; illative = taksitolppaan; gradation = pp : p
 ex: Taksitolppa on aivan aseman edessä. | Taksitolppa on ihan aseman edessä. | The taxi rank is right in front of the station.
 > typed | Odotimme autoa ___. | taksitolpalla | taksitolppa
 no: taksitolppalla = *pp* weakens to *p* before *-lla*: *taksitolpalla*.
@@ -186,7 +188,7 @@ lang: en
 
 # lahtoasema | lähtöasema | word | noun | B1.1 | departure station
 nuance: Used on ticket machines and journey planners alongside *määränpää* (destination).
-forms: genitive = lähtöaseman; partitive = lähtöasemaa; illative = lähtöasemalle
+forms: genitive = lähtöaseman; partitive = lähtöasemaa; illative = lähtöasemaan
 ex: Valitse ensin lähtöasema ja sitten määränpää. | Valitse eka lähtöasema ja sit määränpää. | Choose the departure station first and then the destination.
 > typed | Juna lähti ___ ajallaan. | lähtöasemalta | lähtöasema
 no: lähtöasemasta = Stations use the outer cases (*asemalla*, *asemalta*, *asemalle*).
@@ -201,7 +203,7 @@ lang: en
 nuance: Literally ‘the end of the aim’. Works for physical travel and also figuratively for goals.
 forms: genitive = määränpään; partitive = määränpäätä; illative = määränpäähän
 ex: Saavuimme määränpäähän myöhään illalla. | Me saavuttiin määränpäähän myöhään illalla. | We arrived at our destination late in the evening.
-> typed | Saavuimme ___ myöhään illalla. | määränpäähän | määränpää
+> typed | Saavuimme ___ myöhään illalla. | määränpäähän / määränpäähämme | määränpää
 no: määränpäälle = *Pää* takes the illative *-hän* after a long vowel: *määränpäähän*.
 is: sisatulento
 > listen | Which word is it? | määränpää

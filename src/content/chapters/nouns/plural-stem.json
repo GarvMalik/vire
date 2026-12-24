@@ -1239,7 +1239,7 @@
       "cefr": "A2.2",
       "gloss": "strawberry (long -a noun -> -oita)",
       "detail": {
-        "nuance": "Long nouns in *-kka/-kkä* drop *-a* for *-o-* in the weak plural stem: *mansikoita* (Type A KPT *kk→k*).",
+        "nuance": "Many long nouns in *-kka/-kkä* can change *-a* to *-o-* (*-ä* to *-ö-*) and weaken *kk* to *k*: *mansikoita*. *Mansikkoja* is good too.",
         "spoken": "mansikka",
         "forms": [
           {
@@ -1283,13 +1283,10 @@
             "lang": "fi",
             "display": "mansikoita",
             "accept": [
-              "mansikoita"
+              "mansikoita",
+              "mansikkoja"
             ],
             "reject": [
-              {
-                "text": "mansikkoja",
-                "reason": "Long three-syllable nouns in *-kka* take weak-grade *-oita* (*mansikoita*), not *-oja*."
-              },
               {
                 "text": "mansikkaita",
                 "reason": "Before plural *-i-*, *-a* rounds to *-o-* and *kk* weakens to *k*: *mansikoita*."
@@ -1302,7 +1299,7 @@
             },
             "form": "*mansikka*, plural partitive (*kk→k*, *-oita*)",
             "note": {
-              "text": "Three-syllable nouns ending in *-kka* form the plural partitive in weak-grade *-koita*: *mansikka : mansikoita*, *haarukka : haarukoita*.",
+              "text": "Many three-syllable nouns ending in *-kka* form the plural partitive in weak-grade *-koita*: *mansikka : mansikoita*, *haarukka : haarukoita*. *Mansikkoja* and *haarukkoja* are also standard.",
               "contrast": {
                 "a": "mansikka : mansikoita",
                 "aGloss": "long *-kka* noun",
@@ -1378,7 +1375,7 @@
       "cefr": "A2.2",
       "gloss": "teacher (-ja/-ma/-va -> -ia)",
       "detail": {
-        "nuance": "Long words ending in *-ja*, *-ma*, *-va* drop *-a* before plural *-i-* (*opettajia*, *asemia*), unlike *-kka/-la/-na/-ra* nouns.",
+        "nuance": "Many long words ending in *-ja*, *-ma* or *-va* drop *-a* before plural *-i-* (*opettajia*, *asemia*). Words in *-ija* are different: *lukijoita*.",
         "spoken": "opettaja",
         "forms": [
           {
@@ -1427,7 +1424,7 @@
             "reject": [
               {
                 "text": "opettajoita",
-                "reason": "Nouns in *-ja*, *-ma* and *-va* always drop *-a* and take *-ia/-iä*: *opettajia*, *asemia*."
+                "reason": "*Opettaja* drops its *-a* before the plural *-i-*: *opettajia*."
               },
               {
                 "text": "opettaja",
@@ -1441,7 +1438,7 @@
             },
             "form": "*opettaja*, plural partitive",
             "note": {
-              "text": "Long words ending in *-ja*, *-ma* or *-va* drop the final vowel before plural *-i-*: *opettajia*, *asemia*, *mukavia*.",
+              "text": "*Opettaja*, *asema* and *mukava* drop the final vowel before plural *-i-*: *opettajia*, *asemia*, *mukavia*. Words in *-ija* change it to *-o-* instead: *lukijoita*.",
               "contrast": {
                 "a": "opettaja : opettajia",
                 "aGloss": "*-ja* drops *-a*",
@@ -1474,7 +1471,7 @@
       "cefr": "B1.1",
       "gloss": "curls (noun -oita) vs curly (adjective -ia)",
       "detail": {
-        "nuance": "Classic Suomi 5 trap: *-la/-na/-ra* nouns take *-oita* (*kiharoita*, curls), while adjectives in *-ra/-la/-na* take *-ia* (*kiharia*, curly).",
+        "nuance": "A common trap: as a noun, ‘curls’, the usual form is *kiharoita*; as an adjective, ‘curly’, it is *kiharia*.",
         "spoken": null,
         "forms": [],
         "examples": [

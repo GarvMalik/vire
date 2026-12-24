@@ -4598,7 +4598,7 @@
             "reject": [
               {
                 "text": "mikä väri",
-                "reason": "*Mikä väri autosi on?* is English word order. A thing is *jonkin värinen*, ‘of some colour’."
+                "reason": "*Mikä väri autosi on?* copies the English question. A thing is *jonkin värinen*, ‘of some colour’."
               }
             ],
             "lemma": "minkävärinen",
@@ -6018,7 +6018,8 @@
             "lang": "fi",
             "display": "kaulaan",
             "accept": [
-              "kaulaan"
+              "kaulaan",
+              "kaulaasi"
             ],
             "reject": [
               {
@@ -6739,7 +6740,7 @@
             "reject": [
               {
                 "text": "yhdeksännessä",
-                "reason": "*Pysähtyä* takes the ‘into’ case: *kerrokseen*."
+                "reason": "The number has the case of its noun, and *kerrokseen* is the ‘into’ case."
               },
               {
                 "text": "yhdeksään",
@@ -7049,16 +7050,13 @@
             "display": "monesko",
             "accept": [
               "monesko",
+              "mones",
               "kuinka mones"
             ],
             "reject": [
               {
                 "text": "mikä",
                 "reason": "*Mikä päivä tänään on?* is a good question, and mostly answered with a weekday. The card asks for the number."
-              },
-              {
-                "text": "mones",
-                "reason": "Alone it does not ask. Say *monesko* or *kuinka mones*."
               },
               {
                 "text": "montako",
@@ -7068,8 +7066,7 @@
             "lemma": "mones",
             "features": {
               "SIJAMUOTO": "nimento",
-              "NUMBER": "singular",
-              "KYSYMYSLIITE": "true"
+              "NUMBER": "singular"
             },
             "form": "*mones*, basic form",
             "note": null,
@@ -7671,7 +7668,7 @@
             },
             "form": "*sadas*, genitive",
             "note": {
-              "text": "The full list of the ending: *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.",
+              "text": "Its forms go *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.",
               "contrast": null
             },
             "examples": [
@@ -8344,7 +8341,7 @@
             "examples": [
               {
                 "standard": "Hän esitteli tyttöystävänsä perheelleen.",
-                "spoken": "Se esitteli sen tyttöystävän perheelle.",
+                "spoken": "Se esitteli perheelle sen tyttöystävän.",
                 "reworded": true,
                 "regional": null,
                 "gloss": "He or she introduced his or her girlfriend to the family."
@@ -8384,10 +8381,10 @@
         ],
         "examples": [
           {
-            "standard": "Onko sinulla poikaystävää?",
-            "spoken": "Onks sulla poikaystävää?",
+            "standard": "Minulla ei ole poikaystävää.",
+            "spoken": "Mulla ei oo poikaystävää.",
             "regional": null,
-            "gloss": "Do you have a boyfriend?"
+            "gloss": "I don’t have a boyfriend."
           }
         ],
         "strength": null,
@@ -8401,9 +8398,9 @@
           "prompt": {
             "lang": "fi",
             "instruction": "Type the missing form",
-            "text": "Onko sinulla ___?",
+            "text": "Minulla ei ole ___.",
             "cue": "poikaystävä",
-            "gloss": "Do you have a boyfriend?"
+            "gloss": "I don’t have a boyfriend."
           },
           "answer": {
             "lang": "fi",
@@ -8414,11 +8411,11 @@
             "reject": [
               {
                 "text": "poikaystävän",
-                "reason": "What you may or may not have is in the partitive in a question like this."
+                "reason": "What you do not have is in the partitive."
               },
               {
                 "text": "poikaystävä",
-                "reason": "Good Finnish when you expect the answer yes. The open question has the partitive."
+                "reason": "After *ei ole* what is missing is in the partitive."
               }
             ],
             "lemma": "poikaystävä",
@@ -8430,10 +8427,10 @@
             "note": null,
             "examples": [
               {
-                "standard": "Onko sinulla poikaystävää?",
-                "spoken": "Onks sulla poikaystävää?",
+                "standard": "Minulla ei ole poikaystävää.",
+                "spoken": "Mulla ei oo poikaystävää.",
                 "regional": null,
-                "gloss": "Do you have a boyfriend?"
+                "gloss": "I don’t have a boyfriend."
               }
             ]
           }
@@ -8559,7 +8556,7 @@
       "cefr": "A2.1",
       "gloss": "flatmate",
       "detail": {
-        "nuance": "Everyday word, from *kämppä*, ‘digs, a flat’. On paper the person is a *kämppäkaveri* or *asuinkumppani*.",
+        "nuance": "Everyday word, from *kämppä*, ‘digs, a flat’. A *kämppäkaveri* is the same person in more words, and a form may say *asuinkumppani*.",
         "spoken": "kämppis",
         "forms": [
           {
@@ -9277,10 +9274,10 @@
         ],
         "examples": [
           {
-            "standard": "Metsässä tarvitset saappaat.",
-            "spoken": "Metsässä sä tarviit saappaat.",
+            "standard": "Laita saappaat jalkaan.",
+            "spoken": null,
             "regional": null,
-            "gloss": "You need boots in the forest."
+            "gloss": "Put your boots on."
           }
         ],
         "strength": null,
@@ -9295,9 +9292,9 @@
           "prompt": {
             "lang": "fi",
             "instruction": "Type the missing form",
-            "text": "Metsässä tarvitset ___.",
+            "text": "Laita ___ jalkaan.",
             "cue": "saapas",
-            "gloss": "You need boots in the forest."
+            "gloss": "Put your boots on."
           },
           "answer": {
             "lang": "fi",
@@ -9318,15 +9315,15 @@
             },
             "form": "*saapas*, basic form, plural",
             "note": {
-              "text": "*Saapas*, *saappaat*, like *rikas*, *rikkaat*: weak in the basic form, strong elsewhere.",
+              "text": "*Saapas*, *saappaat*, like *rikas*, *rikkaat*: weak in the basic form and in the partitive *saapasta*, strong before most other endings.",
               "contrast": null
             },
             "examples": [
               {
-                "standard": "Metsässä tarvitset saappaat.",
-                "spoken": "Metsässä sä tarviit saappaat.",
+                "standard": "Laita saappaat jalkaan.",
+                "spoken": null,
                 "regional": null,
-                "gloss": "You need boots in the forest."
+                "gloss": "Put your boots on."
               }
             ]
           }
@@ -9360,10 +9357,10 @@
             "note": null,
             "examples": [
               {
-                "standard": "Metsässä tarvitset saappaat.",
-                "spoken": "Metsässä sä tarviit saappaat.",
+                "standard": "Laita saappaat jalkaan.",
+                "spoken": null,
                 "regional": null,
-                "gloss": "You need boots in the forest."
+                "gloss": "Put your boots on."
               }
             ]
           }
@@ -10017,7 +10014,8 @@
             "lang": "fi",
             "display": "vapaa-ajalla",
             "accept": [
-              "vapaa-ajalla"
+              "vapaa-ajalla",
+              "vapaa-ajallasi"
             ],
             "reject": [
               {
@@ -10251,7 +10249,7 @@
             "reject": [
               {
                 "text": "kokaan",
-                "reason": "In type 4 the basic form is weak and the rest is strong: *kokata*, *kokkaan*."
+                "reason": "In type 4 the basic form is weak and the present is strong: *kokata*, *kokkaan*."
               }
             ],
             "lemma": "kokata",
@@ -11785,7 +11783,7 @@
             "lang": "fi",
             "instruction": "Type the missing form",
             "text": "Onneksi vamma ei ollut ___.",
-            "cue": "v…",
+            "cue": "vak…",
             "gloss": "Luckily the injury wasn’t serious."
           },
           "answer": {
@@ -11897,7 +11895,7 @@
             "lang": "fi",
             "instruction": "Type the missing form",
             "text": "Kylässä on ___ vanha kirkko.",
-            "cue": "k…",
+            "cue": "kom…",
             "gloss": "There’s a grand old church in the village."
           },
           "answer": {
@@ -13017,7 +13015,7 @@
             "instruction": "Type the missing form",
             "text": "Hänestä tuli iltaa kohden ___.",
             "cue": "p…",
-            "gloss": "He or she got more talkative towards the evening."
+            "gloss": "He or she became quite talkative as the evening went on."
           },
           "answer": {
             "lang": "fi",
@@ -13043,7 +13041,7 @@
                 "standard": "Hänestä tuli iltaa kohden puhelias.",
                 "spoken": "Siitä tuli iltaa kohden puhelias.",
                 "regional": null,
-                "gloss": "He or she got more talkative towards the evening."
+                "gloss": "He or she became quite talkative as the evening went on."
               }
             ]
           }
@@ -13241,7 +13239,7 @@
             "lang": "fi",
             "instruction": "Type the missing form",
             "text": "En ole kovin ___ aamuisin.",
-            "cue": "s…",
+            "cue": "so…",
             "gloss": "I’m not very sociable in the mornings."
           },
           "answer": {
@@ -13709,7 +13707,7 @@
             "reject": [
               {
                 "text": "laiha",
-                "reason": "Coffee is a substance, so the adjective after *oli* is in the partitive."
+                "reason": "Also heard of one particular cup. Of coffee as a substance, the adjective after *oli* is in the partitive."
               }
             ],
             "lemma": "laiha",
@@ -14275,7 +14273,7 @@
             },
             "form": "*epärehellinen*, partitive",
             "note": {
-              "text": "*On* and an adjective about an action: the partitive, *on epärehellistä valehdella*.",
+              "text": "*On* and an adjective about an action often has the partitive: *on epärehellistä valehdella*. Some common ones stay in the basic form: *on hyvä tietää*, *on vaikea sanoa*.",
               "contrast": null
             },
             "examples": [

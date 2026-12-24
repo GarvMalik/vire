@@ -2017,7 +2017,8 @@
             "lang": "fi",
             "display": "kolmioon",
             "accept": [
-              "kolmioon"
+              "kolmioon",
+              "kolmioomme"
             ],
             "reject": [
               {
@@ -3514,6 +3515,10 @@
               {
                 "text": "keittokomeron",
                 "reason": "In an existential sentence with a countable singular noun, the subject stays in the nominative."
+              },
+              {
+                "text": "keittonurkkaus",
+                "reason": "Good Finnish for a kitchenette too. The card asks for *keittokomero*."
               }
             ],
             "lemma": "keittokomero",
@@ -3639,6 +3644,10 @@
               {
                 "text": "vesimaksun",
                 "reason": "*Vesimaksu* is the subject of *kuuluuko*, so it stays in the nominative."
+              },
+              {
+                "text": "vesi",
+                "reason": "Good Finnish: *Kuuluuko vesi vuokraan?* The card asks for the charge, *vesimaksu*."
               }
             ],
             "lemma": "vesimaksu",
@@ -3759,7 +3768,8 @@
             "lang": "fi",
             "display": "pyörävarastoon",
             "accept": [
-              "pyörävarastoon"
+              "pyörävarastoon",
+              "pyörävarastoomme"
             ],
             "reject": [
               {
@@ -3889,7 +3899,8 @@
             "lang": "fi",
             "display": "varastokopissa",
             "accept": [
-              "varastokopissa"
+              "varastokopissa",
+              "varastokopissamme"
             ],
             "reject": [
               {
@@ -6601,7 +6612,8 @@
             "lang": "fi",
             "display": "vuokravakuuden",
             "accept": [
-              "vuokravakuuden"
+              "vuokravakuuden",
+              "vuokravakuuteni"
             ],
             "reject": [
               {
@@ -6731,7 +6743,7 @@
             "reject": [
               {
                 "text": "huoltoyhtiölle",
-                "reason": "Both *-lle* and *-ön* occur, though calling a company or office is commonly *huoltoyhtiöön*."
+                "reason": "Good Finnish too: you can ring *huoltoyhtiölle*. The card asks for the illative, *huoltoyhtiöön*."
               }
             ],
             "lemma": "huoltoyhtiö",
@@ -6981,7 +6993,8 @@
             "lang": "fi",
             "display": "kellarikomerosta",
             "accept": [
-              "kellarikomerosta"
+              "kellarikomerosta",
+              "kellarikomerostani"
             ],
             "reject": [
               {

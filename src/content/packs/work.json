@@ -2605,7 +2605,7 @@
       "cefr": "A2.2",
       "gloss": "academic term, semester",
       "detail": {
-        "nuance": "Divided into *syyslukukausi* (autumn term) and *kevätlukukausi* (spring term). Declines like *vuosi* and *kausi*.",
+        "nuance": "Divided into *syyslukukausi* (autumn term) and *kevätlukukausi* (spring term). Declines like *vuosi*: *lukukauden*, *lukukautta*.",
         "spoken": "lukukausi",
         "forms": [
           {
@@ -2732,7 +2732,7 @@
       "cefr": "A2.2",
       "gloss": "to register, sign up, enrol",
       "detail": {
-        "nuance": "Used for courses, exams, events, and annual university attendance (*ilmoittautua läsnä olevaksi*). Governs the illative (*mihin*).",
+        "nuance": "Used for courses, exams, events, and annual university attendance (*ilmoittautua läsnä olevaksi*). Takes a where-to case (*mihin*): *kurssille*, *tenttiin*.",
         "spoken": "ilmoittautua",
         "forms": [
           {
@@ -5213,7 +5213,7 @@
       "cefr": "B1.1",
       "gloss": "major subject",
       "detail": {
-        "nuance": "Notice the triple *ä* cannot appear in Finnish spelling without a hyphen; standard spelling is *pääaine* (two *ä*s then *a*). Contrasts with *sivuaine*.",
+        "nuance": "Written as one word, with no hyphen: the vowels that meet, *ä* and *a*, are different. Contrasts with *sivuaine*.",
         "spoken": "pääaine",
         "forms": [
           {
@@ -5256,7 +5256,8 @@
             "lang": "fi",
             "display": "pääaineeksi",
             "accept": [
-              "pääaineeksi"
+              "pääaineeksi",
+              "pääaineekseni"
             ],
             "reject": [
               {
@@ -5381,7 +5382,8 @@
             "lang": "fi",
             "display": "sivuaineeksi",
             "accept": [
-              "sivuaineeksi"
+              "sivuaineeksi",
+              "sivuaineekseni"
             ],
             "reject": [
               {
@@ -5511,7 +5513,7 @@
             "reject": [
               {
                 "text": "opintolainan",
-                "reason": "Drawing an unspecified amount of loan money takes the partitive *opintolainaa*."
+                "reason": "Good Finnish for taking out one particular loan. The card means drawing loan money in general: *opintolainaa*."
               }
             ],
             "lemma": "opintolaina",
@@ -5885,7 +5887,8 @@
             "lang": "fi",
             "display": "harjoitustyön",
             "accept": [
-              "harjoitustyön"
+              "harjoitustyön",
+              "harjoitustyömme"
             ],
             "reject": [
               {
@@ -6016,6 +6019,10 @@
               {
                 "text": "palautuspäivän",
                 "reason": "Here *palautuspäivä* is the subject of *siirtyi*, so it stays in the nominative."
+              },
+              {
+                "text": "määräaika",
+                "reason": "A good word for a deadline too. The card asks for *palautuspäivä*."
               }
             ],
             "lemma": "palautuspäivä",
@@ -6135,7 +6142,8 @@
             "lang": "fi",
             "display": "ohjaajalle",
             "accept": [
-              "ohjaajalle"
+              "ohjaajalle",
+              "ohjaajalleni"
             ],
             "reject": [
               {
@@ -8232,7 +8240,8 @@
             "lang": "fi",
             "display": "diplomityön",
             "accept": [
-              "diplomityön"
+              "diplomityön",
+              "diplomityönsä"
             ],
             "reject": [
               {
@@ -8693,7 +8702,8 @@
             "lang": "fi",
             "display": "väitöskirjaa",
             "accept": [
-              "väitöskirjaa"
+              "väitöskirjaa",
+              "väitöskirjaansa"
             ],
             "reject": [
               {

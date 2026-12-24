@@ -25,9 +25,9 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 ## Current state (checked 2026-12-24)
 
 - Phases 0 to 6.6 are on `main`. Phase 6 was checked and its serious defects were fixed, then merged from `feat/v0.3.0-upgrade` at the user's request on 2026-12-24.
-- Phase 7.1 is built on `main`, one commit for each part. Phases 7.2 to 7.5 are not started, and each needs the user's `APPROVE PHASE 7.X` (`docs/PHASE_7_BRIEF.md`).
+- Phases 7.1 and 7.2 are built on `main`, one commit for each part. Themed words (part F of `docs/PHASE_7_2_PLAN.md`) were not approved. Phases 7.3 to 7.5 are not started, and each needs the user's `APPROVE PHASE 7.X` (`docs/PHASE_7_BRIEF.md`).
 - The version is stated in `package.json` only.
-- The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
+- The course holds 74 chapters, 18 packs, 2,125 items and 3,541 cards, 164 of them listening cards.
 - The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error, the study epochs mixed up by an import, the jumping early gaps, and cards that kept an edited item's old text (`src/lib/shared/follow.ts`). The rest of its P1 to P3 list is open.
 
 ## Rules that always hold

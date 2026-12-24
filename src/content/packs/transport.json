@@ -1627,7 +1627,7 @@
       "cefr": "A2.1",
       "gloss": "commuter train, local train",
       "detail": {
-        "nuance": "Short-distance regional trains such as the M and R lines linking Tampere with Nokia, Lempäälä, and Toijala.",
+        "nuance": "Short-distance regional trains such as those linking Tampere with Nokia, Lempäälä, and Toijala.",
         "spoken": "lähijuna",
         "forms": [
           {
@@ -1927,7 +1927,8 @@
             "lang": "fi",
             "display": "polkupyörän",
             "accept": [
-              "polkupyörän"
+              "polkupyörän",
+              "polkupyöräni"
             ],
             "reject": [
               {
@@ -1978,7 +1979,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Polku* (pedal) + *pyörä* (wheel).",
+              "text": "*Polkea* (to pedal) + *pyörä* (wheel).",
               "contrast": {
                 "a": "polkupyörä",
                 "aGloss": "bicycle",
@@ -2024,7 +2025,7 @@
           },
           {
             "label": "illative",
-            "form": "kävelytielle"
+            "form": "kävelytiehen"
           }
         ],
         "examples": [
@@ -4345,6 +4346,10 @@
               {
                 "text": "opiskelijaalennusta",
                 "reason": "When a compound meets two identical vowels, Finnish puts a hyphen between them: *opiskelija-alennusta*."
+              },
+              {
+                "text": "opiskelija-alennuksen",
+                "reason": "Good Finnish too, for one particular discount. The card asks for the partitive: is there any discount at all?"
               }
             ],
             "lemma": "opiskelija-alennus",
@@ -4439,10 +4444,10 @@
         ],
         "examples": [
           {
-            "standard": "Kaukojuna Helsinkiin kestää alle kaksi tuntia.",
-            "spoken": "Kaukojuna Helsinkiin kestää alle kaks tuntia.",
+            "standard": "Kaukojunalla Helsinkiin kestää alle kaksi tuntia.",
+            "spoken": "Kaukojunalla Helsinkiin kestää alle kaks tuntia.",
             "regional": null,
-            "gloss": "The long-distance train to Helsinki takes under two hours."
+            "gloss": "It takes under two hours to get to Helsinki by long-distance train."
           }
         ],
         "strength": null,
@@ -4471,6 +4476,10 @@
               {
                 "text": "kaukojunassa",
                 "reason": "Reserving a seat from a train uses *-sta* in Finnish: *varasin paikan kaukojunasta*."
+              },
+              {
+                "text": "kaukojunaan",
+                "reason": "Good Finnish too: *varasin paikan junaan*. The card asks for the *-sta* form."
               }
             ],
             "lemma": "kaukojuna",
@@ -4525,10 +4534,10 @@
             },
             "examples": [
               {
-                "standard": "Kaukojuna Helsinkiin kestää alle kaksi tuntia.",
-                "spoken": "Kaukojuna Helsinkiin kestää alle kaks tuntia.",
+                "standard": "Kaukojunalla Helsinkiin kestää alle kaksi tuntia.",
+                "spoken": "Kaukojunalla Helsinkiin kestää alle kaks tuntia.",
                 "regional": null,
-                "gloss": "The long-distance train to Helsinki takes under two hours."
+                "gloss": "It takes under two hours to get to Helsinki by long-distance train."
               }
             ]
           }
@@ -4689,7 +4698,7 @@
           },
           {
             "label": "illative",
-            "form": "jalkakäytävälle"
+            "form": "jalkakäytävään"
           }
         ],
         "examples": [
@@ -4808,7 +4817,7 @@
           },
           {
             "label": "illative",
-            "form": "pysäköintialueelle"
+            "form": "pysäköintialueeseen"
           }
         ],
         "examples": [
@@ -4936,7 +4945,7 @@
           },
           {
             "label": "illative",
-            "form": "taksitolpalle"
+            "form": "taksitolppaan"
           },
           {
             "label": "gradation",
@@ -7434,7 +7443,7 @@
       "cefr": "B1.1",
       "gloss": "parking disc",
       "detail": {
-        "nuance": "Required behind the windscreen wherever a Finnish parking sign shows a clock symbol; set it to the next half-hour.",
+        "nuance": "Required where the plate under a Finnish parking sign shows the parking-disc symbol; you may set it to the next full or half hour after you arrive.",
         "spoken": "pysäköintikiekko",
         "forms": [
           {
@@ -7579,7 +7588,7 @@
           },
           {
             "label": "illative",
-            "form": "lähtöasemalle"
+            "form": "lähtöasemaan"
           }
         ],
         "examples": [
@@ -7734,7 +7743,8 @@
             "lang": "fi",
             "display": "määränpäähän",
             "accept": [
-              "määränpäähän"
+              "määränpäähän",
+              "määränpäähämme"
             ],
             "reject": [
               {

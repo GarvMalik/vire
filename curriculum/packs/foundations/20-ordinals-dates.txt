@@ -69,7 +69,7 @@ spoken: yheksäs
 forms: genitive = yhdeksännen; partitive = yhdeksättä; illative = yhdeksänteen
 ex: Hissi pysähtyi yhdeksänteen kerrokseen. | Hissi pysähty yheksänteen kerrokseen. | The lift stopped at the ninth floor.
 > typed | Hissi pysähtyi ___ kerrokseen. | yhdeksänteen | yhdeksäs
-no: yhdeksännessä = *Pysähtyä* takes the ‘into’ case: *kerrokseen*.
+no: yhdeksännessä = The number has the case of its noun, and *kerrokseen* is the ‘into’ case.
 no: yhdeksään = This is the illative of *yhdeksän*, ‘nine’.
 rule: The illative is strong, *yhdeksänteen*, and the other cases of place are weak, *yhdeksännessä*.
 
@@ -111,15 +111,15 @@ forms: genitive = sadannen; partitive = sadatta
 ex: Sanon tämän nyt sadannen kerran. | Mä sanon tän nyt sadannen kerran. | I’m saying this for the hundredth time.
 > typed | Sanon tämän nyt ___ kerran. | sadannen | sadas
 no: sadan = This is the genitive of *sata*, ‘a hundred’.
-rule: The full list of the ending: *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.
+rule: Its forms go *sadas*, *sadannen*, *sadatta*. *Tuhannes* works the same way.
 
 # monesko | monesko | word | pronoun | A1.3 | which, in an order (answered with first, second …)
 nuance: Asks for an ordinal. English has no single word for it. *Kuinka mones* is the same question.
 ex: Monesko päivä tänään on? | - | What’s the date today?
-> typed | ___ päivä tänään on? | monesko / kuinka mones | m…
+> typed | ___ päivä tänään on? | monesko / mones / kuinka mones | m…
+features: SIJAMUOTO=nimento NUMBER=singular
 lemma: mones
 no: mikä = *Mikä päivä tänään on?* is a good question, and mostly answered with a weekday. The card asks for the number.
-no: mones = Alone it does not ask. Say *monesko* or *kuinka mones*.
 no: montako = This is ‘how many’.
 > flip | Moneskohan kerros tämä on? | I wonder which floor this is.
 ex: Moneskohan kerros tämä on? | Moneskohan kerros tää on? | I wonder which floor this is.

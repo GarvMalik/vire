@@ -2,7 +2,7 @@
 
 A keyboard-first study app for one person: precise English at C1 to C2, and Finnish, both standard (*kirjakieli*) and spoken (*puhekieli*). The Finnish course is strong from A1 through B1 and introduces B2 to C1. It runs on your own Mac and keeps everything in one file there. No account is needed, and no network unless you use an AI service, a cloud voice or a link.
 
-It comes with 74 Finnish grammar chapters, nine Finnish word packs and seven English packs: precise English at C1 to C2, idioms, C1 phrases, British, American and Gen Z slang, and rare finds.
+It comes with 74 Finnish grammar chapters, eleven Finnish packs, among them the basic words and short everyday conversations, and seven English packs: precise English at C1 to C2, idioms, C1 phrases, British, American and Gen Z slang, and rare finds.
 
 ## Start
 

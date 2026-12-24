@@ -150,7 +150,7 @@ rule: *Yli* counts from the hour that has passed, and *vaille* to the hour that 
 vs: vartin yli kolme | 3.15 | varttia vaille kolme | 2.45
 instruction: Type the time in words
 form: *vartin yli* and the hour
-> typed | Kello on ___. | varttia vaille neljä / viittätoista vaille neljä / kolme neljäkymmentäviisi | 3.45 | It’s a quarter to four.
+> typed | Kello on ___. | varttia vaille neljä / viittätoista vaille neljä / viisitoista vaille neljä / kolme neljäkymmentäviisi | 3.45 | It’s a quarter to four.
 no: varttia yli neljä = This is 4.15.
 no: varttia vaille kolme = This is 2.45. *Vaille* names the hour that is coming.
 rule: *Vaille* goes with the partitive: *varttia vaille*, *viittä vaille*.
@@ -162,7 +162,7 @@ ex: Kello on varttia vaille neljä. | - | It’s a quarter to four.
 # tasan | tasan | word | adverb | A2.1 | exactly, on the dot
 nuance: With times, sums and measures. It also means ‘evenly’: *jaetaan tasan*, ‘let’s split it equally’.
 ex: Juna lähtee tasan kahdeksalta. | Juna lähtee tasan kaheksalta. | The train leaves at eight on the dot.
-> typed | Juna lähtee ___ kahdeksalta. | tasan | t… | The train leaves at eight on the dot.
+> typed | Juna lähtee ___ kahdeksalta. | tasan | tas… | The train leaves at eight on the dot.
 no: tasaisesti = This is ‘evenly’, ‘steadily’.
 lemma: tasan
 > flip | Jaetaan lasku tasan. | Let’s split the bill equally.

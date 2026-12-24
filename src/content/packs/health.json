@@ -1735,7 +1735,7 @@
       "cefr": "A2.1",
       "gloss": "health centre",
       "detail": {
-        "nuance": "The older and still widely used word alongside *terveysasema* for a municipal public health centre.",
+        "nuance": "The older and still widely used word alongside *terveysasema* for a public health centre.",
         "spoken": "terveyskeskus",
         "forms": [
           {
@@ -1784,6 +1784,10 @@
               {
                 "text": "terveyskeskuseen",
                 "reason": "*Keskus* belongs to the *-us/-ukse-* type: *terveyskeskukseen*."
+              },
+              {
+                "text": "terveyskeskukselle",
+                "reason": "Also said when you ring a place. The card asks for the illative, *terveyskeskukseen*."
               }
             ],
             "lemma": "terveyskeskus",
@@ -2037,7 +2041,7 @@
             "reject": [
               {
                 "text": "kurkkukipu",
-                "reason": "Pain as an ongoing mass uses the partitive *kurkkukipua*."
+                "reason": "Possible Finnish, but the usual way to report a symptom you have had for a while is the partitive, *kurkkukipua*."
               }
             ],
             "lemma": "kurkkukipu",
@@ -2244,7 +2248,7 @@
       "cefr": "A2.1",
       "gloss": "toothache",
       "detail": {
-        "nuance": "A classic reason to call the municipal dental clinic (*hammashoitola*).",
+        "nuance": "A classic reason to call the public dental clinic (*hammashoitola*).",
         "spoken": "hammassärky",
         "forms": [
           {
@@ -2553,7 +2557,7 @@
             "reject": [
               {
                 "text": "allergiaa",
-                "reason": "With an adjective naming a specific condition (*paha allergia*), the nominative is standard."
+                "reason": "*Paha* is in the basic form, and the noun after it takes the same form: *paha allergia*."
               }
             ],
             "lemma": "allergia",
@@ -2598,7 +2602,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "First-syllable stress and short *l* distinguish *allergia* in Finnish speech.",
+              "text": "The stress is on the first syllable and the double *ll* is held.",
               "contrast": {
                 "a": "allergia",
                 "aGloss": "allergy",
@@ -4147,7 +4151,7 @@
             "reject": [
               {
                 "text": "kipulääkkeen",
-                "reason": "Taking an unspecified amount of medicine takes the partitive *kipulääkettä*."
+                "reason": "Good Finnish for one dose, ‘a painkiller’. The card asks for an unspecified amount, ‘painkillers’: *kipulääkettä*."
               }
             ],
             "lemma": "kipulääke",
@@ -4192,7 +4196,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kipu* (pain) + *lääke* (medicine); *-e* nouns double *k* in the stem (*kipulääkkee-*).",
+              "text": "*Kipu* (pain) + *lääke* (medicine); *lääke* has *kk* in its inflected stem (*kipulääkkee-*).",
               "contrast": {
                 "a": "kipulääke",
                 "aGloss": "painkiller",
@@ -4401,7 +4405,7 @@
             "reject": [
               {
                 "text": "kuumemittarin",
-                "reason": "Wait: in an open question asking whether you have seen it anywhere, the partitive *kuumemittaria* is idiomatic."
+                "reason": "Good Finnish in *Oletko nähnyt kuumemittarin?* With *missään*, ‘anywhere’, the partitive *kuumemittaria* is usual."
               }
             ],
             "lemma": "kuumemittari",
@@ -6809,7 +6813,8 @@
             "lang": "fi",
             "display": "lääkekuurin",
             "accept": [
-              "lääkekuurin"
+              "lääkekuurin",
+              "lääkekuurini"
             ],
             "reject": [
               {
@@ -7016,7 +7021,7 @@
       "cefr": "B1.1",
       "gloss": "physiotherapy",
       "detail": {
-        "nuance": "Often prescribed for back, neck, or joint injuries after a visit to the occupational or municipal doctor.",
+        "nuance": "Often prescribed for back, neck, or joint injuries after a visit to an occupational health or health centre doctor.",
         "spoken": "fysioterapia",
         "forms": [
           {
@@ -7309,7 +7314,8 @@
             "lang": "fi",
             "display": "hengitystä",
             "accept": [
-              "hengitystä"
+              "hengitystä",
+              "hengitystäni"
             ],
             "reject": [
               {
@@ -7438,7 +7444,8 @@
             "lang": "fi",
             "display": "sykkeen",
             "accept": [
-              "sykkeen"
+              "sykkeen",
+              "sykkeeni"
             ],
             "reject": [
               {
@@ -7562,7 +7569,7 @@
             "instruction": "Type the missing form",
             "text": "Menen lääkärin ___ kello kymmenen.",
             "cue": "vastaanotto",
-            "gloss": "I am going to the doctor’s appointment at ten o’clock."
+            "gloss": "I’m going to see the doctor at ten o’clock."
           },
           "answer": {
             "lang": "fi",
@@ -7589,7 +7596,7 @@
                 "spoken": "Mä meen lääkärin vastaanotolle kymmeneltä.",
                 "reworded": true,
                 "regional": null,
-                "gloss": "I am going to the doctor’s appointment at ten o’clock."
+                "gloss": "I’m going to see the doctor at ten o’clock."
               }
             ]
           }
@@ -8448,7 +8455,8 @@
             "lang": "fi",
             "display": "kuntoutuksen",
             "accept": [
-              "kuntoutuksen"
+              "kuntoutuksen",
+              "kuntoutuksensa"
             ],
             "reject": [
               {

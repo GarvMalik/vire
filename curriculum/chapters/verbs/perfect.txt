@@ -151,21 +151,21 @@ form: *olla*, *-nut* participle
 lemma: ollut
 
 # evidential-lunta | sataa | concept | - | A2.2 | inferential perfect (on satanut) vs eyewitness past (satoi)
-nuance: Finnish uses the perfect for a past event you did not witness yourself but infer from present evidence (*Oho, maassa on lunta. Yöllä on satanut.*).
+nuance: Finnish often uses the perfect for a past event you did not witness yourself but infer from present evidence (*Oho, maassa on lunta. Yöllä on satanut.*).
 ex: Oho, maassa on lunta: yöllä on satanut lunta. | Oho, maassa on lunta: yöllä on satanu lunta. | Oh, there is snow on the ground: it must have snowed during the night.
 > decide | You wake up, look outside and see fresh snow you did not see falling. Which tense fits? | Yöllä on satanut lunta.
-rule: When you infer a past event from visible traces rather than direct memory, Finnish uses the evidential perfect (*on satanut*), not simple past (*satoi*).
-vs: Yöllä on satanut lunta. | Inferred from traces | Yöllä satoi lunta. | Witnessed directly
-options: Yöllä on satanut lunta.; Yöllä satoi lunta.; Yöllä sataa lunta.
+rule: When you infer a past event from what you see now, the perfect fits well: *on satanut*. It shows that the result is in front of you.
+vs: Yöllä on satanut lunta. | Inferred from traces | Yöllä satoi lunta. | Told as a plain past event
+options: Yöllä on satanut lunta.; Yöllä sataisi lunta.; Yöllä sataa lunta.
 instruction: Choose the evidential form
 lang: en
 
 # evidential-kaynyt | käydä | concept | - | B1.1 | someone has evidently been here
 nuance: Evidential perfect often pairs with *näköjään* or *varmaan* when deducing an unwitnessed visit or action.
-ex: Pöydällä on kirje: täällä on käynyt joku. | Pöydällä on kirje: tääl on käyny joku. | There is a letter on the table: someone has evidently been here.
+ex: Pöydällä on kirje: täällä on käynyt joku. | Pöydällä on kirje: täällä on käyny joku. | There is a letter on the table: someone has evidently been here.
 > typed | Pöydällä on kirje: täällä on ___ joku. | käynyt | käydä
-no: kävi = With present evidence (*pöydällä on kirje*) for an unwitnessed event, use the perfect (*on käynyt*).
-no: käy = Present tense does not describe an event that already left a trace.
+no: kävi = *Kävi* cannot follow *on*. After *on* comes the participle: *on käynyt*.
+no: käy = *Käy* is the present tense and cannot follow *on*. The participle is needed.
 rule: Deductions from physical evidence use the perfect (*on käynyt*, *on unohtanut*), even when the action happened at a past time.
 vs: Täällä on käynyt joku. | Deduced from a clue | Täällä kävi joku eilen. | Direct report
 form: *käydä*, past active participle (evidential perfect)

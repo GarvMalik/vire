@@ -1139,7 +1139,7 @@
       "cefr": "A2.2",
       "gloss": "inferential perfect (on satanut) vs eyewitness past (satoi)",
       "detail": {
-        "nuance": "Finnish uses the perfect for a past event you did not witness yourself but infer from present evidence (*Oho, maassa on lunta. Yöllä on satanut.*).",
+        "nuance": "Finnish often uses the perfect for a past event you did not witness yourself but infer from present evidence (*Oho, maassa on lunta. Yöllä on satanut.*).",
         "spoken": null,
         "forms": [],
         "examples": [
@@ -1166,7 +1166,7 @@
             "gloss": null,
             "options": [
               "Yöllä on satanut lunta.",
-              "Yöllä satoi lunta.",
+              "Yöllä sataisi lunta.",
               "Yöllä sataa lunta."
             ]
           },
@@ -1181,12 +1181,12 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "When you infer a past event from visible traces rather than direct memory, Finnish uses the evidential perfect (*on satanut*), not simple past (*satoi*).",
+              "text": "When you infer a past event from what you see now, the perfect fits well: *on satanut*. It shows that the result is in front of you.",
               "contrast": {
                 "a": "Yöllä on satanut lunta.",
                 "aGloss": "Inferred from traces",
                 "b": "Yöllä satoi lunta.",
-                "bGloss": "Witnessed directly"
+                "bGloss": "Told as a plain past event"
               }
             },
             "examples": [
@@ -1219,7 +1219,7 @@
         "examples": [
           {
             "standard": "Pöydällä on kirje: täällä on käynyt joku.",
-            "spoken": "Pöydällä on kirje: tääl on käyny joku.",
+            "spoken": "Pöydällä on kirje: täällä on käyny joku.",
             "regional": null,
             "gloss": "There is a letter on the table: someone has evidently been here."
           }
@@ -1248,11 +1248,11 @@
             "reject": [
               {
                 "text": "kävi",
-                "reason": "With present evidence (*pöydällä on kirje*) for an unwitnessed event, use the perfect (*on käynyt*)."
+                "reason": "*Kävi* cannot follow *on*. After *on* comes the participle: *on käynyt*."
               },
               {
                 "text": "käy",
-                "reason": "Present tense does not describe an event that already left a trace."
+                "reason": "*Käy* is the present tense and cannot follow *on*. The participle is needed."
               }
             ],
             "lemma": "käynyt",
@@ -1274,7 +1274,7 @@
             "examples": [
               {
                 "standard": "Pöydällä on kirje: täällä on käynyt joku.",
-                "spoken": "Pöydällä on kirje: tääl on käyny joku.",
+                "spoken": "Pöydällä on kirje: täällä on käyny joku.",
                 "regional": null,
                 "gloss": "There is a letter on the table: someone has evidently been here."
               }

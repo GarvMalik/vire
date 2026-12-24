@@ -28,4 +28,4 @@ Vire is a local-first, keyboard-first spaced-repetition study application for Fi
 4. **Voikko server-only boundary:** `@yongsk0066/voikko` (`voikko-fi`, GPL-2.0+) must never enter client bundles.
 5. **Loopback and remote auth:** Bind `127.0.0.1` by default. Preserve the REQ-028 `pnpm phone` access gate in `src/start.ts`.
 6. **Nordic editorial UI craft:** Only semantic OKLCH tokens from `src/styles/tokens.css`, integer 4px spacing, hairline row layout, `>= 28x28px` desktop / `>= 44x44px` mobile pointer targets, 0ms review hotkeys, no streaks/praise, and zero em dashes (`U+2014`).
-7. **Live repo wins for user intent:** Preserve all existing working routes (`/finnish`, `/words`, `/decks`, `/memory`, `/leeches`, `/capture`, `/settings`), all 16 packs, and `Back.tsx` navigation.
+7. **Live repo wins for user intent:** Preserve all existing working routes (`/finnish`, `/words`, `/decks`, `/memory`, `/leeches`, `/capture`, `/settings`), all 18 packs, and `Back.tsx` navigation.
