@@ -67,7 +67,7 @@ export function NoteScreen({ id, under }: { id: string; under: '/words' | '/deck
             {state.status === 'loading' && <Skeleton />}
             {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
             {note && (
-              <Accent value={note.detail.region}>
+              <Accent value={note.detail.region ?? note.update?.detail.region}>
                 <Note note={note} onChange={set} onEdited={reload} onDeleted={() => setDeleted({ id: note.id, lemma: note.lemma })} />
               </Accent>
             )}

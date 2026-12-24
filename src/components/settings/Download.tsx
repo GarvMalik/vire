@@ -17,11 +17,11 @@ export function Download({ href, label }: { href: string; label: string }) {
     ready.current = false
   }
   return (
-    <div className="sm:max-w-drawer sm:shrink-0">
+    <div className="max-w-full sm:max-w-drawer sm:shrink-0">
       <a
         href={href}
         download
-        className={`${BUTTON.secondary} sm:whitespace-nowrap`}
+        className={`${BUTTON.secondary} flex-wrap sm:flex-nowrap sm:whitespace-nowrap`}
         onClick={(event) => {
           if (ready.current) return
           event.preventDefault()

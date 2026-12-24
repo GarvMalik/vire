@@ -28,14 +28,20 @@ export function noteData(gloss: string | null, detail: NoteDetail = NO_DETAIL): 
 
 const Extras = z.object({ detail: z.object({ picture: PictureName.optional().catch(undefined), region: Region.optional().catch(undefined) }) })
 export type CardExtras = { picture: string | null; region: Region | null }
-/** What a card takes from its item. These are extras, so data that cannot be read must not keep a card from its review (REQ-029). */
-export function extrasOf(data: string): CardExtras {
-  try {
-    const { detail } = Extras.parse(JSON.parse(data))
-    return { picture: detail.picture ?? null, region: detail.region ?? null }
-  } catch {
-    return { picture: null, region: null }
+/**
+ * What a card takes from its item. These are extras, so data that cannot be read must not keep a card from its
+ * review (REQ-029). An item the user edited has its region in the supplied version that waits (`pending`).
+ */
+export function extrasOf(data: string, pending: string | null = null): CardExtras {
+  const read = (text: string) => {
+    try {
+      return Extras.parse(JSON.parse(text)).detail
+    } catch {
+      return {}
+    }
   }
+  const detail = read(data)
+  return { picture: detail.picture ?? null, region: detail.region ?? (pending === null ? undefined : read(pending).region) ?? null }
 }
 
 /** `collections.body` of a pack. A chapter's is `ChapterBody`. */

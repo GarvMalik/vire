@@ -252,7 +252,7 @@ function Pack({ pack, shown, onShow, onChanged }: { pack: CollectionSummary; sho
             {pack.cefr && <span>{pack.cefr}</span>}
           </span>
         </span>
-        <span className="ml-auto flex shrink-0 flex-col items-end sm:flex-row sm:gap-3">
+        <span className="ml-auto flex max-w-full flex-col items-end sm:flex-row sm:gap-3">
           <Button id={`pack-${pack.id}`} onClick={onShow}>
             {shown ? 'Hide words' : 'Show words'}<span className="sr-only">: {pack.title}</span>
           </Button>

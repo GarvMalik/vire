@@ -105,6 +105,9 @@ test('R7.1.6 with doubled text the five places of the bar are whole, and the bar
       if (next && Math.abs(next.top - one.top) < 2) expect(next.left).toBeGreaterThan(one.right)
     }
     expect((await bar.boundingBox())!.height).toBeLessThanOrEqual(130)
+    // In two rows a line above the place would look like one under the place above it.
+    const marked = await links.nth(1).evaluate((e) => [getComputedStyle(e).textDecorationLine, getComputedStyle(e).borderTopWidth])
+    expect(marked).toEqual(found[4]!.top > found[0]!.top ? ['underline', '0px'] : ['none', '2px'])
   }
 })
 
@@ -116,4 +119,19 @@ test('R7.1.6 with doubled text every choice in the drop-downs of Settings can be
   await gotoReady(page, `${course.url}/settings`)
   await expect(page.locator('#content select')).not.toHaveCount(0)
   expect(await cutChoices(page)).toEqual([])
+})
+
+test('R7.1.6 with doubled text at 320px nothing runs off the side', async ({ page, course }) => {
+  await page.setViewportSize({ width: 320, height: 640 })
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Page.enable')
+  await cdp.send('Page.setFontSizes', { fontSizes: { standard: 32 } })
+  for (const path of ['/', '/finnish', '/words', '/decks', '/settings', '/capture']) {
+    await gotoReady(page, `${course.url}${path}`)
+    await expect(page.locator('#content')).not.toBeEmpty()
+    if (path === '/decks') await page.getByRole('button', { name: /^Start pack/ }).first().click()
+    if (path === '/decks') await expect(page.getByRole('button', { name: /^Stop new cards/ })).toBeVisible()
+    if (path === '/settings') await expect(page.getByRole('link', { name: 'Instructions for an AI' })).toBeVisible()
+    expect([path, await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)]).toEqual([path, 0])
+  }
 })

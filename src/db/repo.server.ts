@@ -175,14 +175,14 @@ export async function cardContent(conn: Conn, cardId: string): Promise<CardConte
     .orderBy(sql`${t.collections.startedAt} IS NULL`, t.collections.position, t.collections.id)
     .limit(1)
     .get()
-  const note = await conn.select({ data: t.notes.data }).from(t.notes).where(eq(t.notes.id, card.noteId)).get()
+  const note = await conn.select({ data: t.notes.data, pending: t.notes.pendingUpdate }).from(t.notes).where(eq(t.notes.id, card.noteId)).get()
   return {
     row: card,
     track: card.track,
     collection: collection?.title ?? null,
     prompt: readJson(CardPrompt, card.prompt),
     answer: readJson(CardAnswer, card.answer),
-    ...extrasOf(note?.data ?? ''),
+    ...extrasOf(note?.data ?? '', note?.pending),
   }
 }
 

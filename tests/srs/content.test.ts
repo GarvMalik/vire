@@ -3,13 +3,15 @@ import { copyFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import * as fc from 'fast-check'
 import { afterAll, afterEach, describe, expect, it, vi } from 'vitest'
+import type { z } from 'zod'
 import { syncContent } from '~/db/content.server'
 import * as library from '~/db/library-service.server'
+import { cardContent } from '~/db/repo.server'
 import { openDatabase, type Db } from '~/db/open.server'
 import { seedStarter } from '~/db/starter.server'
 import * as service from '~/db/study-service.server'
 import type { NoteCard } from '~/lib/shared/content'
-import type { NoteView } from '~/lib/shared/library'
+import type { ListNotesInput, NoteView } from '~/lib/shared/library'
 import { card, chapter, fixture, note, writeContent, type Fixture } from './content-fixtures'
 import { at, cardRow, cleanUp, grade, NO_CONTENT, openTest, rows, start, tempDir, undo, unwrap } from './helpers'
 
@@ -137,6 +139,32 @@ describe('content sync', () => {
     await rows(db, "DELETE FROM settings WHERE key = 'content'")
     await syncContent(db, at(3), folder)
     expect((await noteNamed(db, 'talo')).update).toBeNull()
+  })
+
+  it('R7.1.5 R7.1.7 an edited item is judged and heard by the supplied version that waits, and never called safe once that is declined', async () => {
+    const { db, folder, content } = await studied()
+    for (const lemma of ['talo', 'pöytä']) {
+      const { cards } = await noteNamed(db, lemma)
+      unwrap(await service.editCard(db, { cardId: cards[0]!.id, version: cards[0]!.version, prompt: { ...cards[0]!.prompt, text: 'mine' }, answer: cards[0]!.answer }, at(1)))
+    }
+    await update(db, folder, content, (c) => {
+      const [talo, table] = c.chapters[0]!.notes
+      talo!.detail = { ...talo!.detail, region: 'american', rudeness: 'rude', tier: 1 }
+      table!.gloss = 'new'
+    })
+    const listed = async (more: Partial<z.input<typeof ListNotesInput>>) => unwrap(await library.listNotes(db, { track: null, collectionId: null, query: '', offset: 0, ...more }, at(2))).hits.map((h) => h.lemma)
+    expect(await listed({ rudeness: 'rude' })).toEqual(['talo'])
+    expect(await listed({ region: 'american', tier: 1 })).toEqual(['talo'])
+    const safe = await listed({ rudeness: 'safe' })
+    expect(safe).not.toContain('talo')
+    expect(safe).toContain('pöytä')
+    const regions = async () => rows<{ id: string; card: string }>(db, "SELECT n.id, c.id AS card FROM notes n JOIN cards c ON c.note_id = n.id WHERE n.lemma = 'talo'").then(async ([r]) => (await cardContent(db.orm, r!.card))?.region)
+    expect(await regions()).toBe('american')
+
+    // The user keeps their own version. What the course says of it is gone, so nothing may call it safe.
+    unwrap(await library.chooseVersion(db, { id: (await noteNamed(db, 'talo')).id, keep: 'mine' }, at(2)))
+    expect(await listed({ rudeness: 'safe' })).not.toContain('talo')
+    expect(await regions()).toBeNull()
   })
 
   it('REQ-012 a removed card is suspended or deleted, a reordered one keeps its schedule, and a returned one comes back', async () => {

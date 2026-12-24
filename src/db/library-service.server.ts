@@ -432,13 +432,17 @@ async function ofProgress(conn: repo.Conn, progress: Filters['progress']): Promi
   return sql`AND n.id IN (SELECT value FROM json_each(${JSON.stringify(ids)}))`
 }
 
-/** Region, rudeness and tier of English items (R7.1.5), as SQL on `n`. A supplied item without a word on rudeness has none. */
+/**
+ * Region, rudeness and tier of English items (R7.1.5), as SQL on `n`. An item the user has edited keeps its
+ * old data while a supplied version waits, so what the data lacks is read from there. A supplied item without
+ * a word on rudeness has none. Once the user keeps their own version, nobody has judged it, so it is not "safe".
+ */
 function ofEnglish({ region, rudeness, tier }: Pick<Filters, 'region' | 'rudeness' | 'tier'>): SQL {
-  const field = (name: string) => sql`json_extract(n.data, ${`$.detail.${name}`})`
+  const field = (name: string) => sql`coalesce(json_extract(n.data, ${`$.detail.${name}`}), json_extract(n.pending_update, ${`$.detail.${name}`}))`
   const parts: SQL[] = []
   if (region !== null) parts.push(sql`AND ${field('region')} = ${region}`)
   if (tier !== null) parts.push(sql`AND ${field('tier')} = ${tier}`)
-  if (rudeness === 'safe') parts.push(sql`AND coalesce(${field('rudeness')}, CASE WHEN n.origin = 'supplied' THEN 'none' END) = 'none'`)
+  if (rudeness === 'safe') parts.push(sql`AND coalesce(${field('rudeness')}, CASE WHEN n.origin = 'supplied' AND (n.edited_at IS NULL OR n.pending_update IS NOT NULL) THEN 'none' END) = 'none'`)
   if (rudeness === 'mild') parts.push(sql`AND ${field('rudeness')} = 'mild'`)
   if (rudeness === 'rude') parts.push(sql`AND ${field('rudeness')} IN ('rude', 'offensive')`)
   return sql.join(parts, sql` `)

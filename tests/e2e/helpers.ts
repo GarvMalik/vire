@@ -119,6 +119,8 @@ export const test = base.extend<Own, { shared: App }>({
   // eslint-disable-next-line no-empty-pattern
   course: async ({}, use) => {
     const app = await createApp(join(process.cwd(), 'src/content'))
+    // The first thing that is asked of the database loads the whole course. That is not what a test measures.
+    expect((await fetch(`${app.url}/export/csv`)).ok).toBe(true)
     await use(app)
     await app.remove()
   },

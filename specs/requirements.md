@@ -166,7 +166,7 @@ WHEN the user sets a level, a progress or an order on Finnish, Words or Decks, t
 - Order: as in the course or by the alphabet, or recently seen first, with the study day it was last reviewed. What has never been seen comes after, in the usual order.
 - A search puts the best match first unless recently seen first is chosen. A page that study or a filter has emptied gives way to the last one there is.
 - Filters work together with search and with a shown pack, and one button takes them all off.
-- On Decks there are three more: region, rudeness and how common an item is (R7.1.5). "Safe at work" leaves out what is mildly rude or worse, and items of the user's own, which nobody has judged. A deck of the user's own does not show the three.
+- On Decks there are three more: region, rudeness and how common an item is (R7.1.5). "Safe at work" leaves out what is mildly rude or worse, and what nobody has judged: items of the user's own, and an edited item whose newer supplied version the user declined. While such a version waits, its region, rudeness and tier count. A deck of the user's own does not show the three.
 - A pack opens with its introduction and its first 50 items, never with all of them.
 - On a phone one button opens the drop-downs, and says how many are set when they are closed (R7.1.6). The first chapter, and the first word of an open pack, are then in view at 390px without scrolling.
 

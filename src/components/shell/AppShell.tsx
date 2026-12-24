@@ -199,7 +199,7 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
                 <li key={to} className="min-w-0">
                   <Link
                     to={to}
-                    className="flex min-h-target flex-col items-center justify-center gap-1 border-t-2 border-transparent px-1 py-2 text-center type-hint text-ink-muted cramped:py-1 sm:min-h-16 sm:type-ui current:border-fjord current:text-ink"
+                    className="flex min-h-target flex-col items-center justify-center gap-1 border-t-2 border-transparent px-1 py-2 text-center type-hint text-ink-muted underline-offset-4 cramped:border-t-0 cramped:py-1 sm:min-h-16 sm:type-ui current:border-fjord current:text-ink cramped:current:underline"
                   >
                     <span className="cramped:hidden">{icon}</span>
                     <span>{label}</span>
