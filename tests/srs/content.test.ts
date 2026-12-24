@@ -527,8 +527,9 @@ describe('Phase 6.4 real curriculum invariants', () => {
     const schedBefore = await schedules(db)
     const logsBefore = await rows<{ id: string; rating: number; epoch_id: number }>(db, 'SELECT id, rating, epoch_id FROM review_logs ORDER BY rowid')
     const epochsBefore = await rows<{ id: number; started_at: number; ended_at: number | null }>(db, 'SELECT id, started_at, ended_at FROM study_epochs ORDER BY id')
-    // Mark an English slang note as user-edited to verify R7.5.4 preserves user edits across repeated syncContent.
+    // Mark English notes as user-edited to verify R7.5.4 and R8.1.2 preserve user edits and review statuses across repeated syncContent.
     await rows(db, "UPDATE notes SET lemma = 'custom mate', edited_at = 123456 WHERE content_key = 'en.slang-british-daily.mate'")
+    await rows(db, "UPDATE notes SET lemma = 'custom corroborate', edited_at = 123456 WHERE content_key = 'en.precision.corroborate'")
 
     await rows(db, "DELETE FROM settings WHERE key = 'content'")
     const resync = await syncContent(db, at(2), contentDir)
@@ -541,6 +542,8 @@ describe('Phase 6.4 real curriculum invariants', () => {
     expect(await rows(db, 'SELECT id, rating, epoch_id FROM review_logs ORDER BY rowid')).toEqual(logsBefore)
     expect(await rows(db, 'SELECT id, started_at, ended_at FROM study_epochs ORDER BY id')).toEqual(epochsBefore)
     expect((await rows<{ lemma: string }>(db, "SELECT lemma FROM notes WHERE content_key = 'en.slang-british-daily.mate'"))[0]?.lemma).toBe('custom mate')
+    expect((await rows<{ lemma: string }>(db, "SELECT lemma FROM notes WHERE content_key = 'en.precision.corroborate'"))[0]?.lemma).toBe('custom corroborate')
+    expect((await rows<{ review_status: string }>(db, "SELECT review_status FROM notes WHERE content_key = 'en.precision.bolster'"))[0]?.review_status).toBe('needs-review')
   })
 })
 

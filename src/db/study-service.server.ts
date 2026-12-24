@@ -9,7 +9,7 @@ import { availableAt, isDue } from '../lib/srs/due'
 import type { Scheduler } from '../lib/srs/scheduler'
 import { buildQueue, gradedNotes, isBuried, type Queue, type QueueCard } from '../lib/srs/queue'
 import { estimateMinutes, progress, type SessionPool } from '../lib/srs/session'
-import { stageOf, takesTypedAnswer } from '../lib/srs/stage'
+import { SETTLED_S90_DAYS, SETTLED_SUCCESS_DAYS, stageOf, takesTypedAnswer } from '../lib/srs/stage'
 import { CardAnswer, CardPrompt, STUDY_MODES, type Track } from '../lib/shared/card'
 import { ChapterBody } from '../lib/shared/content'
 import { CauseInput, RetryInput, type CauseResult, type RetryResult, type RuleHelp } from '../lib/shared/remediation'
@@ -40,15 +40,20 @@ const IDLE_MS = 3_600_000
 const USUAL_LOAD_DAYS = 14
 
 const toQueueCard = (c: repo.LightCard, scheduler: Scheduler, now: number): QueueCard => {
-  const state = { ...c, scheduleStatus: '', reps: 0, lapses: 0, scheduledDays: 0, learningStep: 0 }
+  const stage =
+    c.state === 0
+      ? 'new'
+      : c.successDays >= SETTLED_SUCCESS_DAYS && scheduler.s90AtLeast(c, SETTLED_S90_DAYS)
+        ? 'settled'
+        : 'acquisition'
   return {
     id: c.id,
     noteId: c.noteId,
     track: c.track,
-    stage: stageOf({ state: c.state, s90: scheduler.s90(state), successDays: c.successDays, firstRating: c.firstRating }),
+    stage,
     state: c.state,
     dueAt: c.dueAt,
-    retrievability: scheduler.retrievability(state, now),
+    retrievability: scheduler.retrievability(c, now),
     collectionId: c.collectionId,
     collectionPosition: c.collectionPosition,
     notePosition: c.notePosition,
@@ -57,15 +62,24 @@ const toQueueCard = (c: repo.LightCard, scheduler: Scheduler, now: number): Queu
   }
 }
 
-async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, settings: Settings, now: number): Promise<Queue> {
-  const aside = await repo.setAsideOn(conn, day)
+type DayCache = {
+  epochId: number
+  graded: { cardId: string; noteId: string }[]
+  aside: Set<string>
+  openSessions: Map<string | null, repo.SessionRow>
+}
+
+async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, settings: Settings, now: number, cache?: DayCache): Promise<Queue> {
+  const epochId = cache?.epochId ?? (await repo.activeEpochId(conn))
+  const aside = cache?.aside ?? (await repo.setAsideOn(conn, day))
+  const gradedToday = cache?.graded ?? (await repo.gradedOn(conn, day, epochId))
   const since = studyDayOf(now - USUAL_LOAD_DAYS * DAY_MS)
   return buildQueue({
     cards: aside.size === 0 ? cards : cards.filter((c) => !aside.has(c.id)),
-    gradedToday: await repo.gradedOn(conn, day),
-    newIntroducedToday: await repo.newIntroducedOn(conn, day),
+    gradedToday,
+    newIntroducedToday: await repo.newIntroducedOn(conn, day, epochId),
     newPerDay: settings.newPerDay,
-    usualDailyLoad: await repo.usualDailyLoad(conn, since, day),
+    usualDailyLoad: await repo.usualDailyLoad(conn, since, day, epochId),
     now,
     studyDay: day,
     languageMicroBlockSize: settings.languageMicroBlockSize,
@@ -80,11 +94,11 @@ type Pooled = Pick<repo.SessionRow, 'studyDay' | 'queue' | 'pinnedCardId'> & { i
  * What the session still holds: its queue, the learning steps coming due, and an undone card. A drill
  * brings back only the cards last graded in it.
  */
-async function poolFor(conn: repo.Conn, session: Pooled, now: number): Promise<SessionPool> {
-  const graded = await repo.gradedOn(conn, session.studyDay)
+async function poolFor(conn: repo.Conn, session: Pooled, now: number, cache?: DayCache): Promise<SessionPool> {
+  const graded = cache?.graded ?? (await repo.gradedOn(conn, session.studyDay))
   const today = new Set(graded.map((g) => g.cardId))
   const notes = gradedNotes(graded)
-  const aside = await repo.setAsideOn(conn, session.studyDay)
+  const aside = cache?.aside ?? (await repo.setAsideOn(conn, session.studyDay))
   const drill = Boolean(session.confusionSetId)
   // A card graded today comes back through its learning steps, not through the queue.
   const queue = (await repo.liveQueue(conn, session.queue, now, session.studyDay, drill)).filter(
@@ -160,11 +174,11 @@ async function view(conn: LibSQLDatabase, session: repo.SessionRow, now: number)
 type Drill = { setId: string; title: string; chapterIds: string[]; track: Track; ids: string[] | null }
 
 /** Every confusion set, with the drill it would give now. `cards` are the light cards of the whole database. */
-async function drills(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, now: number): Promise<Drill[]> {
+async function drills(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, now: number, cache?: DayCache): Promise<Drill[]> {
   const members = await repo.setNotes(conn)
   if (members.length === 0) return []
-  const graded = new Set((await repo.gradedOn(conn, day)).map((g) => g.noteId))
-  const aside = await repo.setAsideOn(conn, day)
+  const graded = new Set((cache?.graded ?? (await repo.gradedOn(conn, day))).map((g) => g.noteId))
+  const aside = cache?.aside ?? (await repo.setAsideOn(conn, day))
   const started = await repo.drilledSets(conn)
   const byNote = new Map<string, QueueCard[]>()
   for (const card of cards) {
@@ -172,12 +186,17 @@ async function drills(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDa
     if (list) list.push(card)
     else byNote.set(card.noteId, [card])
   }
+  const bySet = new Map<string, repo.SetNote[]>()
+  for (const member of members) {
+    const list = bySet.get(member.setId)
+    if (list) list.push(member)
+    else bySet.set(member.setId, [member])
+  }
   return (await repo.confusionSets(conn)).map((set) => {
     const chapterIds = new Set<string>()
     const drillCards: DrillCard[] = []
     let track: Track = 'fi'
-    for (const member of members) {
-      if (member.setId !== set.id) continue
+    for (const member of bySet.get(set.id) ?? []) {
       chapterIds.add(member.chapterId)
       for (const card of byNote.get(member.noteId) ?? []) {
         if (aside.has(card.id)) continue
@@ -203,11 +222,12 @@ async function offers(
   cards: readonly QueueCard[],
   day: StudyDay,
   now: number,
+  cache?: DayCache,
 ): Promise<(ContrastOffer & { chapterIds: string[] })[]> {
   const out: (ContrastOffer & { chapterIds: string[] })[] = []
-  for (const { setId, title, track, ids, chapterIds } of await drills(conn, cards, day, now)) {
-    const open = await repo.openSessionOn(conn, day, setId)
-    const left = open ? progress(await poolFor(conn, open, now), now) : null
+  for (const { setId, title, track, ids, chapterIds } of await drills(conn, cards, day, now, cache)) {
+    const open = cache ? cache.openSessions.get(setId) : await repo.openSessionOn(conn, day, setId)
+    const left = open ? progress(await poolFor(conn, open, now, cache), now) : null
     const size = left?.current ? left.remaining : ids?.length
     if (size) out.push({ setId, title, track, cards: size, chapterIds })
   }
@@ -231,14 +251,14 @@ const guard = <T>(work: () => Promise<Result<T>>): Promise<Result<T>> => guardFo
  * What a review started now would hold. Today and `startSession` both go by this, so that they agree:
  * today's open session if it still has a card to show, else a new queue.
  */
-async function reviewNow(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, settings: Settings, now: number) {
-  const queue = await queueFor(conn, cards, day, settings, now)
-  const open = await repo.openSessionOn(conn, day)
+async function reviewNow(conn: repo.Conn, cards: readonly QueueCard[], day: StudyDay, settings: Settings, now: number, cache?: DayCache) {
+  const queue = await queueFor(conn, cards, day, settings, now, cache)
+  const open = cache ? cache.openSessions.get(null) : await repo.openSessionOn(conn, day)
   if (open) {
-    const pool = await poolFor(conn, open, now)
+    const pool = await poolFor(conn, open, now, cache)
     if (progress(pool, now).current) return { queue, open, resume: open, pool }
   }
-  const pool = await poolFor(conn, { studyDay: day, queue: queue.ids, pinnedCardId: null }, now)
+  const pool = await poolFor(conn, { studyDay: day, queue: queue.ids, pinnedCardId: null }, now, cache)
   return { queue, open, resume: undefined, pool }
 }
 
@@ -248,9 +268,16 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
     const conn = db.orm
     const day = studyDayOf(now)
     const { scheduler, settings } = await schedulerFor(conn)
-    const light = await repo.lightCards(conn)
+    const epochId = await repo.activeEpochId(conn)
+    const [light, graded, aside, openSessions] = await Promise.all([
+      repo.lightCards(conn),
+      repo.gradedOn(conn, day, epochId),
+      repo.setAsideOn(conn, day),
+      repo.openSessionsOn(conn, day),
+    ])
+    const cache: DayCache = { epochId, graded, aside, openSessions }
     const cards = light.map((c) => toQueueCard(c, scheduler, now))
-    const { queue, resume, pool } = await reviewNow(conn, cards, day, settings, now)
+    const { queue, resume, pool } = await reviewNow(conn, cards, day, settings, now, cache)
 
     // What the review would start with: one card for each note in the session's pool.
     const byId = new Map(cards.map((c) => [c.id, c]))
@@ -281,13 +308,12 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
 
     let nextDueAt: number | null = null
     if (counted.size === 0 && cards.length > 0) {
-      const graded = gradedNotes(await repo.gradedOn(conn, day))
-      const aside = await repo.setAsideOn(conn, day)
+      const gradedMap = gradedNotes(graded)
       const tomorrow = studyDayEnd(day)
       nextDueAt = cards.reduce((soonest, c) => {
         // Anything already open to study but not queued is held until tomorrow.
         const from = c.state === 0 ? tomorrow : availableAt(c)
-        const at = isBuried(c, graded) || aside.has(c.id) ? Math.max(from, tomorrow) : isDue(c, now, day) ? tomorrow : from
+        const at = isBuried(c, gradedMap) || aside.has(c.id) ? Math.max(from, tomorrow) : isDue(c, now, day) ? tomorrow : from
         return Math.min(soonest, at)
       }, Number.MAX_SAFE_INTEGER)
     }
@@ -296,7 +322,7 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
       studyDay: day,
       due,
       fresh,
-      estimatedMinutes: estimateMinutes(counted.size, await repo.recentDurations(conn)),
+      estimatedMinutes: estimateMinutes(counted.size, await repo.recentDurations(conn, epochId)),
       openSessionId: resume?.id ?? null,
       acquiring: [...chapters.values()]
         .filter((c) => c.active)
@@ -304,8 +330,8 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
         .map(({ collectionId, title, settled, total }) => ({ collectionId, title, settled, total })),
       nextDueAt,
       newHeldBack: queue.newHeldBack,
-      contrast: (await offers(conn, cards, day, now)).map(({ setId, title, track, cards: size }) => ({ setId, title, track, cards: size })),
-      leeches: (await repo.leechIds(conn)).length,
+      contrast: (await offers(conn, cards, day, now, cache)).map(({ setId, title, track, cards: size }) => ({ setId, title, track, cards: size })),
+      leeches: await repo.leechCount(conn),
       contentSyncWarning: db.contentSyncWarning,
     })
   })

@@ -31,8 +31,10 @@ export type Scheduler = {
   rollback(card: SchedulerCard, record: ReviewRecord): SchedulerState
   /** Days until predicted recall falls to 90%. 0 for a new card. Never use raw `stability` for this. */
   s90(state: SchedulerState): number
+  /** Exact threshold check equivalent to `s90(state) >= days`, evaluated in O(1) via the forgetting curve. */
+  s90AtLeast(state: Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty'>, days: number): boolean
   /** Predicted recall at `now`, 0 to 1. 0 for a new card. */
-  retrievability(state: SchedulerState, now: number): number
+  retrievability(state: Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty' | 'lastReviewAt'>, now: number): number
   /** Rebuilds a card from its reviews. The caller leaves out rolled-back rows and sorts by time. */
   replay(cardId: string, initial: SchedulerState, reviews: readonly { rating: Grade; reviewedAt: number }[]): SchedulerState
 }
@@ -175,9 +177,10 @@ export async function createScheduler(options: SchedulerOptions): Promise<Schedu
       return fromFsrs(fsrs.rollback({ card: toFsrs(card) as Current, revlog: revlog as Revlog }) as FsrsCard)
     },
     s90: (state) => (state.state === 0 ? 0 : fsrs.model.nextInterval(memory(state), 0.9)),
+    s90AtLeast: (state, days) => state.state !== 0 && fsrs.model.forgettingCurve({ stability: state.stability, stabilityFast: state.stabilityFast, difficulty: state.difficulty }, days) >= 0.9,
     retrievability(state, now) {
       if (state.state === 0 || state.lastReviewAt === null) return 0
-      return fsrs.model.forgettingCurve(memory(state), Math.max(0, now - state.lastReviewAt) / DAY_MS)
+      return fsrs.model.forgettingCurve({ stability: state.stability, stabilityFast: state.stabilityFast, difficulty: state.difficulty }, Math.max(0, now - state.lastReviewAt) / DAY_MS)
     },
     replay(cardId, initial, reviews) {
       let state = initial

@@ -21,7 +21,7 @@
     "start": "VIRE_MODE=live HOST=127.0.0.1 NITRO_HOST=127.0.0.1 PORT=4310 node --env-file-if-exists=.env .output/server/index.mjs",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "test:unit": "vitest run",
+    "test:unit": "vitest run --maxWorkers=2",
     "test:build": "node scripts/smoke-build.mjs",
     "test:e2e": "playwright test",
     "content:compose": "tsx scripts/compose-content.ts",

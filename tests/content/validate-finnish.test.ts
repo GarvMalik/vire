@@ -441,4 +441,41 @@ describe('R7.4.1 listening distractors', () => {
       }
     }
   })
+
+  it('R8.1.2 populates region, rudeness, currency, checkedAt, and tier across 100% of English packs while preserving needs-review counts', () => {
+    const manifest = JSON.parse(readFileSync('src/content/manifest.json', 'utf8')) as { packs: { key: string; track: string }[] }
+    const enFiles = [
+      'english.json',
+      'c1-swaps.json',
+      'idioms.json',
+      'rare-finds.json',
+      'slang-british.json',
+      'slang-american.json',
+      'slang-genz.json',
+      'slang-british-daily.json',
+      'slang-american-daily.json',
+      'slang-genz-social.json',
+      'idioms-everyday.json',
+    ]
+    expect(manifest.packs.filter((p) => p.track === 'en')).toHaveLength(enFiles.length)
+    let total = 0
+    for (const file of enFiles) {
+      const pack = JSON.parse(readFileSync(`src/content/packs/${file}`, 'utf8')) as { key: string; notes: ContentNote[] }
+      for (const n of pack.notes) {
+        total++
+        expect(n.detail.region, n.key).toBeDefined()
+        expect(n.detail.rudeness, n.key).toBeDefined()
+        expect(n.detail.currency, n.key).toBeDefined()
+        expect(n.detail.checkedAt, n.key).toMatch(/^20\d\d-(0[1-9]|1[0-2])$/)
+        expect(n.detail.tier, n.key).toBeDefined()
+      }
+      if (pack.key === 'en.pack.precision') {
+        expect(pack.notes.filter((n) => n.reviewStatus === 'needs-review')).toHaveLength(20)
+      }
+      if (pack.key === 'en.pack.c1-swaps') {
+        expect(pack.notes.filter((n) => n.reviewStatus === 'needs-review')).toHaveLength(0)
+      }
+    }
+    expect(total).toBe(322)
+  })
 })

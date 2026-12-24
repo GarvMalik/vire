@@ -87,7 +87,8 @@ it('REQ-023 builds a queue and shows the next card within 100 ms at 10,000 cards
   const copy = (await listBackups(db.dir)).find((b) => b.name === 'start.db')
   expect(copy?.reviews).toBeGreaterThan(100_000)
 
-  const ms = (values: number[]) => `median ${sorted(values)[Math.floor(values.length / 2)]!.toFixed(1)} ms, p95 ${p95(values).toFixed(1)} ms`
+  const median = (values: number[]) => sorted(values)[Math.floor(values.length / 2)]!
+  const ms = (values: number[]) => `median ${median(values).toFixed(1)} ms, p95 ${p95(values).toFixed(1)} ms`
   console.log(
     [
       `REQ-023: 10,000 cards, 100,000 log rows, ${queued} in the queue`,
@@ -100,6 +101,7 @@ it('REQ-023 builds a queue and shows the next card within 100 ms at 10,000 cards
   )
   expect(queued).toBeGreaterThan(500)
   // The requirement is 100 ms on the user's machine; a loaded test run gets some slack on the queue build.
+  expect(median(today)).toBeLessThan(90)
   expect(p95(next)).toBeLessThan(100)
   expect(p95(closing)).toBeLessThan(2000)
   expect(p95(build)).toBeLessThan(1000)

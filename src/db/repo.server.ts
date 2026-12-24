@@ -224,21 +224,22 @@ export async function logByAttempt(conn: Conn, attemptId: string): Promise<LogRo
 }
 
 /** Cards graded on a study day in the active epoch, from rows that are not rolled back. */
-export async function gradedOn(conn: Conn, studyDay: string): Promise<{ cardId: string; noteId: string }[]> {
-  const epochId = await activeEpochId(conn)
+export async function gradedOn(conn: Conn, studyDay: string, epochId?: number): Promise<{ cardId: string; noteId: string }[]> {
+  const epoch = epochId ?? (await activeEpochId(conn))
+  // Unary `+` keeps SQLite on `review_logs_day` (study_day, rolled_back_at, card_id) instead of scanning the full epoch.
   return conn.all(sql`
     SELECT DISTINCT l.card_id AS cardId, c.note_id AS noteId
     FROM review_logs l JOIN cards c ON c.id = l.card_id
-    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.epoch_id = ${epochId}
+    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND +l.epoch_id = ${epoch}
   `)
 }
 
-export async function newIntroducedOn(conn: Conn, studyDay: string): Promise<Record<Track, number>> {
-  const epochId = await activeEpochId(conn)
+export async function newIntroducedOn(conn: Conn, studyDay: string, epochId?: number): Promise<Record<Track, number>> {
+  const epoch = epochId ?? (await activeEpochId(conn))
   const rows = await conn.all<{ track: Track; n: number }>(sql`
     SELECT n.track, count(DISTINCT l.card_id) AS n
     FROM review_logs l JOIN cards c ON c.id = l.card_id JOIN notes n ON n.id = c.note_id
-    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.state = 0 AND l.epoch_id = ${epochId}
+    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.state = 0 AND +l.epoch_id = ${epoch}
     GROUP BY n.track
   `)
   const out = { fi: 0, en: 0 }
@@ -247,24 +248,24 @@ export async function newIntroducedOn(conn: Conn, studyDay: string): Promise<Rec
 }
 
 /** Average cards reviewed on the days with any reviews in the active epoch, from `since` up to `before`. */
-export async function usualDailyLoad(conn: Conn, since: string, before: string): Promise<number> {
-  const epochId = await activeEpochId(conn)
+export async function usualDailyLoad(conn: Conn, since: string, before: string, epochId?: number): Promise<number> {
+  const epoch = epochId ?? (await activeEpochId(conn))
   const row = await conn.get<{ load: number | null }>(sql`
     SELECT avg(n) AS load FROM (
       SELECT count(DISTINCT card_id) AS n FROM review_logs
-      WHERE study_day >= ${since} AND study_day < ${before} AND rolled_back_at IS NULL AND epoch_id = ${epochId}
+      WHERE study_day >= ${since} AND study_day < ${before} AND rolled_back_at IS NULL AND +epoch_id = ${epoch}
       GROUP BY study_day
     )
   `)
   return row?.load ?? 0
 }
 
-export async function recentDurations(conn: Conn): Promise<number[]> {
-  const epochId = await activeEpochId(conn)
+export async function recentDurations(conn: Conn, epochId?: number): Promise<number[]> {
+  const epoch = epochId ?? (await activeEpochId(conn))
   const rows = await conn
     .select({ ms: t.reviewLogs.durationMs })
     .from(t.reviewLogs)
-    .where(and(eq(t.reviewLogs.epochId, epochId), isNull(t.reviewLogs.rolledBackAt), sql`${t.reviewLogs.durationMs} > 0`))
+    .where(and(eq(t.reviewLogs.epochId, epoch), isNull(t.reviewLogs.rolledBackAt), sql`${t.reviewLogs.durationMs} > 0`))
     .orderBy(desc(t.reviewLogs.reviewedAt))
     .limit(200)
   return rows.map((r) => r.ms)
@@ -451,6 +452,21 @@ export async function openSessionOn(conn: Conn, studyDay: string, setId: string 
   return row && session(row)
 }
 
+/** All open sessions on `studyDay`, newest first per confusion set (null key = ordinary session). */
+export async function openSessionsOn(conn: Conn, studyDay: string): Promise<Map<string | null, SessionRow>> {
+  const rows = await conn
+    .select()
+    .from(t.sessions)
+    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay)))
+    .orderBy(desc(t.sessions.startedAt), desc(t.sessions.id))
+  const out = new Map<string | null, SessionRow>()
+  for (const row of rows) {
+    const key = row.confusionSetId ?? null
+    if (!out.has(key)) out.set(key, session(row))
+  }
+  return out
+}
+
 const drillOf = (setId: string | null) => (setId === null ? isNull(t.sessions.confusionSetId) : eq(t.sessions.confusionSetId, setId))
 
 /**
@@ -625,6 +641,14 @@ export async function leechIds(conn: Conn): Promise<string[]> {
     ORDER BY c.misses DESC, c.leech_at, c.id
   `)
   return rows.map((r) => r.id)
+}
+
+export async function leechCount(conn: Conn): Promise<number> {
+  const row = await conn.get<{ n: number }>(sql`
+    SELECT count(*) AS n FROM cards c JOIN notes n ON n.id = c.note_id
+    WHERE c.leech_at IS NOT NULL AND c.suspended_at IS NULL AND c.deleted_at IS NULL AND n.deleted_at IS NULL AND ${studied}
+  `)
+  return row?.n ?? 0
 }
 
 /** The newest answers that were wrong, newest first. */

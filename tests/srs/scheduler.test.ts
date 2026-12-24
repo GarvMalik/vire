@@ -204,6 +204,17 @@ describe('scheduler', () => {
     expect(loaded.stabilityFast).toBeCloseTo(state.stabilityFast, 6)
     expect(loaded.difficulty).toBeCloseTo(state.difficulty, 6)
   })
+
+  it('R8.1.3 s90AtLeast matches s90 >= days across arbitrary FSRS-7 histories', async () => {
+    await fc.assert(
+      fc.property(history, (steps) => {
+        const { card } = run(steps)
+        for (const threshold of [1, 3, 7, 21]) {
+          expect(scheduler.s90AtLeast(card, threshold)).toBe(scheduler.s90(card) >= threshold)
+        }
+      }),
+    )
+  })
 })
 
 describe('stages and leeches', () => {

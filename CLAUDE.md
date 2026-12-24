@@ -24,11 +24,12 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 
 ## Current state (checked 2026-12-24)
 
-- Phases 0 to 6.6 are on `main`. Phase 6 was checked and its serious defects were fixed, then merged from `feat/v0.3.0-upgrade` at the user's request on 2026-12-24.
-- Phases 7.1 and 7.2 are built on `main`, one commit for each part. Themed words (part F of `docs/PHASE_7_2_PLAN.md`) were not approved. Parts A to D of Phase 7.3 are built (`docs/PHASE_7_3_PLAN.md`); part E, the visual guides, waits for two weeks of use and the user's word. Phase 7.4 is being built by another agent (commits marked "Phase 7.4"); Claude Code has not checked it. Phase 7.5 is not started. Each phase needs the user's `APPROVE PHASE 7.X` (`docs/PHASE_7_BRIEF.md`).
-- The version is stated in `package.json` only.
-- The course holds 74 chapters, 18 packs, 2,149 items and 3,565 cards, 188 of them listening cards. Ten chapters also hold 89 exercises (REQ-035), which are not cards and write nothing.
-- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error, the study epochs mixed up by an import, the jumping early gaps, and cards that kept an edited item's old text (`src/lib/shared/follow.ts`). The rest of its P1 to P3 list is open.
+- Phases 0 to 6.6 are on `main`, with the three Phase 6 data-safety defects (P0) and P1 defects fixed and tested.
+- Phases 7.1 to 7.4 are shipped on `main` (pictures, auth ordering, auto daily/pre-migration snapshots, English metadata + FTS5 search, mobile polish, regional accents, reading log, `fi.pack.foundations`, `fi.pack.everyday-dialogues`, 10-chapter active pedagogy pilot with `Build`/`TryIt`/`more`, 91 hardened listening distractors, and 24 sentence-level listening cards). Phase 7.5 Part A (`mixNewPacks` toggle + Tier 1-3 new-card ordering) and Batch 1 (4 English sub-packs, 120 items, 242 cards) are shipped; Phase 7.2 Part F, Phase 7.3 Part E (visual guides), and Phase 7.5 Batch 2+ / Batch 7.5b remain intentionally paused pending human review.
+- Phase 8 is active (8.1 stabilization/backfill, 8.2 additive dual-lane scoped practice + bury, 8.3 decluttered sub-tabbed UI + Practice Just This, 8.4 offline Memory diagnostics/leech triage/capture inbox + optional tools).
+- The version is stated in `package.json` only (`0.3.0`).
+- The course holds 74 chapters, 22 packs (11 Finnish, 11 English), 2,269 items (1,947 Finnish, 322 English), and 3,807 cards (3,149 Finnish, 658 English), 188 of them listening cards. Ten chapters also hold 89 exercises (REQ-035: 30 build, 15 try, 44 more), which are not cards and write nothing.
+- All 322 English items populate structured metadata (`region`, `rudeness`, `currency`, `checkedAt`, `tier`) so Decks filters include every English pack.
 
 ## Rules that always hold
 
@@ -56,7 +57,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 | Command | Does |
 |---|---|
 | `pnpm check` | typecheck, lint, unit tests, UI audit and content check together |
-| `pnpm typecheck`, `lint`, `test:unit`, `audit:ui`, `content:check` | each on its own (there is no `pnpm test`) |
+| `pnpm typecheck`, `lint`, `test:unit`, `audit:ui`, `content:check` | each on its own (`test:unit` runs with `--maxWorkers=2`; there is no `pnpm test`) |
 | `pnpm build`, then `pnpm test:build` | production build, then the smoke test of it |
 | `pnpm test:e2e` | Playwright and axe, WCAG 2.2 AA, light and dark. About 6 minutes |
 | `pnpm dev`, `pnpm demo` | development server; built app on development data (port 4311) |
