@@ -20,6 +20,7 @@ import { DecisionTree } from './DecisionTree'
 import { PracticeRun } from './PracticeRun'
 import { ReferenceTable } from './ReferenceTable'
 import { settledWords } from './toc'
+import { TryIt } from './TryIt'
 
 const BUILD_HEADING = 'Build the sentence'
 
@@ -120,6 +121,11 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
               <DecisionTree table={tree} />
             </Row>
           )}
+          {section.exercises?.map((e) => e.kind === 'try' && (
+            <Row key={e.slug}>
+              <TryIt chapterId={view.id} exercise={e} />
+            </Row>
+          ))}
         </section>
       ))}
 

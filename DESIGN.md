@@ -150,6 +150,8 @@ One line at the top of Finnish, and one below the buttons on Today, names the ne
 
 The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
 
+After a section, a chapter can ask one question under the heading "Try it": a sentence with a gap, its meaning, and a field for the form of the word that is named. The answer comes at once, in the words of the review, and "Show answer" is always there. Leaving the page clears it.
+
 A sentence builder stands after the last section of a chapter that has one, one sentence at a time, "1 of 6" (D25). From the top: the meaning, the line of the sentence, the pieces in mixed order, one line that says what to do, "Check" and "Show answer". A piece is a button. Placed, it stands in the sentence without a box, in `reading`, and pressing it again takes it back. A base word shows `…` after it, and gets a field for its form once it is placed. Nothing is dragged, and nothing moves by itself. What is said about an answer stands under the buttons: each form that does not fit with its reason, and then the order. An order that is not on the list is called unknown. The answer shows what was written above what was expected, and other right orders below. No count of right answers, and no praise.
 
 ### 4.5 Capture
