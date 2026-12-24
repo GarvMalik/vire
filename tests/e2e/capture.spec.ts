@@ -253,3 +253,17 @@ for (const colorScheme of ['light', 'dark'] as const)
     await expect(panel(page).getByRole('status')).toHaveText(/Added 3 cards/)
     await clean(page, 'cards added')
   })
+
+withModel('REQ-009 REQ-6106 B8 a model that needs most of its minute is waited for', async ({ page, own, model }) => {
+  await page.clock.install()
+  await gotoReady(page, own.url)
+  await lookUp(page, 'hedge', 'en-item')
+  let send = () => {}
+  model.next({ status: 200, body: { items: [hedgeItem] }, wait: new Promise<void>((done) => (send = done)) })
+  await panel(page).getByRole('button', { name: 'Suggest cards' }).press('Enter')
+  await expect.poll(() => model.seen.length).toBe(1)
+  await page.clock.fastForward(55_000)
+  await expect(panel(page).getByText(/took too long/)).toHaveCount(0)
+  send()
+  await expect(panel(page).getByRole('list', { name: 'Suggested cards' })).toBeVisible()
+})

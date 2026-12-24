@@ -1,7 +1,7 @@
 /** Journey (e), REQ-014 and REQ-020: export, import into another installation, CSV and Anki files, and a backup restored. */
 import { readFileSync } from 'node:fs'
 import type { Page } from '@playwright/test'
-import { answer, asked, createApp, DAY, expect, field, gradeSaved, logs, openReview, prompt, query, reveal, schedule, skip, test, type App } from './helpers'
+import { answer, asked, createApp, DAY, expect, field, gotoReady, gradeSaved, logs, openReview, prompt, query, reveal, schedule, skip, test, type App } from './helpers'
 
 const importing = (page: Page) => page.getByRole('region', { name: 'Import' })
 const backups = (page: Page) => page.getByRole('region', { name: 'Backups' })
@@ -215,4 +215,24 @@ test('REQ-020 a backup made and restored from settings: it names the newer revie
   await gradeSaved(page, '3')
   expect(logs(app.dir)).toHaveLength(2)
   await expect(field(page).or(prompt(page)).first()).toBeVisible()
+})
+
+test('REQ-014 REQ-6106 B8 a large file that takes a while to read is waited for', async ({ page, app }) => {
+  await page.clock.install()
+  await gotoReady(page, `${app.url}/settings`)
+  let send = () => {}
+  const held = new Promise<void>((done) => (send = done))
+  let asked = 0
+  await page.route(/_serverFn/, async (route) => {
+    if (!(route.request().postData() ?? '').includes('zzsana')) return route.continue()
+    asked++
+    await held
+    await route.continue()
+  })
+  await page.getByLabel('File to import').setInputFiles({ name: 'big.csv', mimeType: 'text/plain', buffer: Buffer.from('front,back\nzzsana,word\n') })
+  await expect.poll(() => asked).toBe(1)
+  await page.clock.fastForward(60_000)
+  await expect(importing(page).getByText(/took too long/)).toHaveCount(0)
+  send()
+  await expect(importing(page).getByRole('heading', { name: 'What big.csv would do' })).toBeFocused()
 })

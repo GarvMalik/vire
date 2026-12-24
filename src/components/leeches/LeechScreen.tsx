@@ -2,7 +2,7 @@ import { Link } from '@tanstack/react-router'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import type { NoteCard } from '~/lib/shared/content'
 import type { LeechView, Reformulation } from '~/lib/shared/remediation'
-import { call } from '../call'
+import { call, REMOTE_TIMEOUT_MS } from '../call'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { restDigits } from '../keys/rest'
 import { Forms, Gloss } from '../review/Forms'
@@ -233,7 +233,7 @@ function Change({ leech, kind, onBack, onDone, onStale }: { leech: LeechView; ki
     if (busy || kind === 'suspend') return
     setBusy('asking')
     setError('')
-    const result = await call(() => leechApi.suggestReformulation({ data: { cardId: leech.cardId, kind } }))
+    const result = await call(() => leechApi.suggestReformulation({ data: { cardId: leech.cardId, kind } }), { timeoutMs: REMOTE_TIMEOUT_MS })
     setBusy(null)
     if (!result.ok) return setError(result.error.message)
     setBefore(draft)

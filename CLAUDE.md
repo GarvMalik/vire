@@ -19,14 +19,14 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 
 ### Two agents work on this repository
 
-`AGENTS.md` and `.agents/` are the rules for Google Antigravity, which built Phase 6. This file and `.claude/` are the rules for Claude Code. They are current, not historical, whatever `AGENTS.md` says. Both sets state the same invariants. Keep both, and never delete one for the other. If they differ, check the code, tell the user, and correct the one that is wrong. `docs/V0_3_0_RELEASE_AUDIT.md` is a claim by the builder. It says lint passed, and lint fails.
+`AGENTS.md` and `.agents/` are the rules for Google Antigravity, which built Phase 6. This file and `.claude/` are the rules for Claude Code. They are current, not historical, whatever `AGENTS.md` says. Both sets state the same invariants. Keep both, and never delete one for the other. If they differ, check the code, tell the user, and correct the one that is wrong. `docs/V0_3_0_RELEASE_AUDIT.md` is a claim by the builder. It said that lint passed when lint failed.
 
 ## Current state (checked 2026-12-24)
 
 - Phases 0 to 5 are done and on `main`. Phase 6.1 to 6.6 is committed on `feat/v0.3.0-upgrade`, checked but **not approved, merged or pushed**.
 - `package.json` still says `0.2.0`; the snapshot code calls itself `0.3.0`.
 - The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
-- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. Its P1 to P3 list is open, except the shared backups.
+- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit and the lint error. The rest of its P1 to P3 list is open.
 
 ## Rules that always hold
 
@@ -72,7 +72,7 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 - Server-only modules end in `.server.ts`.
 - Dates are stored as UTC milliseconds. The study day starts at 04:00 local time.
 - Tests that cover a requirement start with its id: `REQ-004 buries siblings on the same day`.
-- Client calls stop after 15 seconds by default (`src/components/call.ts`). Anything slower must pass a longer `timeoutMs`.
+- Client calls stop after 15 seconds by default (`src/components/call.ts`). What may wait for a model passes `REMOTE_TIMEOUT_MS`, and what goes through the whole database or a file passes `LONG_TIMEOUT_MS`. Add such a request to `tests/ui/time-limits.test.ts`.
 - Finnish text carries `lang="fi"`.
 - Exact versions in `package.json`, no ranges. New dependencies need a reason in `specs/architecture.md`.
 

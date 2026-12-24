@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 
 import { CAPTURE_LIMIT, type CaptureKind, type CaptureView } from '~/lib/shared/capture'
 import type { NoteView } from '~/lib/shared/library'
 import type { Result } from '~/lib/shared/result'
-import { call } from '../call'
+import { call, REMOTE_TIMEOUT_MS } from '../call'
 import { captureApi } from '../capture-client'
 import { plural } from '../memory/figures'
 import { Button } from '../ui/Button'
@@ -99,7 +99,7 @@ export function CapturePanel() {
     setBusy(what)
     setError('')
     const mine = round.current
-    const result = await call(request)
+    const result = await call(request, { timeoutMs: REMOTE_TIMEOUT_MS })
     // Cards that were saved are always reported.
     if (!alive.current || (what !== 'accept' && mine !== round.current)) return
     setBusy(null)

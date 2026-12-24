@@ -41,14 +41,17 @@ export function Import({ onImported }: { onImported: () => void }) {
   /** The columns asked for last, so that a control changes at once and not when the file has been read again. */
   const [asking, setAsking] = useState<Columns | null>(null)
 
-  const refreshBatches = async () => {
-    const res = await call(() => transferApi.listImportBatches(), { quiet: true })
-    if (res.ok) setBatches(res.data)
-  }
-
+  /** Goes up when the list of imports has changed and must be read again. */
+  const [changes, setChanges] = useState(0)
   useEffect(() => {
-    void refreshBatches()
-  }, [])
+    let current = true
+    void call(() => transferApi.listImportBatches(), { quiet: true }).then((res) => {
+      if (current && res.ok) setBatches(res.data)
+    })
+    return () => {
+      current = false
+    }
+  }, [changes])
 
   const undoBatch = async (batch: ImportBatchView) => {
     if (working) return
@@ -58,7 +61,7 @@ export function Import({ onImported }: { onImported: () => void }) {
     setWorking('')
     if (!res.ok) return setError(res.error.message)
     setDone(`Undid import of ${batch.name}: removed ${plural(res.data.notesRemoved, 'item')} and ${plural(res.data.cardsRemoved, 'card')}. Other reviews were kept.`)
-    void refreshBatches()
+    setChanges((n) => n + 1)
     onImported()
   }
 
@@ -68,7 +71,7 @@ export function Import({ onImported }: { onImported: () => void }) {
     setError('')
     setDone('')
     setWorking(`Reading the file to see what it would add. A large one takes a few seconds. ${KEEP_OPEN}`)
-    const answer = await call(() => transferApi.previewImport({ data: { ...chosen, track: lang, columns } }))
+    const answer = await call(() => transferApi.previewImport({ data: { ...chosen, track: lang, columns } }), { timeoutMs: LONG_TIMEOUT_MS })
     if (turn !== asked.current) return
     setAsking(null)
     setWorking('')
@@ -119,7 +122,7 @@ export function Import({ onImported }: { onImported: () => void }) {
     setPreview(null)
     setFile(null)
     if (input.current) input.current.value = ''
-    void refreshBatches()
+    setChanges((n) => n + 1)
     onImported()
   }
 

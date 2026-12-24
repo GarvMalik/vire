@@ -45,7 +45,7 @@ export function RecoveryBanner() {
     if (busy) return
     setBusy(true)
     setError('')
-    const result = await call(() => profilesApi.exitRecovery())
+    const result = await call(() => profilesApi.exitRecovery(), { timeoutMs: LONG_TIMEOUT_MS })
     if (result.ok) return window.location.reload()
     setError(result.error.message)
     setBusy(false)

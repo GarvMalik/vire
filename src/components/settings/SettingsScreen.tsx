@@ -3,7 +3,7 @@ import type { Track } from '~/lib/shared/card'
 import type { Settings } from '~/lib/shared/scheduling'
 import { audioApi } from '../audio-client'
 import { Heard, PlayButtons, PlayerProvider } from '../audio/Play'
-import { call } from '../call'
+import { call, REMOTE_TIMEOUT_MS } from '../call'
 import { Page } from '../shell/Page'
 import { useApplySettings } from '../shell/settings'
 import { studyApi } from '../study-client'
@@ -242,7 +242,7 @@ const SAMPLES: { lang: Track; name: string; text: string }[] = [
 function Voices({ fields, onChange }: { fields: SettingsFields; onChange: (part: Partial<SettingsFields>) => void }) {
   const [voices, setVoices] = useState<Partial<Record<Track, string>>>({})
   const check = async (lang: Track, text: string) => {
-    const result = await call(() => audioApi.speak({ data: { text, lang, rate: 'normal' } }))
+    const result = await call(() => audioApi.speak({ data: { text, lang, rate: 'normal' } }), { timeoutMs: REMOTE_TIMEOUT_MS })
     const voice = !result.ok ? result.error.message : result.data.kind === 'file' ? result.data.voice : 'The browser’s own voice'
     setVoices((v) => ({ ...v, [lang]: voice }))
   }

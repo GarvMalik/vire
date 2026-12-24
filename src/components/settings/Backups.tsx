@@ -24,7 +24,7 @@ export function Backups({ version }: { version: number }) {
     if (working) return
     setSaid({ error: '', done: '' })
     setWorking('Making a backup.')
-    const answer = await call(() => transferApi.makeBackup())
+    const answer = await call(() => transferApi.makeBackup(), { timeoutMs: LONG_TIMEOUT_MS })
     setWorking('')
     if (!answer.ok) return setSaid({ error: answer.error.message, done: '' })
     set(answer.data)
@@ -35,7 +35,7 @@ export function Backups({ version }: { version: number }) {
     if (working) return
     setSaid({ error: '', done: '' })
     setWorking('Counting the reviews that are newer than this copy.')
-    const answer = await call(() => transferApi.previewRestore({ data: { name: backup.name } }))
+    const answer = await call(() => transferApi.previewRestore({ data: { name: backup.name } }), { timeoutMs: LONG_TIMEOUT_MS })
     setWorking('')
     if (!answer.ok) return setSaid({ error: answer.error.message, done: '' })
     setAsked({ backup, newer: answer.data.newer })
@@ -98,7 +98,7 @@ function Confirm({ backup, counted, onClose }: { backup: BackupView; counted: nu
     if (answer.ok) return window.location.reload()
     setError(answer.error.message)
     // The number may have changed, and the one that is confirmed must be the one that is shown.
-    const again = await call(() => transferApi.previewRestore({ data: { name: backup.name } }))
+    const again = await call(() => transferApi.previewRestore({ data: { name: backup.name } }), { timeoutMs: LONG_TIMEOUT_MS })
     if (again.ok) setNewer(again.data.newer)
     setBusy(false)
   }

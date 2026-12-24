@@ -264,7 +264,7 @@ function DeleteProfileDialog({
     if (busy || typed.trim() !== profile.id) return
     setBusy(true)
     setError('')
-    const result = await call(() => profilesApi.deleteProfile({ data: { profileId: profile.id, confirmSlug: typed.trim() } }))
+    const result = await call(() => profilesApi.deleteProfile({ data: { profileId: profile.id, confirmSlug: typed.trim() } }), { timeoutMs: LONG_TIMEOUT_MS })
     if (!result.ok) {
       setError(result.error.message)
       setBusy(false)

@@ -1,7 +1,7 @@
 import { useEffect, useId, useState, type FormEvent } from 'react'
 import type { LoadSimulation } from '~/lib/shared/memory'
 import type { Settings } from '~/lib/shared/scheduling'
-import { call } from '../call'
+import { call, LONG_TIMEOUT_MS } from '../call'
 import { Bars } from '../memory/Charts'
 import { AsTable } from '../memory/DataTable'
 import { loadFigure, plural, retentionNotes, retentionText } from '../memory/figures'
@@ -64,7 +64,7 @@ export function Retention({ saved, onSaved }: { saved: Settings; onSaved: (setti
       return setSaid({ error: '', done: 'Saved. It applies from the next review of each card.' })
     }
     setSaid({ error: '', done: 'Saved. Moving the due dates. Keep this window open.' })
-    const moved = await call(() => memoryApi.moveDueDates())
+    const moved = await call(() => memoryApi.moveDueDates(), { timeoutMs: LONG_TIMEOUT_MS })
     setBusy(false)
     setMove(false)
     if (!moved.ok) return setSaid({ error: `Retention was saved, but the due dates were not moved. ${moved.error.message}`, done: '' })

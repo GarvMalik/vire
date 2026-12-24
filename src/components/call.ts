@@ -7,6 +7,9 @@ const TIMED_OUT = 'Vire took too long to answer. Check that it is still running,
 const SIGNED_OUT = 'You are signed out. Try again to sign in.'
 const READ_ONLY = 'Recovery preview is read-only. Exit preview or promote this snapshot to make changes.'
 export const DEFAULT_TIMEOUT_MS = 15_000
+/** For what may wait for a model or another site. The server itself gives up after 60 seconds, and says why. */
+export const REMOTE_TIMEOUT_MS = 75_000
+/** For what goes through the whole database or a large file, or first waits for other work to finish. */
 export const LONG_TIMEOUT_MS = 5 * 60_000
 
 const isReadOnlyError = (error: unknown): boolean => {
