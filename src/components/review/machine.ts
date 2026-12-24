@@ -191,9 +191,12 @@ export function suggestedGrade(state: ReviewState): Grade | null {
   return state.status === 'ready' && state.revealed && !state.overridden && state.typed?.check?.verdict === 'mismatch' ? 1 : null
 }
 
-/** A wrong typed or chosen answer saves Again by itself (D15). */
+/**
+ * A wrong typed or chosen answer saves Again by itself (D15). Not in a drill that leaves the schedule alone: it has
+ * no panel to keep the answer on screen, so Again is only suggested.
+ */
 export function gradesItself(state: ReviewState): boolean {
-  return state.status === 'ready' && state.revealed && !state.overridden && state.typed?.check?.verdict === 'mismatch'
+  return state.status === 'ready' && state.view.practiceMode !== 'cram' && state.revealed && !state.overridden && state.typed?.check?.verdict === 'mismatch'
 }
 
 /** "My answer was right" is offered after a mismatch, typed or chosen (D15). */
@@ -250,7 +253,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
     case 'grade': {
       if (!state.card || state.pending || !canGrade(state, action.input.grade)) return state
       const { view, card } = state
-      const pending: Pending = { input: action.input, card, typed: state.typed, before: view, status: 'saving', drawer: action.input.grade === 1 && !state.overridden }
+      const pending: Pending = { input: action.input, card, typed: state.typed, before: view, status: 'saving', drawer: action.input.grade === 1 && !state.overridden && view.practiceMode !== 'cram' }
       // Again keeps the card on screen: the drawer opens beside it.
       if (pending.drawer) return { ...state, queued: null, pending, notice: null }
       const next = view.upcoming

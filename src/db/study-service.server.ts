@@ -11,7 +11,7 @@ import type { Scheduler } from '../lib/srs/scheduler'
 import { BACKLOG_DAYS, buildCramQueue, buildQueue, buildScopedQueue, gradedNotes, isBuried, isSnoozed, MIN_USUAL_LOAD, nextWaveTeach, type Queue, type QueueCard, type WaveCardMeta } from '../lib/srs/queue'
 import { estimateMinutes, progress, type SessionPool } from '../lib/srs/session'
 import { SETTLED_S90_DAYS, SETTLED_SUCCESS_DAYS, stageOf, takesTypedAnswer } from '../lib/srs/stage'
-import { CardAnswer, CardPrompt, STUDY_MODES, type Track } from '../lib/shared/card'
+import { CardAnswer, CardPrompt, splitForms, STUDY_MODES, type Track } from '../lib/shared/card'
 import { ChapterBody } from '../lib/shared/content'
 import { CauseInput, RetryInput, type CauseResult, type RetryResult, type RuleHelp } from '../lib/shared/remediation'
 import type { Practice } from '../lib/shared/practice'
@@ -799,6 +799,14 @@ export function swapCard(db: Db, input: { sessionId: string; cardId: string }, n
         const session = await repo.getSessionRow(tx, sessionId)
         if (!session) return noSession()
         if (session.endedAt !== null || isStale(session, now)) return closedSession()
+        // A drill just leaves the card out. It says nothing about the day's session.
+        if (session.practiceMode === 'cram') {
+          const queue = session.queue.filter((id, i) => i < session.position || id !== cardId)
+          if (queue.length === session.queue.length && session.pinnedCardId !== cardId) return ok(session)
+          const change = { queue, pinnedCardId: session.pinnedCardId === cardId ? null : session.pinnedCardId, lastActiveAt: now }
+          await repo.updateSession(tx, session.id, change)
+          return ok({ ...session, ...change })
+        }
         const aside = await repo.setAsideOn(tx, session.studyDay)
         if (aside.has(cardId)) return ok(session)
         const card = await repo.getCard(tx, cardId)
@@ -1038,7 +1046,9 @@ export function gradeCard(db: Db, input: GradeInput, now: number): Promise<Resul
             durationMs: data.durationMs,
             answerText: data.answerText,
           })
-          const nextPosition = session.position + 1
+          // Cards suspended or deleted since the drill began are passed over, so the place is counted from the card itself.
+          const at = session.queue.indexOf(card.id, session.position)
+          const nextPosition = at === -1 ? session.position : at + 1
           let nextQueue = session.queue
           if (data.grade === 1) {
             nextQueue = [...session.queue]
@@ -1203,6 +1213,26 @@ export function saveSettings(db: Db, input: z.input<typeof Settings>, now: numbe
   })
 }
 
+/** `*form*` marks are for the eye. */
+const unmarked = (text: string) => splitForms(text).map((part) => part.text).join('').trim()
+
+/**
+ * What a card says in the audio drill, or null where it makes no sense without looking. "Which word is it?" and a
+ * choice between options are such cards: their meaning is asked instead, if the note has one.
+ */
+function listenPair({ row, prompt, answer, noteData, noteKind, lemma, track }: repo.CardContent): Pick<AudioDrillItem, 'promptText' | 'promptLang' | 'answerText' | 'answerLang'> | null {
+  const gloss = unmarked(prompt.gloss ?? noteData.gloss ?? '')
+  const said = unmarked(answer.display)
+  if (row.mode === 'listen' || row.mode === 'decide' || prompt.options)
+    // In a chapter the note can stand for a rule, and its gloss then names the rule.
+    return (noteKind === 'word' || noteKind === 'phrase') && noteData.gloss && lemma ? { promptText: unmarked(noteData.gloss), promptLang: 'en', answerText: lemma, answerLang: track } : null
+  // A gap cannot be read aloud, so the meaning is.
+  const gap = prompt.text.includes('___')
+  const asked = gap ? gloss : unmarked(prompt.text)
+  if (!asked || !said) return null
+  return { promptText: asked, promptLang: gap ? 'en' : prompt.lang, answerText: said, answerLang: answer.lang }
+}
+
 /** Loads sequential speakable prompt/answer pairs for Hands-Free Audio-Only Drill (R8.4.5). */
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export function getAudioDrill(db: Db, input: z.input<typeof AudioDrillInput>, _now: number): Promise<Result<AudioDrillView>> {
@@ -1213,33 +1243,17 @@ export function getAudioDrill(db: Db, input: z.input<typeof AudioDrillInput>, _n
     if (!col) return fail('not_found', 'That chapter or pack does not exist.')
     const cards = await repo.scopedLightCards(db.orm, col.id)
     cards.sort((a, b) => a.notePosition - b.notePosition || a.place - b.place || (a.id < b.id ? -1 : 1))
-    const seenNotes = new Set<string>()
+    const byNote = new Map<string, string[]>()
+    for (const card of cards) byNote.set(card.noteId, [...(byNote.get(card.noteId) ?? []), card.id])
     const items: AudioDrillItem[] = []
-    for (const card of cards) {
-      if (seenNotes.has(card.noteId)) continue
-      const content = await repo.cardContent(db.orm, card.id)
-      if (!content) continue
-      const lemma = content.lemma || content.answer.display
-      const promptClean = content.prompt.text.replace(/_{2,}/g, '').trim()
-      // Prefer speaking the English gloss/meaning when prompt is a cloze gap so audio stays natural.
-      const promptText = content.prompt.text.includes('___')
-        ? (content.prompt.gloss?.trim() || content.noteData.gloss?.trim() || promptClean)
-        : (promptClean || lemma)
-      const promptLang: Track = content.prompt.text.includes('___') ? 'en' : content.prompt.lang
-      const answerText = content.answer.display.trim() || lemma
-      const answerLang: Track = content.answer.lang
-      if (!promptText || !answerText) continue
-      seenNotes.add(card.noteId)
-      items.push({
-        cardId: card.id,
-        noteId: card.noteId,
-        lemma,
-        promptText,
-        promptLang,
-        answerText,
-        answerLang,
-        region: content.region,
-      })
+    for (const [noteId, cardIds] of byNote) {
+      for (const cardId of cardIds) {
+        const content = await repo.cardContent(db.orm, cardId)
+        const pair = content && listenPair(content)
+        if (!content || !pair) continue
+        items.push({ cardId, noteId, lemma: content.lemma || pair.answerText, ...pair, region: content.region })
+        break
+      }
     }
     return ok({
       collectionId: col.id,

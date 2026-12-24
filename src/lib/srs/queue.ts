@@ -164,7 +164,7 @@ export function buildQueue(input: QueueInput): Queue {
   const microBlock = clamp(input.languageMicroBlockSize ?? DEFAULT_LANGUAGE_MICRO_BLOCK_SIZE, 5, 10)
   const orderedSettled = orderSettled(settled, microBlock)
   const ordered = [...blocks(learning, a1Block), ...orderedSettled]
-  const final = input.introduceBeforeTest ? interleaveWaves({ ordered, studyDay: input.studyDay }) : ordered
+  const final = input.introduceBeforeTest ? interleaveByLanguage(ordered, input.studyDay, microBlock) : ordered
   const count = (cards: QueueCard[]) => ({
     fi: cards.filter((c) => c.track === 'fi').length,
     en: cards.filter((c) => c.track === 'en').length,
@@ -401,6 +401,39 @@ function partitionUnseenWaves(unseen: readonly QueueCard[]): QueueCard[][] {
   return waves
 }
 
+/** One wave with the most due cards that can stand between its cards, so a block this long never divides a wave. */
+const WAVE_SPAN = 8
+
+/**
+ * The waves of each language, in turns of one language of up to `block` cards (REQ-6205). Mixing the waves over the
+ * whole queue would put a due English card between every two new Finnish ones. A turn always holds whole waves: the
+ * next wave of the other language would otherwise be asked before it is taught.
+ */
+function interleaveByLanguage(ordered: readonly QueueCard[], studyDay: StudyDay, block: number): QueueCard[] {
+  const longest = Math.max(WAVE_SPAN, block)
+  const tracks = [...new Set(ordered.map((c) => c.track))]
+  if (tracks.length < 2 || !ordered.some(isUnseenCard)) return interleaveWaves({ ordered, studyDay })
+  const turns = tracks.map((track) => {
+    const out: QueueCard[][] = []
+    for (const segment of waveSegments({ ordered: ordered.filter((c) => c.track === track), studyDay })) {
+      let rest = segment
+      while (rest.length > 0) {
+        // No tail of one or two cards where that can be helped.
+        const size = rest.length <= Math.max(longest, 10) ? rest.length : rest.length < longest + 3 ? Math.max(WAVE_SPAN, rest.length - 3) : longest
+        const part = rest.slice(0, size)
+        const last = out.at(-1)
+        if (last && last.length + part.length <= longest) last.push(...part)
+        else out.push([...part])
+        rest = rest.slice(size)
+      }
+    }
+    return out
+  })
+  const queue: QueueCard[] = []
+  for (let i = 0; turns.some((list) => i < list.length); i++) for (const list of turns) queue.push(...(list[i] ?? []))
+  return queue
+}
+
 /**
  * Pure wave interleaver (R8.2b.2): partitions unseen new cards (`state = 0, reps = 0, introducedAt = null`)
  * into micro-waves of 3 to 4, deterministically shuffles each wave's retrieval order (keeping item 0
@@ -408,16 +441,23 @@ function partitionUnseenWaves(unseen: readonly QueueCard[]): QueueCard[][] {
  * due review cards proportionally across waves.
  */
 export function interleaveWaves(input: { ordered: readonly QueueCard[]; studyDay: StudyDay }): QueueCard[] {
+  return waveSegments(input).flat()
+}
+
+/** Each wave with the due cards mixed into it. */
+function waveSegments(input: { ordered: readonly QueueCard[]; studyDay: StudyDay }): QueueCard[][] {
   const unseen = input.ordered.filter(isUnseenCard)
-  if (unseen.length === 0) return [...input.ordered]
+  if (unseen.length === 0) return [[...input.ordered]]
   const existing = input.ordered.filter((c) => !isUnseenCard(c))
   const waves = partitionUnseenWaves(unseen)
 
-  const out: QueueCard[] = []
+  const segments: QueueCard[][] = []
   let eIdx = 0
   for (let w = 0; w < waves.length; w++) {
     const waveNew = waves[w] ?? []
     if (waveNew.length === 0) continue
+    const out: QueueCard[] = []
+    segments.push(out)
 
     // Keep waveNew[0] first (longest lag after teaching the wave) and deterministically shuffle the rest.
     let shuffled: QueueCard[]
@@ -476,7 +516,7 @@ export function interleaveWaves(input: { ordered: readonly QueueCard[]; studyDay
       }
     }
   }
-  return out
+  return segments
 }
 
 export type WaveCardMeta = {

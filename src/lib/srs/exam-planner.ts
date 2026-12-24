@@ -3,7 +3,7 @@
  * Pure: computes a steady new-card pace with a 14-day pre-exam consolidation buffer
  * and projects exam-day recall using the FSRS-7 forgetting curve.
  */
-import { DAY_MS } from '../shared/day'
+import { DAY_MS, studyDayOf } from '../shared/day'
 import type { ExamPlan } from '../shared/scheduling'
 import { memoryModel } from './scheduler'
 
@@ -58,7 +58,8 @@ export function planExamReadiness(
   now: number,
 ): ExamReadiness | null {
   const examMs = parseExamDateMs(plan.date)
-  if (examMs === null) return null
+  // Once the day is over there is nothing left to plan.
+  if (examMs === null || plan.date < studyDayOf(now)) return null
 
   const daysRemaining = Math.max(0, Math.ceil((examMs - now) / DAY_MS))
   const inFinalWindow = daysRemaining <= CONSOLIDATION_BUFFER_DAYS

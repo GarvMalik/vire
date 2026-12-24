@@ -130,12 +130,14 @@ function ExamReadinessStrip({ readiness }: { readiness: ExamReadiness }) {
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 className="type-heading">{readiness.label}</h2>
         <p className="type-data text-ink-muted">
-          {readiness.date} · {readiness.daysRemaining === 0 ? 'today' : plural(readiness.daysRemaining, 'day')} left
+          {readiness.date} · {readiness.daysRemaining === 0 ? 'today' : `${plural(readiness.daysRemaining, 'day')} left`}
         </p>
       </div>
       <p className="mt-2 max-w-measure type-body text-ink-muted">
         {readiness.unstartedCount > 0
-          ? `${readiness.dailyNewPace} new ${readiness.dailyNewPace === 1 ? 'card' : 'cards'} a day finishes ${plural(readiness.unstartedCount, 'unseen card')} before the 14-day review buffer.`
+          ? readiness.inFinalWindow
+            ? `${plural(readiness.unstartedCount, 'card')} not started. The last 14 days are for review, so new cards can wait.`
+            : `${readiness.dailyNewPace} new ${readiness.dailyNewPace === 1 ? 'card' : 'cards'} a day finishes ${plural(readiness.unstartedCount, 'unseen card')} before the 14-day review buffer.`
           : 'All cards in scope have been started.'}{' '}
         {recallPct !== null
           ? `Projected recall on ${readiness.date}: ${recallPct}% across ${plural(readiness.studiedCount, 'studied card')}.`

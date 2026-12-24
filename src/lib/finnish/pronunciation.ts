@@ -25,6 +25,16 @@ const FINNISH_LOANWORDS: Record<string, string> = {
   bussi: '*bus*·si',
 }
 
+/**
+ * Compounds in the course whose parts meet where the syllable rules would divide wrongly, found by comparing every
+ * word with Voikko's hyphenation. `|` stands between the parts, and endings may follow.
+ */
+const COMPOUND_SEAMS = [
+  'vuokran|antaj', 'muutto|ilmoitu', 'omistus|asun', 'vika|ilmoitu', 'irtisanomis|ai', 'yleis|avai', 'terveys|asem',
+  'vastaan|ot', 'työn|antaj', 'vero|prosent', 'saapumis|ilmoitu', 'aines|os', 'kansan|edusta', 'vuoden|ai', 'iso|isä',
+  'tyttö|ystäv',
+].map((seam) => seam.split('|') as [string, string])
+
 const isVowel = (ch: string): boolean => VOWELS.has(ch)
 
 /** Strips outer punctuation while keeping internal hyphens and Finnish hiatus apostrophes. */
@@ -55,6 +65,8 @@ export function isPronunciationEligible(input: {
 export function syllabifyFinnishWord(raw: string): string[] {
   const word = stripEdgePunctuation(raw.normalize('NFC').toLowerCase())
   if (!word) return []
+  const seam = COMPOUND_SEAMS.find(([first, second]) => word.startsWith(first + second))
+  if (seam) return [seam[0], word.slice(seam[0].length)].flatMap(syllabifyFinnishWord)
   // Apostrophe explicitly marks a vowel hiatus boundary (e.g. vaa'an -> vaa·an).
   if (word.includes("'") || word.includes('’')) {
     return word.split(/['’]/u).filter(Boolean).flatMap(syllabifyFinnishWord)

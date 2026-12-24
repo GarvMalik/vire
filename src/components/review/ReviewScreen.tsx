@@ -221,7 +221,7 @@ function Review({ scope }: { scope: ReviewScope }) {
             </p>
           )}
         </div>
-        <div className="flex flex-wrap items-center justify-end gap-x-2 gap-y-1 sm:gap-x-4">
+        <div className="ml-auto flex flex-wrap items-center justify-end gap-x-2 gap-y-1 sm:gap-x-4">
           {canBury && (
             <Button aria-disabled={review.burying} aria-keyshortcuts="B" onClick={() => void review.buryCurrent()}>
               Bury <Kbd single>B</Kbd>

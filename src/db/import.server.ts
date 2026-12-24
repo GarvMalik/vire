@@ -34,7 +34,8 @@ import * as t from './schema'
 /** A file that is refused as a whole. The message is for the user. */
 export class Refused extends Error {}
 
-const MAX_DEPTH = 8
+/** A supplied chapter goes to 10: body, section, exercise, answer, example. */
+const MAX_DEPTH = 12
 const MAX_OBJECTS = 2_000_000
 const MAX_VALUES = 20_000_000
 const MAX_TEXT_ROWS = 100_000

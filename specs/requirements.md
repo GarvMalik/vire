@@ -224,6 +224,27 @@ WHEN the learner answers an exercise on a chapter page, the app SHALL say at onc
 - Each section can name the items it explains, so that a mistake can lead to it (R7.3.4).
 - The sentences follow REQ-022: until a person has read them, the page says so.
 
+### REQ-036 Practice of one chapter or pack (event) — added on 2026-12-24
+WHEN the learner practises one chapter or pack, the app SHALL either study it with the schedule, or drill it without touching the schedule, and SHALL say which.
+
+- With the schedule: grades are ordinary reviews (REQ-001, REQ-002). A chapter or pack that is not started is started by it. The number of new cards is chosen there, apart from the daily limit (REQ-024).
+- A drill, and the audio drill, write only to `practice_logs`, which is append-only like `review_logs`. No card, review log, date or epoch changes.
+- In a drill a wrong answer stays on screen beside the right one, and Again is only suggested. The card comes back three cards later. No panel asks for a cause.
+- The audio drill asks only what makes sense without looking. A listening or choice card is asked by its meaning, or left out.
+- A card can be buried until another study day. Its schedule does not change, and a memory reset takes the bury away.
+
+### REQ-037 New items are taught first (state) — added on 2026-12-24
+WHILE "Introduce new items before testing" is on, the app SHALL show each new item, in groups of 3 or 4, before it asks for it.
+
+- Showing an item writes no review. Drills and contrast drills show nothing first.
+- Finnish and English still take turns of several cards, and an item is never asked before its group is shown.
+- A word or phrase of up to four words has a written pronunciation. It is never shown where it would give an answer away (REQ-006).
+
+### REQ-038 Exam plan (state) — added on 2026-12-24
+WHILE an exam date is set, the app SHALL show the new cards a day that finish the chosen cards 14 days before it, and the recall predicted for that day.
+
+- It only informs: it changes no limit and no date. In the last 14 days it says that new cards can wait, and after the day it is gone.
+
 ### REQ-026 Supplied curriculum (ubiquitous) — added
 The app SHALL come with the chapters, vocabulary packs and English set listed in the content manifest in `specs/tasks.md`, covering all seven Finnish grammar domains and the levels stated there.
 
@@ -359,6 +380,9 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-034 | Phase 7.2 | unit `compose`, `validate-finnish`, e2e `conversations.spec.ts` |
 | REQ-035 | Phase 7.3 | unit `build`, `exercise`, `practice-words`, `compose`, `validate-finnish`; e2e `builder.spec.ts`, `try-it.spec.ts` |
+| REQ-036 | Phase 8.2 to 8.4 | unit `scoped-practice`, `phase8-review`, `drawer`; e2e `phase83-declutter-practice.spec.ts`, `phase84-loops.spec.ts` |
+| REQ-037 | Phase 8.2b | unit `teach-wave`, `phase8-review`, `pronunciation`; e2e `teach-wave.spec.ts` |
+| REQ-038 | Phase 8.4 | unit `phase84-services`, `phase8-review` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |

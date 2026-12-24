@@ -72,6 +72,7 @@ export async function memoryOnlyReset(
               misses = 0,
               leech_at = NULL,
               reformulated_at = NULL,
+              buried_until_day = NULL,
               version = version + 1`
           : sql`UPDATE cards SET
               state = 0,
@@ -90,6 +91,7 @@ export async function memoryOnlyReset(
               misses = 0,
               leech_at = NULL,
               reformulated_at = NULL,
+              buried_until_day = NULL,
               suspended_at = NULL,
               version = version + 1`,
       )

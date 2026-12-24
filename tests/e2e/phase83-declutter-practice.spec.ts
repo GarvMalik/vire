@@ -128,3 +128,14 @@ for (const scheme of ['light', 'dark'] as const) {
     await clean(page, `finnish collapsed domains (${scheme})`)
   })
 }
+
+test('REQ-036 a wrong answer in a drill stays beside the right one, and Again goes on to the next card', async ({ page, course }) => {
+  await gotoReady(page, `${course.url}/finnish`)
+  const href = (await page.locator('a[href^="/finnish/"]').first().getAttribute('href')) ?? ''
+  await gotoReady(page, `${course.url}/review?collection=${href.split('/')[2]}&mode=cram&preset=all`)
+  await page.getByLabel('Your answer').fill('qqq')
+  await page.getByRole('button', { name: /^Check/ }).click()
+  await page.getByRole('button', { name: /^Again/ }).click()
+  await expect(page.getByText('Rated Again. Schedule unchanged.')).toBeVisible()
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+})

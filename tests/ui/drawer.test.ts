@@ -46,6 +46,18 @@ describe('REQ-007 Again opens the drawer', () => {
     expect(gradesItself(run(missed[0] as Action, { type: 'reveal' }))).toBe(false)
   })
 
+  it('REQ-036 in a drill a wrong answer stays on screen, Again is only suggested, and no panel opens', () => {
+    const cram = { practiceMode: 'cram' as const }
+    const checked = run({ type: 'loaded', view: view(card('a'), card('b'), cram) }, ...missed.slice(1, 3))
+    expect(gradesItself(checked)).toBe(false)
+    expect(suggestedGrade(checked)).toBe(1)
+    const sent = reduce(checked, { type: 'grade', input: input() }) as Ready
+    expect(sent.pending?.drawer).toBe(false)
+    const saved = reduce(sent, { type: 'gradeSaved', attemptId: 'a1', view: { ...after, ...cram } }) as Ready
+    expect(saved.miss).toBeNull()
+    expect(saved.card?.id).toBe('b')
+  })
+
   it('REQ-007 keeps the card until Again is saved, takes no second grade, then opens', () => {
     const saving = run(...missed)
     expect(saving.card?.id).toBe('a')

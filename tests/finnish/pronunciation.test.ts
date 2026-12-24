@@ -135,3 +135,12 @@ describe('Anti-spoiler pronunciation visibility rules (R8.2b.5)', () => {
     ).toEqual({ respelling: '*chuffed*', ipa: '/tʃʌft/' })
   })
 })
+
+describe('Compounds', () => {
+  it('REQ-037 divides a compound where its parts meet, with its endings', () => {
+    expect(finnishPronunciation('isoisä')).toBe('*i*·so·i·sä')
+    expect(finnishPronunciation('tyttöystävälle')).toBe('*tyt*·tö·ys·tä·väl·le')
+    expect(finnishPronunciation('vastaanotto')).toBe('*vas*·taan·ot·to')
+    expect(finnishPronunciation('työnantaja')).toBe('*työn*·an·ta·ja')
+  })
+})

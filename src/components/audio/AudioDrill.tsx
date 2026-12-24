@@ -24,11 +24,6 @@ const PAUSE_OPTIONS = [3, 5, 8] as const
 type PauseSeconds = (typeof PAUSE_OPTIONS)[number]
 type StepPhase = 'idle' | 'prompt' | 'pause' | 'answer' | 'done'
 
-function makeAttemptId(): string {
-  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID()
-  return '00000000-0000-4000-8000-000000000000'
-}
-
 export function AudioDrillScreen({ collectionId }: { collectionId?: string | undefined }) {
   const { state, retry } = useLoad(
     `audio-drill ${collectionId ?? ''}`,
@@ -118,7 +113,8 @@ function DrillPlayer({ drill }: { drill: AudioDrillView }) {
           try {
             const utter = new SpeechSynthesisUtterance(text)
             utter.lang = lang === 'fi' ? 'fi-FI' : region === 'american' ? 'en-US' : 'en-GB'
-            const fallbackTimer = setTimeout(resolve, 2500)
+            // For a browser that never says it has finished. A long sentence must not be cut short.
+            const fallbackTimer = setTimeout(resolve, 2500 + text.length * 120)
             utter.onend = () => {
               clearTimeout(fallbackTimer)
               resolve()
@@ -172,7 +168,7 @@ function DrillPlayer({ drill }: { drill: AudioDrillView }) {
       void call(() =>
         studyApi.logAudioDrill({
           data: {
-            attemptId: makeAttemptId(),
+            attemptId: crypto.randomUUID(),
             cardId: currentItem.cardId,
             collectionId: drill.collectionId,
             durationMs,
