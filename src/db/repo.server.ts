@@ -40,6 +40,7 @@ export type LightCard = {
   collectionPosition: number
   notePosition: number
   collectionCefr: string | null
+  tier: number | null
 }
 
 /**
@@ -87,7 +88,8 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
     SELECT json_group_array(json_array(
       c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
       c.success_days, c.first_rating, coalesce(main.id, ''), coalesce(main.title, ''),
-      coalesce(main.position, 0), coalesce(main.note_position, 0), main.cefr
+      coalesce(main.position, 0), coalesce(main.note_position, 0), main.cefr,
+      CAST(json_extract(n.data, '$.detail.tier') AS INTEGER)
     )) AS rows
     FROM cards c
     JOIN notes n ON n.id = c.note_id
@@ -100,7 +102,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
 export async function lightCards(conn: Conn, dueBy?: { now: number; day: StudyDay }): Promise<LightCard[]> {
   return packed<LightCard>(conn, lightCardsQuery(dueBy), [
     'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
-    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr',
+    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier',
   ])
 }
 

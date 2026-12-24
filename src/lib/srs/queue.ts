@@ -26,6 +26,8 @@ export type QueueCard = {
   notePosition: number
   /** Optional CEFR level of the card's primary chapter, used for A1 initial encoding blocks (REQ-6206). */
   cefr?: string | null
+  /** Optional pack frequency tier (1, 2, or 3) so Tier 1 cards are introduced before Tier 2 and Tier 3 (R7.5.1). */
+  tier?: number | null
 }
 
 export type QueueInput = {
@@ -43,6 +45,8 @@ export type QueueInput = {
   languageMicroBlockSize?: number
   /** Configurable initial encoding block size for new A1 cards (3..5, default 4; REQ-6206). */
   a1NewBlockSize?: number
+  /** Opt-in round-robin new card selection across started collections per track (R7.5.1). */
+  mixNewPacks?: boolean
 }
 
 export type Queue = {
@@ -54,8 +58,9 @@ export type Queue = {
 
 const byText = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
 const byRecall = (a: QueueCard, b: QueueCard) => a.retrievability - b.retrievability || a.dueAt - b.dueAt || byText(a.id, b.id)
+const tierRank = (c: QueueCard) => (typeof c.tier === 'number' ? c.tier : 99)
 const byPosition = (a: QueueCard, b: QueueCard) =>
-  a.collectionPosition - b.collectionPosition || a.notePosition - b.notePosition || byText(a.id, b.id)
+  a.collectionPosition - b.collectionPosition || tierRank(a) - tierRank(b) || a.notePosition - b.notePosition || byText(a.id, b.id)
 
 /** Notes that a card may not be shown for today, because a different card of theirs was graded. */
 export function gradedNotes(gradedToday: QueueInput['gradedToday']): Map<string, Set<string>> {
@@ -98,11 +103,40 @@ export function buildQueue(input: QueueInput): Queue {
     en: newHeldBack ? 0 : Math.max(0, input.newPerDay.en - input.newIntroducedToday.en),
   }
   const fresh: QueueCard[] = []
-  for (const c of input.cards.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)) {
-    if (room[c.track] === 0 || taken.has(c.noteId)) continue
-    taken.add(c.noteId)
-    room[c.track] -= 1
-    fresh.push(c)
+  const candidates = input.cards.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)
+  if (input.mixNewPacks) {
+    // R7.5.1: take new cards round-robin across started collections within each track, preserving tier order inside each.
+    for (const track of ['fi', 'en'] as const) {
+      const buckets = new Map<string, QueueCard[]>()
+      for (const c of candidates) {
+        if (c.track !== track) continue
+        const list = buckets.get(c.collectionId)
+        if (list) list.push(c)
+        else buckets.set(c.collectionId, [c])
+      }
+      const queues = [...buckets.values()]
+      let progressed = true
+      while (room[track] > 0 && progressed) {
+        progressed = false
+        for (const list of queues) {
+          if (room[track] === 0) break
+          while (list.length > 0 && taken.has(list[0]!.noteId)) list.shift()
+          const next = list.shift()
+          if (!next) continue
+          taken.add(next.noteId)
+          room[track] -= 1
+          fresh.push(next)
+          progressed = true
+        }
+      }
+    }
+  } else {
+    for (const c of candidates) {
+      if (room[c.track] === 0 || taken.has(c.noteId)) continue
+      taken.add(c.noteId)
+      room[c.track] -= 1
+      fresh.push(c)
+    }
   }
 
   // Step 5: acquisition and new cards first, in chapter blocks (tighter 3-5 blocks for new A1);

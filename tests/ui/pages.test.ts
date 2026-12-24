@@ -165,7 +165,7 @@ describe('REQ-003 settings stay within their limits', () => {
     expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '10' }, DEFAULT_SETTINGS).ok).toBe(false)
     expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '40000' }, DEFAULT_SETTINGS).ok).toBe(false)
     const valid = readSettings(
-      { ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '1825', finnishVoice: 'fi-FI-HarriNeural', elevenLabsModel: 'eleven_v4' },
+      { ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '1825', finnishVoice: 'fi-FI-HarriNeural', elevenLabsModel: 'eleven_v4', mixNewPacks: true },
       DEFAULT_SETTINGS,
     )
     expect(valid.ok).toBe(true)
@@ -173,10 +173,12 @@ describe('REQ-003 settings stay within their limits', () => {
       expect(valid.data.maximumIntervalDays).toBe(1825)
       expect(valid.data.finnishVoice).toBe('fi-FI-HarriNeural')
       expect(valid.data.elevenLabsModel).toBe('eleven_v4')
+      expect(valid.data.mixNewPacks).toBe(true)
     }
     expect(isSettingsDirty(fieldsOf(DEFAULT_SETTINGS), DEFAULT_SETTINGS)).toBe(false)
     expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '730' }, DEFAULT_SETTINGS)).toBe(true)
     expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), finnishVoice: 'fi-FI-SelmaNeural' }, DEFAULT_SETTINGS)).toBe(true)
+    expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), mixNewPacks: true }, DEFAULT_SETTINGS)).toBe(true)
   })
 })
 

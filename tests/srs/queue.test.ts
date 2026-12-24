@@ -170,6 +170,38 @@ describe('queue', () => {
     expect(young.dueAt).toBe(NOW + 2 * DAY_MS)
     expect(young.scheduledDays).toBe(2)
   })
+
+  it('R7.5.1 introduces Tier 1 before Tier 2 before Tier 3 inside tiered packs', () => {
+    const tiered = [
+      card('t3', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 0, tier: 3 }),
+      card('t2', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 1, tier: 2 }),
+      card('t1a', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 2, tier: 1 }),
+      card('t1b', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 3, tier: 1 }),
+    ]
+    expect(buildQueue(input(tiered, { newPerDay: { fi: 10, en: 3 } })).ids).toEqual(['t1a', 't1b', 't2'])
+  })
+
+  it('R7.5.1 round-robins new cards across started packs when mixNewPacks is enabled, while preserving default order when off', () => {
+    const packA = [
+      card('a1', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 0, tier: 1 }),
+      card('a2', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 1, tier: 2 }),
+      card('a3', { stage: 'new', track: 'en', collectionId: 'uk', collectionPosition: 0, notePosition: 2, tier: 3 }),
+    ]
+    const packB = [
+      card('b1', { stage: 'new', track: 'en', collectionId: 'us', collectionPosition: 1, notePosition: 0, tier: 1 }),
+      card('b2', { stage: 'new', track: 'en', collectionId: 'us', collectionPosition: 1, notePosition: 1, tier: 2 }),
+    ]
+    const packC = [
+      card('c1', { stage: 'new', track: 'en', collectionId: 'genz', collectionPosition: 2, notePosition: 0, tier: 1 }),
+    ]
+    const all = [...packA, ...packB, ...packC]
+    // Off (default): finishes pack A before moving to pack B.
+    expect(buildQueue(input(all, { newPerDay: { fi: 10, en: 4 }, mixNewPacks: false })).ids).toEqual(['a1', 'a2', 'a3', 'b1'])
+    // On: takes round-robin from uk, us, genz, then second card from uk (Tier 1s first!).
+    const mixed = buildQueue(input(all, { newPerDay: { fi: 10, en: 4 }, mixNewPacks: true }))
+    expect(mixed.fresh.en).toBe(4)
+    expect(new Set(mixed.ids)).toEqual(new Set(['a1', 'b1', 'c1', 'a2']))
+  })
 })
 
 describe('session order', () => {

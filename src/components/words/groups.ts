@@ -5,7 +5,7 @@ const GROUPS = [
   { title: 'British slang', keys: ['slang-british'] },
   { title: 'American slang', keys: ['slang-american'] },
   { title: 'Gen Z & internet', keys: ['slang-genz'] },
-  { title: 'Everyday idioms & reactions', keys: ['idioms', 'rare-finds'] },
+  { title: 'Everyday idioms & reactions', keys: ['idioms', 'rare-finds', 'phrasal-verbs'] },
   { title: 'Precision & C1 swaps', keys: ['precision', 'c1-swaps'] },
 ] as const
 

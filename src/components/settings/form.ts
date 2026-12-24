@@ -10,6 +10,7 @@ export type SettingsFields = {
   elevenLabsModel: string
   singleKeys: boolean
   regional: boolean
+  mixNewPacks: boolean
 }
 
 export const fieldsOf = (s: Settings): SettingsFields => ({
@@ -21,6 +22,7 @@ export const fieldsOf = (s: Settings): SettingsFields => ({
   elevenLabsModel: s.elevenLabsModel,
   singleKeys: s.singleKeyShortcuts,
   regional: s.regionalNotes,
+  mixNewPacks: s.mixNewPacks,
 })
 
 const number = (text: string) => (text.trim() === '' ? NaN : Number(text.trim().replace(',', '.')))
@@ -35,7 +37,8 @@ export function isSettingsDirty(fields: SettingsFields, saved: Settings): boolea
     fields.finnishVoice !== base.finnishVoice ||
     fields.elevenLabsModel !== base.elevenLabsModel ||
     fields.singleKeys !== base.singleKeys ||
-    fields.regional !== base.regional
+    fields.regional !== base.regional ||
+    fields.mixNewPacks !== base.mixNewPacks
   )
 }
 
@@ -59,6 +62,7 @@ export function readSettings(fields: SettingsFields, current: Settings): { ok: t
     elevenLabsModel: fields.elevenLabsModel,
     singleKeyShortcuts: fields.singleKeys,
     regionalNotes: fields.regional,
+    mixNewPacks: fields.mixNewPacks,
   })
   if (parsed.success) return { ok: true, data: parsed.data }
   return { ok: false, message: 'New cards a day must be a whole number from 0 to 100.' }

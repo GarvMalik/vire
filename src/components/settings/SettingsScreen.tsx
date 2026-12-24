@@ -161,6 +161,12 @@ function Sections({ initial }: { initial: Settings }) {
           <div>
             <Check label="Single-key shortcuts" help="Cmd or Ctrl shortcuts keep working when this is off." checked={fields.singleKeys} onChange={(e) => set({ singleKeys: e.target.checked })} />
             <Check label="Regional notes" help="Forms heard around Tampere, for listening only." checked={fields.regional} onChange={(e) => set({ regional: e.target.checked })} />
+            <Check
+              label="Mix new cards across started packs"
+              help="Take new cards in turn from each started pack instead of finishing one pack first."
+              checked={fields.mixNewPacks}
+              onChange={(e) => set({ mixNewPacks: e.target.checked })}
+            />
           </div>
         </form>
       </Section>
