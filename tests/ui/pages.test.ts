@@ -43,6 +43,11 @@ describe('REQ-011 what is said on a card', () => {
     expect(sayTarget(card, true, 'standard')?.text).toBe('Kirja on pöydällä.')
     expect(sayTarget(card, true, 'spoken')?.text).toBe('Se on pöydäl.')
   })
+  it('REQ-034 leaves a conversation to the buttons beside its lines', () => {
+    const card = { mode: 'upgrade' as const, track: 'fi' as const, prompt: { ...prompt, lang: 'en' as const, turns: [] }, answer }
+    expect(sayTarget(card, false, 'spoken')).toBeNull()
+    expect(sayTarget(card, true, 'spoken')).toBeNull()
+  })
   it('says the word of a recognition card, not its English meaning', () => {
     const card = { mode: 'flip' as const, track: 'fi' as const, prompt: { ...prompt, text: 'pöytä' }, answer: { ...answer, lang: 'en' as const, display: 'table', examples: [] } }
     expect(sayTarget(card, false, 'standard')).toEqual({ text: 'pöytä', lang: 'fi' })

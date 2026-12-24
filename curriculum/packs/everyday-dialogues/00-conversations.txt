@@ -1,0 +1,146 @@
+key: fi.pack.everyday-dialogues
+prefix: fi.everyday-dialogues
+intro: Short conversations with one turn left for you: meeting someone, a café, a shop, the way, plans, opinions, and a word you have forgotten. Say or write your turn, then compare it with a few good answers. Yours can be just as good, so the app does not mark it. The conversations are in everyday spoken Finnish, and *R* shows the written form.
+
+# ensitapaaminen | ensitapaaminen | concept | - | A1.2 | Meeting someone for the first time
+nuance: People of all ages say *sä* to each other. Names are given without a surname in most everyday meetings.
+they: Hei! Minä olen Laura. Mikä sinun nimesi on? | Hei! Mä oon Laura. Mikä sun nimi on? | Hi! I’m Laura. What’s your name?
+you: Hauska tavata, minä olen Sam. Mistä sinä olet kotoisin? | Hauska tavata, mä oon Sam. Mistä sä oot kotosin? | Nice to meet you, I’m Sam. Where are you from?
+they: Olen kotoisin Oulusta, mutta asun nyt Tampereella. Entä sinä? | Mä oon kotosin Oulusta, mut mä asun nyt Tampereella. Entä sä? | I’m from Oulu, but I live in Tampere now. And you?
+you: Olen kotoisin Espanjasta. Tulin tänne opiskelemaan. | Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan. | I’m from Spain. I came here to study.
+> talk | 2 | Your name is Sam. Say so, and ask where Laura is from.
+say: Minun nimeni on Sam. Mistä sinä tulet? | Mun nimi on Sam. Mistä sä tuut? | My name is Sam. Where do you come from?
+rule: Where someone is from takes *-sta* or *-stä*: *Mistä?* – *Oulusta*. The word *kotoisin* says that it is home, and not only where you have just been.
+vs: Olen kotoisin Oulusta. | I’m from Oulu. | Tulen Oulusta. | I’m from Oulu, or: I’m on my way from there
+> talk | 4 | You are from Spain, and came to Finland to study. Say so.
+say: Tulen Espanjasta. Opiskelen täällä. | Mä tuun Espanjasta. Mä opiskelen täällä. | I come from Spain. I study here.
+rule: What you came to do is *-maan* or *-mään*: *tulin opiskelemaan*, *tulin töihin*.
+
+# kahvilassa | kahvilassa | concept | - | A2.1 | Ordering in a café
+nuance: The name of the thing with *kiitos* is a full and polite order. Finnish has no separate word for ‘please’.
+they: Hei! Mitä saisi olla? | - | Hi! What would you like?
+you: Kahvi ja korvapuusti, kiitos. | - | A coffee and a cinnamon roll, please.
+they: Tuleeko muuta? | Tuleeks muuta? | Anything else?
+you: Ei muuta, kiitos. Voinko maksaa kortilla? | Ei muuta, kiitos. Voinks mä maksaa kortilla? | Nothing else, thanks. Can I pay by card?
+> talk | 2 | Order a coffee and a cinnamon roll.
+say: Saisinko kahvin ja korvapuustin? | Saisinks mä kahvin ja korvapuustin? | Could I have a coffee and a cinnamon roll?
+say: Ottaisin kahvin ja korvapuustin. | Mä ottaisin kahvin ja korvapuustin. | I’d like a coffee and a cinnamon roll.
+rule: With a verb, what you order is a total object and ends in *-n*: *saisinko kahvin*. Without a verb it stays in the basic form: *kahvi, kiitos*.
+> talk | 4 | That is all you want. Say so, and ask if you can pay by card.
+say: Ei kiitos, siinä kaikki. Käykö kortti? | Ei kiitos, siinä kaikki. Käyks kortti? | No thanks, that’s all. Do you take cards?
+rule: *Käykö kortti?* asks whether a card will do. The thing that will do is the subject, so it stays in the basic form.
+
+# vapaa-paikka | onko paikka vapaa | concept | - | A2.1 | Asking if a seat is free
+you: Anteeksi, onko tämä paikka vapaa? | Anteeks, onks tää paikka vapaa? | Excuse me, is this seat free?
+they: On, ole hyvä vain. | On, oo hyvä vaan. | It is, go ahead.
+you: Kiitos! | - | Thank you!
+> talk | 1 | You are in a full café. Ask the person at the table if you can have the seat opposite.
+say: Anteeksi, istuuko tässä joku? | Anteeks, istuuks tässä joku? | Excuse me, is someone sitting here?
+say: Voinko istua tähän? | Voinks mä istuu tähän? | Can I sit here?
+rule: The answer to *istuuko tässä joku* is the other way round: *ei* means that the seat is free.
+
+# kassalla | kassalla | concept | - | A2.1 | At the till
+they: Kaksitoista euroa, kiitos. Otatko kuitin? | Kakstoista euroo, kiitos. Otatsä kuitin? | Twelve euros, please. Do you want the receipt?
+you: En tarvitse, kiitos. Saisinko kassin? | En tarvii, kiitos. Saisinks mä kassin? | I don’t need it, thanks. Could I have a bag?
+they: Totta kai. Paperinen vai muovinen? | - | Of course. Paper or plastic?
+> talk | 2 | You do not need the receipt, but you want a bag.
+say: Ei kiitos. Ottaisin vielä kassin. | Ei kiitos. Mä ottaisin vielä kassin. | No thanks. I’d like a bag as well.
+say: En ota kuittia, mutta voinko saada kassin? | En ota kuittia, mut voinks mä saada kassin? | I won’t take the receipt, but can I have a bag?
+rule: The answer repeats the verb of the question or says only *ei kiitos*. What you do not take is in the partitive: *en ota kuittia*.
+vs: Otan kuitin. | I’ll take the receipt. | En ota kuittia. | I won’t take the receipt.
+
+# tien-kysyminen | tien kysyminen | concept | - | A2.1 | Asking the way
+nuance: Saying the way back in your own words is the best check that you understood it.
+you: Anteeksi, missä on lähin apteekki? | Anteeks, missä on lähin apteekki? | Excuse me, where’s the nearest pharmacy?
+they: Menet suoraan ja käännyt toisesta risteyksestä vasemmalle. | Sä meet suoraan ja käännyt tokasta risteyksestä vasemmalle. | You go straight on and turn left at the second crossing.
+you: Suoraan ja sitten vasemmalle. Onko sinne pitkä matka? | Suoraan ja sit vasemmalle. Onks sinne pitkä matka? | Straight on and then left. Is it a long way?
+they: Ei ole, noin viisi minuuttia kävellen. | Ei oo, noin viis minuuttia kävellen. | No, about five minutes on foot.
+> talk | 1 | Stop someone politely, and ask for the nearest pharmacy.
+say: Anteeksi, tiedätkö, missä täällä on apteekki? | Anteeks, tiiätsä, missä täällä on apteekki? | Excuse me, do you know where there’s a pharmacy here?
+say: Anteeksi, onko täällä lähellä apteekkia? | Anteeks, onks täällä lähellä apteekkia? | Excuse me, is there a pharmacy near here?
+rule: *Anteeksi* stops a stranger politely. In a question about whether there is one at all, the thing is often in the partitive: *onko täällä apteekkia?*
+> talk | 3 | Say the way back to be sure of it, and ask if it is far.
+say: Siis toisesta risteyksestä vasemmalle. Onko se kaukana? | Siis tokasta risteyksestä vasemmalle. Onks se kaukana? | So left at the second crossing. Is it far?
+rule: You turn from a crossing, *risteyksestä*, to the left, *vasemmalle*.
+
+# rakennuksessa | rakennuksessa | concept | - | A2.2 | Finding your way in a building
+you: Anteeksi, missä kerroksessa kirjasto on? | Anteeks, missä kerroksessa kirjasto on? | Excuse me, which floor is the library on?
+they: Kolmannessa. Hissi on tuolla käytävän päässä. | - | On the third. The lift is over there at the end of the corridor.
+you: Kiitos. Onko siellä myös vessa? | Kiitos. Onks siellä myös vessa? | Thanks. Is there a toilet there as well?
+they: On, heti hissin vieressä. | - | Yes, right next to the lift.
+> talk | 1 | Ask the person at the desk which floor the library is on.
+say: Anteeksi, etsin kirjastoa. Missä kerroksessa se on? | Anteeks, mä etin kirjastoa. Missä kerroksessa se on? | Excuse me, I’m looking for the library. Which floor is it on?
+say: Anteeksi, miten pääsen kirjastoon? | Anteeks, miten mä pääsen kirjastoon? | Excuse me, how do I get to the library?
+rule: Floors are counted from the street: *ensimmäinen kerros* is the one you walk into. What you are looking for is in the partitive: *etsin kirjastoa*.
+> talk | 3 | Thank them, and ask about a toilet.
+say: Kiitos! Entä missä on vessa? | - | Thanks! And where’s the toilet?
+rule: *Entä* moves to the next question: *Entä vessa?* is enough by itself.
+
+# kahville | mennään kahville | concept | - | A2.1 | Suggesting a time
+you: Lähdetkö huomenna kahville? | Lähetsä huomenna kahville? | Do you want to go for coffee tomorrow?
+they: Lähden mielelläni. Mihin aikaan? | Lähen mielelläni. Mihin aikaan? | I’d love to. What time?
+you: Käykö sinulle kolmelta? | Käyks sulle kolmelta? | Is three all right for you?
+they: Käy hyvin. Nähdään siellä! | Käy hyvin. Nähään siellä! | That’s fine. See you there!
+> talk | 1 | Ask a friend to go for coffee with you tomorrow.
+say: Mennäänkö huomenna kahville? | Mennäänks huomenna kahville? | Shall we go for coffee tomorrow?
+say: Haluaisitko käydä huomenna kahvilla? | Haluisitsä käydä huomenna kahvilla? | Would you like to go for a coffee tomorrow?
+rule: With *lähteä* and *mennä* you go to coffee, *kahville*. With *käydä* you go and come back, so it is *kahvilla*.
+vs: Mennään kahville. | Let’s go for coffee. | Käydään kahvilla. | Let’s go for a coffee (and come back).
+> talk | 3 | Suggest three o’clock, and ask if it suits your friend.
+say: Kolmelta? Sopiiko se sinulle? | Kolmelta? Sopiiks se sulle? | At three? Does that suit you?
+say: Olisiko kolme hyvä aika? | Oisko kolme hyvä aika? | Would three be a good time?
+rule: The hour takes *-lta* or *-ltä*: *kolmelta*, *neljältä*. The person whom it suits takes *-lle*: *käykö sinulle*.
+
+# kutsusta-kieltaytyminen | kutsusta kieltäytyminen | concept | - | A2.2 | Saying no to an invitation
+nuance: A short reason is enough, and a new time keeps the door open. A bare *en* sounds hard.
+they: Meillä on lauantaina juhlat. Pääsetkö tulemaan? | ~ Meillä on lauantaina bileet. Pääsetsä tulemaan? | We’re having a party on Saturday. Can you come?
+you: Valitettavasti en pääse, minulla on silloin töitä. | Valitettavasti mä en pääse, mulla on sillon töitä. | I’m afraid I can’t make it, I have work then.
+they: Harmi! Entä ensi viikolla? | Harmi! Entä ens viikolla? | What a pity! How about next week?
+you: Ensi viikolla käy paremmin. Palataan asiaan! | Ens viikolla käy paremmin. Palataan asiaan! | Next week is better. Let’s talk about it then!
+> talk | 2 | You have to work on Saturday, so you cannot go. Say so kindly.
+say: Kiitos kutsusta, mutta olen silloin töissä. | Kiitos kutsusta, mut mä oon sillon töissä. | Thanks for the invitation, but I’m at work then.
+say: Voi ei, en pääse lauantaina. Minulla on työvuoro. | Voi ei, mä en pääse lauantaina. Mulla on työvuoro. | Oh no, I can’t make it on Saturday. I have a shift.
+rule: *Päästä* is to be able to come, because nothing stops you. *En pääse* is softer than *en tule*, which says that you do not want to.
+vs: En pääse. | I can’t make it. | En tule. | I’m not coming.
+> talk | 4 | Next week suits you better. Say so, and leave the day open.
+say: Joo, ensi viikolla voisin tulla. Soitellaan! | Joo, ens viikolla mä voisin tulla. Soitellaan! | Yes, I could come next week. Let’s be in touch!
+rule: *Palataan asiaan* and *soitellaan* close the talk and promise to go on with it. Both are passive forms used for ‘let’s’.
+
+# elokuvan-jalkeen | elokuvan jälkeen | concept | - | B1.1 | Giving an opinion and answering one
+they: Minusta tämä elokuva oli aivan liian pitkä. | Musta tää leffa oli ihan liian pitkä. | I thought this film was far too long.
+you: Niin minustakin, mutta loppu oli hyvä. | Niin mustakin, mut loppu oli hyvä. | So did I, but the ending was good.
+they: En ole samaa mieltä. Minusta loppu oli tylsä. | Mä en oo samaa mieltä. Musta loppu oli tylsä. | I don’t agree. I thought the ending was boring.
+you: Voi olla, mutta minä pidin siitä. | ~ Voi olla, mut mä tykkäsin siitä. | Maybe, but I liked it.
+> talk | 2 | You agree. But the ending was good.
+say: Totta, mutta minusta loppu oli hyvä. | Totta, mut musta loppu oli hyvä. | True, but I thought the ending was good.
+say: Olen samaa mieltä, mutta loppu oli hyvä. | Mä oon samaa mieltä, mut loppu oli hyvä. | I agree, but the ending was good.
+rule: The answer takes the case of what it answers: *minusta* – *niin minustakin*, but *minä pidin* – *niin minäkin*.
+vs: – Minusta se oli hyvä. – Niin minustakin. | – I thought it was good. – So did I. | – Minä pidin siitä. – Niin minäkin. | – I liked it. – So did I.
+> talk | 4 | You still liked the ending. Say so without a quarrel.
+say: Ymmärrän, mutta minusta se oli hyvä. | Mä ymmärrän, mut musta se oli hyvä. | I see what you mean, but I thought it was good.
+rule: *Voi olla* leaves the other view standing, and *mutta* puts yours beside it.
+
+# unohtunut-sana | unohtunut sana | concept | - | B1.1 | Describing a word you have forgotten
+nuance: What it is for, what it looks like and where you use it: that is usually enough for the other person to find the word.
+you: En muista sanaa. Se on sellainen pieni esine, jolla avataan pullo. | ~ Mä en muista sanaa. Se on semmonen pieni esine, millä avataan pullo. | I can’t remember the word. It’s a small thing that you open a bottle with.
+they: Tarkoitatko pullonavaajaa? | Tarkotatsä pullonavaajaa? | Do you mean a bottle opener?
+you: Juuri sitä! Kiitos. | Just sitä! Kiitos. | That’s it! Thanks.
+> talk | 1 | You need a bottle opener, and have forgotten the Finnish word. Describe it.
+say: Mikä se sana on? Sen avulla voi avata pullon. | - | What’s the word? You can open a bottle with it.
+say: Tarvitsen sellaisen jutun, jolla pullo avataan. | ~ Mä tarviin semmosen jutun, millä pullo avataan. | I need one of those things that you open a bottle with.
+rule: *Sellainen* and spoken *semmonen* announce a description. The tool takes *-lla*: *jolla*, in speech *millä*. With *avulla* the tool is in the genitive: *sen avulla*.
+
+# kieliapu | kieliapu | concept | - | A2.1 | Asking for help with the language
+nuance: People often change to English when you hesitate. *Voidaanko puhua suomea?* asks them to go on in Finnish.
+they: Voisitko täyttää tämän lomakkeen? | Voisitsä täyttää tän lomakkeen? | Could you fill in this form?
+you: Anteeksi, en ymmärtänyt. Voisitko puhua hitaammin? | Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin? | Sorry, I didn’t understand. Could you speak more slowly?
+they: Totta kai. Kirjoita tähän nimi ja osoite. | Totta kai. Kirjota tähän nimi ja osote. | Of course. Write your name and address here.
+you: Selvä. Mitä osoite tarkoittaa? | Selvä. Mitä osote tarkottaa? | All right. What does *osoite* mean?
+> talk | 2 | You did not understand. Say so, and ask for help.
+say: Anteeksi, voisitko sanoa sen uudestaan? | Anteeks, voisitsä sanoo sen uudestaan? | Sorry, could you say that again?
+say: Anteeksi, en ihan ymmärtänyt. Voitko toistaa? | Anteeks, mä en ihan ymmärtäny. Voitsä toistaa? | Sorry, I didn’t quite understand. Can you repeat that?
+rule: *Voisitko* asks more softly than *voitko*. Both are polite.
+> talk | 4 | You do not know the word *osoite*. Ask what it means.
+say: Selvä. Mikä osoite on englanniksi? | Selvä. Mikä osote on englanniks? | All right. What’s *osoite* in English?
+rule: *Mitä* goes with *tarkoittaa*, whose object it is. *Mikä* goes with *on*.
+vs: Mitä se tarkoittaa? | What does it mean? | Mikä se on suomeksi? | What is it in Finnish?

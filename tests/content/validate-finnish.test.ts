@@ -117,6 +117,30 @@ describe('the content check', () => {
     expect(run(change).text).toContain(message)
   })
 
+  it('REQ-034 checks every turn and every good answer of a conversation', () => {
+    const say = (standard: string, gloss: string | null = 'x') => ({ standard, spoken: null, regional: null, gloss })
+    const talk = (change: (n: ContentNote) => void = () => {}) =>
+      run((f) => {
+        const n = note('fi.test.one')
+        n.kind = 'concept'
+        n.lemma = 'kirja'
+        n.detail = { ...plain, dialogue: [{ ...say('Missä kirja on?'), who: 'they' }, { ...say('Kirja on pöydällä.'), who: 'you' }, { ...say('Kiitos!'), who: 'they' }] }
+        n.cards = [{
+          mode: 'upgrade',
+          prompt: { lang: 'en', instruction: 'Answer in the conversation', text: 'It is on the table.', cue: null, gloss: null, turns: n.detail.dialogue!.slice(0, 1) },
+          answer: { lang: 'fi', display: 'Kirja on pöydällä.', accept: ['Kirja on pöydällä.', 'Se on pöydällä.'], reject: [], lemma: null, features: null, form: null, note: null, examples: [say('Kirja on pöydällä.'), say('Se on pöydällä.')], turns: n.detail.dialogue!.slice(2) },
+        }]
+        change(n)
+        f.pack.notes = [n]
+      }).text
+    expect(talk()).toBe('')
+    expect(talk((n) => void (n.detail.dialogue![2]!.standard = 'Kiitoz!'))).toContain('Kiitoz')
+    expect(talk((n) => void (n.detail.dialogue![0]!.gloss = null))).toContain('a turn needs its English')
+    expect(talk((n) => void (n.cards[0]!.answer.accept = ['Kirja on pöydällä.']))).toContain('2 to 4 different good answers')
+    expect(talk((n) => void (n.cards[0]!.prompt.turns = []))).toContain('the turns are not those of the item')
+    expect(talk((n) => void (n.cards[0]!.mode = 'flip'))).toContain('only an upgrade card can hold a conversation')
+  })
+
   it('REQ-010 a reworded spoken line is checked word by word, not against the standard line', () => {
     const line = (reworded: boolean, spoken = 'Se on varmaan kotona.') =>
       run((f) => void (first(f).detail.examples = [{ standard: 'Hän lienee talossa.', spoken, regional: null, gloss: null, ...(reworded ? { reworded } : {}) }])).text

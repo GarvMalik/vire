@@ -455,15 +455,15 @@ describe('a Phase 2 database', () => {
 })
 
 describe('Phase 6.4 real curriculum invariants', () => {
-  it('REQ-6401..6404 verifies >= 150 listen cards, all 16 packs, unique note keys, and consecutive syncContent idempotency', async () => {
+  it('REQ-6401..6404 verifies >= 150 listen cards, all 17 packs, unique note keys, and consecutive syncContent idempotency', async () => {
     const contentDir = resolve('src/content')
     const { readContent } = await import('~/content/read.server')
     const { content, problems } = readContent(contentDir)
     expect(problems).toEqual([])
 
-    // All 16 packs preserved, including all 6 custom English packs.
+    // All 17 packs preserved, including all 6 custom English packs.
     const packKeys = content.packs.map((p) => p.key)
-    expect(packKeys).toHaveLength(16)
+    expect(packKeys).toHaveLength(17)
     for (const customPack of [
       'en.pack.idioms',
       'en.pack.c1-swaps',

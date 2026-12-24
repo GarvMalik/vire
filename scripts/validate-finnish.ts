@@ -290,6 +290,17 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
     }
   }
 
+  /** A turn of a conversation: the learner compares, so there is a choice of good answers, each with its English (REQ-034). */
+  const talkCard = (file: string, path: string, card: ContentNote['cards'][number], n: ContentNote) => {
+    const { prompt, answer } = card
+    if (prompt.lang !== 'en' || answer.lang !== 'fi') add(file, path, 'a conversation asks in English and is answered in Finnish')
+    if (new Set(answer.accept.map(plain)).size < 2 || answer.accept.length > 4) add(file, path, 'a conversation needs 2 to 4 different good answers')
+    if (answer.accept[0] !== answer.display || answer.examples.length !== answer.accept.length) add(file, path, 'the good answers and their two registers do not go together')
+    if (JSON.stringify([...(prompt.turns ?? []), { ...answer.examples[0], who: 'you' }, ...(answer.turns ?? [])].map((t) => [t.who, t.standard])) !== JSON.stringify(n.detail.dialogue?.map((t) => [t.who, t.standard])))
+      add(file, path, 'the turns are not those of the item')
+    for (const e of answer.examples) if (!e.gloss) add(file, path, 'a good answer needs its English', e.standard)
+  }
+
   /** An English rewrite: model answers to compare with, and what makes them better (REQ-006, mode 6). */
   const upgradeCard = (file: string, path: string, card: ContentNote['cards'][number]) => {
     const { prompt, answer } = card
@@ -319,9 +330,13 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       }
       n.detail.forms.forEach((f, i) => check(file, `${at}.detail.forms.${i}`, words(f.form), loose))
       n.detail.examples.forEach((e, i) => example(file, `${at}.detail.examples.${i}`, e))
+      n.detail.dialogue?.forEach((t, i) => {
+        example(file, `${at}.detail.dialogue.${i}`, t)
+        if (!t.gloss) add(file, `${at}.detail.dialogue.${i}`, 'a turn needs its English', t.standard)
+      })
     }
 
-    unmarked(file, `${at}.detail`, { examples: asDrawn(n.detail.examples), forms: n.detail.forms, collocations: n.detail.collocations, near: n.detail.near.map((x) => x.text) })
+    unmarked(file, `${at}.detail`, { examples: asDrawn(n.detail.examples), dialogue: asDrawn(n.detail.dialogue ?? []), forms: n.detail.forms, collocations: n.detail.collocations, near: n.detail.near.map((x) => x.text) })
 
     n.cards.forEach((card, i) => {
       const path = `${at}.cards.${i}`
@@ -349,7 +364,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       for (const entry of answer.reject) {
         if (accepted.includes(plain(entry.text))) add(file, `${path}.answer.reject`, 'rejected and also accepted', entry.text)
       }
-      const shown = [prompt.text, prompt.cue, prompt.gloss].map((text) => ` ${plain(text ?? '')} `)
+      const shown = [prompt.text, prompt.cue, prompt.gloss, ...(prompt.turns ?? []).flatMap((t) => [t.standard, t.spoken])].map((text) => ` ${plain(text ?? '')} `)
       for (const form of new Set(accepted)) {
         const seen = (text: string) => shown.some((s) => s.includes(` ${text} `))
         // A choice may be named in its question, as long as the others are named too.
@@ -359,7 +374,9 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       }
       if (prompt.options && !prompt.options.includes(answer.display)) add(file, `${path}.prompt.options`, 'the answer is not one of the options', answer.display)
       if (mode === 'register') registerCard(file, path, card)
-      if (mode === 'upgrade') upgradeCard(file, path, card)
+      if (mode === 'upgrade' && prompt.turns) talkCard(file, path, card, n)
+      else if (mode === 'upgrade') upgradeCard(file, path, card)
+      else if (prompt.turns) add(file, path, 'only an upgrade card can hold a conversation')
       if (mode !== 'register' && mode !== 'upgrade' && n.cards.slice(0, i).some((c) => c.mode === 'register' || c.mode === 'upgrade')) add(file, path, 'register and upgrade cards go last in their note')
 
       if (mode !== 'typed' || answer.lang !== 'fi') return

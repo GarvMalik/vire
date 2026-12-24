@@ -1,5 +1,7 @@
 import type { Ref } from 'react'
+import type { Register } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
+import { Dialogue } from '../ui/Dialogue'
 import { Forms, Gloss } from './Forms'
 import { promptType } from './format'
 
@@ -13,25 +15,30 @@ const MODE_NAMES: Record<StudyCard['mode'], string> = {
 }
 
 /** `chapter` is null in a drill until the answer is revealed. */
-export function Prompt({ card, chapter, drill, ref }: { card: StudyCard; chapter: string | null; drill: boolean; ref: Ref<HTMLDivElement> }) {
+export function Prompt({ card, chapter, drill, register, ref }: { card: StudyCard; chapter: string | null; drill: boolean; register: Register; ref: Ref<HTMLDivElement> }) {
   return (
     <>
-      <p className="type-data text-ink-subtle">{[drill ? 'Contrast drill' : null, chapter, MODE_NAMES[card.mode]].filter(Boolean).join(' · ')}</p>
+      <p className="type-data text-ink-subtle">{[drill ? 'Contrast drill' : null, chapter, card.prompt.turns ? 'conversation' : MODE_NAMES[card.mode]].filter(Boolean).join(' · ')}</p>
       <div ref={ref} id="card-prompt" tabIndex={-1} data-quiet-focus className="mt-8">
-        <PromptText card={card} />
+        <PromptText card={card} register={register} />
       </div>
     </>
   )
 }
 
 /** The question itself. Also shown above the field that asks for it again. */
-export function PromptText({ card }: { card: StudyCard }) {
+export function PromptText({ card, register = 'standard' }: { card: StudyCard; register?: Register }) {
   const { prompt } = card
   const parts = prompt.text.split('___')
 
   return (
     <>
       <p className="type-body text-ink-muted">{prompt.instruction}</p>
+      {prompt.turns && prompt.turns.length > 0 && (
+        <div className="mt-4 mb-6">
+          <Dialogue turns={prompt.turns} register={register} label="The conversation so far" />
+        </div>
+      )}
       <p lang={prompt.lang} className={`mt-3 ${promptType(prompt.text)}`}>
         {parts.map((part, i) => (
           <span key={i}>

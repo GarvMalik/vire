@@ -28,6 +28,10 @@ export const Example = z.object({
 })
 export type Example = z.infer<typeof Example>
 
+/** One line of a conversation. `you` is the learner (REQ-034). */
+export const Turn = Example.extend({ who: z.enum(['you', 'they']) })
+export type Turn = z.infer<typeof Turn>
+
 /** `*form*` marks a cited word form in notes, reasons, glosses and the `form` line. It gets the card's `lang`, and italics in running text (DESIGN.md 2.3). */
 export function splitForms(text: string): { text: string; form: boolean }[] {
   return text
@@ -54,6 +58,8 @@ export const CardPrompt = z.object({
   gloss: line.nullable(),
   /** The choices in `listen` and `decide` cards. The right one is the answer's `display`. */
   options: z.array(line).min(2).max(4).optional(),
+  /** A conversation: what was said before the turn that is asked for, and nothing if that one opens it. Absent on every other card. */
+  turns: z.array(Turn).max(3).optional(),
 })
 export type CardPrompt = z.infer<typeof CardPrompt>
 
@@ -74,5 +80,7 @@ export const CardAnswer = z.object({
   form: line.nullable(),
   note: RuleNote.nullable(),
   examples: z.array(Example).max(6),
+  /** How a conversation goes on after the turn asked for. */
+  turns: z.array(Turn).max(3).optional(),
 })
 export type CardAnswer = z.infer<typeof CardAnswer>

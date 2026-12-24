@@ -19,6 +19,7 @@ export function noteData(gloss: string | null, detail: NoteDetail = NO_DETAIL): 
     detail.spoken,
     ...detail.forms.map((f) => f.form),
     ...detail.examples.flatMap((e) => [e.standard, e.spoken, e.regional, e.gloss]),
+    ...(detail.dialogue ?? []).flatMap((e) => [e.standard, e.spoken, e.gloss]),
     ...detail.collocations,
     ...detail.near.map((n) => n.text),
   ]

@@ -1,0 +1,4032 @@
+{
+  "key": "fi.pack.everyday-dialogues",
+  "track": "fi",
+  "title": "Everyday conversations",
+  "intro": "Short conversations with one turn left for you: meeting someone, a café, a shop, the way, plans, opinions, and a word you have forgotten. Say or write your turn, then compare it with a few good answers. Yours can be just as good, so the app does not mark it. The conversations are in everyday spoken Finnish, and *R* shows the written form.",
+  "notes": [
+    {
+      "key": "fi.everyday-dialogues.ensitapaaminen",
+      "kind": "concept",
+      "lemma": "ensitapaaminen",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Meeting someone for the first time",
+      "detail": {
+        "nuance": "People of all ages say *sä* to each other. Names are given without a surname in most everyday meetings.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Hei! Minä olen Laura. Mikä sinun nimesi on?",
+            "spoken": "Hei! Mä oon Laura. Mikä sun nimi on?",
+            "regional": null,
+            "gloss": "Hi! I’m Laura. What’s your name?",
+            "who": "they"
+          },
+          {
+            "standard": "Hauska tavata, minä olen Sam. Mistä sinä olet kotoisin?",
+            "spoken": "Hauska tavata, mä oon Sam. Mistä sä oot kotosin?",
+            "regional": null,
+            "gloss": "Nice to meet you, I’m Sam. Where are you from?",
+            "who": "you"
+          },
+          {
+            "standard": "Olen kotoisin Oulusta, mutta asun nyt Tampereella. Entä sinä?",
+            "spoken": "Mä oon kotosin Oulusta, mut mä asun nyt Tampereella. Entä sä?",
+            "regional": null,
+            "gloss": "I’m from Oulu, but I live in Tampere now. And you?",
+            "who": "they"
+          },
+          {
+            "standard": "Olen kotoisin Espanjasta. Tulin tänne opiskelemaan.",
+            "spoken": "Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan.",
+            "regional": null,
+            "gloss": "I’m from Spain. I came here to study.",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Your name is Sam. Say so, and ask where Laura is from.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Hei! Minä olen Laura. Mikä sinun nimesi on?",
+                "spoken": "Hei! Mä oon Laura. Mikä sun nimi on?",
+                "regional": null,
+                "gloss": "Hi! I’m Laura. What’s your name?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Hauska tavata, mä oon Sam. Mistä sä oot kotosin?",
+            "register": "spoken",
+            "accept": [
+              "Hauska tavata, mä oon Sam. Mistä sä oot kotosin?",
+              "Mun nimi on Sam. Mistä sä tuut?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Where someone is from takes *-sta* or *-stä*: *Mistä?* – *Oulusta*. The word *kotoisin* says that it is home, and not only where you have just been.",
+              "contrast": {
+                "a": "Olen kotoisin Oulusta.",
+                "aGloss": "I’m from Oulu.",
+                "b": "Tulen Oulusta.",
+                "bGloss": "I’m from Oulu, or: I’m on my way from there"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hauska tavata, minä olen Sam. Mistä sinä olet kotoisin?",
+                "spoken": "Hauska tavata, mä oon Sam. Mistä sä oot kotosin?",
+                "regional": null,
+                "gloss": "Nice to meet you, I’m Sam. Where are you from?"
+              },
+              {
+                "standard": "Minun nimeni on Sam. Mistä sinä tulet?",
+                "spoken": "Mun nimi on Sam. Mistä sä tuut?",
+                "regional": null,
+                "gloss": "My name is Sam. Where do you come from?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Olen kotoisin Oulusta, mutta asun nyt Tampereella. Entä sinä?",
+                "spoken": "Mä oon kotosin Oulusta, mut mä asun nyt Tampereella. Entä sä?",
+                "regional": null,
+                "gloss": "I’m from Oulu, but I live in Tampere now. And you?",
+                "who": "they"
+              },
+              {
+                "standard": "Olen kotoisin Espanjasta. Tulin tänne opiskelemaan.",
+                "spoken": "Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan.",
+                "regional": null,
+                "gloss": "I’m from Spain. I came here to study.",
+                "who": "you"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You are from Spain, and came to Finland to study. Say so.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Hei! Minä olen Laura. Mikä sinun nimesi on?",
+                "spoken": "Hei! Mä oon Laura. Mikä sun nimi on?",
+                "regional": null,
+                "gloss": "Hi! I’m Laura. What’s your name?",
+                "who": "they"
+              },
+              {
+                "standard": "Hauska tavata, minä olen Sam. Mistä sinä olet kotoisin?",
+                "spoken": "Hauska tavata, mä oon Sam. Mistä sä oot kotosin?",
+                "regional": null,
+                "gloss": "Nice to meet you, I’m Sam. Where are you from?",
+                "who": "you"
+              },
+              {
+                "standard": "Olen kotoisin Oulusta, mutta asun nyt Tampereella. Entä sinä?",
+                "spoken": "Mä oon kotosin Oulusta, mut mä asun nyt Tampereella. Entä sä?",
+                "regional": null,
+                "gloss": "I’m from Oulu, but I live in Tampere now. And you?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan.",
+            "register": "spoken",
+            "accept": [
+              "Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan.",
+              "Mä tuun Espanjasta. Mä opiskelen täällä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "What you came to do is *-maan* or *-mään*: *tulin opiskelemaan*, *tulin töihin*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Olen kotoisin Espanjasta. Tulin tänne opiskelemaan.",
+                "spoken": "Mä oon kotosin Espanjasta. Mä tulin tänne opiskelemaan.",
+                "regional": null,
+                "gloss": "I’m from Spain. I came here to study."
+              },
+              {
+                "standard": "Tulen Espanjasta. Opiskelen täällä.",
+                "spoken": "Mä tuun Espanjasta. Mä opiskelen täällä.",
+                "regional": null,
+                "gloss": "I come from Spain. I study here."
+              }
+            ],
+            "turns": []
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.mista-kotoisin",
+      "kind": "phrase",
+      "lemma": "Mistä olet kotoisin?",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "Where are you from?",
+      "detail": {
+        "nuance": "Asks for the place that is home. *Kotoisin* never changes.",
+        "spoken": "Mistä sä oot kotosin?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mistä olet kotoisin?",
+            "spoken": "Mistä sä oot kotosin?",
+            "regional": null,
+            "gloss": "Where are you from?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mistä olet ___?",
+            "cue": "k…",
+            "gloss": "Where are you from?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kotoisin",
+            "accept": [
+              "kotoisin"
+            ],
+            "reject": [
+              {
+                "text": "kotona",
+                "reason": "This says that someone is at home."
+              },
+              {
+                "text": "kotoa",
+                "reason": "*Tulla kotoa* is to come from home, today. *Kotoisin* is about where you belong."
+              }
+            ],
+            "lemma": "kotoisin",
+            "features": {},
+            "form": "*kotoisin*",
+            "note": {
+              "text": "*Olla kotoisin* goes with *-sta*: *Mistä?* – *Oulusta*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Mistä olet kotoisin?",
+                "spoken": "Mistä sä oot kotosin?",
+                "regional": null,
+                "gloss": "Where are you from?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Mistä olet kotoisin?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Where are you from?",
+            "accept": [
+              "Where are you from?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mistä olet kotoisin?",
+                "spoken": "Mistä sä oot kotosin?",
+                "regional": null,
+                "gloss": "Where are you from?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.enta-sina",
+      "kind": "phrase",
+      "lemma": "Entä sinä?",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "And you? What about you?",
+      "detail": {
+        "nuance": "Gives the question back. *Entä* works with anything: *Entä huomenna?*",
+        "spoken": "Entä sä?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minä asun keskustassa. Entä sinä?",
+            "spoken": "Mä asun keskustassa. Entä sä?",
+            "regional": null,
+            "gloss": "I live in the centre. And you?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minä asun keskustassa. ___ sinä?",
+            "cue": "e…",
+            "gloss": "I live in the centre. And you?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Entä",
+            "accept": [
+              "Entä"
+            ],
+            "reject": [
+              {
+                "text": "Ja",
+                "reason": "*Ja* joins two things. To give a question back, Finnish says *entä*."
+              }
+            ],
+            "lemma": "entä",
+            "features": {},
+            "form": "*entä*",
+            "note": {
+              "text": "The person takes the case of the question: *Minusta se on hyvä. Entä sinusta?*",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Minä asun keskustassa. Entä sinä?",
+                "spoken": "Mä asun keskustassa. Entä sä?",
+                "regional": null,
+                "gloss": "I live in the centre. And you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.mihin-aikaan",
+      "kind": "phrase",
+      "lemma": "mihin aikaan",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "at what time",
+      "detail": {
+        "nuance": "The usual question about the hour of an event. *Milloin* is wider and can be answered with a day.",
+        "spoken": "mihin aikaan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mihin aikaan elokuva alkaa?",
+            "spoken": "Mihin aikaan leffa alkaa?",
+            "regional": null,
+            "gloss": "What time does the film start?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mihin ___ elokuva alkaa?",
+            "cue": "aika",
+            "gloss": "What time does the film start?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "aikaan",
+            "accept": [
+              "aikaan"
+            ],
+            "reject": [
+              {
+                "text": "aikaa",
+                "reason": "*Mihin* asks ‘into what’, so *aika* goes in the illative as well."
+              }
+            ],
+            "lemma": "aika",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*aika*, illative",
+            "note": {
+              "text": "The answer has *-lta*: *Mihin aikaan?* – *Kuudelta.*",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Mihin aikaan elokuva alkaa?",
+                "spoken": "Mihin aikaan leffa alkaa?",
+                "regional": null,
+                "gloss": "What time does the film start?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "mihin aikaan",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "at what time",
+            "accept": [
+              "at what time"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mihin aikaan elokuva alkaa?",
+                "spoken": "Mihin aikaan leffa alkaa?",
+                "regional": null,
+                "gloss": "What time does the film start?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.tarkoittaa",
+      "kind": "word",
+      "lemma": "tarkoittaa",
+      "pos": "verb, type 1",
+      "cefr": "A1.3",
+      "gloss": "to mean",
+      "detail": {
+        "nuance": "Of a word and of a person: *Mitä tarkoitat?* What is meant is the object, in the partitive.",
+        "spoken": "tarkottaa",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tarkoitan"
+          },
+          {
+            "label": "I, past",
+            "form": "tarkoitin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Mitä tämä sana tarkoittaa?",
+            "spoken": "Mitä tää sana tarkottaa?",
+            "regional": null,
+            "gloss": "What does this word mean?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Mitä tämä sana ___?",
+            "cue": "t…",
+            "gloss": "What does this word mean?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarkoittaa",
+            "accept": [
+              "tarkoittaa"
+            ],
+            "reject": [
+              {
+                "text": "on",
+                "reason": "*Mikä tämä on?* asks what a thing is. With *mitä* and a word the verb is *tarkoittaa*."
+              }
+            ],
+            "lemma": "tarkoittaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*tarkoittaa*, he or she, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mitä tämä sana tarkoittaa?",
+                "spoken": "Mitä tää sana tarkottaa?",
+                "regional": null,
+                "gloss": "What does this word mean?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "En tarkoittanut sitä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I didn’t mean it.",
+            "accept": [
+              "I didn’t mean it."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En tarkoittanut sitä.",
+                "spoken": "Mä en tarkottanu sitä.",
+                "regional": null,
+                "gloss": "I didn’t mean it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kahvilassa",
+      "kind": "concept",
+      "lemma": "kahvilassa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Ordering in a café",
+      "detail": {
+        "nuance": "The name of the thing with *kiitos* is a full and polite order. Finnish has no separate word for ‘please’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Hei! Mitä saisi olla?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Hi! What would you like?",
+            "who": "they"
+          },
+          {
+            "standard": "Kahvi ja korvapuusti, kiitos.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "A coffee and a cinnamon roll, please.",
+            "who": "you"
+          },
+          {
+            "standard": "Tuleeko muuta?",
+            "spoken": "Tuleeks muuta?",
+            "regional": null,
+            "gloss": "Anything else?",
+            "who": "they"
+          },
+          {
+            "standard": "Ei muuta, kiitos. Voinko maksaa kortilla?",
+            "spoken": "Ei muuta, kiitos. Voinks mä maksaa kortilla?",
+            "regional": null,
+            "gloss": "Nothing else, thanks. Can I pay by card?",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Order a coffee and a cinnamon roll.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Hei! Mitä saisi olla?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Hi! What would you like?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kahvi ja korvapuusti, kiitos.",
+            "register": "spoken",
+            "accept": [
+              "Kahvi ja korvapuusti, kiitos.",
+              "Saisinks mä kahvin ja korvapuustin?",
+              "Mä ottaisin kahvin ja korvapuustin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With a verb, what you order is a total object and ends in *-n*: *saisinko kahvin*. Without a verb it stays in the basic form: *kahvi, kiitos*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Kahvi ja korvapuusti, kiitos.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "A coffee and a cinnamon roll, please."
+              },
+              {
+                "standard": "Saisinko kahvin ja korvapuustin?",
+                "spoken": "Saisinks mä kahvin ja korvapuustin?",
+                "regional": null,
+                "gloss": "Could I have a coffee and a cinnamon roll?"
+              },
+              {
+                "standard": "Ottaisin kahvin ja korvapuustin.",
+                "spoken": "Mä ottaisin kahvin ja korvapuustin.",
+                "regional": null,
+                "gloss": "I’d like a coffee and a cinnamon roll."
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Tuleeko muuta?",
+                "spoken": "Tuleeks muuta?",
+                "regional": null,
+                "gloss": "Anything else?",
+                "who": "they"
+              },
+              {
+                "standard": "Ei muuta, kiitos. Voinko maksaa kortilla?",
+                "spoken": "Ei muuta, kiitos. Voinks mä maksaa kortilla?",
+                "regional": null,
+                "gloss": "Nothing else, thanks. Can I pay by card?",
+                "who": "you"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "That is all you want. Say so, and ask if you can pay by card.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Hei! Mitä saisi olla?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Hi! What would you like?",
+                "who": "they"
+              },
+              {
+                "standard": "Kahvi ja korvapuusti, kiitos.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "A coffee and a cinnamon roll, please.",
+                "who": "you"
+              },
+              {
+                "standard": "Tuleeko muuta?",
+                "spoken": "Tuleeks muuta?",
+                "regional": null,
+                "gloss": "Anything else?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ei muuta, kiitos. Voinks mä maksaa kortilla?",
+            "register": "spoken",
+            "accept": [
+              "Ei muuta, kiitos. Voinks mä maksaa kortilla?",
+              "Ei kiitos, siinä kaikki. Käyks kortti?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Käykö kortti?* asks whether a card will do. The thing that will do is the subject, so it stays in the basic form.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Ei muuta, kiitos. Voinko maksaa kortilla?",
+                "spoken": "Ei muuta, kiitos. Voinks mä maksaa kortilla?",
+                "regional": null,
+                "gloss": "Nothing else, thanks. Can I pay by card?"
+              },
+              {
+                "standard": "Ei kiitos, siinä kaikki. Käykö kortti?",
+                "spoken": "Ei kiitos, siinä kaikki. Käyks kortti?",
+                "regional": null,
+                "gloss": "No thanks, that’s all. Do you take cards?"
+              }
+            ],
+            "turns": []
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.vapaa-paikka",
+      "kind": "concept",
+      "lemma": "onko paikka vapaa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Asking if a seat is free",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Anteeksi, onko tämä paikka vapaa?",
+            "spoken": "Anteeks, onks tää paikka vapaa?",
+            "regional": null,
+            "gloss": "Excuse me, is this seat free?",
+            "who": "you"
+          },
+          {
+            "standard": "On, ole hyvä vain.",
+            "spoken": "On, oo hyvä vaan.",
+            "regional": null,
+            "gloss": "It is, go ahead.",
+            "who": "they"
+          },
+          {
+            "standard": "Kiitos!",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Thank you!",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "You start the conversation",
+            "text": "You are in a full café. Ask the person at the table if you can have the seat opposite.",
+            "cue": null,
+            "gloss": null,
+            "turns": []
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Anteeks, onks tää paikka vapaa?",
+            "register": "spoken",
+            "accept": [
+              "Anteeks, onks tää paikka vapaa?",
+              "Anteeks, istuuks tässä joku?",
+              "Voinks mä istuu tähän?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The answer to *istuuko tässä joku* is the other way round: *ei* means that the seat is free.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Anteeksi, onko tämä paikka vapaa?",
+                "spoken": "Anteeks, onks tää paikka vapaa?",
+                "regional": null,
+                "gloss": "Excuse me, is this seat free?"
+              },
+              {
+                "standard": "Anteeksi, istuuko tässä joku?",
+                "spoken": "Anteeks, istuuks tässä joku?",
+                "regional": null,
+                "gloss": "Excuse me, is someone sitting here?"
+              },
+              {
+                "standard": "Voinko istua tähän?",
+                "spoken": "Voinks mä istuu tähän?",
+                "regional": null,
+                "gloss": "Can I sit here?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "On, ole hyvä vain.",
+                "spoken": "On, oo hyvä vaan.",
+                "regional": null,
+                "gloss": "It is, go ahead.",
+                "who": "they"
+              },
+              {
+                "standard": "Kiitos!",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Thank you!",
+                "who": "you"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kassalla",
+      "kind": "concept",
+      "lemma": "kassalla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "At the till",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Kaksitoista euroa, kiitos. Otatko kuitin?",
+            "spoken": "Kakstoista euroo, kiitos. Otatsä kuitin?",
+            "regional": null,
+            "gloss": "Twelve euros, please. Do you want the receipt?",
+            "who": "they"
+          },
+          {
+            "standard": "En tarvitse, kiitos. Saisinko kassin?",
+            "spoken": "En tarvii, kiitos. Saisinks mä kassin?",
+            "regional": null,
+            "gloss": "I don’t need it, thanks. Could I have a bag?",
+            "who": "you"
+          },
+          {
+            "standard": "Totta kai. Paperinen vai muovinen?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Of course. Paper or plastic?",
+            "who": "they"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You do not need the receipt, but you want a bag.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Kaksitoista euroa, kiitos. Otatko kuitin?",
+                "spoken": "Kakstoista euroo, kiitos. Otatsä kuitin?",
+                "regional": null,
+                "gloss": "Twelve euros, please. Do you want the receipt?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En tarvii, kiitos. Saisinks mä kassin?",
+            "register": "spoken",
+            "accept": [
+              "En tarvii, kiitos. Saisinks mä kassin?",
+              "Ei kiitos. Mä ottaisin vielä kassin.",
+              "En ota kuittia, mut voinks mä saada kassin?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The answer repeats the verb of the question or says only *ei kiitos*. What you do not take is in the partitive: *en ota kuittia*.",
+              "contrast": {
+                "a": "Otan kuitin.",
+                "aGloss": "I’ll take the receipt.",
+                "b": "En ota kuittia.",
+                "bGloss": "I won’t take the receipt."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En tarvitse, kiitos. Saisinko kassin?",
+                "spoken": "En tarvii, kiitos. Saisinks mä kassin?",
+                "regional": null,
+                "gloss": "I don’t need it, thanks. Could I have a bag?"
+              },
+              {
+                "standard": "Ei kiitos. Ottaisin vielä kassin.",
+                "spoken": "Ei kiitos. Mä ottaisin vielä kassin.",
+                "regional": null,
+                "gloss": "No thanks. I’d like a bag as well."
+              },
+              {
+                "standard": "En ota kuittia, mutta voinko saada kassin?",
+                "spoken": "En ota kuittia, mut voinks mä saada kassin?",
+                "regional": null,
+                "gloss": "I won’t take the receipt, but can I have a bag?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Totta kai. Paperinen vai muovinen?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Of course. Paper or plastic?",
+                "who": "they"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.tien-kysyminen",
+      "kind": "concept",
+      "lemma": "tien kysyminen",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Asking the way",
+      "detail": {
+        "nuance": "Saying the way back in your own words is the best check that you understood it.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Anteeksi, missä on lähin apteekki?",
+            "spoken": "Anteeks, missä on lähin apteekki?",
+            "regional": null,
+            "gloss": "Excuse me, where’s the nearest pharmacy?",
+            "who": "you"
+          },
+          {
+            "standard": "Menet suoraan ja käännyt toisesta risteyksestä vasemmalle.",
+            "spoken": "Sä meet suoraan ja käännyt tokasta risteyksestä vasemmalle.",
+            "regional": null,
+            "gloss": "You go straight on and turn left at the second crossing.",
+            "who": "they"
+          },
+          {
+            "standard": "Suoraan ja sitten vasemmalle. Onko sinne pitkä matka?",
+            "spoken": "Suoraan ja sit vasemmalle. Onks sinne pitkä matka?",
+            "regional": null,
+            "gloss": "Straight on and then left. Is it a long way?",
+            "who": "you"
+          },
+          {
+            "standard": "Ei ole, noin viisi minuuttia kävellen.",
+            "spoken": "Ei oo, noin viis minuuttia kävellen.",
+            "regional": null,
+            "gloss": "No, about five minutes on foot.",
+            "who": "they"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "You start the conversation",
+            "text": "Stop someone politely, and ask for the nearest pharmacy.",
+            "cue": null,
+            "gloss": null,
+            "turns": []
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Anteeks, missä on lähin apteekki?",
+            "register": "spoken",
+            "accept": [
+              "Anteeks, missä on lähin apteekki?",
+              "Anteeks, tiiätsä, missä täällä on apteekki?",
+              "Anteeks, onks täällä lähellä apteekkia?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Anteeksi* stops a stranger politely. In a question about whether there is one at all, the thing is often in the partitive: *onko täällä apteekkia?*",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Anteeksi, missä on lähin apteekki?",
+                "spoken": "Anteeks, missä on lähin apteekki?",
+                "regional": null,
+                "gloss": "Excuse me, where’s the nearest pharmacy?"
+              },
+              {
+                "standard": "Anteeksi, tiedätkö, missä täällä on apteekki?",
+                "spoken": "Anteeks, tiiätsä, missä täällä on apteekki?",
+                "regional": null,
+                "gloss": "Excuse me, do you know where there’s a pharmacy here?"
+              },
+              {
+                "standard": "Anteeksi, onko täällä lähellä apteekkia?",
+                "spoken": "Anteeks, onks täällä lähellä apteekkia?",
+                "regional": null,
+                "gloss": "Excuse me, is there a pharmacy near here?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Menet suoraan ja käännyt toisesta risteyksestä vasemmalle.",
+                "spoken": "Sä meet suoraan ja käännyt tokasta risteyksestä vasemmalle.",
+                "regional": null,
+                "gloss": "You go straight on and turn left at the second crossing.",
+                "who": "they"
+              },
+              {
+                "standard": "Suoraan ja sitten vasemmalle. Onko sinne pitkä matka?",
+                "spoken": "Suoraan ja sit vasemmalle. Onks sinne pitkä matka?",
+                "regional": null,
+                "gloss": "Straight on and then left. Is it a long way?",
+                "who": "you"
+              },
+              {
+                "standard": "Ei ole, noin viisi minuuttia kävellen.",
+                "spoken": "Ei oo, noin viis minuuttia kävellen.",
+                "regional": null,
+                "gloss": "No, about five minutes on foot.",
+                "who": "they"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Say the way back to be sure of it, and ask if it is far.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Anteeksi, missä on lähin apteekki?",
+                "spoken": "Anteeks, missä on lähin apteekki?",
+                "regional": null,
+                "gloss": "Excuse me, where’s the nearest pharmacy?",
+                "who": "you"
+              },
+              {
+                "standard": "Menet suoraan ja käännyt toisesta risteyksestä vasemmalle.",
+                "spoken": "Sä meet suoraan ja käännyt tokasta risteyksestä vasemmalle.",
+                "regional": null,
+                "gloss": "You go straight on and turn left at the second crossing.",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Suoraan ja sit vasemmalle. Onks sinne pitkä matka?",
+            "register": "spoken",
+            "accept": [
+              "Suoraan ja sit vasemmalle. Onks sinne pitkä matka?",
+              "Siis tokasta risteyksestä vasemmalle. Onks se kaukana?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "You turn from a crossing, *risteyksestä*, to the left, *vasemmalle*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Suoraan ja sitten vasemmalle. Onko sinne pitkä matka?",
+                "spoken": "Suoraan ja sit vasemmalle. Onks sinne pitkä matka?",
+                "regional": null,
+                "gloss": "Straight on and then left. Is it a long way?"
+              },
+              {
+                "standard": "Siis toisesta risteyksestä vasemmalle. Onko se kaukana?",
+                "spoken": "Siis tokasta risteyksestä vasemmalle. Onks se kaukana?",
+                "regional": null,
+                "gloss": "So left at the second crossing. Is it far?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Ei ole, noin viisi minuuttia kävellen.",
+                "spoken": "Ei oo, noin viis minuuttia kävellen.",
+                "regional": null,
+                "gloss": "No, about five minutes on foot.",
+                "who": "they"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kahville",
+      "kind": "concept",
+      "lemma": "mennään kahville",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Suggesting a time",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Lähdetkö huomenna kahville?",
+            "spoken": "Lähetsä huomenna kahville?",
+            "regional": null,
+            "gloss": "Do you want to go for coffee tomorrow?",
+            "who": "you"
+          },
+          {
+            "standard": "Lähden mielelläni. Mihin aikaan?",
+            "spoken": "Lähen mielelläni. Mihin aikaan?",
+            "regional": null,
+            "gloss": "I’d love to. What time?",
+            "who": "they"
+          },
+          {
+            "standard": "Käykö sinulle kolmelta?",
+            "spoken": "Käyks sulle kolmelta?",
+            "regional": null,
+            "gloss": "Is three all right for you?",
+            "who": "you"
+          },
+          {
+            "standard": "Käy hyvin. Nähdään siellä!",
+            "spoken": "Käy hyvin. Nähään siellä!",
+            "regional": null,
+            "gloss": "That’s fine. See you there!",
+            "who": "they"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "You start the conversation",
+            "text": "Ask a friend to go for coffee with you tomorrow.",
+            "cue": null,
+            "gloss": null,
+            "turns": []
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Lähetsä huomenna kahville?",
+            "register": "spoken",
+            "accept": [
+              "Lähetsä huomenna kahville?",
+              "Mennäänks huomenna kahville?",
+              "Haluisitsä käydä huomenna kahvilla?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With *lähteä* and *mennä* you go to coffee, *kahville*. With *käydä* you go and come back, so it is *kahvilla*.",
+              "contrast": {
+                "a": "Mennään kahville.",
+                "aGloss": "Let’s go for coffee.",
+                "b": "Käydään kahvilla.",
+                "bGloss": "Let’s go for a coffee (and come back)."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähdetkö huomenna kahville?",
+                "spoken": "Lähetsä huomenna kahville?",
+                "regional": null,
+                "gloss": "Do you want to go for coffee tomorrow?"
+              },
+              {
+                "standard": "Mennäänkö huomenna kahville?",
+                "spoken": "Mennäänks huomenna kahville?",
+                "regional": null,
+                "gloss": "Shall we go for coffee tomorrow?"
+              },
+              {
+                "standard": "Haluaisitko käydä huomenna kahvilla?",
+                "spoken": "Haluisitsä käydä huomenna kahvilla?",
+                "regional": null,
+                "gloss": "Would you like to go for a coffee tomorrow?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Lähden mielelläni. Mihin aikaan?",
+                "spoken": "Lähen mielelläni. Mihin aikaan?",
+                "regional": null,
+                "gloss": "I’d love to. What time?",
+                "who": "they"
+              },
+              {
+                "standard": "Käykö sinulle kolmelta?",
+                "spoken": "Käyks sulle kolmelta?",
+                "regional": null,
+                "gloss": "Is three all right for you?",
+                "who": "you"
+              },
+              {
+                "standard": "Käy hyvin. Nähdään siellä!",
+                "spoken": "Käy hyvin. Nähään siellä!",
+                "regional": null,
+                "gloss": "That’s fine. See you there!",
+                "who": "they"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Suggest three o’clock, and ask if it suits your friend.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Lähdetkö huomenna kahville?",
+                "spoken": "Lähetsä huomenna kahville?",
+                "regional": null,
+                "gloss": "Do you want to go for coffee tomorrow?",
+                "who": "you"
+              },
+              {
+                "standard": "Lähden mielelläni. Mihin aikaan?",
+                "spoken": "Lähen mielelläni. Mihin aikaan?",
+                "regional": null,
+                "gloss": "I’d love to. What time?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Käyks sulle kolmelta?",
+            "register": "spoken",
+            "accept": [
+              "Käyks sulle kolmelta?",
+              "Kolmelta? Sopiiks se sulle?",
+              "Oisko kolme hyvä aika?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The hour takes *-lta* or *-ltä*: *kolmelta*, *neljältä*. The person whom it suits takes *-lle*: *käykö sinulle*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Käykö sinulle kolmelta?",
+                "spoken": "Käyks sulle kolmelta?",
+                "regional": null,
+                "gloss": "Is three all right for you?"
+              },
+              {
+                "standard": "Kolmelta? Sopiiko se sinulle?",
+                "spoken": "Kolmelta? Sopiiks se sulle?",
+                "regional": null,
+                "gloss": "At three? Does that suit you?"
+              },
+              {
+                "standard": "Olisiko kolme hyvä aika?",
+                "spoken": "Oisko kolme hyvä aika?",
+                "regional": null,
+                "gloss": "Would three be a good time?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Käy hyvin. Nähdään siellä!",
+                "spoken": "Käy hyvin. Nähään siellä!",
+                "regional": null,
+                "gloss": "That’s fine. See you there!",
+                "who": "they"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kieliapu",
+      "kind": "concept",
+      "lemma": "kieliapu",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Asking for help with the language",
+      "detail": {
+        "nuance": "People often change to English when you hesitate. *Voidaanko puhua suomea?* asks them to go on in Finnish.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Voisitko täyttää tämän lomakkeen?",
+            "spoken": "Voisitsä täyttää tän lomakkeen?",
+            "regional": null,
+            "gloss": "Could you fill in this form?",
+            "who": "they"
+          },
+          {
+            "standard": "Anteeksi, en ymmärtänyt. Voisitko puhua hitaammin?",
+            "spoken": "Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin?",
+            "regional": null,
+            "gloss": "Sorry, I didn’t understand. Could you speak more slowly?",
+            "who": "you"
+          },
+          {
+            "standard": "Totta kai. Kirjoita tähän nimi ja osoite.",
+            "spoken": "Totta kai. Kirjota tähän nimi ja osote.",
+            "regional": null,
+            "gloss": "Of course. Write your name and address here.",
+            "who": "they"
+          },
+          {
+            "standard": "Selvä. Mitä osoite tarkoittaa?",
+            "spoken": "Selvä. Mitä osote tarkottaa?",
+            "regional": null,
+            "gloss": "All right. What does *osoite* mean?",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You did not understand. Say so, and ask for help.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Voisitko täyttää tämän lomakkeen?",
+                "spoken": "Voisitsä täyttää tän lomakkeen?",
+                "regional": null,
+                "gloss": "Could you fill in this form?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin?",
+            "register": "spoken",
+            "accept": [
+              "Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin?",
+              "Anteeks, voisitsä sanoo sen uudestaan?",
+              "Anteeks, mä en ihan ymmärtäny. Voitsä toistaa?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Voisitko* asks more softly than *voitko*. Both are polite.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Anteeksi, en ymmärtänyt. Voisitko puhua hitaammin?",
+                "spoken": "Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin?",
+                "regional": null,
+                "gloss": "Sorry, I didn’t understand. Could you speak more slowly?"
+              },
+              {
+                "standard": "Anteeksi, voisitko sanoa sen uudestaan?",
+                "spoken": "Anteeks, voisitsä sanoo sen uudestaan?",
+                "regional": null,
+                "gloss": "Sorry, could you say that again?"
+              },
+              {
+                "standard": "Anteeksi, en ihan ymmärtänyt. Voitko toistaa?",
+                "spoken": "Anteeks, mä en ihan ymmärtäny. Voitsä toistaa?",
+                "regional": null,
+                "gloss": "Sorry, I didn’t quite understand. Can you repeat that?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Totta kai. Kirjoita tähän nimi ja osoite.",
+                "spoken": "Totta kai. Kirjota tähän nimi ja osote.",
+                "regional": null,
+                "gloss": "Of course. Write your name and address here.",
+                "who": "they"
+              },
+              {
+                "standard": "Selvä. Mitä osoite tarkoittaa?",
+                "spoken": "Selvä. Mitä osote tarkottaa?",
+                "regional": null,
+                "gloss": "All right. What does *osoite* mean?",
+                "who": "you"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You do not know the word *osoite*. Ask what it means.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Voisitko täyttää tämän lomakkeen?",
+                "spoken": "Voisitsä täyttää tän lomakkeen?",
+                "regional": null,
+                "gloss": "Could you fill in this form?",
+                "who": "they"
+              },
+              {
+                "standard": "Anteeksi, en ymmärtänyt. Voisitko puhua hitaammin?",
+                "spoken": "Anteeks, mä en ymmärtäny. Voisitsä puhua hitaammin?",
+                "regional": null,
+                "gloss": "Sorry, I didn’t understand. Could you speak more slowly?",
+                "who": "you"
+              },
+              {
+                "standard": "Totta kai. Kirjoita tähän nimi ja osoite.",
+                "spoken": "Totta kai. Kirjota tähän nimi ja osote.",
+                "regional": null,
+                "gloss": "Of course. Write your name and address here.",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Selvä. Mitä osote tarkottaa?",
+            "register": "spoken",
+            "accept": [
+              "Selvä. Mitä osote tarkottaa?",
+              "Selvä. Mikä osote on englanniks?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mitä* goes with *tarkoittaa*, whose object it is. *Mikä* goes with *on*.",
+              "contrast": {
+                "a": "Mitä se tarkoittaa?",
+                "aGloss": "What does it mean?",
+                "b": "Mikä se on suomeksi?",
+                "bGloss": "What is it in Finnish?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Selvä. Mitä osoite tarkoittaa?",
+                "spoken": "Selvä. Mitä osote tarkottaa?",
+                "regional": null,
+                "gloss": "All right. What does *osoite* mean?"
+              },
+              {
+                "standard": "Selvä. Mikä osoite on englanniksi?",
+                "spoken": "Selvä. Mikä osote on englanniks?",
+                "regional": null,
+                "gloss": "All right. What’s *osoite* in English?"
+              }
+            ],
+            "turns": []
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.siina-kaikki",
+      "kind": "phrase",
+      "lemma": "siinä kaikki",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "that’s all",
+      "detail": {
+        "nuance": "Ends an order in a shop or a café. The verb is left out.",
+        "spoken": "siinä kaikki",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ei muuta, kiitos. Siinä kaikki.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Nothing else, thanks. That’s all."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ei muuta, kiitos. ___ kaikki.",
+            "cue": "se",
+            "gloss": "Nothing else, thanks. That’s all."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Siinä",
+            "accept": [
+              "Siinä"
+            ],
+            "reject": [
+              {
+                "text": "Se",
+                "reason": "The set phrase has the inessive, *siinä*."
+              }
+            ],
+            "lemma": "se",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*se*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ei muuta, kiitos. Siinä kaikki.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Nothing else, thanks. That’s all."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "siinä kaikki",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "that’s all",
+            "accept": [
+              "that’s all"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ei muuta, kiitos. Siinä kaikki.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Nothing else, thanks. That’s all."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.vasemmalle",
+      "kind": "word",
+      "lemma": "vasemmalle",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "to the left",
+      "detail": {
+        "nuance": "Where to: *vasemmalle*. Where: *vasemmalla*. On your left-hand side: *vasemmalla puolella*.",
+        "spoken": "vasemmalle",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Käänny seuraavasta risteyksestä vasemmalle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Turn left at the next crossing."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "picture": "vasemmalle"
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käänny seuraavasta risteyksestä ___.",
+            "cue": "vasen",
+            "gloss": "Turn left at the next crossing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vasemmalle",
+            "accept": [
+              "vasemmalle"
+            ],
+            "reject": [
+              {
+                "text": "vasemmalla",
+                "reason": "This is where something is, on the left."
+              }
+            ],
+            "lemma": "vasen",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vasen*, allative",
+            "note": {
+              "text": "You turn to a side, so the ending is *-lle*.",
+              "contrast": {
+                "a": "Käänny vasemmalle.",
+                "aGloss": "Turn left.",
+                "b": "Se on vasemmalla.",
+                "bGloss": "It’s on the left."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käänny seuraavasta risteyksestä vasemmalle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Turn left at the next crossing."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.oikealle",
+      "kind": "word",
+      "lemma": "oikealle",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "to the right",
+      "detail": {
+        "nuance": "*Oikea* is both ‘right’ and ‘correct’. The side is often *oikea puoli*.",
+        "spoken": "oikealle",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Portaiden jälkeen käytävä jatkuu oikealle.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "After the stairs the corridor goes on to the right."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "picture": "oikealle"
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Portaiden jälkeen käytävä jatkuu ___.",
+            "cue": "oikea",
+            "gloss": "After the stairs the corridor goes on to the right."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oikealle",
+            "accept": [
+              "oikealle"
+            ],
+            "reject": [
+              {
+                "text": "oikealla",
+                "reason": "This is where something is, on the right."
+              },
+              {
+                "text": "oikein",
+                "reason": "This means ‘correctly’."
+              }
+            ],
+            "lemma": "oikea",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*oikea*, allative",
+            "note": {
+              "text": "Movement to a side takes *-lle*: *oikealle*, *vasemmalle*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Portaiden jälkeen käytävä jatkuu oikealle.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "After the stairs the corridor goes on to the right."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.lahin",
+      "kind": "word",
+      "lemma": "lähin",
+      "pos": "adjective",
+      "cefr": "A2.1",
+      "gloss": "nearest",
+      "detail": {
+        "nuance": "From *lähellä*, near. With a place: *lähin kauppa*, *lähimpään kauppaan*.",
+        "spoken": "lähin",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lähimmän"
+          },
+          {
+            "label": "partitive",
+            "form": "lähintä"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Missä on lähin pysäkki?",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Where’s the nearest stop?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Missä on ___ pysäkki?",
+            "cue": "lähellä",
+            "gloss": "Where’s the nearest stop?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähin",
+            "accept": [
+              "lähin"
+            ],
+            "reject": [
+              {
+                "text": "lähellä",
+                "reason": "This is ‘near’. Before a noun you need the adjective, *lähin*."
+              },
+              {
+                "text": "läheinen",
+                "reason": "This is ‘close’ of people, or ‘nearby’, and does not say that nothing is nearer."
+              }
+            ],
+            "lemma": "lähin",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "COMPARISON": "superlative"
+            },
+            "form": "*lähin*, basic form, superlative",
+            "note": {
+              "text": "*Lähin* is a superlative, like *pisin* and *suurin*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Missä on lähin pysäkki?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Where’s the nearest stop?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kayko-sinulle",
+      "kind": "phrase",
+      "lemma": "Käykö sinulle?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Is that all right for you?",
+      "detail": {
+        "nuance": "*Käydä* here is ‘to suit’. What suits is the subject: *Käykö sinulle maanantai?* *Sopia* does the same and is a little more formal.",
+        "spoken": "Käyks sulle?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Käykö sinulle huominen?",
+            "spoken": "Käyks sulle huominen?",
+            "regional": null,
+            "gloss": "Is tomorrow all right for you?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käykö ___ huominen?",
+            "cue": "sinä",
+            "gloss": "Is tomorrow all right for you?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sinulle",
+            "accept": [
+              "sinulle"
+            ],
+            "reject": [
+              {
+                "text": "sinulla",
+                "reason": "The person whom something suits is in the allative, *-lle*."
+              },
+              {
+                "text": "sinua",
+                "reason": "The person is not the object here."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sinä*, allative",
+            "note": {
+              "text": "The person is *kenelle*, as with *sopia* and *maistua*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Käykö sinulle huominen?",
+                "spoken": "Käyks sulle huominen?",
+                "regional": null,
+                "gloss": "Is tomorrow all right for you?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Käykö sinulle huominen?",
+            "cue": null,
+            "gloss": "Is tomorrow all right for you?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Käyks sulle huominen?",
+            "register": "spoken",
+            "accept": [
+              "Käyks sulle huominen?",
+              "Käyks huominen sulle?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käykö sinulle huominen?",
+                "spoken": "Käyks sulle huominen?",
+                "regional": null,
+                "gloss": "Is tomorrow all right for you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.niin-minakin",
+      "kind": "phrase",
+      "lemma": "niin minäkin",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "so do I, me too",
+      "detail": {
+        "nuance": "Agrees with a positive sentence. The person takes the case of the other sentence: *Minulla on kiire.* – *Niin minullakin.*",
+        "spoken": "niin mäkin",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "– Pidän talvesta. – Niin minäkin.",
+            "spoken": "– Mä tykkään talvesta. – Niin mäkin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "– I like winter. – So do I."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "– Pidän talvesta. – Niin ___.",
+            "cue": "minä",
+            "gloss": "– I like winter. – So do I."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minäkin",
+            "accept": [
+              "minäkin"
+            ],
+            "reject": [
+              {
+                "text": "minäkään",
+                "reason": "This agrees with a negative sentence."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "FOCUS": "kin"
+            },
+            "form": "*minä*, basic form",
+            "note": {
+              "text": "After a positive sentence *-kin*, after a negative one *-kaan* or *-kään*.",
+              "contrast": {
+                "a": "– Pidän talvesta. – Niin minäkin.",
+                "aGloss": "– I like winter. – So do I.",
+                "b": "– En pidä talvesta. – En minäkään.",
+                "bGloss": "– I don’t like winter. – Neither do I."
+              }
+            },
+            "examples": [
+              {
+                "standard": "– Pidän talvesta. – Niin minäkin.",
+                "spoken": "– Mä tykkään talvesta. – Niin mäkin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "– I like winter. – So do I."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.en-minakaan",
+      "kind": "phrase",
+      "lemma": "en minäkään",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "me neither, nor do I",
+      "detail": {
+        "nuance": "Agrees with a negative sentence. The verb of negation follows the person who speaks: *en minäkään*, *ei hänkään*.",
+        "spoken": "en mäkään",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "– En syö lihaa. – En minäkään.",
+            "spoken": "– Mä en syö lihaa. – En mäkään.",
+            "regional": null,
+            "gloss": "– I don’t eat meat. – Me neither."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "– En syö lihaa. – En ___.",
+            "cue": "minä",
+            "gloss": "– I don’t eat meat. – Me neither."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minäkään",
+            "accept": [
+              "minäkään"
+            ],
+            "reject": [
+              {
+                "text": "minäkin",
+                "reason": "This agrees with a positive sentence."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "FOCUS": "kaan"
+            },
+            "form": "*minä*, basic form",
+            "note": {
+              "text": "In the negative, ‘also’ is *-kaan* or *-kään*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "– En syö lihaa. – En minäkään.",
+                "spoken": "– Mä en syö lihaa. – En mäkään.",
+                "regional": null,
+                "gloss": "– I don’t eat meat. – Me neither."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "– En syö lihaa. – En minäkään.",
+            "cue": null,
+            "gloss": "– I don’t eat meat. – Me neither."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "– Mä en syö lihaa. – En mäkään.",
+            "register": "spoken",
+            "accept": [
+              "– Mä en syö lihaa. – En mäkään."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "– En syö lihaa. – En minäkään.",
+                "spoken": "– Mä en syö lihaa. – En mäkään.",
+                "regional": null,
+                "gloss": "– I don’t eat meat. – Me neither."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.hitaammin",
+      "kind": "word",
+      "lemma": "hitaammin",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "more slowly",
+      "detail": {
+        "nuance": "*Hitaasti*, slowly; *hitaammin*, more slowly. The opposite is *nopeammin*.",
+        "spoken": "hitaammin",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voisitko puhua vähän hitaammin?",
+            "spoken": "Voisitsä puhua vähän hitaammin?",
+            "regional": null,
+            "gloss": "Could you speak a little more slowly?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voisitko puhua vähän ___?",
+            "cue": "hitaasti",
+            "gloss": "Could you speak a little more slowly?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hitaammin",
+            "accept": [
+              "hitaammin"
+            ],
+            "reject": [
+              {
+                "text": "hitaasti",
+                "reason": "Good, but it is ‘slowly’. With *vähän* the comparative is natural."
+              },
+              {
+                "text": "hitaampi",
+                "reason": "This is an adjective and goes with a noun: *hitaampi bussi*."
+              }
+            ],
+            "lemma": "hidas",
+            "features": {
+              "SIJAMUOTO": "keinonto",
+              "NUMBER": "plural",
+              "COMPARISON": "comparative"
+            },
+            "form": "*hidas*, instructive, plural, comparative",
+            "note": {
+              "text": "Adverbs in *-sti* compare with *-mmin*: *nopeasti*, *nopeammin*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Voisitko puhua vähän hitaammin?",
+                "spoken": "Voisitsä puhua vähän hitaammin?",
+                "regional": null,
+                "gloss": "Could you speak a little more slowly?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.uudestaan",
+      "kind": "word",
+      "lemma": "uudestaan",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "again, once more",
+      "detail": {
+        "nuance": "From the beginning, one more time. *Taas* says that something is happening again: *taas sataa*.",
+        "spoken": "uudestaan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voitko sanoa sen uudestaan?",
+            "spoken": "Voitsä sanoo sen uudestaan?",
+            "regional": null,
+            "gloss": "Can you say it again?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voitko sanoa sen ___?",
+            "cue": "u…",
+            "gloss": "Can you say it again?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "uudestaan",
+            "accept": [
+              "uudestaan",
+              "uudelleen"
+            ],
+            "reject": [
+              {
+                "text": "taas",
+                "reason": "This is ‘again’ of something that happens once more, often with a sigh. To ask for a repeat, say *uudestaan*."
+              }
+            ],
+            "lemma": "uudestaan",
+            "features": {},
+            "form": "*uudestaan*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voitko sanoa sen uudestaan?",
+                "spoken": "Voitsä sanoo sen uudestaan?",
+                "regional": null,
+                "gloss": "Can you say it again?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "uudestaan",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "again, once more",
+            "accept": [
+              "again, once more"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voitko sanoa sen uudestaan?",
+                "spoken": "Voitsä sanoo sen uudestaan?",
+                "regional": null,
+                "gloss": "Can you say it again?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.miten-kirjoitetaan",
+      "kind": "phrase",
+      "lemma": "Miten se kirjoitetaan?",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "How is it spelled?",
+      "detail": {
+        "nuance": "Useful for names. The answer can be letter by letter: *kirjain kerrallaan*.",
+        "spoken": "Miten se kirjotetaan?",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Miten sinun nimesi kirjoitetaan?",
+            "spoken": "Miten sun nimi kirjotetaan?",
+            "regional": null,
+            "gloss": "How is your name spelled?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Miten sinun nimesi ___?",
+            "cue": "kirjoittaa",
+            "gloss": "How is your name spelled?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjoitetaan",
+            "accept": [
+              "kirjoitetaan"
+            ],
+            "reject": [
+              {
+                "text": "kirjoittaa",
+                "reason": "The name does not write. The passive says how people write it."
+              }
+            ],
+            "lemma": "kirjoittaa",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*kirjoittaa*, passive, present",
+            "note": {
+              "text": "‘How is it done’ is the passive: *Miten tämä avataan?*",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Miten sinun nimesi kirjoitetaan?",
+                "spoken": "Miten sun nimi kirjotetaan?",
+                "regional": null,
+                "gloss": "How is your name spelled?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "Miten se kirjoitetaan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "How is it spelled?",
+            "accept": [
+              "How is it spelled?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Miten sinun nimesi kirjoitetaan?",
+                "spoken": "Miten sun nimi kirjotetaan?",
+                "regional": null,
+                "gloss": "How is your name spelled?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.rakennuksessa",
+      "kind": "concept",
+      "lemma": "rakennuksessa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Finding your way in a building",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Anteeksi, missä kerroksessa kirjasto on?",
+            "spoken": "Anteeks, missä kerroksessa kirjasto on?",
+            "regional": null,
+            "gloss": "Excuse me, which floor is the library on?",
+            "who": "you"
+          },
+          {
+            "standard": "Kolmannessa. Hissi on tuolla käytävän päässä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "On the third. The lift is over there at the end of the corridor.",
+            "who": "they"
+          },
+          {
+            "standard": "Kiitos. Onko siellä myös vessa?",
+            "spoken": "Kiitos. Onks siellä myös vessa?",
+            "regional": null,
+            "gloss": "Thanks. Is there a toilet there as well?",
+            "who": "you"
+          },
+          {
+            "standard": "On, heti hissin vieressä.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Yes, right next to the lift.",
+            "who": "they"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "You start the conversation",
+            "text": "Ask the person at the desk which floor the library is on.",
+            "cue": null,
+            "gloss": null,
+            "turns": []
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Anteeks, missä kerroksessa kirjasto on?",
+            "register": "spoken",
+            "accept": [
+              "Anteeks, missä kerroksessa kirjasto on?",
+              "Anteeks, mä etin kirjastoa. Missä kerroksessa se on?",
+              "Anteeks, miten mä pääsen kirjastoon?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Floors are counted from the street: *ensimmäinen kerros* is the one you walk into. What you are looking for is in the partitive: *etsin kirjastoa*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Anteeksi, missä kerroksessa kirjasto on?",
+                "spoken": "Anteeks, missä kerroksessa kirjasto on?",
+                "regional": null,
+                "gloss": "Excuse me, which floor is the library on?"
+              },
+              {
+                "standard": "Anteeksi, etsin kirjastoa. Missä kerroksessa se on?",
+                "spoken": "Anteeks, mä etin kirjastoa. Missä kerroksessa se on?",
+                "regional": null,
+                "gloss": "Excuse me, I’m looking for the library. Which floor is it on?"
+              },
+              {
+                "standard": "Anteeksi, miten pääsen kirjastoon?",
+                "spoken": "Anteeks, miten mä pääsen kirjastoon?",
+                "regional": null,
+                "gloss": "Excuse me, how do I get to the library?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Kolmannessa. Hissi on tuolla käytävän päässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "On the third. The lift is over there at the end of the corridor.",
+                "who": "they"
+              },
+              {
+                "standard": "Kiitos. Onko siellä myös vessa?",
+                "spoken": "Kiitos. Onks siellä myös vessa?",
+                "regional": null,
+                "gloss": "Thanks. Is there a toilet there as well?",
+                "who": "you"
+              },
+              {
+                "standard": "On, heti hissin vieressä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Yes, right next to the lift.",
+                "who": "they"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Thank them, and ask about a toilet.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Anteeksi, missä kerroksessa kirjasto on?",
+                "spoken": "Anteeks, missä kerroksessa kirjasto on?",
+                "regional": null,
+                "gloss": "Excuse me, which floor is the library on?",
+                "who": "you"
+              },
+              {
+                "standard": "Kolmannessa. Hissi on tuolla käytävän päässä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "On the third. The lift is over there at the end of the corridor.",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Kiitos. Onks siellä myös vessa?",
+            "register": "spoken",
+            "accept": [
+              "Kiitos. Onks siellä myös vessa?",
+              "Kiitos! Entä missä on vessa?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Entä* moves to the next question: *Entä vessa?* is enough by itself.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Kiitos. Onko siellä myös vessa?",
+                "spoken": "Kiitos. Onks siellä myös vessa?",
+                "regional": null,
+                "gloss": "Thanks. Is there a toilet there as well?"
+              },
+              {
+                "standard": "Kiitos! Entä missä on vessa?",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Thanks! And where’s the toilet?"
+              }
+            ],
+            "turns": [
+              {
+                "standard": "On, heti hissin vieressä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Yes, right next to the lift.",
+                "who": "they"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.kutsusta-kieltaytyminen",
+      "kind": "concept",
+      "lemma": "kutsusta kieltäytyminen",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Saying no to an invitation",
+      "detail": {
+        "nuance": "A short reason is enough, and a new time keeps the door open. A bare *en* sounds hard.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Meillä on lauantaina juhlat. Pääsetkö tulemaan?",
+            "spoken": "Meillä on lauantaina bileet. Pääsetsä tulemaan?",
+            "reworded": true,
+            "regional": null,
+            "gloss": "We’re having a party on Saturday. Can you come?",
+            "who": "they"
+          },
+          {
+            "standard": "Valitettavasti en pääse, minulla on silloin töitä.",
+            "spoken": "Valitettavasti mä en pääse, mulla on sillon töitä.",
+            "regional": null,
+            "gloss": "I’m afraid I can’t make it, I have work then.",
+            "who": "you"
+          },
+          {
+            "standard": "Harmi! Entä ensi viikolla?",
+            "spoken": "Harmi! Entä ens viikolla?",
+            "regional": null,
+            "gloss": "What a pity! How about next week?",
+            "who": "they"
+          },
+          {
+            "standard": "Ensi viikolla käy paremmin. Palataan asiaan!",
+            "spoken": "Ens viikolla käy paremmin. Palataan asiaan!",
+            "regional": null,
+            "gloss": "Next week is better. Let’s talk about it then!",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You have to work on Saturday, so you cannot go. Say so kindly.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Meillä on lauantaina juhlat. Pääsetkö tulemaan?",
+                "spoken": "Meillä on lauantaina bileet. Pääsetsä tulemaan?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "We’re having a party on Saturday. Can you come?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Valitettavasti mä en pääse, mulla on sillon töitä.",
+            "register": "spoken",
+            "accept": [
+              "Valitettavasti mä en pääse, mulla on sillon töitä.",
+              "Kiitos kutsusta, mut mä oon sillon töissä.",
+              "Voi ei, mä en pääse lauantaina. Mulla on työvuoro."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Päästä* is to be able to come, because nothing stops you. *En pääse* is softer than *en tule*, which says that you do not want to.",
+              "contrast": {
+                "a": "En pääse.",
+                "aGloss": "I can’t make it.",
+                "b": "En tule.",
+                "bGloss": "I’m not coming."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valitettavasti en pääse, minulla on silloin töitä.",
+                "spoken": "Valitettavasti mä en pääse, mulla on sillon töitä.",
+                "regional": null,
+                "gloss": "I’m afraid I can’t make it, I have work then."
+              },
+              {
+                "standard": "Kiitos kutsusta, mutta olen silloin töissä.",
+                "spoken": "Kiitos kutsusta, mut mä oon sillon töissä.",
+                "regional": null,
+                "gloss": "Thanks for the invitation, but I’m at work then."
+              },
+              {
+                "standard": "Voi ei, en pääse lauantaina. Minulla on työvuoro.",
+                "spoken": "Voi ei, mä en pääse lauantaina. Mulla on työvuoro.",
+                "regional": null,
+                "gloss": "Oh no, I can’t make it on Saturday. I have a shift."
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Harmi! Entä ensi viikolla?",
+                "spoken": "Harmi! Entä ens viikolla?",
+                "regional": null,
+                "gloss": "What a pity! How about next week?",
+                "who": "they"
+              },
+              {
+                "standard": "Ensi viikolla käy paremmin. Palataan asiaan!",
+                "spoken": "Ens viikolla käy paremmin. Palataan asiaan!",
+                "regional": null,
+                "gloss": "Next week is better. Let’s talk about it then!",
+                "who": "you"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "Next week suits you better. Say so, and leave the day open.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Meillä on lauantaina juhlat. Pääsetkö tulemaan?",
+                "spoken": "Meillä on lauantaina bileet. Pääsetsä tulemaan?",
+                "reworded": true,
+                "regional": null,
+                "gloss": "We’re having a party on Saturday. Can you come?",
+                "who": "they"
+              },
+              {
+                "standard": "Valitettavasti en pääse, minulla on silloin töitä.",
+                "spoken": "Valitettavasti mä en pääse, mulla on sillon töitä.",
+                "regional": null,
+                "gloss": "I’m afraid I can’t make it, I have work then.",
+                "who": "you"
+              },
+              {
+                "standard": "Harmi! Entä ensi viikolla?",
+                "spoken": "Harmi! Entä ens viikolla?",
+                "regional": null,
+                "gloss": "What a pity! How about next week?",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ens viikolla käy paremmin. Palataan asiaan!",
+            "register": "spoken",
+            "accept": [
+              "Ens viikolla käy paremmin. Palataan asiaan!",
+              "Joo, ens viikolla mä voisin tulla. Soitellaan!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Palataan asiaan* and *soitellaan* close the talk and promise to go on with it. Both are passive forms used for ‘let’s’.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Ensi viikolla käy paremmin. Palataan asiaan!",
+                "spoken": "Ens viikolla käy paremmin. Palataan asiaan!",
+                "regional": null,
+                "gloss": "Next week is better. Let’s talk about it then!"
+              },
+              {
+                "standard": "Joo, ensi viikolla voisin tulla. Soitellaan!",
+                "spoken": "Joo, ens viikolla mä voisin tulla. Soitellaan!",
+                "regional": null,
+                "gloss": "Yes, I could come next week. Let’s be in touch!"
+              }
+            ],
+            "turns": []
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.mielellani",
+      "kind": "word",
+      "lemma": "mielelläni",
+      "pos": "adverb",
+      "cefr": "A2.2",
+      "gloss": "gladly, I’d love to",
+      "detail": {
+        "nuance": "The ending names the person: *mielelläni*, *mielelläsi*, *mielellään*. In speech *mielellään* is often said for everyone.",
+        "spoken": "mielelläni",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulen mielelläni mukaan.",
+            "spoken": "Mä tuun mielelläni mukaan.",
+            "regional": null,
+            "gloss": "I’d love to come along."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tulen ___ mukaan.",
+            "cue": "mielellään, minä",
+            "gloss": "I’d love to come along."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mielelläni",
+            "accept": [
+              "mielelläni"
+            ],
+            "reject": [
+              {
+                "text": "mieleni",
+                "reason": "This is ‘my mind’."
+              },
+              {
+                "text": "mielellään",
+                "reason": "Good in speech. The written form follows the person: *minä*, *mielelläni*."
+              }
+            ],
+            "lemma": "mieli",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular",
+              "POSSESSIVE": "1s"
+            },
+            "form": "*mieli*, adessive, possessive",
+            "note": {
+              "text": "With *minä* the ending is *-ni*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Tulen mielelläni mukaan.",
+                "spoken": "Mä tuun mielelläni mukaan.",
+                "regional": null,
+                "gloss": "I’d love to come along."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.en-paase",
+      "kind": "phrase",
+      "lemma": "en pääse",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "I can’t make it",
+      "detail": {
+        "nuance": "Something is in the way: work, illness, another plan. *En voi tulla* says the same and is a little heavier.",
+        "spoken": "mä en pääse",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En pääse tänään treeneihin.",
+            "spoken": "Mä en pääse tänään treeneihin.",
+            "regional": null,
+            "gloss": "I can’t make it to training today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ___ tänään treeneihin.",
+            "cue": "päästä",
+            "gloss": "I can’t make it to training today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääse",
+            "accept": [
+              "pääse"
+            ],
+            "reject": [
+              {
+                "text": "pääsen",
+                "reason": "After *en* the verb has no personal ending."
+              }
+            ],
+            "lemma": "päästä",
+            "features": {
+              "NEGATIVE": "both",
+              "TENSE": "present_simple"
+            },
+            "form": "*päästä*, form after the negative verb, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "En pääse tänään treeneihin.",
+                "spoken": "Mä en pääse tänään treeneihin.",
+                "regional": null,
+                "gloss": "I can’t make it to training today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "en pääse",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I can’t make it",
+            "accept": [
+              "I can’t make it"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En pääse tänään treeneihin.",
+                "spoken": "Mä en pääse tänään treeneihin.",
+                "regional": null,
+                "gloss": "I can’t make it to training today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.valitettavasti",
+      "kind": "word",
+      "lemma": "valitettavasti",
+      "pos": "adverb",
+      "cefr": "A2.2",
+      "gloss": "unfortunately, I’m afraid",
+      "detail": {
+        "nuance": "Softens bad news. It is polite and slightly formal; friends often say *harmi* or *ikävä kyllä*.",
+        "spoken": "valitettavasti",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Valitettavasti kaikki liput on myyty.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Unfortunately all the tickets are sold."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kaikki liput on myyty.",
+            "cue": "v…",
+            "gloss": "Unfortunately all the tickets are sold."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Valitettavasti",
+            "accept": [
+              "Valitettavasti"
+            ],
+            "reject": [
+              {
+                "text": "Valitettava",
+                "reason": "This is the adjective, ‘regrettable’."
+              }
+            ],
+            "lemma": "valitettava",
+            "features": {
+              "PARTICIPLE": "present_passive",
+              "SIJAMUOTO": "kerrontosti"
+            },
+            "form": "*valitettava*, participle, adverb in *-sti*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitettavasti kaikki liput on myyty.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Unfortunately all the tickets are sold."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "valitettavasti",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "unfortunately, I’m afraid",
+            "accept": [
+              "unfortunately, I’m afraid"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitettavasti kaikki liput on myyty.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Unfortunately all the tickets are sold."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.harmi",
+      "kind": "word",
+      "lemma": "harmi",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "a pity, a shame",
+      "detail": {
+        "nuance": "Alone, *Harmi!* answers bad news. With a clause: *harmi, että*.",
+        "spoken": "harmi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "harmin"
+          },
+          {
+            "label": "partitive",
+            "form": "harmia"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Harmi, että et pääse.",
+            "spoken": "Harmi, et sä et pääse.",
+            "regional": null,
+            "gloss": "It’s a pity you can’t come."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___, että et pääse.",
+            "cue": "h…",
+            "gloss": "It’s a pity you can’t come."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Harmi",
+            "accept": [
+              "Harmi"
+            ],
+            "reject": [],
+            "lemma": "harmi",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*harmi*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Harmi, että et pääse.",
+                "spoken": "Harmi, et sä et pääse.",
+                "regional": null,
+                "gloss": "It’s a pity you can’t come."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "harmi",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "a pity, a shame",
+            "accept": [
+              "a pity, a shame"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Harmi, että et pääse.",
+                "spoken": "Harmi, et sä et pääse.",
+                "regional": null,
+                "gloss": "It’s a pity you can’t come."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.soitellaan",
+      "kind": "word",
+      "lemma": "soitellaan",
+      "pos": "verb, type 3",
+      "cefr": "A2.2",
+      "gloss": "let’s talk on the phone; let’s be in touch",
+      "detail": {
+        "nuance": "From *soitella*, to call now and then. No one has to call at once: it is a warm way to say goodbye.",
+        "spoken": "soitellaan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitellaan ensi viikolla!",
+            "spoken": "Soitellaan ens viikolla!",
+            "regional": null,
+            "gloss": "Let’s be in touch next week!"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Soitellaan ensi viikolla!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let’s be in touch next week!",
+            "accept": [
+              "Let’s be in touch next week!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitellaan ensi viikolla!",
+                "spoken": "Soitellaan ens viikolla!",
+                "regional": null,
+                "gloss": "Let’s be in touch next week!"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.elokuvan-jalkeen",
+      "kind": "concept",
+      "lemma": "elokuvan jälkeen",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Giving an opinion and answering one",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "Minusta tämä elokuva oli aivan liian pitkä.",
+            "spoken": "Musta tää leffa oli ihan liian pitkä.",
+            "regional": null,
+            "gloss": "I thought this film was far too long.",
+            "who": "they"
+          },
+          {
+            "standard": "Niin minustakin, mutta loppu oli hyvä.",
+            "spoken": "Niin mustakin, mut loppu oli hyvä.",
+            "regional": null,
+            "gloss": "So did I, but the ending was good.",
+            "who": "you"
+          },
+          {
+            "standard": "En ole samaa mieltä. Minusta loppu oli tylsä.",
+            "spoken": "Mä en oo samaa mieltä. Musta loppu oli tylsä.",
+            "regional": null,
+            "gloss": "I don’t agree. I thought the ending was boring.",
+            "who": "they"
+          },
+          {
+            "standard": "Voi olla, mutta minä pidin siitä.",
+            "spoken": "Voi olla, mut mä tykkäsin siitä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Maybe, but I liked it.",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You agree. But the ending was good.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Minusta tämä elokuva oli aivan liian pitkä.",
+                "spoken": "Musta tää leffa oli ihan liian pitkä.",
+                "regional": null,
+                "gloss": "I thought this film was far too long.",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Niin mustakin, mut loppu oli hyvä.",
+            "register": "spoken",
+            "accept": [
+              "Niin mustakin, mut loppu oli hyvä.",
+              "Totta, mut musta loppu oli hyvä.",
+              "Mä oon samaa mieltä, mut loppu oli hyvä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The answer takes the case of what it answers: *minusta* – *niin minustakin*, but *minä pidin* – *niin minäkin*.",
+              "contrast": {
+                "a": "– Minusta se oli hyvä. – Niin minustakin.",
+                "aGloss": "– I thought it was good. – So did I.",
+                "b": "– Minä pidin siitä. – Niin minäkin.",
+                "bGloss": "– I liked it. – So did I."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Niin minustakin, mutta loppu oli hyvä.",
+                "spoken": "Niin mustakin, mut loppu oli hyvä.",
+                "regional": null,
+                "gloss": "So did I, but the ending was good."
+              },
+              {
+                "standard": "Totta, mutta minusta loppu oli hyvä.",
+                "spoken": "Totta, mut musta loppu oli hyvä.",
+                "regional": null,
+                "gloss": "True, but I thought the ending was good."
+              },
+              {
+                "standard": "Olen samaa mieltä, mutta loppu oli hyvä.",
+                "spoken": "Mä oon samaa mieltä, mut loppu oli hyvä.",
+                "regional": null,
+                "gloss": "I agree, but the ending was good."
+              }
+            ],
+            "turns": [
+              {
+                "standard": "En ole samaa mieltä. Minusta loppu oli tylsä.",
+                "spoken": "Mä en oo samaa mieltä. Musta loppu oli tylsä.",
+                "regional": null,
+                "gloss": "I don’t agree. I thought the ending was boring.",
+                "who": "they"
+              },
+              {
+                "standard": "Voi olla, mutta minä pidin siitä.",
+                "spoken": "Voi olla, mut mä tykkäsin siitä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Maybe, but I liked it.",
+                "who": "you"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Answer in the conversation",
+            "text": "You still liked the ending. Say so without a quarrel.",
+            "cue": null,
+            "gloss": null,
+            "turns": [
+              {
+                "standard": "Minusta tämä elokuva oli aivan liian pitkä.",
+                "spoken": "Musta tää leffa oli ihan liian pitkä.",
+                "regional": null,
+                "gloss": "I thought this film was far too long.",
+                "who": "they"
+              },
+              {
+                "standard": "Niin minustakin, mutta loppu oli hyvä.",
+                "spoken": "Niin mustakin, mut loppu oli hyvä.",
+                "regional": null,
+                "gloss": "So did I, but the ending was good.",
+                "who": "you"
+              },
+              {
+                "standard": "En ole samaa mieltä. Minusta loppu oli tylsä.",
+                "spoken": "Mä en oo samaa mieltä. Musta loppu oli tylsä.",
+                "regional": null,
+                "gloss": "I don’t agree. I thought the ending was boring.",
+                "who": "they"
+              }
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voi olla, mut mä tykkäsin siitä.",
+            "register": "spoken",
+            "accept": [
+              "Voi olla, mut mä tykkäsin siitä.",
+              "Mä ymmärrän, mut musta se oli hyvä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Voi olla* leaves the other view standing, and *mutta* puts yours beside it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Voi olla, mutta minä pidin siitä.",
+                "spoken": "Voi olla, mut mä tykkäsin siitä.",
+                "regional": null,
+                "gloss": "Maybe, but I liked it.",
+                "reworded": true
+              },
+              {
+                "standard": "Ymmärrän, mutta minusta se oli hyvä.",
+                "spoken": "Mä ymmärrän, mut musta se oli hyvä.",
+                "regional": null,
+                "gloss": "I see what you mean, but I thought it was good."
+              }
+            ],
+            "turns": []
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.unohtunut-sana",
+      "kind": "concept",
+      "lemma": "unohtunut sana",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Describing a word you have forgotten",
+      "detail": {
+        "nuance": "What it is for, what it looks like and where you use it: that is usually enough for the other person to find the word.",
+        "spoken": null,
+        "forms": [],
+        "examples": [],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": [],
+        "dialogue": [
+          {
+            "standard": "En muista sanaa. Se on sellainen pieni esine, jolla avataan pullo.",
+            "spoken": "Mä en muista sanaa. Se on semmonen pieni esine, millä avataan pullo.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I can’t remember the word. It’s a small thing that you open a bottle with.",
+            "who": "you"
+          },
+          {
+            "standard": "Tarkoitatko pullonavaajaa?",
+            "spoken": "Tarkotatsä pullonavaajaa?",
+            "regional": null,
+            "gloss": "Do you mean a bottle opener?",
+            "who": "they"
+          },
+          {
+            "standard": "Juuri sitä! Kiitos.",
+            "spoken": "Just sitä! Kiitos.",
+            "regional": null,
+            "gloss": "That’s it! Thanks.",
+            "who": "you"
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "You start the conversation",
+            "text": "You need a bottle opener, and have forgotten the Finnish word. Describe it.",
+            "cue": null,
+            "gloss": null,
+            "turns": []
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mä en muista sanaa. Se on semmonen pieni esine, millä avataan pullo.",
+            "register": "spoken",
+            "accept": [
+              "Mä en muista sanaa. Se on semmonen pieni esine, millä avataan pullo.",
+              "Mikä se sana on? Sen avulla voi avata pullon.",
+              "Mä tarviin semmosen jutun, millä pullo avataan."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sellainen* and spoken *semmonen* announce a description. The tool takes *-lla*: *jolla*, in speech *millä*. With *avulla* the tool is in the genitive: *sen avulla*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "En muista sanaa. Se on sellainen pieni esine, jolla avataan pullo.",
+                "spoken": "Mä en muista sanaa. Se on semmonen pieni esine, millä avataan pullo.",
+                "regional": null,
+                "gloss": "I can’t remember the word. It’s a small thing that you open a bottle with.",
+                "reworded": true
+              },
+              {
+                "standard": "Mikä se sana on? Sen avulla voi avata pullon.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "What’s the word? You can open a bottle with it."
+              },
+              {
+                "standard": "Tarvitsen sellaisen jutun, jolla pullo avataan.",
+                "spoken": "Mä tarviin semmosen jutun, millä pullo avataan.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I need one of those things that you open a bottle with."
+              }
+            ],
+            "turns": [
+              {
+                "standard": "Tarkoitatko pullonavaajaa?",
+                "spoken": "Tarkotatsä pullonavaajaa?",
+                "regional": null,
+                "gloss": "Do you mean a bottle opener?",
+                "who": "they"
+              },
+              {
+                "standard": "Juuri sitä! Kiitos.",
+                "spoken": "Just sitä! Kiitos.",
+                "regional": null,
+                "gloss": "That’s it! Thanks.",
+                "who": "you"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.palataan-asiaan",
+      "kind": "phrase",
+      "lemma": "palataan asiaan",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "let’s come back to it; talk soon",
+      "detail": {
+        "nuance": "Literally ‘let’s return to the matter’. It ends a talk or a message when something is still open.",
+        "spoken": "palataan asiaan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Katson kalenterista, ja palataan asiaan ensi viikolla.",
+            "spoken": "Mä katon kalenterista, ja palataan asiaan ens viikolla.",
+            "regional": null,
+            "gloss": "I’ll look at my calendar, and let’s come back to it next week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Katson kalenterista, ja ___ asiaan ensi viikolla.",
+            "cue": "palata, me",
+            "gloss": "I’ll look at my calendar, and let’s come back to it next week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palataan",
+            "accept": [
+              "palataan"
+            ],
+            "reject": [
+              {
+                "text": "palaamme",
+                "reason": "This says that we will. The passive form makes the suggestion."
+              }
+            ],
+            "lemma": "palata",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple"
+            },
+            "form": "*palata*, passive, present",
+            "note": {
+              "text": "The passive present is ‘let’s’: *mennään*, *katsotaan*, *palataan*. What you come back to is in the illative.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Katson kalenterista, ja palataan asiaan ensi viikolla.",
+                "spoken": "Mä katon kalenterista, ja palataan asiaan ens viikolla.",
+                "regional": null,
+                "gloss": "I’ll look at my calendar, and let’s come back to it next week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "palataan asiaan",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "let’s come back to it; talk soon",
+            "accept": [
+              "let’s come back to it; talk soon"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Katson kalenterista, ja palataan asiaan ensi viikolla.",
+                "spoken": "Mä katon kalenterista, ja palataan asiaan ens viikolla.",
+                "regional": null,
+                "gloss": "I’ll look at my calendar, and let’s come back to it next week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.voi-olla",
+      "kind": "phrase",
+      "lemma": "voi olla",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "maybe, that may be",
+      "detail": {
+        "nuance": "Neither yes nor no. Said shortly, it can show that you do not quite believe it.",
+        "spoken": "voi olla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Voi olla, että hän myöhästyy.",
+            "spoken": "Voi olla, et se myöhästyy.",
+            "regional": null,
+            "gloss": "He or she may be late."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ olla, että hän myöhästyy.",
+            "cue": "voida",
+            "gloss": "He or she may be late."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voi",
+            "accept": [
+              "Voi"
+            ],
+            "reject": [
+              {
+                "text": "Voin",
+                "reason": "This is ‘I can’. The phrase has no person."
+              }
+            ],
+            "lemma": "voida",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*voida*, he or she, present",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voi olla, että hän myöhästyy.",
+                "spoken": "Voi olla, et se myöhästyy.",
+                "regional": null,
+                "gloss": "He or she may be late."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "voi olla",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "maybe, that may be",
+            "accept": [
+              "maybe, that may be"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voi olla, että hän myöhästyy.",
+                "spoken": "Voi olla, et se myöhästyy.",
+                "regional": null,
+                "gloss": "He or she may be late."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.avulla",
+      "kind": "word",
+      "lemma": "avulla",
+      "pos": "postposition",
+      "cefr": "B1.1",
+      "gloss": "with the help of, by means of",
+      "detail": {
+        "nuance": "The tool or the helper stands before it in the genitive: *sanakirjan avulla*, *sinun avullasi*. For a simple tool the ending *-lla* is enough: *veitsellä*.",
+        "spoken": "avulla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Löysin paikan kartan avulla.",
+            "spoken": "Mä löysin paikan kartan avulla.",
+            "regional": null,
+            "gloss": "I found the place with the help of a map."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Löysin paikan ___ avulla.",
+            "cue": "kartta",
+            "gloss": "I found the place with the help of a map."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kartan",
+            "accept": [
+              "kartan"
+            ],
+            "reject": [
+              {
+                "text": "kartalla",
+                "reason": "This says ‘on the map’, or ‘with a map’ without *avulla*."
+              }
+            ],
+            "lemma": "kartta",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kartta*, genitive",
+            "note": {
+              "text": "*Avulla* goes with the genitive, like *kanssa* and *takana*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Löysin paikan kartan avulla.",
+                "spoken": "Mä löysin paikan kartan avulla.",
+                "regional": null,
+                "gloss": "I found the place with the help of a map."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Sen avulla voi avata pullon.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You can open a bottle with it.",
+            "accept": [
+              "You can open a bottle with it."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sen avulla voi avata pullon.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "You can open a bottle with it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.everyday-dialogues.sellainen-jolla",
+      "kind": "phrase",
+      "lemma": "sellainen, jolla",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "the kind of thing you … with",
+      "detail": {
+        "nuance": "A frame for describing what you cannot name: *se on sellainen, jolla* and a verb in the passive.",
+        "spoken": "semmonen, millä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Se on sellainen, jolla leikataan paperia.",
+            "spoken": "Se on semmonen, millä leikataan paperii.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "It’s the kind of thing you cut paper with."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Se on sellainen, ___ leikataan paperia.",
+            "cue": "joka",
+            "gloss": "It’s the kind of thing you cut paper with."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jolla",
+            "accept": [
+              "jolla"
+            ],
+            "reject": [
+              {
+                "text": "joka",
+                "reason": "The thing does not cut by itself: it is the tool, so it takes *-lla*."
+              },
+              {
+                "text": "jonka",
+                "reason": "The tool is not the object. It takes *-lla*."
+              }
+            ],
+            "lemma": "joka",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*joka*, adessive",
+            "note": {
+              "text": "The verb in the passive says what people do with it: *leikataan*, *avataan*, *mitataan*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Se on sellainen, jolla leikataan paperia.",
+                "spoken": "Se on semmonen, millä leikataan paperii.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "It’s the kind of thing you cut paper with."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    }
+  ]
+}

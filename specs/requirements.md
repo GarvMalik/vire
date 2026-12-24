@@ -202,6 +202,14 @@ Where a picture makes a supplied word clearer, the app SHALL show it beside the 
 - Adding a picture to an item changes no card and no schedule.
 - No pictures for abstract words, grammar concepts or English slang.
 
+### REQ-034 Conversations (ubiquitous) — added on 2026-12-24
+The app SHALL offer short everyday conversations of 3 or 4 turns, in which one turn is left for the learner.
+
+- The card shows the turns before the open one, and says in English what the learner wants to say. The open turn and all that follows it are held back until the answer is shown (REQ-006).
+- Many answers can be right, so nothing is checked: the learner compares with 2 to 4 good answers and grades, as in mode 6.
+- Every turn and every good answer has its written form, its spoken form and its English. The conversation starts in its spoken form, and `R` shows the written one, before the answer too.
+- Every line can be played, always from the spoken spelling (REQ-011). Nothing plays by itself.
+
 ### REQ-026 Supplied curriculum (ubiquitous) — added
 The app SHALL come with the chapters, vocabulary packs and English set listed in the content manifest in `specs/tasks.md`, covering all seven Finnish grammar domains and the levels stated there.
 
@@ -334,6 +342,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-021 | T3.6 | unit with private addresses and redirects |
 | REQ-022, 026 | T3.2 to T3.5, T3.10, Phase 7.2 | content check, content sync test, unit `reading-log`, `filters` |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
+| REQ-034 | Phase 7.2 | unit `compose`, `validate-finnish`, e2e `conversations.spec.ts` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |

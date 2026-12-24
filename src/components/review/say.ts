@@ -5,9 +5,14 @@ import type { StudyCard } from '~/lib/shared/study'
 type Sound = { text: string; lang: Track }
 type Card = Pick<StudyCard, 'mode' | 'track' | 'prompt' | 'answer'>
 
+/** A conversation is a question in itself: its turns can be heard and switched before the answer (REQ-034). */
+export const isTalk = (card: Pick<Card, 'prompt'>) => card.prompt.turns !== undefined
+
 export const hasSpoken = (card: Card) => card.answer.examples.some((e) => e.spoken !== null)
 
 export function sayTarget({ mode, track, prompt, answer }: Card, revealed: boolean, register: Register): Sound | null {
+  // Each line of a conversation has its own buttons.
+  if (prompt.turns) return null
   // `*form*` marks are for the eye.
   const question = splitForms(prompt.text).map((part) => part.text).join('')
   const gaps = question.split('___')

@@ -11,7 +11,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { readContent } from '../src/content/read.server'
-import { splitForms } from '../src/lib/shared/card'
+import { splitForms, type Example } from '../src/lib/shared/card'
 import type { ContentNote } from '../src/lib/shared/content'
 import { parseReadingLog, readersOf, type ReadingLog } from './reading-log'
 
@@ -25,13 +25,16 @@ function item({ file, slug, note }: SheetItem): string {
   const { detail } = note
   const cards = note.cards.map(({ mode, prompt, answer }) => {
     const wrong = answer.reject.map((r) => `<li><b>${escape(r.text)}</b>: ${marked(r.reason)}</li>`).join('')
-    return `<li><p><b>${escape(prompt.text)}</b>${prompt.cue ? ` (${escape(prompt.cue)})` : ''} → <b>${answer.accept.length > 0 ? answer.accept.map(escape).join(' / ') : escape(answer.display)}</b> <span class="label">${mode}</span></p>${prompt.options ? `<p>${prompt.options.map(escape).join(', ')}</p>` : ''}${answer.note ? `<p>${marked(answer.note.text)}</p>` : ''}${wrong ? `<p class="label">Marked as wrong</p><ul>${wrong}</ul>` : ''}</li>`
+    return `<li><p><b>${escape(prompt.text)}</b>${prompt.cue ? ` (${escape(prompt.cue)})` : ''} → <b>${answer.accept.length > 0 ? answer.accept.map(escape).join(' / ') : escape(answer.display)}</b> <span class="label">${mode}</span></p>${prompt.options ? `<p>${prompt.options.map(escape).join(', ')}</p>` : ''}${prompt.turns ? `<ul>${answer.examples.map(line).join('')}</ul>` : ''}${answer.note ? `<p>${marked(answer.note.text)}</p>` : ''}${wrong ? `<p class="label">Marked as wrong</p><ul>${wrong}</ul>` : ''}</li>`
   })
-  const examples = detail.examples.map((e) => `<li>${[e.standard, e.spoken, e.regional].filter((t) => t !== null).map((t) => `<b>${escape(t)}</b>`).join('<br>')}${e.gloss ? `<br>${escape(e.gloss)}` : ''}</li>`)
+  const line = (e: Example) => `<li>${[e.standard, e.spoken, e.regional].filter((t) => t !== null).map((t) => `<b>${escape(t)}</b>`).join('<br>')}${e.gloss ? `<br>${escape(e.gloss)}` : ''}</li>`
+  const examples = detail.examples.map(line)
+  // A conversation is read as a whole, and then each good answer to the turn that is left open.
+  const talk = detail.dialogue ? `<ol>${detail.dialogue.map(line).join('')}</ol>` : ''
   return `<article data-file="${escape(file)}" data-slug="${escape(slug)}" data-lemma="${escape(note.lemma)}">
 <h2>${escape(note.lemma)}</h2>
 ${row('Meaning', note.gloss && marked(note.gloss))}${row('Spoken', detail.spoken && detail.spoken !== note.lemma ? `<b>${escape(detail.spoken)}</b>` : null)}${row('Forms', detail.forms.map((f) => `${escape(f.label)} <b>${escape(f.form)}</b>`).join('; '))}${row('Use', detail.nuance && marked(detail.nuance))}${row('Our question', note.doubt && marked(note.doubt))}
-${examples.length > 0 ? `<ul>${examples.join('')}</ul>` : ''}<details><summary>Exercises (${cards.length})</summary><ol>${cards.join('')}</ol></details>
+${talk}${examples.length > 0 ? `<ul>${examples.join('')}</ul>` : ''}<details><summary>Exercises (${cards.length})</summary><ol>${cards.join('')}</ol></details>
 <fieldset><legend>Is it right and natural?</legend><label><input type="radio" name="${escape(note.key)}" value="right"> Right</label> <label><input type="radio" name="${escape(note.key)}" value="wrong"> Needs a change</label>
 <label class="change">What should it be?<textarea rows="2"></textarea></label></fieldset></article>`
 }

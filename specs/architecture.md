@@ -301,6 +301,7 @@ Exact versions, checked against npm on 2026-12-23.
 | D20 | The fields of English items (region, rudeness, currency, tier and so on) are optional keys in `detail`, with fixed values where a filter or a voice depends on them. A leftover word such as *informal; British* stays in `register` for the reader | No migration of data, and the hash of every other item stays the same. Fixed values can be filtered, and free text cannot | Adds |
 | D21 | Migration `0006` replaces the two triggers that fill the search indexes and fills the indexes again | The indexes are derived data. The triggers that guard the reviews are not touched, and a test compares notes, cards and logs before and after | Adds |
 | D22 | Who has read an item stands in `curriculum/reading-log.txt`, and `review_status` follows from it. "Not read yet" is `needs-review` without `author_doubt`; a reading by a person is `detail.readBy`, absent otherwise (R7.2.4) | A third status would mean rebuilding `notes`, because its CHECK names two. An absent field keeps the hash of every other item. A change of reading alone is told from a new version by hashing the item with the other status | Added |
+| D23 | A conversation is an `upgrade` card with `prompt.turns`, and the item holds all of it in `detail.dialogue` (REQ-034) | It works as mode 6 does: many right answers, nothing checked, the learner grades. A mode of its own would mean rebuilding `cards`, because its CHECK names the six. Absent fields keep the hash of every other item | Added |
 
 ## 13. Known risks
 

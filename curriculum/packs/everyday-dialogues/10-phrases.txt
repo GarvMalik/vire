@@ -1,0 +1,202 @@
+key: fi.pack.everyday-dialogues
+prefix: fi.everyday-dialogues
+
+# mista-kotoisin | Mistä olet kotoisin? | phrase | - | A1.2 | Where are you from?
+nuance: Asks for the place that is home. *Kotoisin* never changes.
+spoken: Mistä sä oot kotosin?
+ex: Mistä olet kotoisin? | Mistä sä oot kotosin? | Where are you from?
+> typed | Mistä olet ___? | kotoisin | k… | Where are you from?
+lemma: kotoisin
+no: kotona = This says that someone is at home.
+no: kotoa = *Tulla kotoa* is to come from home, today. *Kotoisin* is about where you belong.
+rule: *Olla kotoisin* goes with *-sta*: *Mistä?* – *Oulusta*.
+> flip
+
+# enta-sina | Entä sinä? | phrase | - | A1.2 | And you? What about you?
+nuance: Gives the question back. *Entä* works with anything: *Entä huomenna?*
+spoken: Entä sä?
+ex: Minä asun keskustassa. Entä sinä? | Mä asun keskustassa. Entä sä? | I live in the centre. And you?
+> typed | Minä asun keskustassa. ___ sinä? | Entä | e… | I live in the centre. And you?
+lemma: entä
+no: Ja = *Ja* joins two things. To give a question back, Finnish says *entä*.
+rule: The person takes the case of the question: *Minusta se on hyvä. Entä sinusta?*
+
+# siina-kaikki | siinä kaikki | phrase | - | A2.1 | that’s all
+nuance: Ends an order in a shop or a café. The verb is left out.
+ex: Ei muuta, kiitos. Siinä kaikki. | - | Nothing else, thanks. That’s all.
+> typed | Ei muuta, kiitos. ___ kaikki. | Siinä | se | Nothing else, thanks. That’s all.
+no: Se = The set phrase has the inessive, *siinä*.
+> flip
+
+# vasemmalle | vasemmalle | word | adverb | A2.1 | to the left
+nuance: Where to: *vasemmalle*. Where: *vasemmalla*. On your left-hand side: *vasemmalla puolella*.
+picture: vasemmalle
+ex: Käänny seuraavasta risteyksestä vasemmalle. | - | Turn left at the next crossing.
+> typed | Käänny seuraavasta risteyksestä ___. | vasemmalle | vasen | Turn left at the next crossing.
+no: vasemmalla = This is where something is, on the left.
+rule: You turn to a side, so the ending is *-lle*.
+vs: Käänny vasemmalle. | Turn left. | Se on vasemmalla. | It’s on the left.
+
+# oikealle | oikealle | word | adverb | A2.1 | to the right
+nuance: *Oikea* is both ‘right’ and ‘correct’. The side is often *oikea puoli*.
+picture: oikealle
+ex: Portaiden jälkeen käytävä jatkuu oikealle. | - | After the stairs the corridor goes on to the right.
+> typed | Portaiden jälkeen käytävä jatkuu ___. | oikealle | oikea | After the stairs the corridor goes on to the right.
+no: oikealla = This is where something is, on the right.
+no: oikein = This means ‘correctly’.
+rule: Movement to a side takes *-lle*: *oikealle*, *vasemmalle*.
+
+# lahin | lähin | word | adjective | A2.1 | nearest
+nuance: From *lähellä*, near. With a place: *lähin kauppa*, *lähimpään kauppaan*.
+forms: genitive = lähimmän; partitive = lähintä
+ex: Missä on lähin pysäkki? | - | Where’s the nearest stop?
+> typed | Missä on ___ pysäkki? | lähin | lähellä | Where’s the nearest stop?
+lemma: lähin
+no: lähellä = This is ‘near’. Before a noun you need the adjective, *lähin*.
+no: läheinen = This is ‘close’ of people, or ‘nearby’, and does not say that nothing is nearer.
+rule: *Lähin* is a superlative, like *pisin* and *suurin*.
+
+# mihin-aikaan | mihin aikaan | phrase | - | A1.3 | at what time
+nuance: The usual question about the hour of an event. *Milloin* is wider and can be answered with a day.
+ex: Mihin aikaan elokuva alkaa? | Mihin aikaan leffa alkaa? | What time does the film start?
+> typed | Mihin ___ elokuva alkaa? | aikaan | aika | What time does the film start?
+no: aikaa = *Mihin* asks ‘into what’, so *aika* goes in the illative as well.
+rule: The answer has *-lta*: *Mihin aikaan?* – *Kuudelta.*
+> flip
+
+# mielellani | mielelläni | word | adverb | A2.2 | gladly, I’d love to
+nuance: The ending names the person: *mielelläni*, *mielelläsi*, *mielellään*. In speech *mielellään* is often said for everyone.
+ex: Tulen mielelläni mukaan. | Mä tuun mielelläni mukaan. | I’d love to come along.
+> typed | Tulen ___ mukaan. | mielelläni | mielellään, minä | I’d love to come along.
+lemma: mieli
+no: mieleni = This is ‘my mind’.
+no: mielellään = Good in speech. The written form follows the person: *minä*, *mielelläni*.
+rule: With *minä* the ending is *-ni*.
+
+# kayko-sinulle | Käykö sinulle? | phrase | - | A2.1 | Is that all right for you?
+nuance: *Käydä* here is ‘to suit’. What suits is the subject: *Käykö sinulle maanantai?* *Sopia* does the same and is a little more formal.
+spoken: Käyks sulle?
+ex: Käykö sinulle huominen? | Käyks sulle huominen? | Is tomorrow all right for you?
+> typed | Käykö ___ huominen? | sinulle | sinä | Is tomorrow all right for you?
+no: sinulla = The person whom something suits is in the allative, *-lle*.
+no: sinua = The person is not the object here.
+rule: The person is *kenelle*, as with *sopia* and *maistua*.
+> register | Käykö sinulle huominen? | Käyks sulle huominen? / Käyks huominen sulle?
+to: spoken
+
+# en-paase | en pääse | phrase | - | A2.2 | I can’t make it
+nuance: Something is in the way: work, illness, another plan. *En voi tulla* says the same and is a little heavier.
+spoken: mä en pääse
+ex: En pääse tänään treeneihin. | Mä en pääse tänään treeneihin. | I can’t make it to training today.
+> typed | En ___ tänään treeneihin. | pääse | päästä | I can’t make it to training today.
+no: pääsen = After *en* the verb has no personal ending.
+> flip
+
+# valitettavasti | valitettavasti | word | adverb | A2.2 | unfortunately, I’m afraid
+nuance: Softens bad news. It is polite and slightly formal; friends often say *harmi* or *ikävä kyllä*.
+ex: Valitettavasti kaikki liput on myyty. | - | Unfortunately all the tickets are sold.
+> typed | ___ kaikki liput on myyty. | Valitettavasti | v… | Unfortunately all the tickets are sold.
+lemma: valitettava
+no: Valitettava = This is the adjective, ‘regrettable’.
+> flip
+
+# harmi | harmi | word | noun | A2.2 | a pity, a shame
+nuance: Alone, *Harmi!* answers bad news. With a clause: *harmi, että*.
+forms: genitive = harmin; partitive = harmia
+ex: Harmi, että et pääse. | Harmi, et sä et pääse. | It’s a pity you can’t come.
+> typed | ___, että et pääse. | Harmi | h… | It’s a pity you can’t come.
+> flip
+
+# palataan-asiaan | palataan asiaan | phrase | - | B1.1 | let’s come back to it; talk soon
+nuance: Literally ‘let’s return to the matter’. It ends a talk or a message when something is still open.
+ex: Katson kalenterista, ja palataan asiaan ensi viikolla. | Mä katon kalenterista, ja palataan asiaan ens viikolla. | I’ll look at my calendar, and let’s come back to it next week.
+> typed | Katson kalenterista, ja ___ asiaan ensi viikolla. | palataan | palata, me | I’ll look at my calendar, and let’s come back to it next week.
+no: palaamme = This says that we will. The passive form makes the suggestion.
+rule: The passive present is ‘let’s’: *mennään*, *katsotaan*, *palataan*. What you come back to is in the illative.
+> flip
+
+# soitellaan | soitellaan | word | verb, type 3 | A2.2 | let’s talk on the phone; let’s be in touch
+nuance: From *soitella*, to call now and then. No one has to call at once: it is a warm way to say goodbye.
+ex: Soitellaan ensi viikolla! | Soitellaan ens viikolla! | Let’s be in touch next week!
+> flip | Soitellaan ensi viikolla! | Let’s be in touch next week!
+
+# niin-minakin | niin minäkin | phrase | - | A2.1 | so do I, me too
+nuance: Agrees with a positive sentence. The person takes the case of the other sentence: *Minulla on kiire.* – *Niin minullakin.*
+spoken: niin mäkin
+ex: – Pidän talvesta. – Niin minäkin. | ~ – Mä tykkään talvesta. – Niin mäkin. | – I like winter. – So do I.
+> typed | – Pidän talvesta. – Niin ___. | minäkin | minä | – I like winter. – So do I.
+no: minäkään = This agrees with a negative sentence.
+rule: After a positive sentence *-kin*, after a negative one *-kaan* or *-kään*.
+vs: – Pidän talvesta. – Niin minäkin. | – I like winter. – So do I. | – En pidä talvesta. – En minäkään. | – I don’t like winter. – Neither do I.
+
+# en-minakaan | en minäkään | phrase | - | A2.1 | me neither, nor do I
+nuance: Agrees with a negative sentence. The verb of negation follows the person who speaks: *en minäkään*, *ei hänkään*.
+spoken: en mäkään
+ex: – En syö lihaa. – En minäkään. | – Mä en syö lihaa. – En mäkään. | – I don’t eat meat. – Me neither.
+> typed | – En syö lihaa. – En ___. | minäkään | minä | – I don’t eat meat. – Me neither.
+no: minäkin = This agrees with a positive sentence.
+rule: In the negative, ‘also’ is *-kaan* or *-kään*.
+> register | – En syö lihaa. – En minäkään. | – Mä en syö lihaa. – En mäkään.
+to: spoken
+
+# voi-olla | voi olla | phrase | - | B1.1 | maybe, that may be
+nuance: Neither yes nor no. Said shortly, it can show that you do not quite believe it.
+ex: Voi olla, että hän myöhästyy. | Voi olla, et se myöhästyy. | He or she may be late.
+> typed | ___ olla, että hän myöhästyy. | Voi | voida | He or she may be late.
+is: 3 present_simple
+no: Voin = This is ‘I can’. The phrase has no person.
+> flip
+
+# avulla | avulla | word | postposition | B1.1 | with the help of, by means of
+nuance: The tool or the helper stands before it in the genitive: *sanakirjan avulla*, *sinun avullasi*. For a simple tool the ending *-lla* is enough: *veitsellä*.
+ex: Löysin paikan kartan avulla. | Mä löysin paikan kartan avulla. | I found the place with the help of a map.
+> typed | Löysin paikan ___ avulla. | kartan | kartta | I found the place with the help of a map.
+no: kartalla = This says ‘on the map’, or ‘with a map’ without *avulla*.
+rule: *Avulla* goes with the genitive, like *kanssa* and *takana*.
+> flip | Sen avulla voi avata pullon. | You can open a bottle with it.
+ex: Sen avulla voi avata pullon. | - | You can open a bottle with it.
+
+# sellainen-jolla | sellainen, jolla | phrase | - | B1.1 | the kind of thing you … with
+nuance: A frame for describing what you cannot name: *se on sellainen, jolla* and a verb in the passive.
+spoken: semmonen, millä
+ex: Se on sellainen, jolla leikataan paperia. | ~ Se on semmonen, millä leikataan paperii. | It’s the kind of thing you cut paper with.
+> typed | Se on sellainen, ___ leikataan paperia. | jolla | joka | It’s the kind of thing you cut paper with.
+no: joka = The thing does not cut by itself: it is the tool, so it takes *-lla*.
+no: jonka = The tool is not the object. It takes *-lla*.
+rule: The verb in the passive says what people do with it: *leikataan*, *avataan*, *mitataan*.
+
+# tarkoittaa | tarkoittaa | word | verb, type 1 | A1.3 | to mean
+nuance: Of a word and of a person: *Mitä tarkoitat?* What is meant is the object, in the partitive.
+spoken: tarkottaa
+forms: I, present = tarkoitan; I, past = tarkoitin
+ex: Mitä tämä sana tarkoittaa? | Mitä tää sana tarkottaa? | What does this word mean?
+> typed | Mitä tämä sana ___? | tarkoittaa | t… | What does this word mean?
+is: 3
+no: on = *Mikä tämä on?* asks what a thing is. With *mitä* and a word the verb is *tarkoittaa*.
+> flip | En tarkoittanut sitä. | I didn’t mean it.
+ex: En tarkoittanut sitä. | Mä en tarkottanu sitä. | I didn’t mean it.
+
+# hitaammin | hitaammin | word | adverb | A2.1 | more slowly
+nuance: *Hitaasti*, slowly; *hitaammin*, more slowly. The opposite is *nopeammin*.
+ex: Voisitko puhua vähän hitaammin? | Voisitsä puhua vähän hitaammin? | Could you speak a little more slowly?
+> typed | Voisitko puhua vähän ___? | hitaammin | hitaasti | Could you speak a little more slowly?
+lemma: hidas
+no: hitaasti = Good, but it is ‘slowly’. With *vähän* the comparative is natural.
+no: hitaampi = This is an adjective and goes with a noun: *hitaampi bussi*.
+rule: Adverbs in *-sti* compare with *-mmin*: *nopeasti*, *nopeammin*.
+
+# uudestaan | uudestaan | word | adverb | A2.1 | again, once more
+nuance: From the beginning, one more time. *Taas* says that something is happening again: *taas sataa*.
+ex: Voitko sanoa sen uudestaan? | Voitsä sanoo sen uudestaan? | Can you say it again?
+> typed | Voitko sanoa sen ___? | uudestaan / uudelleen | u… | Can you say it again?
+no: taas = This is ‘again’ of something that happens once more, often with a sigh. To ask for a repeat, say *uudestaan*.
+> flip
+
+# miten-kirjoitetaan | Miten se kirjoitetaan? | phrase | - | A2.1 | How is it spelled?
+nuance: Useful for names. The answer can be letter by letter: *kirjain kerrallaan*.
+spoken: Miten se kirjotetaan?
+ex: Miten sinun nimesi kirjoitetaan? | Miten sun nimi kirjotetaan? | How is your name spelled?
+> typed | Miten sinun nimesi ___? | kirjoitetaan | kirjoittaa | How is your name spelled?
+no: kirjoittaa = The name does not write. The passive says how people write it.
+rule: ‘How is it done’ is the passive: *Miten tämä avataan?*
+> flip

@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { useRef, useState, type ReactNode } from 'react'
-import { STUDY_MODES, type Track } from '~/lib/shared/card'
+import { STUDY_MODES, type Register, type Track, type Turn } from '~/lib/shared/card'
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
 import type { NoteView } from '~/lib/shared/library'
 import { Accent, PlayButtons, PlayerProvider } from '../audio/Play'
@@ -13,6 +13,7 @@ import { Forms, Gloss } from '../review/Forms'
 import { useSettings } from '../shell/settings'
 import { Page } from '../shell/Page'
 import { Button } from '../ui/Button'
+import { Dialogue } from '../ui/Dialogue'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
 import { Picture } from '../ui/Picture'
@@ -118,6 +119,7 @@ function Detail({ detail, lang, lemma, play }: { detail: NoteDetail; lang: Track
           <Forms text={detail.nuance} lang={lang} />
         </p>
       )}
+      {detail.dialogue && <Conversation turns={detail.dialogue} />}
       {facts.map(
         ([label, value]) =>
           value && (
@@ -191,11 +193,24 @@ function Detail({ detail, lang, lemma, play }: { detail: NoteDetail; lang: Track
   )
 }
 
+/** All of it, as people speak, with a button for the written form. */
+function Conversation({ turns }: { turns: readonly Turn[] }) {
+  const [register, setRegister] = useState<Register>('spoken')
+  return (
+    <div className="mt-4">
+      <Dialogue turns={turns} register={register} label="The conversation" />
+      <Button className="mt-3" onClick={() => setRegister(register === 'spoken' ? 'standard' : 'spoken')}>
+        {register === 'spoken' ? 'Show standard Finnish' : 'Show spoken Finnish'}
+      </Button>
+    </div>
+  )
+}
+
 function CardText({ card, lang }: { card: NoteCard; lang: Track }) {
   return (
     <>
       <p className="type-data text-ink-muted">
-        {MODE_LABELS[card.mode]}
+        {card.prompt.turns ? 'Conversation' : MODE_LABELS[card.mode]}
         {!STUDY_MODES.includes(card.mode) && ' · Used later'}
       </p>
       <p className="type-body text-ink-muted">{card.prompt.instruction}</p>

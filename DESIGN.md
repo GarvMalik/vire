@@ -124,6 +124,8 @@ Order of the sheet, top to bottom: context line (`data`: chapter, mode, register
 - The buttons keep their position across all modes and are the same width at 390px.
 - Every key has a visible control for touch: "Show answer", "Undo", "Edit", and a close button.
 
+Conversation (REQ-034): each turn is a line of `reading` with its English under it in `ink-muted` and its two sound buttons at the right, under `They` or `You` in `data` size. The learner's own turns have a 2px `border-strong` rule at the left. No bubbles, no faces, no colour for a speaker. The turns so far stand above the field, the good answers take the place of the model answers, and what comes next follows under “And then”.
+
 Register block: kirjakieli and puhekieli sit side by side on desktop and stacked on mobile, with their names always written out. The active one is in `ink`, the other in `ink-muted`, with a 2px rule in `fjord` or `ochre`. Regional notes come after both in a separate block headed "Heard around Tampere", with the line "For listening. Not needed in YKI answers."
 
 ### 4.3 Remediation drawer

@@ -1,6 +1,6 @@
 /** What a thing to learn is made of, whoever wrote it, and the format of the files in src/content. */
 import { z } from 'zod'
-import { CardAnswer, CardPrompt, Cefr, Example, Mode, Track } from './card'
+import { CardAnswer, CardPrompt, Cefr, Example, Mode, Track, Turn } from './card'
 
 const line = z.string().trim().min(1).max(600)
 /** Running text. `*form*` marks a cited word form (see `splitForms`). */
@@ -47,6 +47,8 @@ export const NoteDetail = z.object({
   near: z.array(z.object({ text: line, difference: line })).max(4).default([]),
   /** Shows the meaning (REQ-029). Absent, never null, when there is none: a default would change the hash of every item. */
   picture: PictureName.optional(),
+  /** A whole conversation (REQ-034). Absent, never null, for the same reason. */
+  dialogue: z.array(Turn).min(3).max(4).optional(),
   /** Someone who speaks the language has read it (R7.2.4). Absent otherwise, also after an edit. */
   readBy: z.literal('person').optional(),
   /** English items (R7.1.4). Absent, never null, for the same reason. */

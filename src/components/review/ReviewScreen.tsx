@@ -22,7 +22,7 @@ import { Listen } from './Listen'
 import { canGrade, canUndo, GRADE_WORDS, suggestedGrade, type Ready } from './machine'
 import { Options } from './Options'
 import { Prompt } from './Prompt'
-import { hasSpoken, sayTarget } from './say'
+import { hasSpoken, isTalk, sayTarget } from './say'
 import { useReview } from './useReview'
 import { Leeches } from './Leeches'
 
@@ -68,10 +68,11 @@ function Review({ drill }: { drill: string | null }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [turn])
 
-  // Every card starts in standard.
+  // Every card starts in standard, and a conversation as people speak.
+  const talk = card !== null && isTalk(card)
   const [chosen, setChosen] = useState<{ turn: number; register: Register }>({ turn: 0, register: 'standard' })
-  const register = chosen.turn === turn ? chosen.register : 'standard'
-  const switchable = card !== null && revealed && hasSpoken(card)
+  const register = chosen.turn === turn ? chosen.register : talk ? 'spoken' : 'standard'
+  const switchable = card !== null && (revealed || talk) && hasSpoken(card)
   const switchRegister = () => setChosen({ turn, register: register === 'standard' ? 'spoken' : 'standard' })
   // A listening card has its own controls until it is revealed: its sound is the question.
   const sound = card && !listening ? sayTarget(card, revealed, register) : null
@@ -185,15 +186,17 @@ function Review({ drill }: { drill: string | null }) {
 
       {ready && card && (
         <div key={turn} className="flex-1 pb-8">
-          <Prompt card={card} chapter={revealed ? (card.collectionAfterReveal ?? card.collection) : card.collection} drill={drill !== null} ref={prompt} />
+          <Prompt card={card} chapter={revealed ? (card.collectionAfterReveal ?? card.collection) : card.collection} drill={drill !== null} register={register} ref={prompt} />
           {listening && <Listen card={card} busy={ready.pending !== null || ready.undo !== null} onUnplayable={review.swap} />}
           {/* The sound of the card, above the fold and clear of the grade row. `A` plays the first. */}
-          {sound && (
+          {(sound || (talk && switchable)) && (
             <div className="mt-4 flex flex-wrap items-center gap-4">
-              <span data-say-scope>
-                <PlayButtons text={sound.text} lang={sound.lang} name={register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
-              </span>
-              {sentence && sentence !== sound.text && (
+              {sound && (
+                <span data-say-scope>
+                  <PlayButtons text={sound.text} lang={sound.lang} name={register === 'spoken' ? 'the spoken form' : revealed ? 'the answer' : 'the prompt'} />
+                </span>
+              )}
+              {sound && sentence && sentence !== sound.text && (
                 <span data-say-scope className="flex items-center gap-2">
                   <span aria-hidden="true" className="type-data text-ink-muted">
                     Sentence
@@ -304,7 +307,7 @@ function WrittenForm({
   return (
     <form onSubmit={submit}>
       <label htmlFor="typed-answer" className="mb-2 block type-ui">
-        {rewrite ? 'Your version' : 'Your answer'}
+        {rewrite && !card.prompt.turns ? 'Your version' : 'Your answer'}
       </label>
       {rewrite ? (
         <textarea

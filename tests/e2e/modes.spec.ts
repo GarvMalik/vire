@@ -46,7 +46,7 @@ const modes: [Card['mode'], Part][] = [
   ['register', one('register')],
   ['listen', one('listen')],
   ['decide', one('decide')],
-  ['upgrade', one('upgrade')],
+  ['upgrade', one('upgrade', (c) => c.prompt.lang === 'en' && !c.prompt.turns)],
 ]
 
 for (const [name, part_] of modes) {

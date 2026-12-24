@@ -11,14 +11,14 @@ const Context = createContext<ReturnType<typeof usePlayer>>({ play: () => Promis
 
 /**
  * The voice of a reading page. `A` and `Shift+A` play the passage that has focus, and otherwise the
- * first one on the page. A passage is whatever carries `data-say-scope`.
+ * one marked `first`, or the first one on the page. A passage is whatever carries `data-say-scope`.
  */
 export function PlayerProvider({ children, placed = false }: { children: ReactNode; placed?: boolean }) {
   const player = usePlayer()
 
   useShortcuts((command) => {
     if (command.type !== 'play') return false
-    const scope = document.activeElement?.closest('[data-say-scope]') ?? document.querySelector('[data-say-scope]')
+    const scope = document.activeElement?.closest('[data-say-scope]') ?? document.querySelector('[data-say-scope=first]') ?? document.querySelector('[data-say-scope]')
     const button = scope?.querySelector<HTMLButtonElement>(`[data-say="${command.slow ? 'slow' : 'normal'}"]`)
     button?.click()
     return Boolean(button)

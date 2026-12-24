@@ -51,6 +51,20 @@ describe('REQ-026 the course as it is written', () => {
     expect(made('En tiedä, ketä ___.', 'äänestän', 'äänestää')?.features).toMatchObject({ PERSON: '1' })
   })
 
+  it('REQ-034 a conversation leaves one turn open, and shows nothing of it or of what follows', () => {
+    const talk = '# hei | tervehdys | concept | - | A1.1 | Saying hello\nthey: Hei! Kuka sinä olet? | Hei! Kuka sä oot? | Hi! Who are you?\nyou: Olen Sam. | Mä oon Sam. | I’m Sam.\nthey: Hauska tavata. | - | Nice to meet you.\n'
+    const [note] = compose(`${talo}> flip\n\n${talk}> talk | 2 | Say your name.\nsay: Minä olen Sam. | Mä oon se Sam. | I’m that Sam.`).notes.slice(1)
+    expect(note?.detail.dialogue?.map((t) => t.who)).toEqual(['they', 'you', 'they'])
+    const card = note?.cards[0]
+    expect(card).toMatchObject({ mode: 'upgrade', prompt: { lang: 'en', text: 'Say your name.', turns: [{ who: 'they' }] }, answer: { accept: ['Mä oon Sam.', 'Mä oon se Sam.'], turns: [{ standard: 'Hauska tavata.' }] } })
+    expect(JSON.stringify(card?.prompt)).not.toMatch(/oon Sam|Hauska/)
+    const said = (body: string) => compose(body).errors.join()
+    expect(said(`${talk}> talk | 1 | Say hello.\nsay: Moi. | - | Hi.`)).toContain('not one of the learner’s')
+    expect(said(`${talk}> talk | 2 | Say your name.`)).toContain('1 to 3 other good answers')
+    expect(said(`${talo}> talk | 1 | Say hello.\nsay: Moi. | - | Hi.`)).toContain('needs the lines')
+    expect('dialogue' in (compose(`${talo}> flip`).notes[0]?.detail ?? {})).toBe(false)
+  })
+
   it('REQ-026 says what is wrong and where', () => {
     const said = (body: string) => compose(body).errors.join()
     expect(said(`${talo}> typed | Käyn ___. | talossa | talo`)).toContain('no example says "Käyn talossa."')

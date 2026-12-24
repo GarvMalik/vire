@@ -10,7 +10,7 @@ import { dirname, join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import type { z } from 'zod'
 import { loadAnalyzer, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
-import type { CardAnswer, Example, Mode, RuleNote } from '../src/lib/shared/card'
+import type { CardAnswer, Example, Mode, RuleNote, Turn } from '../src/lib/shared/card'
 import { Chapter, ContentNote, Manifest, Pack, type ReferenceTable } from '../src/lib/shared/content'
 import { CHAPTER_TEXT, parseReadingLog, readersOf, staleLines, type Reader } from './reading-log'
 
@@ -133,7 +133,7 @@ const ENGLISH = {
   boundary: 'registerBoundary', neutral: 'neutralEquivalent', literal: 'literalMeaning', origin: 'origin',
 } as const
 
-type DraftCard = { mode: Mode; parts: string[]; line: number; own: Line[] }
+type DraftCard = { mode: Mode; /** Written `> talk`. */ talk: boolean; parts: string[]; line: number; own: Line[] }
 
 const answers = (text: string | undefined) => (text ?? '').split(' / ').map((a) => a.trim()).filter((a) => a !== '')
 
@@ -207,8 +207,35 @@ function upgradeCard(draft: DraftCard, note: { examples: Example[] }, fi: boolea
   }
 }
 
-function card(draft: DraftCard, note: { lemma: string; kind: string; examples: Example[] }, fi: boolean, analyzer: FinnishAnalyzer): Card {
+/**
+ * `> talk | 2 | Say your name`: the note's second turn, which is the learner's, is left open (REQ-034). Its line is the
+ * first of the good answers, and `say:` adds others. The learner compares and grades, so it is an upgrade card in Finnish.
+ */
+function talkCard(draft: DraftCard, dialogue: Turn[] | null): Card {
+  only(draft, ['say', 'rule', 'vs'])
+  if (!dialogue) throw new ComposeError('a talk card needs the lines "they:" and "you:" in its note')
+  const at = Number(draft.parts[0]) - 1
+  const open = dialogue[at]
+  if (open?.who !== 'you') throw new ComposeError(`turn "${draft.parts[0]}" is not one of the learner’s`)
+  const text = orNull(draft.parts[1])
+  if (text === null) throw new ComposeError('a talk card says in English what the learner wants to say')
+  const { standard, spoken, regional, gloss, reworded } = open
+  const models: Example[] = [{ standard, spoken, regional, gloss, ...(reworded ? { reworded } : {}) }, ...draft.own.filter((l) => l.head === 'say').map((l) => example(l.rest))]
+  if (models.length < 2 || models.length > 4) throw new ComposeError('a talk card needs 1 to 3 other good answers, each on a line "say:"')
+  const accept = models.map((m) => m.spoken ?? m.standard)
+  return {
+    mode: 'upgrade',
+    prompt: { lang: 'en', instruction: at === 0 ? 'You start the conversation' : 'Answer in the conversation', text, cue: null, gloss: null, turns: dialogue.slice(0, at) },
+    answer: {
+      lang: 'fi', display: accept[0] ?? '', register: 'spoken', accept, reject: [], lemma: null, features: null, form: null,
+      note: ruleNote(draft), examples: models, turns: dialogue.slice(at + 1),
+    },
+  }
+}
+
+function card(draft: DraftCard, note: { lemma: string; kind: string; examples: Example[]; dialogue: Turn[] | null }, fi: boolean, analyzer: FinnishAnalyzer): Card {
   const { mode, parts } = draft
+  if (draft.talk) return talkCard(draft, note.dialogue)
   if (mode === 'register') return registerCard(draft, note, fi)
   if (mode === 'upgrade') return upgradeCard(draft, note, fi)
   const get = (name: string) => draft.own.find((l) => l.head === name)?.rest
@@ -289,16 +316,18 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
     const own = firstCard < 0 ? body : body.slice(0, firstCard)
     try {
       const [slug = '', lemma = '', kind = '', pos, cefr = '', gloss] = fields(start.rest)
-      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture', ...(fi ? [] : Object.keys(ENGLISH))])
+      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture', ...(fi ? ['they', 'you'] : Object.keys(ENGLISH))])
       for (const l of own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a note`)
       const get = (name: string) => own.find((l) => l.head === name)?.rest
       const examples = own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
+      const turns = own.flatMap((l): Turn[] => (l.head === 'they' || l.head === 'you' ? [{ ...example(l.rest), who: l.head }] : []))
+      const dialogue = turns.length > 0 ? turns : null
       const cards: Card[] = []
       const drafts: DraftCard[] = []
       for (const l of firstCard < 0 ? [] : body.slice(firstCard)) {
         if (l.head === '>') {
           const [mode = '', ...parts] = fields(l.rest)
-          drafts.push({ mode: mode as Mode, parts, line: l.n, own: [] })
+          drafts.push({ mode: mode === 'talk' ? 'upgrade' : (mode as Mode), talk: mode === 'talk', parts, line: l.n, own: [] })
         } else drafts.at(-1)?.own.push(l)
       }
       // Cards added later go last, so that the places of the earlier ones, which hold their schedules, stay.
@@ -310,7 +339,7 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
         // `> flip` alone asks what the word means.
         if (draft.mode === 'flip' && draft.parts.length === 0 && gloss) draft.parts = [lemma, gloss]
         try {
-          cards.push(card(draft, { lemma, kind, examples }, fi, analyzer))
+          cards.push(card(draft, { lemma, kind, examples, dialogue }, fi, analyzer))
         } catch (error) {
           errors.push(`line ${draft.line}, ${slug}: ${error instanceof ComposeError ? error.message : String(error)}`)
         }
@@ -340,6 +369,7 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
             return [{ text: l.rest.slice(0, at).trim(), difference: l.rest.slice(at + 3).trim() }]
           }),
           ...(get('picture') ? { picture: get('picture') } : {}),
+          ...(dialogue ? { dialogue } : {}),
           ...(readers(slug).has('person') ? { readBy: 'person' as const } : {}),
           ...Object.fromEntries(
             Object.entries(ENGLISH).flatMap(([name, field]) => {
