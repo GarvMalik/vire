@@ -6,6 +6,8 @@ import { createHash } from 'node:crypto'
 import { chmodSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
 import { z } from 'zod'
+import { version } from '../../package.json'
+import { studyDayOf } from '../lib/shared/day'
 import { ProfileId, SnapshotClass, type SnapshotCounts, type SnapshotList, type SnapshotMeta } from '../lib/shared/profiles'
 import { DataError } from './errors.server'
 import { connect, logStats } from './migrate.server'
@@ -15,7 +17,10 @@ export const SAFETY_MANUAL_KEEP = 10
 export const AUTO_DAILY_KEEP = 7
 export const AUTO_WEEKLY_KEEP = 4
 export const AUTO_MONTHLY_KEEP = 6
-export const APP_VERSION = '0.3.0'
+/** The one place that states the version is package.json. */
+export const APP_VERSION = version
+/** `reason` of the snapshot that is made by itself once a study day. */
+export const DAILY_REASON = 'daily'
 
 const SnapshotMetaSchema = z.object({
   id: z.string().min(1),
@@ -215,6 +220,10 @@ export function readProfileSnapshots(dir: string, profileId: ProfileId): Snapsho
   return out.sort((a, b) => b.timestamp - a.timestamp || (a.id < b.id ? 1 : -1))
 }
 
+/** Whether the study day has its automatic snapshot. One that the user has pinned since still counts. */
+export const hasDailySnapshot = (dir: string, profileId: ProfileId, now: number): boolean =>
+  readProfileSnapshots(dir, profileId).some((s) => s.reason === DAILY_REASON && studyDayOf(s.timestamp) === studyDayOf(now))
+
 export function totalSnapshotBytes(dir: string): number {
   const root = snapshotsRoot(dir)
   if (!existsSync(root)) return 0
@@ -244,10 +253,6 @@ export function listSnapshots(dir: string, profileId: ProfileId): SnapshotList {
     totalBytes,
     diskWarning: totalBytes > DISK_WARNING_BYTES,
   }
-}
-
-function utcDayKey(ms: number): string {
-  return new Date(ms).toISOString().slice(0, 10)
 }
 
 function utcMonthKey(ms: number): string {
@@ -289,7 +294,8 @@ export function pruneSnapshots(dir: string, profileId: ProfileId, protectedSnaps
   const seenWeeks = new Set<string>()
   const seenMonths = new Set<string>()
   for (const s of autos) {
-    const day = utcDayKey(s.timestamp)
+    // The study day, so that a snapshot made after midnight is not taken for the next day's.
+    const day = studyDayOf(s.timestamp)
     const week = isoWeekKey(s.timestamp)
     const month = utcMonthKey(s.timestamp)
     let retain = false

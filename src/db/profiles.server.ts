@@ -13,7 +13,7 @@ import { syncContent } from './content.server'
 import { DataError } from './errors.server'
 import { configureConnection, connect, migrateAndCheck, migrationsFolder } from './migrate.server'
 import type { Db } from './open.server'
-import { createSnapshot, verifyDatabaseFile } from './snapshots.server'
+import { createSnapshot, profileSnapshotsDir, verifyDatabaseFile } from './snapshots.server'
 
 export const PROFILES_FILE = 'profiles.json'
 export { DEFAULT_PROFILE_ID }
@@ -305,4 +305,6 @@ export function deleteProfile(dir: string, profileId: ProfileId, confirmSlug: st
   delete rest[profileId]
   writeRegistryAtomic(dir, { ...reg, profiles: rest })
   rmSync(join(dir, 'profiles', profileId), { recursive: true, force: true })
+  // Nothing lists them once the profile is gone. Its backups stay, so that a deletion by mistake can be put right.
+  rmSync(profileSnapshotsDir(dir, profileId), { recursive: true, force: true })
 }

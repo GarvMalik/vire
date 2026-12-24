@@ -1,45 +1,65 @@
 {
-  "$comment": "Write scopes per subagent, enforced by .claude/hooks/scope-guard.mjs. A path belongs to exactly one agent. A pattern that starts with ! takes a path out of the scope. Anything not listed (package.json, configs, src/lib/shared, specs/, DESIGN.md, CLAUDE.md) belongs to the orchestrator. ** matches a whole tree; a single * matches within one path segment.",
+  "$comment": "Write scopes per subagent, enforced by .claude/hooks/scope-guard.mjs. A path belongs to exactly one agent. A pattern that starts with ! takes a path out of the scope. Anything not listed (.claude/, CLAUDE.md, AGENTS.md, configs, docs/, and src/content, which is generated) belongs to the main session. ** matches a whole tree; a single * matches within one path segment.",
   "domain-researcher": [
     "docs/research-notes.md"
   ],
-  "finnish-linguist-architect": [
-    "curriculum/**",
-    "scripts/compose-content.*",
-    "src/content/**",
-    "scripts/validate-finnish.*",
-    "tests/content/**"
-  ],
-  "srs-engine-engineer": [
-    "src/lib/srs/**",
+  "platform-engineer": [
+    "src/start.ts",
     "src/db/**",
-    "tests/srs/**"
-  ],
-  "ai-capture-engineer": [
+    "src/server/**",
+    "src/lib/srs/**",
+    "src/lib/audio/**",
     "src/lib/ai/**",
     "src/lib/nlp/**",
-    "src/lib/audio/**",
-    "src/server/**",
+    "src/lib/shared/**",
+    "src/content/read.server.ts",
+    "src/routes/audio.*",
+    "src/routes/export.*",
+    "src/routes/import-help.*",
+    "src/routes/health.ts",
+    "scripts/**",
+    "specs/**",
+    "package.json",
+    "tests/srs/**",
+    "tests/server/**",
     "tests/ai/**",
     "tests/nlp/**",
     "tests/audio/**",
-    "src/start.ts",
-    "src/routes/audio.*",
-    "src/routes/export.*",
-    "tests/server/**"
+    "tests/content/**"
   ],
-  "ui-craft-engineer": [
-    "src/styles/**",
+  "finnish-pedagogy-engineer": [
+    "curriculum/chapters/**",
+    "curriculum/packs/**",
+    "!curriculum/packs/english/**",
+    "!curriculum/packs/idioms/**",
+    "!curriculum/packs/c1-swaps/**",
+    "!curriculum/packs/rare-finds/**",
+    "!curriculum/packs/slang-*/**",
+    "!curriculum/packs/phrasal-*/**",
+    "src/content/exceptions*.json",
+    "src/lib/finnish/**",
+    "tests/finnish/**"
+  ],
+  "english-content-engineer": [
+    "curriculum/packs/english/**",
+    "curriculum/packs/idioms/**",
+    "curriculum/packs/c1-swaps/**",
+    "curriculum/packs/rare-finds/**",
+    "curriculum/packs/slang-*/**",
+    "curriculum/packs/phrasal-*/**"
+  ],
+  "ui-ux-engineer": [
     "src/components/**",
     "src/routes/**",
+    "src/styles/**",
     "src/pictures/**",
+    "DESIGN.md",
     "tests/ui/**",
-    "!src/routes/audio.*",
-    "!src/routes/export.*"
-  ],
-  "qa-visual-accessibility-auditor": [
     "tests/e2e/**",
-    "docs/qa-report.md"
+    "!src/routes/audio.*",
+    "!src/routes/export.*",
+    "!src/routes/import-help.*",
+    "!src/routes/health.ts"
   ],
-  "security-code-reviewer": []
+  "qa-security-auditor": []
 }

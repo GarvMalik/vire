@@ -1,7 +1,7 @@
 // Mechanical checks after edits and before a subagent finishes. No model discretion.
 //   node .claude/hooks/verify.mjs edit   -> typecheck + lint
 //   node .claude/hooks/verify.mjs full   -> typecheck + lint + unit tests
-// Checks run at the same time.
+// Checks run one after another: together they overload an 8 GB machine and fail for no reason.
 import { spawn } from 'node:child_process'
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
@@ -53,7 +53,11 @@ const run = ({ name, cmd, args, filter }) =>
     })
   })
 
-const failed = (await Promise.all(jobs.map(run))).filter((r) => r.code !== 0)
+const failed = []
+for (const job of jobs) {
+  const result = await run(job)
+  if (result.code !== 0) failed.push(result)
+}
 if (failed.length === 0) process.exit(0)
 for (const f of failed) console.error(`--- ${f.name} failed ---\n${f.output.slice(-4000)}`)
 process.exit(2)

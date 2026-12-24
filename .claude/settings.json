@@ -14,7 +14,7 @@
     ],
     "SubagentStop": [
       {
-        "matcher": "srs-engine-engineer|ai-capture-engineer|ui-craft-engineer|finnish-linguist-architect",
+        "matcher": "platform-engineer|finnish-pedagogy-engineer|english-content-engineer|ui-ux-engineer",
         "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PROJECT_DIR}/.claude/hooks/verify.mjs\" full", "timeout": 300 }]
       }
     ]

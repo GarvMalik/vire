@@ -29,17 +29,22 @@ Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `profiles.json` 
 
 | Path | Contents | Owner |
 |---|---|---|
-| `src/lib/srs/` | scheduler, `s90`, queue, sessions, remediation, leeches, statistics | srs |
-| `src/db/` | schema, migrations, repositories, backup, export and import | srs |
-| `src/lib/nlp/` | `finnish-analyzer.ts`, answer checking, spoken rules, comparison | ai |
-| `src/lib/ai/`, `src/lib/audio/` | capture and enrichment; voices and cache | ai |
-| `src/server/` | server functions, request guard, link fetching | ai |
-| `curriculum/` | the course as it is written, in a compact text format | ling |
-| `src/content/` | the same as JSON, made by `pnpm content:compose`, with the manifest, confusion sets and exceptions | ling |
+| `src/lib/srs/` | scheduler, `s90`, queue, sessions, remediation, leeches, statistics | platform |
+| `src/db/` | schema, migrations, repositories, profiles, snapshots, backup, export and import | platform |
+| `src/lib/nlp/` | `finnish-analyzer.ts`, answer checking, spoken rules, comparison | platform |
+| `src/lib/ai/`, `src/lib/audio/` | capture and enrichment; voices and cache | platform |
+| `src/server/`, `src/start.ts` | server functions, request guard, sign-in, link fetching | platform |
+| `src/lib/shared/` | types and Zod schemas used by more than one owner | platform |
+| `scripts/`, `specs/`, `package.json` | content tools, checks, requirements | platform |
+| `curriculum/chapters/`, the Finnish folders of `curriculum/packs/` | the Finnish course as it is written, in a compact text format | finnish |
+| the English folders of `curriculum/packs/` | precision, idioms, swaps, rare finds, slang | english |
+| `src/lib/finnish/` | pure logic of the Finnish exercises, from Phase 7.3 | finnish |
 | `src/pictures/` | teaching pictures as SVG, with `pictures.json` (word, group, description). Drawn by the code in `docs/phase-7/source/` | ui |
-| `src/styles/`, `src/components/`, `src/routes/` | interface | ui |
-| `src/lib/shared/` | types and Zod schemas used by more than one owner | orch |
-| `scripts/audit-ui.ts`, configuration, `specs/` | | orch |
+| `src/styles/`, `src/components/`, `src/routes/`, `DESIGN.md` | interface. The routes `audio`, `export`, `import-help` and `health` are platform's | ui |
+| `src/content/` | the course as JSON, made by `pnpm content:compose`, with the manifest, confusion sets and exceptions | main session |
+| `CLAUDE.md`, `AGENTS.md`, `.claude/`, configuration, `docs/` | | main session |
+
+The exact scopes are in `.claude/ownership.json`. Older documents name the agents of Phases 1 to 6.
 
 `src/lib/srs` imports nothing from the database, server or interface. `src/components` imports only from `src/lib/shared` and server function references. ESLint import rules enforce both.
 
@@ -58,6 +63,7 @@ SQLite through Drizzle. Times are UTC milliseconds. Ids are UUIDv7 text. JSON co
 | `remediations` | `review_log_id`, `cause` (slip, gap), `error_kind`, `retry_text`, `retry_ok`, `skipped` |
 | `confusion_sets`, `confusion_members` | What is mixed with what |
 | `weight_sets` | `model`, `weights`, metrics before and after, `active` |
+| `study_epochs` | `started_at`, `ended_at` (null for the one that is open), `reason`, `pre_reset_snapshot_id`, weights and retention at the time. `review_logs.epoch_id` points here |
 | `captures` | Raw text, link, recognised kind, status, draft result. Keeps typed text safe if enrichment fails |
 | `audio_assets` | `hash`, `provider`, `voice`, `rate`, `bytes`, `created_at` |
 | `settings` | `key`, `value` JSON |
@@ -67,8 +73,8 @@ Scheduler state on `cards`, one column for each field ts-fsrs returns: `state`, 
 
 Guards for the review history:
 
-- A trigger refuses `DELETE` on `review_logs`, and any `UPDATE` except setting or clearing `rolled_back_at`.
-- A `BEFORE INSERT` trigger refuses an `id` or `attempt_id` that exists. *Measured:* without it, `INSERT OR REPLACE` gets past the other two triggers.
+- A trigger refuses `DELETE` on `review_logs`, and any `UPDATE` except setting or clearing `rolled_back_at`. A second one refuses a change of `epoch_id`.
+- A `BEFORE INSERT` trigger refuses an `id` or `attempt_id` that exists. *Measured:* without it, `INSERT OR REPLACE` gets past the others.
 - After every migration and restore, the app checks that all triggers are there and that no log rows have gone, and otherwise refuses to start. *Measured:* rebuilding a table, as SQLite migrations often do, drops its triggers.
 - `attempt_id` is unique, so a grade sent twice counts once. It is checked before `version`, so a retry gets the first result back.
 - A grade carries the card's `version`. If another tab has changed the card since, it is refused and the card reloaded. An undo names the attempt it takes back: repeating it changes nothing, and it is refused if that attempt is no longer the session's newest grade. Replaying the history raises `version` too.
@@ -76,6 +82,14 @@ Guards for the review history:
 - Notes and cards are marked deleted, not removed, so their logs still have an owner.
 
 **Backup:** `VACUUM INTO` a temporary name, open the copy, check it as REQ-020 says, then rename it. Never copy the file directly. *Measured:* a plain copy of a live database held 1 of 501 rows and still passed the integrity check.
+
+**Profiles.** `profiles.json` names the profile in use and, for each profile, its generation and file. It is replaced by writing a temporary file and renaming it, so it is either the old one or the new one. A new generation is complete and checked before `profiles.json` names it, so a missing file always means that something went wrong. Everything that touches "the database" takes a `Whose` (`src/db/backup.server.ts`), which a `Db` is.
+
+**Snapshots** (`src/db/snapshots.server.ts`) are for going back, and backups are for repair. A backup is what `pnpm restore` puts in place and is never missing for a day of study. A snapshot has a label, a checksum and a preview. Both are made with `VACUUM INTO`. The day's snapshot is made right after the day's backup, when the database is opened or before the first write after 04:00. The one before a migration belongs to the class `safety`, because the daily class keeps one a day.
+
+**Recovery preview** copies the snapshot, which is a closed file, to `.scratch/<session>/preview.db`, migrates that copy if it is older, and opens it with `query_only`. `withDb` and the export hand out this copy while it is open.
+
+**Memory reset** changes cards, never logs: it closes the epoch, opens the next, and sets the scheduler columns back.
 
 **Restore:** back up the current state, close every connection, move the profile's database file (`vire.db` or `profiles/<id>/gen-NNNN.db`), its `-wal` and its `-shm` aside together, put the copy in place, migrate, check, reopen. *Measured:* with the old `-wal` file left behind, the restore had no effect and gave no error.
 
@@ -204,11 +218,11 @@ TanStack Start 1.x with Nitro. *Measured* on a throwaway production build:
 | Server code or key in the client files | None found | `*.server.ts` works; the build test looks for it every time |
 | Voikko after bundling | **Fails: WASM file not found** | Fixed with `nitro({ traceDeps: ['@yongsk0066/voikko*'] })`, which copies the whole package |
 
-So one request guard in `src/start.ts` runs before every page, function and route. Only static files and the framework's own redirect of an address with `//` come before it, and neither holds data. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST, except that reading a session closes one whose day is over. A POST that announces more than 450 MB is refused. Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
+So one request guard in `src/start.ts` runs before every page, function and route. Only static files and the framework's own redirect of an address with `//` come before it, and neither holds data. It refuses any `Host` other than `127.0.0.1:<port>` or `localhost:<port>`, any foreign `Origin`, and any `Sec-Fetch-Site` other than `same-origin` or `none`, so other local apps on different ports are kept out too. Everything that changes data uses POST, except that reading a session closes one whose day is over. A POST that announces more than 450 MB is refused at once. One without a length is counted while it is read, after the gate, so that who has not signed in has no body read (R7.1.1). Adding `start.ts` switches off the automatic CSRF middleware, so it is registered there explicitly.
 
 The guard does not cover Vite's own endpoints, so `pnpm dev` sets `server.host` to `127.0.0.1` with `strictPort`, and leaves `allowedHosts` and `cors` at their strict defaults.
 
-**From another device (REQ-028).** A proxy on the same machine, meant to be Tailscale Serve, ends the HTTPS connection and passes requests to loopback. `src/server/access.server.ts` keeps `access.json` in the data folder: the outside address, the hash of the password and the hashes of the sessions. It is looked at again whenever the file changes, so the command works while the app runs. The gate runs in `src/start.ts` right after the request guard and before anything reads a body. The sign-in page is plain HTML with no script but the theme's, and works without the app's code. The cookie is `HttpOnly`, `SameSite=Strict` and, over HTTPS, `Secure` with the `__Host-` prefix. Tailscale's own identity headers are not used: the password holds for any proxy. A token begins with the kind of address it was made for. Wrong passwords are counted by a clock read when the guess is looked at, not when the request arrived, since a sender can hold a request back.
+**From another device (REQ-028).** A proxy on the same machine, meant to be Tailscale Serve, ends the HTTPS connection and passes requests to loopback. `src/server/access.server.ts` keeps `access.json` in the data folder: the outside address, the hash of the password and the hashes of the sessions. It is looked at again whenever the file changes, so the command works while the app runs. The gate runs in `src/start.ts` right after the request guard and before anything reads a body. Only the sign-in form is read before signing in, up to 4 KB. The sign-in page is plain HTML with no script but the theme's, and works without the app's code. The cookie is `HttpOnly`, `SameSite=Strict` and, over HTTPS, `Secure` with the `__Host-` prefix. Tailscale's own identity headers are not used: the password holds for any proxy. A token begins with the kind of address it was made for. Wrong passwords are counted by a clock read when the guess is looked at, not when the request arrived, since a sender can hold a request back.
 
 **Content security policy:** `default-src 'self'`, scripts only with a nonce made for each request (Start's own scripts and the theme script), `connect-src 'self'`, `object-src 'none'`, `base-uri 'none'`, `frame-ancestors 'none'`. Never `unsafe-inline` for scripts.
 

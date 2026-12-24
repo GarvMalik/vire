@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, rmSync, statSync } from 'node:fs'
 import { dirname, join, relative } from 'node:path'
 import type { Client } from '@libsql/client'
 import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
+import { studyDayOf } from '../lib/shared/day'
 import {
   backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind, type Whose,
 } from './backup.server'
@@ -12,6 +13,7 @@ import { DataError, explain, restoreCommands, UntouchedError } from './errors.se
 import { acquireLock } from './lock.server'
 import { configureConnection, connect, migrateAndCheck, migrationsFolder, pendingMigrations, rehearseMigration } from './migrate.server'
 import { DEFAULT_PROFILE_ID, PROFILES_FILE, reapSupersededGenerations, resolveActiveProfile, resolveProfileDbPath } from './profiles.server'
+import { createSnapshot, DAILY_REASON, hasDailySnapshot } from './snapshots.server'
 
 export { DataError }
 
@@ -56,6 +58,18 @@ export type Db = {
   restore(file: string, now: number): Promise<void>
   /** Refreshes the start copy if anything was written since the last copy, checkpoints WAL, and closes. */
   close(now?: number): Promise<void>
+}
+
+/**
+ * The study day's snapshot (R7.1.2), once. The day's backup is made before it and must succeed, so a
+ * snapshot that fails is reported and does not keep the user from studying.
+ */
+async function dailySnapshot(dir: string, dbFile: string, profileId: string, now: number): Promise<void> {
+  try {
+    if (!hasDailySnapshot(dir, profileId, now)) await createSnapshot({ dir, dbFile, profileId, snapshotClass: 'auto', reason: DAILY_REASON, now })
+  } catch (error) {
+    console.error('daily snapshot failed:', error instanceof Error ? error.name : 'unknown error')
+  }
 }
 
 export function cleanScratch(dir: string): void {
@@ -105,10 +119,13 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
       if (pending > 0 && hasData) {
         await rehearseMigration(client, dir, folder)
         await makeBackup(dir, { kind: 'change', reason: 'migration' }, now, whose)
+        // A safety snapshot, so that the day's own does not push it out (R7.1.2). Without it nothing is migrated.
+        await createSnapshot({ dir, dbFile, profileId, snapshotClass: 'safety', reason: 'pre-migration', now })
       }
       await migrateAndCheck(client, folder)
       if (!hasDailyBackup(dir, now, whose)) await makeBackup(dir, { kind: 'daily' }, now, whose)
       await makeBackup(dir, { kind: 'start' }, now, whose)
+      await dailySnapshot(dir, dbFile, profileId, now)
       return { client, profileId, dbFile, seeded }
     } catch (caught) {
       client?.close()
@@ -136,6 +153,8 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   let closed = false
   /** Whether anything was written since the last copy. */
   let unsaved = false
+  /** The study day whose snapshot has been seen to, so that not every write looks in the folder. */
+  let snapshotDay = studyDayOf(now)
 
   const copy = async (what: BackupKind, at: number): Promise<string> => {
     const path = await makeBackup(dir, what, at, whose)
@@ -175,6 +194,10 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
       queued(async () => {
         try {
           if (!hasDailyBackup(dir, at, whose)) await copy({ kind: 'daily' }, at)
+          if (snapshotDay !== studyDayOf(at)) {
+            snapshotDay = studyDayOf(at)
+            await dailySnapshot(dir, dbFile, profileId, at)
+          }
           unsaved = true
           return await work()
         } catch (error) {

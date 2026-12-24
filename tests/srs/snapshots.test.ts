@@ -1,7 +1,7 @@
 /** REQ-6303, 6308: Verified VACUUM INTO snapshots, integrity/FK/FTS5/SHA-256/0o444 checks, and GFS pruning. */
-import { chmodSync, statSync, writeFileSync } from 'node:fs'
+import { chmodSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { afterAll, describe, expect, it } from 'vitest'
+import { afterAll, describe, expect, it, vi } from 'vitest'
 import { DAY_MS } from '~/lib/shared/day'
 import {
   createSnapshot,
@@ -13,7 +13,7 @@ import {
   sha256File,
   verifySnapshotIntegrity,
 } from '~/db/snapshots.server'
-import { at, cleanUp, grade, seeded, start } from './helpers'
+import { at, cleanUp, grade, openTest, seeded, start, tempDir } from './helpers'
 
 afterAll(cleanUp)
 
@@ -104,5 +104,48 @@ describe('verified VACUUM INTO snapshots and GFS pruning', () => {
     expect(autos.length).toBeGreaterThanOrEqual(7)
     expect(autos.length).toBeLessThanOrEqual(10)
     expect(pruneSnapshots(db.dir, db.profileId)).toEqual([])
+  })
+
+  it('R7.1.2 each study day gets one verified snapshot by itself, at the start or before the first write', async () => {
+    const dir = tempDir()
+    const daily = () => listSnapshots(dir, 'default').snapshots.filter((s) => s.class === 'auto' && s.reason === 'daily')
+    const db = await openTest(dir, at(1))
+    expect(daily()).toHaveLength(1)
+    await db.write(at(1, 23), () => Promise.resolve())
+    // Still the same study day until 04:00.
+    await db.write(at(2, 3, 59), () => Promise.resolve())
+    expect(daily()).toHaveLength(1)
+    await db.write(at(2, 4), () => Promise.resolve())
+    await db.write(at(2, 5), () => Promise.resolve())
+    expect(daily()).toHaveLength(2)
+    for (const s of daily()) expect(verifySnapshotIntegrity(dir, 'default', s.id).meta.sha256).toBe(s.sha256)
+    await db.close(at(2, 5))
+    await openTest(dir, at(2, 6))
+    expect(daily()).toHaveLength(2)
+  })
+
+  it('R7.1.2 a day whose snapshot fails can still be studied', async () => {
+    const dir = tempDir()
+    const db = await openTest(dir, at(1))
+    const said = vi.spyOn(console, 'error').mockImplementation(() => undefined)
+    rmSync(profileSnapshotsDir(dir, 'default'), { recursive: true, force: true })
+    writeFileSync(profileSnapshotsDir(dir, 'default'), 'in the way')
+    await expect(db.write(at(2), () => Promise.resolve('saved'))).resolves.toBe('saved')
+    expect(said).toHaveBeenCalledWith('daily snapshot failed:', expect.any(String))
+    said.mockRestore()
+  })
+
+  it('R7.1.2 a snapshot from the small hours is kept beside the one of the next study day', async () => {
+    const db = await seeded()
+    const make = (now: number) => createSnapshot({ dir: db.dir, dbFile: db.dbFile, profileId: db.profileId, snapshotClass: 'auto', reason: 'daily', now })
+    const [night, morning] = [await make(at(10, 3)), await make(at(10, 9))]
+    const ids = listSnapshots(db.dir, db.profileId).snapshots.map((s) => s.id)
+    expect(ids).toEqual(expect.arrayContaining([night.id, morning.id]))
+  })
+
+  it('R7.1.3 a snapshot carries the version in package.json', async () => {
+    const db = await seeded()
+    const { version } = JSON.parse(readFileSync('package.json', 'utf8')) as { version: string }
+    expect(listSnapshots(db.dir, db.profileId).snapshots[0]?.appVersion).toBe(version)
   })
 })

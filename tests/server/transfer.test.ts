@@ -1,5 +1,5 @@
 /** Restore and export against a real database in a temporary folder (REQ-014, REQ-020). */
-import { mkdtempSync, rmSync } from 'node:fs'
+import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
@@ -49,6 +49,33 @@ async function copyThenReview(): Promise<BackupView> {
   await gradeOne()
   return copy
 }
+
+describe('REQ-014 export in a recovery preview', () => {
+  it('REQ-014 the file holds what the preview shows, not the live data', async () => {
+    const exported = async () => ((await (await serveExport('json')).json()) as { tables: { reviewLogs?: unknown[]; review_logs?: unknown[] } }).tables
+    await gradeOne()
+    const shot = unwrap(await profiles.createSnapshot({ data: { class: 'manual', label: null } }))
+    await gradeOne()
+    const count = async () => Object.entries(await exported()).find(([name]) => /^review_?logs$/i.test(name))?.[1]?.length
+    expect(await count()).toBe(2)
+    unwrap(await profiles.enterRecovery({ data: { snapshotId: shot.id } }))
+    expect(await count()).toBe(1)
+    unwrap(await profiles.exitRecovery())
+    expect(await count()).toBe(2)
+  })
+
+  it('REQ-014 every download link in the app leads to an export that exists', async () => {
+    const files = readdirSync('src/components', { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.tsx'))
+    const links = files.flatMap((f) => [...readFileSync(join('src/components', f), 'utf8').matchAll(/href="([^"]*export[^"]*)"/g)].map((m) => m[1]!))
+    expect(links.length).toBeGreaterThan(0)
+    for (const link of links) {
+      expect(link).toMatch(/^\/export\/\w+$/)
+      const answer = await serveExport(link.slice('/export/'.length))
+      expect(answer.status, link).toBe(200)
+      await answer.text()
+    }
+  })
+})
 
 describe('REQ-020 restore', () => {
   it('REQ-020 restores, keeps a copy of what was there, and the app goes on without a restart', async () => {

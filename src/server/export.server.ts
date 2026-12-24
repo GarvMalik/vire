@@ -2,7 +2,9 @@
 import { exportAs } from '~/db/transfer-service.server'
 import { studyDayOf } from '~/lib/shared/day'
 import { ExportFormat } from '~/lib/shared/transfer'
-import { studyDb, useDatabase } from './db.server'
+import { asReadOnlyDb } from '~/db/recovery.server'
+import { ok } from '~/lib/shared/result'
+import { activeRecovery, studyDb, useDatabase } from './db.server'
 
 const FILES: Record<ExportFormat, { type: string; extension: string }> = {
   json: { type: 'application/json', extension: 'json' },
@@ -23,7 +25,9 @@ export async function serveExport(format: string, now = Date.now()): Promise<Res
   const release = await useDatabase()
   let chunks: AsyncGenerator<string> | undefined
   try {
-    const db = await studyDb()
+    // In a recovery preview, what is on screen is what is exported.
+    const preview = activeRecovery()
+    const db = preview ? ok(asReadOnlyDb(preview)) : await studyDb()
     if (!db.ok) {
       release()
       return refuse(503, db.error.message)

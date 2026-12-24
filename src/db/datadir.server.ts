@@ -33,6 +33,8 @@ function isInside(path: string, folder: string): boolean {
 
 export function resolveDataDir(mode: Mode, explicit?: string): string {
   const given = explicit ?? (process.env.VIRE_DATA_DIR || undefined)
+  // A script that passes a variable it never set would otherwise fill a folder of that name in the repository.
+  if (given === 'undefined' || given === 'null') throw new Error(`VIRE_DATA_DIR is "${given}", which is no folder.`)
   if (mode === 'live') return resolve(given ?? liveDataDir())
   if (mode === 'test' && given === undefined) throw new Error('Test mode needs VIRE_DATA_DIR or an explicit data folder.')
   const dir = resolve(given ?? '.data-dev')

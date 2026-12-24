@@ -4,7 +4,7 @@ import type { ProfileSummary } from '~/lib/shared/profiles'
 import { call, LONG_TIMEOUT_MS } from '../call'
 import { profilesApi } from '../profiles-client'
 import { useRecovery } from '../shell/RecoveryBanner'
-import { BUTTON, Button } from '../ui/Button'
+import { Button } from '../ui/Button'
 import { Dialog } from '../ui/Dialog'
 import { Failed } from '../ui/Failed'
 import { Check, TextField } from '../ui/Field'
@@ -276,13 +276,8 @@ function DeleteProfileDialog({
   return (
     <Dialog title={`Delete profile ${profile.name}`} onClose={() => !busy && onClose()}>
       <p className="type-body">
-        This removes the live database files for <span className="type-data">{profile.id}</span>. Export first if you want a portable copy.
+        This deletes the profile <span className="type-data">{profile.id}</span> with all its snapshots, the pinned ones too. It cannot be undone here. Only its daily backups stay, in the backups folder on this Mac. To keep a copy you can import, switch to the profile first and export it.
       </p>
-      <div className="mt-3">
-        <a href="/api/export/json" download className={BUTTON.secondary}>
-          Export active profile (JSON)
-        </a>
-      </div>
       <div className="mt-4">
         <TextField label={`Type ${profile.id} to confirm`} value={typed} onChange={(e) => setTyped(e.target.value)} autoComplete="off" />
       </div>

@@ -1,3 +1,5 @@
+> **Superseded** by [CLAUDE_VERIFICATION_REPORT.md](CLAUDE_VERIFICATION_REPORT.md) (2026-12-24). This page is the builder's own claim and is kept as a record. Some of it did not hold when it was checked: lint failed, and three defects could lose data. They have been fixed since.
+
 # Vire v0.3.0 Release Audit & Verification Sign-Off
 
 **Branch:** `feat/v0.3.0-upgrade`  

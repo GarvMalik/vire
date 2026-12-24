@@ -14,7 +14,7 @@ import {
   setActiveProfile,
   writeRegistryAtomic,
 } from '~/db/profiles.server'
-import { listSnapshots } from '~/db/snapshots.server'
+import { createSnapshot, listSnapshots, profileSnapshotsDir } from '~/db/snapshots.server'
 import { at, cleanUp, grade, rows, start, tempDir, unwrap } from './helpers'
 import { fixture, writeContent } from './content-fixtures'
 
@@ -85,7 +85,13 @@ describe('multi-profile storage and isolation', () => {
     expect(() => deleteProfile(dir, 'default', 'default')).toThrow(/default profile cannot be deleted/)
     expect(() => deleteProfile(dir, blank.id, 'wrong-slug')).toThrow(/exact profile slug/)
 
+    await createSnapshot({ dir, dbFile: join(dir, blank.dbPath), profileId: blank.id, snapshotClass: 'pinned', reason: 'pin', now: at(2) })
+    const others = listSnapshots(dir, 'default').snapshots.length
+    expect(existsSync(profileSnapshotsDir(dir, blank.id))).toBe(true)
     deleteProfile(dir, blank.id, blank.id)
+    // R7.1.2: its snapshots go with it, although they are read-only files, and nobody else's do.
+    expect(existsSync(profileSnapshotsDir(dir, blank.id))).toBe(false)
+    expect(listSnapshots(dir, 'default').snapshots).toHaveLength(others)
     expect(listProfileSummaries(dir).profiles.map((p) => p.id)).toEqual(['default'])
     expect(existsSync(join(dir, 'profiles', blank.id))).toBe(false)
   })

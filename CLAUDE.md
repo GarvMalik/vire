@@ -9,22 +9,23 @@ A personal, keyboard-first study app for one person: C1–C2 English precision, 
 | What must be true | `specs/requirements.md` (REQ ids) |
 | How it is built, and why | `specs/architecture.md` (includes decision records) |
 | What v0.3.0 (Phase 6) set out to do | `docs/PHASE_6_IMPLEMENTATION_PLAN.md` (REQ-6xxx ids) |
-| What v0.3.0 really does, and what is broken | `docs/CLAUDE_VERIFICATION_REPORT.md` |
+| What v0.3.0 really did, and what was broken | `docs/CLAUDE_VERIFICATION_REPORT.md` |
+| What Phase 7 sets out to do, what was agreed, and the user's 19 choices to keep | `docs/PHASE_7_BRIEF.md` (R7.x.x ids) |
 | How it looks, moves and speaks | `DESIGN.md` |
 | Which library API is real | `docs/research-notes.md` |
 | How content is written | `docs/content-guide.md`. Edit `curriculum/`, never the JSON in `src/content/chapters` or `packs` |
 | Who may write where | `.claude/ownership.json` |
 
-If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart. **They are apart now:** `specs/` does not yet cover profiles, snapshots, recovery mode or study epochs, and its definition of Acquisition (first Easy) is older than the code.
+If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart. Profiles, snapshots, recovery and study epochs are REQ-030 to REQ-033.
 
 ### Two agents work on this repository
 
-`AGENTS.md` and `.agents/` are the rules for Google Antigravity, which built Phase 6. This file and `.claude/` are the rules for Claude Code. They are current, not historical, whatever `AGENTS.md` says. Both sets state the same invariants. Keep both, and never delete one for the other. If they differ, check the code, tell the user, and correct the one that is wrong. `docs/V0_3_0_RELEASE_AUDIT.md` is a claim by the builder. It said that lint passed when lint failed.
+`AGENTS.md` and `.agents/` are the rules for Google Antigravity, which built Phase 6. This file and `.claude/` are the rules for Claude Code. Both are current. Both sets state the same invariants. Keep both, and never delete one for the other. If they differ, check the code, tell the user, and correct the one that is wrong. `docs/V0_3_0_RELEASE_AUDIT.md` is a claim by the builder. It said that lint passed when lint failed.
 
 ## Current state (checked 2026-12-24)
 
 - Phases 0 to 6.6 are on `main`. Phase 6 was checked and its serious defects were fixed, then merged from `feat/v0.3.0-upgrade` at the user's request on 2026-12-24.
-- `package.json` still says `0.2.0`; the snapshot code calls itself `0.3.0`.
+- The version is stated in `package.json` only. Phase 7.1 is being built, one part and one commit at a time.
 - The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
 - The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. So are the shared backups, the 15-second limit, the lint error, the study epochs mixed up by an import, the jumping early gaps, and cards that kept an edited item's old text (`src/lib/shared/follow.ts`). The rest of its P1 to P3 list is open.
 
@@ -78,11 +79,12 @@ If code and spec disagree, stop and fix the spec first, or fix the code. Do not 
 
 ## Working with subagents
 
-- The orchestrator owns `specs/`, `DESIGN.md`, this file, `package.json` and all configuration. It writes briefs, resolves conflicts and merges. It does not write feature code while work is delegated.
+- The orchestrator owns this file, `AGENTS.md`, `.claude/`, `docs/`, `src/content` and all configuration. It writes briefs, resolves conflicts and merges. It does not write feature code while work is delegated.
+- One agent works at a time, and checks run one after another: together they fail on this 8 GB machine.
 - One owner per directory. Two agents never write the same file. A hook blocks Write and Edit outside an agent's scope, but Bash can still write, so check `git status` before accepting work.
 - A brief names the task id, the REQ ids, the files and what done looks like.
 - A worker's report is a claim. Run the checks yourself before marking a task done.
-- `qa-visual-accessibility-auditor` and `security-code-reviewer` never fix what they find.
+- `qa-security-auditor` changes nothing and never fixes what it finds.
 
 ## Hooks
 

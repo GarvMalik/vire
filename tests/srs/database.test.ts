@@ -7,6 +7,7 @@ import { liveDataDir, resolveDataDir } from '~/db/datadir.server'
 import { explain } from '~/db/errors.server'
 import { acquireLock } from '~/db/lock.server'
 import { connect, migrationsFolder } from '~/db/migrate.server'
+import { listSnapshots, verifySnapshotIntegrity } from '~/db/snapshots.server'
 import { DataError, openDatabase, type Db } from '~/db/open.server'
 import * as study from '~/db/study-service.server'
 import { guard } from '~/db/service.server'
@@ -78,6 +79,10 @@ describe('opening', () => {
     withMigration(['CREATE TABLE extra (x integer);'])
     const again = await openTest(db.dir, at(1, 12))
     expect(backups(db.dir).filter((n) => n.endsWith('-migration.db'))).toHaveLength(1)
+    // R7.1.2: and a verified snapshot, which the day's own does not push out.
+    const before = listSnapshots(db.dir, db.profileId).snapshots.filter((s) => s.reason === 'pre-migration')
+    expect(before.map((s) => s.class)).toEqual(['safety'])
+    expect(verifySnapshotIntegrity(db.dir, db.profileId, before[0]!.id).meta.rowCounts.reviewLogs).toBe(2)
     expect(await logs(again)).toBe(2)
   })
 
@@ -134,6 +139,7 @@ describe('opening', () => {
     const saved = process.env.VIRE_DATA_DIR
     delete process.env.VIRE_DATA_DIR
     expect(() => resolveDataDir('test')).toThrow(/needs VIRE_DATA_DIR/)
+    for (const name of ['undefined', 'null']) expect(() => resolveDataDir('test', name)).toThrow(/no folder/)
     expect(resolveDataDir('dev')).toBe(join(process.cwd(), '.data-dev'))
     expect(resolveDataDir('live')).toBe(liveDataDir())
     if (saved !== undefined) process.env.VIRE_DATA_DIR = saved

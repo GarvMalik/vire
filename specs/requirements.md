@@ -13,8 +13,11 @@ Written in EARS form. REQ-001 to REQ-017 carry the brief's intent, tightened unt
 | Study day | 04:00 to 04:00 local time. A session keeps the study day it started on, and every log row stores its study day, so neither a late session nor a change of time zone splits it. |
 | Due | A card in a learning or relearning step is due at its exact time. A card in the review state is due from the start of the study day its due time falls in, so an evening review does not push the next one to the following evening. |
 | Note, card | A note is one thing to learn. A card is one way of testing it. Cards of one note are siblings. |
-| Acquisition | A card with `S90` under 3 days, or with successful recalls on fewer than 2 study days. A card graded Easy the first time it is seen counts as already known, so it is settled. |
-| Settled | A card that has left Acquisition. |
+| Acquisition | A card that has been seen and is not yet settled. |
+| Settled | A card with `S90` of at least 3 days **and** successful recalls on at least 2 different study days. **Changed on 2026-12-24:** one Easy at the first sight used to be enough. |
+| Profile | One course with a history of its own, in a database of its own. One profile is in use at a time. |
+| Generation | The number of a profile's database file. A clean reset or a promotion makes the next one; it never overwrites. |
+| Study epoch | The time between two memory resets. Exactly one is open. Statistics, the queue and the optimiser look at the open one only. |
 | Confusion set | A named group of notes or chapters that learners mix up, such as partitive and total object. |
 | Lapse | Again on a card that was in the review state, as counted by ts-fsrs. |
 | Miss | A lapse, or a slip on a card in the review state. Leeches are counted in misses. |
@@ -231,7 +234,7 @@ The server SHALL listen on `127.0.0.1` only, SHALL refuse requests whose `Host` 
 - Only `pnpm start`, the restore command and `pnpm phone` (which touches `access.json` alone) open the real data folder. Development and tests use their own, and fail if pointed at it.
 
 ### REQ-028 Use from another device (state) — added on 2026-12-24
-WHILE access from other devices is on, the server SHALL answer nothing but its sign-in page, on every address, until the password has been given; and it SHALL accept one outside address, over HTTPS, passed on by a proxy on the same machine.
+WHILE access from other devices is on, the server SHALL answer nothing but its sign-in page, on every address, and read no body but the sign-in form's, until the password has been given; and it SHALL accept one outside address, over HTTPS, passed on by a proxy on the same machine.
 
 - Off by default. `pnpm phone on <address>` turns it on and asks for a password of at least 12 characters, typed by the user on the machine itself. It cannot be turned on from the interface.
 - The machine itself signs in too. A request passed on by a proxy can claim to be local, so being local proves nothing.
@@ -253,6 +256,33 @@ WHEN the app starts or first writes on a new study day, and before any migration
 
 - IF the disk is full, THEN the app SHALL say so, say that saved reviews are safe, and not advise restoring a copy.
 - A migration runs on a copy first. IF it fails there, THEN the real database is not touched.
+
+### REQ-030 Profiles (ubiquitous) — added on 2026-12-24
+The app SHALL keep each profile in a database of its own, and SHALL find the database in use through `profiles.json`, never by assuming `vire.db`.
+
+- The first profile starts in `vire.db`. Every later generation is `profiles/<id>/gen-NNNN.db`.
+- WHEN a clean reset or a promotion has made and checked a new generation, the app SHALL switch to it by replacing `profiles.json` in one step. IF it fails before that, THEN the old database is still the one in use.
+- The profile in use and the first profile cannot be deleted. Deleting any other asks for its exact name.
+- WHEN a profile is deleted, its databases and all its snapshots SHALL go, the pinned ones too, and the dialog says so. Its backups stay.
+
+### REQ-031 Snapshots (event) — added on 2026-12-24
+WHEN a study day starts for a profile, and before a migration, a memory reset, a clean reset or a promotion, the app SHALL save a snapshot of its database.
+
+- A snapshot is made with `VACUUM INTO`, passes the integrity, foreign key and search index checks, holds as many reviews as the live database, and is stored read-only with its SHA-256, which is checked before it is opened.
+- Kept: every pinned one; the last 10 made by hand or before a change; of the daily ones, 7 days, 4 weeks and 6 months.
+- IF a snapshot before a change fails, THEN the change does not happen. IF the daily one fails, THEN study goes on, because the day's backup (REQ-020) is made first and must succeed.
+- A snapshot carries the version of the app, which is stated only in `package.json`.
+
+### REQ-032 Recovery preview (state) — added on 2026-12-24
+WHILE a snapshot is open in a preview, the app SHALL change nothing: it works on a scratch copy opened with `PRAGMA query_only`, every server function that is not on the list of reading ones answers 409, and a banner says that this is a preview.
+
+- An export made in a preview holds what the preview shows.
+- Promoting a snapshot first saves a verified `pre-promote` snapshot, then makes the next generation.
+
+### REQ-033 Memory reset (event) — added on 2026-12-24
+WHEN the user resets the memory only, the app SHALL close the open study epoch, open the next one and put every card back to new, in one transaction, and SHALL delete no review.
+
+- How epochs behave in an export and an import is in REQ-014.
 
 ### REQ-023 Speed (ubiquitous) — added
 With 10,000 cards and 100,000 log rows, on the user's machine, 95% of reveals SHALL appear within 50 ms and 95% of grades SHALL show the next card within 100 ms.
@@ -295,6 +325,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-021 | T3.6 | unit with private addresses and redirects |
 | REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
+| REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |
 | REQ-027 | T5.5 | unit, e2e `filters.spec.ts` |

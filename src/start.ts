@@ -31,11 +31,12 @@ const requestGuard = createMiddleware().server(async ({ next, request }) => {
 
   const verdict = checkRequest(request.method, request.headers, port, access?.host ?? null)
   if (!verdict.allowed) return protect(new Response('Forbidden', { status: verdict.status }))
-  if (await bodyExceedsLimit(request)) return protect(new Response('Payload Too Large', { status: 413 }))
 
   try {
     const answer = await passGate(request, { dir, access, nonce, clock: Date.now })
     if (answer) return protect(answer)
+    // Only now: who may not come in has no body read (R7.1.1). The sign-in form has a small limit of its own.
+    if (await bodyExceedsLimit(request)) return protect(new Response('Payload Too Large', { status: 413 }))
     // src/router.tsx reads the nonce from here and hands it to the framework's scripts.
     const result = await next({ context: { cspNonce: nonce } })
     protect(result.response)

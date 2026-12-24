@@ -69,7 +69,7 @@ export function RecoveryBanner() {
           <Button variant="secondary" aria-disabled={busy} onClick={() => void exit()}>
             Exit preview
           </Button>
-          <a href="/api/export/json" download className={BUTTON.secondary}>
+          <a href="/export/json" download className={BUTTON.secondary}>
             Export
           </a>
           <Button variant="primary" aria-disabled={busy} onClick={() => setPromoting(true)}>
