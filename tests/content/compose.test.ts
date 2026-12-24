@@ -25,6 +25,12 @@ describe('REQ-026 the course as it is written', () => {
     expect(note?.cards[1]).toMatchObject({ prompt: { text: 'talo' }, answer: { lang: 'en', display: 'house' } })
   })
 
+  it('REQ-029 an item names its picture, and an item without one has no such field', () => {
+    expect(compose(`${talo}picture: talo\n> flip`).notes[0]?.detail.picture).toBe('talo')
+    expect('picture' in (compose(`${talo}> flip`).notes[0]?.detail ?? {})).toBe(false)
+    expect(compose(`${talo}picture: ../talo.svg\n> flip`).errors).toHaveLength(1)
+  })
+
   it('REQ-022 nothing counts as reviewed until the file has been read, or while a doubt stands', () => {
     const status = (body: string, top?: string) => compose(body, top).notes.map((n) => [n.reviewStatus, n.doubt !== null])
     expect(status(`${talo}> flip`)).toEqual([['reviewed', false]])

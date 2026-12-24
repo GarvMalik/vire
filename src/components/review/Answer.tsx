@@ -3,6 +3,7 @@ import type { Example, Register, RuleNote } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
 import { Registers } from '../Registers'
 import { useSettings } from '../shell/settings'
+import { Picture } from '../ui/Picture'
 import { differs } from '../remediation/words'
 import { Forms, Gloss } from './Forms'
 import { promptType } from './format'
@@ -29,22 +30,25 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
 
   return (
     <>
-      <div ref={ref} tabIndex={-1} data-quiet-focus role="region" aria-labelledby="answer-label answer-text">
-        <span id="answer-label" className="sr-only">
-          Answer
-        </span>
-        {card.mode === 'upgrade' ? (
-          <Rewrite card={card} typed={typed} models={models} />
-        ) : typed ? (
-          <Comparison card={card} typed={typed} />
-        ) : (
-          <>
-            <p id="answer-text" lang={answer.lang} className={promptType(answer.display)}>
-              {answer.display}
-            </p>
-            {answer.form && <FormLine text={answer.form} lang={card.track} />}
-          </>
-        )}
+      <div className="flex items-start gap-4 sm:gap-6">
+        <div ref={ref} tabIndex={-1} data-quiet-focus role="region" aria-labelledby="answer-label answer-text" className="min-w-0 flex-1">
+          <span id="answer-label" className="sr-only">
+            Answer
+          </span>
+          {card.mode === 'upgrade' ? (
+            <Rewrite card={card} typed={typed} models={models} />
+          ) : typed ? (
+            <Comparison card={card} typed={typed} />
+          ) : (
+            <>
+              <p id="answer-text" lang={answer.lang} className={promptType(answer.display)}>
+                {answer.display}
+              </p>
+              {answer.form && <FormLine text={answer.form} lang={card.track} />}
+            </>
+          )}
+        </div>
+        {card.picture && <Picture name={card.picture} />}
       </div>
       {card.mode === 'register' && others.length > 0 && (
         <div className="mt-4">

@@ -276,7 +276,7 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
     const own = firstCard < 0 ? body : body.slice(0, firstCard)
     try {
       const [slug = '', lemma = '', kind = '', pos, cefr = '', gloss] = fields(start.rest)
-      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt'])
+      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture'])
       for (const l of own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a note`)
       const get = (name: string) => own.find((l) => l.head === name)?.rest
       const examples = own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
@@ -326,6 +326,7 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
             if (at < 0) throw new ComposeError(`line ${l.n}: "near:" needs "word = difference"`)
             return [{ text: l.rest.slice(0, at).trim(), difference: l.rest.slice(at + 3).trim() }]
           }),
+          ...(get('picture') ? { picture: get('picture') } : {}),
         },
         cards,
         ...SOURCE,

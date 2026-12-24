@@ -1,13 +1,14 @@
-import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
-import { describe as line, validateContent, variants, words } from '../../scripts/validate-finnish'
+import { checkPicture, describe as line, readPictures, validateContent, variants, words } from '../../scripts/validate-finnish'
 import { loadAnalyzer, type FinnishAnalyzer } from '../../src/lib/nlp/finnish-analyzer'
 import type { Chapter, ContentNote, Manifest, Pack } from '../../src/lib/shared/content'
 
 let analyzer: FinnishAnalyzer
 const made: string[] = []
+const TOKENS = readFileSync('src/styles/tokens.css', 'utf8')
 beforeAll(async () => {
   analyzer = await loadAnalyzer()
 })
@@ -53,7 +54,7 @@ const fixture = (): Fixture => ({
   extra: {},
 })
 
-function run(change: (f: Fixture) => void = () => {}, complete = false) {
+function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Set<string>) {
   const f = fixture()
   change(f)
   const dir = mkdtempSync(join(tmpdir(), 'vire-content-'))
@@ -62,7 +63,7 @@ function run(change: (f: Fixture) => void = () => {}, complete = false) {
   mkdirSync(join(dir, 'packs'))
   const files = { 'manifest.json': f.manifest, 'confusion.json': [], 'chapters/nouns/test.json': f.chapter, 'packs/test.json': f.pack, ...f.extra }
   for (const [name, value] of Object.entries(files)) writeFileSync(join(dir, name), JSON.stringify(value))
-  const report = validateContent(dir, analyzer, { complete })
+  const report = validateContent(dir, analyzer, { complete, ...(pictures ? { pictures } : {}) })
   return { ...report, text: report.problems.map(line).join('\n') }
 }
 const first = (f: Fixture) => f.chapter.notes[0] as ContentNote
@@ -143,8 +144,38 @@ describe('the content check', () => {
     expect(run(more, true).problems).toHaveLength(2)
   })
 
+  it('REQ-029 passes on the supplied pictures, which all have a description', () => {
+    const { names, problems } = readPictures('src/pictures', TOKENS)
+    expect(problems.map(line)).toEqual([])
+    expect(names.size).toBeGreaterThan(200)
+  })
+
+  it('REQ-029 an item cannot name a missing picture, and a rule has none', () => {
+    const named = (f: Fixture) => void (first(f).detail.picture = 'poyta')
+    expect(run(named, false, new Set(['poyta'])).problems).toEqual([])
+    expect(run(named, false, new Set(['talo'])).text).toContain('there is no picture called poyta')
+    expect(run((f) => { named(f); first(f).kind = 'concept' }, false, new Set(['poyta'])).text).toContain('not for a rule')
+  })
+
+  it.each([
+    ['<script>alert(1)</script>', 'not a'],
+    ['<path d="M0 0" onload="x()" />', 'onload is not allowed'],
+    ['<path d="M0 0" fill="#ff0000" />', 'not a picture colour'],
+    ['<path d="M0 0" fill="var(--pic-none)" />', 'not a picture colour'],
+    ['<path d="M0 0" fill="url(https://example.com/x)" />', 'points outside'],
+    ['<image href="https://example.com/x.png" />', '<image> is not allowed'],
+    ['<foreignObject><p>x</p></foreignObject>', 'is not allowed'],
+    ['<path d="M0 0" onload=x() />', 'not a shape'],
+    ['text', 'not a shape'],
+  ])('REQ-029 refuses a picture that holds %s', (inside, message) => {
+    const known = new Set(['--pic-clay'])
+    const svg = (body: string) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">${body}</svg>`
+    expect(checkPicture(svg('<path d="M0 0" fill="var(--pic-clay)" />'), known)).toEqual([])
+    expect(checkPicture(svg(inside), known).join('\n')).toContain(message === 'not a' ? '<script> is not allowed' : message)
+  })
+
   it('REQ-026 passes on the supplied content', () => {
-    expect(validateContent('src/content', analyzer).problems.map(line)).toEqual([])
+    expect(validateContent('src/content', analyzer, { pictures: readPictures('src/pictures', TOKENS).names }).problems.map(line)).toEqual([])
   })
 
   it('REQ-010 leaves endings, changes and sounds out of the word check', () => {

@@ -12,6 +12,7 @@ import { Kbd } from '../ui/Kbd'
 import { Drawer } from '../remediation/Drawer'
 import { Doubt } from '../words/Doubt'
 import { Skeleton } from '../ui/Loading'
+import { loadPicture } from '../ui/Picture'
 import { Answer } from './Answer'
 import { EditDialog } from './EditDialog'
 import { longInterval, progressWords, whenAt } from './format'
@@ -82,6 +83,14 @@ function Review({ drill }: { drill: string | null }) {
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [turn])
+
+  // The pictures of this card and the next come in ahead, but are not in the page before the answer (REQ-029).
+  const picture = card?.picture
+  const nextPicture = ready?.view.upcoming?.picture
+  useEffect(() => {
+    void loadPicture(picture)
+    void loadPicture(nextPicture)
+  }, [picture, nextPicture])
 
   // Focus follows the review: the answer field or the prompt on a new card, then the answer.
   useEffect(() => {

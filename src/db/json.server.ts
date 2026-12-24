@@ -1,6 +1,6 @@
 /** Schemas of the JSON columns that are not already in ~/lib/shared. Every read and write parses. */
 import { z } from 'zod'
-import { ContentNote, NoteDetail } from '../lib/shared/content'
+import { ContentNote, NoteDetail, PictureName } from '../lib/shared/content'
 
 const SEARCH_TEXT_LIMIT = 20_000
 export const NO_DETAIL: NoteDetail = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
@@ -24,6 +24,17 @@ export function noteData(gloss: string | null, detail: NoteDetail = NO_DETAIL): 
   ]
   const text = words.filter((w) => w !== null).join(' ').normalize('NFC').slice(0, SEARCH_TEXT_LIMIT)
   return { text, gloss, detail }
+}
+
+const Pictured = z.object({ detail: z.object({ picture: PictureName }) })
+/** The item's picture, or null. A picture is an extra, so data that cannot be read must not keep a card from its review (REQ-029). */
+export function pictureOf(data: string): string | null {
+  try {
+    const found = Pictured.safeParse(JSON.parse(data))
+    return found.success ? found.data.detail.picture : null
+  } catch {
+    return null
+  }
 }
 
 /** `collections.body` of a pack. A chapter's is `ChapterBody`. */

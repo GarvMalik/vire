@@ -15,6 +15,7 @@ import { Page } from '../shell/Page'
 import { Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
+import { Picture } from '../ui/Picture'
 import { useLoad, useTitle } from '../useLoad'
 import { Membership } from './Collections'
 import { Doubt } from './Doubt'
@@ -237,20 +238,25 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
 
   return (
     <>
-      <p className="flex flex-wrap gap-x-4 type-data text-ink-muted">
-        {note.pos && <span>{note.pos}</span>}
-        {note.cefr && <span>Level {note.cefr}, an estimate</span>}
-      </p>
-      {note.gloss && <p className="mt-2 type-reading">{concept ? note.gloss : <Gloss text={note.gloss} lang={note.track} />}</p>}
-      {/* With a spoken form, the pair below has a button for each register. */}
-      {!concept && !note.detail.spoken && (
-        <div data-say-scope className="mt-2">
-          <PlayButtons text={note.lemma} lang={note.track} name="the word" />
+      <div className="flex items-start justify-between gap-4 sm:gap-6">
+        <div className="min-w-0 flex-1">
+          <p className="flex flex-wrap gap-x-4 type-data text-ink-muted">
+            {note.pos && <span>{note.pos}</span>}
+            {note.cefr && <span>Level {note.cefr}, an estimate</span>}
+          </p>
+          {note.gloss && <p className="mt-2 type-reading">{concept ? note.gloss : <Gloss text={note.gloss} lang={note.track} />}</p>}
+          {/* With a spoken form, the pair below has a button for each register. */}
+          {!concept && !note.detail.spoken && (
+            <div data-say-scope className="mt-2">
+              <PlayButtons text={note.lemma} lang={note.track} name="the word" />
+            </div>
+          )}
+          <p className="mt-3 max-w-measure type-body">{statusWords(note)}</p>
+          {note.authorDoubt && <p className="mt-1 max-w-measure type-body">The author was not sure: <Forms text={note.authorDoubt} lang={note.track} /></p>}
+          {note.doubtNote && <p className="mt-1 max-w-measure type-body">Your reason for doubting it: {note.doubtNote}</p>}
         </div>
-      )}
-      <p className="mt-3 max-w-measure type-body">{statusWords(note)}</p>
-      {note.authorDoubt && <p className="mt-1 max-w-measure type-body">The author was not sure: <Forms text={note.authorDoubt} lang={note.track} /></p>}
-      {note.doubtNote && <p className="mt-1 max-w-measure type-body">Your reason for doubting it: {note.doubtNote}</p>}
+        {note.detail.picture && <Picture name={note.detail.picture} />}
+      </div>
       <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
         <Doubt noteId={note.id} note={note} onSaved={onChange} />
         <Button variant="secondary" onClick={() => setEditingNote(true)}>

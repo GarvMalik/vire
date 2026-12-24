@@ -449,3 +449,50 @@ describe('Phase 6.4 real curriculum invariants', () => {
     expect(await schedules(db)).toEqual(schedBefore)
   })
 })
+
+describe('pictures', () => {
+  const pictured = (c: Fixture) => void (c.chapters[0]!.notes[0]!.detail.picture = 'talo')
+
+  it('REQ-029 a picture that comes with an update changes no card, no schedule and no other item', async () => {
+    const { db, folder, content } = await studied()
+    const before = await dump(db)
+    const report = await update(db, folder, content, pictured)
+    expect(report).toMatchObject({ added: 0, replaced: 1, kept: 0, retired: 0 })
+    const after = await dump(db)
+    expect(after.cards).toEqual(before.cards)
+    expect(after.review_logs).toEqual(before.review_logs)
+    expect((await noteNamed(db, 'talo')).detail.picture).toBe('talo')
+    expect('picture' in (await noteNamed(db, 'kirja')).detail).toBe(false)
+  })
+
+  it('REQ-029 comes with the card, beside the answer', async () => {
+    const content = fixture()
+    pictured(content)
+    const db = await open(writeContent(content))
+    await startChapter(db, 'Alpha')
+    const view = await start(db, at(1))
+    expect([view.current, view.upcoming].map((c) => c && [c.answer.display.includes('talo'), c.picture])).toEqual([[true, 'talo'], [false, null]])
+    expect(JSON.stringify(view.current?.prompt)).not.toContain('picture')
+  })
+
+  it('REQ-029 stays when an item is edited, and goes when its word changes', async () => {
+    const content = fixture()
+    pictured(content)
+    const db = await open(writeContent(content))
+    const talo = await noteNamed(db, 'talo')
+    const fields = { id: talo.id, lemma: 'talo', pos: 'noun', cefr: talo.cefr, gloss: 'a house', nuance: '', spoken: 'talo', examples: talo.detail.examples }
+    expect(unwrap(await library.editNote(db, fields, at(1))).detail.picture).toBe('talo')
+    expect('picture' in unwrap(await library.editNote(db, { ...fields, lemma: 'mökki' }, at(1))).detail).toBe(false)
+  })
+
+  it('REQ-029 an item whose data cannot be read loses its picture, not its review', async () => {
+    const content = fixture()
+    pictured(content)
+    const db = await open(writeContent(content))
+    await startChapter(db, 'Alpha')
+    for (const data of ['{}', '{"detail":{"picture":"../x"}}']) {
+      await db.orm.run(`UPDATE notes SET data = '${data}' WHERE lemma = 'talo'`)
+      expect((await start(db, at(1))).current).toMatchObject({ picture: null })
+    }
+  })
+})

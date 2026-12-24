@@ -7,7 +7,7 @@ import { and, eq, isNull, sql, type SQL } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, type Cefr, type Track } from '../lib/shared/card'
-import { ChapterBody, type Domain, type NoteKind, type ReviewStatus } from '../lib/shared/content'
+import { ChapterBody, type Domain, type NoteDetail, type NoteKind, type ReviewStatus } from '../lib/shared/content'
 import {
   AddCardInput,
   ChooseVersionInput,
@@ -567,13 +567,15 @@ export function editNote(db: Db, input: z.input<typeof EditNoteInput>, now: numb
       if (!existing) return false
       const prev = readJson(NoteData, existing.data)
       const lemmaChanged = lemma.trim().toLowerCase() !== existing.lemma.trim().toLowerCase()
-      const detail = {
+      const detail: NoteDetail = {
         ...prev.detail,
         ...(lemmaChanged ? { forms: [] } : {}),
         nuance: nuance || null,
         spoken: spoken || null,
         examples,
       }
+      // It showed the old word (REQ-029).
+      if (lemmaChanged) delete detail.picture
       const nextData = noteData(gloss || null, detail)
       const before = { track: existing.track, lemma: existing.lemma, gloss: prev.gloss, ...prev.detail }
       const after = { track: existing.track, lemma, gloss: nextData.gloss, ...detail }

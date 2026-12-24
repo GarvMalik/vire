@@ -111,6 +111,98 @@
   --color-on-accent: oklch(0.198 0.0076 248.2);
 }
 
+/* Teaching pictures only (DESIGN.md section 5). Not in @theme, so no class can use them. */
+:root {
+  --pic-line: #33414c;
+  --pic-dot: #26313a;
+  --pic-snow: #fffdf7;
+  --pic-snow-shade: #e6e2d7;
+  --pic-clay: #c2694a;
+  --pic-clay-shade: #a5533a;
+  --pic-clay-tint: #da8f73;
+  --pic-ochre: #d6a74f;
+  --pic-ochre-shade: #ba8b3a;
+  --pic-ochre-tint: #e8c884;
+  --pic-blue: #86a5b8;
+  --pic-blue-shade: #6b8da2;
+  --pic-blue-tint: #b1c7d3;
+  --pic-deep: #41657d;
+  --pic-deep-shade: #304f65;
+  --pic-deep-tint: #64889f;
+  --pic-pine: #5a7f6e;
+  --pic-pine-shade: #446556;
+  --pic-pine-tint: #7fa08f;
+  --pic-moss: #9bb08f;
+  --pic-moss-shade: #809775;
+  --pic-moss-tint: #bfcdb3;
+  --pic-sand: #e8dcc4;
+  --pic-sand-shade: #d2c2a3;
+  --pic-sand-tint: #f4ecda;
+  --pic-stone: #b9b3a6;
+  --pic-stone-shade: #9c9689;
+  --pic-stone-tint: #d3cec3;
+  --pic-wood: #ad835c;
+  --pic-wood-shade: #8c6643;
+  --pic-wood-tint: #c9a47f;
+  --pic-rose: #e6bfa8;
+  --pic-rose-shade: #d1a289;
+  --pic-rose-tint: #f1d6c6;
+  --pic-iron: #3b4a55;
+  --pic-iron-shade: #2b3740;
+  --pic-iron-tint: #596a76;
+  --pic-tan: #cf9f7b;
+  --pic-tan-shade: #b58461;
+  --pic-tan-tint: #e2bd9f;
+  --pic-umber: #94664b;
+  --pic-umber-shade: #785039;
+  --pic-umber-tint: #ad8066;
+}
+[data-theme='dark'] {
+  --pic-line: #d8d2c4;
+  --pic-dot: #1d262d;
+  --pic-snow: #efeadf;
+  --pic-snow-shade: #cfcabd;
+  --pic-clay: #cb7657;
+  --pic-clay-shade: #ab5b41;
+  --pic-clay-tint: #e09a7e;
+  --pic-ochre: #d9ad59;
+  --pic-ochre-shade: #ba8d40;
+  --pic-ochre-tint: #ebcd8c;
+  --pic-blue: #89a9bd;
+  --pic-blue-shade: #6c8fa5;
+  --pic-blue-tint: #b1c8d5;
+  --pic-deep: #527b96;
+  --pic-deep-shade: #3f637b;
+  --pic-deep-tint: #7499b1;
+  --pic-pine: #6a917f;
+  --pic-pine-shade: #527565;
+  --pic-pine-tint: #8bad9c;
+  --pic-moss: #a0b594;
+  --pic-moss-shade: #839b79;
+  --pic-moss-tint: #c1cfb5;
+  --pic-sand: #dccfb5;
+  --pic-sand-shade: #bfae8e;
+  --pic-sand-tint: #ebe1cc;
+  --pic-stone: #a09b90;
+  --pic-stone-shade: #827d73;
+  --pic-stone-tint: #bdb8ad;
+  --pic-wood: #b58b64;
+  --pic-wood-shade: #946e4a;
+  --pic-wood-tint: #cda985;
+  --pic-rose: #e0b8a1;
+  --pic-rose-shade: #c99a81;
+  --pic-rose-tint: #eccfbe;
+  --pic-iron: #5f717e;
+  --pic-iron-shade: #4a5a66;
+  --pic-iron-tint: #7d8f9b;
+  --pic-tan: #d2a482;
+  --pic-tan-shade: #b98a67;
+  --pic-tan-tint: #e3bfa2;
+  --pic-umber: #a07256;
+  --pic-umber-shade: #835a42;
+  --pic-umber-tint: #b88c71;
+}
+
 @utility type-headword {
   font-family: var(--font-serif);
   font-size: var(--text-headword);

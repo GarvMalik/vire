@@ -8,7 +8,7 @@ import { isLeech, isMiss, summarise } from '../lib/srs/stage'
 import { CardAnswer, CardPrompt, STUDY_MODES, type Mode, type Track } from '../lib/shared/card'
 import { studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { DEFAULT_SETTINGS, Grade, Settings, type SchedulerState } from '../lib/shared/scheduling'
-import { LogSettings, NoteData, readJson, SessionQueue, Weights, writeJson } from './json.server'
+import { LogSettings, NoteData, pictureOf, readJson, SessionQueue, Weights, writeJson } from './json.server'
 import * as t from './schema'
 
 /** The database itself or a transaction on it. */
@@ -161,6 +161,7 @@ export type CardContent = {
   collection: string | null
   prompt: CardPrompt
   answer: CardAnswer
+  picture: string | null
 }
 
 /** A card with its text, parsed. Only for cards that are about to be shown. */
@@ -175,12 +176,14 @@ export async function cardContent(conn: Conn, cardId: string): Promise<CardConte
     .orderBy(sql`${t.collections.startedAt} IS NULL`, t.collections.position, t.collections.id)
     .limit(1)
     .get()
+  const note = await conn.select({ data: t.notes.data }).from(t.notes).where(eq(t.notes.id, card.noteId)).get()
   return {
     row: card,
     track: card.track,
     collection: collection?.title ?? null,
     prompt: readJson(CardPrompt, card.prompt),
     answer: readJson(CardAnswer, card.answer),
+    picture: note ? pictureOf(note.data) : null,
   }
 }
 

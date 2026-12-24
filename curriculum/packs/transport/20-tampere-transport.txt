@@ -3,6 +3,7 @@ prefix: fi.transport
 read: yes
 
 # matkalippu | matkalippu | word | noun | A2.1 | travel ticket
+picture: lippu
 nuance: A general ticket for bus, tram, or train. In Tampere public transport, Nysse tickets work on both buses and trams.
 forms: genitive = matkalipun; partitive = matkalippua; illative = matkalippuun; gradation = pp : p
 ex: Ostin matkalipun puhelimen sovelluksella. | Mä ostin matkalipun puhelimen sovelluksella. | I bought a travel ticket with the phone app.
@@ -28,6 +29,7 @@ options: opiskelija-alennus; matkalippu; vaihtoyhteys
 lang: en
 
 # lahijuna | lähijuna | word | noun | A2.1 | commuter train, local train
+picture: juna
 nuance: Short-distance regional trains such as the M and R lines linking Tampere with Nokia, Lempäälä, and Toijala.
 forms: genitive = lähijunan; partitive = lähijunaa; illative = lähijunaan
 ex: Lähijuna Nokiaan lähtee raiteelta kolme. | Lähijuna Nokiaan lähtee raiteelta kolme. | The local train to Nokia leaves from track three.
@@ -41,6 +43,7 @@ options: lähijuna; kaukojuna; linja-auto
 lang: en
 
 # kaukojuna | kaukojuna | word | noun | A2.2 | long-distance train
+picture: juna
 nuance: InterCity and Pendolino trains between Finnish cities, where you usually reserve a seat.
 forms: genitive = kaukojunan; partitive = kaukojunaa; illative = kaukojunaan
 ex: Kaukojuna Helsinkiin kestää alle kaksi tuntia. | Kaukojuna Helsinkiin kestää alle kaks tuntia. | The long-distance train to Helsinki takes under two hours.
@@ -54,6 +57,7 @@ options: kaukojuna; lähijuna; linja-auto
 lang: en
 
 # linja-auto | linja-auto | word | noun | A2.1 | bus, coach (official)
+picture: bussi
 nuance: The formal and sign-board word for a bus, especially intercity coaches (*linja-autoasema*). Hyphenated because two *a* vowels meet.
 forms: genitive = linja-auton; partitive = linja-autoa; illative = linja-autoon
 ex: Linja-auto pysähtyi torin laidalla. | ~ Bussi pysähty torin laidalla. | The bus stopped at the edge of the market square.
@@ -67,6 +71,7 @@ options: linja-auto; lähijuna; polkupyörä
 lang: en
 
 # polkupyora | polkupyörä | word | noun | A2.1 | bicycle (full word)
+picture: polkupyora
 nuance: Literally ‘pedal wheel’. Everyday speech uses *pyörä* or *fillari*, while rules and signs write *polkupyörä*.
 forms: genitive = polkupyörän; partitive = polkupyörää; illative = polkupyörään
 ex: Polkupyörän valon pitää toimia pimeällä. | ~ Pyörän valon pitää toimia pimeällä. | A bicycle light has to work in the dark.

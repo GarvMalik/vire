@@ -6,7 +6,7 @@ This file is the authority for how Vire looks, moves and speaks. `src/styles/tok
 
 ## 1. Thesis
 
-**Nordic-editorial paper and ink.** Vire should read like a well-set Finnish grammar that happens to respond to the keyboard. Order comes from type, alignment, space and hairlines. Boxes, shadows, gradients and decorative icons are not part of the vocabulary.
+**Nordic-editorial paper and ink.** Vire should read like a well-set Finnish grammar that happens to respond to the keyboard. Order comes from type, alignment, space and hairlines. Boxes, shadows, gradients and decorative icons are not part of the vocabulary. A teaching picture is not decoration: it shows what a word means (section 5).
 
 Three tests for any screen:
 
@@ -48,7 +48,7 @@ Rules:
 - Colour never carries meaning alone. Each register, grade and track also has a word or a mark.
 - Tints: an accent at 10 to 14% over the page colour, and only behind `ink` text. Never put accent-coloured text on its own tint.
 - One filled accent button per view at most.
-- `transparent` and `currentColor` are allowed. No other colour outside this table is.
+- `transparent` and `currentColor` are allowed. No other colour outside this table is, except inside a teaching picture, which uses only the `--pic-*` tokens. Those are never used for anything else, and never for text.
 
 ### 2.2 The wall
 
@@ -119,7 +119,7 @@ One sentence, one ruled list, one filled button, which comes before anything opt
 Order of the sheet, top to bottom: context line (`data`: chapter, mode, register), prompt (`headword` or `reading`), answer area, grade row.
 
 - Before reveal, the answer area holds one hairline and the hint `Space`. The answer is not in the DOM, and no layout hint gives away its length.
-- After reveal, the answer appears instantly under the hairline, then the note, then the example pair.
+- After reveal, the answer appears instantly under the hairline, with its picture on the right if it has one, then the note, then the example pair.
 - Grade row: four equal text buttons split by hairlines. Each shows its key, its word and the next interval: `1 Again 10m`, `2 Hard 2d`, `3 Good 5d`, `4 Easy 12d`. Only the word carries the accent. No fill.
 - The buttons keep their position across all modes and are the same width at 390px.
 - Every key has a visible control for touch: "Show answer", "Undo", "Edit", and a close button.
@@ -180,6 +180,7 @@ The app icon is a cream serif V on fjord blue, the primary colour of the light t
 - **Fields.** `elevated` fill, 1px `control` edge, visible label above, help or error below, linked with `aria-describedby`. Placeholders show example input only and never replace a label. A drop-down is the `Select` component: our 18px chevron, 12px from the edge, never the browser's own arrow.
 - **Focus.** 2px solid `fjord` outline, 2px offset, on `:focus-visible`, for every interactive element. When the app itself moves focus to a passage (prompt, answer), a 2px rule in the margin beside that passage replaces the outline. It is never removed or clipped, and never hidden under the grade row (WCAG 2.4.11).
 - **Icons.** Lucide, 1.5px stroke, 18px, `currentColor`. Used in the rail and the bottom bar, for audio and for close, on the few buttons that add, download or lead to the chapters, and in search fields. In the rail and the bottom bar each shows what is behind it: a sun for Today, a dictionary for Words, a brain for Memory, stacked sheets for Decks, and the letters FI for Finnish. Always with a text label or an accessible name. None in headings, lists or on the study sheet beyond audio and close.
+- **Pictures.** Minimalist Nordic drawings that show the meaning of a word: flat shapes, no outline, no background, light from the upper left. Each `--pic-*` colour has a base, a shade and a tint, in light and dark. 96px on a phone and 128px from 640px, to the right of the answer or at the top right of the word's page, with nothing around them. One at a time, never moving, never before the answer, never in lists or headings, never as ornament.
 - **Loading.** Local reads show nothing for the first 150ms, then hairline skeletons in the shape of the content, not animated. Enrichment shows the panel's real layout with the step being worked on.
 - **Notices.** One line at the bottom of the sheet, in `role="status"`, with an undo where it applies. No toast stacks.
 

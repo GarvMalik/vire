@@ -12,12 +12,64 @@ import { z } from 'zod'
 import { readContent } from '../src/content/read.server'
 import { loadAnalyzer, type Analysis, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
 import { splitForms, type CardAnswer, type Example } from '../src/lib/shared/card'
-import type { ContentNote } from '../src/lib/shared/content'
+import { PictureName, type ContentNote } from '../src/lib/shared/content'
 
 const line = z.string().trim().min(1)
 /** `addable`: speech may add the word where the standard sentence has none, such as a pronoun. */
 const SpokenForms = z.array(z.strictObject({ form: line, standard: line, reason: line, addable: z.boolean().optional() }))
 const Exceptions = z.array(z.strictObject({ word: line, reason: line, source: line, file: line.optional() }))
+
+const Pictures = z.array(z.strictObject({ name: PictureName, word: line, set: line, description: line }))
+/** All that a picture may be made of. They are put into the page as they are, so nothing else is let in (REQ-029). */
+const SHAPES = /^(?:svg|g|path|rect|circle|ellipse|clipPath)$/u
+const SHAPE_ATTRIBUTES = /^(?:xmlns|viewBox|id|d|x|y|cx|cy|r|rx|ry|width|height|transform|opacity|fill|stroke|stroke-width|stroke-linecap|stroke-linejoin|stroke-dasharray|clip-path)$/u
+
+/** What is wrong with one picture file. `known` are the colour tokens of tokens.css. */
+export function checkPicture(svg: string, known: ReadonlySet<string>): string[] {
+  const found = new Set<string>()
+  const rest = svg.replace(/<(\/?)([A-Za-z]+)((?:\s+[A-Za-z-]+="[^"<>&]*")*)\s*\/?>/gu, (_all, close: string, tag: string, attributes: string) => {
+    if (!SHAPES.test(tag)) found.add(`<${tag}> is not allowed`)
+    if (close) return ''
+    for (const [, name = '', value = ''] of attributes.matchAll(/([A-Za-z-]+)="([^"]*)"/gu)) {
+      if (!SHAPE_ATTRIBUTES.test(name)) found.add(`the attribute ${name} is not allowed`)
+      if (name === 'xmlns' ? value !== 'http://www.w3.org/2000/svg' : /:|\/\//u.test(value)) found.add(`${name} points outside the file`)
+      if (name === 'clip-path' && !/^url\(#[a-z0-9-]+\)$/u.test(value)) found.add('clip-path must name a shape in the file')
+      if (name === 'fill' || name === 'stroke') {
+        const token = /^var\((--pic-[a-z-]+)\)$/u.exec(value)?.[1]
+        if (value !== 'none' && (token === undefined || !known.has(token))) found.add(`${name} "${value}" is not a picture colour`)
+      }
+    }
+    return ''
+  })
+  if (rest.trim() !== '') found.add('holds something that is not a shape')
+  if (!svg.startsWith('<svg ')) found.add('is not an SVG')
+  return [...found]
+}
+
+/** The names that items may use, and what is wrong with the files. */
+export function readPictures(dir: string, tokens: string): { names: Set<string>; problems: Finding[] } {
+  const problems: Finding[] = []
+  const add = (file: string, message: string) => problems.push({ file: `pictures/${file}`, path: '', word: null, message })
+  const known = new Set([...tokens.matchAll(/^\s*(--pic-[a-z-]+):/gmu)].map((m) => m[1] ?? ''))
+  const files = new Set(readdirSync(dir).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)))
+  const listed = Pictures.safeParse(JSON.parse(readFileSync(join(dir, 'pictures.json'), 'utf8')))
+  const names = new Set<string>()
+  if (!listed.success) for (const issue of listed.error.issues) add('pictures.json', `${issue.path.join('.')}: ${issue.message}`)
+  else
+    for (const { name, word, description } of listed.data) {
+      if (names.has(name)) add(name, 'is listed twice')
+      names.add(name)
+      if (!files.has(name)) add(name, 'has no file')
+      if (lower(description).split(/[^\p{L}-]+/u).includes(lower(word)) && !SAME_IN_BOTH.has(word)) add(name, 'the description gives the Finnish word away')
+    }
+  for (const name of files) {
+    if (!names.has(name)) add(name, 'has no description in pictures.json')
+    for (const message of checkPicture(readFileSync(join(dir, `${name}.svg`), 'utf8'), known)) add(name, message)
+  }
+  return { names, problems }
+}
+/** Words that are the same in Finnish and English. */
+const SAME_IN_BOTH = new Set(['pasta', 'tennis', 'piano', 'sauna'])
 
 export type Finding = { file: string; path: string; word: string | null; message: string }
 /** `pending` is what the manifest promises and is not written yet. It fails only with `complete`. */
@@ -89,7 +141,7 @@ export function variants(word: string, regional = false): Set<string> {
 
 type Language = 'standard' | 'spoken'
 
-export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean } = {}): Report {
+export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlySet<string> } = {}): Report {
   const { content, problems: schema } = readContent(dir)
   const problems: Finding[] = schema.map((p) => ({ ...p, word: null }))
   const pending: string[] = []
@@ -239,6 +291,9 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
   const note = (file: string, at: string, n: ContentNote, spokenItem: boolean) => {
     const fi = n.key.startsWith('fi.')
     if (n.reviewStatus === 'needs-review' && !n.doubt) add(file, at, 'needs-review without a doubt')
+    const { picture } = n.detail
+    if (picture !== undefined && options.pictures && !options.pictures.has(picture)) add(file, at, `there is no picture called ${picture}`)
+    if (picture !== undefined && (!fi || n.kind === 'concept')) add(file, at, 'a picture is for a Finnish word, not for a rule or an English item')
     const layer: Language = spokenItem ? 'spoken' : 'standard'
     const loose = layer === 'spoken'
 
@@ -415,7 +470,9 @@ async function main(args: string[]) {
   const dir = resolve(at >= 0 ? (args[at + 1] ?? '') : 'src/content')
   const complete = args.includes('--complete')
   const only = args.flatMap((arg, i) => (args[i - 1] === '--only' ? [arg] : []))
-  const all = validateContent(dir, await loadAnalyzer(), { complete })
+  const pictures = readPictures('src/pictures', readFileSync('src/styles/tokens.css', 'utf8'))
+  const checked = validateContent(dir, await loadAnalyzer(), { complete, pictures: pictures.names })
+  const all = { ...checked, problems: [...pictures.problems, ...checked.problems] }
   const { pending, unused } = only.length > 0 ? { pending: [], unused: [] } : all
   const problems = only.length > 0 ? all.problems.filter((p) => only.some((o) => p.file.includes(o))) : all.problems
   for (const problem of problems) console.error(describe(problem))

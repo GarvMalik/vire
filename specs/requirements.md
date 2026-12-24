@@ -179,6 +179,17 @@ Every supplied item SHALL carry its source, its licence and a review status, and
 - CEFR levels on vocabulary are editorial estimates and are labelled that way in the item's details.
 - Marked items are listed in one place, and can be exported.
 
+### REQ-029 Teaching pictures (ubiquitous) — added on 2026-12-24
+Where a picture makes a supplied word clearer, the app SHALL show it beside the answer and on the word's own page.
+
+- A picture SHALL NOT be in the page before the answer is revealed. During study it belongs to the answer (REQ-006).
+- Beside the word it only repeats what the text says, so it is hidden from screen readers. A picture that is itself the question would need a description, and a check by someone who does not know the word. No card does that yet.
+- Pictures are part of the app: they work offline and nothing is loaded from the internet. They have a light and a dark form, and do not move.
+- `content:check` fails if an item names a picture that does not exist, or a picture has no description, holds a colour of its own, or holds anything but shapes.
+- WHEN the user changes the word of an item, its picture SHALL go, because it may no longer fit.
+- Adding a picture to an item changes no card and no schedule.
+- No pictures for abstract words, grammar concepts or English slang.
+
 ### REQ-026 Supplied curriculum (ubiquitous) — added
 The app SHALL come with the chapters, vocabulary packs and English set listed in the content manifest in `specs/tasks.md`, covering all seven Finnish grammar domains and the levels stated there.
 
@@ -283,6 +294,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-020 | T2.3, T4.8 | integration test: back up, damage, restore |
 | REQ-021 | T3.6 | unit with private addresses and redirects |
 | REQ-022, 026 | T3.2 to T3.5, T3.10 | content check, content sync test |
+| REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |
 | REQ-027 | T5.5 | unit, e2e `filters.spec.ts` |

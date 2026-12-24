@@ -59,7 +59,10 @@ spoken: tehä
 forms: I, present = teen; I, past = tein
 ex: Mitä sinä teet? | Mitä sä teet? | What are you doing?
 doubt: Only if something is uncertain, and what.
+picture: porkkana
 ```
+
+`picture:` is the name of a file in `src/pictures`, without `.svg`. Use it only where the picture shows this meaning of the word: *kurkku* as a throat gets no cucumber. It appears after the answer and on the word's page.
 
 `spoken` is needed only when speech differs from the lemma. English notes also have `strength:`, `register:`, `collocations: a; b; c` and one or more `near: word = difference`.
 

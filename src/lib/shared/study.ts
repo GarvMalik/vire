@@ -19,6 +19,8 @@ export type StudyCard = {
   prompt: CardPrompt
   /** In memory so that reveal is instant. Must not be rendered before reveal (REQ-006). */
   answer: CardAnswer
+  /** The item's picture. Same rule as `answer`: not rendered before reveal (REQ-029). */
+  picture: string | null
   /** Milliseconds from now to the next review for each grade. */
   intervals: Record<Grade, number>
 }

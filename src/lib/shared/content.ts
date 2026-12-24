@@ -14,6 +14,9 @@ export type NoteKind = z.infer<typeof NoteKind>
 export const ReviewStatus = z.enum(['needs-review', 'reviewed'])
 export type ReviewStatus = z.infer<typeof ReviewStatus>
 
+/** A file in src/pictures, without `.svg`. */
+export const PictureName = z.string().max(60).regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+
 /** The part of a note that is read, not tested. */
 export const NoteDetail = z.object({
   /** How it is used, and what the gloss does not say. */
@@ -29,6 +32,8 @@ export const NoteDetail = z.object({
   collocations: z.array(line).max(6).default([]),
   /** Near-synonyms, each with the difference. */
   near: z.array(z.object({ text: line, difference: line })).max(4).default([]),
+  /** Shows the meaning (REQ-029). Absent, never null, when there is none: a default would change the hash of every item. */
+  picture: PictureName.optional(),
 })
 export type NoteDetail = z.infer<typeof NoteDetail>
 

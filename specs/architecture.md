@@ -36,6 +36,7 @@ Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `profiles.json` 
 | `src/server/` | server functions, request guard, link fetching | ai |
 | `curriculum/` | the course as it is written, in a compact text format | ling |
 | `src/content/` | the same as JSON, made by `pnpm content:compose`, with the manifest, confusion sets and exceptions | ling |
+| `src/pictures/` | teaching pictures as SVG, with `pictures.json` (word, group, description). Drawn by the code in `docs/phase-7/source/` | ui |
 | `src/styles/`, `src/components/`, `src/routes/` | interface | ui |
 | `src/lib/shared/` | types and Zod schemas used by more than one owner | orch |
 | `scripts/audit-ui.ts`, configuration, `specs/` | | orch |
@@ -278,6 +279,7 @@ Exact versions, checked against npm on 2026-12-23.
 - `nuari`, `rotvalli` and `nysse` had no reliable source, so they stay `needs-review` until one is found.
 | D17 | A phone reaches the app on the Mac through Tailscale Serve, with a password on top (REQ-028). The app is not put on a hosting service | The user wants it free. *Read on the providers' own pages on 2026-12-24:* Render and Koyeb keep no disk on their free plans, Railway's free credit does not cover a server that is always on, Google needs a billing account, and Oracle may take back idle machines. The data stays in one place, and the server goes on listening on loopback only. Cost: the Mac must be on and awake | Adds |
 | D18 | Phase 6.5 design-system reconciliation: unify ruled list rows on Section 5 (`< 640px` stacked with 12px gap, `>= 640px` right-aligned), tighten drawer/wizard motion to 180ms with `cubic-bezier(0.23, 1, 0.32, 1)`, sanction `terracotta` for `role="alert"` error messages, document `[` and `Cmd/Ctrl+S`, and enforce integer 4px spacing via `audit-ui` rule S14 | Removes the Section 3 vs Section 5 layout contradiction, keeps motion crisp under 200ms, aligns `DESIGN.md` with accessible alert contrast (`>= 5.12:1`), and prevents sub-grid half-steps | Refines `DESIGN.md` |
+| D19 | An item names its picture in `detail.picture`, which is absent when there is none. The SVG is loaded as text when its card comes up and put into the page | An `<img>` cannot use the theme's colour tokens. Leaving the field out keeps the hash of every other item, so a content update touches only items that gained a picture. Loading with the card, before the reveal, keeps the reveal instant. The files are ours and `content:check` allows only plain shapes in them, so putting them into the page is safe | Adds |
 
 ## 13. Known risks
 

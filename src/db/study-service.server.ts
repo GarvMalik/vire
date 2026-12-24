@@ -121,6 +121,7 @@ async function studyCard(conn: repo.Conn, scheduler: Scheduler, cardId: string, 
     stage: stageOf({ state: row.state, s90: scheduler.s90(card), successDays: row.successDays, firstRating: row.firstRating }),
     prompt: content.prompt,
     answer: content.answer,
+    picture: content.picture,
     intervals: { 1: next[1].dueAt - now, 2: next[2].dueAt - now, 3: next[3].dueAt - now, 4: next[4].dueAt - now },
   }
 }
