@@ -30,6 +30,14 @@ try: istumme-autossa | Istumme ___. | autossa | auto | We’re sitting in the ca
 no: autoon = That is ‘into the car’. *Istumme*, ‘we are sitting’, says where you are already.
 no: autolla = That is ‘by car’.
 rule: ‘In’ belongs to the inside group, and for being there it is the inessive *-ssa*: *autossa*.
+more: kirja-laukussa | Kirja on ___. | laukussa | laukku | The book is in the bag.
+no: laukkussa = The ending closes the syllable, so *kk* weakens to *k*.
+no: laukkuun = That is ‘into the bag’. *On* says where the book is already.
+rule: Being inside something is the inessive *-ssa*: *laukussa*.
+more: juna-asemalta | Juna lähtee ___. | asemalta | asema | The train leaves from the station.
+no: asemalla = That is ‘at the station’.
+no: asemasta = A station takes the surface group, as open places do.
+rule: ‘From’ a surface or an open place is the ablative *-lta*: *asemalta*.
 
 == The genitive: -n
 The genitive ends in *-n* in the singular. Only a possessive ending such as *-ni* pushes the *-n* out. It marks the owner or the whole that something belongs to, and it stands before the other noun: *talon ovi*. Many words that say where something is, such as *vieressä*, ‘next to’, and *takana*, ‘behind’, also take it. What can surprise is the stem. A *k*, *p* or *t* often weakens, and some words in *-i* change it to *e*. Words in *-nen* and *-e* have a stem of their own and a chapter of their own: *nainen : naisen*, *huone : huoneen*.
@@ -49,6 +57,12 @@ items: naapuri pankki katu suomi kenen
 try: opettajan-kirja | Tämä on ___ kirja. | opettajan | opettaja | This is the teacher’s book.
 no: opettajat = That is the *t*-plural, ‘the teachers’.
 rule: The owner stands before the other noun and ends in *-n*: *opettajan kirja*.
+more: lapsen-huone | Tämä on ___ huone. | lapsen | lapsi | This is the child’s room.
+no: lapset = That is the *t*-plural, ‘the children’.
+rule: Some words in *-i* have a stem in *-e*: *lapsi*, *lapsen*.
+more: talon-edessa | Auto on ___ edessä. | talon | talo | The car is in front of the house.
+no: talossa = That is ‘in the house’. *Edessä* takes the genitive.
+rule: *Edessä*, ‘in front of’, takes the genitive, as *vieressä* and *takana* do: *talon edessä*.
 
 == The t-plural
 To say ‘the houses’, put *-t* where the genitive has *-n*: *talon*, *talot*. This works for every noun and adjective, whatever happens in the stem. The *t*-plural means a whole set that is known or can be counted as one: *lapset*, ‘the children’. ‘Some children’ is a different form. A describing word takes the same ending as its noun, in the genitive and in the plural: *vanhan talon*, *vanhat talot*. In the standard language the verb is plural too.
@@ -63,6 +77,9 @@ rule: A known set takes *-t* where the genitive has *-n*: *kirjan*, *kirjat*.
 more: kaupat-auki | ___ ovat auki. | kaupat | kauppa | The shops are open.
 no: kauppat = *Pp* weakens to *p* before *-t*, as it does before *-n*: *kaupan*, *kaupat*.
 rule: Put *-t* where the genitive has *-n*, on the same weak stem: *kaupan*, *kaupat*.
+more: hotellit-taynna | Kaikki ___ ovat täynnä. | hotellit | hotelli | All the hotels are full.
+no: hotellin = That is the genitive. The plural has *-t* in the same place.
+rule: A word that keeps its *i* adds the ending to it: *hotellin*, *hotellit*.
 
 # naapuri | naapuri | word | noun | A1.1 | neighbour
 nuance: A person next door, and also a neighbouring country or school.

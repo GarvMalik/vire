@@ -11,7 +11,9 @@ import { buildQueue, gradedNotes, isBuried, type Queue, type QueueCard } from '.
 import { estimateMinutes, progress, type SessionPool } from '../lib/srs/session'
 import { stageOf, takesTypedAnswer } from '../lib/srs/stage'
 import { CardAnswer, CardPrompt, STUDY_MODES, type Track } from '../lib/shared/card'
-import { CauseInput, RetryInput, type CauseResult, type RetryResult } from '../lib/shared/remediation'
+import { ChapterBody } from '../lib/shared/content'
+import { CauseInput, RetryInput, type CauseResult, type RetryResult, type RuleHelp } from '../lib/shared/remediation'
+import type { Practice } from '../lib/shared/practice'
 import { DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { LEARN_AHEAD_MS, Settings } from '../lib/shared/scheduling'
@@ -422,7 +424,7 @@ export function chooseCause(db: Db, input: CauseInput, now: number): Promise<Res
         const replaced = await repo.logByAttempt(tx, replacementId)
         if (replaced) {
           if (cause !== 'slip' || !replaced.slip || replaced.cardId !== log.cardId || replaced.sessionId !== session.id) return badInput()
-          return ok({ session, attemptId: replacementId })
+          return ok({ session, attemptId: replacementId, cardId: log.cardId })
         }
         const card = await repo.getCard(tx, log.cardId)
         if (!card) return fail('not_found', 'That card is no longer there.')
@@ -430,7 +432,7 @@ export function chooseCause(db: Db, input: CauseInput, now: number): Promise<Res
         if (cause === 'gap' || !typed) {
           if (log.rolledBackAt !== null && !(await repo.remediationFor(tx, log.id))) return changedCard()
           await repo.saveRemediation(tx, log.id, { cause })
-          return ok({ session, attemptId })
+          return ok({ session, attemptId, cardId: log.cardId })
         }
         if (session.endedAt !== null || isStale(session, now)) return closedSession()
         if (card.deletedAt !== null || card.suspendedAt !== null || card.noteDeletedAt !== null)
@@ -460,12 +462,53 @@ export function chooseCause(db: Db, input: CauseInput, now: number): Promise<Res
         await repo.saveRemediation(tx, hard.id, { cause })
         const change = { lastActiveAt: now, pinnedCardId: null }
         await repo.updateSession(tx, session.id, change)
-        return ok({ session: { ...session, ...change }, attemptId: replacementId })
+        return ok({ session: { ...session, ...change }, attemptId: replacementId, cardId: log.cardId })
       }),
     )
     if (!outcome.ok) return outcome
-    return ok({ attemptId: outcome.data.attemptId, session: await view(db.orm, outcome.data.session, now) })
+    return ok({
+      attemptId: outcome.data.attemptId,
+      session: await view(db.orm, outcome.data.session, now),
+      // The cause is saved by now. Help that cannot be read is left out, and never looks like a failed save.
+      help: cause === 'gap' ? await ruleHelp(db.orm, outcome.data.cardId, now).catch(noHelp) : null,
+    })
   })
+}
+
+/** Misses are counted this far back, a drill is offered from so many cards, and holds so many sentences. */
+const RULE_WINDOW_MS = 14 * DAY_MS
+const DRILL_FROM = 3
+const DRILL_LENGTH = 5
+/** A card that comes up within this time is left for its own review. */
+const REST_MS = 7 * DAY_MS
+
+const noHelp = (error: unknown): null => {
+  console.error('rule help:', error instanceof Error ? error.name : 'unknown error')
+  return null
+}
+
+/** What helps with the rule of a missed card (R7.3.4): its section, a new sentence, and sometimes a drill. Reads only. */
+async function ruleHelp(conn: repo.Conn, cardId: string, now: number): Promise<RuleHelp | null> {
+  const card = await repo.getCard(conn, cardId)
+  const chapter = card && (await repo.chapterOfNote(conn, card.noteId))
+  if (!chapter) return null
+  const { sections } = readJson(ChapterBody, chapter.body)
+  const at = sections.findIndex((s) => s.items?.includes(chapter.item))
+  const section = sections[at]
+  if (!section) return null
+  const items = section.items ?? []
+  const misses = await repo.ruleMisses(conn, items, now - RULE_WINDOW_MS)
+  const resting = await repo.restingCards(conn, items.filter((key) => key !== chapter.item), now + REST_MS, DRILL_LENGTH)
+  // The sentences kept for this come first, and what may be known from the page comes after them.
+  const order = ['more', 'build', 'try']
+  const written = [...(section.exercises ?? [])].sort((a, b) => order.indexOf(a.kind) - order.indexOf(b.kind))
+  // Another one each time, so that a second mistake does not bring the same sentence.
+  const first = written.length > 0 ? Math.max(0, misses.length - 1) % written.length : 0
+  const pool: Practice[] = [...written.slice(first), ...written.slice(0, first)].map((exercise) => ({ exercise, cardId: null }))
+  for (const c of resting) pool.push({ cardId: c.id, exercise: { kind: 'more', slug: c.id, prompt: readJson(CardPrompt, c.prompt), answer: readJson(CardAnswer, c.answer) } })
+  const [next = null, ...rest] = pool
+  const often = new Set(misses.map((m) => m.cardId)).size >= DRILL_FROM
+  return { chapterId: chapter.id, section: at + 1, heading: section.heading, next, drill: often ? rest.slice(0, DRILL_LENGTH) : [] }
 }
 
 /** Checks a corrected answer. Null where there is no way to tell. */

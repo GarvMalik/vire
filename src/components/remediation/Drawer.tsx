@@ -2,10 +2,12 @@ import { Link } from '@tanstack/react-router'
 import { Check, X } from 'lucide-react'
 import { useEffect, useId, useRef, useState, type FormEvent, type RefObject } from 'react'
 import { PlayButtons } from '../audio/Play'
+import { PracticeRun } from '../finnish/PracticeRun'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { restDigits, SETTLE_MS } from '../keys/rest'
 import { Registers } from '../Registers'
 import { Note } from '../review/Answer'
+import type { RuleHelp } from '~/lib/shared/remediation'
 import { longInterval } from '../review/format'
 import { canOverride, type Cause, type Ready } from '../review/machine'
 import { Options } from '../review/Options'
@@ -22,6 +24,7 @@ export type DrawerActions = {
   chooseCause: (cause: Cause) => void
   correct: (text: string) => Promise<void>
   skip: () => void
+  readRule: () => void
   override: () => void
   edit: () => void
   suspend: () => void
@@ -70,7 +73,7 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
           restDigits()
           actions.chooseCause(choice[0])
         }
-      } else {
+      } else if (!miss.extra) {
         const option = state.options[command.grade - 1]
         if (option !== undefined) void actions.correct(option)
       }
@@ -91,9 +94,12 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
   }, [])
 
   const cause = miss?.cause ?? null
+  const extra = miss?.extra ?? false
   // Once the cause is known, focus goes on to the field, or to the rule where there is none.
   useEffect(() => {
     if (!cause) return
+    // From here on a digit answers the card, however long the save took.
+    restDigits()
     const target = field.current ?? rule.current
     target?.focus({ preventScroll: true })
     // The buttons under the field first, then the field itself, which matters more if both do not fit.
@@ -188,12 +194,32 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
               <Registers example={example} lang={card.track} />
             </div>
           )}
+          {miss.help && !failed && (
+            <p className="mt-3 type-body">
+              <Link
+                to="/finnish/$id"
+                params={{ id: miss.help.chapterId }}
+                hash={`section-${miss.help.section}`}
+                // Another tab leaves this one as it is.
+                onClick={(event) => !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && actions.readRule()}
+                className={BUTTON.quiet}
+              >
+                Read the rule: {miss.help.heading}
+              </Link>
+            </p>
+          )}
         </div>
       )}
 
-      {cause && !written && (
+      {cause && !written && !extra && (
         <div className="mt-6 border-t border-border pt-4">
           <Again state={state} field={field} busy={busy || failed} onAnswer={(text) => void actions.correct(text)} />
+        </div>
+      )}
+
+      {extra && miss.help && (
+        <div className="mt-6 border-t border-border pt-4">
+          <Extra help={miss.help} onEnd={actions.skip} />
         </div>
       )}
 
@@ -251,6 +277,34 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
         </div>
       </div>
     </dialog>
+  )
+}
+
+/** A new sentence with the same rule, and a few more where the rule was missed often (R7.3.4). */
+function Extra({ help, onEnd }: { help: RuleHelp; onEnd: () => void }) {
+  const [drilling, setDrilling] = useState(false)
+  const id = useId()
+  const end = { label: 'Next card', go: onEnd }
+  const top = useRef<HTMLElement>(null)
+  // The field has the focus by now. On a phone its sentence has to be in sight as well, and the button under it.
+  useEffect(() => {
+    top.current?.scrollIntoView({ block: 'start' })
+  }, [drilling])
+  return (
+    <section ref={top} aria-labelledby={id}>
+      <h3 id={id} className="mb-3 type-ui">
+        {drilling ? 'Practise this rule' : 'The same rule in a new sentence'}
+      </h3>
+      <PracticeRun key={drilling ? 'drill' : 'one'} chapterId={help.chapterId} items={drilling ? help.drill : help.next ? [help.next] : []} end={end} focus />
+      {help.drill.length > 0 && !drilling && (
+        <div className="mt-6 border-t border-border pt-4">
+          <p className="type-body">You missed several cards with this rule in the last two weeks.</p>
+          <Button variant="secondary" className="mt-3" onClick={() => setDrilling(true)}>
+            Practise this rule
+          </Button>
+        </div>
+      )}
+    </section>
   )
 }
 

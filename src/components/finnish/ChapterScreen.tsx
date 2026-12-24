@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router'
-import { useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import type { Example } from '~/lib/shared/card'
 import type { ChapterView } from '~/lib/shared/library'
 import { PlayButtons, PlayerProvider } from '../audio/Play'
@@ -60,6 +60,14 @@ function Chapter({ view, onChange, onItems }: { view: ChapterView; onChange: (vi
   const { body } = view
   const tree = decisionTable(view.key, body)
   const builds = body?.sections.flatMap((s) => s.exercises ?? []).filter((e) => e.kind === 'build').map((exercise) => ({ exercise, cardId: null })) ?? []
+
+  // A link to a section arrives before the chapter does.
+  useEffect(() => {
+    if (!/^#(section-\d+|build)$/.test(window.location.hash)) return
+    const target = document.getElementById(window.location.hash.slice(1))
+    target?.scrollIntoView()
+    target?.focus({ preventScroll: true })
+  }, [])
 
   return (
     <article>

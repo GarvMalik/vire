@@ -37,11 +37,13 @@ ex: Täällä ei ole hissiä. | Täällä ei oo hissii. | There’s no lift here
 items: yksi-asia ainetta monta ei-ole-siella onko-taalla
 
 build: metsassa-on-sienia | There are a lot of mushrooms in the forest. | metsä > metsässä + on + paljon + sieni > sieniä
+also: metsässä + on + sieniä + paljon
 no: sieni > sientä = *Paljon* takes the plural of things you can count: *sieniä*.
 no: sieni > sienet = That is a known set. After *paljon* the number is open.
 rule: The verb is *on* however many there are, and the number is open, so the word is in the plural partitive: *sieniä*.
-build: ei-ole-pankkia | There’s no bank here any more. | täällä + ei ole + enää + pankki > pankkia
-also: täällä + ei ole + pankkia + enää
+build: ei-ole-pankkia | There’s no bank here any more. | täällä + ei + ole + enää + pankki > pankkia
+also: täällä + ei + enää + ole + pankkia
+also: täällä + ei + ole + pankkia + enää
 rule: What is not there is in the partitive: *täällä ei ole pankkia*.
 more: lasissa-on-vetta | Lasissa on ___. | vettä | vesi | There’s water in the glass.
 no: vesi = The basic form is for one thing. Some of a substance is in the partitive.

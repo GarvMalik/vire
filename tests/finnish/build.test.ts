@@ -24,6 +24,11 @@ describe('R7.3.1 the sentence builder', () => {
     expect(per.map(({ key, n }) => `${key} ${n}`).sort()).toEqual(['fi.object.decision 6', 'fi.sentences.existential 6', 'fi.sentences.necessity 6', 'fi.sentences.possession 6', 'fi.sentences.tunneverbit 6'])
   })
 
+  it('R7.3.4 has at least three sentences in every section that explains an item', () => {
+    const thin = content.chapters.flatMap((c) => c.body.sections.filter((s) => s.items && (s.exercises ?? []).length < 3).map((s) => `${c.key}: ${s.heading}`))
+    expect(thin).toEqual([])
+  })
+
   it('R7.3.1 accepts every listed order of every sentence, with every accepted form, also without the analyser', () => {
     for (const build of builds) {
       for (const order of build.orders) expect(check(build, given(build, order)), sentenceOf(build, order)).toMatchObject({ right: true, knownOrder: true, otherwise: null })
@@ -85,7 +90,7 @@ describe('R7.3.3 the gaps to fill', () => {
   })
 
   it('R7.3.3 accept their own answers and refuse what is marked as wrong, with its reason', () => {
-    expect(gaps).toHaveLength(35)
+    expect(['try', 'more'].map((kind) => gaps.filter((e) => e.kind === kind).length)).toEqual([15, 44])
     for (const { slug, answer } of gaps) {
       for (const form of answer.accept) expect(checkAnswer(answer, form, analyzer).verdict, `${slug}: ${form}`).toBe('match')
       for (const { text, reason } of answer.reject) expect(checkAnswer(answer, text, analyzer), `${slug}: ${text}`).toMatchObject({ verdict: 'mismatch', reason })

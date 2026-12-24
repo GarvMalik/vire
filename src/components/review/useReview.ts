@@ -6,10 +6,13 @@ import type { AnswerCheck, GradeInput, StudyCard } from '~/lib/shared/study'
 import { call } from '../call'
 import { memoryApi } from '../memory-client'
 import { studyApi } from '../study-client'
-import { canGrade, canUndo, gradesItself, GRADE_WORDS, initialState, failedSave, leaveRule, reduce, unsaved, type Action, type Cause, type Failed, type Notice, type ReviewState, type Step } from './machine'
+import { canGrade, canPark, canResume, canUndo, gradesItself, GRADE_WORDS, initialState, failedSave, leaveRule, reduce, unsaved, type Action, type Cause, type Failed, type Notice, type Ready, type ReviewState, type Step } from './machine'
 
 /** An error after which it is not known whether the write happened, so the same thing can be sent again. */
 const unsure = (error: AppError) => error.code === 'unavailable' || error.code === 'internal'
+
+/** The panel that was open when the reader went to the rule, so that the way back leads to the same card (R7.3.4). */
+let parked: Ready | null = null
 
 /** `drill`: the confusion set of a contrast drill. Null for the day's session. */
 export function useReview(drill: string | null = null) {
@@ -31,7 +34,8 @@ export function useReview(drill: string | null = null) {
 
   const load = useCallback(async (notice?: Notice) => {
     const result = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
-    if (result.ok) dispatch(notice ? { type: 'loaded', view: result.data, notice } : { type: 'loaded', view: result.data })
+    if (result.ok && !notice && parked && canResume(parked, result.data)) dispatch({ type: 'resumed', kept: parked, view: result.data })
+    else if (result.ok) dispatch(notice ? { type: 'loaded', view: result.data, notice } : { type: 'loaded', view: result.data })
     else dispatch({ type: 'loadFailed', error: result.error })
   }, [drill])
 
@@ -41,6 +45,7 @@ export function useReview(drill: string | null = null) {
 
   // Updates `latest` at once as well, so that a second key press before the next render sees it.
   const apply = useCallback((action: Action) => {
+    parked = null
     latest.current = reduce(latest.current, action)
     dispatch(action)
   }, [])
@@ -163,7 +168,7 @@ export function useReview(drill: string | null = null) {
     if (step.kind === 'cause') {
       const result = await call(() => studyApi.chooseCause({ data: { sessionId, attemptId, cause: step.cause, replacementId: step.replacementId } }))
       if (result.ok) {
-        apply({ type: 'causeSaved', attemptId: result.data.attemptId, view: result.data.session })
+        apply({ type: 'causeSaved', attemptId: result.data.attemptId, view: result.data.session, help: result.data.help })
         return true
       }
       failure = result.error
@@ -337,7 +342,12 @@ export function useReview(drill: string | null = null) {
     swap,
     chooseCause: (cause: Cause) => step({ type: 'chooseCause', cause, replacementId: crypto.randomUUID() }),
     correct,
-    skip: () => step({ type: 'finish', retryText: null }),
+    /** Ends the step where it stands: the corrected answer, or the new sentence after it. */
+    skip: () => (latest.current.status === 'ready' && latest.current.miss?.extra ? apply({ type: 'next' }) : step({ type: 'finish', retryText: null })),
+    /** Keeps the panel for the way back from the rule. */
+    readRule: () => {
+      if (canPark(latest.current)) parked = latest.current
+    },
     override: () => step({ type: 'override' }),
     suspend: () => step({ type: 'suspend' }),
     retryStep: () => step({ type: 'retryStep' }),

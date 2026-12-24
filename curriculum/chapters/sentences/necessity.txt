@@ -24,10 +24,11 @@ also: hänen + täytyy + soittaa + tänään + lääkärille
 also: tänään + hänen + täytyy + soittaa + lääkärille
 also: lääkärille + hänen + täytyy + soittaa + tänään
 rule: The person is in the genitive, *hänen*, and the verb of necessity does not follow the person: *täytyy*.
-build: lasten-ei-tarvitse | The children don’t have to go to school tomorrow. | lapset > lasten / lapsien + ei tarvitse + mennä + kouluun + huomenna
-also: lasten + ei tarvitse + huomenna + mennä + kouluun
-also: lasten + ei tarvitse + mennä + huomenna + kouluun
-also: huomenna + lasten + ei tarvitse + mennä + kouluun
+build: lasten-ei-tarvitse | The children don’t have to go to school tomorrow. | lapset > lasten / lapsien + ei + tarvitse + mennä + kouluun + huomenna
+also: lasten + ei + huomenna + tarvitse + mennä + kouluun
+also: lasten + ei + tarvitse + huomenna + mennä + kouluun
+also: lasten + ei + tarvitse + mennä + huomenna + kouluun
+also: huomenna + lasten + ei + tarvitse + mennä + kouluun
 lemma: lasten = lapsi
 no: lapset > lapset = The person who has to do something is in the genitive, also when there are several.
 rule: ‘Don’t have to’ is *ei tarvitse*, and the persons are in the genitive: *lasten ei tarvitse*.
@@ -49,7 +50,7 @@ rule: The *-n* is on the person, *meidän*, and not on the object. After *täyty
 build: vieda-roskat | You have to take out the rubbish. (to one person) | sinun + täytyy + viedä + roska > roskat + ulos
 also: roskat + sinun + täytyy + viedä + ulos
 no: roska > roskan = One whole thing would stay bare here, and never has *-n*. Rubbish is taken out as a set, *roskat*.
-rule: Only the singular loses its ending. A known set of things has *-t* here as anywhere: *viedä roskat*.
+rule: Only a singular total object loses its *-n* here. A known set of things has *-t* here as anywhere: *viedä roskat*.
 
 == Past and perfect
 Only the verb of necessity changes: *täytyi*, *piti*, *oli pakko*, and in the perfect *on täytynyt*, *on pitänyt*, *on ollut pakko*. The person stays in the genitive.

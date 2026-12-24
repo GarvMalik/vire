@@ -32,7 +32,7 @@ Written on 2026-12-24 against `main` at `545d84b`. Nothing in this plan has been
 |---|---|
 | Sentences to build | 30, six for each of 5 chapters |
 | Prompts after a section | 15 |
-| Further sentences for mistakes | 20 |
+| Further sentences for mistakes | 44 (planned: 20; three in every section, so that a drill has something to ask) |
 | **New cards in your queue** | **0** |
 
 No Finnish speaker will have read these sentences. They get their own mark in the reading log and stand on the reading sheet, and the page says that they have not been read yet.

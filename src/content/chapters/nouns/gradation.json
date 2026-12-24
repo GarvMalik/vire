@@ -170,6 +170,48 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "odotan-portilla",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Odotan sinua ___.",
+              "cue": "portti",
+              "gloss": "I’ll wait for you at the gate."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "portilla",
+              "accept": [
+                "portilla"
+              ],
+              "reject": [
+                {
+                  "text": "porttilla",
+                  "reason": "The ending closes the syllable, so *tt* weakens to *t*."
+                }
+              ],
+              "lemma": "portti",
+              "features": {
+                "SIJAMUOTO": "ulkoolento",
+                "NUMBER": "singular"
+              },
+              "form": "*portti*, adessive",
+              "note": {
+                "text": "Type A: *tt* weakens to *t* before the *-lla* that closes the syllable: *portilla*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Odotan sinua portilla.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’ll wait for you at the gate."
+                }
+              ]
+            }
           }
         ]
       },
@@ -234,6 +276,94 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "The children are swimming in the pool."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "kuninkaan-kruunu",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ kruunu on museossa.",
+              "cue": "kuningas",
+              "gloss": "The king’s crown is in the museum."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kuninkaan",
+              "accept": [
+                "kuninkaan"
+              ],
+              "reject": [
+                {
+                  "text": "kuningaan",
+                  "reason": "The long vowel is right, but the strong grade comes back: *nk*."
+                }
+              ],
+              "lemma": "kuningas",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*kuningas*, genitive",
+              "note": {
+                "text": "*Kuningas* ends in *-as*, so it is type B: weak *ng* in the basic form, and strong *nk* before the ending, *kuninkaan*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kuninkaan kruunu on museossa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The king’s crown is in the museum."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "sateen-jalkeen",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Lähdemme ulos ___ jälkeen.",
+              "cue": "sade",
+              "gloss": "We’ll go out after the rain."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "sateen",
+              "accept": [
+                "sateen"
+              ],
+              "reject": [
+                {
+                  "text": "sadeen",
+                  "reason": "The long vowel is right, but the strong grade comes back: *t*."
+                },
+                {
+                  "text": "saden",
+                  "reason": "The stem before endings ends in a long vowel: *satee-*."
+                }
+              ],
+              "lemma": "sade",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*sade*, genitive",
+              "note": {
+                "text": "*Sade* ends in *-e* and is type B: weak *d* in the basic form, and strong *t* before the ending, *sateen*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Lähdemme ulos sateen jälkeen.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We’ll go out after the rain."
                 }
               ]
             }
@@ -305,6 +435,94 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "I’m leaving for Helsinki tomorrow."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "kahvia-kuppiin",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Kaadan kahvia ___.",
+              "cue": "kuppi",
+              "gloss": "I’m pouring coffee into the cup."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kuppiin",
+              "accept": [
+                "kuppiin"
+              ],
+              "reject": [
+                {
+                  "text": "kupiin",
+                  "reason": "The illative of a type A word keeps the strong grade: *pp*."
+                },
+                {
+                  "text": "kupissa",
+                  "reason": "That is ‘in the cup’. Pouring goes into it."
+                }
+              ],
+              "lemma": "kuppi",
+              "features": {
+                "SIJAMUOTO": "sisatulento",
+                "NUMBER": "singular"
+              },
+              "form": "*kuppi*, illative",
+              "note": {
+                "text": "The illative stays strong in type A: *kuppiin*, but *kupissa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kaadan kahvia kuppiin.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’m pouring coffee into the cup."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "puhdasta-vetta",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Juon ___ vettä.",
+              "cue": "puhdas",
+              "gloss": "I drink clean water."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "puhdasta",
+              "accept": [
+                "puhdasta"
+              ],
+              "reject": [
+                {
+                  "text": "puhtasta",
+                  "reason": "In type B the partitive singular keeps the weak grade: *d*."
+                }
+              ],
+              "lemma": "puhdas",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*puhdas*, partitive",
+              "note": {
+                "text": "In type B the partitive singular is weak: *puhdasta*, but *puhtaan*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Juon puhdasta vettä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I drink clean water."
                 }
               ]
             }

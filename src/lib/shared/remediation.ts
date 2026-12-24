@@ -2,6 +2,7 @@
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, Example, type Track } from './card'
 import { NoteCard } from './content'
+import type { Practice } from './practice'
 import type { SessionView } from './study'
 
 /** What went wrong, where the comparison can tell. `other`: it differs, but no rule explains it. */
@@ -41,7 +42,11 @@ export const RetryInput = z.object({
 export type RetryInput = z.infer<typeof RetryInput>
 /** `ok` is null when the answer cannot be checked, as with cards the user grades by comparing. */
 export type RetryResult = { ok: boolean | null; reason: string | null }
-export type CauseResult = { attemptId: string; session: SessionView }
+
+/** The section that explains the rule of a missed card. `drill` is empty unless several of its cards were missed. */
+export type RuleHelp = { chapterId: string; section: number; heading: string; next: Practice | null; drill: Practice[] }
+/** `help`: only after a gap in the rule, and only where the course says which section explains the card. */
+export type CauseResult = { attemptId: string; session: SessionView; help: RuleHelp | null }
 
 export type LeechView = {
   cardId: string

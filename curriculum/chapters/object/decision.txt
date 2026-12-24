@@ -21,13 +21,14 @@ also: emme + vielä + myy + asuntoa
 also: emme + myy + vielä + asuntoa
 also: vielä + emme + myy + asuntoa
 also: asuntoa + emme + myy + vielä
+also: asuntoa + emme + vielä + myy
 no: asunto > asunnon = The sentence is negative, so the matter ends at step 1.
 rule: *Emme* makes the clause negative. That is step 1, and the object is in the partitive: *asuntoa*.
 build: odotan-ystavaa | I’m waiting for a friend at the station. | odotan + ystävä > ystävää / ystävääni + asemalla
 also: odotan + asemalla + ystävää
 also: asemalla + odotan + ystävää
 also: ystävää + odotan + asemalla
-no: ystävä > ystävän = That is the total object, and *odottaa* does not take one: waiting reaches no result.
+no: ystävä > ystävän = That is the total object. Waiting alone reaches no result, and nothing here adds one.
 rule: *Odottaa* is a partitive verb. That is step 2, so the object is *ystävää*.
 more: en-loyda-puhelinta | En löydä ___. | puhelinta / puhelintani | puhelin | I can’t find my phone.
 no: puhelimen = That would be the total object, and this sentence is negative.
@@ -50,7 +51,7 @@ also: sohvan alta + löysin + avaimen
 also: löysin + sohvan alta + avaimen
 also: avaimen + löysin + sohvan alta
 no: avain > avainta = The key was found, so there is a whole result, and the object is total.
-rule: Not negative, not a partitive verb, not unfinished: step 4. A singular total object ends in *-n*, *avaimen*.
+rule: Not negative, not a partitive verb, not unfinished: step 4. In a statement such as this a singular total object ends in *-n*: *avaimen*.
 build: kutsuin-heidat | I invited them to the party. | kutsuin + he > heidät + juhliin
 also: juhliin + kutsuin + heidät
 also: heidät + kutsuin + juhliin
@@ -68,6 +69,7 @@ items: ongoing
 build: katsoin-elokuvaa | I watched the film for only an hour. | katsoin + elokuva > elokuvaa + vain tunnin
 also: elokuvaa + katsoin + vain tunnin
 also: katsoin + vain tunnin + elokuvaa
+also: vain tunnin + katsoin + elokuvaa
 no: elokuva > elokuvan = That says that you saw it to the end. An hour of it is not the whole.
 rule: *Vain tunnin* says how long it went on, not that it was finished. So the object is in the partitive: *elokuvaa*.
 build: soin-keiton | I finished the soup in ten minutes. | söin + keitto > keiton + kymmenessä minuutissa
@@ -76,7 +78,7 @@ also: kymmenessä minuutissa + söin + keiton
 no: keitto > keittoa = That says that you ate some soup. *Kymmenessä minuutissa* says how long it took to finish.
 rule: *Kymmenessä minuutissa* tells how long it took to reach the end. The soup is gone, so the object is total: *keiton*.
 more: rakennamme-taloa | Rakennamme ___, ja se valmistuu ensi vuonna. | taloa | talo | We are building a house, and it will be finished next year.
-no: talon = That would mean that the house gets built as a whole. The rest of the sentence says that the work is still going on.
+no: talon = That says ‘we will build a house’, as one whole job. The English says that the work is going on now.
 rule: The house is not ready yet. An unfinished action takes the partitive: *rakennamme taloa*.
 
 # negation | auto | concept | - | A2.1 | Step 1: negative clause

@@ -83,6 +83,7 @@ WHEN the user presses Again or submits a wrong typed answer, the study view SHAL
 - The step can be skipped, and the skip is recorded. **Changed:** the brief makes it compulsory; without a way out, a faulty card would block the session.
 - A slip on a card without a typed answer is recorded and leaves the grade as it is.
 - With no rule note on the card, the drawer shows the chapter's note, or only the comparison. It never calls a model during study.
+- **Added on 2026-12-24 (R7.3.4):** after a gap in the rule, where the chapter names the section that explains the item, the drawer links to it, and the way back leads to the same card. After the corrected answer comes a new sentence with the same rule, never the card itself. When 3 or more different cards of the section were missed in the last 14 days, in the current study epoch, not undone and not called slips, it offers up to 5 sentences. A card is used for this only if its item rests for at least 7 more days. None of it is a review or is stored.
 
 ### REQ-008 Leeches (event)
 WHEN a card has at least 5 misses and an `S90` under 21 days, the scheduler SHALL tag it as a leech, and the app SHALL offer the reformulation wizard at the end of the session or from Memory.
@@ -341,7 +342,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-003, 013 | T4.5, T4.6 | unit, e2e |
 | REQ-005 | T4.1 | unit, e2e (b) |
 | REQ-006 | T2.6, T4.2 | unit, e2e: answer absent from page and accessibility tree |
-| REQ-007 | T4.3 | unit, e2e (c) |
+| REQ-007 | T4.3, Phase 7.3 | unit, also `rule-help` and `drawer`; e2e (c) |
 | REQ-008 | T2.4, T4.4 | unit, e2e (c) |
 | REQ-009, 016 | T3.6 | unit with mock model, e2e (a), hostile text fixtures |
 | REQ-010 | T3.1 | unit, content check |
@@ -357,7 +358,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-022, 026 | T3.2 to T3.5, T3.10, Phase 7.2 | content check, content sync test, unit `reading-log`, `filters` |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-034 | Phase 7.2 | unit `compose`, `validate-finnish`, e2e `conversations.spec.ts` |
-| REQ-035 | Phase 7.3 | unit `build`, `exercise`, `practice-words`, `compose`, `validate-finnish`; e2e `builder.spec.ts` |
+| REQ-035 | Phase 7.3 | unit `build`, `exercise`, `practice-words`, `compose`, `validate-finnish`; e2e `builder.spec.ts`, `try-it.spec.ts` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |

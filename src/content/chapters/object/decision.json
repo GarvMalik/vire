@@ -136,6 +136,12 @@
                 0,
                 1,
                 3
+              ],
+              [
+                2,
+                0,
+                3,
+                1
               ]
             ],
             "rule": {
@@ -162,7 +168,7 @@
                   "reject": [
                     {
                       "text": "ystävän",
-                      "reason": "That is the total object, and *odottaa* does not take one: waiting reaches no result."
+                      "reason": "That is the total object. Waiting alone reaches no result, and nothing here adds one."
                     }
                   ],
                   "lemma": "ystävä",
@@ -375,7 +381,7 @@
               ]
             ],
             "rule": {
-              "text": "Not negative, not a partitive verb, not unfinished: step 4. A singular total object ends in *-n*, *avaimen*.",
+              "text": "Not negative, not a partitive verb, not unfinished: step 4. In a statement such as this a singular total object ends in *-n*: *avaimen*.",
               "contrast": null
             }
           },
@@ -542,6 +548,11 @@
                 0,
                 2,
                 1
+              ],
+              [
+                2,
+                0,
+                1
               ]
             ],
             "rule": {
@@ -623,7 +634,7 @@
               "reject": [
                 {
                   "text": "talon",
-                  "reason": "That would mean that the house gets built as a whole. The rest of the sentence says that the work is still going on."
+                  "reason": "That says ‘we will build a house’, as one whole job. The English says that the work is going on now."
                 }
               ],
               "lemma": "talo",

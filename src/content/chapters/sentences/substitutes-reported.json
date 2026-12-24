@@ -127,6 +127,94 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "syomalla-kotona",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Säästän rahaa ___ kotona.",
+              "cue": "syödä",
+              "gloss": "I save money by eating at home."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "syömällä",
+              "accept": [
+                "syömällä"
+              ],
+              "reject": [
+                {
+                  "text": "syömättä",
+                  "reason": "That is ‘without eating’."
+                },
+                {
+                  "text": "syöden",
+                  "reason": "That paints the manner. How the money is saved is a method."
+                }
+              ],
+              "lemma": "syödä",
+              "features": {
+                "MOOD": "MA-infinitive",
+                "SIJAMUOTO": "ulkoolento"
+              },
+              "form": "*syödä*, MA-infinitive, adessive",
+              "note": {
+                "text": "A method, ‘by doing’, is *-malla* or *-mällä* on the stem: *syömällä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Säästän rahaa syömällä kotona.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I save money by eating at home."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "lukitsematta-ovea",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Hän meni nukkumaan ___ ovea.",
+              "cue": "lukita",
+              "gloss": "He or she went to bed without locking the door."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "lukitsematta",
+              "accept": [
+                "lukitsematta"
+              ],
+              "reject": [
+                {
+                  "text": "lukitsemalla",
+                  "reason": "That is ‘by locking’."
+                }
+              ],
+              "lemma": "lukita",
+              "features": {
+                "MOOD": "MA-infinitive",
+                "SIJAMUOTO": "vajanto"
+              },
+              "form": "*lukita*, MA-infinitive, abessive",
+              "note": {
+                "text": "‘Without doing’ is *-matta* or *-mättä*, and its object is in the partitive: *lukitsematta ovea*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Hän meni nukkumaan lukitsematta ovea.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "He or she went to bed without locking the door."
+                }
+              ]
+            }
           }
         ]
       },
@@ -235,6 +323,101 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "bussin-lahteneen",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Luulin bussin jo ___.",
+              "cue": "lähteä",
+              "gloss": "I thought the bus had already left."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "lähteneen",
+              "accept": [
+                "lähteneen"
+              ],
+              "reject": [
+                {
+                  "text": "lähtevän",
+                  "reason": "That is ‘was leaving’ or ‘would leave’. *Jo* says that it had happened."
+                },
+                {
+                  "text": "lähteneensä",
+                  "reason": "The suffix is for someone who reports on himself or herself. The bus is someone else’s subject, *bussin*."
+                }
+              ],
+              "lemma": "lähtenyt",
+              "features": {
+                "PARTICIPLE": "past_active",
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*lähtenyt*, participle, genitive",
+              "note": {
+                "text": "What happened before is *-neen*. The bus is not the one who thought, so it is in the genitive and there is no suffix.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Luulin bussin jo lähteneen.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I thought the bus had already left."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "uskon-ehtivani",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Uskon ___ ajoissa.",
+              "cue": "ehtiä",
+              "gloss": "I believe I’ll make it in time."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "ehtiväni",
+              "accept": [
+                "ehtiväni"
+              ],
+              "reject": [
+                {
+                  "text": "ehtineeni",
+                  "reason": "That is ‘that I made it’. The arriving is still to come."
+                },
+                {
+                  "text": "ehtivän",
+                  "reason": "Without the suffix the report is about someone else, who would be in the genitive."
+                }
+              ],
+              "lemma": "ehtivä",
+              "features": {
+                "PARTICIPLE": "present_active",
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "singular",
+                "POSSESSIVE": "1s"
+              },
+              "form": "*ehtivä*, participle, basic form, possessive",
+              "note": {
+                "text": "It is still to come, so *-va-* or *-vä-*, and I report on myself, so the suffix *-ni*: *ehtiväni*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Uskon ehtiväni ajoissa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I believe I’ll make it in time."
+                }
+              ]
+            }
           }
         ]
       },
@@ -301,6 +484,101 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "They promised that they wouldn’t be late."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "ruoka-ettei",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Äiti sanoi, ___ ruoka ole vielä valmis.",
+              "cue": "että + ei",
+              "gloss": "Mum said that the food wasn’t ready yet."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "ettei",
+              "accept": [
+                "ettei",
+                "että ei"
+              ],
+              "reject": [
+                {
+                  "text": "etteivät",
+                  "reason": "That is for several. *Ruoka* is one."
+                },
+                {
+                  "text": "että",
+                  "reason": "This leaves out the negative, and *ole* needs one."
+                }
+              ],
+              "lemma": "ettei",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular"
+              },
+              "form": "*ettei*, he or she",
+              "note": {
+                "text": "The reported forms cannot be negated, so the clause stays: *että* and *ei* join into *ettei*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Äiti sanoi, ettei ruoka ole vielä valmis.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "Mum said that the food wasn’t ready yet."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "tiedatko-onko",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "En tiedä, ___ hän tulossa.",
+              "cue": "olla",
+              "gloss": "I don’t know whether he or she is coming."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "onko",
+              "accept": [
+                "onko"
+              ],
+              "reject": [
+                {
+                  "text": "olevan",
+                  "reason": "The reported forms do not carry a question."
+                },
+                {
+                  "text": "on",
+                  "reason": "A question inside a sentence keeps its *-ko*."
+                }
+              ],
+              "lemma": "olla",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular",
+                "TENSE": "present_simple",
+                "KYSYMYSLIITE": "true"
+              },
+              "form": "*olla*, he or she, present",
+              "note": {
+                "text": "A question stays a clause of its own, with *-ko* on the verb: *onko hän tulossa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "En tiedä, onko hän tulossa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I don’t know whether he or she is coming."
                 }
               ]
             }

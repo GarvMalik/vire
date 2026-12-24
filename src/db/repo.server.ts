@@ -577,6 +577,44 @@ export async function saveRemediation(
   else await conn.insert(t.remediations).values({ ...change, id: uuidv7(), reviewLogId })
 }
 
+/** The supplied chapter an item belongs to, with its text. */
+export async function chapterOfNote(conn: Conn, noteId: string): Promise<{ id: string; body: string; item: string } | undefined> {
+  const rows = await conn.all<{ id: string; body: string; item: string }>(sql`
+    SELECT c.id, c.body, n.content_key AS item
+    FROM notes n JOIN collection_notes cn ON cn.note_id = n.id JOIN collections c ON c.id = cn.collection_id
+    WHERE n.id = ${noteId} AND n.content_key IS NOT NULL AND c.kind = 'chapter' AND c.content_key IS NOT NULL AND c.body IS NOT NULL
+    ORDER BY c.position, c.id LIMIT 1
+  `)
+  return rows[0]
+}
+
+/** The misses of these items since a moment, in the active epoch: no undone grades, and nothing called a slip. */
+export async function ruleMisses(conn: Conn, items: readonly string[], since: number): Promise<{ cardId: string }[]> {
+  const epochId = await activeEpochId(conn)
+  return conn.all(sql`
+    SELECT l.card_id AS cardId
+    FROM review_logs l JOIN cards c ON c.id = l.card_id JOIN notes n ON n.id = c.note_id
+    WHERE n.content_key IN (SELECT value FROM json_each(${JSON.stringify(items)})) AND l.epoch_id = ${epochId}
+      AND l.rating = 1 AND l.rolled_back_at IS NULL AND l.reviewed_at >= ${since}
+      AND NOT EXISTS (SELECT 1 FROM remediations r WHERE r.review_log_id = l.id AND r.cause = 'slip')
+  `)
+}
+
+/** Typed cards of these items that rest until after `until`, with every other card of their item. Furthest away first. */
+export async function restingCards(conn: Conn, items: readonly string[], until: number, limit: number): Promise<{ id: string; prompt: string; answer: string }[]> {
+  return conn.all(sql`
+    SELECT c.id, c.prompt, c.answer
+    FROM cards c JOIN notes n ON n.id = c.note_id
+    WHERE n.content_key IN (SELECT value FROM json_each(${JSON.stringify(items)})) AND n.deleted_at IS NULL
+      AND c.mode = 'typed' AND c.suspended_at IS NULL AND c.deleted_at IS NULL
+      AND json_extract(c.prompt, '$.options') IS NULL AND instr(json_extract(c.prompt, '$.text'), '___') > 0
+      AND NOT EXISTS (
+        SELECT 1 FROM cards s WHERE s.note_id = c.note_id AND s.suspended_at IS NULL AND s.deleted_at IS NULL AND (s.state <> 2 OR s.due_at <= ${until})
+      )
+    ORDER BY c.due_at DESC, c.id LIMIT ${limit}
+  `)
+}
+
 /** Cards flagged as leeches that the study view could show: suspending one deals with it. */
 export async function leechIds(conn: Conn): Promise<string[]> {
   const rows = await conn.all<{ id: string }>(sql`

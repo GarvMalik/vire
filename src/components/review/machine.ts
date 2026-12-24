@@ -1,6 +1,6 @@
 /** The review view's state. Pure, so that every path through a grade can be tested. */
 import type { AppError } from '~/lib/shared/result'
-import type { CauseInput } from '~/lib/shared/remediation'
+import type { CauseInput, RuleHelp } from '~/lib/shared/remediation'
 import { LEARN_AHEAD_MS, type Grade } from '~/lib/shared/scheduling'
 import type { AnswerCheck, GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
 import { shuffled } from './choices'
@@ -45,6 +45,10 @@ export type Miss = {
   asking: boolean
   /** A corrected answer being checked, or what was found wrong with the last one. */
   retry: { status: 'checking' } | { status: 'mismatch'; reason: string | null } | null
+  /** The section that explains the rule, and sentences to practise it. Null after a slip, and where the course does not say. */
+  help: RuleHelp | null
+  /** The corrected answer is saved, and a new sentence with the same rule is on screen (R7.3.4). */
+  extra: boolean
 }
 
 /** A grade given while the previous one was still being saved. It is for this card at this version only. */
@@ -84,12 +88,14 @@ export type Action =
   | { type: 'reveal' }
   | { type: 'submit'; text: string; how?: Typed['how'] }
   | { type: 'chooseCause'; cause: Cause; replacementId: string }
-  | { type: 'causeSaved'; attemptId: string; view: SessionView }
+  | { type: 'causeSaved'; attemptId: string; view: SessionView; help: RuleHelp | null }
   | { type: 'retryChecking' }
   | { type: 'retryChecked'; reason: string | null }
   | { type: 'retryUnchecked'; message: string }
   | { type: 'finish'; retryText: string | null }
   | { type: 'finished' }
+  | { type: 'next' }
+  | { type: 'resumed'; kept: Ready; view: SessionView }
   | { type: 'override' }
   | { type: 'overridden'; view: SessionView }
   | { type: 'suspend' }
@@ -194,6 +200,15 @@ export function canOverride(state: ReviewState): boolean {
   return state.typed?.check?.verdict === 'mismatch'
 }
 
+/** The panel can be left for the rule and come back as it was: nothing is on its way, and nothing failed. */
+export function canPark(state: ReviewState): state is Ready {
+  return state.status === 'ready' && state.miss !== null && !state.miss.saving && !state.miss.failed && state.miss.retry?.status !== 'checking' && !state.undo
+}
+
+/** What was left for the rule is still the newest thing in the same session. */
+export const canResume = (kept: Ready, view: SessionView): boolean =>
+  kept.view.sessionId === view.sessionId && kept.miss !== null && kept.miss.attemptId === view.lastAttemptId
+
 const stepping = (miss: Miss | null): miss is Miss => miss !== null && miss.saving === null
 
 /** The drawer closes and the next card comes, with the line that says what was saved. */
@@ -207,6 +222,7 @@ function moveOn(state: Ready): Ready {
 export function reduce(state: ReviewState, action: Action): ReviewState {
   if (action.type === 'load') return { status: 'loading' }
   if (action.type === 'loaded') return present(action.view, state.status === 'ready' ? state.turn + 1 : 1, action.notice ?? null)
+  if (action.type === 'resumed') return { ...action.kept, view: action.view, turn: state.status === 'ready' ? state.turn + 1 : 1 }
   if (action.type === 'loadFailed') return { status: 'error', message: action.error.message }
   if (state.status !== 'ready') return state
 
@@ -263,7 +279,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
     case 'gradeSaved': {
       if (state.pending?.input.attemptId !== action.attemptId) return state
       if (state.pending.drawer) {
-        const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null }
+        const miss: Miss = { attemptId: action.attemptId, cause: null, changed: false, saving: null, failed: null, error: null, asking: false, retry: null, help: null, extra: false }
         return { ...state, view: action.view, card: raised(state.card, 1), pending: null, queued: null, notice: null, miss }
       }
       const shown = state.card
@@ -309,7 +325,7 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       if (!state.miss || step?.kind !== 'cause') return state
       const changed = action.attemptId !== state.miss.attemptId
       // A slip takes the Again back and saves a Hard: two changes of the card.
-      return { ...state, view: action.view, card: raised(state.card, changed ? 2 : 0), miss: { ...state.miss, attemptId: action.attemptId, cause: step.cause, changed, saving: null } }
+      return { ...state, view: action.view, card: raised(state.card, changed ? 2 : 0), miss: { ...state.miss, attemptId: action.attemptId, cause: step.cause, changed, saving: null, help: action.help } }
     }
 
     case 'retryChecking':
@@ -325,11 +341,18 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       return { ...state, miss: { ...state.miss, retry: null, error: action.message } }
 
     case 'finish':
-      if (!stepping(state.miss) || state.miss.failed || state.undo) return state
+      if (!stepping(state.miss) || state.miss.extra || state.miss.failed || state.undo) return state
       return { ...state, miss: { ...state.miss, saving: { kind: 'finish', retryText: action.retryText }, error: null } }
 
     case 'finished':
-      return state.miss?.saving?.kind === 'finish' ? moveOn(state) : state
+      if (!state.miss || state.miss.saving?.kind !== 'finish') return state
+      // A skipped step is skipped whole.
+      if (state.miss.saving.retryText === null || !state.miss.help?.next) return moveOn(state)
+      return { ...state, miss: { ...state.miss, saving: null, retry: null, extra: true } }
+
+    // The new sentence is not saved anywhere, so nothing has to be sent.
+    case 'next':
+      return stepping(state.miss) && state.miss.extra && !state.miss.failed && !state.undo ? moveOn(state) : state
 
     case 'override':
       if (!canOverride(state) || !state.miss) return state

@@ -1,4 +1,6 @@
 /** Journey (c), REQ-007 and REQ-008: a wrong answer, the drawer, the way on and every way back, then a card that keeps slipping. */
+import { join } from 'node:path'
+import { DatabaseSync } from 'node:sqlite'
 import type { Page } from '@playwright/test'
 import { clean } from './clean'
 import { answer, answerWith, asked, choices, DAY, drawer, drawerField, expect, field, finished, grades, gradeSaved, gotoReady, isGrade, logs, openReview, PICKED, pressUntil, prompt, query, reveal, schedule, skip, start, test, undoButton, type App, type Card } from './helpers'
@@ -351,3 +353,134 @@ for (const [name, key, said] of [
     await expect(drawer(page)).toBeVisible()
     expect(query<{ n: number }>(app.dir, "SELECT count(*) AS n FROM cards WHERE answer LIKE '%My own rule about tables.%'")[0]?.n).toBe(1)
   })
+
+test.describe('R7.3.4 after a gap in the rule', () => {
+  const TITLE = 'Total or partitive: the four-step decision'
+  type Rule = { sections?: { heading: string; items?: string[] }[] }
+  /** The section that explains the card on screen, from the database. */
+  const sectionOf = (app: App, note: string) => {
+    const { body, item } = query<{ body: string; item: string }>(app.dir, `SELECT o.body, n.content_key AS item FROM notes n JOIN collection_notes c ON c.note_id = n.id JOIN collections o ON o.id = c.collection_id WHERE n.id = '${note}'`)[0]!
+    const { sections = [] } = JSON.parse(body) as Rule
+    const at = sections.findIndex((s) => s.items?.includes(item))
+    return { at: at + 1, heading: sections[at]?.heading ?? '' }
+  }
+  /** Only the typed cards of the chapter, so that each can be answered wrong. */
+  async function decision(part: (choice: { chapters: string[] }) => Promise<App>): Promise<App> {
+    const app = await part({ chapters: ['fi.object.decision'] })
+    start(app, TITLE)
+    const db = new DatabaseSync(join(app.dir, 'vire.db'))
+    db.exec(`UPDATE cards SET suspended_at = 1 WHERE mode <> 'typed' OR json_extract(prompt, '$.options') IS NOT NULL`)
+    db.close()
+    return app
+  }
+  async function unsure(page: Page, app: App) {
+    const card = await asked(page, app)
+    await answerWith(page, 'xyz')
+    await expect(drawer(page)).toBeVisible()
+    await pressUntil(page, '2', () => expect(drawerField(page)).toBeVisible({ timeout: 100 }))
+    return card
+  }
+  const extra = (page: Page) => drawer(page).getByRole('region', { name: /^(The same rule in a new sentence|Practise this rule)$/ })
+
+  test('R7.3.4 the same answer once more, then a new sentence of that rule, by keyboard, and nothing about it is kept', async ({ page, part }) => {
+    const app = await decision(part)
+    await openReview(page, app.url)
+    const card = await unsure(page, app)
+    await expect(extra(page)).toHaveCount(0)
+    await drawerField(page).fill(card.accept[0]!)
+    await page.keyboard.press('Enter')
+    await expect(extra(page)).toBeVisible()
+    await expect(extra(page).getByRole('textbox')).toBeFocused()
+    const before = { cards: schedule(app.dir), logs: logs(app.dir), steps: steps(app) }
+    expect(before.steps).toEqual([{ cause: 'gap', kind: before.steps[0]?.kind ?? null, retry: card.accept[0], ok: 1, skipped: 0, rating: 1, slip: 0, undone: 0 }])
+    await page.keyboard.type('xyz')
+    await page.keyboard.press('Enter')
+    await expect(extra(page).getByRole('status')).toContainText('xyz is not the form that fits here.')
+    await extra(page).getByRole('button', { name: 'Show answer' }).press('Enter')
+    await extra(page).getByRole('button', { name: 'Next card' }).press('Enter')
+    await expect(drawer(page)).toHaveCount(0)
+    await expect(prompt(page)).toBeVisible()
+    expect((await asked(page, app)).id).not.toBe(card.id)
+    expect({ cards: schedule(app.dir), logs: logs(app.dir), steps: steps(app) }).toEqual(before)
+
+    // Escape leaves the new sentence out.
+    const second = await unsure(page, app)
+    await drawerField(page).fill(second.accept[0]!)
+    await page.keyboard.press('Enter')
+    await expect(extra(page)).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(drawer(page)).toHaveCount(0)
+  })
+
+  test('R7.3.4 REQ-017 on a phone the new sentence, its field and its button are in view', async ({ page, part }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    const app = await decision(part)
+    await openReview(page, app.url)
+    const card = await unsure(page, app)
+    await drawerField(page).fill(card.accept[0]!)
+    await page.keyboard.press('Enter')
+    for (const part of [extra(page).getByRole('heading'), extra(page).getByRole('textbox'), extra(page).getByRole('button', { name: 'Check' })]) await expect(part).toBeInViewport({ ratio: 1 })
+  })
+
+  test('R7.3.4 the link opens the section that explains the card, and the way back leads to the same card', async ({ page, part }) => {
+    const app = await decision(part)
+    await openReview(page, app.url)
+    const card = await unsure(page, app)
+    const section = sectionOf(app, card.note)
+    await drawer(page).getByRole('link', { name: `Read the rule: ${section.heading}` }).click()
+    await expect(page).toHaveURL(new RegExp(`/finnish/[^/]+#section-${section.at}$`))
+    const heading = page.getByRole('heading', { name: section.heading })
+    await expect(heading).toBeFocused()
+    await expect(heading).toBeInViewport()
+    await page.getByRole('link', { name: 'Back', exact: true }).click()
+    await expect(drawer(page)).toBeVisible()
+    await expect(drawer(page).getByRole('region', { name: 'What was expected' })).toContainText('xyz')
+    await expect(cause(page).getByRole('button', { name: GAP })).toHaveAttribute('aria-pressed', 'true')
+    // It works on from where it was, and undo still means this card.
+    await page.keyboard.press('ControlOrMeta+Z')
+    await expect(drawer(page)).toHaveCount(0)
+    expect((await asked(page, app)).id).toBe(card.id)
+    expect(logs(app.dir).map((l) => l.undone)).toEqual([1])
+  })
+
+  for (const colorScheme of ['light', 'dark'] as const) {
+    test(`R7.3.4 REQ-025 a third card with the same rule brings the offer to practise, and it is clean: ${colorScheme}`, async ({ page, part }) => {
+      test.setTimeout(60_000)
+      await page.emulateMedia({ colorScheme })
+      const app = await decision(part)
+      // The cards of one section only.
+      const all = query<{ note: string }>(app.dir, 'SELECT DISTINCT note_id AS note FROM cards WHERE suspended_at IS NULL')
+      const kept = all.filter(({ note }) => sectionOf(app, note).at === 1).map(({ note }) => `'${note}'`)
+      expect(kept.length).toBeGreaterThanOrEqual(3)
+      const db = new DatabaseSync(join(app.dir, 'vire.db'))
+      db.exec(`UPDATE cards SET suspended_at = 1 WHERE note_id NOT IN (${kept.join()})`)
+      db.close()
+      await openReview(page, app.url)
+      const seen = new Set<string>()
+      while (seen.size < 3) {
+        const card = await unsure(page, app)
+        seen.add(card.id)
+        await drawerField(page).fill(card.accept[0]!)
+        await page.keyboard.press('Enter')
+        await expect(extra(page)).toBeVisible()
+        const offer = extra(page).getByRole('button', { name: 'Practise this rule' })
+        await expect(offer).toHaveCount(seen.size < 3 ? 0 : 1)
+        if (seen.size < 3) await page.keyboard.press('Escape')
+      }
+      await clean(page, 'the new sentence with the offer')
+      await extra(page).getByRole('button', { name: 'Practise this rule' }).click()
+      await expect(extra(page)).toContainText(/1 of [2-5]\./)
+      await clean(page, 'practising the rule')
+      const saved = { cards: schedule(app.dir), logs: logs(app.dir) }
+      for (let i = 0; i < 5; i++) {
+        await extra(page).getByRole('button', { name: 'Show answer' }).click()
+        const next = extra(page).getByRole('button', { name: /^Next (sentence|card)$/ })
+        const last = (await next.innerText()) === 'Next card'
+        await next.click()
+        if (last) break
+      }
+      await expect(drawer(page)).toHaveCount(0)
+      expect({ cards: schedule(app.dir), logs: logs(app.dir) }).toEqual(saved)
+    })
+  }
+})

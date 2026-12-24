@@ -191,6 +191,98 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "kirja-laukussa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Kirja on ___.",
+              "cue": "laukku",
+              "gloss": "The book is in the bag."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "laukussa",
+              "accept": [
+                "laukussa"
+              ],
+              "reject": [
+                {
+                  "text": "laukkussa",
+                  "reason": "The ending closes the syllable, so *kk* weakens to *k*."
+                },
+                {
+                  "text": "laukkuun",
+                  "reason": "That is ‘into the bag’. *On* says where the book is already."
+                }
+              ],
+              "lemma": "laukku",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "singular"
+              },
+              "form": "*laukku*, inessive",
+              "note": {
+                "text": "Being inside something is the inessive *-ssa*: *laukussa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kirja on laukussa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The book is in the bag."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "juna-asemalta",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Juna lähtee ___.",
+              "cue": "asema",
+              "gloss": "The train leaves from the station."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "asemalta",
+              "accept": [
+                "asemalta"
+              ],
+              "reject": [
+                {
+                  "text": "asemalla",
+                  "reason": "That is ‘at the station’."
+                },
+                {
+                  "text": "asemasta",
+                  "reason": "A station takes the surface group, as open places do."
+                }
+              ],
+              "lemma": "asema",
+              "features": {
+                "SIJAMUOTO": "ulkoeronto",
+                "NUMBER": "singular"
+              },
+              "form": "*asema*, ablative",
+              "note": {
+                "text": "‘From’ a surface or an open place is the ablative *-lta*: *asemalta*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Juna lähtee asemalta.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The train leaves from the station."
+                }
+              ]
+            }
           }
         ]
       },
@@ -325,6 +417,90 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "lapsen-huone",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Tämä on ___ huone.",
+              "cue": "lapsi",
+              "gloss": "This is the child’s room."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "lapsen",
+              "accept": [
+                "lapsen"
+              ],
+              "reject": [
+                {
+                  "text": "lapset",
+                  "reason": "That is the *t*-plural, ‘the children’."
+                }
+              ],
+              "lemma": "lapsi",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*lapsi*, genitive",
+              "note": {
+                "text": "Some words in *-i* have a stem in *-e*: *lapsi*, *lapsen*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Tämä on lapsen huone.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "This is the child’s room."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "talon-edessa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Auto on ___ edessä.",
+              "cue": "talo",
+              "gloss": "The car is in front of the house."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "talon",
+              "accept": [
+                "talon"
+              ],
+              "reject": [
+                {
+                  "text": "talossa",
+                  "reason": "That is ‘in the house’. *Edessä* takes the genitive."
+                }
+              ],
+              "lemma": "talo",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*talo*, genitive",
+              "note": {
+                "text": "*Edessä*, ‘in front of’, takes the genitive, as *vieressä* and *takana* do: *talon edessä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Auto on talon edessä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The car is in front of the house."
+                }
+              ]
+            }
           }
         ]
       },
@@ -437,6 +613,48 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "The shops are open."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "hotellit-taynna",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Kaikki ___ ovat täynnä.",
+              "cue": "hotelli",
+              "gloss": "All the hotels are full."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "hotellit",
+              "accept": [
+                "hotellit"
+              ],
+              "reject": [
+                {
+                  "text": "hotellin",
+                  "reason": "That is the genitive. The plural has *-t* in the same place."
+                }
+              ],
+              "lemma": "hotelli",
+              "features": {
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "plural"
+              },
+              "form": "*hotelli*, basic form, plural",
+              "note": {
+                "text": "A word that keeps its *i* adds the ending to it: *hotellin*, *hotellit*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kaikki hotellit ovat täynnä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "All the hotels are full."
                 }
               ]
             }

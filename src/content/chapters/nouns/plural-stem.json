@@ -152,6 +152,94 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "marjat-koreissa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Marjat ovat ___.",
+              "cue": "kori",
+              "gloss": "The berries are in the baskets."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "koreissa",
+              "accept": [
+                "koreissa"
+              ],
+              "reject": [
+                {
+                  "text": "korissa",
+                  "reason": "That is one basket."
+                }
+              ],
+              "lemma": "kori",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "plural"
+              },
+              "form": "*kori*, inessive, plural",
+              "note": {
+                "text": "The *i* of the stem turns into *e* before the plural *i*: *koreissa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Marjat ovat koreissa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The berries are in the baskets."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "linnut-oksilla",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Linnut istuvat puun ___.",
+              "cue": "oksa",
+              "gloss": "The birds are sitting on the branches of the tree."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "oksilla",
+              "accept": [
+                "oksilla"
+              ],
+              "reject": [
+                {
+                  "text": "oksoilla",
+                  "reason": "The first vowel is *o*, so the *a* disappears."
+                },
+                {
+                  "text": "oksalla",
+                  "reason": "That is one branch."
+                }
+              ],
+              "lemma": "oksa",
+              "features": {
+                "SIJAMUOTO": "ulkoolento",
+                "NUMBER": "plural"
+              },
+              "form": "*oksa*, adessive, plural",
+              "note": {
+                "text": "Two syllables with *o* as the first vowel: the *a* disappears before the plural *i*, *oksilla*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Linnut istuvat puun oksilla.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The birds are sitting on the branches of the tree."
+                }
+              ]
+            }
           }
         ]
       },
@@ -369,6 +457,52 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "naita-ihmisia",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "En tunne näitä ___.",
+              "cue": "ihminen",
+              "gloss": "I don’t know these people."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "ihmisiä",
+              "accept": [
+                "ihmisiä"
+              ],
+              "reject": [
+                {
+                  "text": "ihmiset",
+                  "reason": "That is ‘the people’. After *en* the object is in the partitive."
+                },
+                {
+                  "text": "ihmistä",
+                  "reason": "That is one person. *Näitä* is plural."
+                }
+              ],
+              "lemma": "ihminen",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "plural"
+              },
+              "form": "*ihminen*, partitive, plural",
+              "note": {
+                "text": "The stem is *ihmise-*. Its *e* disappears before the plural *i*, and the partitive ending after a short vowel is *-ä*: *ihmisiä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "En tunne näitä ihmisiä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I don’t know these people."
+                }
+              ]
+            }
           }
         ]
       },
@@ -432,6 +566,100 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "The guests’ shoes are in the hall."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "huoneiden-ikkunat",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ ikkunat ovat isot.",
+              "cue": "huone",
+              "gloss": "The windows of the rooms are big."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "huoneiden",
+              "accept": [
+                "huoneiden",
+                "huoneitten"
+              ],
+              "reject": [
+                {
+                  "text": "huoneen",
+                  "reason": "That is one room."
+                },
+                {
+                  "text": "huoneet",
+                  "reason": "That is the *t*-plural, ‘the rooms’. The windows belong to them, so the genitive is needed."
+                }
+              ],
+              "lemma": "huone",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "plural"
+              },
+              "form": "*huone*, genitive, plural",
+              "note": {
+                "text": "Two forms are right and mean the same: *huoneiden* and its twin *huoneitten*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Huoneiden ikkunat ovat isot.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The windows of the rooms are big."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "kielten-opiskelu",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ opiskelu on hauskaa.",
+              "cue": "kieli",
+              "gloss": "Studying languages is fun."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kielten",
+              "accept": [
+                "kielten",
+                "kielien"
+              ],
+              "reject": [
+                {
+                  "text": "kielen",
+                  "reason": "That is one language."
+                },
+                {
+                  "text": "kieliä",
+                  "reason": "That is the partitive. Before a noun such as *opiskelu* the thing studied is in the genitive."
+                }
+              ],
+              "lemma": "kieli",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "plural"
+              },
+              "form": "*kieli*, genitive, plural",
+              "note": {
+                "text": "*Kielten* and *kielien* are both right, and the shorter one is more common.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kielten opiskelu on hauskaa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "Studying languages is fun."
                 }
               ]
             }

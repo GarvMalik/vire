@@ -214,6 +214,53 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "siirsi-tuolin",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Hän ___ tuolin ikkunan viereen.",
+              "cue": "siirtää",
+              "gloss": "He or she moved the chair next to the window."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "siirsi",
+              "accept": [
+                "siirsi"
+              ],
+              "reject": [
+                {
+                  "text": "siirti",
+                  "reason": "In verbs in *-rtää* the *t* becomes *s*. That is rule 4."
+                },
+                {
+                  "text": "siirtää",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "siirtää",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*siirtää*, he or she, past",
+              "note": {
+                "text": "Rule 4: in *-ltaa*, *-ntaa*, *-rtaa* and the same with *ä*, the *t* usually becomes *s*: *siirsi*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Hän siirsi tuolin ikkunan viereen.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "He or she moved the chair next to the window."
+                }
+              ]
+            }
           }
         ]
       },
@@ -409,6 +456,49 @@
                 }
               ]
             }
+          },
+          {
+            "kind": "more",
+            "slug": "valitsimme-paivan",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Me ___ väärän päivän.",
+              "cue": "valita",
+              "gloss": "We chose the wrong day."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "valitsimme",
+              "accept": [
+                "valitsimme"
+              ],
+              "reject": [
+                {
+                  "text": "valitsemme",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "valita",
+              "features": {
+                "PERSON": "1",
+                "NUMBER": "plural",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*valita*, we, past",
+              "note": {
+                "text": "Type 5: the *e* of the stem *valitse-* gives way to *i*: *valitsimme*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Me valitsimme väärän päivän.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We chose the wrong day."
+                }
+              ]
+            }
           }
         ]
       },
@@ -577,6 +667,53 @@
                   "spoken": null,
                   "regional": null,
                   "gloss": "We didn’t hear anything."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "eivat-juoneet",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "He eivät ___ kahvia.",
+              "cue": "juoda",
+              "gloss": "They didn’t drink any coffee."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "juoneet",
+              "accept": [
+                "juoneet"
+              ],
+              "reject": [
+                {
+                  "text": "juonut",
+                  "reason": "After *eivät* the participle is plural: *-neet*."
+                },
+                {
+                  "text": "juo",
+                  "reason": "That denies the present: ‘they don’t drink’."
+                }
+              ],
+              "lemma": "juonut",
+              "features": {
+                "PARTICIPLE": "past_active",
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "plural"
+              },
+              "form": "*juonut*, participle, basic form, plural",
+              "note": {
+                "text": "Type 2: *-nut* goes on the stem *juo-*, and the plural ends in *-neet*: *eivät juoneet*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "He eivät juoneet kahvia.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "They didn’t drink any coffee."
                 }
               ]
             }

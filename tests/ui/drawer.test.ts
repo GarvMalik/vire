@@ -5,8 +5,9 @@ import { causeWords, differs } from '~/components/remediation/words'
 import { shuffled } from '~/components/review/choices'
 import { readEdit } from '~/components/review/edit'
 import { longInterval } from '~/components/review/format'
-import { canGrade, canOverride, canUndo, failedSave, gradesItself, initialState, leaveRule, reduce, suggestedGrade, unsaved, type Action, type Ready, type ReviewState } from '~/components/review/machine'
+import { canGrade, canOverride, canPark, canResume, canUndo, failedSave, gradesItself, initialState, leaveRule, reduce, suggestedGrade, unsaved, type Action, type Ready, type ReviewState } from '~/components/review/machine'
 import type { NoteCard } from '~/lib/shared/content'
+import type { RuleHelp } from '~/lib/shared/remediation'
 import type { GradeInput, SessionView, StudyCard } from '~/lib/shared/study'
 
 const card = (id: string, mode: StudyCard['mode'] = 'typed', options?: string[]): StudyCard => ({
@@ -32,7 +33,7 @@ const missed: Action[] = [
 ]
 const open: Action[] = [...missed, { type: 'gradeSaved', attemptId: 'a1', view: after }]
 const slip: Action = { type: 'chooseCause', cause: 'slip', replacementId: 'r1' }
-const hard: Action = { type: 'causeSaved', attemptId: 'r1', view: { ...after, lastAttemptId: 'r1' } }
+const hard: Action = { type: 'causeSaved', attemptId: 'r1', view: { ...after, lastAttemptId: 'r1' }, help: null }
 const restored = view(card('a'), card('b'))
 
 describe('REQ-007 Again opens the drawer', () => {
@@ -71,7 +72,7 @@ describe('REQ-007 Again opens the drawer', () => {
 
   it('REQ-010 the card in the panel has the version its grade gave it, so that an edit from there is taken', () => {
     expect(run(...open).card?.version).toBe(1)
-    expect(run(...open, { type: 'chooseCause', cause: 'gap', replacementId: 'r1' }, { type: 'causeSaved', attemptId: 'a1', view: after }).card?.version).toBe(1)
+    expect(run(...open, { type: 'chooseCause', cause: 'gap', replacementId: 'r1' }, { type: 'causeSaved', attemptId: 'a1', view: after, help: null }).card?.version).toBe(1)
     // A slip takes the Again back and saves a Hard.
     expect(run(...open, slip, hard).card?.version).toBe(3)
   })
@@ -88,7 +89,7 @@ describe('REQ-007 Again opens the drawer', () => {
   })
 
   it('REQ-007 where the grade does not change, nothing says it did', () => {
-    const s = run(...open, slip, { type: 'causeSaved', attemptId: 'a1', view: after })
+    const s = run(...open, slip, { type: 'causeSaved', attemptId: 'a1', view: after, help: null })
     expect(s.miss?.changed).toBe(false)
     expect(causeWords('slip', false, card('a'), longInterval)).not.toMatch(/Hard/)
     expect(causeWords('gap', false, card('a'), longInterval)).toBe('Noted.')
@@ -172,6 +173,49 @@ describe('REQ-002 undo and leaving with the drawer open', () => {
     const failed = run(...open, { type: 'undo' }, { type: 'undoFailed', error })
     expect(leaveRule(failed)).toBe('ask')
     expect((reduce(failed, { type: 'askClose' }) as Ready).miss?.asking).toBe(true)
+  })
+})
+
+describe('R7.3.4 a new sentence after a gap in the rule', () => {
+  const more: RuleHelp['drill'][number] = { cardId: null, exercise: { kind: 'more', slug: 'm', prompt: card('m').prompt, answer: card('m').answer } }
+  const help: RuleHelp = { chapterId: 'c', section: 2, heading: 'Rule', next: more, drill: [] }
+  const gap = (given: RuleHelp | null): Action[] => [...open, { type: 'chooseCause', cause: 'gap', replacementId: 'r1' }, { type: 'causeSaved', attemptId: 'a1', view: after, help: given }]
+  const corrected: Action[] = [{ type: 'finish', retryText: 'a!' }, { type: 'finished' }]
+
+  it('R7.3.4 comes after the corrected answer, sends nothing more, and leads to the next card', () => {
+    const s = run(...gap(help), ...corrected)
+    expect(s.card?.id).toBe('a')
+    expect(s.miss).toMatchObject({ extra: true, saving: null, attemptId: 'a1' })
+    expect([unsaved(s), leaveRule(s), canUndo(s), canOverride(s)]).toEqual([false, 'go', true, true])
+    // The step is over: it is not sent a second time.
+    expect(reduce(s, { type: 'finish', retryText: null })).toBe(s)
+    const next = reduce(s, { type: 'next' }) as Ready
+    expect(next).toMatchObject({ miss: null, revealed: false, notice: { kind: 'graded', grade: 1 } })
+    expect(next.card?.id).toBe('b')
+  })
+
+  it('R7.3.4 does not come after a skip, after a slip, or where there is no sentence', () => {
+    expect(run(...gap(help), { type: 'finish', retryText: null }, { type: 'finished' }).card?.id).toBe('b')
+    expect(run(...open, slip, hard, ...corrected).card?.id).toBe('b')
+    expect(run(...gap({ ...help, next: null }), ...corrected).card?.id).toBe('b')
+    expect(run(...gap(null), ...corrected).card?.id).toBe('b')
+    const early = run(...gap(help))
+    expect(reduce(early, { type: 'next' })).toBe(early)
+  })
+
+  it('R7.3.4 the panel comes back at the same card after the rule was read, and only if nothing newer was graded', () => {
+    const kept = run(...gap(help))
+    expect(canPark(kept)).toBe(true)
+    expect(canPark(run(...open, slip))).toBe(false)
+    expect(canPark(run(missed[0] as Action))).toBe(false)
+    expect(canPark(run(...open, { type: 'undo' }))).toBe(false)
+    expect(canResume(kept, after)).toBe(true)
+    expect(canResume(kept, { ...after, lastAttemptId: 'later' })).toBe(false)
+    expect(canResume(kept, { ...after, sessionId: 'other' })).toBe(false)
+    const back = reduce({ status: 'loading' }, { type: 'resumed', kept, view: after }) as Ready
+    expect(back.card?.id).toBe('a')
+    expect(back.miss).toEqual(kept.miss)
+    expect(back.typed?.text).toBe('x')
   })
 })
 

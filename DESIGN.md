@@ -135,8 +135,10 @@ From the right at 440px on desktop, from the bottom at up to 88% height on mobil
 1. What you wrote and what was expected, aligned one above the other. Changed characters are underlined and labelled, for example `kk→k`; colour only supports this.
 2. "What happened?" with two choices: "A slip, I know this" and "I'm unsure of the rule".
 3. The rule, in two or three sentences, and one contrasting pair.
-4. A field with the original prompt. A correct entry closes the drawer and moves on.
-5. "Skip this step", in plain text.
+4. After "I'm unsure of the rule", where the chapter says which section explains the card: a quiet link, "Read the rule: " and the heading of the section. The way back opens the drawer again as it was.
+5. A field with the original prompt. A correct entry closes the drawer and moves on, or brings the next line.
+6. After a gap in the rule, where there is one: "The same rule in a new sentence", an exercise as on a chapter page (4.4), in the place of the field. When three or more cards of that section were missed in two weeks, one line says so, with the button "Practise this rule" for up to five sentences. It is an offer. "Next card" and `Esc` always lead on.
+7. "Skip this step", in plain text.
 
 Neutral wording throughout. Never "Wrong", "Oops" or "Incorrect!".
 

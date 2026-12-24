@@ -191,7 +191,10 @@
                 }
               },
               {
-                "text": "ei tarvitse"
+                "text": "ei"
+              },
+              {
+                "text": "tarvitse"
               },
               {
                 "text": "mennä"
@@ -210,28 +213,40 @@
                 1,
                 2,
                 3,
+                4,
+                5
+              ],
+              [
+                0,
+                1,
+                5,
+                2,
+                3,
                 4
               ],
               [
                 0,
                 1,
-                4,
                 2,
-                3
+                5,
+                3,
+                4
               ],
               [
                 0,
                 1,
                 2,
-                4,
-                3
+                3,
+                5,
+                4
               ],
               [
-                4,
+                5,
                 0,
                 1,
                 2,
-                3
+                3,
+                4
               ]
             ],
             "rule": {
@@ -434,7 +449,7 @@
               ]
             ],
             "rule": {
-              "text": "Only the singular loses its ending. A known set of things has *-t* here as anywhere: *viedä roskat*.",
+              "text": "Only a singular total object loses its *-n* here. A known set of things has *-t* here as anywhere: *viedä roskat*.",
               "contrast": null
             }
           }

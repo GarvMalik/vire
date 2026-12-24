@@ -44,10 +44,11 @@ ex: Minulla ei ole pyörää. | Mulla ei oo pyörää. | I don’t have a bike.
 ex: Onko sinulla lapsia? | Onks sulla lapsia? | Do you have children?
 items: ei-ole rahaa lapsia avaimet nalka ei-ole-kiire
 
-build: ei-ole-aikaa | I don’t have time today. | minulla + ei ole + tänään + aika > aikaa
-also: minulla + ei ole + aikaa + tänään
-also: tänään + minulla + ei ole + aikaa
-also: aikaa + minulla + ei ole + tänään
+build: ei-ole-aikaa | I don’t have time today. | minulla + ei + ole + tänään + aika > aikaa
+also: minulla + ei + tänään + ole + aikaa
+also: minulla + ei + ole + aikaa + tänään
+also: tänään + minulla + ei + ole + aikaa
+also: aikaa + minulla + ei + ole + tänään
 rule: What you do not have is in the partitive: *aikaa*.
 build: onko-kysymyksia | Do you have any questions left? (to one person) | onko + sinulla + vielä + kysymys > kysymyksiä | ?
 also: onko + sinulla + kysymyksiä + vielä
@@ -64,14 +65,14 @@ ex: Autossa on neljä ovea. | - | The car has four doors.
 items: talossa-on
 
 build: asunnossa-on-parveke | The flat has a big balcony. | asunto > asunnossa + on + iso parveke
-no: asunto > asunnolla = *-lla* is for people who own something. A flat has its parts inside it.
+no: asunto > asunnolla = A part of a flat is normally ‘in’ it, with *-ssa*. *-lla* is mainly for people and other owners.
 rule: The balcony is a part of the flat, so the flat takes *-ssa*: *asunnossa on*.
 build: takissa-on-taskua | The coat has four pockets. | takki > takissa + on + neljä + tasku > taskua
-no: takki > takilla = *-lla* is for people who own something. A coat takes *-ssa*.
+no: takki > takilla = *-lla* is mainly for people and other owners. The pockets are a part of the coat, so it takes *-ssa*.
 no: tasku > taskut = After a number the word is in the singular partitive.
 rule: A thing takes *-ssa* for its parts, *takissa*, and after the number comes the partitive, *taskua*.
 more: huoneessa-on-ikkunaa | ___ on kaksi ikkunaa. | huoneessa | huone | The room has two windows.
-no: huoneella = *-lla* is for people who own something. A room takes *-ssa*.
+no: huoneella = *-lla* is mainly for people and other owners. The windows are a part of the room, so it takes *-ssa*.
 rule: The windows are parts of the room: *huoneessa on kaksi ikkunaa*.
 
 # minulla-on | minulla on | phrase | - | A1.1 | I have
