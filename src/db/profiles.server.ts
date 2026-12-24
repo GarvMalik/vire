@@ -8,7 +8,7 @@ import { basename, dirname, join, resolve } from 'node:path'
 import { drizzle } from 'drizzle-orm/libsql'
 import { z } from 'zod'
 import { ProfileId, type ProfileSummary, type SnapshotMeta } from '../lib/shared/profiles'
-import { DB_FILE } from './backup.server'
+import { DB_FILE, DEFAULT_PROFILE_ID } from './backup.server'
 import { syncContent } from './content.server'
 import { DataError } from './errors.server'
 import { configureConnection, connect, migrateAndCheck, migrationsFolder } from './migrate.server'
@@ -16,7 +16,7 @@ import type { Db } from './open.server'
 import { createSnapshot, verifyDatabaseFile } from './snapshots.server'
 
 export const PROFILES_FILE = 'profiles.json'
-export const DEFAULT_PROFILE_ID: ProfileId = 'default'
+export { DEFAULT_PROFILE_ID }
 
 const ProfileEntrySchema = z.object({
   id: ProfileId,
@@ -94,6 +94,14 @@ export function resolveProfileDbPath(dir: string, entry: Pick<ProfileEntry, 'dbP
   const full = resolve(dir, entry.dbPath)
   if (!full.startsWith(resolve(dir))) throw new DataError('Invalid profile database path.')
   return full
+}
+
+/** The profile with that id, or the one in use. For the command line, which names profiles by id. */
+export function findProfile(dir: string, profileId?: string): ProfileEntry {
+  if (profileId === undefined) return resolveActiveProfile(dir)
+  const found = readRegistry(dir).profiles[profileId]
+  if (!found) throw new DataError(`There is no profile "${profileId}".`)
+  return found
 }
 
 export function listProfileSummaries(dir: string): { activeProfileId: ProfileId; profiles: ProfileSummary[] } {

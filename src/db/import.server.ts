@@ -336,6 +336,7 @@ function readVire(source: string, problems: Problem[]): Tables {
 
 // ---- what an import would do ----
 
+/** What an import added, which is what undoing it takes away. */
 export type ImportedIds = { noteIds: string[]; cardIds: string[]; collectionIds: string[] }
 
 export type Plan = {
@@ -373,12 +374,33 @@ async function insertAll(conn: Conn, tables: Tables): Promise<void> {
   for (const table of EXPORTED_TABLES) await insert(conn, tableName(table), columnNames(table), tables[tableName(table) as TableName])
 }
 
+const cardSpot = (noteKey: Row[string] | undefined, card: Row) => `${noteKey} ${card.mode} ${card.place}`
+
+/** The supplied items and cards that are here, by what they are and not by id: ids differ between installations. */
+async function suppliedHere(conn: Conn): Promise<{ notes: Set<Row[string] | undefined>; cards: Set<string> }> {
+  const notes = await conn.all<Row>(sql`SELECT content_key FROM notes WHERE content_key IS NOT NULL`)
+  const cards = await conn.all<Row>(sql`SELECT n.content_key, c.mode, c.place FROM cards c JOIN notes n ON n.id = c.note_id WHERE n.content_key IS NOT NULL`)
+  return { notes: new Set(notes.map((n) => n.content_key)), cards: new Set(cards.map((c) => cardSpot(c.content_key, c))) }
+}
+
+/** What undoing an import took away. Importing it again brings it back; what the user deleted stays deleted. */
+async function takenByUndo(conn: Conn): Promise<{ notes: Set<string>; cards: Set<string> }> {
+  const notes = await conn.all<{ id: string }>(sql`
+    SELECT n.id FROM import_batches b JOIN json_each(b.note_ids) j JOIN notes n ON n.id = j.value AND n.deleted_at = b.undone_at`)
+  const cards = await conn.all<{ id: string }>(sql`
+    SELECT c.id FROM import_batches b JOIN json_each(b.card_ids) j JOIN cards c ON c.id = j.value AND c.deleted_at = b.undone_at
+    UNION SELECT c.id FROM import_batches b JOIN json_each(b.note_ids) j JOIN cards c ON c.note_id = j.value AND c.deleted_at = b.undone_at`)
+  return { notes: new Set(notes.map((n) => n.id)), cards: new Set(cards.map((c) => c.id)) }
+}
+
+type Revived = { notes: string[]; cards: string[] }
+
 /** What of `tables` is not in the database yet, with references moved to the rows that are. */
 async function onlyNew(
   conn: Conn,
   tables: Tables,
   problems: Problem[],
-): Promise<{ rows: Tables; adopted: { id: string; from: Row }[] }> {
+): Promise<{ rows: Tables; adopted: { id: string; from: Row }[]; revived: Revived }> {
   const column = async (query: SQL) => new Set((await conn.all<{ k: string | number }>(query)).map((r) => String(r.k)))
   /** Maps each id of the file to the id it has here; `added` are those that are new. */
   const match = async (name: 'collections' | 'notes' | 'confusion_sets') => {
@@ -467,7 +489,10 @@ async function onlyNew(
     // How the app is set here stays as it is, also where nobody has saved a setting yet.
     settings: tables.settings.filter((r) => r.key !== 'content' && r.key !== 'app' && !haveSettings.has(r.key as string)),
   }
-  return { rows, adopted }
+  const taken = await takenByUndo(conn)
+  const back = (list: readonly Row[], to: ReadonlyMap<string, string>, gone: ReadonlySet<string>) =>
+    list.filter((r) => r.deleted_at === null).flatMap((r) => to.get(r.id as string) ?? []).filter((id) => gone.has(id))
+  return { rows, adopted, revived: { notes: back(tables.notes, notes.to, taken.notes), cards: back(tables.cards, cardTo, taken.cards) } }
 }
 
 type NoteMatch = { to: Map<string, string>; added: Set<string> }
@@ -527,6 +552,7 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
   const pristine = tables.notes.some((r) => !noteIds.has(r.id as string)) && (await isPristine(conn))
   let adding: Tables
   let adopted: { id: string; from: Row }[] = []
+  let revived: Revived = { notes: [], cards: [] }
   if (pristine) {
     adding = tables
     // If the file lacks some of what is here, the sync must run again at the next start and put it back.
@@ -534,9 +560,11 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
     const here = await conn.all<{ content_key: string | null }>(sql`SELECT content_key FROM notes UNION ALL SELECT content_key FROM collections`)
     if (here.some((r) => r.content_key !== null && !keys.has(r.content_key)))
       adding = { ...tables, settings: tables.settings.filter((r) => r.key !== 'content') }
-  } else ({ rows: adding, adopted } = await onlyNew(conn, tables, problems))
+  } else ({ rows: adding, adopted, revived } = await onlyNew(conn, tables, problems))
 
   const [before, add] = [tally(tables), tally(adding)]
+  add.notes += revived.notes.length
+  add.cards += revived.cards.length
   const skip = before.notes - add.notes + before.cards - add.cards + before.reviews - add.reviews + before.collections - add.collections
   const sample = adding.cards.slice(0, 5).map((r) => ({
     front: CardPrompt.parse(JSON.parse(r.prompt as string)).text,
@@ -546,8 +574,11 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
   const ids = Object.values(adding).map((rows) => rows.map((r) => r.id ?? r.key ?? '').join())
   return {
     preview,
-    token: sha(JSON.stringify([sha(source), pristine, ids, adopted.map((a) => a.id)])),
+    token: sha(JSON.stringify([sha(source), pristine, ids, adopted.map((a) => a.id), revived])),
     async apply(tx) {
+      // Read before it is replaced: the course was here already, so undoing the import must leave it.
+      const had = pristine ? await suppliedHere(tx) : null
+      const keyOf = new Map(adding.notes.map((n) => [n.id, n.content_key]))
       if (pristine) {
         for (const name of SUPPLIED) await tx.run(sql`DELETE FROM ${sql.identifier(name)}`)
         for (const row of adding.settings) await tx.run(sql`DELETE FROM settings WHERE key = ${row.key}`)
@@ -562,11 +593,13 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
       }
       await insertAll(tx, adding)
       const inserted: ImportedIds = {
-        noteIds: adding.notes.map((r) => String(r.id)),
-        cardIds: adding.cards.map((r) => String(r.id)),
+        noteIds: [...adding.notes.filter((r) => !had?.notes.has(r.content_key)).map((r) => String(r.id)), ...revived.notes],
+        cardIds: [...adding.cards.filter((r) => !had?.cards.has(cardSpot(keyOf.get(r.note_id), r))).map((r) => String(r.id)), ...revived.cards],
         collectionIds: adding.collections.filter((r) => r.origin === 'user').map((r) => String(r.id)),
       }
       if (pristine) return inserted
+      await tx.run(sql`UPDATE notes SET deleted_at = NULL WHERE id IN (SELECT value FROM json_each(${JSON.stringify(revived.notes)}))`)
+      await tx.run(sql`UPDATE cards SET deleted_at = NULL WHERE id IN (SELECT value FROM json_each(${JSON.stringify(revived.cards)}))`)
       for (const { id: cardId, from } of adopted) {
         const changes = sql.join(SCHEDULE_COLUMNS.map((c) => {
           const column = sql.identifier(c)

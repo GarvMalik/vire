@@ -59,10 +59,14 @@ export const createProfile = handle('createProfile', CreateProfileInput, (input)
 export const switchProfile = handle('switchProfile', SwitchProfileInput, ({ profileId }) =>
   withDbAlone(async (db, now) => {
     try {
+      const before = db.profileId
       const target = setActiveProfile(db.dir, profileId)
       const reopened = await reopenActiveProfile(now)
-      if (!reopened.ok) return reopened
-      return ok(target)
+      if (reopened.ok) return ok(target)
+      // Vire must not be left pointing at a profile that cannot be opened.
+      const { name } = setActiveProfile(db.dir, before)
+      await reopenActiveProfile(now)
+      return fail(reopened.error.code, `${reopened.error.message} You are still in ${name}.`)
     } catch (error) {
       return asFailure(error)
     }

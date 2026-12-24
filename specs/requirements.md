@@ -195,6 +195,7 @@ The app SHALL export everything the user has made or done as JSON, notes and cha
 
 - The JSON export holds every table except the search indexes and the audio cache, which can be rebuilt. Imported into an empty database, it gives the same rows back, including schedules, logs, weights and settings.
 - Text that a spreadsheet would run as a formula is escaped in CSV.
+- Undoing an import takes away only what that import added. The course that was here before stays, and so does every review. Importing the same file again brings back what the undo took away, but not what the user deleted. Added on 2026-12-24.
 - Files up to 100 million characters are read, which is about 140,000 reviews. A longer history moves as a backup copy with `pnpm restore`.
 - An import leaves the settings as they are, unless nothing has been studied or made here yet. It then says that the file's settings and started chapters take their place.
 - An import only adds. Items that already exist are skipped, never updated. A card that exists here but has never been studied takes over its history from the file, so that moving to another computer loses nothing. Replacing everything is what Restore is for.
@@ -231,7 +232,9 @@ WHEN the app starts or first writes on a new study day, and before any migration
 - A copy counts as verified when it opens, passes the integrity check, and has the same number of log rows and the same newest review as the live database.
 - A copy is also refreshed when the app closes normally. No copy is ever replaced by one with fewer reviews.
 - IF the database is missing but copies or replaced files exist, THEN the app SHALL NOT start empty. It says so and gives the restore command. The same goes for a damaged database.
-- Restoring is possible from settings and with a command (`pnpm backups`, `pnpm restore <file>`). It first shows how many reviews are newer than the chosen copy.
+- Each profile has copies of its own. A list shows, and a restore replaces, only the database that the profile uses now, whichever generation that is. **Changed on 2026-12-24:** a restore used to replace `vire.db` whatever was in use.
+- IF the database file of another profile or of a later generation is missing, THEN the app SHALL NOT start empty, with or without copies: `profiles.json` names such a file only once it is complete. IF this happens while switching profiles, THEN the app goes back to the profile it came from. Added on 2026-12-24.
+- Restoring is possible from settings and with a command (`pnpm backups`, `pnpm restore <file>`, both with `--profile=<id>` for a profile that is not in use). It first shows how many reviews are newer than the chosen copy.
 
 - IF the disk is full, THEN the app SHALL say so, say that saved reviews are safe, and not advise restoring a copy.
 - A migration runs on a copy first. IF it fails there, THEN the real database is not touched.

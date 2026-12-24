@@ -23,6 +23,10 @@ export function explain(error: unknown): unknown {
   return error
 }
 
-/** The commands that list and restore copies, for the data folder this mode uses. */
-export const restoreCommands = (mode: Mode): { list: string; restore: string } =>
-  mode === 'live' ? { list: 'pnpm backups', restore: 'pnpm restore <file>' } : { list: 'pnpm db list', restore: 'pnpm db restore <file>' }
+/** The commands that list and restore copies, for the data folder this mode uses. A profile besides the default one is named. */
+export const restoreCommands = (mode: Mode, profileId = 'default'): { list: string; restore: string } => {
+  const whose = profileId === 'default' ? '' : ` --profile=${profileId}`
+  return mode === 'live'
+    ? { list: `pnpm backups${whose}`, restore: `pnpm restore <file>${whose}` }
+    : { list: `pnpm db list${whose}`, restore: `pnpm db restore <file>${whose}` }
+}

@@ -430,4 +430,45 @@ describe('backups', () => {
     expect(reviews[0]?.n).toBe(1)
     expect(unwrap(await transfer.listImportBatches(db, null, at(3)))).toHaveLength(0)
   })
+
+  it('REQ-6106 B3 undoing a full import into a fresh installation keeps the course, and importing again brings the rest back', async () => {
+    const source = await withContent()
+    await importFile(source, 'front,back\nkissa,cat\nkoira,dog\n', 'animals.csv', 'Animals', at(1))
+    const alpha = unwrap(await library.listCollections(source, null, at(1))).find((c) => c.title === 'Alpha')!
+    unwrap(await library.startCollection(source, { id: alpha.id, started: true }, at(1)))
+    await grade(source, await start(source, at(2)), 3, at(2))
+    const file = await read(source)
+
+    const db = await withContent()
+    const live = async () => (await rows<{ notes: number; cards: number }>(db, 'SELECT (SELECT count(*) FROM notes WHERE deleted_at IS NULL) AS notes, (SELECT count(*) FROM cards WHERE deleted_at IS NULL) AS cards'))[0]!
+    const course = await live()
+    const first = await importFile(db, file)
+    expect(first.preview.fresh).toBe(true)
+    expect(unwrap(await transfer.listImportBatches(db, null, at(20)))).toMatchObject([{ notes: 2, cards: 2 }])
+    const full = await live()
+
+    expect(unwrap(await transfer.undoImport(db, { id: first.done.batchId! }, at(21)))).toEqual({ notesRemoved: 2, cardsRemoved: 2 })
+    expect(await live()).toEqual(course)
+    expect((await rows<{ n: number }>(db, 'SELECT count(*) AS n FROM review_logs'))[0]?.n).toBe(1)
+
+    const second = await importFile(db, file, 'vire.json', null, at(22))
+    expect(second.preview.add).toMatchObject({ notes: 2, cards: 2, reviews: 0 })
+    expect(await live()).toEqual(full)
+    // The second import can be undone like the first.
+    expect(unwrap(await transfer.undoImport(db, { id: second.done.batchId! }, at(23)))).toEqual({ notesRemoved: 2, cardsRemoved: 2 })
+    expect(await live()).toEqual(course)
+  })
+
+  it('REQ-6106 B3 importing again leaves deleted what the user deleted', async () => {
+    const source = await withContent()
+    await importFile(source, 'front,back\nkissa,cat\nkoira,dog\n', 'animals.csv', 'Animals', at(1))
+    const file = await read(source)
+    const db = await withContent()
+    const { done } = await importFile(db, file)
+    const cat = (await rows<{ id: string }>(db, "SELECT id FROM notes WHERE lemma = 'kissa'"))[0]!
+    unwrap(await library.deleteNote(db, { id: cat.id }, at(21)))
+    unwrap(await transfer.undoImport(db, { id: done.batchId! }, at(22)))
+    await importFile(db, file, 'vire.json', null, at(23))
+    expect(await rows(db, "SELECT lemma FROM notes WHERE lemma IN ('kissa', 'koira') AND deleted_at IS NULL")).toEqual([{ lemma: 'koira' }])
+  })
 })

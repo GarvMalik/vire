@@ -26,7 +26,7 @@ export const restoreBackup = handle('restoreBackup', RestoreInput, ({ name, newe
   withDbAlone(async (db, now) => {
     const found = await transfer.backupNamed(db, name)
     if (!found) return fail('not_found', 'That copy is not there.')
-    const have = await reviewsNewerThan(db.dir, found.name, db.dbFile)
+    const have = await reviewsNewerThan(db.dir, found.name, db)
     if (have === null) return fail('internal', 'The current database cannot be read. Stop Vire and restore from the command line.')
     if (have !== newer) return fail('invalid', `There are now ${have} reviews newer than that copy, not ${newer}. Nothing was restored.`)
     try {
@@ -37,7 +37,8 @@ export const restoreBackup = handle('restoreBackup', RestoreInput, ({ name, newe
       return fail('internal', `That copy could not be restored. ${why}Your data is as it was.`)
     }
     // An older copy may hold older supplied content. Studying what it holds beats failing the restore.
-    await syncContent(db, now).catch((error: unknown) => logFailure('syncContent', error))
+    // A blank profile has no supplied content, and must not get any.
+    if (db.seeded) await syncContent(db, now).catch((error: unknown) => logFailure('syncContent', error))
     return ok(null)
   }),
 )

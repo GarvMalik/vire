@@ -1,9 +1,11 @@
 /** Opening the database: one folder, one instance, one write queue, checked before use. */
 import { existsSync, mkdirSync, rmSync, statSync } from 'node:fs'
-import { dirname, join } from 'node:path'
+import { dirname, join, relative } from 'node:path'
 import type { Client } from '@libsql/client'
 import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
-import { backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind } from './backup.server'
+import {
+  backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind, type Whose,
+} from './backup.server'
 import { syncContent } from './content.server'
 import { modeFromEnv, resolveDataDir, type Mode } from './datadir.server'
 import { DataError, explain, restoreCommands, UntouchedError } from './errors.server'
@@ -14,9 +16,9 @@ import { DEFAULT_PROFILE_ID, PROFILES_FILE, reapSupersededGenerations, resolveAc
 export { DataError }
 
 /** `problem`, followed by what to do about it. */
-async function withAdvice(problem: string, dir: string, mode: Mode): Promise<DataError> {
-  const { list, restore } = restoreCommands(mode)
-  const copy = await newestCopy(dir)
+async function withAdvice(problem: string, dir: string, mode: Mode, whose: Whose): Promise<DataError> {
+  const { list, restore } = restoreCommands(mode, whose.profileId)
+  const copy = await newestCopy(dir, whose)
   const found = copy
     ? `The newest copy is ${copy.name}, with ${copy.reviews} ${copy.reviews === 1 ? 'review' : 'reviews'}.`
     : 'No copy that can be read was found.'
@@ -68,47 +70,53 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   const folder = migrationsFolder()
 
   const start = async (): Promise<{ client: Client; profileId: string; dbFile: string; seeded: boolean }> => {
-    recoverRestore(dir)
-    cleanScratch(dir)
     const hasProfiles = existsSync(join(dir, PROFILES_FILE))
     const active = hasProfiles ? resolveActiveProfile(dir) : null
     const profileId = options.profileId ?? active?.id ?? DEFAULT_PROFILE_ID
     const dbFile = options.file ?? (active ? resolveProfileDbPath(dir, active) : join(dir, DB_FILE))
     const seeded = options.seeded ?? active?.seeded ?? true
-    mkdirSync(dirname(dbFile), { recursive: true })
+    const whose: Whose = { profileId, dbFile }
+    recoverRestore(dir, whose)
+    cleanScratch(dir)
     if (hasProfiles) reapSupersededGenerations(dir)
 
-    const isLegacyRoot = dbFile === join(dir, DB_FILE)
     const existed = existsSync(dbFile) && statSync(dbFile).size > 0
-    const missing = `There is no database in ${dir}, but there are copies of one. Vire will not start empty.`
+    // `vire.db` is made at the first start, so it is missed only if there are copies of it. Every other file
+    // was complete before profiles.json named it, so without it something has gone wrong.
+    const isFirstFile = dbFile === join(dir, DB_FILE)
+    const mustExist = isFirstFile ? hasCopies(dir, whose) : active !== null && options.file === undefined
+    const missing = isFirstFile
+      ? `There is no database in ${dir}, but there are copies of one. Vire will not start empty.`
+      : `The database of the profile ${active?.name ?? profileId} is missing: there is no ${relative(dir, dbFile)} in ${dir}. Vire will not start empty.`
     // Before connecting, which would create the file.
-    if (isLegacyRoot && !existed && hasCopies(dir)) throw await withAdvice(missing, dir, mode)
+    if (mustExist && !existed) throw await withAdvice(missing, dir, mode, whose)
+    mkdirSync(dirname(dbFile), { recursive: true })
     const damaged = `The database in ${dir} is damaged.`
     let client: Client | undefined
     try {
       client = connect(dbFile)
       if (existed) {
         const check = (await client.execute('PRAGMA quick_check')).rows
-        if (check.length !== 1 || check[0]?.quick_check !== 'ok') throw await withAdvice(damaged, dir, mode)
+        if (check.length !== 1 || check[0]?.quick_check !== 'ok') throw await withAdvice(damaged, dir, mode, whose)
       }
       const { pending, hasData } = await pendingMigrations(client, folder)
-      if (isLegacyRoot && !hasData && hasCopies(dir)) throw new DataError(missing)
+      if (mustExist && !hasData) throw new DataError(missing)
       await configureConnection(client)
       if (pending > 0 && hasData) {
         await rehearseMigration(client, dir, folder)
-        await makeBackup(dir, { kind: 'change', reason: 'migration' }, now, dbFile)
+        await makeBackup(dir, { kind: 'change', reason: 'migration' }, now, whose)
       }
       await migrateAndCheck(client, folder)
-      if (!hasDailyBackup(dir, now)) await makeBackup(dir, { kind: 'daily' }, now, dbFile)
-      await makeBackup(dir, { kind: 'start' }, now, dbFile)
+      if (!hasDailyBackup(dir, now, whose)) await makeBackup(dir, { kind: 'daily' }, now, whose)
+      await makeBackup(dir, { kind: 'start' }, now, whose)
       return { client, profileId, dbFile, seeded }
     } catch (caught) {
       client?.close()
       const error = explain(caught)
       if (error instanceof UntouchedError) throw error
-      if (isDamage(error)) throw await withAdvice(damaged, dir, mode)
+      if (isDamage(error)) throw await withAdvice(damaged, dir, mode, whose)
       // The checks know what is wrong; only here is it known what to do about it.
-      if (error instanceof DataError && !error.message.includes(restoreCommands(mode).list)) throw await withAdvice(error.message, dir, mode)
+      if (error instanceof DataError && !error.message.includes(restoreCommands(mode).list)) throw await withAdvice(error.message, dir, mode, whose)
       throw error
     }
   }
@@ -122,6 +130,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   }
   let { client } = opened
   const { profileId, dbFile, seeded } = opened
+  const whose: Whose = { profileId, dbFile }
   let orm = drizzle(client)
   let tail: Promise<unknown> = Promise.resolve()
   let closed = false
@@ -129,7 +138,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   let unsaved = false
 
   const copy = async (what: BackupKind, at: number): Promise<string> => {
-    const path = await makeBackup(dir, what, at, dbFile)
+    const path = await makeBackup(dir, what, at, whose)
     unsaved = false
     return path
   }
@@ -165,7 +174,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
     write: (at, work) =>
       queued(async () => {
         try {
-          if (!hasDailyBackup(dir, at)) await copy({ kind: 'daily' }, at)
+          if (!hasDailyBackup(dir, at, whose)) await copy({ kind: 'daily' }, at)
           unsaved = true
           return await work()
         } catch (error) {
@@ -180,10 +189,10 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
       ),
     restore: (file, at) =>
       queued(async () => {
-        const source = backupPath(dir, file)
+        const source = backupPath(dir, file, whose)
         client.close()
         try {
-          await restoreFiles(dir, source, folder, at)
+          await restoreFiles(dir, source, folder, at, whose)
         } finally {
           client = connect(dbFile)
           await configureConnection(client)

@@ -9,6 +9,7 @@ import type { BackupView } from '~/lib/shared/transfer'
 import { closeDb, useDatabase, withDb, withDbAlone } from '~/server/db.server'
 import { serveExport } from '~/server/export.server'
 import { serveImportHelp } from '~/server/import-help.server'
+import * as profiles from '~/server/profiles-handlers.server'
 import * as study from '~/server/study-handlers.server'
 import * as transfer from '~/server/transfer-handlers.server'
 import { ok } from '~/lib/shared/result'
@@ -61,6 +62,36 @@ describe('REQ-020 restore', () => {
     expect(saved?.reviews).toBe(2)
     await gradeOne()
     expect(unwrap(await reviews())).toBe(2)
+  })
+
+  it('REQ-020 after a clean reset, brings back the reviews of the copy', async () => {
+    const copy = await copyThenReview()
+    unwrap(await profiles.cleanSeedReset({ data: { confirmText: 'RESET' } }))
+    expect(unwrap(await reviews())).toBe(0)
+    expect(await transfer.restoreBackup({ data: { name: copy.name, newer: 0 } })).toEqual(ok(null))
+    expect(unwrap(await reviews())).toBe(1)
+  })
+
+  it('REQ-020 a blank profile sees only its own copies, and stays blank after a restore', async () => {
+    const copy = await copyThenReview()
+    const blank = unwrap(await profiles.createProfile({ data: { name: 'Work', seeded: false } }))
+    unwrap(await profiles.switchProfile({ data: { profileId: blank.id } }))
+    expect(unwrap(await transfer.listBackups()).map((b) => b.name)).not.toContain(copy.name)
+    const own = unwrap(await transfer.makeBackup()).find((b) => b.name.includes('manual'))!
+    vi.stubEnv('VIRE_CONTENT_DIR', join(process.cwd(), 'src/content'))
+    expect(await transfer.restoreBackup({ data: { name: own.name, newer: 0 } })).toEqual(ok(null))
+    expect(unwrap(await withDb(async (db) => ok((await db.client.execute('SELECT count(*) AS n FROM notes')).rows[0]?.n)))).toBe(0)
+  })
+
+  it('REQ-020 switching to a profile whose database is missing goes back to the one in use', async () => {
+    await gradeOne()
+    const blank = unwrap(await profiles.createProfile({ data: { name: 'Work', seeded: false } }))
+    rmSync(join(dir, blank.dbPath))
+    const answer = await profiles.switchProfile({ data: { profileId: blank.id } })
+    expect(answer).toMatchObject({ ok: false })
+    expect(answer.ok ? '' : answer.error.message).toMatch(/will not start empty.*--profile=work.*still in Default/s)
+    expect(unwrap(await profiles.listProfiles()).activeProfileId).toBe('default')
+    expect(unwrap(await reviews())).toBe(1)
   })
 
   it('REQ-020 refuses if the number of newer reviews has changed, and changes nothing', async () => {

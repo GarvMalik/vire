@@ -19,7 +19,7 @@ Browser (127.0.0.1)                     Node 24, one process
                                          worker thread: optimiser                 
 ```
 
-Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `backups/`, `audio/`), or in `VIRE_DATA_DIR`. It is outside the repository, so no git command can touch it. Only `pnpm start` and the restore command may open that folder. `pnpm dev` and `pnpm db:migrate` use `./.data-dev`, tests use temporary folders, and opening the real folder from either throws an error. A lock allows one running instance per folder: an open transaction on the empty file `lock.db`, which the system releases when the process ends, also after a crash. `vire.lock` names the owner. This matters because you will be studying while later phases are being built.
+Data lives in `~/Library/Application Support/Vire/` (`vire.db`, `profiles.json` and `profiles/`, `backups/`, `snapshots/`, `audio/`), or in `VIRE_DATA_DIR`. It is outside the repository, so no git command can touch it. Only `pnpm start` and the restore command may open that folder. `pnpm dev` and `pnpm db:migrate` use `./.data-dev`, tests use temporary folders, and opening the real folder from either throws an error. A lock allows one running instance per folder: an open transaction on the empty file `lock.db`, which the system releases when the process ends, also after a crash. `vire.lock` names the owner. This matters because you will be studying while later phases are being built.
 
 "Offline" therefore means that the Mac has no internet. Study is unaffected, because the server is local.
 
@@ -76,7 +76,7 @@ Guards for the review history:
 
 **Backup:** `VACUUM INTO` a temporary name, open the copy, check it as REQ-020 says, then rename it. Never copy the file directly. *Measured:* a plain copy of a live database held 1 of 501 rows and still passed the integrity check.
 
-**Restore:** back up the current state, close every connection, move `vire.db`, `-wal` and `-shm` aside together, put the copy in place, migrate, check, reopen. *Measured:* with the old `-wal` file left behind, the restore had no effect and gave no error.
+**Restore:** back up the current state, close every connection, move the profile's database file (`vire.db` or `profiles/<id>/gen-NNNN.db`), its `-wal` and its `-shm` aside together, put the copy in place, migrate, check, reopen. *Measured:* with the old `-wal` file left behind, the restore had no effect and gave no error.
 
 **Resuming a session** drops cards that have since been graded, suspended or deleted, or are not due. After the study day ends, the old session is closed once it has been idle for 60 minutes, and a new queue is built.
 

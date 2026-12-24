@@ -87,17 +87,17 @@ const view = ({ name, createdAt, reviews, newestReview }: BackupInfo): BackupVie
 
 /** The listed copy of that name, so that no path from outside is ever opened. For restoring too. */
 export async function backupNamed(db: Db, name: string): Promise<BackupInfo | undefined> {
-  return (await copies(db.dir)).find((b) => b.name === name)
+  return (await copies(db.dir, db)).find((b) => b.name === name)
 }
 
 export function listBackups(db: Db, _input: unknown, _now: number): Promise<Result<BackupView[]>> {
-  return guard(async () => ok((await copies(db.dir)).map(view)))
+  return guard(async () => ok((await copies(db.dir, db)).map(view)))
 }
 
 export function makeBackup(db: Db, _input: unknown, now: number): Promise<Result<BackupView[]>> {
   return guard(async () => {
     await db.backup({ kind: 'change', reason: 'manual' }, now)
-    return ok((await copies(db.dir)).map(view))
+    return ok((await copies(db.dir, db)).map(view))
   })
 }
 
@@ -107,7 +107,7 @@ export function previewRestore(db: Db, input: z.input<typeof BackupInput>, _now:
     if (!parsed.success) return badInput()
     const found = await backupNamed(db, parsed.data.name)
     if (!found) return fail('not_found', 'That copy is not there.')
-    const newer = await reviewsNewerThan(db.dir, found.name, db.dbFile)
+    const newer = await reviewsNewerThan(db.dir, found.name, db)
     return newer === null ? fail('internal', 'The current database cannot be read, so newer reviews cannot be counted.') : ok({ newer })
   })
 }

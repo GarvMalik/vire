@@ -1,6 +1,6 @@
 # Vire
 
-A personal, keyboard-first study app for one person: C1–C2 English precision, and Finnish from A1 to C2 in both standard (kirjakieli) and spoken (puhekieli) registers. It runs on the user's own machine, on a local SQLite file.
+A personal, keyboard-first study app for one person: C1–C2 English precision, and Finnish from A1 to C2 in both standard (kirjakieli) and spoken (puhekieli) registers. It runs on the user's own machine, on local SQLite files.
 
 ## Where things are decided
 
@@ -8,36 +8,62 @@ A personal, keyboard-first study app for one person: C1–C2 English precision, 
 |---|---|
 | What must be true | `specs/requirements.md` (REQ ids) |
 | How it is built, and why | `specs/architecture.md` (includes decision records) |
-| What to do next, and who does it | `specs/tasks.md` |
+| What v0.3.0 (Phase 6) set out to do | `docs/PHASE_6_IMPLEMENTATION_PLAN.md` (REQ-6xxx ids) |
+| What v0.3.0 really does, and what is broken | `docs/CLAUDE_VERIFICATION_REPORT.md` |
 | How it looks, moves and speaks | `DESIGN.md` |
 | Which library API is real | `docs/research-notes.md` |
-| How Finnish and English content is written | `docs/content-guide.md`. Edit `curriculum/`, never the JSON in `src/content/chapters` or `packs` |
+| How content is written | `docs/content-guide.md`. Edit `curriculum/`, never the JSON in `src/content/chapters` or `packs` |
 | Who may write where | `.claude/ownership.json` |
 
-If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart.
+If code and spec disagree, stop and fix the spec first, or fix the code. Do not leave them apart. **They are apart now:** `specs/` does not yet cover profiles, snapshots, recovery mode or study epochs, and its scheduling text (steps, first Easy) is older than the code.
 
-## Current state
+### Two agents work on this repository
 
-Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-23. Phase 3 (content, capture, audio): the user read the sample and approved the rest on 2026-12-23, the whole course is written and second-read, and the findings of the closing audit (T3.9) are fixed. Phase 4 (card types, remediation, leeches, statistics, optimiser, export and import) is built, audited and its findings are fixed on 2026-12-23. The user approved it on 2026-12-23. Phase 5 (security review, final audit, handover) started the same day and was closed by the auditor on 2026-12-24, with the sign-in for other devices (REQ-028). The same day, at the user's request, English became Decks with six more packs, and every inner page got a way back (T5.8, T5.9). See `specs/tasks.md`.
+`AGENTS.md` and `.agents/` are the rules for Google Antigravity, which built Phase 6. This file and `.claude/` are the rules for Claude Code. They are current, not historical, whatever `AGENTS.md` says. Both sets state the same invariants. Keep both, and never delete one for the other. If they differ, check the code, tell the user, and correct the one that is wrong. `docs/V0_3_0_RELEASE_AUDIT.md` is a claim by the builder. It says lint passed, and lint fails.
+
+## Current state (checked 2026-12-24)
+
+- Phases 0 to 5 are done and on `main`. Phase 6.1 to 6.6 is committed on `feat/v0.3.0-upgrade`, checked but **not approved, merged or pushed**.
+- `package.json` still says `0.2.0`; the snapshot code calls itself `0.3.0`.
+- The course holds 74 chapters, 16 packs, 1,939 items and 3,209 cards, 164 of them listening cards.
+- The three data-safety defects (P0) of the verification report are fixed, with tests: restore into the wrong database, empty start when a generation is missing, and undo import deleting the course. Its P1 to P3 list is open, except the shared backups.
 
 ## Rules that always hold
 
-1. **Reviews are never lost.** A grade and its log are saved in one transaction. `review_logs` is append-only; undo marks a row as rolled back. Never use `REPLACE` on it, never copy a live database file, and never open the real data folder from development or tests.
-2. **Memory thresholds use `S90`,** the days until predicted recall falls to 90% (`model.nextInterval(state, 0.9)`). In FSRS-7 the raw `stability` field is not that number. Never compare it with days.
-3. **Scheduling code is pure.** The time is passed in. No clock, database or random source inside `src/lib/srs`.
-4. **Everything works without a network or API keys,** except features that are by nature remote. Those say so plainly.
-5. **Pasted and fetched text is untrusted.** It goes to a model only as delimited data, with no tools available, and nothing is saved until the user accepts it.
-6. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device reaches it through a private HTTPS proxy on the same machine, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.
-7. **Written Finnish is checked by the analyser** before it ships. The analyser proves that a form exists, not that a sentence is natural, so uncertain sentences are marked `needs-review`.
-8. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only.
-9. **No streaks, points or praise.** Nothing may reward pressing Good.
-10. **Only design tokens.** No arbitrary values, no default Tailwind colours.
+1. **Reviews are never lost.** A grade and its log are saved in one transaction. `review_logs` is append-only, kept so by four triggers (`_no_delete`, `_no_update`, `_no_update_epoch`, `_no_reinsert`). Undo marks a row as rolled back. Never drop a trigger, and never use `REPLACE`.
+2. **One SQLite driver on live databases.** `@libsql/client` only, for reads, writes, migrations and `VACUUM INTO`. `node:sqlite` is allowed for the separate `lock.db` and in tests. Every connection goes through `configureConnection` (WAL, `synchronous=NORMAL`, foreign keys, 5 s busy timeout).
+3. **Never copy a live database file,** and never open the real data folder from development or tests.
+4. **Databases are swapped by generation, not overwritten.** The default profile starts in `vire.db`. A clean reset or a promotion writes `profiles/<id>/gen-NNNN.db`, then replaces `profiles.json` atomically. Any code that touches "the database" must ask which file is active, never assume `vire.db`. The backup functions take a `Whose` (a `Db` is one). Copies of the default profile are in `backups/`, those of others in `backups/profiles/<id>/`.
+5. **A memory-only reset starts a new study epoch.** It adds a `study_epochs` row and resets card state. It never deletes logs. Queue, statistics and the optimiser read the current epoch only.
+6. **Recovery mode is read-only in three ways:** a scratch copy with `PRAGMA query_only`, a 409 for every server function not on the allow list, and a banner. Promoting always takes a verified `pre-promote` snapshot first.
+7. **Migrations only add.** Never edit an existing file in `src/db/migrations/`.
+8. **Memory thresholds use `S90`,** the days until predicted recall falls to 90%. In FSRS-7 the raw `stability` field is not that number.
+9. **Scheduling code is pure.** The time is passed in. No clock, database or random source inside `src/lib/srs`. FSRS-7 always, with `allowModelOverride: false`. Never call `computeOptimalSteps`. Days and stability are stored as `REAL`.
+10. **Everything works without a network or API keys,** except features that are by nature remote. Those say so plainly.
+11. **Pasted and fetched text is untrusted.** It goes to a model only as delimited data, with no tools, and nothing is saved until the user accepts it. AI SDK 7: `generateText` with `Output.object()`, never `generateObject` or `streamObject`.
+12. **API keys stay on the server.** The app listens on `127.0.0.1` only. Another device comes through a private HTTPS proxy, and then every device signs in (REQ-028). Nothing is answered before the gate in `src/start.ts`.
+13. **Voikko is server-only.** It is GPL. None of it may reach the client bundle; `pnpm test:build` checks.
+14. **Written Finnish is checked by the analyser** before it ships. That proves a form exists, not that a sentence is natural, so uncertain sentences are `needs-review`. `read: yes` means that a second reader has read it.
+15. **Puhekieli is a register, not an error.** So are regional forms, which are for recognition only. Spoken audio is made from spelled-out spoken Finnish.
+16. **Never use OpenAI `tts-1`, `tts-1-hd` or `gpt-4o-mini-tts`.**
+17. **No streaks, points or praise.** Nothing may reward pressing Good.
+18. **Only design tokens.** `src/styles/tokens.css` sets every default Tailwind family to `initial`. No arbitrary values, default colours or half steps. Reveal and grade have no animation.
 
 ## Commands
 
-`pnpm dev`, `pnpm build`, `pnpm demo` (built app on development data), `pnpm start` (built app on the real data), `pnpm typecheck`, `pnpm lint`, `pnpm test:unit`, `pnpm test:build`, `pnpm test:e2e`, `pnpm audit:ui`, `pnpm db <command>` (development data), `pnpm backups` and `pnpm restore <file>` (real data), `pnpm phone` (access from other devices, real data), `pnpm content:compose` (makes `src/content` from `curriculum/`) and `pnpm content:check`
+| Command | Does |
+|---|---|
+| `pnpm check` | typecheck, lint, unit tests, UI audit and content check together |
+| `pnpm typecheck`, `lint`, `test:unit`, `audit:ui`, `content:check` | each on its own (there is no `pnpm test`) |
+| `pnpm build`, then `pnpm test:build` | production build, then the smoke test of it |
+| `pnpm test:e2e` | Playwright and axe, WCAG 2.2 AA, light and dark. About 6 minutes |
+| `pnpm dev`, `pnpm demo` | development server; built app on development data (port 4311) |
+| `pnpm db <command>` | development data |
+| `pnpm content:compose` | makes `src/content` from `curriculum/` |
+| `pnpm start`, `backups`, `restore <file>`, `phone` | **real data.** Only when the user asks |
 
-`pnpm check` runs typecheck, lint, unit tests, the UI audit and the content check at the same time.
+- `pnpm build` replaces `.output`, which a running `demo` or `start` is serving. Build in a copy when one is running.
+- Run the heavy suites one at a time. `tests/audio/say.test.ts` and `tests/e2e/speed.spec.ts` fail when the machine is busy; run them alone before calling it a defect.
 
 ## Conventions
 
@@ -46,6 +72,7 @@ Gate 1 approved 2026-12-23. Phase 2 is done and approved by the user on 2026-12-
 - Server-only modules end in `.server.ts`.
 - Dates are stored as UTC milliseconds. The study day starts at 04:00 local time.
 - Tests that cover a requirement start with its id: `REQ-004 buries siblings on the same day`.
+- Client calls stop after 15 seconds by default (`src/components/call.ts`). Anything slower must pass a longer `timeoutMs`.
 - Finnish text carries `lang="fi"`.
 - Exact versions in `package.json`, no ranges. New dependencies need a reason in `specs/architecture.md`.
 

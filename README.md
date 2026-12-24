@@ -104,7 +104,7 @@ pnpm backups
 pnpm restore <file>
 ```
 
-The second command only shows what would happen. Add `--yes` to do it.
+The second command only shows what would happen. Add `--yes` to do it. Both work on the profile in use. Add `--profile=<id>` for another one.
 
 **Move to another Mac:** Settings, Export, JSON. On the other Mac, Settings, Import. Schedules and history come along.
 
