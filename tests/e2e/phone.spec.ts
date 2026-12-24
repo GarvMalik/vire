@@ -46,7 +46,7 @@ test('R7.1.6 on a phone an open pack starts with its first word in view', async 
 test('R7.1.6 the packs of Decks stand under their headings, and Words has none', async ({ page, course }) => {
   await gotoReady(page, `${course.url}/decks`)
   await expect(page.locator('#content h3')).toHaveText(['British slang', 'American slang', 'Gen Z & internet', 'Everyday idioms & reactions', 'Precision & C1 swaps'])
-  await expect(page.getByRole('button', { name: /^Show words/ })).toHaveCount(7)
+  await expect(page.getByRole('button', { name: /^Show words/ })).toHaveCount(11)
   await gotoReady(page, `${course.url}/words`)
   await expect(page.getByRole('button', { name: /^Show words/ })).toHaveCount(11)
   await expect(page.locator('#content h3')).toHaveCount(0)
