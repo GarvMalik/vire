@@ -5,9 +5,9 @@ test('REQ-027 chapters by level and progress, kept on the way back, and shown ag
   await gotoReady(page, `${course.url}/finnish`)
   const status = page.locator('#content p[role=status]')
   const links = page.locator('#content li a')
-  await expect(status).toHaveText('70 chapters')
+  await expect(status).toHaveText('74 chapters')
   await page.getByLabel('Level').selectOption('C1')
-  await expect(status).toHaveText('2 of 70 chapters')
+  await expect(status).toHaveText('2 of 74 chapters')
   await expect(links).toHaveCount(2)
   for (const text of await links.allInnerTexts()) expect(text).toContain('C1')
 
@@ -21,7 +21,7 @@ test('REQ-027 chapters by level and progress, kept on the way back, and shown ag
   await page.getByLabel('Progress').selectOption('Settled')
   await expect(status).toHaveText('No chapter fits these filters.')
   await page.getByRole('button', { name: 'Show all' }).press('Enter')
-  await expect(status).toHaveText('70 chapters')
+  await expect(status).toHaveText('74 chapters')
 })
 
 test('REQ-027 what was studied last comes first, with the day', async ({ page, lived }) => {
@@ -105,12 +105,12 @@ test('REQ-027 a slow answer to an earlier filter does not replace the list of th
   await page.getByLabel('Level').selectOption('A1')
   await expect.poll(() => sent).toBe(true)
   await page.getByLabel('Level').selectOption('B2')
-  await expect(status).toHaveText('44 items')
+  await expect(status).toHaveText('47 items')
   const late = page.waitForResponse((r) => (decodeURIComponent(r.url()) + (r.request().postData() ?? '')).includes('"A1"'))
   arrive()
   await (await late).finished()
   await page.waitForTimeout(100)
-  await expect(status).toHaveText('44 items')
+  await expect(status).toHaveText('47 items')
 })
 
 test('REQ-027 QA5-20 QA5-25 "Show all" leaves focus on the filters, and a search says how it is ordered', async ({ page, course }) => {

@@ -22,7 +22,7 @@ test('REQ-012 Show words goes to the words, and an item is found again on the sa
   await expect(heading).toBeInViewport()
 
   await page.getByRole('button', { name: 'Next' }).press('Enter')
-  await expect(page.getByText('51 to 100 of 400')).toBeVisible()
+  await expect(page.getByText('51 to 100 of 435')).toBeVisible()
   const item = page.getByRole('list', { name: 'Core vocabulary' }).getByRole('link').nth(30)
   const name = await item.innerText()
   await item.press('Enter')

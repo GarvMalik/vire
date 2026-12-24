@@ -38,8 +38,8 @@ export function SettingsScreen() {
 
 const SECTIONS = [
   ['study', 'Study'],
-  ['memory-settings', 'Memory settings'],
   ['voices-section', 'Voices'],
+  ['memory-settings', 'Memory settings'],
   ['profiles', 'Profiles'],
   ['export', 'Export'],
   ['import', 'Import'],
@@ -165,18 +165,6 @@ function Sections({ initial }: { initial: Settings }) {
         </form>
       </Section>
 
-      <Section id="memory-settings" title="Memory settings">
-        <Retention
-          key={imports}
-          saved={saved}
-          onSaved={(next) => {
-            setSaved(next)
-            setFields((prev) => ({ ...prev, maximumIntervalDays: String(next.maximumIntervalDays) }))
-          }}
-        />
-        <Weights key={`weights ${imports}`} />
-      </Section>
-
       <Voices fields={fields} onChange={set} />
 
       <div
@@ -212,6 +200,18 @@ function Sections({ initial }: { initial: Settings }) {
           </p>
         </div>
       </div>
+
+      <Section id="memory-settings" title="Memory settings">
+        <Retention
+          key={imports}
+          saved={saved}
+          onSaved={(next) => {
+            setSaved(next)
+            setFields((prev) => ({ ...prev, maximumIntervalDays: String(next.maximumIntervalDays) }))
+          }}
+        />
+        <Weights key={`weights ${imports}`} />
+      </Section>
 
       <Section id="profiles" title="Profiles">
         <Profiles onChanged={() => void imported()} />

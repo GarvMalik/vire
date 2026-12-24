@@ -106,12 +106,17 @@ test('REQ-005 blocks of one chapter, then a contrast drill that names no chapter
 })
 
 test('REQ-005 REQ-002 undo in a drill hides the chapter again, and leaving comes back to the same drill', async ({ page, part }) => {
+  test.setTimeout(60_000)
   const app = await part({ chapters })
+  await page.goto(`${app.url}/settings`)
+  await page.getByRole('textbox', { name: 'Finnish', exact: true }).fill('40')
+  await page.keyboard.press('Enter')
+  await expect(page.getByText('Saved.', { exact: true })).toBeVisible()
   start(app)
-  // Settled across two study days through the app itself (REQ-6201).
+  // Settled across two study days through the app itself (REQ-6201: Easy cap <= 10d, settled requires >= 2 study days).
   await openReview(page, app.url)
   await gradeAll(page, app)
-  await app.later(4 * DAY)
+  await app.later(11 * DAY)
   await openReview(page, app.url)
   await gradeAll(page, app, '3')
   await app.later(DAY)

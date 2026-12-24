@@ -93,6 +93,14 @@ test('REQ-012 REQ-005 REQ-015 own chapters, an own item, search, study and a con
   expect(texts).toHaveLength(7)
   expect(texts).toContain(WORD)
 
+  // REQ-6201: first-sight Easy is capped <= 10d and settling requires >= 2 distinct successful study days.
+  await app.later(11 * DAY)
+  await openReview(page, app.url)
+  while (await prompt(page).count()) {
+    await reveal(page)
+    await gradeSaved(page, '3')
+  }
+
   await app.later(DAY)
   await page.goto(app.url)
   await page.getByRole('link', { name: `Start contrast drill: ${SET}` }).press('Enter')
