@@ -179,3 +179,25 @@ lang: en
 to: fi
 rule: In *nähdä* the *d* belongs to old Finnish patterns and speech avoids it. *Radio* and *idea* are loans, and their *d* is part of the word.
 vs: nähdä : nähä | can go | radio | stays | remark
+
+# kuuntele-teha | tehdä | concept | - | A2.1 | listening: dropped d in a spoken sentence
+ex: Mitä meidän pitää tehdä huomenna? | Mitä meiän pitää tehä huomenna? | What do we have to do tomorrow?
+> listen | Which standard sentence matches what you hear? | Mitä meidän pitää tehdä huomenna?
+audio: Mitä meiän pitää tehä huomenna?
+options: Mitä meidän pitää tehdä huomenna?; Mitä teidän pitää tehdä huomenna?; Mitä meidän piti tehdä eilen?
+lang: en
+to: fi
+reg: spoken
+rule: Spoken *meiän* drops *d* from *meidän*, and *tehä* drops *d* after *h* from *tehdä*.
+vs: Mitä meiän pitää tehä? | spoken | Mitä meidän pitää tehdä? | standard | remark
+
+# kuuntele-kattoo | katsoa | concept | - | A2.2 | listening: tt for ts in a spoken sentence
+ex: Katso tätä, minä tein tämän itse. | Kato tätä, mä tein tän itte. | Look at this, I made this myself.
+> listen | What does the speaker say? | Look at this, I made this myself.
+audio: Kato tätä, mä tein tän itte.
+options: Look at this, I made this myself.; Wait a moment, I am doing this myself.; Look at that, he made it himself.
+lang: en
+to: en
+reg: spoken
+rule: *Kato* is the spoken command of *katsoa* (*ts* becomes *tt*, weakened to *t*), and *itte* is spoken *itse*.
+vs: Kato tätä! | Look at this! | Mä tein tän itte. | I made this myself.

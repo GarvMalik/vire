@@ -1431,6 +1431,160 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.particles.kuuntele-mentais",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening: spoken conditional suggestion",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mitä jos menisimme huomenna kahville?",
+            "spoken": "Mitä jos me mentäis huomenna kahville?",
+            "regional": null,
+            "gloss": "What if we went for coffee tomorrow?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Mitä jos menisimme huomenna kahville?",
+              "Menimme eilen yhdessä kahville.",
+              "Menemme tänään illalla kahville."
+            ],
+            "audio": "Mitä jos me mentäis huomenna kahville?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä jos menisimme huomenna kahville?",
+            "register": "spoken",
+            "accept": [
+              "Mitä jos menisimme huomenna kahville?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Me mentäis* is the spoken passive conditional (*mentäisiin* without *-iin*), used to float a tentative plan.",
+              "contrast": {
+                "a": "Me mentäis kahville.",
+                "aGloss": "We would go for coffee.",
+                "b": "Me mennään kahville.",
+                "bGloss": "We are going for coffee."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä jos menisimme huomenna kahville?",
+                "spoken": "Mitä jos me mentäis huomenna kahville?",
+                "regional": null,
+                "gloss": "What if we went for coffee tomorrow?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.particles.kuuntele-et-mut",
+      "kind": "concept",
+      "lemma": "mutta",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening: short spoken connectors et and mut",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän sanoi, että hän tulisi, mutta hänellä on kiire.",
+            "spoken": "Se sano, et se tulis, mut sillä on kiire.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she said they would come, but they are busy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What does the speaker mean?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "They said they would come, but they are busy.",
+              "They said they are coming right now.",
+              "You said you would come, and you are not busy."
+            ],
+            "audio": "Se sano, et se tulis, mut sillä on kiire."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "They said they would come, but they are busy.",
+            "register": "spoken",
+            "accept": [
+              "They said they would come, but they are busy."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Here *et* is shortened *että* (‘that’), *mut* is *mutta* (‘but’), and *sillä* is spoken *hänellä*.",
+              "contrast": {
+                "a": "Se sano, et se tulis.",
+                "aGloss": "They said they would come.",
+                "b": "Mut sillä on kiire.",
+                "bGloss": "But they are busy."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän sanoi, että hän tulisi, mutta hänellä on kiire.",
+                "spoken": "Se sano, et se tulis, mut sillä on kiire.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she said they would come, but they are busy."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

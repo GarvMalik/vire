@@ -157,3 +157,31 @@ test('REQ-006 REQ-015 a listening card that nothing can play gives its place to 
   await page.keyboard.press('4')
   await expect(finished(page)).toBeVisible()
 })
+
+test('R7.4.2 REQ-006 sentence listening plays prompt.audio without leaking it before reveal, and replays it after', async ({ page, part }) => {
+  const app = await part({ items: [mode('listen', (c) => Boolean(c.prompt.audio))] })
+  start(app, PICKED)
+  const said = spoken(page)
+  await openReview(page, app.url)
+  const card = await asked(page, app)
+  const row = query<{ prompt: string }>(app.dir, `SELECT prompt FROM cards WHERE id = '${card.id}'`)[0]
+  const clip = (JSON.parse(row?.prompt ?? '{}') as Card['prompt']).audio ?? ''
+  expect(clip.length).toBeGreaterThan(5)
+  // Before reveal: the spoken clip is nowhere in the DOM or accessibility tree, and is what is played.
+  expect(await findAnywhere(page, [clip])).toEqual([])
+  await expect.poll(() => said.length).toBeGreaterThanOrEqual(1)
+  expect(said[0]).toContain(clip)
+
+  // Reveal by choosing the right option, then verify "You heard" shows the clip and A replays it.
+  const shown = await choices(page).getByRole('button').allInnerTexts()
+  const at = String(shown.findIndex((t) => t.endsWith(card.display)) + 1)
+  await page.keyboard.press(at)
+  await expect(answer(page)).toBeFocused()
+  await expect(page.locator('main')).toContainText('You heard')
+  await expect(page.locator('main')).toContainText(clip)
+
+  const beforeReplay = said.length
+  await page.keyboard.press('a')
+  await expect.poll(() => said.length).toBe(beforeReplay + 1)
+  expect(said[beforeReplay]).toContain(clip)
+})

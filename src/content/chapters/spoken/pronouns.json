@@ -1386,6 +1386,160 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.kuuntele-me-ne",
+      "kind": "concept",
+      "lemma": "me",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "listening: we with passive in speech",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Me kävimme eilen kirjastossa.",
+            "spoken": "Me käytiin eilen kirjastossa.",
+            "regional": null,
+            "gloss": "We went to the library yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Me kävimme eilen kirjastossa.",
+              "He kävivät eilen kirjastossa.",
+              "Minä kävin eilen kirjastossa."
+            ],
+            "audio": "Me käytiin eilen kirjastossa."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Me kävimme eilen kirjastossa.",
+            "register": "spoken",
+            "accept": [
+              "Me kävimme eilen kirjastossa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Spoken Finnish pairs *me* with the past passive *käytiin*, matching standard *me kävimme*.",
+              "contrast": {
+                "a": "Me käytiin kirjastossa.",
+                "aGloss": "spoken",
+                "b": "Me kävimme kirjastossa.",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Me kävimme eilen kirjastossa.",
+                "spoken": "Me käytiin eilen kirjastossa.",
+                "regional": null,
+                "gloss": "We went to the library yesterday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.pronouns.kuuntele-ne-se",
+      "kind": "concept",
+      "lemma": "ne",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "listening: se and ne for people in speech",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "He asuvat nyt lähellä asemaa.",
+            "spoken": "Ne asuu nyt lähellä asemaa.",
+            "regional": null,
+            "gloss": "They live near the station now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "He asuvat nyt lähellä asemaa.",
+              "Hän asuu nyt lähellä asemaa.",
+              "Me asumme nyt lähellä asemaa."
+            ],
+            "audio": "Ne asuu nyt lähellä asemaa."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "He asuvat nyt lähellä asemaa.",
+            "register": "spoken",
+            "accept": [
+              "He asuvat nyt lähellä asemaa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In speech *ne* refers to people (‘they’) and takes the singular verb *asuu*, matching standard *he asuvat*.",
+              "contrast": {
+                "a": "Ne asuu lähellä.",
+                "aGloss": "spoken",
+                "b": "He asuvat lähellä.",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "He asuvat nyt lähellä asemaa.",
+                "spoken": "Ne asuu nyt lähellä asemaa.",
+                "regional": null,
+                "gloss": "They live near the station now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

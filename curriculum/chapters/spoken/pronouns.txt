@@ -190,3 +190,25 @@ reg: spoken
 form: *tuo*, spoken
 > register | Mikä tämä on? | Mikä tää on?
 to: spoken
+
+# kuuntele-me-ne | me | concept | - | A1.3 | listening: we with passive in speech
+ex: Me kävimme eilen kirjastossa. | Me käytiin eilen kirjastossa. | We went to the library yesterday.
+> listen | Which standard sentence matches what you hear? | Me kävimme eilen kirjastossa.
+audio: Me käytiin eilen kirjastossa.
+options: Me kävimme eilen kirjastossa.; He kävivät eilen kirjastossa.; Minä kävin eilen kirjastossa.
+lang: en
+to: fi
+reg: spoken
+rule: Spoken Finnish pairs *me* with the past passive *käytiin*, matching standard *me kävimme*.
+vs: Me käytiin kirjastossa. | spoken | Me kävimme kirjastossa. | standard | remark
+
+# kuuntele-ne-se | ne | concept | - | A1.3 | listening: se and ne for people in speech
+ex: He asuvat nyt lähellä asemaa. | Ne asuu nyt lähellä asemaa. | They live near the station now.
+> listen | Which standard sentence matches what you hear? | He asuvat nyt lähellä asemaa.
+audio: Ne asuu nyt lähellä asemaa.
+options: He asuvat nyt lähellä asemaa.; Hän asuu nyt lähellä asemaa.; Me asumme nyt lähellä asemaa.
+lang: en
+to: fi
+reg: spoken
+rule: In speech *ne* refers to people (‘they’) and takes the singular verb *asuu*, matching standard *he asuvat*.
+vs: Ne asuu lähellä. | spoken | He asuvat lähellä. | standard | remark

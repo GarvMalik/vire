@@ -894,6 +894,154 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.kuuntele-kasky",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening: command versus statement",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tule tänne nyt.",
+            "spoken": "Tuu tänne nyt.",
+            "regional": null,
+            "gloss": "Come here now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the sentence you hear",
+            "text": "Which sentence do you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Tule tänne nyt.",
+              "Tulet tänne nyt.",
+              "Tulee tänne nyt."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tule tänne nyt.",
+            "accept": [
+              "Tule tänne nyt."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The command *tule* causes boundary gemination on *tänne*, so the *t* sounds long even though *tule* has no *-t* ending.",
+              "contrast": {
+                "a": "Tule tänne nyt.",
+                "aGloss": "Come here now.",
+                "b": "Tulet tänne nyt.",
+                "bGloss": "You are coming here now."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tule tänne nyt.",
+                "spoken": "Tuu tänne nyt.",
+                "regional": null,
+                "gloss": "Come here now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.boundary.kuuntele-kielto",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening: negative verb before a consonant",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En mene sinne tänään.",
+            "spoken": "Mä en mee sinne tänään.",
+            "regional": null,
+            "gloss": "I am not going there today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the sentence you hear",
+            "text": "Which sentence do you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "En mene sinne tänään.",
+              "Menen sinne tänään.",
+              "Emme mene sinne tänään."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "En mene sinne tänään.",
+            "accept": [
+              "En mene sinne tänään."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After *en*, the bare stem *mene* triggers boundary gemination on the *s* of *sinne*.",
+              "contrast": {
+                "a": "En mene sinne tänään.",
+                "aGloss": "I am not going there today.",
+                "b": "Menen sinne tänään.",
+                "bGloss": "I am going there today."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En mene sinne tänään.",
+                "spoken": "Mä en mee sinne tänään.",
+                "regional": null,
+                "gloss": "I am not going there today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

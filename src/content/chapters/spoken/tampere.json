@@ -1116,6 +1116,160 @@
       "licence": "Vire original content",
       "reviewStatus": "needs-review",
       "doubt": "The Kotus etymological dictionary has only ‘pavement’. The meaning ‘kerb’ in Tampere rests on a popular word list and a discussion forum."
+    },
+    {
+      "key": "fi.spoken.tampere.kuuntele-tampere-taala",
+      "kind": "concept",
+      "lemma": "täällä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "listening: Tampere mää, sää and täälä",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minä olen täällä, missä sinä olet?",
+            "spoken": "Mä oon täällä, missä sä oot?",
+            "regional": "Mää oon täälä, missä sää oot?",
+            "gloss": "I am here, where are you?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Minä olen täällä, missä sinä olet?",
+              "Minä olin siellä, missä sinä olit?",
+              "Me olemme täällä, missä he ovat?"
+            ],
+            "audio": "Mää oon täälä, missä sää oot?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minä olen täällä, missä sinä olet?",
+            "register": "spoken",
+            "accept": [
+              "Minä olen täällä, missä sinä olet?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Tampere and Häme speech lengthens *mä, sä* to *mää, sää* and shortens *ll* in *täälä* (*täällä*).",
+              "contrast": {
+                "a": "Mää oon täälä.",
+                "aGloss": "Tampere",
+                "b": "Mä oon täällä.",
+                "bGloss": "general speech",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minä olen täällä, missä sinä olet?",
+                "spoken": "Mä oon täällä, missä sä oot?",
+                "regional": "Mää oon täälä, missä sää oot?",
+                "gloss": "I am here, where are you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.tampere.kuuntele-tampere-metsa",
+      "kind": "concept",
+      "lemma": "metsä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "listening: western r for d and tt for ts",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Menimme metsään ja avaimet ovat pöydällä.",
+            "spoken": "Me mentiin metsään ja avaimet on pöydällä.",
+            "regional": "Me mentiin mettään ja avaimet on pöyrällä.",
+            "gloss": "We went into the forest and the keys are on the table."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Menimme metsään ja avaimet ovat pöydällä.",
+              "Menimme kauppaan ja avaimet ovat laukussa.",
+              "Kävimme metsässä ja avaimet jäivät kotiin."
+            ],
+            "audio": "Me mentiin mettään ja avaimet on pöyrällä."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Menimme metsään ja avaimet ovat pöydällä.",
+            "register": "spoken",
+            "accept": [
+              "Menimme metsään ja avaimet ovat pöydällä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Receptive western features: *mettään* has *tt* for standard *ts* (*metsään*), and *pöyrällä* has *r* for *d* (*pöydällä*).",
+              "contrast": {
+                "a": "mettään ja pöyrällä",
+                "aGloss": "regional",
+                "b": "metsään ja pöydällä",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menimme metsään ja avaimet ovat pöydällä.",
+                "spoken": "Me mentiin metsään ja avaimet on pöydällä.",
+                "regional": "Me mentiin mettään ja avaimet on pöyrällä.",
+                "gloss": "We went into the forest and the keys are on the table."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

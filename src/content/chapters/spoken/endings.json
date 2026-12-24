@@ -1374,6 +1374,160 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.kuuntele-tullu",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: dropped final sounds in speech",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän ei ole vielä tullut kotiin.",
+            "spoken": "Se ei oo vielä tullu kotiin.",
+            "regional": null,
+            "gloss": "He or she has not come home yet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Hän ei ole vielä tullut kotiin.",
+              "Hän on jo tullut kotiin.",
+              "Hän ei tule vielä kotiin."
+            ],
+            "audio": "Se ei oo vielä tullu kotiin."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Hän ei ole vielä tullut kotiin.",
+            "register": "spoken",
+            "accept": [
+              "Hän ei ole vielä tullut kotiin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In speech *tullut* loses its final *-t* (*tullu*), and *ei ole* shortens to *ei oo*.",
+              "contrast": {
+                "a": "Se ei oo vielä tullu.",
+                "aGloss": "spoken",
+                "b": "Hän ei ole vielä tullut.",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän ei ole vielä tullut kotiin.",
+                "spoken": "Se ei oo vielä tullu kotiin.",
+                "regional": null,
+                "gloss": "He or she has not come home yet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.endings.kuuntele-suomeks",
+      "kind": "concept",
+      "lemma": "suomi",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: shortened -ksi and -i endings",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on uusi kirja suomeksi.",
+            "spoken": "Mulla on uus kirja suomeks.",
+            "regional": null,
+            "gloss": "I have a new book in Finnish."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Minulla on uusi kirja suomeksi.",
+              "Sinulla on uusi kirja suomeksi.",
+              "Minulla on uusi kirja Suomessa."
+            ],
+            "audio": "Mulla on uus kirja suomeks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minulla on uusi kirja suomeksi.",
+            "register": "spoken",
+            "accept": [
+              "Minulla on uusi kirja suomeksi."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Both *uusi* (*uus*) and *-ksi* (*suomeks*) drop final *-i* after *s*, while *mulla* marks the owner as ‘I’.",
+              "contrast": {
+                "a": "Mulla on uus kirja suomeks.",
+                "aGloss": "spoken",
+                "b": "Minulla on uusi kirja suomeksi.",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on uusi kirja suomeksi.",
+                "spoken": "Mulla on uus kirja suomeks.",
+                "regional": null,
+                "gloss": "I have a new book in Finnish."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

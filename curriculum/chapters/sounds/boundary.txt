@@ -120,3 +120,23 @@ no: minulles = The *s* you may hear is the beginning of *se*.
 no: minulla = This is ‘at me’. Giving goes ‘to’ someone.
 rule: *-lle* often lengthens the next consonant, though not for everybody. Nothing in the spelling tells you.
 vs: minulle se | often a long s | minulla se | short s | remark
+
+# kuuntele-kasky | tulla | concept | - | B1.1 | listening: command versus statement
+ex: Tule tänne nyt. | Tuu tänne nyt. | Come here now.
+> listen | Which sentence do you hear? | Tule tänne nyt.
+instruction: Listen, and choose the sentence you hear
+options: Tule tänne nyt.; Tulet tänne nyt.; Tulee tänne nyt.
+lang: en
+to: fi
+rule: The command *tule* causes boundary gemination on *tänne*, so the *t* sounds long even though *tule* has no *-t* ending.
+vs: Tule tänne nyt. | Come here now. | Tulet tänne nyt. | You are coming here now.
+
+# kuuntele-kielto | mennä | concept | - | B1.1 | listening: negative verb before a consonant
+ex: En mene sinne tänään. | Mä en mee sinne tänään. | I am not going there today.
+> listen | Which sentence do you hear? | En mene sinne tänään.
+instruction: Listen, and choose the sentence you hear
+options: En mene sinne tänään.; Menen sinne tänään.; Emme mene sinne tänään.
+lang: en
+to: fi
+rule: After *en*, the bare stem *mene* triggers boundary gemination on the *s* of *sinne*.
+vs: En mene sinne tänään. | I am not going there today. | Menen sinne tänään. | I am going there today.

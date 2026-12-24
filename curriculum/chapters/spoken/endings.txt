@@ -182,3 +182,25 @@ reg: spoken
 form: *avain*, t-plural
 > register | Avaimet ovat takin taskussa. | Avaimet on takin taskussa.
 to: spoken
+
+# kuuntele-tullu | tulla | concept | - | A2.1 | listening: dropped final sounds in speech
+ex: Hän ei ole vielä tullut kotiin. | Se ei oo vielä tullu kotiin. | He or she has not come home yet.
+> listen | Which standard sentence matches what you hear? | Hän ei ole vielä tullut kotiin.
+audio: Se ei oo vielä tullu kotiin.
+options: Hän ei ole vielä tullut kotiin.; Hän on jo tullut kotiin.; Hän ei tule vielä kotiin.
+lang: en
+to: fi
+reg: spoken
+rule: In speech *tullut* loses its final *-t* (*tullu*), and *ei ole* shortens to *ei oo*.
+vs: Se ei oo vielä tullu. | spoken | Hän ei ole vielä tullut. | standard | remark
+
+# kuuntele-suomeks | suomi | concept | - | A2.1 | listening: shortened -ksi and -i endings
+ex: Minulla on uusi kirja suomeksi. | Mulla on uus kirja suomeks. | I have a new book in Finnish.
+> listen | Which standard sentence matches what you hear? | Minulla on uusi kirja suomeksi.
+audio: Mulla on uus kirja suomeks.
+options: Minulla on uusi kirja suomeksi.; Sinulla on uusi kirja suomeksi.; Minulla on uusi kirja Suomessa.
+lang: en
+to: fi
+reg: spoken
+rule: Both *uusi* (*uus*) and *-ksi* (*suomeks*) drop final *-i* after *s*, while *mulla* marks the owner as ‘I’.
+vs: Mulla on uus kirja suomeks. | spoken | Minulla on uusi kirja suomeksi. | standard | remark

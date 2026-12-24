@@ -195,3 +195,25 @@ form: *syödä*, form in *-mään*
 ex: Menemme syömään. | Me mennään syömään. | We’re going to eat.
 > register | Menen nukkumaan. | Mä meen nukkuun. / Mä meen nukkumaan.
 to: spoken
+
+# kuuntele-tuun-meen | tulla | concept | - | A1.3 | listening: short verb stems oon, meen and tuun
+ex: Tulen kohta, olen jo matkalla. | Mä tuun kohta, mä oon jo matkalla. | I am coming soon, I am already on the way.
+> listen | Which standard sentence matches what you hear? | Tulen kohta, olen jo matkalla.
+audio: Mä tuun kohta, mä oon jo matkalla.
+options: Tulen kohta, olen jo matkalla.; Menen kohta, olen vielä kotona.; Tulet kohta, olet jo matkalla.
+lang: en
+to: fi
+reg: spoken
+rule: *Tuun* shortens *tulen* and *oon* shortens *olen*; the final *-n* keeps the subject as ‘I’.
+vs: Mä tuun kohta. | I am coming soon. | Sä tuut kohta. | You are coming soon.
+
+# kuuntele-nukkuun | nukkua | concept | - | A1.3 | listening: shortened -maan infinitive in speech
+ex: Menen nyt hakemaan paketin postista. | Mä meen nyt hakeen paketin postista. | I am going to fetch the parcel from the post office now.
+> listen | What is the speaker going to do? | Fetch a parcel from the post office.
+audio: Mä meen nyt hakeen paketin postista.
+options: Fetch a parcel from the post office.; Send a letter at the post office.; Wait for a parcel at home.
+lang: en
+to: en
+reg: spoken
+rule: After *meen* (*menen*), *hakemaan* drops *m* and lengthens the vowel to *hakeen*.
+vs: Mä meen hakeen paketin. | spoken | Menen hakemaan paketin. | standard | remark

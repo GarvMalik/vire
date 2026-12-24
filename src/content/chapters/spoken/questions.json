@@ -1362,6 +1362,159 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.kuuntele-ooks",
+      "kind": "concept",
+      "lemma": "olla",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: spoken yes-no question with -ks",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Oletko sinä huomenna töissä?",
+            "spoken": "Ooks sä huomenna töissä?",
+            "regional": null,
+            "gloss": "Are you at work tomorrow?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Oletko sinä huomenna töissä?",
+              "Sinä olet huomenna töissä.",
+              "Onko hän huomenna töissä?"
+            ],
+            "audio": "Ooks sä huomenna töissä?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Oletko sinä huomenna töissä?",
+            "register": "spoken",
+            "accept": [
+              "Oletko sinä huomenna töissä?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ooks sä* fuses *oletko sinä* into a spoken question, with the verb first and *-ko* worn down to *-ks*.",
+              "contrast": {
+                "a": "Ooks sä töissä?",
+                "aGloss": "spoken",
+                "b": "Oletko sinä töissä?",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oletko sinä huomenna töissä?",
+                "spoken": "Ooks sä huomenna töissä?",
+                "regional": null,
+                "gloss": "Are you at work tomorrow?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.questions.kuuntele-eiks-eks",
+      "kind": "concept",
+      "lemma": "etkö",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: spoken negative question eks versus eiks",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Etkö tule huomenna mukaan?",
+            "spoken": "Eks sä tuu huomenna mukaan?",
+            "regional": null,
+            "gloss": "Are you not coming along tomorrow?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What is the speaker asking?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Aren’t you coming along tomorrow?",
+              "Isn’t he or she coming along tomorrow?",
+              "Are you coming home tomorrow?"
+            ],
+            "audio": "Eks sä tuu huomenna mukaan?"
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Aren’t you coming along tomorrow?",
+            "register": "spoken",
+            "accept": [
+              "Aren’t you coming along tomorrow?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Eks sä* comes from *etkö sinä* (‘don’t you’), whereas *eiks se* asks about a third person (‘doesn’t he or she’).",
+              "contrast": {
+                "a": "Eks sä tuu?",
+                "aGloss": "Aren’t you coming?",
+                "b": "Eiks se tuu?",
+                "bGloss": "Isn’t he or she coming?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Etkö tule huomenna mukaan?",
+                "spoken": "Eks sä tuu huomenna mukaan?",
+                "regional": null,
+                "gloss": "Are you not coming along tomorrow?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

@@ -154,3 +154,25 @@ ex: Istuimme reunakivellä. | Me istuttiin reunakivellä. | We sat on the kerb. 
 > flip | Me istuttiin rotvallilla. | We sat on the kerb.
 rule: The standard word is *reunakivi*, ‘edge stone’.
 vs: rotvalli | regional | reunakivi | standard | remark
+
+# kuuntele-tampere-taala | täällä | concept | - | A2.2 | listening: Tampere mää, sää and täälä
+ex: Minä olen täällä, missä sinä olet? | Mä oon täällä, missä sä oot? | I am here, where are you? | Mää oon täälä, missä sää oot?
+> listen | Which standard sentence matches what you hear? | Minä olen täällä, missä sinä olet?
+audio: Mää oon täälä, missä sää oot?
+options: Minä olen täällä, missä sinä olet?; Minä olin siellä, missä sinä olit?; Me olemme täällä, missä he ovat?
+lang: en
+to: fi
+reg: spoken
+rule: Tampere and Häme speech lengthens *mä, sä* to *mää, sää* and shortens *ll* in *täälä* (*täällä*).
+vs: Mää oon täälä. | Tampere | Mä oon täällä. | general speech | remark
+
+# kuuntele-tampere-metsa | metsä | concept | - | B1.1 | listening: western r for d and tt for ts
+ex: Menimme metsään ja avaimet ovat pöydällä. | Me mentiin metsään ja avaimet on pöydällä. | We went into the forest and the keys are on the table. | Me mentiin mettään ja avaimet on pöyrällä.
+> listen | Which standard sentence matches what you hear? | Menimme metsään ja avaimet ovat pöydällä.
+audio: Me mentiin mettään ja avaimet on pöyrällä.
+options: Menimme metsään ja avaimet ovat pöydällä.; Menimme kauppaan ja avaimet ovat laukussa.; Kävimme metsässä ja avaimet jäivät kotiin.
+lang: en
+to: fi
+reg: spoken
+rule: Receptive western features: *mettään* has *tt* for standard *ts* (*metsään*), and *pöyrällä* has *r* for *d* (*pöydällä*).
+vs: mettään ja pöyrällä | regional | metsään ja pöydällä | standard | remark

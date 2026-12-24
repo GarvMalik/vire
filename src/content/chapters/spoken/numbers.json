@@ -1380,6 +1380,160 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kuuntele-hinta",
+      "kind": "concept",
+      "lemma": "hinta",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: spoken price",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lippu maksaa kaksikymmentäviisi euroa.",
+            "spoken": "Lippu maksaa kakskytviis euroo.",
+            "regional": null,
+            "gloss": "The ticket costs twenty-five euros."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "How much does the ticket cost?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Twenty-five euros.",
+              "Thirty-five euros.",
+              "Fifteen euros."
+            ],
+            "audio": "Lippu maksaa kakskytviis euroo."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Twenty-five euros.",
+            "register": "spoken",
+            "accept": [
+              "Twenty-five euros."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kakskytviis* puts *kaks* (2), *-kyt* (tens) and *viis* (5) straight together, and *euroa* merges to *euroo*.",
+              "contrast": {
+                "a": "kakskytviis",
+                "aGloss": "25",
+                "b": "kolkytviis",
+                "bGloss": "35",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lippu maksaa kaksikymmentäviisi euroa.",
+                "spoken": "Lippu maksaa kakskytviis euroo.",
+                "regional": null,
+                "gloss": "The ticket costs twenty-five euros."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.numbers.kuuntele-aika",
+      "kind": "concept",
+      "lemma": "puoli",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: spoken clock time",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Bussi lähtee puoli seitsemältä.",
+            "spoken": "Bussi lähtee puol seittemältä.",
+            "regional": null,
+            "gloss": "The bus leaves at half past six."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What time does the bus leave?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "At 6:30.",
+              "At 7:30.",
+              "At 7:00."
+            ],
+            "audio": "Bussi lähtee puol seittemältä."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "At 6:30.",
+            "register": "spoken",
+            "accept": [
+              "At 6:30."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Puol seittemältä* counts halfway towards seven, so it means 6:30, not 7:30.",
+              "contrast": {
+                "a": "puol seittemältä",
+                "aGloss": "at 6:30",
+                "b": "seittemältä",
+                "bGloss": "at 7:00",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Bussi lähtee puoli seitsemältä.",
+                "spoken": "Bussi lähtee puol seittemältä.",
+                "regional": null,
+                "gloss": "The bus leaves at half past six."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

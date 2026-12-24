@@ -181,3 +181,25 @@ reg: spoken
 form: *viisi*, partitive
 > register | Kello on viittä vaille yheksän. | Kello on viittä vaille yhdeksän.
 to: standard
+
+# kuuntele-hinta | hinta | concept | - | A2.1 | listening: spoken price
+ex: Lippu maksaa kaksikymmentäviisi euroa. | Lippu maksaa kakskytviis euroo. | The ticket costs twenty-five euros.
+> listen | How much does the ticket cost? | Twenty-five euros.
+audio: Lippu maksaa kakskytviis euroo.
+options: Twenty-five euros.; Thirty-five euros.; Fifteen euros.
+lang: en
+to: en
+reg: spoken
+rule: *Kakskytviis* puts *kaks* (2), *-kyt* (tens) and *viis* (5) straight together, and *euroa* merges to *euroo*.
+vs: kakskytviis | 25 | kolkytviis | 35 | remark
+
+# kuuntele-aika | puoli | concept | - | A2.1 | listening: spoken clock time
+ex: Bussi lähtee puoli seitsemältä. | Bussi lähtee puol seittemältä. | The bus leaves at half past six.
+> listen | What time does the bus leave? | At 6:30.
+audio: Bussi lähtee puol seittemältä.
+options: At 6:30.; At 7:30.; At 7:00.
+lang: en
+to: en
+reg: spoken
+rule: *Puol seittemältä* counts halfway towards seven, so it means 6:30, not 7:30.
+vs: puol seittemältä | at 6:30 | seittemältä | at 7:00 | remark

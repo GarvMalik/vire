@@ -172,3 +172,25 @@ reg: spoken
 form: *mennä*, passive, question, spoken
 > register | Mennäänkö ulos? | Mennäänks ulos?
 to: spoken
+
+# kuuntele-ooks | olla | concept | - | A2.1 | listening: spoken yes-no question with -ks
+ex: Oletko sinä huomenna töissä? | Ooks sä huomenna töissä? | Are you at work tomorrow?
+> listen | Which standard sentence matches what you hear? | Oletko sinä huomenna töissä?
+audio: Ooks sä huomenna töissä?
+options: Oletko sinä huomenna töissä?; Sinä olet huomenna töissä.; Onko hän huomenna töissä?
+lang: en
+to: fi
+reg: spoken
+rule: *Ooks sä* fuses *oletko sinä* into a spoken question, with the verb first and *-ko* worn down to *-ks*.
+vs: Ooks sä töissä? | spoken | Oletko sinä töissä? | standard | remark
+
+# kuuntele-eiks-eks | etkö | concept | - | A2.1 | listening: spoken negative question eks versus eiks
+ex: Etkö tule huomenna mukaan? | Eks sä tuu huomenna mukaan? | Are you not coming along tomorrow?
+> listen | What is the speaker asking? | Aren’t you coming along tomorrow?
+audio: Eks sä tuu huomenna mukaan?
+options: Aren’t you coming along tomorrow?; Isn’t he or she coming along tomorrow?; Are you coming home tomorrow?
+lang: en
+to: en
+reg: spoken
+rule: *Eks sä* comes from *etkö sinä* (‘don’t you’), whereas *eiks se* asks about a third person (‘doesn’t he or she’).
+vs: Eks sä tuu? | Aren’t you coming? | Eiks se tuu? | Isn’t he or she coming?

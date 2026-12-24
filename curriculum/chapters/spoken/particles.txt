@@ -175,3 +175,25 @@ reg: spoken
 form: *mennä*, passive conditional with *me*, spoken
 > register | Mitä jos me mentäis uimaan? | Mitä jos menisimme uimaan?
 to: standard
+
+# kuuntele-mentais | mennä | concept | - | B1.1 | listening: spoken conditional suggestion
+ex: Mitä jos menisimme huomenna kahville? | Mitä jos me mentäis huomenna kahville? | What if we went for coffee tomorrow?
+> listen | Which standard sentence matches what you hear? | Mitä jos menisimme huomenna kahville?
+audio: Mitä jos me mentäis huomenna kahville?
+options: Mitä jos menisimme huomenna kahville?; Menimme eilen yhdessä kahville.; Menemme tänään illalla kahville.
+lang: en
+to: fi
+reg: spoken
+rule: *Me mentäis* is the spoken passive conditional (*mentäisiin* without *-iin*), used to float a tentative plan.
+vs: Me mentäis kahville. | We would go for coffee. | Me mennään kahville. | We are going for coffee.
+
+# kuuntele-et-mut | mutta | concept | - | B1.1 | listening: short spoken connectors et and mut
+ex: Hän sanoi, että hän tulisi, mutta hänellä on kiire. | ~ Se sano, et se tulis, mut sillä on kiire. | He or she said they would come, but they are busy.
+> listen | What does the speaker mean? | They said they would come, but they are busy.
+audio: Se sano, et se tulis, mut sillä on kiire.
+options: They said they would come, but they are busy.; They said they are coming right now.; You said you would come, and you are not busy.
+lang: en
+to: en
+reg: spoken
+rule: Here *et* is shortened *että* (‘that’), *mut* is *mutta* (‘but’), and *sillä* is spoken *hänellä*.
+vs: Se sano, et se tulis. | They said they would come. | Mut sillä on kiire. | But they are busy.

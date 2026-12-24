@@ -1125,6 +1125,154 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.kuuntele-tapaan",
+      "kind": "concept",
+      "lemma": "tavata",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "listening: long vowel in an unstressed syllable",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tapaan hänet huomenna.",
+            "spoken": "Mä tapaan sen huomenna.",
+            "regional": null,
+            "gloss": "I will meet him or her tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the sentence you hear",
+            "text": "Which sentence do you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Tapaan hänet huomenna.",
+              "Tapan aikaa huomenna.",
+              "Tapasin hänet huomenna."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tapaan hänet huomenna.",
+            "accept": [
+              "Tapaan hänet huomenna."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Stress stays on the first syllable, while the long *aa* in *tapaan* marks *tavata* (to meet) rather than *tappaa* (to kill).",
+              "contrast": {
+                "a": "Tapaan hänet huomenna.",
+                "aGloss": "I will meet him or her tomorrow.",
+                "b": "Tapan aikaa.",
+                "bGloss": "I am killing time."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tapaan hänet huomenna.",
+                "spoken": "Mä tapaan sen huomenna.",
+                "regional": null,
+                "gloss": "I will meet him or her tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sounds.length.kuuntele-tuli-tuuli",
+      "kind": "concept",
+      "lemma": "tuuli",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "listening: short versus long sound in a sentence",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Ulkona on kova tuuli.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "There is a strong wind outside."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the sentence you hear",
+            "text": "Which sentence do you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Ulkona on kova tuuli.",
+              "Ulkona on kova tuli.",
+              "Ulkona on kova tulli."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ulkona on kova tuuli.",
+            "accept": [
+              "Ulkona on kova tuuli."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Only vowel and consonant length separates *tuuli* (wind) from *tuli* (fire) and *tulli* (customs) inside the same sentence frame.",
+              "contrast": {
+                "a": "Ulkona on kova tuuli.",
+                "aGloss": "There is a strong wind outside.",
+                "b": "Takassa on tuli.",
+                "bGloss": "There is a fire in the fireplace."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ulkona on kova tuuli.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "There is a strong wind outside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

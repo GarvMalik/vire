@@ -175,3 +175,25 @@ form: *minä*, allative, spoken
 ex: Hän soittaa minulle illalla. | Se soittaa mulle illalla. | He or she will ring me in the evening.
 > register | Sä oot aina myöhässä. | Olet aina myöhässä.
 to: standard
+
+# kuuntele-vaikee | vaikea | concept | - | A2.2 | listening: merged vowels -ee and -ii
+ex: Tämä tehtävä on kauhean vaikea, otan lisää kahvia. | Tää tehtävä on kauheen vaikee, mä otan lisää kahvii. | This task is awfully difficult, I will have more coffee.
+> listen | Which standard sentence matches what you hear? | Tämä tehtävä on kauhean vaikea, otan lisää kahvia.
+audio: Tää tehtävä on kauheen vaikee, mä otan lisää kahvii.
+options: Tämä tehtävä on kauhean vaikea, otan lisää kahvia.; Tämä tehtävä on todella helppo, juon vain teetä.; Tuo tehtävä oli kauhean vaikea, join jo kahvia.
+lang: en
+to: fi
+reg: spoken
+rule: Unstressed *-ea* merges into *-ee* (*kauheen*, *vaikee*), and *-ia* merges into *-ii* (*kahvii*).
+vs: kauheen vaikee | spoken | kauhean vaikea | standard | remark
+
+# kuuntele-punanen | punainen | concept | - | A2.2 | listening: dropped unstressed i in adjectives and verbs
+ex: Kirjoitan sen punaisella kynällä, jos minulla on sellainen. | Mä kirjotan sen punasella kynällä, jos mulla on sellanen. | I will write it with a red pen if I have one like that.
+> listen | What does the speaker say? | I will write it with a red pen if I have one like that.
+audio: Mä kirjotan sen punasella kynällä, jos mulla on sellanen.
+options: I will write it with a red pen if I have one like that.; I already wrote it with a blue pen yesterday.; I will call you if I find a pen like that.
+lang: en
+to: en
+reg: spoken
+rule: Unstressed *-oi-* and *-ai-* lose their *i* in *kirjotan* (*kirjoitan*), *punanen* (*punainen*) and *sellanen* (*sellainen*).
+vs: punanen ja sellanen | spoken | punainen ja sellainen | standard | remark

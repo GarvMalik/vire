@@ -388,4 +388,36 @@ describe('R7.4.1 listening distractors', () => {
       }
     }
   })
+
+  it('R7.4.2 provides at least 2 sentence-level listening cards in every spoken chapter plus boundary and length, defaulting new notes to needs-review', () => {
+    const targets = [
+      'chapters/sounds/boundary.json',
+      'chapters/sounds/length.json',
+      'chapters/spoken/consonants.json',
+      'chapters/spoken/endings.json',
+      'chapters/spoken/numbers.json',
+      'chapters/spoken/particles.json',
+      'chapters/spoken/pronouns.json',
+      'chapters/spoken/questions.json',
+      'chapters/spoken/short-verbs.json',
+      'chapters/spoken/tampere.json',
+      'chapters/spoken/vowels.json',
+      'chapters/spoken/words.json',
+    ]
+    for (const file of targets) {
+      const ch = JSON.parse(readFileSync(`src/content/${file}`, 'utf8')) as Chapter
+      const sentenceListen = ch.notes.flatMap((n) =>
+        n.cards
+          .filter((c) => c.mode === 'listen' && words(c.prompt.audio ?? c.answer.display).length >= 2)
+          .map((c) => ({ note: n, card: c })),
+      )
+      expect(sentenceListen.length, file).toBeGreaterThanOrEqual(2)
+      for (const { note: n } of sentenceListen) {
+        if (n.key.includes('.kuuntele-')) {
+          expect(n.reviewStatus, n.key).toBe('needs-review')
+          expect(n.detail.readBy, n.key).toBeUndefined()
+        }
+      }
+    }
+  })
 })

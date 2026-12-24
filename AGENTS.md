@@ -6,7 +6,7 @@ Vire is a local-first, keyboard-first spaced-repetition study application for Fi
 
 ## Authoritative Project Docs
 
-- Upgrade plan & delta reconciliation: `docs/PHASE_6_IMPLEMENTATION_PLAN.md`
+- Current programme brief: `docs/PHASE_7_BRIEF.md`
 - Requirements: `specs/requirements.md`
 - Architecture & decision records: `specs/architecture.md`
 - Design system: `DESIGN.md`
@@ -15,10 +15,11 @@ Vire is a local-first, keyboard-first spaced-repetition study application for Fi
 
 ## Core Commands
 
-- `pnpm check`: runs `typecheck`, `lint`, `test:unit`, `audit:ui`, and `content:check` together.
-- `pnpm build` and `pnpm test:build`: production Nitro build plus smoke, loopback, CVE, and client-bundle leak checks.
-- `pnpm test:e2e`: Playwright end-to-end and `@axe-core/playwright` WCAG 2.2 AA suite.
-- `pnpm content:compose` and `pnpm content:check`: regenerate `src/content/` from `curriculum/` and validate written Finnish with Voikko.
+- Run heavy checks strictly one at a time on this 8 GB MacBook Air M1 (do not run `pnpm check` or multiple heavy suites concurrently, and never run `pnpm build` while a dev or preview server is serving from `.output/`):
+  - `pnpm typecheck`, `pnpm lint`, `pnpm audit:ui`, `pnpm content:check`
+  - `pnpm build` then `pnpm test:build` and `pnpm test:unit`
+  - `pnpm test:e2e`: Playwright end-to-end and `@axe-core/playwright` WCAG 2.2 AA suite.
+- `pnpm content:compose` and `pnpm content:check`: regenerate `src/content/` from `curriculum/` and validate written Finnish with Voikko and English headword uniqueness.
 
 ## Non-Negotiable Invariants
 

@@ -1248,6 +1248,164 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.kuuntele-roskis-telkkari",
+      "kind": "concept",
+      "lemma": "roskis",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "listening: informal -is and -ari nouns in context",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vein roskakorin ulos ennen kuin avasin television.",
+            "spoken": "Mä vein roskiksen ulos ennen ku mä avasin telkkarin.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I took the bin out before I turned on the TV."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What did the speaker do?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Took the bin out before turning on the TV.",
+              "Bought a laptop at the flea market.",
+              "Ate dessert while watching TV."
+            ],
+            "audio": "Mä vein roskiksen ulos ennen ku mä avasin telkkarin."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Took the bin out before turning on the TV.",
+            "register": "spoken",
+            "accept": [
+              "Took the bin out before turning on the TV."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Roskis* (*roskakori*) takes the stem *roskikse-* (*roskiksen*), and *telkkari* is the everyday short word for *televisio*.",
+              "contrast": {
+                "a": "roskiksen ja telkkarin",
+                "aGloss": "spoken",
+                "b": "roskakorin ja television",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vein roskakorin ulos ennen kuin avasin television.",
+                "spoken": "Mä vein roskiksen ulos ennen ku mä avasin telkkarin.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I took the bin out before I turned on the TV."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.words.kuuntele-synttarit-jalkkari",
+      "kind": "concept",
+      "lemma": "synttärit",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "listening: everyday short words at a party",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Söimme syntymäpäivillä jäätelöä jälkiruoaksi.",
+            "spoken": "Me syötiin synttäreillä jätskiä jälkkäriks.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "We ate ice cream for dessert at the birthday party."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Söimme syntymäpäivillä jäätelöä jälkiruoaksi.",
+              "Kävimme kirpputorilla ennen päiväunia.",
+              "Joimme kahvia syntymäpäivillä ilman jälkiruokaa."
+            ],
+            "audio": "Me syötiin synttäreillä jätskiä jälkkäriks."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Söimme syntymäpäivillä jäätelöä jälkiruoaksi.",
+            "register": "spoken",
+            "accept": [
+              "Söimme syntymäpäivillä jäätelöä jälkiruoaksi."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Synttärit* (*syntymäpäivät*), *jätski* (*jäätelö*) and *jälkkäri* (*jälkiruoka*) are high-frequency spoken words with regular case endings.",
+              "contrast": {
+                "a": "synttäreillä jätskiä jälkkäriks",
+                "aGloss": "spoken",
+                "b": "syntymäpäivillä jäätelöä jälkiruoaksi",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Söimme syntymäpäivillä jäätelöä jälkiruoaksi.",
+                "spoken": "Me syötiin synttäreillä jätskiä jälkkäriks.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "We ate ice cream for dessert at the birthday party."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

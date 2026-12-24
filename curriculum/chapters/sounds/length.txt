@@ -149,3 +149,23 @@ form: *mutta*, long *tt*
 > flip | Haluatko jotain muuta? | Would you like anything else?
 rule: *Muuta* is the partitive of *muu*, ‘other’.
 vs: muuta | else | muta | mud
+
+# kuuntele-tapaan | tavata | concept | - | A1.2 | listening: long vowel in an unstressed syllable
+ex: Tapaan hänet huomenna. | Mä tapaan sen huomenna. | I will meet him or her tomorrow.
+> listen | Which sentence do you hear? | Tapaan hänet huomenna.
+instruction: Listen, and choose the sentence you hear
+options: Tapaan hänet huomenna.; Tapan aikaa huomenna.; Tapasin hänet huomenna.
+lang: en
+to: fi
+rule: Stress stays on the first syllable, while the long *aa* in *tapaan* marks *tavata* (to meet) rather than *tappaa* (to kill).
+vs: Tapaan hänet huomenna. | I will meet him or her tomorrow. | Tapan aikaa. | I am killing time.
+
+# kuuntele-tuli-tuuli | tuuli | concept | - | A1.2 | listening: short versus long sound in a sentence
+ex: Ulkona on kova tuuli. | - | There is a strong wind outside.
+> listen | Which sentence do you hear? | Ulkona on kova tuuli.
+instruction: Listen, and choose the sentence you hear
+options: Ulkona on kova tuuli.; Ulkona on kova tuli.; Ulkona on kova tulli.
+lang: en
+to: fi
+rule: Only vowel and consonant length separates *tuuli* (wind) from *tuli* (fire) and *tulli* (customs) inside the same sentence frame.
+vs: Ulkona on kova tuuli. | There is a strong wind outside. | Takassa on tuli. | There is a fire in the fireplace.

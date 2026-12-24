@@ -1484,6 +1484,159 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.short-verbs.kuuntele-tuun-meen",
+      "kind": "concept",
+      "lemma": "tulla",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "listening: short verb stems oon, meen and tuun",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulen kohta, olen jo matkalla.",
+            "spoken": "Mä tuun kohta, mä oon jo matkalla.",
+            "regional": null,
+            "gloss": "I am coming soon, I am already on the way."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Tulen kohta, olen jo matkalla.",
+              "Menen kohta, olen vielä kotona.",
+              "Tulet kohta, olet jo matkalla."
+            ],
+            "audio": "Mä tuun kohta, mä oon jo matkalla."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tulen kohta, olen jo matkalla.",
+            "register": "spoken",
+            "accept": [
+              "Tulen kohta, olen jo matkalla."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tuun* shortens *tulen* and *oon* shortens *olen*; the final *-n* keeps the subject as ‘I’.",
+              "contrast": {
+                "a": "Mä tuun kohta.",
+                "aGloss": "I am coming soon.",
+                "b": "Sä tuut kohta.",
+                "bGloss": "You are coming soon."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulen kohta, olen jo matkalla.",
+                "spoken": "Mä tuun kohta, mä oon jo matkalla.",
+                "regional": null,
+                "gloss": "I am coming soon, I am already on the way."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.short-verbs.kuuntele-nukkuun",
+      "kind": "concept",
+      "lemma": "nukkua",
+      "pos": null,
+      "cefr": "A1.3",
+      "gloss": "listening: shortened -maan infinitive in speech",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Menen nyt hakemaan paketin postista.",
+            "spoken": "Mä meen nyt hakeen paketin postista.",
+            "regional": null,
+            "gloss": "I am going to fetch the parcel from the post office now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What is the speaker going to do?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Fetch a parcel from the post office.",
+              "Send a letter at the post office.",
+              "Wait for a parcel at home."
+            ],
+            "audio": "Mä meen nyt hakeen paketin postista."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Fetch a parcel from the post office.",
+            "register": "spoken",
+            "accept": [
+              "Fetch a parcel from the post office."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After *meen* (*menen*), *hakemaan* drops *m* and lengthens the vowel to *hakeen*.",
+              "contrast": {
+                "a": "Mä meen hakeen paketin.",
+                "aGloss": "spoken",
+                "b": "Menen hakemaan paketin.",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menen nyt hakemaan paketin postista.",
+                "spoken": "Mä meen nyt hakeen paketin postista.",
+                "regional": null,
+                "gloss": "I am going to fetch the parcel from the post office now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

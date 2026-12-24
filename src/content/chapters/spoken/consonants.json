@@ -1396,6 +1396,159 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.spoken.consonants.kuuntele-teha",
+      "kind": "concept",
+      "lemma": "tehdä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "listening: dropped d in a spoken sentence",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mitä meidän pitää tehdä huomenna?",
+            "spoken": "Mitä meiän pitää tehä huomenna?",
+            "regional": null,
+            "gloss": "What do we have to do tomorrow?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "Which standard sentence matches what you hear?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Mitä meidän pitää tehdä huomenna?",
+              "Mitä teidän pitää tehdä huomenna?",
+              "Mitä meidän piti tehdä eilen?"
+            ],
+            "audio": "Mitä meiän pitää tehä huomenna?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mitä meidän pitää tehdä huomenna?",
+            "register": "spoken",
+            "accept": [
+              "Mitä meidän pitää tehdä huomenna?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Spoken *meiän* drops *d* from *meidän*, and *tehä* drops *d* after *h* from *tehdä*.",
+              "contrast": {
+                "a": "Mitä meiän pitää tehä?",
+                "aGloss": "spoken",
+                "b": "Mitä meidän pitää tehdä?",
+                "bGloss": "standard",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mitä meidän pitää tehdä huomenna?",
+                "spoken": "Mitä meiän pitää tehä huomenna?",
+                "regional": null,
+                "gloss": "What do we have to do tomorrow?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken.consonants.kuuntele-kattoo",
+      "kind": "concept",
+      "lemma": "katsoa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "listening: tt for ts in a spoken sentence",
+      "detail": {
+        "nuance": null,
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Katso tätä, minä tein tämän itse.",
+            "spoken": "Kato tätä, mä tein tän itte.",
+            "regional": null,
+            "gloss": "Look at this, I made this myself."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose what you hear",
+            "text": "What does the speaker say?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Look at this, I made this myself.",
+              "Wait a moment, I am doing this myself.",
+              "Look at that, he made it himself."
+            ],
+            "audio": "Kato tätä, mä tein tän itte."
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Look at this, I made this myself.",
+            "register": "spoken",
+            "accept": [
+              "Look at this, I made this myself."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kato* is the spoken command of *katsoa* (*ts* becomes *tt*, weakened to *t*), and *itte* is spoken *itse*.",
+              "contrast": {
+                "a": "Kato tätä!",
+                "aGloss": "Look at this!",
+                "b": "Mä tein tän itte.",
+                "bGloss": "I made this myself."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Katso tätä, minä tein tämän itse.",
+                "spoken": "Kato tätä, mä tein tän itte.",
+                "regional": null,
+                "gloss": "Look at this, I made this myself."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",
