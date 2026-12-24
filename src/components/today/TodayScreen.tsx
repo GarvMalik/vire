@@ -138,7 +138,7 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
           <p className="mt-1 type-body text-ink-muted">Chapters that are easy to mix up, in one round.</p>
           <ul className="mt-3 border-t border-border">
             {today.contrast.map((drill) => (
-              <li key={drill.setId} className="flex items-center justify-between gap-4 border-b border-border py-3">
+              <li key={drill.setId} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                 <div>
                   <p className="type-body">{drill.title}</p>
                   <p className="type-data text-ink-muted">{drill.cards === 1 ? '1 card' : `${drill.cards} cards`}</p>

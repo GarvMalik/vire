@@ -34,7 +34,7 @@ Every contrast figure below was computed from the OKLCH values. The hex equivale
 | `fjord` | `oklch(0.403 0.0680 235.3)` | 7.60 | `oklch(0.715 0.0737 230.8)` | 6.06 | Primary action, kirjakieli |
 | `pine` | `oklch(0.405 0.0564 174.6)` | 7.41 | `oklch(0.714 0.0790 169.9)` | 6.16 | Stable memory, Easy |
 | `ochre` | `oklch(0.509 0.0995 69.3)` | 5.00 | `oklch(0.757 0.1174 73.3)` | 6.82 | Puhekieli, Hard, caution |
-| `terracotta` | `oklch(0.488 0.1353 31.5)` | 5.71 | `oklch(0.689 0.1303 31.2)` | 5.12 | Again, lapse, remediation |
+| `terracotta` | `oklch(0.488 0.1353 31.5)` | 5.71 | `oklch(0.689 0.1303 31.2)` | 5.12 | Again, lapse, remediation, error alerts |
 | `slate-en` | `oklch(0.396 0.0615 264.5)` | 7.97 | `oklch(0.730 0.0625 264.1)` | 6.28 | Decks (English) |
 | `on-accent` **new** | same value as `elevated` | 5.75 | same value as `canvas` | 6.18 | Text on a filled accent |
 
@@ -85,7 +85,7 @@ Self-hosted from `@fontsource-variable/newsreader/opsz.css` (and `opsz-italic.cs
 
 **Study sheet.** At most 720px wide, with at least 48px of clear space on each side on desktop. While reviewing, the rail collapses to 56px and nothing else is on screen except a progress line in `data` type ("12 left, 5 of them coming back"). The first number is the one Today shows. The second is what has been answered and returns through its learning steps, so that every new answer moves one of the two. A total would grow as new cards come back through their learning steps.
 
-In a ruled list, the action of a row stands at its right edge at every width, and the text beside it wraps. Two short actions stand one above the other there on a phone. Only longer or more actions go below the text.
+In a ruled list with actions, rows stack below 640px (title and metadata, then buttons 12px below) and align actions to the right edge from 640px upward (matching section 5), ensuring clean 320px/390px and 200%-zoom legibility.
 
 **The way back.** A page that is not in the main navigation starts with "Back", an arrow and the word, above its title: an item, a chapter, Doubtful items, Cards that keep slipping, Settings, Capture, and a page that is not found. It leads to the page the reader came from, or to the page above for someone who arrived by an address. An open pack has "Back to packs" in the same place, which leads to its row. The review keeps its cross, because leaving it ends something. Nothing else on a page may do the same job under another name.
 
@@ -190,7 +190,7 @@ The app icon is a cream serif V on fjord blue, the primary colour of the light t
 | 0ms | none | Reveal, grading, next card, capture open and close, register toggle, search |
 | 120ms | `ease-out-snappy` | Button press, focus ring |
 | 180ms | `ease-out-snappy` | Popover, tooltip, tab indicator |
-| 260ms | `ease-drawer` | Remediation drawer, leech wizard |
+| 180ms | `ease-drawer` (`cubic-bezier(0.23, 1, 0.32, 1)`) | Remediation drawer, leech wizard |
 
 Transitions name their properties. Hover effects live inside `@media (hover: hover) and (pointer: fine)`. Under `prefers-reduced-motion: reduce`, movement and scale are removed and opacity is kept. Nothing loops.
 
@@ -208,6 +208,8 @@ Transitions name their properties. Hover effects live inside `@media (hover: hov
 | `E` | Edit this card | After reveal |
 | `D` | Mark as doubtful, or take the mark off | After reveal, and on a note page |
 | `N`, `Cmd/Ctrl+K` | Capture | `N` outside text fields; `Cmd/Ctrl+K` anywhere |
+| `[` | Narrow or widen the side rail | Not in a text field, outside review |
+| `Cmd/Ctrl+S` | Save settings | On `/settings` when changes are pending |
 | `?` | Shortcut list | Not in a text field |
 | `Esc` | Close the top layer | Anywhere |
 
@@ -247,5 +249,6 @@ Transitions name their properties. Hover effects live inside `@media (hover: hov
 | S11 | `placeholder` on a field without a label | AST rule |
 | S12 | Em dash in interface strings | JSX string scan outside `src/content` |
 | S13 | Tailwind default palette names and arbitrary values (`text-[13px]`, `bg-[...]`) | Class scan |
+| S14 | Fractional spacing half-steps (`.25`, `.5`, `.75`) on spacing or sizing utilities | Class scan |
 
 A new exception needs a line in the audit's allowlist with a reason. The allowlist starts empty.

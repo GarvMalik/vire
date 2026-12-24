@@ -149,7 +149,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
           {pack ? pack.title : title === 'Decks' ? 'All items' : 'All words'}
         </h2>
         {pack && <Deck key={pack.id} id={pack.id} track={pack.track} onChanged={() => (collections.reload(), list.reload())} />}
-        <TextField label="Search" type="search" value={typed} maxLength={200} onChange={(e) => setTyped(e.target.value)} className="mb-4" />
+        <TextField label="Search" type="search" value={typed} maxLength={200} onChange={(e) => setTyped(e.target.value)} onClear={() => setTyped('')} className="mb-4" />
         <FilterBar
           value={where.filters}
           onChange={(filters) => setWhere((w) => ({ ...w, filters, offset: 0 }))}

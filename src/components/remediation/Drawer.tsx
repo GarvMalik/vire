@@ -123,7 +123,7 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
         event.preventDefault()
         close()
       }}
-      className="top-auto bottom-0 m-0 max-h-drawer-tall w-full max-w-none scroll-pt-24 overflow-y-auto rounded-t-lg border-t border-border-strong bg-elevated p-5 text-ink transition-transform duration-260 ease-drawer starting:translate-y-full lg:top-0 lg:left-auto lg:ml-auto lg:h-dvh lg:max-h-none lg:w-drawer lg:rounded-l-lg lg:rounded-tr-none lg:border-t-0 lg:border-l lg:p-8 lg:shadow-layer lg:backdrop:bg-transparent lg:starting:translate-x-full lg:starting:translate-y-0"
+      className="top-auto bottom-0 m-0 max-h-drawer-tall w-full max-w-none scroll-pt-24 overflow-y-auto rounded-t-lg border-t border-border-strong bg-elevated p-5 text-ink transition-transform duration-180 ease-drawer starting:translate-y-full lg:top-0 lg:left-auto lg:ml-auto lg:h-dvh lg:max-h-none lg:w-drawer lg:rounded-l-lg lg:rounded-tr-none lg:border-t-0 lg:border-l lg:p-8 lg:shadow-layer lg:backdrop:bg-transparent lg:starting:translate-x-full lg:starting:translate-y-0"
     >
       {/* Stays in sight, as in Dialog. */}
       <div className="sticky -top-5 z-10 -mx-5 -mt-5 mb-1 flex items-center justify-between gap-4 bg-elevated px-5 pt-5 pb-3 lg:-top-8 lg:-mx-8 lg:-mt-8 lg:px-8 lg:pt-8">
@@ -297,7 +297,7 @@ function Again({ state, field, busy, onAnswer }: { state: Ready; field: RefObjec
             autoCapitalize="none"
             autoCorrect="off"
             spellCheck={false}
-            className="min-h-target w-full rounded-sm border border-control bg-canvas px-3 py-2 type-reading"
+            className="min-h-target w-full rounded-sm border border-control bg-elevated px-3 py-2 type-reading"
           />
           <Button type="submit" variant="primary" className="mt-3" aria-disabled={busy || checking || text.trim() === ''}>
             {card.mode === 'flip' ? 'Done' : 'Check'} <Kbd onAccent>Enter</Kbd>

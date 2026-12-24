@@ -149,7 +149,7 @@ function Fitting({ optimiser, onChange }: { optimiser: Optimiser; onChange: (opt
           <h4 className="mt-4 border-b border-border-strong pb-2 type-ui">Earlier weights</h4>
           <ul>
             {optimiser.sets.map((s) => (
-              <li key={s.id} className="flex items-center justify-between gap-4 border-b border-border py-3">
+              <li key={s.id} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                 <span className="min-w-0">
                   <span className="block type-body">Fitted {when(s.createdAt)}</span>
                   {s.after && (
@@ -167,7 +167,7 @@ function Fitting({ optimiser, onChange }: { optimiser: Optimiser; onChange: (opt
                 )}
               </li>
             ))}
-            <li className="flex items-center justify-between gap-4 border-b border-border py-3">
+            <li className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
               <span className="type-body">The weights that come with the app</span>
               {active ? (
                 <Button variant="secondary" className="shrink-0" aria-disabled={working !== ''} onClick={() => use(null)}>

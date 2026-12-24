@@ -127,7 +127,7 @@ export function Retention({ saved, onSaved }: { saved: Settings; onSaved: (setti
       <Check
         className="mt-4"
         label="Also move the cards that are already scheduled"
-        help="Left unticked, due dates stay and the value applies from each next review. A backup is made before any are moved."
+        help="Applies to future reviews only; existing due dates stay intact unless you choose to reschedule. A backup is made before any are moved."
         checked={move}
         onChange={(e) => setMove(e.target.checked)}
       />

@@ -245,7 +245,7 @@ function Change({ leech, kind, onBack, onDone, onStale }: { leech: LeechView; ki
 
   return (
     // The wizard's one movement: a form coming in (DESIGN.md 6).
-    <form ref={form} onSubmit={(e) => void save(e)} aria-labelledby="change-title" className="mt-6 flex flex-col gap-4 transition-transform duration-260 ease-drawer starting:translate-y-4">
+    <form ref={form} onSubmit={(e) => void save(e)} aria-labelledby="change-title" className="mt-6 flex flex-col gap-4 transition-transform duration-180 ease-drawer starting:translate-y-4">
       <h3 id="change-title" className="type-heading">
         {choice?.label}
       </h3>

@@ -277,6 +277,7 @@ Exact versions, checked against npm on 2026-12-23.
 - Chapters use the names of the reference grammar (VISK): A, E and MA infinitives. "First to fifth infinitive" appear as older names.
 - `nuari`, `rotvalli` and `nysse` had no reliable source, so they stay `needs-review` until one is found.
 | D17 | A phone reaches the app on the Mac through Tailscale Serve, with a password on top (REQ-028). The app is not put on a hosting service | The user wants it free. *Read on the providers' own pages on 2026-12-24:* Render and Koyeb keep no disk on their free plans, Railway's free credit does not cover a server that is always on, Google needs a billing account, and Oracle may take back idle machines. The data stays in one place, and the server goes on listening on loopback only. Cost: the Mac must be on and awake | Adds |
+| D18 | Phase 6.5 design-system reconciliation: unify ruled list rows on Section 5 (`< 640px` stacked with 12px gap, `>= 640px` right-aligned), tighten drawer/wizard motion to 180ms with `cubic-bezier(0.23, 1, 0.32, 1)`, sanction `terracotta` for `role="alert"` error messages, document `[` and `Cmd/Ctrl+S`, and enforce integer 4px spacing via `audit-ui` rule S14 | Removes the Section 3 vs Section 5 layout contradiction, keeps motion crisp under 200ms, aligns `DESIGN.md` with accessible alert contrast (`>= 5.12:1`), and prevents sub-grid half-steps | Refines `DESIGN.md` |
 
 ## 13. Known risks
 

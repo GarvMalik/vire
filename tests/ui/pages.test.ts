@@ -5,7 +5,7 @@ import { cellParts } from '~/components/finnish/table'
 import { byDomain } from '~/components/finnish/toc'
 import { commandFor, type KeyPress } from '~/components/keys/keymap'
 import { sayTarget } from '~/components/review/say'
-import { readSettings, readRetention, fieldsOf } from '~/components/settings/form'
+import { readSettings, readRetention, fieldsOf, isSettingsDirty } from '~/components/settings/form'
 import { pageRange, statusWords } from '~/components/words/format'
 import type { Suggestion } from '~/lib/shared/capture'
 import type { ChapterBody } from '~/lib/shared/content'
@@ -141,5 +141,20 @@ describe('REQ-003 settings stay within their limits', () => {
     expect(readRetention('0.99')).toBeNull()
     expect(readRetention('')).toBeNull()
     expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), newFi: '' }, DEFAULT_SETTINGS).ok).toBe(false)
+    expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '10' }, DEFAULT_SETTINGS).ok).toBe(false)
+    expect(readSettings({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '40000' }, DEFAULT_SETTINGS).ok).toBe(false)
+    const valid = readSettings(
+      { ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '1825', finnishVoice: 'fi-FI-HarriNeural', elevenLabsModel: 'eleven_v4' },
+      DEFAULT_SETTINGS,
+    )
+    expect(valid.ok).toBe(true)
+    if (valid.ok) {
+      expect(valid.data.maximumIntervalDays).toBe(1825)
+      expect(valid.data.finnishVoice).toBe('fi-FI-HarriNeural')
+      expect(valid.data.elevenLabsModel).toBe('eleven_v4')
+    }
+    expect(isSettingsDirty(fieldsOf(DEFAULT_SETTINGS), DEFAULT_SETTINGS)).toBe(false)
+    expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), maximumIntervalDays: '730' }, DEFAULT_SETTINGS)).toBe(true)
+    expect(isSettingsDirty({ ...fieldsOf(DEFAULT_SETTINGS), finnishVoice: 'fi-FI-SelmaNeural' }, DEFAULT_SETTINGS)).toBe(true)
   })
 })

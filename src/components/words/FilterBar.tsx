@@ -16,7 +16,7 @@ export function FilterBar({ value, onChange, words, children }: { value: Filters
   }
   return (
     <div ref={group} role="group" aria-label="Filters">
-      <div className="grid grid-cols-2 gap-x-3 gap-y-4 sm:grid-cols-3 sm:gap-x-4">
+      <div className="grid grid-cols-1 gap-x-3 gap-y-4 sm:grid-cols-3 sm:gap-x-4">
         <Choice label="Level" value={value.level ?? ''} onChange={(v) => onChange({ ...value, level: LEVELS.find((l) => l === v) ?? null })}>
           <option value="">All levels</option>
           {LEVELS.map((level) => (
@@ -29,7 +29,7 @@ export function FilterBar({ value, onChange, words, children }: { value: Filters
           <option value="learning">In progress</option>
           <option value="settled">Settled</option>
         </Choice>
-        <Choice label="Order" className="col-span-2 sm:col-span-1" value={value.order} onChange={(v) => onChange({ ...value, order: v === 'seen' ? v : 'usual' })}>
+        <Choice label="Order" value={value.order} onChange={(v) => onChange({ ...value, order: v === 'seen' ? v : 'usual' })}>
           <option value="usual">{words.usual}</option>
           <option value="seen">Recently seen first</option>
         </Choice>

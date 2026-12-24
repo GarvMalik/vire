@@ -20,6 +20,7 @@ const CLASS_RULES = [
   ['S09', cls('uppercase|bg-clip-text'), 'all caps or clipped text'],
   ['S13', cls(`(?:bg|text|border|border-[xytrblse]|ring|outline|fill|stroke|decoration|accent|caret|divide|placeholder|from|via|to|shadow)-(?:${PALETTE})(?:-\\d{2,3})?(?:\\/\\d+)?`), 'default Tailwind colour'],
   ['S13', /^(?:[^\s:]+:)*!?-?[a-z][a-z-]*-(?:\[[^\]]+\]|\([^)]+\))(?:\/\S+)?!?$/, 'arbitrary value'],
+  ['S14', cls('(?:p|px|py|pt|pr|pb|pl|ps|pe|m|mx|my|mt|mr|mb|ml|ms|me|gap|gap-x|gap-y|space-x|space-y|w|h|size|min-w|min-h|max-w|max-h|inset|inset-x|inset-y|top|right|bottom|left|translate-x|translate-y)-\\d+\\.(?:25|5|75)'), 'fractional spacing half-step'],
 ]
 const FONTS = /\b(?:Inter|Roboto|Arial|Open Sans|Montserrat|Space Grotesk|Helvetica(?: Neue)?|Poppins|Lato)\b/
 const COLOUR = /#(?:[0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})\b|\b(?:rgb|rgba|hsl|hsla|oklch|oklab|lch|lab)\(/i

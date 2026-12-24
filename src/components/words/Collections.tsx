@@ -208,7 +208,7 @@ function ItemPicker({ view, onChanged }: { view: ChapterView; onChanged: () => v
 
   return (
     <>
-      <TextField data-first-focus label="Search" type="search" value={typed} maxLength={200} onChange={(e) => setTyped(e.target.value)} />
+      <TextField data-first-focus label="Search" type="search" value={typed} maxLength={200} onChange={(e) => setTyped(e.target.value)} onClear={() => setTyped('')} />
       <p role="status" className="mt-2 type-data text-ink-muted">
         {said.done}
       </p>
@@ -225,7 +225,7 @@ function ItemPicker({ view, onChanged }: { view: ChapterView; onChanged: () => v
           )}
           <ul>
             {list.state.data.hits.map((note) => (
-              <li key={note.id} className="flex items-center justify-between gap-4 border-t border-border py-3">
+              <li key={note.id} className="flex flex-col items-start gap-3 border-t border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                 <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-4">
                   <HitLine note={note} />
                 </span>
@@ -281,7 +281,7 @@ function Sets({ collection }: { collection: ChapterView }) {
       {mine.length === 0 && <p className="mt-3 type-body text-ink-muted">{collection.title} is in no set yet.</p>}
       <ul className="mt-3">
         {mine.map((set) => (
-          <li key={set.id} className="flex items-center justify-between gap-4 border-t border-border py-3">
+          <li key={set.id} className="flex flex-col items-start gap-3 border-t border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <span className="min-w-0">
               <span className="block type-reading wrap-anywhere">{set.title}</span>
               <span className="block type-data text-ink-muted">{set.members.map((m) => m.title).join(', ')}</span>
@@ -334,7 +334,7 @@ function SetForm({ draft, choices, onClose, onSaved }: { draft: Draft; choices: 
       <TextField label="Name of the set" value={title} maxLength={200} onChange={(e) => setTitle(e.target.value)} />
       <ul aria-label="In this set">
         {members.map((id) => (
-          <li key={id} className="flex items-center justify-between gap-4 border-b border-border py-3">
+          <li key={id} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <span className="min-w-0 type-reading wrap-anywhere">{name(id)}</span>
             <Button className="shrink-0" onClick={() => setMembers(members.filter((m) => m !== id))}>
               Remove<span className="sr-only">: {name(id)}</span>
@@ -410,7 +410,7 @@ export function Membership({ note, onChange }: { note: NoteView; onChange: (note
     <>
       <ul id="membership" tabIndex={-1} data-quiet-focus aria-label="Chapters and decks with this item">
         {note.collections.map((c) => (
-          <li key={c.id} className="flex items-center justify-between gap-4 border-b border-border py-3">
+          <li key={c.id} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
             <span className="min-w-0 type-body wrap-anywhere">{c.title}</span>
             {note.collections.length > 1 && (!supplied || isOwn(c.id)) && (
               <Button className="shrink-0" onClick={() => void set(c.id, false)}>

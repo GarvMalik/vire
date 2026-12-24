@@ -1,5 +1,5 @@
-import { ChevronDown, Search } from 'lucide-react'
-import { useId, type ComponentPropsWithRef } from 'react'
+import { ChevronDown, Search, X } from 'lucide-react'
+import { useId, useRef, type ComponentPropsWithRef } from 'react'
 
 export const CONTROL = 'w-full rounded-sm border border-control bg-elevated px-3 py-2 type-body'
 
@@ -16,8 +16,22 @@ function Full({ value, maxLength }: { value: unknown; maxLength: number | undefi
 type Common = { label: string; help?: string | undefined; className?: string }
 
 /** A field with its label above and its help below (DESIGN.md 5). */
-export function TextField({ label, help, className = '', ...rest }: Common & ComponentPropsWithRef<'input'>) {
+export function TextField({
+  label,
+  help,
+  className = '',
+  onClear,
+  ref,
+  ...rest
+}: Common & ComponentPropsWithRef<'input'> & { onClear?: () => void }) {
   const id = useId()
+  const localRef = useRef<HTMLInputElement>(null)
+  const showClear = rest.type === 'search' && Boolean(onClear) && typeof rest.value === 'string' && rest.value.length > 0
+  const assignRef = (node: HTMLInputElement | null) => {
+    localRef.current = node
+    if (typeof ref === 'function') ref(node)
+    else if (ref) ref.current = node
+  }
   return (
     <div className={className}>
       <label htmlFor={id} className="mb-1 block type-ui">
@@ -25,7 +39,27 @@ export function TextField({ label, help, className = '', ...rest }: Common & Com
       </label>
       <span className="relative block">
         {rest.type === 'search' && <Search size={18} strokeWidth={1.5} aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-3 my-auto text-ink-muted" />}
-        <input id={id} autoComplete="off" className={`${CONTROL} min-h-target ${rest.type === 'search' ? 'pl-10' : ''}`} aria-describedby={help ? `${id}-help` : undefined} {...rest} />
+        <input
+          ref={assignRef}
+          id={id}
+          autoComplete="off"
+          className={`${CONTROL} min-h-target ${rest.type === 'search' ? 'pl-10' : ''} ${showClear ? 'pr-12' : ''}`}
+          aria-describedby={help ? `${id}-help` : undefined}
+          {...rest}
+        />
+        {showClear && (
+          <button
+            type="button"
+            aria-label={`Clear ${label.toLowerCase()}`}
+            onClick={() => {
+              onClear?.()
+              localRef.current?.focus()
+            }}
+            className="absolute inset-y-0 right-0 flex min-h-target min-w-target items-center justify-center rounded-sm text-ink-muted pointer-fine:hover:text-ink"
+          >
+            <X size={18} strokeWidth={1.5} aria-hidden="true" />
+          </button>
+        )}
       </span>
       {help && (
         <p id={`${id}-help`} className="mt-1 type-data text-ink-muted">

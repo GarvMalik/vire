@@ -18,7 +18,7 @@ import { ApplySettings, HelpContext, SettingsContext } from './settings'
 
 /** A language has no picture of its own that is clear, so Finnish gets its two letters. */
 const Letters = ({ children }: { children: string }) => (
-  <span aria-hidden="true" className="flex h-4.5 w-4.5 shrink-0 items-center justify-center type-data">
+  <span aria-hidden="true" className="flex h-5 w-5 shrink-0 items-center justify-center type-data">
     {children}
   </span>
 )
@@ -153,7 +153,7 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
             <span className="slim:sr-only">Settings</span>
           </Link>
           <button type="button" onClick={onHelp} className={RAIL_ITEM} aria-label="Keyboard shortcuts">
-            <span aria-hidden="true" className="w-4.5 shrink-0 text-center type-data">
+            <span aria-hidden="true" className="w-5 shrink-0 text-center type-data">
               ?
             </span>
             <span className="text-left slim:sr-only">Shortcuts</span>
@@ -193,16 +193,16 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
           </Dialog>
         )}
         {!reviewing && (
-          <nav aria-label="Main" className="sticky bottom-0 mt-auto border-t border-border bg-canvas pb-safe lg:hidden">
-            <ul className="flex flex-wrap px-3">
+          <nav aria-label="Main" className="sticky bottom-0 z-10 mt-auto border-t border-border bg-canvas pb-safe lg:hidden">
+            <ul className="grid grid-cols-5 px-1 sm:px-3">
               {PLACES.map(({ to, label, icon }) => (
-                <li key={to} className="flex-auto">
+                <li key={to} className="min-w-0">
                   <Link
                     to={to}
-                    className="flex min-h-16 flex-col items-center justify-center gap-1 border-t-2 border-transparent type-ui text-ink-muted current:border-fjord current:text-ink"
+                    className="flex min-h-target flex-col items-center justify-center gap-1 border-t-2 border-transparent px-1 py-2 text-center type-hint text-ink-muted sm:min-h-16 sm:type-ui current:border-fjord current:text-ink"
                   >
                     {icon}
-                    {label}
+                    <span className="max-w-full truncate">{label}</span>
                   </Link>
                 </li>
               ))}

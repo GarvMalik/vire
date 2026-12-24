@@ -37,6 +37,8 @@ const banned: [string, string, string?][] = [
   ['S13', '<p className="hover:bg-white" />'],
   ['S13', '<p className="text-[13px]" />'],
   ['S13', 'a { @apply w-[3px]; }', css],
+  ['S14', '<span className="w-4.5 h-4.5" />'],
+  ['S14', '<button className="-mr-3.25 gap-2.5" />'],
 ]
 
 const allowed: [string, string, string?][] = [
@@ -55,12 +57,13 @@ const allowed: [string, string, string?][] = [
   ['S11', '<label>Word <input placeholder="kukka" /></label>'],
   ['S12', '<p>Standard: kirjakieli, spoken: puhekieli</p>'],
   ['S13', '<p className="text-ink bg-surface text-slate-en border-fjord/12 max-w-sheet" />'],
+  ['S14', '<div className="p-4 w-5 h-5 -mr-3 gap-3" />'],
 ]
 
 describe('ban list', () => {
   it.each(banned)('%s catches %s', (rule, source, file) => expect(rules(source, file)).toContain(rule))
   it.each(allowed)('%s lets through %s', (_rule, source, file) => expect(rules(source, file)).toEqual([]))
   it('has a failing sample for every rule', () => {
-    expect([...new Set(banned.map(([r]) => r))].sort()).toEqual(Array.from({ length: 13 }, (_, i) => `S${String(i + 1).padStart(2, '0')}`))
+    expect([...new Set(banned.map(([r]) => r))].sort()).toEqual(Array.from({ length: 14 }, (_, i) => `S${String(i + 1).padStart(2, '0')}`))
   })
 })

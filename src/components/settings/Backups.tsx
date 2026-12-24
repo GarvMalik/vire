@@ -59,7 +59,7 @@ export function Backups({ version }: { version: number }) {
         <>
           <ul aria-label="Backups" className="border-t border-border-strong">
             {(all ? state.data : state.data.slice(0, FIRST)).map((b) => (
-              <li key={b.name} className="flex items-center justify-between gap-4 border-b border-border py-3">
+              <li key={b.name} className="flex flex-col items-start gap-3 border-b border-border py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
                 <span className="min-w-0">
                   <span className="block type-body">{when(b.createdAt)}</span>
                   <span className="block type-data text-ink-muted">

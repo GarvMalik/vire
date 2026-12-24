@@ -12,7 +12,11 @@ const preload = (href: string) => ({ rel: 'preload', as: 'font', type: 'font/wof
 export const Route = createRootRoute({
   head: ({ matches }) => ({
     // Each route names itself. At an address with no route, only the root matches.
-    meta: [{ charSet: 'utf-8' }, { name: 'viewport', content: 'width=device-width, initial-scale=1' }, { title: matches.length === 1 ? 'Page not found · Vire' : 'Vire' }],
+    meta: [
+      { charSet: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+      { title: matches.length === 1 ? 'Page not found · Vire' : 'Vire' },
+    ],
     links: [preload(newsreader), preload(plexSans), { rel: 'stylesheet', href: appCss }, { rel: 'icon', href: '/icon.svg', type: 'image/svg+xml' }, { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }, { rel: 'manifest', href: '/manifest.webmanifest' }],
     scripts: [{ children: THEME_SCRIPT }],
   }),
