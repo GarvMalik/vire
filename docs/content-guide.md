@@ -114,4 +114,8 @@ vs: teen | I do | tekee | he or she does
 - A conversation (REQ-034) is a note of the kind `concept` with 3 or 4 lines `they: standard | spoken | English` and `you: …`, in their order. `> talk | 2 | What the learner wants to say, in English` leaves the second turn open. It must be a `you:` line, which is the first good answer. Add 1 to 3 others with `say: standard | spoken | English`, and a `rule:`. The learner compares and grades. Write *sä* to one person of any age, unless the scene is formal. The English task says what to say, never which words to use.
 - Register and upgrade cards go last in their note, so that the places of earlier cards, and their schedules, do not move.
 
+A Finnish word is taught once. `content:check` refuses a second item with the same word and the same meaning anywhere in the course. The pairs from before Phase 7.2 stand in `src/content/repeated-words.json`. Add to that list only when a chapter needs a word of its own to show its grammar, and prefer a note of the kind `concept` for that.
+
+A new item in an old file counts as read if the file's line in the reading log says `all`. Add its slug to `except` there.
+
 Words the analyser does not know go in `src/content/exceptions.<name>.json`, spoken forms that no rule explains in `src/content/spoken-forms.<name>.json`, one file for each writer, each entry with its reason. An entry holds in every file, so it is for the same word in another form or its everyday synonym (*leffa* for *elokuva*), never for a sentence built differently.

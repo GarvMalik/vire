@@ -1652,6 +1652,82 @@
       "doubt": null
     },
     {
+      "key": "fi.health.kipu-valinta",
+      "kind": "concept",
+      "lemma": "kipeä, särkee, sattuu",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Three ways to say that something hurts",
+      "detail": {
+        "nuance": "*Kurkku on kipeä*: the part is the subject. *Kurkkua särkee*: an ache, and the part is in the partitive. *Kurkkuun sattuu*: it hurts there, and the part is in the illative.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kurkkuun sattuu, kun nielen.",
+            "spoken": "Kurkkuun sattuu, kun mä nielen.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "My throat hurts when I swallow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kurkkuun ___, kun nielen.",
+            "cue": null,
+            "gloss": "My throat hurts when I swallow.",
+            "options": [
+              "sattuu",
+              "särkee",
+              "on kipeä"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sattuu",
+            "accept": [
+              "sattuu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The ending of the part shows which one is needed: *kurkkuun* goes with *sattuu*, *kurkkua* with *särkee* and *kurkku* with *on kipeä*.",
+              "contrast": {
+                "a": "Kurkkuun sattuu.",
+                "aGloss": "It hurts in my throat.",
+                "b": "Kurkkua särkee.",
+                "bGloss": "My throat aches."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kurkkuun sattuu, kun nielen.",
+                "spoken": "Kurkkuun sattuu, kun mä nielen.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "My throat hurts when I swallow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
       "key": "fi.health.terveyskeskus",
       "kind": "word",
       "lemma": "terveyskeskus",

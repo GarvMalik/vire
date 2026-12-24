@@ -85,6 +85,52 @@
           }
         ],
         "table": null
+      },
+      {
+        "heading": "When something makes you want to",
+        "text": "Many of these verbs are made from another verb with *-ttaa* or *-ttää*. The new verb says that something brings the action on, whether you do it or not: *nauraa*, *naurattaa*; *itkeä*, *itkettää*; *nukkua*, *nukuttaa*.",
+        "examples": [
+          {
+            "standard": "Minua nukuttaa.",
+            "spoken": "Mua nukuttaa.",
+            "regional": null,
+            "gloss": "I feel sleepy."
+          }
+        ],
+        "table": {
+          "caption": "From doing to feeling like it",
+          "columns": [
+            {
+              "title": "I do it",
+              "lang": "fi"
+            },
+            {
+              "title": "I feel like it",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Nauran.",
+              "Minua naura|ttaa.",
+              "I feel like laughing."
+            ],
+            [
+              "Itken.",
+              "Minua itke|ttää.",
+              "I feel like crying."
+            ],
+            [
+              "Nukun.",
+              "Minua nuku|ttaa.",
+              "I feel sleepy."
+            ]
+          ]
+        }
       }
     ],
     "confusedWith": [
@@ -1128,6 +1174,608 @@
                 "spoken": "Sitä ahdisti kiire töissä.",
                 "regional": null,
                 "gloss": "The rush at work made him or her anxious."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-naurattaa",
+      "kind": "word",
+      "lemma": "naurattaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to make laugh, make feel like laughing",
+      "detail": {
+        "nuance": "From *nauraa*, ‘to laugh’. You can feel it and still keep a straight face. What is funny can be the subject: *vitsi nauratti kaikkia*.",
+        "spoken": "naurattaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "naurattaa"
+          },
+          {
+            "label": "it, past",
+            "form": "nauratti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua nauratti koko elokuvan ajan.",
+            "spoken": "Mua nauratti koko leffan ajan.",
+            "regional": null,
+            "gloss": "I felt like laughing all through the film."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minua ___ koko elokuvan ajan.",
+            "cue": "naurattaa",
+            "gloss": "I felt like laughing all through the film."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nauratti",
+            "accept": [
+              "nauratti"
+            ],
+            "reject": [
+              {
+                "text": "nauroin",
+                "reason": "This goes with *minä*: *nauroin*, ‘I laughed’."
+              },
+              {
+                "text": "nauratin",
+                "reason": "This would be ‘I made someone laugh’."
+              }
+            ],
+            "lemma": "naurattaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*naurattaa*, he or she, past",
+            "note": {
+              "text": "The person is in the partitive, so the verb does not follow it. It stays in the third person: *nauratti*.",
+              "contrast": {
+                "a": "Minua nauratti.",
+                "aGloss": "I felt like laughing.",
+                "b": "Nauroin.",
+                "bGloss": "I laughed."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua nauratti koko elokuvan ajan.",
+                "spoken": "Mua nauratti koko leffan ajan.",
+                "regional": null,
+                "gloss": "I felt like laughing all through the film."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mikä sinua naurattaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "What’s so funny?",
+            "accept": [
+              "What’s so funny?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mikä sinua naurattaa?",
+                "spoken": "Mikä sua naurattaa?",
+                "regional": null,
+                "gloss": "What’s so funny?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-nukuttaa",
+      "kind": "word",
+      "lemma": "nukuttaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to make sleepy",
+      "detail": {
+        "nuance": "*Nukuttaa* is wanting to sleep, while *väsyttää* is being tired in general. With an object it is also ‘to put to sleep’, for example a child or a patient.",
+        "spoken": "nukuttaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "nukuttaa"
+          },
+          {
+            "label": "it, past",
+            "form": "nukutti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lapsia nukuttaa jo.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The children are already sleepy."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ nukuttaa jo.",
+            "cue": "lapset",
+            "gloss": "The children are already sleepy."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lapsia",
+            "accept": [
+              "lapsia"
+            ],
+            "reject": [
+              {
+                "text": "lapset",
+                "reason": "*Lapset nukkuvat* is ‘the children are asleep’. With *nukuttaa* they are in the partitive."
+              },
+              {
+                "text": "lasta",
+                "reason": "This is one child."
+              }
+            ],
+            "lemma": "lapsi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*lapsi*, partitive, plural",
+            "note": {
+              "text": "More than one person is in the partitive plural, and the verb is still in the singular: *lapsia nukuttaa*.",
+              "contrast": {
+                "a": "Lapsia nukuttaa.",
+                "aGloss": "The children are sleepy.",
+                "b": "Lapset nukkuvat.",
+                "bGloss": "The children are asleep."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lapsia nukuttaa jo.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The children are already sleepy."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "nukuttaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to make sleepy",
+            "accept": [
+              "to make sleepy"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lapsia nukuttaa jo.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The children are already sleepy."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-itkettaa",
+      "kind": "word",
+      "lemma": "itkettää",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to make cry, make feel like crying",
+      "detail": {
+        "nuance": "From *itkeä*, ‘to cry’. The tears need not come.",
+        "spoken": "itkettää",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "itkettää"
+          },
+          {
+            "label": "it, past",
+            "form": "itketti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua itketti, kun kuulin uutisen.",
+            "spoken": "Mua itketti, ku mä kuulin uutisen.",
+            "regional": null,
+            "gloss": "I felt like crying when I heard the news."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minua ___, kun kuulin uutisen.",
+            "cue": "itkettää",
+            "gloss": "I felt like crying when I heard the news."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "itketti",
+            "accept": [
+              "itketti"
+            ],
+            "reject": [
+              {
+                "text": "itkin",
+                "reason": "This goes with *minä*: *itkin*, ‘I cried’."
+              },
+              {
+                "text": "itkettää",
+                "reason": "The hearing was in the past, so the feeling is too: *itketti*."
+              }
+            ],
+            "lemma": "itkettää",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*itkettää*, he or she, past",
+            "note": {
+              "text": "*Itkeä*, to cry; *itkettää*, to feel like crying. The second has the person in the partitive.",
+              "contrast": {
+                "a": "Minua itketti.",
+                "aGloss": "I felt like crying.",
+                "b": "Itkin.",
+                "bGloss": "I cried."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua itketti, kun kuulin uutisen.",
+                "spoken": "Mua itketti, ku mä kuulin uutisen.",
+                "regional": null,
+                "gloss": "I felt like crying when I heard the news."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "itkettää",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to make cry, make feel like crying",
+            "accept": [
+              "to make cry, make feel like crying"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minua itketti, kun kuulin uutisen.",
+                "spoken": "Mua itketti, ku mä kuulin uutisen.",
+                "regional": null,
+                "gloss": "I felt like crying when I heard the news."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-janottaa",
+      "kind": "word",
+      "lemma": "janottaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to make thirsty",
+      "detail": {
+        "nuance": "*Minulla on jano* is the commoner way to say it, and *minua janottaa* means the same.",
+        "spoken": "janottaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "janottaa"
+          },
+          {
+            "label": "it, past",
+            "form": "janotti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Suolainen ruoka janottaa minua.",
+            "spoken": "Suolanen ruoka janottaa mua.",
+            "regional": null,
+            "gloss": "Salty food makes me thirsty."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suolainen ruoka janottaa ___.",
+            "cue": "minä",
+            "gloss": "Salty food makes me thirsty."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minua",
+            "accept": [
+              "minua"
+            ],
+            "reject": [
+              {
+                "text": "minut",
+                "reason": "With verbs of feeling the person is in the partitive, *minua*."
+              },
+              {
+                "text": "minulla",
+                "reason": "*Minulla* goes with *on*: *minulla on jano*."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, partitive",
+            "note": {
+              "text": "What causes the feeling can be the subject. The person is still in the partitive.",
+              "contrast": {
+                "a": "Minua janottaa.",
+                "aGloss": "I’m thirsty.",
+                "b": "Minulla on jano.",
+                "bGloss": "I’m thirsty."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Suolainen ruoka janottaa minua.",
+                "spoken": "Suolanen ruoka janottaa mua.",
+                "regional": null,
+                "gloss": "Salty food makes me thirsty."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "janottaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to make thirsty",
+            "accept": [
+              "to make thirsty"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Suolainen ruoka janottaa minua.",
+                "spoken": "Suolanen ruoka janottaa mua.",
+                "regional": null,
+                "gloss": "Salty food makes me thirsty."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-kaduttaa",
+      "kind": "word",
+      "lemma": "kaduttaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to make regret",
+      "detail": {
+        "nuance": "*Minua kaduttaa* is the feeling, and *kadun sitä* says it of a particular act. *Harmittaa* is milder: you are sorry, but it need not be your fault.",
+        "spoken": "kaduttaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "kaduttaa"
+          },
+          {
+            "label": "it, past",
+            "form": "kadutti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua kaduttaa, että en lähtenyt mukaan.",
+            "spoken": "Mua kaduttaa, et mä en lähteny mukaan.",
+            "regional": null,
+            "gloss": "I regret not going along."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kaduttaa, että en lähtenyt mukaan.",
+            "cue": "minä",
+            "gloss": "I regret not going along."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "minua",
+            "accept": [
+              "minua"
+            ],
+            "reject": [
+              {
+                "text": "minä",
+                "reason": "With *minä* the verb is *katua*: *minä kadun*."
+              },
+              {
+                "text": "minulla",
+                "reason": "*Minulla* goes with *on*. Here the person is in the partitive."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, partitive",
+            "note": {
+              "text": "*Minua kaduttaa*, but *minä kadun*: the first is a feeling that comes, the second something you do.",
+              "contrast": {
+                "a": "Minua kaduttaa.",
+                "aGloss": "I feel regret.",
+                "b": "Kadun sitä.",
+                "bGloss": "I regret it."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua kaduttaa, että en lähtenyt mukaan.",
+                "spoken": "Mua kaduttaa, et mä en lähteny mukaan.",
+                "regional": null,
+                "gloss": "I regret not going along."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "kaduttaa",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to make regret",
+            "accept": [
+              "to make regret"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minua kaduttaa, että en lähtenyt mukaan.",
+                "spoken": "Mua kaduttaa, et mä en lähteny mukaan.",
+                "regional": null,
+                "gloss": "I regret not going along."
               }
             ]
           }

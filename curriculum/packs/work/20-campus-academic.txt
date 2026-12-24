@@ -256,3 +256,26 @@ rule: *Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to grad
 vs: maisteri | Master’s degree holder | kandidaatti | Bachelor’s degree holder
 options: maisteri; kandidaatti; diplomityö
 lang: en
+
+# gradu | gradu | word | noun | B1.1 | Master’s thesis
+nuance: Short for *pro gradu -tutkielma*, and the everyday word in speech and in most writing. In engineering it is a *diplomityö*. To write one is *tehdä gradua* or *kirjoittaa gradua*.
+forms: genitive = gradun; partitive = gradua; illative = graduun
+ex: Kirjoitan tänä keväänä gradua. | Mä kirjotan tänä keväänä gradua. | I’m writing my Master’s thesis this spring.
+> typed | Kirjoitan tänä keväänä ___. | gradua | gradu | I’m writing my Master’s thesis this spring.
+no: gradun = Good Finnish for a thesis that will be finished this spring. The card is about work still going on.
+no: gradu = Something you are in the middle of writing is in the partitive.
+rule: What is not finished yet is in the partitive.
+vs: Kirjoitan gradua. | I’m writing my thesis. | Palautin gradun. | I handed in my thesis.
+> flip
+
+# dippatyo | dippatyö | word | noun | B1.1 | Master’s thesis in engineering (informal)
+nuance: The students’ word for *diplomityö*, often shortened to *dippa*. In writing to a supervisor use *diplomityö*.
+spoken: dippatyö
+forms: genitive = dippatyön; partitive = dippatyötä; illative = dippatyöhön
+ex: Aloitan diplomityön syksyllä. | Mä alotan dippatyön syksyllä. | I’ll start my thesis in the autumn.
+> typed | Mä alotan ___ syksyllä. | dippatyön / dipan | dippatyö | I’ll start my thesis in the autumn.
+reg: spoken
+features: none
+no: diplomityön = Good Finnish, and the official word. The card asks for the students’ one.
+form: *dippatyö*, genitive
+> flip

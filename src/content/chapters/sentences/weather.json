@@ -99,7 +99,7 @@
       },
       {
         "heading": "The clock and the calendar",
-        "text": "*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. Days, months and seasons need only *on*.",
+        "text": "*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. *Tasan* says that it is the hour exactly. Days, months and seasons need only *on*.",
         "examples": [
           {
             "standard": "Kello on kahdeksan.",
@@ -133,7 +133,7 @@
             ],
             [
               "3.15",
-              "vartin yli kolme / viisitoista yli kolme"
+              "vartin yli kolme / varttia yli kolme / viisitoista yli kolme"
             ],
             [
               "3.30",
@@ -1017,6 +1017,439 @@
       "source": "Written for Vire",
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.vartin-yli",
+      "kind": "phrase",
+      "lemma": "vartin yli",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "a quarter past",
+      "detail": {
+        "nuance": "*Varttia yli* is as good as *vartin yli*. Before the hour there is only *varttia vaille*.",
+        "spoken": "vartin yli",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kello on vartin yli kolme.",
+            "spoken": "Kello on varttia yli kolme.",
+            "regional": null,
+            "gloss": "It’s a quarter past three."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the time in words",
+            "text": "Kello on ___.",
+            "cue": "3.15",
+            "gloss": "It’s a quarter past three."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vartin yli kolme",
+            "accept": [
+              "vartin yli kolme",
+              "varttia yli kolme",
+              "viisitoista yli kolme",
+              "kolme viisitoista"
+            ],
+            "reject": [
+              {
+                "text": "vartin vaille kolme",
+                "reason": "*Vaille* takes the partitive, *varttia*, and means ‘to’: 2.45."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*vartin yli* and the hour",
+            "note": {
+              "text": "*Yli* counts from the hour that has passed, and *vaille* to the hour that is coming.",
+              "contrast": {
+                "a": "vartin yli kolme",
+                "aGloss": "3.15",
+                "b": "varttia vaille kolme",
+                "bGloss": "2.45"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on vartin yli kolme.",
+                "spoken": "Kello on varttia yli kolme.",
+                "regional": null,
+                "gloss": "It’s a quarter past three."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the time in words",
+            "text": "Kello on ___.",
+            "cue": "3.45",
+            "gloss": "It’s a quarter to four."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "varttia vaille neljä",
+            "accept": [
+              "varttia vaille neljä",
+              "viittätoista vaille neljä",
+              "kolme neljäkymmentäviisi"
+            ],
+            "reject": [
+              {
+                "text": "varttia yli neljä",
+                "reason": "This is 4.15."
+              },
+              {
+                "text": "varttia vaille kolme",
+                "reason": "This is 2.45. *Vaille* names the hour that is coming."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*varttia vaille* and the next hour",
+            "note": {
+              "text": "*Vaille* goes with the partitive: *varttia vaille*, *viittä vaille*.",
+              "contrast": {
+                "a": "varttia vaille neljä",
+                "aGloss": "3.45",
+                "b": "puoli neljä",
+                "bGloss": "3.30"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kello on varttia vaille neljä.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "It’s a quarter to four."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.tasan",
+      "kind": "word",
+      "lemma": "tasan",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "exactly, on the dot",
+      "detail": {
+        "nuance": "With times, sums and measures. It also means ‘evenly’: *jaetaan tasan*, ‘let’s split it equally’.",
+        "spoken": "tasan",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Juna lähtee tasan kahdeksalta.",
+            "spoken": "Juna lähtee tasan kaheksalta.",
+            "regional": null,
+            "gloss": "The train leaves at eight on the dot."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juna lähtee ___ kahdeksalta.",
+            "cue": "t…",
+            "gloss": "The train leaves at eight on the dot."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tasan",
+            "accept": [
+              "tasan"
+            ],
+            "reject": [
+              {
+                "text": "tasaisesti",
+                "reason": "This is ‘evenly’, ‘steadily’."
+              }
+            ],
+            "lemma": "tasan",
+            "features": {},
+            "form": "*tasan*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Juna lähtee tasan kahdeksalta.",
+                "spoken": "Juna lähtee tasan kaheksalta.",
+                "regional": null,
+                "gloss": "The train leaves at eight on the dot."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Jaetaan lasku tasan.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let’s split the bill equally.",
+            "accept": [
+              "Let’s split the bill equally."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jaetaan lasku tasan.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Let’s split the bill equally."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.toissa-vuonna",
+      "kind": "phrase",
+      "lemma": "toissa vuonna",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "the year before last",
+      "detail": {
+        "nuance": "*Toissa* goes back one step further than *viime*: *toissa viikolla*, ‘the week before last’. ‘The day before yesterday’ is one word: *toissapäivänä*.",
+        "spoken": "toissa vuonna",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Muutin Suomeen toissa vuonna.",
+            "spoken": "Mä muutin Suomeen toissa vuonna.",
+            "regional": null,
+            "gloss": "I moved to Finland the year before last."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Muutin Suomeen ___ vuonna.",
+            "cue": "t…",
+            "gloss": "I moved to Finland the year before last."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toissa",
+            "accept": [
+              "toissa"
+            ],
+            "reject": [
+              {
+                "text": "viime",
+                "reason": "This is last year."
+              },
+              {
+                "text": "toisena",
+                "reason": "This is ‘second’: *toisena vuonna*, ‘in the second year’."
+              }
+            ],
+            "lemma": "toissa",
+            "features": {},
+            "form": "*toissa*",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutin Suomeen toissa vuonna.",
+                "spoken": "Mä muutin Suomeen toissa vuonna.",
+                "regional": null,
+                "gloss": "I moved to Finland the year before last."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "toissa vuonna",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "the year before last",
+            "accept": [
+              "the year before last"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Muutin Suomeen toissa vuonna.",
+                "spoken": "Mä muutin Suomeen toissa vuonna.",
+                "regional": null,
+                "gloss": "I moved to Finland the year before last."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.weather.vuoden-paasta",
+      "kind": "phrase",
+      "lemma": "vuoden päästä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "in a year, a year from now",
+      "detail": {
+        "nuance": "How long until something happens is in the genitive with *päästä*: *tunnin päästä*, *kahden viikon päästä*. *Kuluttua* means the same and is a little more formal.",
+        "spoken": "vuoden päästä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Valmistun vuoden päästä.",
+            "spoken": "Mä valmistun vuoden päästä.",
+            "regional": null,
+            "gloss": "I’ll graduate in a year."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valmistun ___ päästä.",
+            "cue": "vuosi",
+            "gloss": "I’ll graduate in a year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuoden",
+            "accept": [
+              "vuoden"
+            ],
+            "reject": [
+              {
+                "text": "vuodessa",
+                "reason": "This is how long something takes: *vuodessa*, ‘within a year’. It does not go with *päästä*."
+              },
+              {
+                "text": "vuosi",
+                "reason": "Before *päästä* the time is in the genitive."
+              }
+            ],
+            "lemma": "vuosi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vuosi*, genitive",
+            "note": {
+              "text": "*Vuoden päästä* is a year from now. *Vuosi sitten* is a year ago, and there the time is in the basic form.",
+              "contrast": {
+                "a": "vuoden päästä",
+                "aGloss": "in a year",
+                "b": "vuosi sitten",
+                "bGloss": "a year ago"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valmistun vuoden päästä.",
+                "spoken": "Mä valmistun vuoden päästä.",
+                "regional": null,
+                "gloss": "I’ll graduate in a year."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "vuoden päästä",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "in a year, a year from now",
+            "accept": [
+              "in a year, a year from now"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valmistun vuoden päästä.",
+                "spoken": "Mä valmistun vuoden päästä.",
+                "regional": null,
+                "gloss": "I’ll graduate in a year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
       "doubt": null
     }
   ],

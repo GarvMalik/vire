@@ -85,6 +85,12 @@
               "keneltä",
               "ask someone",
               "Kysy Liisa|lta."
+            ],
+            [
+              "saada",
+              "keneltä",
+              "get from someone",
+              "Sain sen Liisa|lta."
             ]
           ]
         }
@@ -1126,6 +1132,117 @@
       "source": "Written for Vire",
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.rections.from.saada",
+      "kind": "concept",
+      "lemma": "saada",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "Getting something from someone",
+      "detail": {
+        "nuance": "A person or an office you get something from is in *-lta*: *sain viestin Liisalta*. Where an idea or a thing comes from is in *-sta*: *sain idean kirjasta*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sain lahjan siskolta.",
+            "spoken": "Mä sain lahjan siskolta.",
+            "regional": null,
+            "gloss": "I got a present from my sister."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Sain lahjan ___.",
+            "cue": "sisko",
+            "gloss": "I got a present from my sister."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "siskolta",
+            "accept": [
+              "siskolta"
+            ],
+            "reject": [
+              {
+                "text": "siskosta",
+                "reason": "*-Sta* is for things and places. With a person who gives, it is *-lta*."
+              },
+              {
+                "text": "siskolle",
+                "reason": "This is the other way round: something goes to the sister."
+              }
+            ],
+            "lemma": "sisko",
+            "features": {
+              "SIJAMUOTO": "ulkoeronto",
+              "NUMBER": "singular"
+            },
+            "form": "*sisko*, ablative",
+            "note": {
+              "text": "The one who gives is *keneltä*, and the one who gets is *kenelle* with *antaa*.",
+              "contrast": {
+                "a": "Sain lahjan siskolta.",
+                "aGloss": "I got a present from my sister.",
+                "b": "Annoin lahjan siskolle.",
+                "bGloss": "I gave my sister a present."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sain lahjan siskolta.",
+                "spoken": "Mä sain lahjan siskolta.",
+                "regional": null,
+                "gloss": "I got a present from my sister."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Keneltä sait sen?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Who did you get it from?",
+            "accept": [
+              "Who did you get it from?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Keneltä sait sen?",
+                "spoken": "Keltä sä sait sen?",
+                "regional": null,
+                "gloss": "Who did you get it from?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
       "doubt": null
     }
   ],

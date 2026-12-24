@@ -174,6 +174,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
   }
   const spokenForms = list('spoken-forms', SpokenForms)
   const exceptions = list('exceptions', Exceptions)
+  const repeated = new Set(list('repeated-words', z.array(line)).map((w) => w.toLowerCase()))
   const used = new Set<number>()
 
   const listed = new Map<string, typeof spokenForms>()
@@ -345,8 +346,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       const heard = new Set(answer.examples.flatMap((e) => words(e.spoken ?? '')).map(lower))
       if (fi) prose(file, path, { prompt, note: answer.note, reject: answer.reject, form: answer.form, examples: answer.examples })
       if (prompt.lang === 'fi') {
-        // The sentence shown to be written out is speech, held against its pair in `registerCard`.
-        check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' && answer.register === 'standard'), heard)
+        // The sentence shown to be written out is speech, held against its pair in `registerCard`. So is one with a gap for a spoken word.
+        check(file, `${path}.prompt.text`, words(prompt.text), loose || (mode === 'register' ? answer.register === 'standard' : answer.register === 'spoken'), heard)
         check(file, `${path}.prompt.cue`, words(prompt.cue ?? ''), loose, heard)
       }
       if (answer.lang === 'fi') {
@@ -453,6 +454,23 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
     chapter.notes.forEach((n, i) => {
       unique(file, keys, n.key, `notes.${i}.key`)
       note(file, `notes.${i} (${n.key})`, n, spokenItem)
+    })
+  }
+
+  /**
+   * A Finnish word is taught once (R7.2.1). The pairs that were here before Phase 7.2, such as *kysyä* in a chapter and in
+   * the core pack, stand in `repeated-words.json`: taking one away would take away what was studied on it.
+   */
+  const senses = (n: ContentNote) => (n.gloss ?? '').toLowerCase().split(/[,;(]/u).map((s) => s.trim().replace(/^(?:to|a|an|the) /u, '')).filter(Boolean)
+  const taught = new Map<string, ContentNote[]>()
+  for (const { key, notes } of [...chapters, ...packs]) {
+    notes.forEach((n, i) => {
+      const word = n.lemma.toLowerCase()
+      if (!n.key.startsWith('fi.') || n.kind === 'concept' || repeated.has(word)) return
+      const before = taught.get(word) ?? []
+      const other = before.find((o) => senses(o).some((s) => senses(n).includes(s)))
+      if (other) add(files.get(key) ?? key, `notes.${i} (${n.key})`, `the same word with the same meaning is already in the course as ${other.key}`, n.lemma)
+      taught.set(word, [...before, n])
     })
   }
 

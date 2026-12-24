@@ -118,7 +118,8 @@ test('R7.2.4 lists what nobody has read apart from what is in doubt', async ({ p
   await expect(status).toHaveText(/^\d+ of 74 chapters$/)
   const chapters = page.locator('#content section li a')
   await expect(chapters.filter({ hasText: 'Feeling causatives' })).toHaveCount(1)
-  await expect(chapters.filter({ hasText: 'The past tense' })).toHaveCount(0)
+  // Every item of this one has been read.
+  await expect(chapters.filter({ hasText: 'Vowel harmony' })).toHaveCount(0)
 })
 
 test('REQ-027 QA5-19 a list that got shorter through study does not come back empty', async ({ page, part }) => {

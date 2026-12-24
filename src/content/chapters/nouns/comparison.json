@@ -117,6 +117,14 @@
               "long"
             ],
             [
+              "lämmin",
+              "lämpimä|mpi",
+              "lämpimä|mmän",
+              "lämpim|in",
+              "lämpim|immän",
+              "warm"
+            ],
+            [
               "hyvä",
               "parempi",
               "paremman",
@@ -216,6 +224,19 @@
             ]
           ]
         }
+      },
+      {
+        "heading": "As much, and no more",
+        "text": "When two things are equal, the adjective stays in its basic form with *yhtä* before it and *kuin* after it: *yhtä hyvä kuin*. *Yhtä* never changes. In the negative, *ei yhtä hyvä kuin* and *ei niin hyvä kuin* mean the same.",
+        "examples": [
+          {
+            "standard": "Tämä on yhtä hyvä kuin tuo.",
+            "spoken": "Tää on yhtä hyvä ku toi.",
+            "regional": null,
+            "gloss": "This one is as good as that one."
+          }
+        ],
+        "table": null
       }
     ],
     "confusedWith": [
@@ -1252,6 +1273,199 @@
       "source": "Written for Vire",
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.comparison.yhta-kuin",
+      "kind": "phrase",
+      "lemma": "yhtä … kuin",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "as … as",
+      "detail": {
+        "nuance": "*Yhtä* is the partitive of *yksi* and stays as it is in every case. In speech *kuin* is often *ku*.",
+        "spoken": "yhtä … kuin",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tämä on yhtä hyvä kuin tuo.",
+            "spoken": "Tää on yhtä hyvä ku toi.",
+            "regional": null,
+            "gloss": "This one is as good as that one."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tämä on ___ hyvä kuin tuo.",
+            "cue": "yksi",
+            "gloss": "This one is as good as that one."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "yhtä",
+            "accept": [
+              "yhtä"
+            ],
+            "reject": [
+              {
+                "text": "sama",
+                "reason": "This is ‘the same’, and goes with a noun: *sama hinta*."
+              },
+              {
+                "text": "yksi",
+                "reason": "The set phrase has the partitive, *yhtä*."
+              }
+            ],
+            "lemma": "yksi",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*yksi*, partitive",
+            "note": {
+              "text": "*Yhtä*, the basic form of the adjective, and *kuin*.",
+              "contrast": {
+                "a": "yhtä hyvä kuin tuo",
+                "aGloss": "as good as that one",
+                "b": "parempi kuin tuo",
+                "bGloss": "better than that one"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä on yhtä hyvä kuin tuo.",
+                "spoken": "Tää on yhtä hyvä ku toi.",
+                "regional": null,
+                "gloss": "This one is as good as that one."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Eilen ei ollut yhtä kylmä kuin tänään.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It wasn’t as cold yesterday as it is today.",
+            "accept": [
+              "It wasn’t as cold yesterday as it is today."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Eilen ei ollut yhtä kylmä kuin tänään.",
+                "spoken": "Eilen ei ollu yhtä kylmä ku tänään.",
+                "regional": null,
+                "gloss": "It wasn’t as cold yesterday as it is today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.comparison.lampimin",
+      "kind": "concept",
+      "lemma": "lämmin",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Warmest",
+      "detail": {
+        "nuance": "The word is short only in the basic form. Everywhere else the stem is *lämpimä-*: *lämpimän*, *lämmintä*, *lämpimämpi*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Heinäkuu on vuoden lämpimin kuukausi.",
+            "spoken": "Heinäkuu on vuoden lämpimin kuukaus.",
+            "regional": null,
+            "gloss": "July is the warmest month of the year."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Heinäkuu on vuoden ___ kuukausi.",
+            "cue": "lämmin",
+            "gloss": "July is the warmest month of the year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lämpimin",
+            "accept": [
+              "lämpimin"
+            ],
+            "reject": [
+              {
+                "text": "lämpimämpi",
+                "reason": "This is ‘warmer’. One of twelve months is *lämpimin*."
+              },
+              {
+                "text": "lämpimän",
+                "reason": "This is the genitive of *lämmin*."
+              }
+            ],
+            "lemma": "lämmin",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular",
+              "COMPARISON": "superlative"
+            },
+            "form": "*lämmin*, basic form, superlative",
+            "note": {
+              "text": "Take the stem of *lämpimän*, leave out the last *ä* and add *-in*: *lämpimin*.",
+              "contrast": {
+                "a": "lämpimämpi",
+                "aGloss": "warmer",
+                "b": "lämpimin",
+                "bGloss": "warmest"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Heinäkuu on vuoden lämpimin kuukausi.",
+                "spoken": "Heinäkuu on vuoden lämpimin kuukaus.",
+                "regional": null,
+                "gloss": "July is the warmest month of the year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
       "doubt": null
     }
   ],

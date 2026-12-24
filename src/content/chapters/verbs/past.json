@@ -219,7 +219,7 @@
       },
       {
         "heading": "Denying the past",
-        "text": "The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*.",
+        "text": "The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*. In speech *me* takes the passive here too, and *ne* the same short form as *se*: *me ei menty*, *ne ei menny*.",
         "examples": [
           {
             "standard": "Emme löytäneet parkkipaikkaa.",
@@ -1362,6 +1362,167 @@
       "source": "Written for Vire",
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.past.spoken-denied",
+      "kind": "concept",
+      "lemma": "mennä",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The denied past in speech",
+      "detail": {
+        "nuance": "Speech needs only *ei* for *me* and *ne*. After *me* comes the passive participle, *menty*, and after *ne* the same form as after *se*, *menny*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Emme menneet sinne.",
+            "spoken": "Me ei menty sinne.",
+            "regional": null,
+            "gloss": "We didn’t go there."
+          },
+          {
+            "standard": "Emme puhuneet siitä.",
+            "spoken": "Me ei puhuttu siitä.",
+            "regional": null,
+            "gloss": "We didn’t talk about it."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Me ei ___ sinne.",
+            "cue": "mennä",
+            "gloss": "We didn’t go there."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "menty",
+            "register": "spoken",
+            "accept": [
+              "menty"
+            ],
+            "reject": [
+              {
+                "text": "menneet",
+                "reason": "This goes with the written *emme*: *emme menneet*."
+              },
+              {
+                "text": "menny",
+                "reason": "This goes with *mä*, *sä*, *se* and *ne*. With *me* speech uses the passive."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*mennä*, passive participle",
+            "note": {
+              "text": "*Me mennään*, *me mentiin*, *me ei menty*: with *me* speech uses the passive in every tense.",
+              "contrast": {
+                "a": "me ei menty",
+                "aGloss": "we didn’t go",
+                "b": "ne ei menny",
+                "bGloss": "they didn’t go"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Emme menneet sinne.",
+                "spoken": "Me ei menty sinne.",
+                "regional": null,
+                "gloss": "We didn’t go there."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Ne ei ___ kotiin.",
+            "cue": "mennä",
+            "gloss": "They didn’t go home."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "menny",
+            "register": "spoken",
+            "accept": [
+              "menny",
+              "mennyt"
+            ],
+            "reject": [
+              {
+                "text": "menneet",
+                "reason": "The written plural goes with *eivät*: *he eivät menneet*."
+              },
+              {
+                "text": "menty",
+                "reason": "This goes with *me*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*mennä*, spoken participle",
+            "note": {
+              "text": "After *ei* speech does not mark the plural: *se ei menny*, *ne ei menny*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "He eivät menneet kotiin.",
+                "spoken": "Ne ei menny kotiin.",
+                "regional": null,
+                "gloss": "They didn’t go home."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Emme puhuneet siitä.",
+            "cue": null,
+            "gloss": "We didn’t talk about it."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Me ei puhuttu siitä.",
+            "register": "spoken",
+            "accept": [
+              "Me ei puhuttu siitä.",
+              "Ei me puhuttu siitä."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Emme puhuneet siitä.",
+                "spoken": "Me ei puhuttu siitä.",
+                "regional": null,
+                "gloss": "We didn’t talk about it."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
       "doubt": null
     }
   ],

@@ -6467,6 +6467,241 @@
       "doubt": null
     },
     {
+      "key": "fi.work.gradu",
+      "kind": "word",
+      "lemma": "gradu",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "Master’s thesis",
+      "detail": {
+        "nuance": "Short for *pro gradu -tutkielma*, and the everyday word in speech and in most writing. In engineering it is a *diplomityö*. To write one is *tehdä gradua* or *kirjoittaa gradua*.",
+        "spoken": "gradu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "gradun"
+          },
+          {
+            "label": "partitive",
+            "form": "gradua"
+          },
+          {
+            "label": "illative",
+            "form": "graduun"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kirjoitan tänä keväänä gradua.",
+            "spoken": "Mä kirjotan tänä keväänä gradua.",
+            "regional": null,
+            "gloss": "I’m writing my Master’s thesis this spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kirjoitan tänä keväänä ___.",
+            "cue": "gradu",
+            "gloss": "I’m writing my Master’s thesis this spring."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "gradua",
+            "accept": [
+              "gradua"
+            ],
+            "reject": [
+              {
+                "text": "gradun",
+                "reason": "Good Finnish for a thesis that will be finished this spring. The card is about work still going on."
+              },
+              {
+                "text": "gradu",
+                "reason": "Something you are in the middle of writing is in the partitive."
+              }
+            ],
+            "lemma": "gradu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*gradu*, partitive",
+            "note": {
+              "text": "What is not finished yet is in the partitive.",
+              "contrast": {
+                "a": "Kirjoitan gradua.",
+                "aGloss": "I’m writing my thesis.",
+                "b": "Palautin gradun.",
+                "bGloss": "I handed in my thesis."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirjoitan tänä keväänä gradua.",
+                "spoken": "Mä kirjotan tänä keväänä gradua.",
+                "regional": null,
+                "gloss": "I’m writing my Master’s thesis this spring."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "gradu",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Master’s thesis",
+            "accept": [
+              "Master’s thesis"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kirjoitan tänä keväänä gradua.",
+                "spoken": "Mä kirjotan tänä keväänä gradua.",
+                "regional": null,
+                "gloss": "I’m writing my Master’s thesis this spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.dippatyo",
+      "kind": "word",
+      "lemma": "dippatyö",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "Master’s thesis in engineering (informal)",
+      "detail": {
+        "nuance": "The students’ word for *diplomityö*, often shortened to *dippa*. In writing to a supervisor use *diplomityö*.",
+        "spoken": "dippatyö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "dippatyön"
+          },
+          {
+            "label": "partitive",
+            "form": "dippatyötä"
+          },
+          {
+            "label": "illative",
+            "form": "dippatyöhön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Aloitan diplomityön syksyllä.",
+            "spoken": "Mä alotan dippatyön syksyllä.",
+            "regional": null,
+            "gloss": "I’ll start my thesis in the autumn."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mä alotan ___ syksyllä.",
+            "cue": "dippatyö",
+            "gloss": "I’ll start my thesis in the autumn."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "dippatyön",
+            "register": "spoken",
+            "accept": [
+              "dippatyön",
+              "dipan"
+            ],
+            "reject": [
+              {
+                "text": "diplomityön",
+                "reason": "Good Finnish, and the official word. The card asks for the students’ one."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*dippatyö*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Aloitan diplomityön syksyllä.",
+                "spoken": "Mä alotan dippatyön syksyllä.",
+                "regional": null,
+                "gloss": "I’ll start my thesis in the autumn."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "dippatyö",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Master’s thesis in engineering (informal)",
+            "accept": [
+              "Master’s thesis in engineering (informal)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Aloitan diplomityön syksyllä.",
+                "spoken": "Mä alotan dippatyön syksyllä.",
+                "regional": null,
+                "gloss": "I’ll start my thesis in the autumn."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
       "key": "fi.work.palkkalaskelma",
       "kind": "word",
       "lemma": "palkkalaskelma",

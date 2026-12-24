@@ -578,7 +578,7 @@
       "cefr": "A2.1",
       "gloss": "don’t have to",
       "detail": {
-        "nuance": "The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common.",
+        "nuance": "The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common. Speech has several short forms: *ei tarvii*, *ei tarvi* and *ei tartte*.",
         "spoken": "ei tarvii",
         "forms": [],
         "examples": [
@@ -688,7 +688,7 @@
       ],
       "source": "Written for Vire",
       "licence": "Vire original content",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "needs-review",
       "doubt": null
     },
     {
@@ -1275,6 +1275,113 @@
                 "spoken": "Mä tykkään kävellä järven rannalla.",
                 "regional": null,
                 "gloss": "I like walking by the lakeshore."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.ei-tartte",
+      "kind": "concept",
+      "lemma": "ei tarvitse",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "Don’t have to, in speech",
+      "detail": {
+        "nuance": "Three short forms of one verb. *Tarvitse* after *ei* belongs to writing and careful speech.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun ei tarvitse mennä töihin tänään.",
+            "spoken": "Mun ei tarvi mennä töihin tänään.",
+            "regional": null,
+            "gloss": "I don’t have to go to work today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mun ei ___ mennä töihin tänään.",
+            "cue": "tarvita",
+            "gloss": "I don’t have to go to work today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tarvi",
+            "register": "spoken",
+            "accept": [
+              "tarvi",
+              "tarvii",
+              "tartte"
+            ],
+            "reject": [
+              {
+                "text": "tarvitse",
+                "reason": "Good Finnish, and the written form. The card asks for a spoken one."
+              },
+              {
+                "text": "tartten",
+                "reason": "This goes with *mä*, ‘I need’. After *ei* the ending *-n* goes away."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*tarvita*, spoken form after *ei*",
+            "note": {
+              "text": "*Tarvi*, *tarvii* and *tartte* are all everyday speech for *tarvitse*. They mean the same.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Minun ei tarvitse mennä töihin tänään.",
+                "spoken": "Mun ei tarvi mennä töihin tänään.",
+                "regional": null,
+                "gloss": "I don’t have to go to work today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Ei sun tartte maksaa.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You don’t have to pay.",
+            "register": "spoken",
+            "accept": [
+              "You don’t have to pay."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sinun ei tarvitse maksaa.",
+                "spoken": "Ei sun tartte maksaa.",
+                "regional": null,
+                "gloss": "You don’t have to pay."
               }
             ]
           }

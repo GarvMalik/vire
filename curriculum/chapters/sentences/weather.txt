@@ -22,11 +22,11 @@ ex: Täällä on kuuma. | - | It’s hot in here.
 ex: Onko sinulla kylmä? | Onks sulla kylmä? | Are you cold?
 
 == The clock and the calendar
-*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. Days, months and seasons need only *on*.
+*Kello*, ‘clock’, starts the sentence about the time. Half hours look forward: *puoli neljä* is half way to four, so 3.30. *Tasan* says that it is the hour exactly. Days, months and seasons need only *on*.
 table: What time it is
 | Clock (en) | Kello on
 | 3.00 | kolme
-| 3.15 | vartin yli kolme / viisitoista yli kolme
+| 3.15 | vartin yli kolme / varttia yli kolme / viisitoista yli kolme
 | 3.30 | puoli neljä
 | 3.45 | varttia vaille neljä / viittätoista vaille neljä
 ex: Kello on kahdeksan. | - | It’s eight o’clock.
@@ -140,3 +140,49 @@ rule: *On myöhä* says that the hour is late. It has no subject.
 vs: On jo myöhä. | It’s already late. | Bussi on myöhässä. | The bus is late.
 instruction: Type the missing word
 lemma: myöhä
+
+# vartin-yli | vartin yli | phrase | - | A2.1 | a quarter past
+nuance: *Varttia yli* is as good as *vartin yli*. Before the hour there is only *varttia vaille*.
+ex: Kello on vartin yli kolme. | Kello on varttia yli kolme. | It’s a quarter past three.
+> typed | Kello on ___. | vartin yli kolme / varttia yli kolme / viisitoista yli kolme / kolme viisitoista | 3.15 | It’s a quarter past three.
+no: vartin vaille kolme = *Vaille* takes the partitive, *varttia*, and means ‘to’: 2.45.
+rule: *Yli* counts from the hour that has passed, and *vaille* to the hour that is coming.
+vs: vartin yli kolme | 3.15 | varttia vaille kolme | 2.45
+instruction: Type the time in words
+form: *vartin yli* and the hour
+> typed | Kello on ___. | varttia vaille neljä / viittätoista vaille neljä / kolme neljäkymmentäviisi | 3.45 | It’s a quarter to four.
+no: varttia yli neljä = This is 4.15.
+no: varttia vaille kolme = This is 2.45. *Vaille* names the hour that is coming.
+rule: *Vaille* goes with the partitive: *varttia vaille*, *viittä vaille*.
+vs: varttia vaille neljä | 3.45 | puoli neljä | 3.30
+instruction: Type the time in words
+form: *varttia vaille* and the next hour
+ex: Kello on varttia vaille neljä. | - | It’s a quarter to four.
+
+# tasan | tasan | word | adverb | A2.1 | exactly, on the dot
+nuance: With times, sums and measures. It also means ‘evenly’: *jaetaan tasan*, ‘let’s split it equally’.
+ex: Juna lähtee tasan kahdeksalta. | Juna lähtee tasan kaheksalta. | The train leaves at eight on the dot.
+> typed | Juna lähtee ___ kahdeksalta. | tasan | t… | The train leaves at eight on the dot.
+no: tasaisesti = This is ‘evenly’, ‘steadily’.
+lemma: tasan
+> flip | Jaetaan lasku tasan. | Let’s split the bill equally.
+ex: Jaetaan lasku tasan. | - | Let’s split the bill equally.
+
+# toissa-vuonna | toissa vuonna | phrase | - | A2.2 | the year before last
+nuance: *Toissa* goes back one step further than *viime*: *toissa viikolla*, ‘the week before last’. ‘The day before yesterday’ is one word: *toissapäivänä*.
+ex: Muutin Suomeen toissa vuonna. | Mä muutin Suomeen toissa vuonna. | I moved to Finland the year before last.
+> typed | Muutin Suomeen ___ vuonna. | toissa | t… | I moved to Finland the year before last.
+no: viime = This is last year.
+no: toisena = This is ‘second’: *toisena vuonna*, ‘in the second year’.
+lemma: toissa
+> flip
+
+# vuoden-paasta | vuoden päästä | phrase | - | A2.2 | in a year, a year from now
+nuance: How long until something happens is in the genitive with *päästä*: *tunnin päästä*, *kahden viikon päästä*. *Kuluttua* means the same and is a little more formal.
+ex: Valmistun vuoden päästä. | Mä valmistun vuoden päästä. | I’ll graduate in a year.
+> typed | Valmistun ___ päästä. | vuoden | vuosi | I’ll graduate in a year.
+no: vuodessa = This is how long something takes: *vuodessa*, ‘within a year’. It does not go with *päästä*.
+no: vuosi = Before *päästä* the time is in the genitive.
+rule: *Vuoden päästä* is a year from now. *Vuosi sitten* is a year ago, and there the time is in the basic form.
+vs: vuoden päästä | in a year | vuosi sitten | a year ago
+> flip

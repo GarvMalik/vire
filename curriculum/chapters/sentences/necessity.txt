@@ -79,7 +79,7 @@ vs: Pakko mennä. | Got to go. | Minun on pakko mennä. | I really have to go.
 ex: Minun on pakko mennä. | Pakko mennä. | I really have to go.
 
 # ei-tarvitse | ei tarvitse | phrase | - | A2.1 | don’t have to
-nuance: The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common.
+nuance: The usual negation of *täytyy* and *pitää* when you mean there is no need. *Ei täydy* also exists but is less common. Speech has several short forms: *ei tarvii*, *ei tarvi* and *ei tartte*.
 spoken: ei tarvii
 ex: Sinun ei tarvitse tulla. | Sun ei tarvii tulla. | You don’t need to come.
 > typed | Sinun ei ___ tulla. | tarvitse | tarvita
@@ -173,3 +173,17 @@ vs: Tykkään lukea. | I like to read. | Minun pitää lukea. | I have to read.
 options: Tykkään lukea.; Minun pitää lukea.; Pidän lukea.
 instruction: Choose the sentence meaning I like to read
 lang: en
+
+# ei-tartte | ei tarvitse | concept | - | A2.2 | Don’t have to, in speech
+nuance: Three short forms of one verb. *Tarvitse* after *ei* belongs to writing and careful speech.
+ex: Minun ei tarvitse mennä töihin tänään. | Mun ei tarvi mennä töihin tänään. | I don’t have to go to work today.
+> typed | Mun ei ___ mennä töihin tänään. | tarvi / tarvii / tartte | tarvita | I don’t have to go to work today.
+reg: spoken
+features: none
+no: tarvitse = Good Finnish, and the written form. The card asks for a spoken one.
+no: tartten = This goes with *mä*, ‘I need’. After *ei* the ending *-n* goes away.
+rule: *Tarvi*, *tarvii* and *tartte* are all everyday speech for *tarvitse*. They mean the same.
+form: *tarvita*, spoken form after *ei*
+> flip | Ei sun tartte maksaa. | You don’t have to pay.
+reg: spoken
+ex: Sinun ei tarvitse maksaa. | Ei sun tartte maksaa. | You don’t have to pay.

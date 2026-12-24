@@ -153,3 +153,49 @@ ex: Olisipa jo kesä! | Oispa jo kesä! | If only it were summer already!
 rule: Without *jos*, the conditional with *-pa* wishes for something that is not so.
 vs: Olisipa kesä! | If only it were summer! | Jos olisi kesä, uisin. | If it were summer, I’d swim.
 form: *olla*, conditional, *-pa*
+> flip | Olispa mulla enemmän aikaa! | I wish I had more time!
+reg: spoken
+ex: Olisipa minulla enemmän aikaa! | Olispa mulla enemmän aikaa! | I wish I had more time!
+
+# spoken-conditional | pitää | concept | - | A2.2 | The conditional in speech
+nuance: The *hän* form loses its last *i* in speech: *olis*, *tulis*, *pitäis*. *Olis* can be shorter still, *ois*. The other persons keep their endings: *mä tulisin*.
+ex: Minun pitäisi lähteä. | Mun pitäis lähtee. | I should go.
+ex: Se olisi hienoa. | Se olis hienoo. | That would be great.
+> typed | Mun ___ lähtee. | pitäis | pitää | I should go.
+reg: spoken
+features: none
+no: pitäisi = Good Finnish, and the written form. The card asks for the spoken one.
+no: pitää = This is ‘I have to go’. The conditional makes it ‘I should’.
+rule: *Pitäisi* – *pitäis*, *olisi* – *olis*, *tulisi* – *tulis*: speech drops the last *i*.
+form: *pitää*, spoken conditional
+> flip | Tuliskohan se mukaan? | I wonder if he or she would come along.
+reg: spoken
+ex: Tulisikohan hän mukaan? | Tuliskohan se mukaan? | I wonder if he or she would come along.
+> register | Se olis hienoo. | Se olisi hienoa.
+to: standard
+
+# suggestion | lähteä | concept | - | B1.1 | Shall we? The passive conditional
+nuance: *Lähdetäänkö?* asks ‘shall we go?’. With the conditional the suggestion is lighter, and easier to refuse.
+ex: Lähdettäisiinkö jo kotiin? | Lähdettäiskö jo kotiin? | Shall we head home already?
+> typed | ___ jo kotiin? | lähdettäisiinkö | lähteä, me | Shall we head home already?
+no: lähdetäänkö = Good Finnish, and more direct. The card asks for the conditional.
+no: lähtisimmekö = This is ‘would we leave’. A suggestion to a group is made with the passive.
+rule: The passive conditional ends in *-taisiin* or *-täisiin*, and then comes *-ko* or *-kö*.
+vs: Lähdetäänkö? | Shall we go? | Lähdettäisiinkö? | Shall we perhaps go?
+instruction: Type the conditional, as a suggestion
+> register | Lähdettäisiinkö jo kotiin? | Lähdettäiskö jo kotiin?
+to: spoken
+
+# three-steps | avata | concept | - | B1.1 | Three steps of politeness
+nuance: The imperative is for people you know well, or with something that softens it. A question in the present is neutral, and the conditional is safe with everyone.
+ex: Avaa ikkuna. | - | Open the window.
+ex: Avaatko ikkunan? | Avaatsä ikkunan? | Will you open the window?
+ex: Voisitko avata ikkunan? | Voisitsä avata ikkunan? | Could you open the window?
+> decide | You ask a stranger on a bus to open the window. Which one fits best? | Voisitko avata ikkunan?
+lang: en
+instruction: Choose the most polite one
+rule: The order is *avaa*, *avaatko*, *voisitko avata*. Each step leaves the other person more room.
+vs: Avaatko ikkunan? | Will you open the window? | Voisitko avata ikkunan? | Could you open the window?
+options: Avaa ikkuna.; Avaatko ikkunan?; Voisitko avata ikkunan?
+> flip | Viitsisitkö avata ikkunan? | Would you mind opening the window?
+ex: Viitsisitkö avata ikkunan? | Viittisitsä avata ikkunan? | Would you mind opening the window?

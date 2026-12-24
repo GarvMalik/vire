@@ -1227,11 +1227,414 @@
               }
             ]
           }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Olispa mulla enemmän aikaa!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I wish I had more time!",
+            "register": "spoken",
+            "accept": [
+              "I wish I had more time!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olisipa minulla enemmän aikaa!",
+                "spoken": "Olispa mulla enemmän aikaa!",
+                "regional": null,
+                "gloss": "I wish I had more time!"
+              }
+            ]
+          }
         }
       ],
       "source": "Written for Vire",
       "licence": "Vire original content",
-      "reviewStatus": "reviewed",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.conditional.spoken-conditional",
+      "kind": "concept",
+      "lemma": "pitää",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "The conditional in speech",
+      "detail": {
+        "nuance": "The *hän* form loses its last *i* in speech: *olis*, *tulis*, *pitäis*. *Olis* can be shorter still, *ois*. The other persons keep their endings: *mä tulisin*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun pitäisi lähteä.",
+            "spoken": "Mun pitäis lähtee.",
+            "regional": null,
+            "gloss": "I should go."
+          },
+          {
+            "standard": "Se olisi hienoa.",
+            "spoken": "Se olis hienoo.",
+            "regional": null,
+            "gloss": "That would be great."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the spoken form",
+            "text": "Mun ___ lähtee.",
+            "cue": "pitää",
+            "gloss": "I should go."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pitäis",
+            "register": "spoken",
+            "accept": [
+              "pitäis"
+            ],
+            "reject": [
+              {
+                "text": "pitäisi",
+                "reason": "Good Finnish, and the written form. The card asks for the spoken one."
+              },
+              {
+                "text": "pitää",
+                "reason": "This is ‘I have to go’. The conditional makes it ‘I should’."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": "*pitää*, spoken conditional",
+            "note": {
+              "text": "*Pitäisi* – *pitäis*, *olisi* – *olis*, *tulisi* – *tulis*: speech drops the last *i*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Minun pitäisi lähteä.",
+                "spoken": "Mun pitäis lähtee.",
+                "regional": null,
+                "gloss": "I should go."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tuliskohan se mukaan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I wonder if he or she would come along.",
+            "register": "spoken",
+            "accept": [
+              "I wonder if he or she would come along."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulisikohan hän mukaan?",
+                "spoken": "Tuliskohan se mukaan?",
+                "regional": null,
+                "gloss": "I wonder if he or she would come along."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Write it in standard Finnish",
+            "text": "Se olis hienoo.",
+            "cue": null,
+            "gloss": "That would be great."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Se olisi hienoa.",
+            "register": "standard",
+            "accept": [
+              "Se olisi hienoa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Se olisi hienoa.",
+                "spoken": "Se olis hienoo.",
+                "regional": null,
+                "gloss": "That would be great."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.conditional.suggestion",
+      "kind": "concept",
+      "lemma": "lähteä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Shall we? The passive conditional",
+      "detail": {
+        "nuance": "*Lähdetäänkö?* asks ‘shall we go?’. With the conditional the suggestion is lighter, and easier to refuse.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Lähdettäisiinkö jo kotiin?",
+            "spoken": "Lähdettäiskö jo kotiin?",
+            "regional": null,
+            "gloss": "Shall we head home already?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the conditional, as a suggestion",
+            "text": "___ jo kotiin?",
+            "cue": "lähteä, me",
+            "gloss": "Shall we head home already?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lähdettäisiinkö",
+            "accept": [
+              "lähdettäisiinkö"
+            ],
+            "reject": [
+              {
+                "text": "lähdetäänkö",
+                "reason": "Good Finnish, and more direct. The card asks for the conditional."
+              },
+              {
+                "text": "lähtisimmekö",
+                "reason": "This is ‘would we leave’. A suggestion to a group is made with the passive."
+              }
+            ],
+            "lemma": "lähteä",
+            "features": {
+              "PERSON": "4",
+              "TENSE": "present_simple",
+              "MOOD": "conditional",
+              "KYSYMYSLIITE": "true"
+            },
+            "form": "*lähteä*, passive, present, conditional",
+            "note": {
+              "text": "The passive conditional ends in *-taisiin* or *-täisiin*, and then comes *-ko* or *-kö*.",
+              "contrast": {
+                "a": "Lähdetäänkö?",
+                "aGloss": "Shall we go?",
+                "b": "Lähdettäisiinkö?",
+                "bGloss": "Shall we perhaps go?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lähdettäisiinkö jo kotiin?",
+                "spoken": "Lähdettäiskö jo kotiin?",
+                "regional": null,
+                "gloss": "Shall we head home already?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Lähdettäisiinkö jo kotiin?",
+            "cue": null,
+            "gloss": "Shall we head home already?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Lähdettäiskö jo kotiin?",
+            "register": "spoken",
+            "accept": [
+              "Lähdettäiskö jo kotiin?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lähdettäisiinkö jo kotiin?",
+                "spoken": "Lähdettäiskö jo kotiin?",
+                "regional": null,
+                "gloss": "Shall we head home already?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.conditional.three-steps",
+      "kind": "concept",
+      "lemma": "avata",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "Three steps of politeness",
+      "detail": {
+        "nuance": "The imperative is for people you know well, or with something that softens it. A question in the present is neutral, and the conditional is safe with everyone.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avaa ikkuna.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "Open the window."
+          },
+          {
+            "standard": "Avaatko ikkunan?",
+            "spoken": "Avaatsä ikkunan?",
+            "regional": null,
+            "gloss": "Will you open the window?"
+          },
+          {
+            "standard": "Voisitko avata ikkunan?",
+            "spoken": "Voisitsä avata ikkunan?",
+            "regional": null,
+            "gloss": "Could you open the window?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the most polite one",
+            "text": "You ask a stranger on a bus to open the window. Which one fits best?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Avaa ikkuna.",
+              "Avaatko ikkunan?",
+              "Voisitko avata ikkunan?"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Voisitko avata ikkunan?",
+            "accept": [
+              "Voisitko avata ikkunan?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "The order is *avaa*, *avaatko*, *voisitko avata*. Each step leaves the other person more room.",
+              "contrast": {
+                "a": "Avaatko ikkunan?",
+                "aGloss": "Will you open the window?",
+                "b": "Voisitko avata ikkunan?",
+                "bGloss": "Could you open the window?"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avaa ikkuna.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "Open the window."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Viitsisitkö avata ikkunan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Would you mind opening the window?",
+            "accept": [
+              "Would you mind opening the window?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Viitsisitkö avata ikkunan?",
+                "spoken": "Viittisitsä avata ikkunan?",
+                "regional": null,
+                "gloss": "Would you mind opening the window?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
       "doubt": null
     }
   ],

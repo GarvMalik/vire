@@ -36,7 +36,7 @@ table: The past in types 2 to 6
 ex: Kävin kaupungilla ja tapasin Annan. | Mä kävin kaupungilla ja tapasin Annan. | I went into town and met Anna.
 
 == Denying the past
-The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*.
+The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*. In speech *me* takes the passive here too, and *ne* the same short form as *se*: *me ei menty*, *ne ei menny*.
 table: From the basic form to the denied past
 | Basic form | hän ei | he eivät | Meaning (en)
 | nukkua | nukku|nut | nukku|neet | didn’t sleep
@@ -165,3 +165,25 @@ lemma: tullut
 ex: He eivät tulleet ajoissa. | Ne ei tullu ajoissa. | They didn’t come in time.
 > register | En mä nukkunu hyvin. | En nukkunut hyvin.
 to: standard
+
+# spoken-denied | mennä | concept | - | A2.2 | The denied past in speech
+nuance: Speech needs only *ei* for *me* and *ne*. After *me* comes the passive participle, *menty*, and after *ne* the same form as after *se*, *menny*.
+ex: Emme menneet sinne. | Me ei menty sinne. | We didn’t go there.
+ex: Emme puhuneet siitä. | Me ei puhuttu siitä. | We didn’t talk about it.
+> typed | Me ei ___ sinne. | menty | mennä | We didn’t go there.
+reg: spoken
+no: menneet = This goes with the written *emme*: *emme menneet*.
+no: menny = This goes with *mä*, *sä*, *se* and *ne*. With *me* speech uses the passive.
+rule: *Me mennään*, *me mentiin*, *me ei menty*: with *me* speech uses the passive in every tense.
+vs: me ei menty | we didn’t go | ne ei menny | they didn’t go
+form: *mennä*, passive participle
+> typed | Ne ei ___ kotiin. | menny / mennyt | mennä | They didn’t go home.
+reg: spoken
+features: none
+no: menneet = The written plural goes with *eivät*: *he eivät menneet*.
+no: menty = This goes with *me*.
+rule: After *ei* speech does not mark the plural: *se ei menny*, *ne ei menny*.
+form: *mennä*, spoken participle
+ex: He eivät menneet kotiin. | Ne ei menny kotiin. | They didn’t go home.
+> register | Emme puhuneet siitä. | Me ei puhuttu siitä. / Ei me puhuttu siitä.
+to: spoken

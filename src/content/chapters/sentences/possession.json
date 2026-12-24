@@ -1241,9 +1241,9 @@
       "lemma": "kiire",
       "pos": null,
       "cefr": "A1.2",
-      "gloss": "no-partitive physical states (ei ole nälkä / jano / kiire)",
+      "gloss": "Not hungry, not in a hurry: states that keep the basic form",
       "detail": {
-        "nuance": "Physical and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) stay in the basic form even in negation (*Minulla ei ole kiire*), unlike illnesses (*kuumetta*).",
+        "nuance": "*Nälkä*, *jano* and *kiire* usually keep the basic form when you do not have them: *minulla ei ole kiire*. The partitive *kiirettä* is right too. *Kylmä* and *kuuma* are adjectives and always keep the basic form. An illness takes the partitive: *ei ole kuumetta*.",
         "spoken": null,
         "forms": [],
         "examples": [
@@ -1273,13 +1273,10 @@
             "lang": "fi",
             "display": "kiire",
             "accept": [
-              "kiire"
+              "kiire",
+              "kiirettä"
             ],
             "reject": [
-              {
-                "text": "kiirettä",
-                "reason": "*Kiire* stays in the basic form in *minulla ei ole kiire*, just like *nälkä* and *jano*."
-              },
               {
                 "text": "kiireessä",
                 "reason": "Inessive *kiireessä* means ‘in a rush (while doing something)’, not the state *minulla ei ole kiire*."
@@ -1287,17 +1284,16 @@
             ],
             "lemma": "kiire",
             "features": {
-              "SIJAMUOTO": "nimento",
               "NUMBER": "singular"
             },
-            "form": "*kiire*, nominative state in negation",
+            "form": "*kiire*, basic form or partitive",
             "note": {
-              "text": "Core bodily and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) keep the nominative in negative *minulla ei ole* clauses, whereas illnesses (*kuumetta*, *flunssaa*) take the partitive.",
+              "text": "After *ei ole*, *nälkä*, *jano* and *kiire* can stand in the basic form or in the partitive. An illness such as *kuume* or *flunssa* takes the partitive.",
               "contrast": {
                 "a": "Minulla ei ole kiire.",
-                "aGloss": "State (nominative)",
+                "aGloss": "I’m not in a hurry.",
                 "b": "Minulla ei ole kuumetta.",
-                "bGloss": "Illness (partitive)"
+                "bGloss": "I don’t have a fever."
               }
             },
             "examples": [

@@ -51,7 +51,8 @@ const fixture = (): Fixture => ({
     ...supplied,
   },
   pack: { key: 'fi.pack.test', track: 'fi', title: 'Test pack', intro: 'Intro.', notes: [note('fi.test.one')] },
-  extra: {},
+  // Every note here is a table.
+  extra: { 'repeated-words.json': ['pöytä'] },
 })
 
 function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Set<string>) {
@@ -111,6 +112,7 @@ describe('the content check', () => {
     ['R7.1.4 a judgement of currency without its month', (f) => english(f, { detail: { ...plain, currency: 'current' } }), '"currency:" and "checked:" go together'],
     ['R7.1.4 slang that does not say how rude it is', (f) => english(f, { detail: { ...plain, register: 'slang; British' } }), 'slang needs "region:" and "rudeness:"'],
     ['the same word twice in the packs', (f) => void (f.pack.notes = [note('fi.pack.a'), note('fi.pack.b')]), 'already in the packs'],
+    ['R7.2.1 a word that a chapter teaches already, with the same meaning', (f) => void (f.extra['repeated-words.json'] = []), 'already in the course as fi.nouns.test.n1'],
     ['a title unlike the manifest', (f) => void (f.chapter.title = 'Other'), 'differs from the manifest'],
     ['an unknown chapter', (f) => void f.chapter.body.confusedWith.push({ key: 'fi.nouns.none', why: 'x' }), 'unknown chapter key'],
   ])('REQ-022 fails on %s', (_name, change, message) => {

@@ -156,17 +156,16 @@ rule: After a number the noun is in the partitive singular: *neljä ovea*.
 vs: neljä ovea | four doors | yksi ovi | one door
 ex: Autossa on neljä ovea. | - | The car has four doors.
 
-# ei-ole-kiire | kiire | concept | - | A1.2 | no-partitive physical states (ei ole nälkä / jano / kiire)
-nuance: Physical and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) stay in the basic form even in negation (*Minulla ei ole kiire*), unlike illnesses (*kuumetta*).
+# ei-ole-kiire | kiire | concept | - | A1.2 | Not hungry, not in a hurry: states that keep the basic form
+nuance: *Nälkä*, *jano* and *kiire* usually keep the basic form when you do not have them: *minulla ei ole kiire*. The partitive *kiirettä* is right too. *Kylmä* and *kuuma* are adjectives and always keep the basic form. An illness takes the partitive: *ei ole kuumetta*.
 ex: Minulla ei ole kiire tänään. | Mulla ei oo kiire tänään. | I’m not in a hurry today.
-> typed | Minulla ei ole ___ tänään. | kiire | -
-no: kiirettä = *Kiire* stays in the basic form in *minulla ei ole kiire*, just like *nälkä* and *jano*.
+> typed | Minulla ei ole ___ tänään. | kiire / kiirettä | -
 no: kiireessä = Inessive *kiireessä* means ‘in a rush (while doing something)’, not the state *minulla ei ole kiire*.
-rule: Core bodily and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) keep the nominative in negative *minulla ei ole* clauses, whereas illnesses (*kuumetta*, *flunssaa*) take the partitive.
-vs: Minulla ei ole kiire. | State (nominative) | Minulla ei ole kuumetta. | Illness (partitive)
-form: *kiire*, nominative state in negation
+rule: After *ei ole*, *nälkä*, *jano* and *kiire* can stand in the basic form or in the partitive. An illness such as *kuume* or *flunssa* takes the partitive.
+vs: Minulla ei ole kiire. | I’m not in a hurry. | Minulla ei ole kuumetta. | I don’t have a fever.
+form: *kiire*, basic form or partitive
 lemma: kiire
-is: nimento
+features: NUMBER=singular
 > decide | Minulla ei ole (kuume). | kuumetta | I don’t have a fever.
 rule: Unlike *nälkä*, *jano* and *kiire*, illnesses and symptoms such as *kuume* take the partitive in negation (*ei ole kuumetta*).
 vs: Minulla ei ole nälkä. | Nominative state | Minulla ei ole kuumetta. | Partitive symptom
