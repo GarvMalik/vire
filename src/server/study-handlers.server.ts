@@ -6,7 +6,7 @@ import { loadAnalyzer } from '~/lib/nlp/finnish-analyzer'
 import { fail, ok } from '~/lib/shared/result'
 import { Settings } from '~/lib/shared/scheduling'
 import { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import { AudioDrillInput, BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, LogAudioDrillInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
@@ -28,6 +28,8 @@ export const buryCard = handle('buryCard', BuryInput, (input) => withDb((db, now
 export const markIntroduced = handle('markIntroduced', MarkIntroducedInput, (input) => withDb((db, now) => service.markIntroduced(db, input, now)))
 export const swapCard = handle('swapCard', SwapInput, (input) => withDb((db, now) => service.swapCard(db, input, now)))
 export const chooseCause = handle('chooseCause', CauseInput, (input) => withDb((db, now) => service.chooseCause(db, input, now)))
+export const getAudioDrill = handle('getAudioDrill', AudioDrillInput, (input) => withDb((db, now) => service.getAudioDrill(db, input, now)))
+export const logAudioDrill = handle('logAudioDrill', LogAudioDrillInput, (input) => withDb((db, now) => service.logAudioDrill(db, input, now)))
 
 const analyzerFor = async (lang: 'fi' | 'en') => (lang === 'fi' ? loadAnalyzer().catch(() => null) : null)
 

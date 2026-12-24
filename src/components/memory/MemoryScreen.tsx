@@ -1,6 +1,7 @@
 import { Link } from '@tanstack/react-router'
 import { useId, useRef, useState, type ReactNode } from 'react'
-import type { MemoryStats } from '~/lib/shared/memory'
+import { DAY_MS } from '~/lib/shared/day'
+import type { ExamReadiness, MemoryDiagnostic, MemoryStats } from '~/lib/shared/memory'
 import type { LeechView, SuspendedList } from '~/lib/shared/remediation'
 import { BringBack } from '../BringBack'
 import { memoryApi } from '../memory-client'
@@ -51,10 +52,107 @@ export function MemoryScreen() {
               </div>
             </div>
           )}
+          {state.data.diagnostic && <DiagnosticStrip diagnostic={state.data.diagnostic} />}
+          {state.data.examReadiness && <ExamReadinessStrip readiness={state.data.examReadiness} />}
           <Figures stats={state.data} />
         </>
       )}
     </Page>
+  )
+}
+
+const DISMISS_KEY = 'vire-memory-diagnostic-dismissed'
+
+function isDismissed(id: MemoryDiagnostic['id']): boolean {
+  try {
+    const raw = localStorage.getItem(DISMISS_KEY)
+    if (!raw) return false
+    const parsed = JSON.parse(raw) as { id?: string; until?: number }
+    return parsed.id === id && typeof parsed.until === 'number' && parsed.until > Date.now()
+  } catch {
+    return false
+  }
+}
+
+function dismissFor7Days(id: MemoryDiagnostic['id']): void {
+  try {
+    localStorage.setItem(DISMISS_KEY, JSON.stringify({ id, until: Date.now() + 7 * DAY_MS }))
+  } catch {
+    // Storage unavailable; dismissal remains in component state.
+  }
+}
+
+/** At most one calm, prioritized plain-English guidance strip with one direct action (R8.4.1). */
+function DiagnosticStrip({ diagnostic }: { diagnostic: MemoryDiagnostic }) {
+  const [hidden, setHidden] = useState(() => isDismissed(diagnostic.id))
+  if (hidden) return null
+  const accent = diagnostic.id === 'steady' ? 'border-fjord' : 'border-ochre'
+  return (
+    <section aria-label="Memory guidance" className={`mb-8 border-l-2 ${accent} pl-4`}>
+      <h2 className="type-heading">{diagnostic.title}</h2>
+      <p className="mt-1 max-w-measure type-body text-ink-muted">{diagnostic.body}</p>
+      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+        {diagnostic.action.to === '/settings' ? (
+          <Link to="/settings" search={diagnostic.action.search} className={BUTTON.secondary}>
+            {diagnostic.action.label}
+          </Link>
+        ) : diagnostic.action.to === '/review' ? (
+          <Link to="/review" search={diagnostic.action.search} className={BUTTON.secondary}>
+            {diagnostic.action.label}
+          </Link>
+        ) : diagnostic.action.to === '/leeches' ? (
+          <Link to="/leeches" className={BUTTON.secondary}>
+            {diagnostic.action.label}
+          </Link>
+        ) : (
+          <Link to="/" className={BUTTON.secondary}>
+            {diagnostic.action.label}
+          </Link>
+        )}
+        <Button
+          onClick={() => {
+            dismissFor7Days(diagnostic.id)
+            setHidden(true)
+          }}
+        >
+          Dismiss for 7 days
+        </Button>
+      </div>
+    </section>
+  )
+}
+
+/** Quiet exam-date readiness strip with 14-day pre-exam consolidation buffer (R8.4.4). */
+function ExamReadinessStrip({ readiness }: { readiness: ExamReadiness }) {
+  const recallPct = readiness.projectedRecall === null ? null : Math.round(readiness.projectedRecall * 100)
+  return (
+    <section aria-label="Exam readiness" className="mb-8 border-y border-border py-4">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h2 className="type-heading">{readiness.label}</h2>
+        <p className="type-data text-ink-muted">
+          {readiness.date} · {readiness.daysRemaining === 0 ? 'today' : plural(readiness.daysRemaining, 'day')} left
+        </p>
+      </div>
+      <p className="mt-2 max-w-measure type-body text-ink-muted">
+        {readiness.unstartedCount > 0
+          ? `${readiness.dailyNewPace} new ${readiness.dailyNewPace === 1 ? 'card' : 'cards'} a day finishes ${plural(readiness.unstartedCount, 'unseen card')} before the 14-day review buffer.`
+          : 'All cards in scope have been started.'}{' '}
+        {recallPct !== null
+          ? `Projected recall on ${readiness.date}: ${recallPct}% across ${plural(readiness.studiedCount, 'studied card')}.`
+          : 'Start studying cards in scope to project exam-day recall.'}
+      </p>
+      {readiness.below85Count > 0 && readiness.weakestCollectionId && (
+        <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <Link
+            to="/review"
+            search={{ collection: readiness.weakestCollectionId, mode: 'cram', preset: 'shakiest' }}
+            className={LINK}
+          >
+            Practise {plural(readiness.below85Count, 'card')} projected below 85% (no schedule change)
+          </Link>
+        </div>
+      )}
+    </section>
   )
 }
 

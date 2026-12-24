@@ -10,6 +10,7 @@ import { useApplySettings } from '../shell/settings'
 import { studyApi } from '../study-client'
 import { Button } from '../ui/Button'
 import { Check, TextField } from '../ui/Field'
+import { useLoad } from '../useLoad'
 import { readRetention } from './form'
 
 /** REQ-003: the load is shown before the value is saved, and due dates move only if asked. */
@@ -23,6 +24,7 @@ export function Retention({ saved, onSaved }: { saved: Settings; onSaved: (setti
   const [sim, setSim] = useState<{ value: number; data: LoadSimulation | null; error: string } | null>(null)
   const [attempt, setAttempt] = useState(0)
   const value = readRetention(text)
+  const workload = useLoad(`retention-table ${saved.desiredRetention} ${saved.maximumIntervalDays}`, () => memoryApi.getRetentionTable())
 
   // Waits for a pause, and an answer for a value that has since changed is dropped.
   useEffect(() => {
@@ -142,6 +144,44 @@ export function Retention({ saved, onSaved }: { saved: Settings; onSaved: (setti
           {said.done}
         </p>
       </div>
+      {workload.state.status === 'ready' && workload.state.data.rows.length > 0 && (
+        <div className="mt-8 border-t border-border pt-4">
+          <h3 className="type-ui">Retention vs. daily workload</h3>
+          <p className="mt-1 type-data text-ink-muted">
+            90-day average using your median answer time ({workload.state.data.medianSeconds}s, outliers clipped at 60s).
+          </p>
+          <table className="mt-3 w-full border-collapse">
+            <caption className="sr-only">Projected daily reviews and study time across target retention levels</caption>
+            <thead>
+              <tr className="border-b border-border-strong type-data text-ink-muted">
+                <th scope="col" className="py-2 pr-3 text-left">
+                  Target
+                </th>
+                <th scope="col" className="py-2 px-3 text-right">
+                  Reviews / day
+                </th>
+                <th scope="col" className="py-2 pl-3 text-right">
+                  Est. time / day
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              {workload.state.data.rows.map((row) => {
+                const current = Math.abs(row.retention - saved.desiredRetention) < 0.005
+                return (
+                  <tr key={row.retention} className="border-b border-border">
+                    <th scope="row" className={`py-2 pr-3 text-left type-data ${current ? 'text-ink' : 'text-ink-muted'}`}>
+                      {Math.round(row.retention * 100)}%{current ? ' (saved)' : ''}
+                    </th>
+                    <td className="py-2 px-3 text-right type-data">{row.averageReviews.toFixed(1)}</td>
+                    <td className="py-2 pl-3 text-right type-data">{row.estimatedMinutes.toFixed(1)} min</td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
     </form>
   )
 }

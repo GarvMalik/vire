@@ -31,6 +31,15 @@ export type FormWarning = { form: string; card: number | null; where: string }
 /** One suggested note. `selected` has one entry per card: those with a warning start as false. */
 export type Suggestion = { note: DraftNote; warnings: FormWarning[]; selected: boolean[] }
 
+/** Offline Finnish morphological analysis pre-fill for captures (R8.4.3). */
+export const AnalysisPrefill = z.object({
+  lemma: z.string().max(200).nullable(),
+  pos: z.string().max(80).nullable(),
+  form: z.string().max(120).nullable(),
+  compound: z.array(z.string().max(200)).max(12),
+})
+export type AnalysisPrefill = z.infer<typeof AnalysisPrefill>
+
 export type CaptureView = {
   id: string
   text: string
@@ -43,6 +52,10 @@ export type CaptureView = {
   /** Closest first. Shown before anything is sent for enrichment. */
   duplicates: (NoteHit & { match: 'exact' | 'lemma' | 'similar' })[]
   suggestions: Suggestion[]
+  /** Offline Finnish morphological BASEFORM/CLASS/SIJAMUOTO pre-fill (R8.4.3). */
+  analysis?: AnalysisPrefill | null
+  /** Optional source context from URL prefill (?source=..., R8.4.3). */
+  source?: string | null
 }
 
 export const RecogniseInput = z.object({
@@ -51,6 +64,10 @@ export const RecogniseInput = z.object({
   kind: CaptureKind.nullable(),
   /** Set when an open capture is changed rather than started. */
   id: id.nullable(),
+  /** When true, save straight to the pending inbox without starting enrichment or manual edit (R8.4.3). */
+  inbox: z.boolean().optional(),
+  /** Optional source URL or book note passed from /capture?source=... (R8.4.3). */
+  source: z.string().trim().max(300).nullable().optional(),
 })
 export const AcceptInput = z.object({
   id,

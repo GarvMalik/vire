@@ -176,3 +176,34 @@ export const EditCardInput = z.object({
   answer: CardAnswer,
 })
 export type EditCardInput = z.infer<typeof EditCardInput>
+
+/** One sequential prompt-pause-answer item for the Hands-Free Audio-Only Drill (R8.4.5). */
+export type AudioDrillItem = {
+  cardId: string
+  noteId: string
+  lemma: string
+  promptText: string
+  promptLang: Track
+  answerText: string
+  answerLang: Track
+  region: Region | null
+}
+
+export type AudioDrillView = {
+  collectionId: string
+  title: string
+  kind: 'chapter' | 'deck'
+  track: Track
+  items: AudioDrillItem[]
+}
+
+export const AudioDrillInput = z.object({ collectionId: id })
+export type AudioDrillInput = z.infer<typeof AudioDrillInput>
+
+export const LogAudioDrillInput = z.object({
+  attemptId: id,
+  cardId: id,
+  collectionId: id,
+  durationMs: z.number().int().min(0).max(3_600_000),
+})
+export type LogAudioDrillInput = z.infer<typeof LogAudioDrillInput>

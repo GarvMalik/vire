@@ -14,11 +14,17 @@ export const getMemoryStats = createServerFn({ method: 'GET' })
 export const getLifetimeMemoryStats = createServerFn({ method: 'GET' })
   .handler(handlers.getLifetimeMemoryStats)
 
+export const getRetentionTable = createServerFn({ method: 'GET' })
+  .handler(handlers.getRetentionTable)
+
 export const getOptimiser = createServerFn({ method: 'GET' })
   .handler(handlers.getOptimiser)
 
 export const listLeeches = createServerFn({ method: 'GET' })
   .handler(handlers.listLeeches)
+
+export const getSemiLeechCount = createServerFn({ method: 'GET' })
+  .handler(handlers.getSemiLeechCount)
 
 export const listSuspended = createServerFn({ method: 'GET' })
   .handler(handlers.listSuspended)

@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AudioDrillRouteImport } from './routes/audio-drill'
 import { Route as CaptureRouteImport } from './routes/capture'
 import { Route as HealthRouteImport } from './routes/health'
 import { Route as LeechesRouteImport } from './routes/leeches'
@@ -32,6 +33,11 @@ import { Route as WordsDoubtfulRouteImport } from './routes/words.doubtful'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AudioDrillRoute = AudioDrillRouteImport.update({
+  id: '/audio-drill',
+  path: '/audio-drill',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CaptureRoute = CaptureRouteImport.update({
@@ -127,6 +133,7 @@ const WordsDoubtfulRoute = WordsDoubtfulRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/audio-drill': typeof AudioDrillRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
   '/leeches': typeof LeechesRoute
@@ -148,6 +155,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/audio-drill': typeof AudioDrillRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
   '/leeches': typeof LeechesRoute
@@ -170,6 +178,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/audio-drill': typeof AudioDrillRoute
   '/capture': typeof CaptureRoute
   '/health': typeof HealthRoute
   '/leeches': typeof LeechesRoute
@@ -193,6 +202,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/audio-drill'
     | '/capture'
     | '/health'
     | '/leeches'
@@ -214,6 +224,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/audio-drill'
     | '/capture'
     | '/health'
     | '/leeches'
@@ -235,6 +246,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/audio-drill'
     | '/capture'
     | '/health'
     | '/leeches'
@@ -257,6 +269,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AudioDrillRoute: typeof AudioDrillRoute
   CaptureRoute: typeof CaptureRoute
   HealthRoute: typeof HealthRoute
   LeechesRoute: typeof LeechesRoute
@@ -284,6 +297,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/audio-drill': {
+      id: '/audio-drill'
+      path: '/audio-drill'
+      fullPath: '/audio-drill'
+      preLoaderRoute: typeof AudioDrillRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/capture': {
@@ -417,6 +437,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AudioDrillRoute: AudioDrillRoute,
   CaptureRoute: CaptureRoute,
   HealthRoute: HealthRoute,
   LeechesRoute: LeechesRoute,

@@ -6,7 +6,7 @@
 import { createServerFn } from '@tanstack/react-start'
 import type { Settings } from '~/lib/shared/scheduling'
 import type { CauseInput, RetryInput } from '~/lib/shared/remediation'
-import type { BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
+import type { AudioDrillInput, BuryInput, CardInput, CheckInput, ContrastInput, EditCardInput, GradeInput, LogAudioDrillInput, MarkIntroducedInput, ScopedStudyInput, SessionInput, SwapInput, UndoInput } from '~/lib/shared/study'
 import { unchecked } from './server-fn.server'
 import * as handlers from './study-handlers.server'
 
@@ -61,3 +61,9 @@ export const chooseCause = createServerFn({ method: 'POST' })
 export const finishRemediation = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof RetryInput>)
   .handler(handlers.finishRemediation)
+export const getAudioDrill = createServerFn({ method: 'GET' })
+  .validator(unchecked<typeof AudioDrillInput>)
+  .handler(handlers.getAudioDrill)
+export const logAudioDrill = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof LogAudioDrillInput>)
+  .handler(handlers.logAudioDrill)

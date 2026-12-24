@@ -12,10 +12,12 @@ import { handle, handleNoInput } from './server-fn.server'
 
 export const getMemoryStats = handleNoInput('getMemoryStats', () => withDb((db, now) => memory.getMemoryStats(db, null, now)))
 export const getLifetimeMemoryStats = handleNoInput('getLifetimeMemoryStats', () => withDb((db, now) => memory.getMemoryStats(db, { scope: 'all' }, now)))
+export const getRetentionTable = handleNoInput('getRetentionTable', () => withDb((db, now) => memory.getRetentionTable(db, null, now)))
 export const moveDueDates = handleNoInput('moveDueDates', () => withDb((db, now) => memory.moveDueDates(db, null, now)))
 export const getOptimiser = handleNoInput('getOptimiser', () => withDb((db, now) => memory.getOptimiser(db, null, now)))
 export const fitWeights = handleNoInput('fitWeights', () => withDb((db, now) => memory.fitWeights(db, null, now)))
 export const listLeeches = handleNoInput('listLeeches', () => withDb((db, now) => leeches.listLeeches(db, null, now)))
+export const getSemiLeechCount = handleNoInput('getSemiLeechCount', () => withDb((db, now) => leeches.getSemiLeechCount(db, null, now)))
 export const listSuspended = handleNoInput('listSuspended', () => withDb((db, now) => leeches.listSuspended(db, null, now)))
 
 export const simulateLoad = handle('simulateLoad', SimulateInput, (input) => withDb((db, now) => memory.simulateLoad(db, input, now)))

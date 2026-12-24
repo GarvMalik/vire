@@ -54,7 +54,7 @@ describe('REQ-009 recognising', () => {
   it('REQ-009 finds Finnish inflected words by lemma, and the user can change the kind', async () => {
     const analyzer = await loadAnalyzer()
     expect(recognise('pöydällä', analyzer, null).lemmas).toEqual(['pöytä'])
-    expect(recognise('ovea', analyzer, 'en-item')).toEqual({ kind: 'en-item', track: 'en', lemmas: [] })
+    expect(recognise('ovea', analyzer, 'en-item')).toEqual({ kind: 'en-item', track: 'en', lemmas: [], analysis: null })
     const { service, capture } = await setup(null)
     const view = await capture('ovea')
     const changed = unwrap(await service.recognise({ text: 'ovea', kind: 'en-item', id: view.id }))

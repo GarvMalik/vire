@@ -19,17 +19,21 @@ import { addStudyDays, DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '..
 import { fail, ok, type Result } from '../lib/shared/result'
 import { LEARN_AHEAD_MS, Settings } from '../lib/shared/scheduling'
 import {
+  AudioDrillInput,
   BuryInput,
   CardInput,
   ContrastInput,
   EditCardInput,
   GradeInput,
+  LogAudioDrillInput,
   MarkIntroducedInput,
   ScopedStudyInput,
   SessionInput,
   SwapInput,
   UndoInput,
   type AnswerCheck,
+  type AudioDrillItem,
+  type AudioDrillView,
   type BuryResult,
   type ContrastOffer,
   type SessionView,
@@ -1196,5 +1200,81 @@ export function saveSettings(db: Db, input: z.input<typeof Settings>, now: numbe
     if (!parsed.success) return badInput()
     await db.write(now, () => repo.writeSettings(db.orm, parsed.data))
     return ok(parsed.data)
+  })
+}
+
+/** Loads sequential speakable prompt/answer pairs for Hands-Free Audio-Only Drill (R8.4.5). */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function getAudioDrill(db: Db, input: z.input<typeof AudioDrillInput>, _now: number): Promise<Result<AudioDrillView>> {
+  return guard(async () => {
+    const parsed = AudioDrillInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const col = await repo.getCollectionSummary(db.orm, parsed.data.collectionId)
+    if (!col) return fail('not_found', 'That chapter or pack does not exist.')
+    const cards = await repo.scopedLightCards(db.orm, col.id)
+    cards.sort((a, b) => a.notePosition - b.notePosition || a.place - b.place || (a.id < b.id ? -1 : 1))
+    const seenNotes = new Set<string>()
+    const items: AudioDrillItem[] = []
+    for (const card of cards) {
+      if (seenNotes.has(card.noteId)) continue
+      const content = await repo.cardContent(db.orm, card.id)
+      if (!content) continue
+      const lemma = content.lemma || content.answer.display
+      const promptClean = content.prompt.text.replace(/_{2,}/g, '').trim()
+      // Prefer speaking the English gloss/meaning when prompt is a cloze gap so audio stays natural.
+      const promptText = content.prompt.text.includes('___')
+        ? (content.prompt.gloss?.trim() || content.noteData.gloss?.trim() || promptClean)
+        : (promptClean || lemma)
+      const promptLang: Track = content.prompt.text.includes('___') ? 'en' : content.prompt.lang
+      const answerText = content.answer.display.trim() || lemma
+      const answerLang: Track = content.answer.lang
+      if (!promptText || !answerText) continue
+      seenNotes.add(card.noteId)
+      items.push({
+        cardId: card.id,
+        noteId: card.noteId,
+        lemma,
+        promptText,
+        promptLang,
+        answerText,
+        answerLang,
+        region: content.region,
+      })
+    }
+    return ok({
+      collectionId: col.id,
+      title: col.title,
+      kind: col.kind,
+      track: col.track,
+      items,
+    })
+  })
+}
+
+/** Logs a completed hands-free audio drill listen strictly to practice_logs (zero FSRS mutation, R8.4.5). */
+export function logAudioDrill(db: Db, input: z.input<typeof LogAudioDrillInput>, now: number): Promise<Result<null>> {
+  return guard(async () => {
+    const parsed = LogAudioDrillInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { attemptId, cardId, collectionId, durationMs } = parsed.data
+    return db.write(now, async () => {
+      const existing = await repo.practiceLogByAttempt(db.orm, attemptId)
+      if (existing) return ok(null)
+      const card = await repo.getCard(db.orm, cardId)
+      if (!card || card.deletedAt !== null || card.noteDeletedAt !== null) return fail('not_found', 'That card is no longer there.')
+      await repo.savePracticeLog(db.orm, {
+        cardId,
+        sessionId: null,
+        attemptId,
+        collectionId,
+        reason: 'audio_drill',
+        rating: 3,
+        reviewedAt: now,
+        studyDay: studyDayOf(now),
+        durationMs,
+        answerText: null,
+      })
+      return ok(null)
+    })
   })
 }

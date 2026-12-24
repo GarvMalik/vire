@@ -434,6 +434,9 @@ function Deck({ pack, onChanged }: { pack: CollectionSummary; onChanged: () => v
           <Link to="/review" search={{ collection: pack.id, mode: 'cram', preset: 'all' }} className={BUTTON.quiet}>
             Drill all (no schedule change)
           </Link>
+          <Link to="/audio-drill" search={{ collection: pack.id }} className={BUTTON.quiet}>
+            Audio drill (hands-free)
+          </Link>
           <Button variant="secondary" aria-disabled={busy} onClick={() => void toggle()}>
             {pack.started ? 'Stop new cards' : 'Start pack'}
           </Button>

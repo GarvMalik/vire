@@ -15,7 +15,7 @@ if (!built) console.warn('Skipping the production guard test: .output is missing
 // Some reads are POST, so that typed text, searches and files never travel in a URL.
 const POSTS = [
   'startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings',
-  'startContrast', 'startScopedSession', 'buryCard', 'markIntroduced', 'swapCard', 'chooseCause', 'finishRemediation',
+  'startContrast', 'startScopedSession', 'buryCard', 'markIntroduced', 'swapCard', 'chooseCause', 'finishRemediation', 'logAudioDrill',
   'startCollection', 'listNotes', 'markDoubt', 'chooseVersion', 'createCollection', 'updateCollection', 'setMembership', 'saveConfusionSet',
   'editNote', 'addCard', 'deleteNote', 'restoreNote', 'deleteCard', 'restoreCard', 'deleteCollection', 'checkExercise',
   'recognise', 'enrich', 'accept', 'discard', 'speak',
@@ -25,9 +25,9 @@ const POSTS = [
   'memoryReset', 'cleanSeedReset', 'enterRecovery', 'exitRecovery', 'promoteSnapshot',
 ]
 const GETS = [
-  'getToday', 'getSession', 'getCard', 'getSettings',
+  'getToday', 'getSession', 'getCard', 'getSettings', 'getAudioDrill',
   'listCollections', 'getChapter', 'getPack', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
-  'getMemoryStats', 'getLifetimeMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
+  'getMemoryStats', 'getLifetimeMemoryStats', 'getRetentionTable', 'getOptimiser', 'listLeeches', 'getSemiLeechCount', 'listSuspended', 'listBackups', 'listImportBatches',
   'getAccess', 'listProfiles', 'listSnapshots', 'getRecoveryState',
 ]
 const DUMMY_KEY = 'sk-dummy-0123456789-KEY'

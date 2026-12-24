@@ -2,8 +2,16 @@
 import { z } from 'zod'
 import type { Track } from './card'
 import type { StudyDay } from './day'
+import type { MemoryDiagnostic, RetentionWorkloadRow } from '../srs/diagnostics'
+import type { ExamReadiness } from '../srs/exam-planner'
+export type { MemoryDiagnostic, RetentionWorkloadRow, ExamReadiness }
 import type { LeechView, Reformulation, ReformulateInput, SuggestInput, SuspendedList, SuspendInput } from './remediation'
 import type { Result } from './result'
+
+export type RetentionWorkloadTable = {
+  medianSeconds: number
+  rows: RetentionWorkloadRow[]
+}
 
 export type MemoryStats = {
   /** Reviews that are not rolled back. */
@@ -18,6 +26,12 @@ export type MemoryStats = {
   weakest: { collectionId: string; kind: 'chapter' | 'deck'; title: string; track: Track; lapses: number; reviews: number; setId: string | null }[]
   /** Study epoch summary for the Memory view (REQ-6304). */
   epoch?: { id: number; count: number; lifetimeReviews: number; scope: 'current' | 'all' }
+  /** At most one deterministic plain-English diagnostic strip (R8.4.1). */
+  diagnostic?: MemoryDiagnostic | null
+  /** Optional calm exam-date readiness projection (R8.4.4). */
+  examReadiness?: ExamReadiness | null
+  /** Count of non-leech active cards with misses >= 4 (R8.4.2). */
+  semiLeeches?: number
 }
 
 export const MemoryStatsInput = z.object({ scope: z.enum(['current', 'all']).default('current') }).optional()
@@ -65,6 +79,8 @@ export interface MemoryApi {
   getMemoryStats(): Promise<Result<MemoryStats>>
   getLifetimeMemoryStats(): Promise<Result<MemoryStats>>
   simulateLoad(args: { data: z.input<typeof SimulateInput> }): Promise<Result<LoadSimulation>>
+  /** Local retention vs. workload comparison across 85%, 90%, 93%, and 95% (R8.4.1). */
+  getRetentionTable(): Promise<Result<RetentionWorkloadTable>>
   /** Works out every due date again with the saved retention. Only when the user asks. */
   moveDueDates(): Promise<Result<{ moved: number }>>
   getOptimiser(): Promise<Result<Optimiser>>
@@ -73,6 +89,8 @@ export interface MemoryApi {
   acceptFit(args: { data: z.input<typeof AcceptFitInput> }): Promise<Result<Optimiser>>
   useWeights(args: { data: z.input<typeof UseWeightsInput> }): Promise<Result<Optimiser>>
   listLeeches(): Promise<Result<LeechView[]>>
+  /** Count of active non-leech cards with misses >= 4 (R8.4.2). */
+  getSemiLeechCount(): Promise<Result<{ count: number }>>
   reformulate(args: { data: ReformulateInput }): Promise<Result<null>>
   /** A draft to edit. `unavailable` without a key. */
   suggestReformulation(args: { data: z.input<typeof SuggestInput> }): Promise<Result<Reformulation>>

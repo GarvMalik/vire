@@ -1,6 +1,6 @@
 /** Quick capture: recognise, find duplicates, enrich, check, accept. Nothing is studied until accepted. */
 import { loadAnalyzer } from '~/lib/nlp/finnish-analyzer'
-import { CAPTURE_LIMIT, type AcceptInput, type CaptureKind, type CaptureView, type Suggestion } from '~/lib/shared/capture'
+import { CAPTURE_LIMIT, type AcceptInput, type AnalysisPrefill, type CaptureKind, type CaptureView, type Suggestion } from '~/lib/shared/capture'
 import type { Track } from '~/lib/shared/card'
 import type { NoteView } from '~/lib/shared/library'
 import { fail, type Result } from '~/lib/shared/result'
@@ -11,7 +11,17 @@ import { isFinnish, isLink, linkUrl, recognise } from './recognise'
 
 export const NO_KEY = 'No AI key is set up, so fill in the form yourself.'
 
-type Fields = { text: string; kind: CaptureKind; track: Track; lemmas: string[]; link: CaptureView['link']; status: CaptureView['status']; message: string | null }
+type Fields = {
+  text: string
+  kind: CaptureKind
+  track: Track
+  lemmas: string[]
+  analysis?: AnalysisPrefill | null
+  source?: string | null
+  link: CaptureView['link']
+  status: CaptureView['status']
+  message: string | null
+}
 
 /** What this needs from the database (src/db/capture-service.server.ts). */
 export type CaptureStore = {
@@ -40,16 +50,29 @@ export function createCaptureService({ store, models, fetchPage = fetchLink, now
   const analyser = () => loadAnalyzer().catch(() => null)
 
   return {
-    async recognise({ text, kind, id }: { text: string; kind: CaptureKind | null; id: string | null }): Promise<Result<CaptureView>> {
+    async recognise({
+      text,
+      kind,
+      id,
+      inbox,
+      source,
+    }: {
+      text: string
+      kind: CaptureKind | null
+      id: string | null
+      inbox?: boolean | undefined
+      source?: string | null | undefined
+    }): Promise<Result<CaptureView>> {
       if (kind === 'link' && !isLink(text)) return fail('invalid', 'That is not a web address.')
       const found = recognise(text, await analyser(), kind)
       const usable = models() !== null
       const fields: Fields = {
         text,
         ...found,
+        source: source ?? null,
         link: found.kind === 'link' ? { url: linkUrl(text), title: null } : null,
-        status: usable ? 'recognised' : 'manual',
-        message: usable ? null : NO_KEY,
+        status: inbox ? 'recognised' : usable ? 'recognised' : 'manual',
+        message: inbox ? null : usable ? null : NO_KEY,
       }
       if (id === null) return store.create(fields, now())
       cancel(id)

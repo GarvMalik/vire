@@ -290,6 +290,9 @@ function Start({ view, onChange }: { view: ChapterView; onChange: (view: Chapter
           <Link to="/review" search={{ collection: view.id, mode: 'cram', preset: 'all' }} className={BUTTON.quiet}>
             Drill all (no schedule change)
           </Link>
+          <Link to="/audio-drill" search={{ collection: view.id }} className={BUTTON.quiet}>
+            Audio drill (hands-free)
+          </Link>
         </div>
       )}
       <Button variant={view.total > 0 ? 'secondary' : view.started ? 'secondary' : 'primary'} aria-disabled={busy} onClick={() => void toggle()}>

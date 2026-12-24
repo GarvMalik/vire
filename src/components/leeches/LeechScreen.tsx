@@ -5,8 +5,10 @@ import type { LeechView, Reformulation } from '~/lib/shared/remediation'
 import { call, REMOTE_TIMEOUT_MS } from '../call'
 import { useShortcuts } from '../keys/KeyboardProvider'
 import { restDigits } from '../keys/rest'
+import { libraryApi } from '../library-client'
 import { Forms, Gloss } from '../review/Forms'
 import { Page } from '../shell/Page'
+import { studyApi } from '../study-client'
 import { BUTTON, Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
 import { TextArea, TextField } from '../ui/Field'
@@ -28,6 +30,8 @@ const CHOICES: { kind: Kind; label: string; what: string }[] = [
 /** One card that keeps slipping at a time (REQ-008). All four changes work by hand. */
 export function LeechScreen() {
   const { state, retry } = useLoad('leeches', () => leechApi.listLeeches())
+  const semi = useLoad('semi-leeches', () => leechApi.getSemiLeechCount())
+  const semiCount = semi.state.status === 'ready' ? semi.state.data.count : 0
   /** Cards dealt with or passed over in this visit. */
   const [gone, setGone] = useState<string[]>([])
   const [notice, setNotice] = useState('')
@@ -41,7 +45,20 @@ export function LeechScreen() {
   }
 
   return (
-    <Page title="Cards that keep slipping" under="/memory" aside={leech ? <p className="type-data text-ink-muted">{left.length} to look at</p> : null}>
+    <Page
+      title="Cards that keep slipping"
+      under="/memory"
+      aside={
+        <div className="flex flex-col items-end gap-1">
+          {leech && <p className="type-data text-ink-muted">{left.length} to look at</p>}
+          {semiCount > 0 && (
+            <p className="type-data text-ink-muted">
+              {semiCount} other {semiCount === 1 ? 'card has' : 'cards have'} 4+ misses
+            </p>
+          )}
+        </div>
+      }
+    >
       {state.status === 'loading' && <Skeleton />}
       {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
       {state.status === 'ready' && !leech && (
@@ -74,11 +91,70 @@ export function LeechScreen() {
 
 function Leech({ leech, first, onDone, onStale }: { leech: LeechView; first: boolean; onDone: (notice: string) => void; onStale: (notice: string) => void }) {
   const [kind, setKind] = useState<Kind | null>(null)
+  const [cueOpen, setCueOpen] = useState(false)
+  const [cueText, setCueText] = useState(leech.nuance ?? '')
+  const [cueBusy, setCueBusy] = useState(false)
+  const [cueMessage, setCueMessage] = useState('')
+  const [buryBusy, setBuryBusy] = useState(false)
   const head = useRef<HTMLDivElement>(null)
   const list = useRef<HTMLUListElement>(null)
   const last = useRef<Kind | null>(null)
   const { prompt, answer } = leech.card
   const days = Math.max(1, Math.round(leech.s90))
+
+  async function savePersonalCue(event: FormEvent) {
+    event.preventDefault()
+    if (cueBusy) return
+    setCueBusy(true)
+    setCueMessage('')
+    const loaded = await call(() => libraryApi.getNote({ data: { id: leech.noteId } }))
+    if (!loaded.ok) {
+      setCueBusy(false)
+      setCueMessage(loaded.error.message)
+      return
+    }
+    const note = loaded.data
+    const saved = await call(() =>
+      libraryApi.editNote({
+        data: {
+          id: note.id,
+          lemma: note.lemma,
+          pos: note.pos,
+          cefr: note.cefr,
+          gloss: note.gloss,
+          nuance: cueText.trim() || null,
+          spoken: note.detail.spoken,
+          pronunciation: note.detail.pronunciation ?? null,
+          examples: note.detail.examples,
+        },
+      }),
+    )
+    setCueBusy(false)
+    if (!saved.ok) {
+      setCueMessage(saved.error.message)
+      return
+    }
+    setCueOpen(false)
+    const updatedCount = saved.data.cards.filter((c) => {
+      const prev = note.cards.find((p) => p.id === c.id)
+      return prev && prev.version !== c.version
+    }).length
+    const follow =
+      updatedCount > 0 ? ` Updated ${updatedCount} ${updatedCount === 1 ? 'card' : 'cards'} to follow.` : ''
+    setCueMessage(`Personal cue saved.${follow}`)
+  }
+
+  async function coolOff7Days() {
+    if (buryBusy) return
+    setBuryBusy(true)
+    const result = await call(() => studyApi.buryCard({ data: { cardId: leech.cardId, days: 7, siblings: true } }))
+    setBuryBusy(false)
+    if (!result.ok) {
+      setCueMessage(result.error.message)
+      return
+    }
+    onDone(`Buried for 7 days (until ${result.data.buriedUntilDay}). Schedule unchanged.`)
+  }
 
   // The next card takes focus. The first one leaves it where the page put it.
   useEffect(() => {
@@ -146,6 +222,48 @@ function Leech({ leech, first, onDone, onStale }: { leech: LeechView; first: boo
 
       {kind === null ? (
         <>
+          <div className="mt-4 border-b border-border pb-4">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <Button variant="secondary" onClick={() => setCueOpen((v) => !v)}>
+                {cueOpen ? 'Hide personal cue' : 'Edit personal cue'}
+              </Button>
+              {leech.contrastSetId ? (
+                <Link to="/review" search={{ drill: leech.contrastSetId }} className={BUTTON.secondary}>
+                  Practise contrast{leech.contrastTitle ? `: ${leech.contrastTitle}` : ''}
+                </Link>
+              ) : leech.collectionId ? (
+                <Link to="/review" search={{ collection: leech.collectionId, mode: 'cram', preset: 'shakiest' }} className={BUTTON.secondary}>
+                  Practise weak cards
+                </Link>
+              ) : null}
+              <Button variant="secondary" aria-disabled={buryBusy} onClick={() => void coolOff7Days()}>
+                Cool off for 7 days
+              </Button>
+            </div>
+            {cueMessage && (
+              <p role="status" className="mt-2 type-data text-ink-muted">
+                {cueMessage}
+              </p>
+            )}
+            {cueOpen && (
+              <form onSubmit={(e) => void savePersonalCue(e)} className="mt-3 max-w-measure">
+                <TextArea
+                  label="Personal cue or mnemonic"
+                  help="Saved on the item note; related cards update automatically."
+                  value={cueText}
+                  onChange={(e) => setCueText(e.target.value)}
+                />
+                <div className="mt-2 flex gap-3">
+                  <Button type="submit" variant="primary" aria-disabled={cueBusy}>
+                    Save cue
+                  </Button>
+                  <Button type="button" onClick={() => setCueOpen(false)}>
+                    Cancel
+                  </Button>
+                </div>
+              </form>
+            )}
+          </div>
           <ul ref={list} aria-label="What to do with it" className="mt-6 flex flex-col gap-3">
             {CHOICES.map((choice, i) => (
               <li key={choice.kind}>

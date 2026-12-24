@@ -2,7 +2,7 @@
  * Leeches (REQ-008): the list, the four ways of reformulating, and suspending. The same shape as the
  * other services: the database, the input and the current time, with expected failures as values.
  */
-import { and, desc, eq, isNotNull, isNull } from 'drizzle-orm'
+import { and, desc, eq, gte, isNotNull, isNull, sql } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { CardAnswer, CardPrompt } from '../lib/shared/card'
 import { ReformulateInput, SuspendInput, type LeechView, type Reformulation, type SuspendedList } from '../lib/shared/remediation'
@@ -29,14 +29,35 @@ export function listLeeches(db: Db, _input: unknown, _now: number): Promise<Resu
       const content = await repo.cardContent(conn, id)
       if (!content) continue
       const { row } = content
-      const note = await conn.select({ lemma: t.notes.lemma }).from(t.notes).where(eq(t.notes.id, row.noteId)).get()
+      const nuance = content.noteData.detail.nuance
+      const colRow = await conn
+        .select({ collectionId: t.collectionNotes.collectionId })
+        .from(t.collectionNotes)
+        .where(eq(t.collectionNotes.noteId, row.noteId))
+        .limit(1)
+        .get()
+      const collectionId = colRow?.collectionId ?? null
+      const contrastRow = (
+        await conn.all<{ setId: string; title: string }>(sql`
+          SELECT cs.id AS setId, cs.title
+          FROM confusion_sets cs
+          JOIN confusion_members cm ON cm.set_id = cs.id
+          WHERE cm.note_id = ${row.noteId}
+             OR cm.collection_id IN (SELECT collection_id FROM collection_notes WHERE note_id = ${row.noteId})
+          LIMIT 1
+        `)
+      )[0]
       out.push({
         cardId: row.id,
         noteId: row.noteId,
         version: row.version,
-        lemma: note?.lemma ?? '',
+        lemma: content.lemma,
         track: content.track,
         collection: content.collection,
+        collectionId,
+        contrastSetId: contrastRow?.setId ?? null,
+        contrastTitle: contrastRow?.title ?? null,
+        nuance,
         misses: row.misses,
         s90: scheduler.s90(repo.toCard(row)),
         card: { mode: row.mode, prompt: content.prompt, answer: content.answer },
@@ -44,6 +65,20 @@ export function listLeeches(db: Db, _input: unknown, _now: number): Promise<Resu
       })
     }
     return ok(out)
+  })
+}
+
+/** Quiet count of non-leech active cards with misses >= 4 (R8.4.2). */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars -- every operation has the shape (db, input, now)
+export function getSemiLeechCount(db: Db, _input: unknown, _now: number): Promise<Result<{ count: number }>> {
+  return guard(async () => {
+    const row = await db.orm
+      .select({ n: sql<number>`count(*)` })
+      .from(t.cards)
+      .innerJoin(t.notes, eq(t.notes.id, t.cards.noteId))
+      .where(and(isNull(t.cards.leechAt), gte(t.cards.misses, 4), isNull(t.cards.deletedAt), isNull(t.cards.suspendedAt), isNull(t.notes.deletedAt)))
+      .get()
+    return ok({ count: row?.n ?? 0 })
   })
 }
 

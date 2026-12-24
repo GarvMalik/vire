@@ -8,7 +8,7 @@ import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
 import { AUDIO_CACHE_MAX_BYTES, removeRecording } from '../lib/audio/cache.server'
 import { CardAnswer, CardPrompt, Track } from '../lib/shared/card'
-import { AcceptInput, CAPTURE_LIMIT, CaptureKind, DraftNote, type CaptureView, type Suggestion } from '../lib/shared/capture'
+import { AcceptInput, AnalysisPrefill, CAPTURE_LIMIT, CaptureKind, DraftNote, type CaptureView, type Suggestion } from '../lib/shared/capture'
 import type { NoteView } from '../lib/shared/library'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { normalize } from '../lib/nlp/normalize'
@@ -31,6 +31,8 @@ export type NewCapture = {
   /** Default `recognised`. */
   status?: CaptureView['status']
   message?: string | null
+  analysis?: AnalysisPrefill | null
+  source?: string | null
 }
 /**
  * Only what is given is changed, except that a new `text` or `kind` given without `suggestions` drops
@@ -58,9 +60,11 @@ const Fields = z.object({
   status: Status,
   message: z.string().max(600).nullable(),
   suggestions: z.array(StoredSuggestion).max(10),
+  analysis: AnalysisPrefill.nullable().optional().default(null),
+  source: z.string().max(300).nullable().optional().default(null),
 })
 /** `captures.draft`. */
-export const Draft = Fields.pick({ track: true, lemmas: true, status: true, message: true, suggestions: true }).extend({
+export const Draft = Fields.pick({ track: true, lemmas: true, status: true, message: true, suggestions: true, analysis: true, source: true }).extend({
   title: z.string().nullable(),
   /** The notes that accepting made. Empty while the capture is open. */
   noteIds: z.array(z.string()).default([]),
@@ -137,6 +141,8 @@ async function viewOf(conn: repo.Conn, row: Row): Promise<CaptureView> {
     message: draft.message,
     duplicates: await duplicatesIn(conn, { text: row.raw, lemmas: draft.lemmas, track: draft.track }),
     suggestions: draft.suggestions,
+    analysis: draft.analysis ?? null,
+    source: draft.source ?? null,
   }
 }
 
@@ -179,6 +185,8 @@ export function updateCapture(db: Db, input: CaptureChange, now: number): Promis
         status: old.status,
         message: old.message,
         suggestions: old.suggestions,
+        analysis: old.analysis ?? null,
+        source: old.source ?? null,
         ...dropped,
         ...given,
       })

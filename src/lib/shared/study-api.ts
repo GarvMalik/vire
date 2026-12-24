@@ -1,7 +1,7 @@
 import type { Result } from './result'
 import type { CauseInput, CauseResult, RetryInput, RetryResult } from './remediation'
 import type { Settings } from './scheduling'
-import type { AnswerCheck, BuryInput, BuryResult, EditCardInput, GradeInput, MarkIntroducedInput, ScopedStudyInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
+import type { AnswerCheck, AudioDrillInput, AudioDrillView, BuryInput, BuryResult, EditCardInput, GradeInput, LogAudioDrillInput, MarkIntroducedInput, ScopedStudyInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
 
 /**
  * The contract between interface and server. `src/server/study.ts` exports one server function
@@ -36,4 +36,8 @@ export interface StudyApi {
   endSession(args: { data: { sessionId: string } }): Promise<Result<null>>
   getSettings(): Promise<Result<Settings>>
   saveSettings(args: { data: Settings }): Promise<Result<Settings>>
+  /** Loads sequential prompt/answer pairs for a Hands-Free Audio-Only Drill (R8.4.5). */
+  getAudioDrill(args: { data: AudioDrillInput }): Promise<Result<AudioDrillView>>
+  /** Logs an audio-drill listen strictly to practice_logs without touching FSRS state (R8.4.5). */
+  logAudioDrill(args: { data: LogAudioDrillInput }): Promise<Result<null>>
 }

@@ -34,6 +34,13 @@ export type FinnishVoice = z.infer<typeof FinnishVoice>
 export const ElevenLabsModel = z.enum(['eleven_flash_v2_5', 'eleven_v4'])
 export type ElevenLabsModel = z.infer<typeof ElevenLabsModel>
 
+export const ExamPlan = z.object({
+  date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  scope: z.enum(['started', 'a1-b1', 'all-fi']).default('started'),
+  label: z.string().trim().min(1).max(80).default('Exam target'),
+})
+export type ExamPlan = z.infer<typeof ExamPlan>
+
 export const Settings = z.object({
   desiredRetention: z.number().min(0.75).max(0.96),
   maximumIntervalDays: z.number().int().min(30).max(36500),
@@ -48,6 +55,7 @@ export const Settings = z.object({
   a1NewBlockSize: z.number().int().min(3).max(5).default(4),
   finnishVoice: FinnishVoice.default('fi-FI-NooraNeural'),
   elevenLabsModel: ElevenLabsModel.default('eleven_flash_v2_5'),
+  examPlan: ExamPlan.nullable().default(null),
 })
 export type Settings = z.infer<typeof Settings>
 
@@ -65,4 +73,5 @@ export const DEFAULT_SETTINGS: Settings = {
   a1NewBlockSize: 4,
   finnishVoice: 'fi-FI-NooraNeural',
   elevenLabsModel: 'eleven_flash_v2_5',
+  examPlan: null,
 }

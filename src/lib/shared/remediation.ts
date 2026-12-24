@@ -55,6 +55,13 @@ export type LeechView = {
   lemma: string
   track: Track
   collection: string | null
+  /** Optional primary collection ID for weak-card drill navigation (R8.4.2). */
+  collectionId?: string | null
+  /** Optional contrasting confusion set containing this card or collection (R8.4.2). */
+  contrastSetId?: string | null
+  contrastTitle?: string | null
+  /** Current note-level nuance/cue text for inline editing via follow.ts (R8.4.2). */
+  nuance?: string | null
   misses: number
   /** Days until predicted recall falls to 90%. */
   s90: number

@@ -14,6 +14,7 @@ export type EditNote = z.infer<typeof EditNote>
 const Manual = z.object({
   track: Track,
   word: z.string(),
+  pos: z.string().default(''),
   meaning: z.string(),
   spoken: z.string(),
   note: z.string(),
@@ -68,14 +69,26 @@ export const editsFrom = (suggestions: Suggestion[]): EditNote[] =>
     cards: note.cards.map((card, i) => ({ ticked: selected[i] ?? false, question: card.prompt.text, answer: card.answer.display })),
   }))
 
-export function manualFrom({ kind, text }: Pick<CaptureView, 'kind' | 'text'>): Manual {
+export function manualFrom({ kind, text, analysis, source }: Pick<CaptureView, 'kind' | 'text' | 'analysis' | 'source'>): Manual {
   const sentence = kind === 'fi-text'
+  const baseWord =
+    kind === 'fi-word' && analysis?.lemma
+      ? analysis.lemma
+      : sentence || kind === 'link' || text.length > 200
+        ? ''
+        : text
+  const noteParts: string[] = []
+  if (analysis?.form && kind === 'fi-word' && analysis.lemma && analysis.lemma !== text.trim()) {
+    noteParts.push(`Captured form: ${text.trim()} (${analysis.form}).`)
+  }
+  if (source) noteParts.push(`Source: ${source}`)
   return {
     track: kind === 'en-item' ? 'en' : 'fi',
-    word: sentence || kind === 'link' || text.length > 200 ? '' : text,
+    word: baseWord,
+    pos: analysis?.pos ?? '',
     meaning: '',
     spoken: '',
-    note: '',
+    note: noteParts.join(' '),
     sentence: sentence && text.length <= 600 ? text : '',
     sentenceSpoken: '',
     sentenceMeaning: '',
@@ -86,12 +99,13 @@ export function manualFrom({ kind, text }: Pick<CaptureView, 'kind' | 'text'>): 
 }
 
 /** What was filled in for one kind of capture, for another kind of the same text. What the user changed stays as it is. */
-export function carried(manual: Manual, from: Pick<CaptureView, 'kind' | 'text'>, to: Pick<CaptureView, 'kind' | 'text'>): Manual {
+export function carried(manual: Manual, from: Pick<CaptureView, 'kind' | 'text' | 'analysis' | 'source'>, to: Pick<CaptureView, 'kind' | 'text' | 'analysis' | 'source'>): Manual {
   const [old, fresh] = [manualFrom(from), manualFrom(to)]
   return {
     ...manual,
     track: fresh.track,
     word: manual.word === old.word ? fresh.word : manual.word,
+    pos: manual.pos === old.pos ? fresh.pos : manual.pos,
     sentence: manual.sentence === old.sentence ? fresh.sentence : manual.sentence,
   }
 }
@@ -167,7 +181,7 @@ export function buildManual(m: Manual, kind: CaptureKind): Built {
     track,
     kind: kind === 'concept' ? 'concept' : /\s/.test(word) ? 'phrase' : 'word',
     lemma: word,
-    pos: null,
+    pos: m.pos.trim() || null,
     cefr: null,
     gloss: meaning || null,
     detail: {

@@ -22,15 +22,16 @@ const MATCHES = { exact: 'the same', lemma: 'the same base form', similar: 'simi
 const cards = (n: number) => `${n} ${n === 1 ? 'card' : 'cards'}`
 const characters = (n: number) => plural(n, 'character')
 
-type Busy = 'recognise' | 'enrich' | 'accept' | null
+type Busy = 'recognise' | 'inbox' | 'enrich' | 'accept' | null
 
 /** Capture as in DESIGN.md 4.5, in the panel over a page and on its own page. */
-export function CapturePanel() {
+export function CapturePanel({ initialText, initialSource }: { initialText?: string | undefined; initialSource?: string | undefined } = {}) {
   const [kept, setKept] = useState<Kept>(EMPTY)
   const [view, setView] = useState<CaptureView | null>(null)
   const [open, setOpen] = useState<CaptureView[]>([])
   const [busy, setBusy] = useState<Busy>(null)
   const [error, setError] = useState('')
+  const [inboxNotice, setInboxNotice] = useState('')
   const [added, setAdded] = useState<NoteView[] | null>(null)
 
   // What was typed is written down at once, and also read by requests that return later.
@@ -76,8 +77,14 @@ export function CapturePanel() {
 
   useEffect(() => {
     alive.current = true
-    latest.current = readKept()
-    setKept(latest.current)
+    const stored = readKept()
+    if (initialText && initialText.trim() !== '') {
+      latest.current = { ...EMPTY, text: initialText }
+      setKept(latest.current)
+    } else {
+      latest.current = stored
+      setKept(latest.current)
+    }
     void loadOpen().then((list) => {
       if (!list || latest.current.id === null) return
       const found = list.find((c) => c.id === latest.current.id)
@@ -90,7 +97,7 @@ export function CapturePanel() {
     }
     // Once, on opening: `show` and `loadOpen` read only refs and setters.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [initialText])
 
   /** Goes up when a capture is discarded: what was still being asked about it no longer matters, whether it works or not. */
   const round = useRef(0)
@@ -116,13 +123,36 @@ export function CapturePanel() {
   const lookUp = (kind: CaptureKind | null) => {
     if (!text) return setError('Type or paste something first.')
     if (tooLong) return
+    setInboxNotice('')
     keep({ kind })
-    void run('recognise', () => captureApi.recognise({ data: { text, kind, id: latest.current.id } }), (next) => {
-      // The form was filled in for what was looked up before. Another text needs a new one, and another kind a changed one.
-      const { manual: filled } = latest.current
-      keep({ edits: null, manual: filled && view && next.text === view.text ? carried(filled, view, next) : null })
-      show(next)
-    })
+    void run(
+      'recognise',
+      () => captureApi.recognise({ data: { text, kind, id: latest.current.id, source: initialSource ?? null } }),
+      (next) => {
+        // The form was filled in for what was looked up before. Another text needs a new one, and another kind a changed one.
+        const { manual: filled } = latest.current
+        keep({ edits: null, manual: filled && view && next.text === view.text ? carried(filled, view, next) : null })
+        show(next)
+      },
+    )
+  }
+
+  /** 2-second inbox save (Cmd/Ctrl+Enter, R8.4.3): saves pending capture offline with Voikko metadata and clears the field. */
+  const saveToInbox = () => {
+    if (!text) return setError('Type or paste something first.')
+    if (tooLong) return
+    setInboxNotice('')
+    void run(
+      'inbox',
+      () => captureApi.recognise({ data: { text, kind: kept.kind, id: null, inbox: true, source: initialSource ?? null } }),
+      (saved) => {
+        keep(EMPTY)
+        setView(null)
+        setInboxNotice(`Saved “${saved.text.length > 48 ? `${saved.text.slice(0, 48)}…` : saved.text}” to inbox.`)
+        void loadOpen()
+        requestAnimationFrame(() => field.current?.focus())
+      },
+    )
   }
   const enrich = () => {
     const id = latest.current.id
@@ -205,7 +235,13 @@ export function CapturePanel() {
   }
 
   const enter = (event: KeyboardEvent<HTMLTextAreaElement>) => {
-    if (event.key !== 'Enter' || event.shiftKey || event.nativeEvent.isComposing) return
+    if (event.key !== 'Enter' || event.nativeEvent.isComposing) return
+    if (event.metaKey || event.ctrlKey) {
+      event.preventDefault()
+      if (!current) saveToInbox()
+      return
+    }
+    if (event.shiftKey) return
     event.preventDefault()
     event.currentTarget.form?.requestSubmit()
   }
@@ -248,11 +284,12 @@ export function CapturePanel() {
           ref={field}
           data-first-focus
           label="Word, sentence, concept or link"
-          help="Enter looks it up. Shift and Enter starts a new line."
+          help="Enter looks it up. Cmd or Ctrl and Enter saves to inbox. Shift and Enter starts a new line."
           value={kept.text}
           onChange={(e) => {
             keep({ text: e.target.value, kind: null })
             setError('')
+            setInboxNotice('')
           }}
           onKeyDown={enter}
         />
@@ -262,14 +299,21 @@ export function CapturePanel() {
         </p>
         <p role="status" className="type-data text-ink-muted">
           {busy === 'recognise' && 'Recognising and looking for duplicates.'}
+          {busy === 'inbox' && 'Saving to inbox.'}
           {busy === 'enrich' && (current?.kind === 'link' ? 'Fetching the page and asking for cards. This can take a minute.' : 'Asking the model for cards. This can take a minute.')}
           {busy === 'accept' && 'Saving the cards.'}
+          {!busy && inboxNotice}
         </p>
 
         {!current && (
-          <Button type="submit" variant="primary" className="mt-2" aria-disabled={busy !== null || !text || tooLong}>
-            Look it up
-          </Button>
+          <div className="mt-2 flex flex-wrap items-center gap-3">
+            <Button type="submit" variant="primary" aria-disabled={busy !== null || !text || tooLong}>
+              Look it up
+            </Button>
+            <Button type="button" variant="secondary" aria-disabled={busy !== null || !text || tooLong} onClick={saveToInbox}>
+              Save to inbox
+            </Button>
+          </div>
         )}
 
         {current && (
@@ -289,6 +333,20 @@ export function CapturePanel() {
               </Select>
             </label>
             {current.link?.title && <p className="mt-2 type-body text-ink-muted">{current.link.title}</p>}
+            {current.analysis && (current.analysis.lemma || current.analysis.pos || current.analysis.form) && (
+              <p className="mt-2 type-data text-ink-muted">
+                Finnish analyser:{' '}
+                {current.analysis.lemma && (
+                  <span lang="fi" className="text-ink">
+                    {current.analysis.lemma}
+                  </span>
+                )}
+                {[current.analysis.pos, current.analysis.form].filter(Boolean).length > 0 &&
+                  `${current.analysis.lemma ? ' · ' : ''}${[current.analysis.pos, current.analysis.form].filter(Boolean).join(' · ')}`}
+                {current.analysis.compound.length > 1 && ` (${current.analysis.compound.join(' + ')})`}
+              </p>
+            )}
+            {current.source && <p className="mt-1 type-data text-ink-muted">Source: {current.source}</p>}
 
             {current.duplicates.length > 0 && (
               <section aria-label="Already among your words" className="mt-4">
@@ -346,7 +404,7 @@ export function CapturePanel() {
 
       {others.length > 0 && !current && (
         <section aria-label="Open captures" className="mt-8">
-          <h3 className="type-heading">Left open</h3>
+          <h3 className="type-heading">Inbox ({others.length})</h3>
           <ul className="mt-2 border-t border-border-strong">
             {others.map((capture) =>
               asking === capture.id ? (

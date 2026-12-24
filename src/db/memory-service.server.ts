@@ -6,6 +6,8 @@
 import { eq, sql } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
+import { buildRetentionWorkloadTable, clippedMedianDurationMs, diagnoseMemory } from '../lib/srs/diagnostics'
+import { planExamReadiness, type ExamCard } from '../lib/srs/exam-planner'
 import { DEFAULT_OPTIMISER_TIMEZONE, isBetter, MIN_USABLE, offer, trainingSet, type TrainingReview } from '../lib/srs/optimise'
 import { createScheduler, DEFAULT_WEIGHTS, pick, WEIGHT_COUNT, type Scheduler } from '../lib/srs/scheduler'
 import { simulateLoad as simulate, typicalInterval } from '../lib/srs/simulate'
@@ -13,6 +15,7 @@ import { summarise } from '../lib/srs/stage'
 import { calibration, forecast, s90Histogram, type Outcome } from '../lib/srs/stats'
 import type { Track } from '../lib/shared/card'
 import { DAY_MS, studyDayOf } from '../lib/shared/day'
+import { studyDayStart } from '../lib/srs/due'
 import {
   AcceptFitInput,
   SimulateInput,
@@ -22,6 +25,7 @@ import {
   type LoadSimulation,
   type MemoryStats,
   type Optimiser,
+  type RetentionWorkloadTable,
 } from '../lib/shared/memory'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { DEFAULT_SETTINGS, Grade, type SchedulerState } from '../lib/shared/scheduling'
@@ -122,13 +126,100 @@ export function getMemoryStats(db: Db, input: unknown, now: number): Promise<Res
         : await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${epochFilter}`)
     const lifetime = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL`)
     const epochCount = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM study_epochs`)
+    const cal = calibration(await calibrationOutcomes(conn, epochFilter))
+    const weak = await weakestCollections(conn, now, epochFilter)
+    const reviewsCount = count?.n ?? 0
+
+    // R8.4.1 deterministic plain-English diagnostics (active scope)
+    const settings = await repo.readSettings(conn)
+    const activeW = await repo.activeWeights(conn)
+    const day = studyDayOf(now)
+    const todayStart = studyDayStart(day)
+    const epochCond = epochFilter === null ? sql`` : sql`AND epoch_id = ${epochFilter}`
+    const since14 = now - 14 * DAY_MS
+    const since90 = now - LAPSE_DAYS * DAY_MS
+    const recent14 = await conn.get<{ total: number; fresh: number }>(sql`
+      SELECT count(*) AS total, coalesce(sum(state = 0), 0) AS fresh
+      FROM review_logs WHERE rolled_back_at IS NULL ${epochCond} AND reviewed_at > ${since14}
+    `)
+    const recentRatings = await conn.get<{ reviewTotal: number; hardCount: number; lapses90: number }>(sql`
+      SELECT coalesce(sum(state = 2), 0) AS reviewTotal,
+             coalesce(sum(state = 2 AND rating = 2 AND slip = 0), 0) AS hardCount,
+             coalesce(sum(state = 2 AND rating = 1), 0) AS lapses90
+      FROM review_logs WHERE rolled_back_at IS NULL ${epochCond} AND reviewed_at > ${since90}
+    `)
+    const leechSummary = await conn.get<{ count: number; lapses: number }>(sql`
+      SELECT count(*) AS count, coalesce(sum(lapses), 0) AS lapses
+      FROM cards c JOIN notes n ON n.id = c.note_id
+      WHERE c.leech_at IS NOT NULL AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL
+    `)
+    const semiLeechRow = await conn.get<{ n: number }>(sql`
+      SELECT count(*) AS n
+      FROM cards c JOIN notes n ON n.id = c.note_id
+      WHERE c.leech_at IS NULL AND c.misses >= 4 AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL
+    `)
+    const overdueCount = cards.filter((c) => c.state === 2 && c.dueAt < todayStart).length
+    const usualDailyLoad = await repo.usualDailyLoad(conn, studyDayOf(since14), day)
+    const opt = await optimiserView(conn)
+    const hardShare =
+      recentRatings && recentRatings.reviewTotal >= 20 ? recentRatings.hardCount / recentRatings.reviewTotal : null
+    const diagnostic = diagnoseMemory({
+      reviews: reviewsCount,
+      recent14dReviews: recent14?.total ?? 0,
+      recent14dNew: recent14?.fresh ?? 0,
+      dailyNewLimit: settings.newPerDay.fi + settings.newPerDay.en,
+      overdueCount,
+      usualDailyLoad,
+      desiredRetention: settings.desiredRetention,
+      hasPersonalWeights: activeW !== null,
+      optimiserOffered: opt.offered,
+      hardShare,
+      calibrationDelta: cal.needed === 0 ? cal.actual - cal.predicted : null,
+      weakest: weak,
+      leeches: { count: leechSummary?.count ?? 0, lapses: leechSummary?.lapses ?? 0 },
+      recentLapsesTotal: recentRatings?.lapses90 ?? 0,
+    })
+
+    // R8.4.4 calm exam-date readiness planner (optional)
+    let examReadiness = null
+    if (settings.examPlan) {
+      const scopeWhere =
+        settings.examPlan.scope === 'all-fi'
+          ? sql`n.track = 'fi'`
+          : settings.examPlan.scope === 'a1-b1'
+            ? sql`n.track = 'fi' AND (col.cefr IS NULL OR col.cefr IN ('A1.1', 'A1.2', 'A1.3', 'A2.1', 'A2.2', 'B1.1', 'B1.2'))`
+            : sql`col.started_at IS NOT NULL`
+      const examCards = await repo.packed<ExamCard>(
+        conn,
+        sql`SELECT json_group_array(json_array(c.id, col.id, c.state, c.stability, c.stability_fast, c.difficulty, c.last_review_at)) AS rows
+            FROM cards c
+            JOIN notes n ON n.id = c.note_id
+            JOIN collection_notes cn ON cn.note_id = n.id
+            JOIN collections col ON col.id = cn.collection_id
+            WHERE c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${repo.studied} AND ${scopeWhere}`,
+        ['cardId', 'collectionId', 'state', 'stability', 'stabilityFast', 'difficulty', 'lastReviewAt'],
+      )
+      // Deduplicate cards that belong to multiple collections
+      const seenCards = new Set<string>()
+      const uniqueExamCards: ExamCard[] = []
+      for (const ec of examCards) {
+        if (seenCards.has(ec.cardId)) continue
+        seenCards.add(ec.cardId)
+        uniqueExamCards.push(ec)
+      }
+      examReadiness = planExamReadiness(settings.examPlan, uniqueExamCards, activeW?.weights ?? null, now)
+    }
+
     return ok({
-      reviews: count?.n ?? 0,
-      calibration: calibration(await calibrationOutcomes(conn, epochFilter)),
+      reviews: reviewsCount,
+      calibration: cal,
       s90: s90Histogram(cards.map((c) => ({ track: c.track, s90: scheduler.s90({ ...rest, ...c }) }))),
       forecast: forecast(cards.map((c) => c.dueAt), now),
-      weakest: await weakestCollections(conn, now, epochFilter),
+      weakest: weak,
       epoch: { id: activeEpoch, count: epochCount?.n ?? 1, lifetimeReviews: lifetime?.n ?? 0, scope },
+      diagnostic,
+      examReadiness,
+      semiLeeches: semiLeechRow?.n ?? 0,
     })
   })
 }
@@ -167,6 +258,38 @@ export function simulateLoad(db: Db, input: z.input<typeof SimulateInput>, now: 
       currentAverage: mean(current),
       typicalInterval: typicalInterval(desiredRetention, settings.maximumIntervalDays, weights),
     })
+  })
+}
+
+/** Local retention vs. workload comparison across 85%, 90%, 93%, and 95% targets (R8.4.1). */
+export function getRetentionTable(db: Db, _input: unknown, now: number): Promise<Result<RetentionWorkloadTable>> {
+  return guard(async () => {
+    const conn = db.orm
+    const settings = await repo.readSettings(conn)
+    const weights = (await repo.activeWeights(conn))?.weights ?? null
+    const cards = await repo.lightCards(conn)
+    cards.sort((a, b) => a.collectionPosition - b.collectionPosition || a.notePosition - b.notePosition || (a.id < b.id ? -1 : 1))
+    const day = studyDayOf(now)
+    const activeEpoch = await repo.activeEpochId(conn)
+    const durations = await repo.packed<{ durationMs: number }>(
+      conn,
+      sql`SELECT json_group_array(json_array(duration_ms)) AS rows
+          FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${activeEpoch} AND duration_ms > 0`,
+      ['durationMs'],
+    )
+    const medianDurationMs = clippedMedianDurationMs(durations.map((d) => d.durationMs))
+    const rows = buildRetentionWorkloadTable({
+      cards,
+      newPerDay: settings.newPerDay,
+      newIntroducedToday: await repo.newIntroducedOn(conn, day),
+      usualDailyLoad: await repo.usualDailyLoad(conn, studyDayOf(now - USUAL_LOAD_DAYS * DAY_MS), day),
+      maximumIntervalDays: settings.maximumIntervalDays,
+      weights,
+      now,
+      seed: SEED,
+      medianDurationMs,
+    })
+    return ok({ medianSeconds: Math.round(medianDurationMs / 1000), rows })
   })
 }
 

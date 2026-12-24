@@ -1,5 +1,5 @@
 /** Reads the settings form, or says which field is wrong. */
-import { Settings } from '~/lib/shared/scheduling'
+import { ExamPlan, Settings } from '~/lib/shared/scheduling'
 
 export type SettingsFields = {
   theme: string
@@ -12,6 +12,9 @@ export type SettingsFields = {
   regional: boolean
   introduceBeforeTest: boolean
   mixNewPacks: boolean
+  examDate: string
+  examScope: ExamPlan['scope']
+  examLabel: string
 }
 
 export const fieldsOf = (s: Settings): SettingsFields => ({
@@ -25,6 +28,9 @@ export const fieldsOf = (s: Settings): SettingsFields => ({
   regional: s.regionalNotes,
   introduceBeforeTest: s.introduceBeforeTest,
   mixNewPacks: s.mixNewPacks,
+  examDate: s.examPlan?.date ?? '',
+  examScope: s.examPlan?.scope ?? 'started',
+  examLabel: s.examPlan?.label ?? '',
 })
 
 const number = (text: string) => (text.trim() === '' ? NaN : Number(text.trim().replace(',', '.')))
@@ -41,7 +47,10 @@ export function isSettingsDirty(fields: SettingsFields, saved: Settings): boolea
     fields.singleKeys !== base.singleKeys ||
     fields.regional !== base.regional ||
     fields.introduceBeforeTest !== base.introduceBeforeTest ||
-    fields.mixNewPacks !== base.mixNewPacks
+    fields.mixNewPacks !== base.mixNewPacks ||
+    fields.examDate.trim() !== base.examDate ||
+    fields.examScope !== base.examScope ||
+    fields.examLabel.trim() !== base.examLabel
   )
 }
 
@@ -56,6 +65,19 @@ export function readSettings(fields: SettingsFields, current: Settings): { ok: t
   if (!Settings.shape.maximumIntervalDays.safeParse(maxDays).success) {
     return { ok: false, message: 'Maximum interval must be a whole number of days from 30 to 36500.' }
   }
+  const examDate = fields.examDate.trim()
+  let examPlan: ExamPlan | null = null
+  if (examDate !== '') {
+    const planParsed = ExamPlan.safeParse({
+      date: examDate,
+      scope: fields.examScope,
+      label: fields.examLabel.trim() || 'Exam target',
+    })
+    if (!planParsed.success) {
+      return { ok: false, message: 'Exam date must be a valid YYYY-MM-DD date.' }
+    }
+    examPlan = planParsed.data
+  }
   const parsed = Settings.safeParse({
     ...current,
     theme: fields.theme,
@@ -67,6 +89,7 @@ export function readSettings(fields: SettingsFields, current: Settings): { ok: t
     regionalNotes: fields.regional,
     introduceBeforeTest: fields.introduceBeforeTest,
     mixNewPacks: fields.mixNewPacks,
+    examPlan,
   })
   if (parsed.success) return { ok: true, data: parsed.data }
   return { ok: false, message: 'New cards a day must be a whole number from 0 to 100.' }

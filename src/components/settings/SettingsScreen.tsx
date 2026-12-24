@@ -78,8 +78,8 @@ function Section({ id, title, children, first = false }: { id: string; title: st
   )
 }
 
-function Disclosure({ label, hint, children }: { label: string; hint?: string; children: ReactNode }) {
-  const [open, setOpen] = useState(false)
+function Disclosure({ label, hint, defaultOpen = false, children }: { label: string; hint?: string; defaultOpen?: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(defaultOpen)
   const panelId = useId()
   return (
     <div className="mt-8 border-t border-border pt-3">
@@ -228,6 +228,49 @@ function SettingsTabs({ initial, initialTab }: { initial: Settings; initialTab?:
                   onChange={(e) => set({ mixNewPacks: e.target.checked })}
                 />
               </div>
+              <Disclosure
+                label="Exam readiness (optional)"
+                hint="Set a target date for steady daily new-card pacing with a 14-day review buffer."
+                defaultOpen={fields.examDate !== ''}
+              >
+                <div className="flex flex-col gap-4">
+                  <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <TextField
+                      label="Target exam date"
+                      type="date"
+                      value={fields.examDate}
+                      onChange={(e) => set({ examDate: e.target.value })}
+                    />
+                    <div>
+                      <label htmlFor="exam-scope" className="mb-1 block type-ui">
+                        Exam scope
+                      </label>
+                      <Select
+                        id="exam-scope"
+                        value={fields.examScope}
+                        onChange={(e) => set({ examScope: e.target.value as SettingsFields['examScope'] })}
+                      >
+                        <option value="started">Started chapters and decks</option>
+                        <option value="a1-b1">Finnish A1 to B1</option>
+                        <option value="all-fi">All Finnish chapters and packs</option>
+                      </Select>
+                    </div>
+                  </div>
+                  <TextField
+                    label="Exam label"
+                    help="Shown quietly on Memory alongside projected recall."
+                    value={fields.examLabel}
+                    onChange={(e) => set({ examLabel: e.target.value })}
+                  />
+                  {fields.examDate !== '' && (
+                    <div>
+                      <Button type="button" onClick={() => set({ examDate: '', examLabel: '' })}>
+                        Clear exam target
+                      </Button>
+                    </div>
+                  )}
+                </div>
+              </Disclosure>
             </form>
           </Section>
 
