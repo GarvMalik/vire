@@ -28,6 +28,8 @@ export type QueueCard = {
   cefr?: string | null
   /** Optional pack frequency tier (1, 2, or 3) so Tier 1 cards are introduced before Tier 2 and Tier 3 (R7.5.1). */
   tier?: number | null
+  /** Study day (YYYY-MM-DD) when a buried/snoozed card returns to scheduled study (R8.2.4). */
+  buriedUntilDay?: StudyDay | null
 }
 
 export type QueueInput = {
@@ -74,8 +76,13 @@ export const isBuried = (card: { id: string; noteId: string }, graded: Map<strin
   return ids !== undefined && (ids.size > 1 || !ids.has(card.id))
 }
 
+/** True while a quick-buried card is snoozed past the current 04:00 study day (R8.2.4). */
+export const isSnoozed = (card: { buriedUntilDay?: StudyDay | null }, studyDay: StudyDay): boolean =>
+  typeof card.buriedUntilDay === 'string' && card.buriedUntilDay > studyDay
+
 export function buildQueue(input: QueueInput): Queue {
   const graded = gradedNotes(input.gradedToday)
+  const activeCards = input.cards.filter((c) => !isSnoozed(c, input.studyDay))
   const taken = new Set<string>()
   const onePerNote = (cards: QueueCard[]) =>
     cards.filter((c) => {
@@ -90,7 +97,7 @@ export function buildQueue(input: QueueInput): Queue {
 
   // Steps 1 to 3: due, not buried, one card per note, the one with the lowest predicted recall.
   const due = onePerNote(
-    input.cards
+    activeCards
       .filter((c) => isDue(c, input.now, input.studyDay) && !(c.state === 2 && done.has(c.id)) && !isBuried(c, graded))
       .sort(byRecall),
   )
@@ -103,7 +110,7 @@ export function buildQueue(input: QueueInput): Queue {
     en: newHeldBack ? 0 : Math.max(0, input.newPerDay.en - input.newIntroducedToday.en),
   }
   const fresh: QueueCard[] = []
-  const candidates = input.cards.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)
+  const candidates = activeCards.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)
   if (input.mixNewPacks) {
     // R7.5.1: take new cards round-robin across started collections within each track, preserving tier order inside each.
     // The round goes on from pack to pack over the days: the number of cards begun so far says whose turn it is.
@@ -255,4 +262,102 @@ function orderSettled(settled: QueueCard[], microBlockSize: number): QueueCard[]
     }
   }
   return out
+}
+
+export type ScopedQueueInput = {
+  /** Cards belonging to the target chapter or pack (non-deleted, non-suspended). */
+  cards: readonly QueueCard[]
+  gradedToday: readonly { cardId: string; noteId: string }[]
+  /** Per-session new-card cap, independent of Today's already-spent global new cap (R8.2.2). */
+  maxNew: number
+  now: number
+  studyDay: StudyDay
+  a1NewBlockSize?: number
+}
+
+export type ScopedQueue = {
+  ids: string[]
+  due: number
+  fresh: number
+}
+
+/**
+ * Lane A (R8.2.2): builds a scheduled FSRS queue for a single chapter or pack.
+ * Excludes snoozed/buried cards, keeps one card per note (honoring sibling burying),
+ * and introduces up to `maxNew` new cards in Tier 1 -> 2 -> 3 and note-position order.
+ */
+export function buildScopedQueue(input: ScopedQueueInput): ScopedQueue {
+  const graded = gradedNotes(input.gradedToday)
+  const done = new Set(input.gradedToday.map((g) => g.cardId))
+  const active = input.cards.filter((c) => !isSnoozed(c, input.studyDay))
+  const taken = new Set<string>()
+  const onePerNote = (cards: QueueCard[]) =>
+    cards.filter((c) => {
+      if (taken.has(c.noteId)) return false
+      taken.add(c.noteId)
+      return true
+    })
+
+  const due = onePerNote(
+    active
+      .filter((c) => isDue(c, input.now, input.studyDay) && !(c.state === 2 && done.has(c.id)) && !isBuried(c, graded))
+      .sort(byRecall),
+  )
+
+  const fresh: QueueCard[] = []
+  let room = Math.max(0, Math.floor(input.maxNew))
+  const candidates = active.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)
+  for (const c of candidates) {
+    if (room === 0 || taken.has(c.noteId)) continue
+    taken.add(c.noteId)
+    room -= 1
+    fresh.push(c)
+  }
+
+  const learning = [...due.filter((c) => c.stage === 'acquisition'), ...fresh]
+  const settled = due.filter((c) => c.stage === 'settled').sort(byRecall)
+  const a1Block = clamp(input.a1NewBlockSize ?? DEFAULT_A1_NEW_BLOCK_SIZE, 3, 5)
+  return {
+    ids: [...blocks(learning, a1Block), ...settled].map((c) => c.id),
+    due: due.length,
+    fresh: fresh.length,
+  }
+}
+
+export type CramCard = {
+  id: string
+  noteId: string
+  state: number
+  s90: number
+  tier: number | null
+  notePosition: number
+  place: number
+  recentLapse: boolean
+}
+
+export type CramQueueInput = {
+  cards: readonly CramCard[]
+  preset: 'all' | 'shakiest' | 'recent_lapses'
+}
+
+/**
+ * Lane B (R8.2.3): builds an ephemeral non-FSRS cram/preview queue for a collection or section.
+ * - `all`: every active card in tier -> note position -> place order.
+ * - `shakiest`: studied cards in ascending S90 order (lowest stability first); falls back to all if unstudied.
+ * - `recent_lapses`: cards with active-epoch lapses/misses in the last 14 days, ascending S90 first.
+ */
+export function buildCramQueue(input: CramQueueInput): string[] {
+  const byOrder = (a: CramCard, b: CramCard) =>
+    (a.tier ?? 99) - (b.tier ?? 99) || a.notePosition - b.notePosition || a.place - b.place || byText(a.id, b.id)
+  const byShaky = (a: CramCard, b: CramCard) => a.s90 - b.s90 || byOrder(a, b)
+
+  if (input.preset === 'recent_lapses') {
+    return [...input.cards].filter((c) => c.recentLapse).sort(byShaky).map((c) => c.id)
+  }
+  if (input.preset === 'shakiest') {
+    const studied = input.cards.filter((c) => c.state !== 0)
+    const pool = studied.length > 0 ? studied : input.cards
+    return [...pool].sort(byShaky).map((c) => c.id)
+  }
+  return [...input.cards].sort(byOrder).map((c) => c.id)
 }

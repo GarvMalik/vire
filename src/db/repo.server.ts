@@ -16,6 +16,7 @@ export type Conn = LibSQLDatabase | Parameters<Parameters<LibSQLDatabase['transa
 
 export type CardRow = typeof t.cards.$inferSelect
 export type LogRow = typeof t.reviewLogs.$inferSelect
+export type PracticeLogRow = typeof t.practiceLogs.$inferSelect
 export type SessionRow = Omit<typeof t.sessions.$inferSelect, 'queue'> & { queue: string[] }
 
 export const toCard = (row: CardRow): SchedulerCard => ({ cardId: row.id, ...pick(row as SchedulerState) })
@@ -41,6 +42,7 @@ export type LightCard = {
   notePosition: number
   collectionCefr: string | null
   tier: number | null
+  buriedUntilDay: string | null
 }
 
 /**
@@ -89,7 +91,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
       c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
       c.success_days, c.first_rating, coalesce(main.id, ''), coalesce(main.title, ''),
       coalesce(main.position, 0), coalesce(main.note_position, 0), main.cefr,
-      CAST(json_extract(n.data, '$.detail.tier') AS INTEGER)
+      CAST(json_extract(n.data, '$.detail.tier') AS INTEGER), c.buried_until_day
     )) AS rows
     FROM cards c
     JOIN notes n ON n.id = c.note_id
@@ -102,13 +104,43 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
 export async function lightCards(conn: Conn, dueBy?: { now: number; day: StudyDay }): Promise<LightCard[]> {
   return packed<LightCard>(conn, lightCardsQuery(dueBy), [
     'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
-    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier',
+    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier', 'buriedUntilDay',
   ])
+}
+
+export type ScopedLightCard = LightCard & { place: number }
+
+/** Active cards belonging to one specific chapter or pack, optionally narrowed to a set of item content keys (R8.2.2-R8.2.3). */
+export async function scopedLightCards(conn: Conn, collectionId: string, itemKeys?: readonly string[]): Promise<ScopedLightCard[]> {
+  const keyFilter =
+    itemKeys === undefined
+      ? sql``
+      : sql`AND n.content_key IN (SELECT value FROM json_each(${JSON.stringify(itemKeys)}))`
+  return packed<ScopedLightCard>(
+    conn,
+    sql`
+      SELECT json_group_array(json_array(
+        c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
+        c.success_days, c.first_rating, col.id, col.title, col.position, cn.position, col.cefr,
+        CAST(json_extract(n.data, '$.detail.tier') AS INTEGER), c.buried_until_day, c.place
+      )) AS rows
+      FROM collection_notes cn
+      JOIN collections col ON col.id = cn.collection_id
+      JOIN notes n ON n.id = cn.note_id
+      JOIN cards c ON c.note_id = n.id
+      WHERE cn.collection_id = ${collectionId}
+        AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${studied} ${keyFilter}
+    `,
+    [
+      'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
+      'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr', 'tier', 'buriedUntilDay', 'place',
+    ],
+  )
 }
 
 export type CardRef = { id: string; noteId: string; dueAt: number }
 
-/** Of `ids`, in their order, those still to be studied: not gone, and new or due. */
+/** Of `ids`, in their order, those still to be studied: not gone, not snoozed, and new or due. */
 export function liveQueueQuery(ids: readonly string[], now: number, day: StudyDay, drill = false): SQL {
   // A drill is made of settled cards, which need not be due.
   const open = drill
@@ -117,7 +149,8 @@ export function liveQueueQuery(ids: readonly string[], now: number, day: StudyDa
         SELECT 1 FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
         WHERE cn.note_id = c.note_id AND (col.started_at IS NOT NULL OR (n.origin = 'user' AND col.origin = 'supplied'))
       ))
-      AND (c.state = 0 OR ${isDueSql(now, day)})`
+      AND (c.state = 0 OR ${isDueSql(now, day)})
+      AND (c.buried_until_day IS NULL OR c.buried_until_day <= ${day})`
   return sql`
     SELECT json_group_array(json_array(c.id, c.note_id, c.due_at) ORDER BY q.key) AS rows
     FROM json_each(${JSON.stringify(ids)}) q
@@ -133,18 +166,35 @@ export async function liveQueue(conn: Conn, ids: readonly string[], now: number,
   return packed<CardRef>(conn, liveQueueQuery(ids, now, day, drill), ['id', 'noteId', 'dueAt'])
 }
 
+/** Active (non-deleted, non-suspended) cards from a cram queue slice, preserving order and duplicates. */
+export async function cramQueueCards(conn: Conn, ids: readonly string[]): Promise<CardRef[]> {
+  if (ids.length === 0) return []
+  return packed<CardRef>(
+    conn,
+    sql`
+      SELECT json_group_array(json_array(c.id, c.note_id, c.due_at) ORDER BY q.key) AS rows
+      FROM json_each(${JSON.stringify(ids)}) q
+      CROSS JOIN cards c ON c.id = q.value
+      CROSS JOIN notes n ON n.id = c.note_id
+      WHERE c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${studied}
+    `,
+    ['id', 'noteId', 'dueAt'],
+  )
+}
+
 /** Cards in their learning or relearning steps that are due by `dueBy`, or all of them. */
-export function learningCardsQuery(dueBy?: number): SQL {
+export function learningCardsQuery(dueBy?: number, studyDay?: StudyDay): SQL {
   const due = dueBy === undefined ? sql`` : sql`AND c.due_at <= ${dueBy}`
+  const bury = studyDay === undefined ? sql`` : sql`AND (c.buried_until_day IS NULL OR c.buried_until_day <= ${studyDay})`
   return sql`
     SELECT c.id, c.note_id AS noteId, c.due_at AS dueAt FROM cards c JOIN notes n ON n.id = c.note_id
-    WHERE c.state IN (1, 3) AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${studied} ${due}
+    WHERE c.state IN (1, 3) AND c.deleted_at IS NULL AND c.suspended_at IS NULL AND n.deleted_at IS NULL AND ${studied} ${due} ${bury}
     ORDER BY c.due_at, c.id
   `
 }
 
-export async function learningCards(conn: Conn, dueBy?: number): Promise<CardRef[]> {
-  return conn.all<CardRef>(learningCardsQuery(dueBy))
+export async function learningCards(conn: Conn, dueBy?: number, studyDay?: StudyDay): Promise<CardRef[]> {
+  return conn.all<CardRef>(learningCardsQuery(dueBy, studyDay))
 }
 
 export async function getCard(conn: Conn, cardId: string): Promise<(CardRow & { track: Track; noteDeletedAt: number | null }) | undefined> {
@@ -445,19 +495,46 @@ export async function openSessionOn(conn: Conn, studyDay: string, setId: string 
   const row = await conn
     .select()
     .from(t.sessions)
-    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay), drillOf(setId)))
+    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay), isNull(t.sessions.collectionId), drillOf(setId)))
     .orderBy(desc(t.sessions.startedAt), desc(t.sessions.id))
     .limit(1)
     .get()
   return row && session(row)
 }
 
-/** All open sessions on `studyDay`, newest first per confusion set (null key = ordinary session). */
+/** Open scoped session for one chapter or pack on `studyDay`. */
+export async function openScopedSessionOn(
+  conn: Conn,
+  studyDay: string,
+  collectionId: string,
+  practiceMode: 'scheduled' | 'cram',
+  sectionIndex: number | null,
+): Promise<SessionRow | undefined> {
+  const sec = sectionIndex === null ? isNull(t.sessions.sectionIndex) : eq(t.sessions.sectionIndex, sectionIndex)
+  const row = await conn
+    .select()
+    .from(t.sessions)
+    .where(
+      and(
+        isNull(t.sessions.endedAt),
+        eq(t.sessions.studyDay, studyDay),
+        eq(t.sessions.collectionId, collectionId),
+        eq(t.sessions.practiceMode, practiceMode),
+        sec,
+      ),
+    )
+    .orderBy(desc(t.sessions.startedAt), desc(t.sessions.id))
+    .limit(1)
+    .get()
+  return row && session(row)
+}
+
+/** All open ordinary and contrast sessions on `studyDay`, newest first per confusion set (null key = ordinary session). */
 export async function openSessionsOn(conn: Conn, studyDay: string): Promise<Map<string | null, SessionRow>> {
   const rows = await conn
     .select()
     .from(t.sessions)
-    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay)))
+    .where(and(isNull(t.sessions.endedAt), eq(t.sessions.studyDay, studyDay), isNull(t.sessions.collectionId)))
     .orderBy(desc(t.sessions.startedAt), desc(t.sessions.id))
   const out = new Map<string | null, SessionRow>()
   for (const row of rows) {
@@ -469,9 +546,16 @@ export async function openSessionsOn(conn: Conn, studyDay: string): Promise<Map<
 
 const drillOf = (setId: string | null) => (setId === null ? isNull(t.sessions.confusionSetId) : eq(t.sessions.confusionSetId, setId))
 
+export type SessionScope = {
+  collectionId?: string | null
+  practiceMode?: 'scheduled' | 'cram'
+  sectionIndex?: number | null
+  maxNew?: number | null
+}
+
 /**
- * Starts a session with this queue, in place of the open one of its kind, so that the ordinary session
- * and each drill stay open side by side. Sessions of other days that have gone idle are closed too.
+ * Starts a session with this queue, in place of the open one of its kind, so that the ordinary session,
+ * each contrast drill, and each scoped chapter/pack session stay open side by side.
  */
 export async function replaceSession(
   conn: Conn,
@@ -480,9 +564,22 @@ export async function replaceSession(
   now: number,
   setId: string | null = null,
   idleBefore: number = now,
+  scope: SessionScope = {},
 ): Promise<SessionRow> {
+  const collectionId = scope.collectionId ?? null
+  const practiceMode = scope.practiceMode ?? 'scheduled'
+  const sectionIndex = scope.sectionIndex ?? null
+  const maxNew = scope.maxNew ?? null
+  const sameScope =
+    collectionId !== null
+      ? and(
+          eq(t.sessions.collectionId, collectionId),
+          eq(t.sessions.practiceMode, practiceMode),
+          sectionIndex === null ? isNull(t.sessions.sectionIndex) : eq(t.sessions.sectionIndex, sectionIndex),
+        )
+      : and(isNull(t.sessions.collectionId), drillOf(setId))
   const stale = and(ne(t.sessions.studyDay, studyDay), lt(t.sessions.lastActiveAt, idleBefore))
-  await conn.update(t.sessions).set({ endedAt: now }).where(and(isNull(t.sessions.endedAt), or(drillOf(setId), stale)))
+  await conn.update(t.sessions).set({ endedAt: now }).where(and(isNull(t.sessions.endedAt), or(sameScope, stale)))
   const row = {
     id: uuidv7(),
     kind: 'study' as const,
@@ -493,9 +590,122 @@ export async function replaceSession(
     endedAt: null,
     pinnedCardId: null,
     confusionSetId: setId,
+    collectionId,
+    practiceMode,
+    sectionIndex,
+    maxNew,
   }
   await conn.insert(t.sessions).values({ ...row, queue: writeJson(SessionQueue, queue) })
   return { ...row, queue }
+}
+
+// ---- scoped collections, bury & practice_logs (Phase 8.2) ----
+
+export async function getCollectionSummary(conn: Conn, collectionId: string) {
+  return conn
+    .select({
+      id: t.collections.id,
+      title: t.collections.title,
+      kind: t.collections.kind,
+      track: t.collections.track,
+      startedAt: t.collections.startedAt,
+      body: t.collections.body,
+    })
+    .from(t.collections)
+    .where(eq(t.collections.id, collectionId))
+    .get()
+}
+
+export async function markCollectionStarted(conn: Conn, collectionId: string, now: number): Promise<void> {
+  await conn
+    .update(t.collections)
+    .set({ startedAt: now })
+    .where(and(eq(t.collections.id, collectionId), isNull(t.collections.startedAt)))
+}
+
+/** Buries an active card (and optionally active siblings of its note) until `untilDay` without changing FSRS state or suspension (R8.2.4). */
+export async function buryCards(conn: Conn, card: Pick<CardRow, 'id' | 'noteId'>, untilDay: StudyDay, siblings: boolean): Promise<number> {
+  const target = siblings ? eq(t.cards.noteId, card.noteId) : eq(t.cards.id, card.id)
+  const res = await conn
+    .update(t.cards)
+    .set({ buriedUntilDay: untilDay })
+    .where(and(target, isNull(t.cards.deletedAt), isNull(t.cards.suspendedAt)))
+  return res.rowsAffected
+}
+
+/** Cards in `collectionId` with active-epoch lapses or slips since `since` (R8.2.3). */
+export async function recentLapseCardIds(conn: Conn, collectionId: string, since: number): Promise<Set<string>> {
+  const epochId = await activeEpochId(conn)
+  const rows = await conn.all<{ id: string }>(sql`
+    SELECT DISTINCT l.card_id AS id
+    FROM review_logs l
+    JOIN cards c ON c.id = l.card_id
+    JOIN collection_notes cn ON cn.note_id = c.note_id
+    WHERE cn.collection_id = ${collectionId}
+      AND l.epoch_id = ${epochId}
+      AND l.rolled_back_at IS NULL
+      AND (l.rating = 1 OR l.slip = 1)
+      AND l.reviewed_at >= ${since}
+  `)
+  return new Set(rows.map((r) => r.id))
+}
+
+export async function practiceLogByAttempt(conn: Conn, attemptId: string): Promise<PracticeLogRow | undefined> {
+  return conn.select().from(t.practiceLogs).where(eq(t.practiceLogs.attemptId, attemptId)).get()
+}
+
+export async function latestPracticeLog(conn: Conn, sessionId: string): Promise<PracticeLogRow | undefined> {
+  return conn
+    .select()
+    .from(t.practiceLogs)
+    .where(and(eq(t.practiceLogs.sessionId, sessionId), isNull(t.practiceLogs.rolledBackAt)))
+    .orderBy(desc(sql`${t.practiceLogs}.rowid`))
+    .limit(1)
+    .get()
+}
+
+export async function practiceCountInSession(conn: Conn, sessionId: string): Promise<number> {
+  const row = await conn.get<{ n: number }>(
+    sql`SELECT count(*) AS n FROM practice_logs WHERE session_id = ${sessionId} AND rolled_back_at IS NULL`,
+  )
+  return row?.n ?? 0
+}
+
+export async function savePracticeLog(
+  conn: Conn,
+  input: {
+    cardId: string
+    sessionId: string | null
+    attemptId: string
+    collectionId: string | null
+    reason: string
+    rating: Grade
+    reviewedAt: number
+    studyDay: StudyDay
+    durationMs: number
+    answerText: string | null
+  },
+): Promise<void> {
+  const epochId = await activeEpochId(conn)
+  await conn.insert(t.practiceLogs).values({
+    id: uuidv7(),
+    cardId: input.cardId,
+    sessionId: input.sessionId,
+    attemptId: input.attemptId,
+    collectionId: input.collectionId,
+    reason: input.reason,
+    rating: input.rating,
+    reviewedAt: input.reviewedAt,
+    studyDay: input.studyDay,
+    durationMs: input.durationMs,
+    answerText: input.answerText,
+    epochId,
+    rolledBackAt: null,
+  })
+}
+
+export async function undoPracticeLog(conn: Conn, logId: string, now: number): Promise<void> {
+  await conn.update(t.practiceLogs).set({ rolledBackAt: now }).where(eq(t.practiceLogs.id, logId))
 }
 
 export async function updateSession(

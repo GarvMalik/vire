@@ -1,7 +1,7 @@
 import type { Result } from './result'
 import type { CauseInput, CauseResult, RetryInput, RetryResult } from './remediation'
 import type { Settings } from './scheduling'
-import type { AnswerCheck, EditCardInput, GradeInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
+import type { AnswerCheck, BuryInput, BuryResult, EditCardInput, GradeInput, ScopedStudyInput, SessionView, StudyCard, TodayView, UndoInput } from './study'
 
 /**
  * The contract between interface and server. `src/server/study.ts` exports one server function
@@ -12,8 +12,12 @@ export interface StudyApi {
   getToday(): Promise<Result<TodayView>>
   /** Resumes today's open session if there is one. */
   startSession(): Promise<Result<SessionView>>
+  /** Starts or resumes a single-chapter or single-pack session (Lane A scheduled or Lane B cram, R8.2.2-R8.2.3). */
+  startScopedSession(args: { data: ScopedStudyInput }): Promise<Result<SessionView>>
   /** Resumes today's open drill of this set if there is one. */
   startContrast(args: { data: { setId: string } }): Promise<Result<SessionView>>
+  /** Buries a card (and optionally its note siblings) for N study days without changing FSRS state (R8.2.4). */
+  buryCard(args: { data: BuryInput }): Promise<Result<BuryResult>>
   swapCard(args: { data: { sessionId: string; cardId: string } }): Promise<Result<SessionView>>
   getSession(args: { data: { sessionId: string } }): Promise<Result<SessionView>>
   /** One card as it is now. `not_found` once it is deleted or suspended. */

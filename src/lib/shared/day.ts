@@ -55,3 +55,11 @@ export function studyDayEnd(day: StudyDay): number {
   if (y === undefined || m === undefined || d === undefined) throw new Error(`Bad study day: ${day}`)
   return new Date(y, m - 1, d + 1, DAY_START_HOUR).getTime()
 }
+
+/** Shifts a YYYY-MM-DD study day by whole calendar days (DST-safe). */
+export function addStudyDays(day: StudyDay, days: number): StudyDay {
+  const [y, m, d] = day.split('-').map(Number)
+  if (y === undefined || m === undefined || d === undefined) throw new Error(`Bad study day: ${day}`)
+  const shifted = new Date(Date.UTC(y, m - 1, d + Math.trunc(days)))
+  return `${shifted.getUTCFullYear()}-${pad(shifted.getUTCMonth() + 1)}-${pad(shifted.getUTCDate())}`
+}

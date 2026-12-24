@@ -12,6 +12,7 @@ export const ORIGINS = ['supplied', 'user'] as const
 export const NOTE_KINDS = ['word', 'phrase', 'sentence', 'concept'] as const
 export const COLLECTION_KINDS = ['chapter', 'deck'] as const
 export const MODES = ['flip', 'typed', 'register', 'listen', 'decide', 'upgrade'] as const
+export const PRACTICE_MODES = ['scheduled', 'cram'] as const
 export const REVIEW_STATUSES = ['needs-review', 'reviewed'] as const
 
 export const collections = sqliteTable(
@@ -117,6 +118,8 @@ export const cards = sqliteTable(
     place: integer('place').notNull().default(0),
     /** Set when a content update no longer supplies the card, so that it can come back with its schedule. */
     withdrawnAt: integer('withdrawn_at'),
+    /** Study day (YYYY-MM-DD) when a buried/snoozed card returns to scheduled review (R8.2.4). */
+    buriedUntilDay: text('buried_until_day'),
   },
   (t) => [
     index('cards_note').on(t.noteId),
@@ -144,10 +147,19 @@ export const sessions = sqliteTable(
     pinnedCardId: text('pinned_card_id'),
     /** Set for a contrast drill. A column and not a `kind`, whose CHECK would need the table rebuilt. */
     confusionSetId: text('confusion_set_id').references((): AnySQLiteColumn => confusionSets.id),
+    /** Set for a single-chapter or single-pack scoped session (R8.2.1). */
+    collectionId: text('collection_id').references(() => collections.id),
+    /** 'scheduled' updates FSRS & review_logs; 'cram' writes strictly to practice_logs (R8.2.1). */
+    practiceMode: text('practice_mode', { enum: PRACTICE_MODES }).notNull().default('scheduled'),
+    /** Optional 1-based chapter section index for rule-targeted cram drills. */
+    sectionIndex: integer('section_index'),
+    /** Optional per-session new-card cap for Lane A scheduled topic study. */
+    maxNew: integer('max_new'),
   },
   (t) => [
     index('sessions_open').on(t.endedAt, t.studyDay),
     check('sessions_kind', sql`${t.kind} IN ('study')`),
+    check('sessions_practice_mode', oneOf(t.practiceMode, PRACTICE_MODES)),
     check('sessions_day', studyDay(t.studyDay)),
     check('sessions_queue_json', json(t.queue)),
   ],
@@ -229,6 +241,36 @@ export const reviewLogs = sqliteTable(
     check('review_logs_duration', sql`${t.durationMs} BETWEEN 0 AND 3600000`),
     check('review_logs_day_format', studyDay(t.studyDay)),
     check('review_logs_settings_json', json(t.settings)),
+  ],
+)
+
+/** Append-only log for non-FSRS cram, weak-rule, and hands-free audio drills (R8.2.1). Never touches cards or review_logs. */
+export const practiceLogs = sqliteTable(
+  'practice_logs',
+  {
+    id: text('id').primaryKey(),
+    cardId: text('card_id').notNull().references(() => cards.id),
+    sessionId: text('session_id').references(() => sessions.id),
+    attemptId: text('attempt_id').notNull(),
+    collectionId: text('collection_id').references(() => collections.id),
+    reason: text('reason').notNull(),
+    rating: integer('rating').notNull(),
+    reviewedAt: integer('reviewed_at').notNull(),
+    studyDay: text('study_day').notNull(),
+    durationMs: integer('duration_ms').notNull(),
+    answerText: text('answer_text'),
+    epochId: integer('epoch_id').notNull().default(1).references(() => studyEpochs.id),
+    rolledBackAt: integer('rolled_back_at'),
+  },
+  (t) => [
+    uniqueIndex('practice_logs_attempt').on(t.attemptId),
+    index('practice_logs_card').on(t.cardId, t.reviewedAt),
+    index('practice_logs_session').on(t.sessionId, t.reviewedAt),
+    index('practice_logs_day').on(t.studyDay, t.rolledBackAt, t.cardId),
+    index('practice_logs_epoch').on(t.epochId, t.reviewedAt),
+    check('practice_logs_rating', sql`${t.rating} IN (1, 2, 3, 4)`),
+    check('practice_logs_day_format', studyDay(t.studyDay)),
+    check('practice_logs_duration', sql`${t.durationMs} BETWEEN 0 AND 3600000`),
   ],
 )
 

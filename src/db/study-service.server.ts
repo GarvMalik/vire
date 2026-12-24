@@ -7,24 +7,28 @@ import type { z } from 'zod'
 import { drillFor, type DrillCard } from '../lib/srs/contrast'
 import { availableAt, isDue } from '../lib/srs/due'
 import type { Scheduler } from '../lib/srs/scheduler'
-import { buildQueue, gradedNotes, isBuried, type Queue, type QueueCard } from '../lib/srs/queue'
+import { buildCramQueue, buildQueue, buildScopedQueue, gradedNotes, isBuried, isSnoozed, type Queue, type QueueCard } from '../lib/srs/queue'
 import { estimateMinutes, progress, type SessionPool } from '../lib/srs/session'
 import { SETTLED_S90_DAYS, SETTLED_SUCCESS_DAYS, stageOf, takesTypedAnswer } from '../lib/srs/stage'
 import { CardAnswer, CardPrompt, STUDY_MODES, type Track } from '../lib/shared/card'
 import { ChapterBody } from '../lib/shared/content'
 import { CauseInput, RetryInput, type CauseResult, type RetryResult, type RuleHelp } from '../lib/shared/remediation'
 import type { Practice } from '../lib/shared/practice'
-import { DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
+import { addStudyDays, DAY_MS, studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { fail, ok, type Result } from '../lib/shared/result'
 import { LEARN_AHEAD_MS, Settings } from '../lib/shared/scheduling'
-import { CardInput,
+import {
+  BuryInput,
+  CardInput,
   ContrastInput,
   EditCardInput,
   GradeInput,
+  ScopedStudyInput,
   SessionInput,
   SwapInput,
   UndoInput,
   type AnswerCheck,
+  type BuryResult,
   type ContrastOffer,
   type SessionView,
   type StudyCard,
@@ -59,6 +63,7 @@ const toQueueCard = (c: repo.LightCard, scheduler: Scheduler, now: number): Queu
     notePosition: c.notePosition,
     cefr: c.collectionCefr,
     tier: c.tier,
+    buriedUntilDay: c.buriedUntilDay,
   }
 }
 
@@ -88,11 +93,16 @@ async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: Study
   })
 }
 
-type Pooled = Pick<repo.SessionRow, 'studyDay' | 'queue' | 'pinnedCardId'> & { id?: string; confusionSetId?: string | null }
+type Pooled = Pick<repo.SessionRow, 'studyDay' | 'queue' | 'pinnedCardId'> & {
+  id?: string
+  confusionSetId?: string | null
+  collectionId?: string | null
+  practiceMode?: 'scheduled' | 'cram'
+}
 
 /**
  * What the session still holds: its queue, the learning steps coming due, and an undone card. A drill
- * brings back only the cards last graded in it.
+ * or scoped session brings back only the cards last graded in it.
  */
 async function poolFor(conn: repo.Conn, session: Pooled, now: number, cache?: DayCache): Promise<SessionPool> {
   const graded = cache?.graded ?? (await repo.gradedOn(conn, session.studyDay))
@@ -100,13 +110,16 @@ async function poolFor(conn: repo.Conn, session: Pooled, now: number, cache?: Da
   const notes = gradedNotes(graded)
   const aside = cache?.aside ?? (await repo.setAsideOn(conn, session.studyDay))
   const drill = Boolean(session.confusionSetId)
+  const scoped = Boolean(session.collectionId)
   // A card graded today comes back through its learning steps, not through the queue.
   const queue = (await repo.liveQueue(conn, session.queue, now, session.studyDay, drill)).filter(
     (c) => !today.has(c.id) && !notes.has(c.noteId) && !aside.has(c.id),
   )
   const queued = new Set(queue.map((c) => c.id))
-  let learning = (await repo.learningCards(conn, now + LEARN_AHEAD_MS)).filter((c) => !queued.has(c.id) && !isBuried(c, notes) && !aside.has(c.id))
-  if (drill) {
+  let learning = (await repo.learningCards(conn, now + LEARN_AHEAD_MS, session.studyDay)).filter(
+    (c) => !queued.has(c.id) && !isBuried(c, notes) && !aside.has(c.id),
+  )
+  if (drill || scoped) {
     const own = []
     for (const c of learning) if ((await repo.newestCardSession(conn, c.id)) === session.id) own.push(c)
     learning = own
@@ -114,7 +127,8 @@ async function poolFor(conn: repo.Conn, session: Pooled, now: number, cache?: Da
   let pinned: SessionPool['pinned'] = null
   if (session.pinnedCardId) {
     const card = await repo.getCard(conn, session.pinnedCardId)
-    if (card && card.deletedAt === null && card.suspendedAt === null && card.noteDeletedAt === null && !isBuried(card, notes) && !aside.has(card.id))
+    const snoozed = card ? isSnoozed(card, session.studyDay) : false
+    if (card && card.deletedAt === null && card.suspendedAt === null && card.noteDeletedAt === null && !snoozed && !isBuried(card, notes) && !aside.has(card.id))
       pinned = { id: card.id, noteId: card.noteId }
   }
   return { queue, learning, pinned }
@@ -147,19 +161,53 @@ async function studyCard(conn: repo.Conn, scheduler: Scheduler, cardId: string, 
 
 async function view(conn: LibSQLDatabase, session: repo.SessionRow, now: number): Promise<SessionView> {
   const { scheduler } = await schedulerFor(conn)
+  const col = session.collectionId === null ? undefined : await repo.getCollectionSummary(conn, session.collectionId)
+  const scopedCollection = col ? { id: col.id, title: col.title, kind: col.kind, track: col.track } : null
+
+  if (session.practiceMode === 'cram') {
+    const slice = session.queue.slice(session.position)
+    const live = await repo.cramQueueCards(conn, slice)
+    let pinned: { id: string } | null = null
+    if (session.pinnedCardId) {
+      const card = await repo.getCard(conn, session.pinnedCardId)
+      if (card && card.deletedAt === null && card.suspendedAt === null && card.noteDeletedAt === null) pinned = { id: card.id }
+    }
+    const ordered = pinned && live[0]?.id !== pinned.id ? [pinned, ...live] : live
+    const currentRef = ordered[0] ?? null
+    const upcomingRef = ordered[1] ?? null
+    return {
+      sessionId: session.id,
+      studyDay: session.studyDay,
+      practiceMode: 'cram',
+      scopedCollection,
+      sectionIndex: session.sectionIndex,
+      contrast: null,
+      current: currentRef && (await studyCard(conn, scheduler, currentRef.id, now, null)),
+      upcoming: upcomingRef && (await studyCard(conn, scheduler, upcomingRef.id, now, null)),
+      done: await repo.practiceCountInSession(conn, session.id),
+      remaining: ordered.length,
+      returning: 0,
+      lastAttemptId: (await repo.latestPracticeLog(conn, session.id))?.attemptId ?? null,
+      nextDueAt: null,
+    }
+  }
+
   const pool = await poolFor(conn, session, now)
   const { current, upcoming, remaining, returning } = progress(pool, now)
   const done = await repo.reviewsInSession(conn, session.id)
   const setId = session.confusionSetId
   const set = setId === null ? undefined : (await repo.confusionSets(conn)).find((s) => s.id === setId)
   let nextDueAt: number | null = null
-  if (!current && setId === null) {
+  if (!current && setId === null && session.collectionId === null) {
     const aside = await repo.setAsideOn(conn, session.studyDay)
-    nextDueAt = (await repo.learningCards(conn)).find((c) => !aside.has(c.id))?.dueAt ?? null
+    nextDueAt = (await repo.learningCards(conn, undefined, session.studyDay)).find((c) => !aside.has(c.id))?.dueAt ?? null
   }
   return {
     sessionId: session.id,
     studyDay: session.studyDay,
+    practiceMode: 'scheduled',
+    scopedCollection,
+    sectionIndex: session.sectionIndex,
     contrast: set ? { setId: set.id, title: set.title } : null,
     current: current && (await studyCard(conn, scheduler, current.id, now, setId)),
     upcoming: upcoming && (await studyCard(conn, scheduler, upcoming.id, now, setId)),
@@ -311,9 +359,10 @@ export function getToday(db: Db, _input: unknown, now: number): Promise<Result<T
       const gradedMap = gradedNotes(graded)
       const tomorrow = studyDayEnd(day)
       nextDueAt = cards.reduce((soonest, c) => {
-        // Anything already open to study but not queued is held until tomorrow.
-        const from = c.state === 0 ? tomorrow : availableAt(c)
-        const at = isBuried(c, gradedMap) || aside.has(c.id) ? Math.max(from, tomorrow) : isDue(c, now, day) ? tomorrow : from
+        // Anything already open to study but not queued is held until tomorrow (or its bury return day).
+        const buryAt = c.buriedUntilDay && c.buriedUntilDay > day ? studyDayEnd(addStudyDays(c.buriedUntilDay, -1)) : 0
+        const from = Math.max(c.state === 0 ? tomorrow : availableAt(c), buryAt)
+        const at = isBuried(c, gradedMap) || aside.has(c.id) ? Math.max(from, tomorrow) : isDue(c, now, day) ? Math.max(tomorrow, buryAt) : from
         return Math.min(soonest, at)
       }, Number.MAX_SAFE_INTEGER)
     }
@@ -382,6 +431,120 @@ export function startContrast(db: Db, input: { setId: string }, now: number): Pr
       return ok(await conn.transaction((tx) => repo.replaceSession(tx, day, ids, now, setId, now - IDLE_MS)))
     })
     return outcome.ok ? ok(await view(db.orm, outcome.data, now)) : outcome
+  })
+}
+
+const DEFAULT_SCOPED_NEW: Record<Track, number> = { fi: 10, en: 5 }
+const CRAM_AGAIN_OFFSET = 3
+
+/**
+ * Starts or resumes a single-chapter or single-pack session (R8.2.2 Lane A scheduled, R8.2.3 Lane B cram).
+ * - Lane A (`scheduled`): auto-starts the collection if unstarted, builds a scoped queue with up to `maxNew`
+ *   new cards (independent of Today's already-spent global new cap), and grades normally through FSRS-7.
+ * - Lane B (`cram`): writes strictly to `practice_logs`, never touching FSRS state or `review_logs`.
+ */
+export function startScopedSession(db: Db, input: ScopedStudyInput, now: number): Promise<Result<SessionView>> {
+  return guard(async () => {
+    const parsed = ScopedStudyInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { collectionId, practiceMode, preset = 'all', sectionIndex = null, maxNew: requestedNew } = parsed.data
+
+    const outcome = await db.write(now, async () => {
+      const conn = db.orm
+      const col = await repo.getCollectionSummary(conn, collectionId)
+      if (!col) return fail('not_found', 'That chapter or pack does not exist.')
+      const day = studyDayOf(now)
+      const { scheduler, settings } = await schedulerFor(conn)
+
+      if (practiceMode === 'scheduled') {
+        const open = await repo.openScopedSessionOn(conn, day, collectionId, 'scheduled', null)
+        if (open && progress(await poolFor(conn, open, now), now).current) {
+          await repo.updateSession(conn, open.id, { lastActiveAt: now })
+          return ok(open)
+        }
+        const maxNew = requestedNew ?? DEFAULT_SCOPED_NEW[col.track]
+        const [scoped, gradedToday, aside] = await Promise.all([
+          repo.scopedLightCards(conn, collectionId),
+          repo.gradedOn(conn, day),
+          repo.setAsideOn(conn, day),
+        ])
+        const queueCards = scoped.filter((c) => !aside.has(c.id)).map((c) => toQueueCard(c, scheduler, now))
+        const queue = buildScopedQueue({
+          cards: queueCards,
+          gradedToday,
+          maxNew,
+          now,
+          studyDay: day,
+          a1NewBlockSize: settings.a1NewBlockSize,
+        })
+        if (open && queue.ids.length === 0) return ok(open)
+        return ok(
+          await conn.transaction(async (tx) => {
+            if (col.startedAt === null) await repo.markCollectionStarted(tx, collectionId, now)
+            return repo.replaceSession(tx, day, queue.ids, now, null, now - IDLE_MS, {
+              collectionId,
+              practiceMode: 'scheduled',
+              sectionIndex: null,
+              maxNew,
+            })
+          }),
+        )
+      }
+
+      // Lane B: Focused Cram / Preview Drill.
+      let itemKeys: string[] | undefined
+      if (sectionIndex !== null) {
+        if (!col.body) return fail('not_found', 'That section does not exist.')
+        const parsedBody = ChapterBody.safeParse(JSON.parse(col.body))
+        const section = parsedBody.success ? parsedBody.data.sections[sectionIndex - 1] : undefined
+        if (!section) return fail('not_found', 'That section does not exist.')
+        itemKeys = section.items ?? []
+      }
+      const [scoped, lapsed] = await Promise.all([
+        repo.scopedLightCards(conn, collectionId, itemKeys),
+        preset === 'recent_lapses' ? repo.recentLapseCardIds(conn, collectionId, now - RULE_WINDOW_MS) : Promise.resolve(new Set<string>()),
+      ])
+      const cramCards = scoped.map((c) => ({
+        id: c.id,
+        noteId: c.noteId,
+        state: c.state,
+        s90: c.state === 0 ? 0 : scheduler.s90({ ...c, scheduleStatus: '', reps: 0, lapses: 0, scheduledDays: 0, learningStep: 0 }),
+        tier: c.tier,
+        notePosition: c.notePosition,
+        place: c.place,
+        recentLapse: lapsed.has(c.id),
+      }))
+      const ids = buildCramQueue({ cards: cramCards, preset })
+      return ok(
+        await conn.transaction((tx) =>
+          repo.replaceSession(tx, day, ids, now, null, now - IDLE_MS, {
+            collectionId,
+            practiceMode: 'cram',
+            sectionIndex,
+            maxNew: null,
+          }),
+        ),
+      )
+    })
+    return outcome.ok ? ok(await view(db.orm, outcome.data, now)) : outcome
+  })
+}
+
+/** Buries an active card (and optionally its note siblings) for N study days without altering FSRS or logs (R8.2.4). */
+export function buryCard(db: Db, input: BuryInput, now: number): Promise<Result<BuryResult>> {
+  return guard(async () => {
+    const parsed = BuryInput.safeParse(input)
+    if (!parsed.success) return badInput()
+    const { cardId, days, siblings } = parsed.data
+    const untilDay = addStudyDays(studyDayOf(now), days)
+    return db.write(now, () =>
+      db.orm.transaction(async (tx) => {
+        const card = await repo.getCard(tx, cardId)
+        if (!card || card.deletedAt !== null || card.noteDeletedAt !== null) return fail('not_found', 'That card is no longer there.')
+        const buriedCount = await repo.buryCards(tx, card, untilDay, siblings)
+        return ok({ cardId, buriedUntilDay: untilDay, buriedCount })
+      }),
+    )
   })
 }
 
@@ -611,6 +774,11 @@ export function gradeCard(db: Db, input: GradeInput, now: number): Promise<Resul
           const session = earlier.sessionId === null ? undefined : await repo.getSessionRow(tx, earlier.sessionId)
           return session ? ok(session) : noSession()
         }
+        const earlierPractice = await repo.practiceLogByAttempt(tx, data.attemptId)
+        if (earlierPractice) {
+          const session = earlierPractice.sessionId === null ? undefined : await repo.getSessionRow(tx, earlierPractice.sessionId)
+          return session ? ok(session) : noSession()
+        }
         const session = await repo.getSessionRow(tx, data.sessionId)
         if (!session) return noSession()
         if (session.endedAt !== null || isStale(session, now)) return closedSession()
@@ -618,6 +786,38 @@ export function gradeCard(db: Db, input: GradeInput, now: number): Promise<Resul
         if (!card || card.deletedAt !== null || card.suspendedAt !== null || card.noteDeletedAt !== null)
           return fail('not_found', 'That card is no longer there.')
         if (card.version !== data.version) return changedCard()
+
+        // Lane B (R8.2.3): Cram writes strictly to practice_logs, leaving cards FSRS columns and review_logs untouched.
+        if (session.practiceMode === 'cram') {
+          await repo.savePracticeLog(tx, {
+            cardId: card.id,
+            sessionId: session.id,
+            attemptId: data.attemptId,
+            collectionId: session.collectionId,
+            reason: session.sectionIndex !== null ? 'rule' : 'cram',
+            rating: data.grade,
+            reviewedAt: now,
+            studyDay: session.studyDay,
+            durationMs: data.durationMs,
+            answerText: data.answerText,
+          })
+          const nextPosition = session.position + 1
+          let nextQueue = session.queue
+          if (data.grade === 1) {
+            nextQueue = [...session.queue]
+            const insertAt = Math.min(nextQueue.length, nextPosition + CRAM_AGAIN_OFFSET)
+            nextQueue.splice(insertAt, 0, card.id)
+          }
+          const change = {
+            position: nextPosition,
+            lastActiveAt: now,
+            pinnedCardId: null,
+            ...(nextQueue === session.queue ? {} : { queue: nextQueue }),
+          }
+          await repo.updateSession(tx, session.id, change)
+          return ok({ ...session, ...change })
+        }
+
         // One card per note per study day (REQ-004).
         if (isBuried(card, gradedNotes(await repo.gradedOn(tx, session.studyDay)))) return changedCard()
         const { scheduler, settings, weightsId } = await schedulerFor(tx)
@@ -656,6 +856,37 @@ export function undoGrade(db: Db, input: UndoInput, now: number): Promise<Result
       db.orm.transaction(async (tx) => {
         const session = await repo.getSessionRow(tx, sessionId)
         if (!session) return noSession()
+
+        // Lane B (R8.2.3): Cram undo marks practice_logs.rolled_back_at only and restores the ephemeral queue.
+        if (session.practiceMode === 'cram') {
+          const log = await repo.practiceLogByAttempt(tx, attemptId)
+          if (!log || log.sessionId !== session.id) return fail('not_found', 'That grade is not part of this session.')
+          if (log.rolledBackAt !== null) return ok(session)
+          if (session.endedAt !== null || isStale(session, now)) return closedSession()
+          if ((await repo.latestPracticeLog(tx, session.id))?.id !== log.id) return changedCard()
+          await repo.undoPracticeLog(tx, log.id, now)
+          let nextQueue = session.queue
+          if (log.rating === 1) {
+            const expectedIdx = Math.min(session.queue.length - 1, session.position + CRAM_AGAIN_OFFSET)
+            const removeIdx =
+              session.queue[expectedIdx] === log.cardId
+                ? expectedIdx
+                : session.queue.findIndex((id, idx) => idx >= session.position && id === log.cardId)
+            if (removeIdx >= 0) {
+              nextQueue = [...session.queue]
+              nextQueue.splice(removeIdx, 1)
+            }
+          }
+          const change = {
+            position: Math.max(0, session.position - 1),
+            lastActiveAt: now,
+            pinnedCardId: log.cardId,
+            ...(nextQueue === session.queue ? {} : { queue: nextQueue }),
+          }
+          await repo.updateSession(tx, session.id, change)
+          return ok({ ...session, ...change })
+        }
+
         const log = await repo.logByAttempt(tx, attemptId)
         if (!log || log.sessionId !== session.id) return fail('not_found', 'That grade is not part of this session.')
         if (log.rolledBackAt !== null) return ok(session)

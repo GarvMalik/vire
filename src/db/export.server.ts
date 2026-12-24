@@ -26,6 +26,7 @@ export const EXPORTED_TABLES = [
   t.weightSets,
   t.studyEpochs,
   t.reviewLogs,
+  t.practiceLogs,
   t.remediations,
   t.captures,
   t.settings,

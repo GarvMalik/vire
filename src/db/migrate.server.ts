@@ -13,6 +13,10 @@ export const EXPECTED_TRIGGERS = [
   'review_logs_no_update',
   'review_logs_no_update_epoch',
   'review_logs_no_reinsert',
+  'practice_logs_no_delete',
+  'practice_logs_no_update',
+  'practice_logs_no_update_epoch',
+  'practice_logs_no_reinsert',
   'notes_search_insert',
   'notes_search_update',
   'notes_search_delete',
@@ -63,10 +67,19 @@ export async function pendingMigrations(client: Client, folder: string): Promise
   return { pending: files.filter((f) => f.folderMillis > last).length, hasData: tables.rows.length > 0 }
 }
 
+const PRACTICE_TRIGGERS: ReadonlySet<string> = new Set([
+  'practice_logs_no_delete',
+  'practice_logs_no_update',
+  'practice_logs_no_update_epoch',
+  'practice_logs_no_reinsert',
+])
+
 export async function assertGuards(client: Client): Promise<void> {
   const rows = (await client.execute("SELECT name FROM sqlite_master WHERE type = 'trigger'")).rows
   const names = new Set(rows.map((r) => r.name as string))
-  const missing = EXPECTED_TRIGGERS.filter((t) => !names.has(t))
+  const hasPractice = await hasTable(client, 'practice_logs')
+  const required = hasPractice ? EXPECTED_TRIGGERS : EXPECTED_TRIGGERS.filter((t) => !PRACTICE_TRIGGERS.has(t))
+  const missing = required.filter((t) => !names.has(t))
   if (missing.length > 0) throw new DataError(`Refusing to start: database triggers are missing (${missing.join(', ')}).`)
 }
 

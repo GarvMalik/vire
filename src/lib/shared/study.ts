@@ -28,9 +28,25 @@ export type StudyCard = {
   intervals: Record<Grade, number>
 }
 
+export type PracticeMode = 'scheduled' | 'cram'
+export type CramPreset = 'all' | 'shakiest' | 'recent_lapses'
+
+export type ScopedCollection = {
+  id: string
+  title: string
+  kind: 'chapter' | 'deck'
+  track: Track
+}
+
 export type SessionView = {
   sessionId: string
   studyDay: StudyDay
+  /** 'scheduled' updates FSRS & review_logs; 'cram' writes strictly to practice_logs (R8.2.2, R8.2.3). */
+  practiceMode: PracticeMode
+  /** Non-null when this session is scoped to one chapter or pack (R8.2.2, R8.2.3). */
+  scopedCollection: ScopedCollection | null
+  /** Optional 1-based chapter section index for weak-rule cram drills. */
+  sectionIndex: number | null
   /** The confusion set, in a contrast drill. Null in the day's ordinary session. */
   contrast: { setId: string; title: string } | null
   /** Null when nothing is left to study now. */
@@ -83,6 +99,23 @@ const id = z.uuid()
 
 export const SessionInput = z.object({ sessionId: id })
 export const ContrastInput = z.object({ setId: id })
+export const ScopedStudyInput = z.object({
+  collectionId: id,
+  practiceMode: z.enum(['scheduled', 'cram']).default('scheduled'),
+  preset: z.enum(['all', 'shakiest', 'recent_lapses']).optional(),
+  sectionIndex: z.number().int().min(1).max(20).nullable().optional(),
+  maxNew: z.number().int().min(0).max(100).nullable().optional(),
+})
+export type ScopedStudyInput = z.input<typeof ScopedStudyInput>
+export const BuryInput = z.object({
+  cardId: id,
+  /** Whole study days to bury (default 1 = return tomorrow at 04:00). */
+  days: z.number().int().min(1).max(365).default(1),
+  /** Also bury active siblings of the same note (default true). */
+  siblings: z.boolean().default(true),
+})
+export type BuryInput = z.input<typeof BuryInput>
+export type BuryResult = { cardId: string; buriedUntilDay: StudyDay; buriedCount: number }
 /** For a listening card that cannot be played: another card of its note takes its place, or it waits for another day. */
 export const SwapInput = z.object({ sessionId: id, cardId: id })
 /** Names the grade to take back, so that a repeated request cannot take back an earlier one too. */

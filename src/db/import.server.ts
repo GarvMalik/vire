@@ -150,6 +150,7 @@ export const ROW_SCHEMAS = {
       first_rating: z.number().int().min(1).max(4).nullable(),
       place: whole,
       withdrawn_at: ms.nullable(),
+      buried_until_day: day.nullable().default(null),
     })
     .refine(reviewedHasMemory, NO_MEMORY),
   confusion_sets: z.strictObject({ id, title: short, content_key: key }),
@@ -167,6 +168,10 @@ export const ROW_SCHEMAS = {
     ended_at: ms.nullable(),
     pinned_card_id: id.nullable(),
     confusion_set_id: id.nullable(),
+    collection_id: id.nullable().default(null),
+    practice_mode: z.enum(t.PRACTICE_MODES).default('scheduled'),
+    section_index: whole.nullable().default(null),
+    max_new: whole.nullable().default(null),
   }),
   weight_sets: z.strictObject({
     id,
@@ -209,6 +214,21 @@ export const ROW_SCHEMAS = {
     })
     .refine(reviewedHasMemory, NO_MEMORY)
     .refine((l) => l.slip === 0 || l.rating === 2, 'is a slip that is not Hard'),
+  practice_logs: z.strictObject({
+    id,
+    card_id: id,
+    session_id: id.nullable(),
+    attempt_id: id,
+    collection_id: id.nullable(),
+    reason: short,
+    rating: z.number().int().min(1).max(4),
+    reviewed_at: ms,
+    study_day: day,
+    duration_ms: z.number().int().min(0).max(3_600_000),
+    answer_text: text(5000).nullable(),
+    epoch_id: epochId.default(1),
+    rolled_back_at: ms.nullable(),
+  }),
   remediations: z.strictObject({
     id,
     review_log_id: id,
@@ -287,6 +307,7 @@ const UNIQUE: Record<TableName, ((r: Row) => string | null)[]> = {
   weight_sets: [(r) => r.id as string, (r) => (r.active === 1 ? `active ${String(r.model)}` : null)],
   study_epochs: [(r) => String(r.id)],
   review_logs: [(r) => r.id as string, (r) => r.attempt_id as string],
+  practice_logs: [(r) => r.id as string, (r) => r.attempt_id as string],
   remediations: [(r) => r.id as string],
   captures: [(r) => r.id as string],
   settings: [(r) => r.key as string],
@@ -296,8 +317,9 @@ const REFERENCES: Partial<Record<TableName, [string, TableName][]>> = {
   collection_notes: [['collection_id', 'collections'], ['note_id', 'notes']],
   cards: [['note_id', 'notes']],
   confusion_members: [['set_id', 'confusion_sets'], ['collection_id', 'collections'], ['note_id', 'notes']],
-  sessions: [['confusion_set_id', 'confusion_sets']],
+  sessions: [['confusion_set_id', 'confusion_sets'], ['collection_id', 'collections']],
   review_logs: [['card_id', 'cards'], ['session_id', 'sessions'], ['weights_id', 'weight_sets'], ['epoch_id', 'study_epochs']],
+  practice_logs: [['card_id', 'cards'], ['session_id', 'sessions'], ['collection_id', 'collections'], ['epoch_id', 'study_epochs']],
   remediations: [['review_log_id', 'review_logs']],
 }
 
@@ -412,10 +434,10 @@ const sha = (value: string) => createHash('sha256').update(value).digest('hex')
 /** True if nothing in the database was made or done by the user. */
 async function isPristine(conn: Conn): Promise<boolean> {
   const row = await conn.get<{ used: number }>(sql`
-    SELECT EXISTS (SELECT 1 FROM review_logs) OR EXISTS (SELECT 1 FROM remediations) OR EXISTS (SELECT 1 FROM weight_sets)
+    SELECT EXISTS (SELECT 1 FROM review_logs) OR EXISTS (SELECT 1 FROM practice_logs) OR EXISTS (SELECT 1 FROM remediations) OR EXISTS (SELECT 1 FROM weight_sets)
         OR EXISTS (SELECT 1 FROM captures)
         OR EXISTS (SELECT 1 FROM notes WHERE origin = 'user' OR edited_at IS NOT NULL OR doubt_note IS NOT NULL OR deleted_at IS NOT NULL)
-        OR EXISTS (SELECT 1 FROM cards WHERE reformulated_at IS NOT NULL OR (suspended_at IS NOT NULL AND withdrawn_at IS NULL))
+        OR EXISTS (SELECT 1 FROM cards WHERE reformulated_at IS NOT NULL OR buried_until_day IS NOT NULL OR (suspended_at IS NOT NULL AND withdrawn_at IS NULL))
         OR EXISTS (SELECT 1 FROM collections WHERE origin = 'user' OR edited_at IS NOT NULL)
         OR EXISTS (SELECT 1 FROM confusion_sets WHERE content_key IS NULL) AS used
   `)
@@ -518,9 +540,9 @@ async function onlyNew(
   )
   const reviewed = await column(sql`SELECT DISTINCT card_id AS k FROM review_logs`)
   const withLogs = new Set(tables.review_logs.map((r) => r.card_id))
-  /** Stored cards that have never been reviewed and get the file's history, with the file's row. */
+  /** Stored cards that have never been reviewed and get the file's history or snooze state, with the file's row. */
   const adopted = tables.cards
-    .filter((r) => withLogs.has(r.id) && cardTo.has(r.id as string) && !reviewed.has(cardTo.get(r.id as string) as string))
+    .filter((r) => (withLogs.has(r.id) || r.buried_until_day !== null) && cardTo.has(r.id as string) && !reviewed.has(cardTo.get(r.id as string) as string))
     .map((r) => ({ id: cardTo.get(r.id as string) as string, from: r }))
   const takes = new Map([
     ...newCardRows.map((r) => [r.id as string, r.id as string] as const),
@@ -538,7 +560,7 @@ async function onlyNew(
   const haveSessions = await column(sql`SELECT id AS k FROM sessions`)
   const sessions = tables.sessions
     .filter((r) => !haveSessions.has(r.id as string))
-    .map((r): Row => ({ ...r, confusion_set_id: moved(sets.to, r.confusion_set_id) }))
+    .map((r): Row => ({ ...r, confusion_set_id: moved(sets.to, r.confusion_set_id), collection_id: moved(collections.to, r.collection_id) }))
 
   const haveWeights = await column(sql`SELECT id AS k FROM weight_sets`)
   // Which weights are in use is not changed by an import.
@@ -548,8 +570,27 @@ async function onlyNew(
   const haveAttempts = await column(sql`SELECT attempt_id AS k FROM review_logs`)
   const newRows = tables.review_logs
     .filter((r) => takes.has(r.card_id as string) && !haveLogs.has(r.id as string) && !haveAttempts.has(r.attempt_id as string))
-  const epochs = await epochsHere(conn, tables.study_epochs, newRows)
+
+  const havePracticeLogs = await column(sql`SELECT id AS k FROM practice_logs`)
+  const havePracticeAttempts = await column(sql`SELECT attempt_id AS k FROM practice_logs`)
+  const cardDest = new Map([
+    ...newCardRows.map((r) => [r.id as string, r.id as string] as const),
+    ...cardTo.entries(),
+  ])
+  const newPracticeRows = tables.practice_logs.filter(
+    (r) => cardDest.has(r.card_id as string) && !havePracticeLogs.has(r.id as string) && !havePracticeAttempts.has(r.attempt_id as string),
+  )
+
+  const epochs = await epochsHere(conn, tables.study_epochs, [...newRows, ...newPracticeRows])
   const logs = newRows.map((r): Row => ({ ...r, card_id: takes.get(r.card_id as string) as string, epoch_id: epochs.to.get(r.epoch_id) ?? null }))
+  const practiceLogs = newPracticeRows.map(
+    (r): Row => ({
+      ...r,
+      card_id: cardDest.get(r.card_id as string) as string,
+      collection_id: moved(collections.to, r.collection_id),
+      epoch_id: epochs.to.get(r.epoch_id) ?? null,
+    }),
+  )
   const left = tables.review_logs.filter((r) => !haveLogs.has(r.id as string)).length - logs.length
   if (left > 0) note(problems, 0, `${left} reviews belong to cards that are already there, and are not imported.`)
 
@@ -568,6 +609,7 @@ async function onlyNew(
     weight_sets: weightSets,
     study_epochs: epochs.added,
     review_logs: logs,
+    practice_logs: practiceLogs,
     remediations: tables.remediations.filter((r) => newLogs.has(r.review_log_id) && !haveRemediations.has(r.id as string)),
     captures: tables.captures.filter((r) => !haveCaptures.has(r.id as string)),
     // How the app is set here stays as it is, also where nobody has saved a setting yet.
@@ -615,7 +657,7 @@ function matchCards(stored: readonly Row[], file: readonly Row[], notes: NoteMat
 /** What goes with a card's history. Its text and its place stay as they are. */
 const SCHEDULE_COLUMNS = [
   'state', 'schedule_status', 'stability', 'stability_fast', 'difficulty', 'due_at', 'last_review_at', 'reps', 'lapses',
-  'scheduled_days', 'learning_step', 'misses', 'leech_at', 'reformulated_at', 'suspended_at', 'success_days', 'first_rating',
+  'scheduled_days', 'learning_step', 'misses', 'leech_at', 'reformulated_at', 'suspended_at', 'success_days', 'first_rating', 'buried_until_day',
 ] as const
 
 /** What the sync loaded by itself, in an order that leaves no reference hanging. */
