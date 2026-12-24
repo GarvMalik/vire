@@ -2,13 +2,13 @@ import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { recordAudio } from '~/db/capture-service.server'
+import { pruneAudioAssets, recordAudio } from '~/db/capture-service.server'
 import { speak as record } from '~/lib/audio/speak.server'
 import { speak } from '~/server/audio-handlers.server'
 import { closeDb } from '~/server/db.server'
 
 vi.mock('~/lib/audio/speak.server', () => ({ speak: vi.fn() }))
-vi.mock('~/db/capture-service.server', () => ({ recordAudio: vi.fn() }))
+vi.mock('~/db/capture-service.server', () => ({ recordAudio: vi.fn(), pruneAudioAssets: vi.fn() }))
 
 let dir: string
 beforeEach(() => {
@@ -36,6 +36,7 @@ describe('speak server function', () => {
     })
     expect(await speak({ data })).toEqual({ ok: true, data: { kind: 'browser' } })
     expect(vi.mocked(recordAudio).mock.calls).toEqual([[expect.anything(), { ...made, createdAt: expect.any(Number) as number }]])
+    expect(vi.mocked(pruneAudioAssets)).toHaveBeenCalledTimes(1)
   })
 
   it('REQ-011 refuses bad input and text with nothing to say', async () => {

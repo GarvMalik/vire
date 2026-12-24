@@ -1,0 +1,353 @@
+key: fi.pack.core
+prefix: fi.core
+read: yes
+
+# mato | mato | word | noun | A2.1 | worm
+nuance: Minimal pair with *matto* (rug). Only consonant length separates them, and gradation keeps them distinct (*madon* vs *maton*).
+forms: genitive = madon; partitive = matoa; illative = matoon; gradation = t : d
+ex: Lintu löysi pienen madon ruohikosta. | Lintu löys pienen madon ruohikosta. | The bird found a small worm in the grass.
+> listen | Which word is it? | mato
+rule: Short *t* gives *mato* (worm); held *tt* gives *matto* (rug).
+vs: mato | worm | matto | rug
+options: mato; matto
+lang: en
+
+# matto | matto | word | noun | A1.2 | rug, carpet
+nuance: Minimal pair with *mato* (worm). Listen for the brief silent hold of the double *tt*.
+forms: genitive = maton; partitive = mattoa; illative = mattoon; gradation = tt : t
+ex: Olohuoneessa on uusi sininen matto. | Olkkarissa on uus sininen matto. | There is a new blue rug in the living room.
+> listen | Which word is it? | matto
+rule: Held *tt* marks *matto* (rug) against single *t* in *mato* (worm).
+vs: matto | rug | mato | worm
+options: mato; matto
+lang: en
+
+# kuka | kuka | word | pronoun | A1.1 | who
+nuance: Minimal pair with *kukka* (flower). Single *k* releases immediately without a pause.
+forms: genitive = kenen; partitive = ketä
+ex: Kuka soitti ovikelloa? | Kuka soitti ovikelloa? | Who rang the doorbell?
+> listen | Which word is it? | kuka
+rule: Single *k* in *kuka* (who) contrasts with held *kk* in *kukka* (flower).
+vs: kuka | who | kukka | flower
+options: kuka; kukka
+lang: en
+
+# sata | sata | word | numeral | A1.1 | hundred
+nuance: Minimal pair with *sataa* (it is raining). The final vowel is short in *sata* and long in *sataa*.
+forms: genitive = sadan; partitive = sataa; illative = sataan; gradation = t : d
+ex: Lippu maksoi sata euroa. | Lippu makso sata euroa. | The ticket cost a hundred euros.
+> listen | Which word is it? | sata
+rule: Short final *a* is *sata* (hundred); long final *aa* is *sataa* (it rains).
+vs: sata | hundred | sataa | it is raining
+options: sata; sataa
+lang: en
+
+# kisa | kisa | word | noun | A2.1 | competition, race, match
+nuance: Minimal pair with *kissa* (cat). Widely used for sports matches, quizzes, and Olympic events (*kisat*).
+forms: genitive = kisan; partitive = kisaa; illative = kisaan
+ex: Kisa alkaa lauantaina kello kaksi. | ~ Kisa alkaa lauantaina kahdelta. | The race starts on Saturday at two.
+> listen | Which word is it? | kisa
+rule: Short *s* gives *kisa* (competition); long *ss* gives *kissa* (cat).
+vs: kisa | competition | kissa | cat
+options: kisa; kissa
+lang: en
+
+# tila | tila | word | noun | A2.1 | space, room; state, condition; farm
+nuance: Contrasts cleanly with *tiili* (brick) and *tili* (bank account). Very common in *ei ole tilaa* (there is no room).
+forms: genitive = tilan; partitive = tilaa; illative = tilaan
+ex: Repussa on vielä vähän tilaa. | Repussa on vielä vähän tilaa. | There is still a little room in the backpack.
+> listen | Which word is it? | tila
+rule: Short *i* and short *l* make *tila* (space), contrasting with *tiili* (brick) and *tili* (account).
+vs: tila | space, room | tili | bank account
+options: tila; tili; tiili
+lang: en
+
+# kura | kura | word | noun | A2.2 | mud, slush
+nuance: Minimal pair with *kuura* (hoarfrost). Heard every autumn and spring when children wear *kurahousut* (mud trousers).
+forms: genitive = kuran; partitive = kuraa; illative = kuraan
+ex: Kengät ovat täynnä kuraa. | Kengät on täynnä kuraa. | The shoes are full of mud.
+> listen | Which word is it? | kura
+rule: Short *u* is *kura* (mud); long *uu* is *kuura* (frost).
+vs: kura | mud | kuura | hoarfrost
+options: kura; kuura
+lang: en
+
+# kuura | kuura | word | noun | B1.1 | hoarfrost, rime
+nuance: Minimal pair with *kura* (mud). A familiar sight on Tampere grass and bike saddles on crisp October mornings.
+forms: genitive = kuuran; partitive = kuuraa; illative = kuuraan
+ex: Aamulla nurmikko oli valkoisessa kuurassa. | Aamulla nurmikko oli valkosessa kuurassa. | In the morning the lawn was covered in white frost.
+> listen | Which word is it? | kuura
+rule: Long *uu* marks *kuura* (frost) against short *u* in *kura* (mud).
+vs: kuura | hoarfrost | kura | mud
+options: kura; kuura
+lang: en
+
+# palo | palo | word | noun | A2.2 | fire, blaze
+nuance: Minimal pair with *pallo* (ball). Appears in compounds such as *palovaroitin* (smoke alarm) and *palokunta* (fire brigade).
+forms: genitive = palon; partitive = paloa; illative = paloon
+ex: Palokunta sammutti palon nopeasti. | Palokunta sammutti palon nopeesti. | The fire brigade put out the fire quickly.
+> listen | Which word is it? | palo
+rule: Short *l* gives *palo* (fire); held *ll* gives *pallo* (ball).
+vs: palo | fire, blaze | pallo | ball
+options: palo; pallo
+lang: en
+
+# pallo | pallo | word | noun | A1.2 | ball
+nuance: Minimal pair with *palo* (fire). Also appears in *maapallo* (globe, Earth) and *jalkapallo* (football).
+forms: genitive = pallon; partitive = palloa; illative = palloon
+ex: Lapset potkivat palloa pihalla. | Lapset potkii palloa pihalla. | The children are kicking a ball in the yard.
+> listen | Which word is it? | pallo
+rule: Long *ll* makes *pallo* (ball), distinct from single *l* in *palo* (fire).
+vs: pallo | ball | palo | fire
+options: palo; pallo
+lang: en
+
+# kolo | kolo | word | noun | B1.1 | hole, cavity, burrow
+nuance: Minimal pair with *kallo* (skull) and *koolla* (assembled). Used for a hole in a tree, wall, or tooth.
+forms: genitive = kolon; partitive = koloa; illative = koloon
+ex: Orava kurkisti puun kolosta. | Orava kurkisti puun kolosta. | A squirrel peeked out of a hole in the tree.
+> listen | Which word is it? | kolo
+rule: Short *o* and short *l* make *kolo* (hole), distinct from *kallo* (skull).
+vs: kolo | hole, cavity | kallo | skull
+options: kolo; kallo; palo
+lang: en
+
+# kallo | kallo | word | noun | B1.2 | skull
+nuance: Minimal pair with *kolo* (hole) and *kala* (fish). Note the held double *ll*.
+forms: genitive = kallon; partitive = kalloa; illative = kalloon
+ex: Museossa nähtiin vanha hirven kallo. | Museossa nähtiin vanha hirven kallo. | An old elk skull was seen in the museum.
+> listen | Which word is it? | kallo
+rule: *Kallo* has *a* and long *ll*, separating it clearly from *kolo* and *kala*.
+vs: kallo | skull | kolo | hole
+options: kallo; kolo; kala
+lang: en
+
+# kari | kari | word | noun | B1.2 | reef, shoal, submerged rock
+nuance: Minimal pair with *kaari* (arch, curve). Familiar in Finnish lake navigation and the idiom *mennä karille* (to run aground, fail).
+forms: genitive = karin; partitive = karia; illative = kariin
+ex: Vene osui matalaan kariin. | Vene osu matalaan kariin. | The boat hit a shallow submerged rock.
+> listen | Which word is it? | kari
+rule: Short *a* makes *kari* (reef); long *aa* makes *kaari* (arch).
+vs: kari | reef, rock | kaari | arch, curve
+options: kari; kaari
+lang: en
+
+# kaari | kaari | word | noun | B1.1 | arch, arc, curve
+nuance: Minimal pair with *kari* (reef). Also part of *sateenkaari* (rainbow) and *elämänkaari* (life span).
+forms: genitive = kaaren; partitive = kaarta; illative = kaareen
+ex: Taivaalla näkyi kirkas sateenkaari. | Taivaalla näky kirkas sateenkaari. | A bright rainbow appeared in the sky.
+> listen | Which word is it? | kaari
+rule: Long *aa* separates *kaari* (arch) from short *a* in *kari* (reef).
+vs: kaari | arch, curve | kari | reef
+options: kari; kaari
+lang: en
+
+# sika | sika | word | noun | A2.1 | pig
+nuance: Minimal pair with *siika* (whitefish). Notice gradation *k : –* in *sian* (genitive).
+forms: genitive = sian; partitive = sikaa; illative = sikaan; gradation = k : –
+ex: Maatilalla oli lehmiä ja sikoja. | Maatilalla oli lehmiä ja sikoja. | There were cows and pigs on the farm.
+> listen | Which word is it? | sika
+rule: Short *i* gives *sika* (pig); long *ii* gives *siika* (whitefish).
+vs: sika | pig | siika | whitefish
+options: sika; siika
+lang: en
+
+# siika | siika | word | noun | B1.1 | whitefish
+nuance: Minimal pair with *sika* (pig). A prized freshwater fish commonly served smoked or pan-fried in Finland.
+forms: genitive = siian; partitive = siikaa; illative = siikaan; gradation = k : –
+ex: Söimme ravintolassa paistettua siikaa. | Me syötiin ravintolassa paistettua siikaa. | We ate pan-fried whitefish at the restaurant.
+> listen | Which word is it? | siika
+rule: Long *ii* marks *siika* (whitefish) against short *i* in *sika* (pig).
+vs: siika | whitefish | sika | pig
+options: sika; siika
+lang: en
+
+# raita | raita | word | noun | A2.2 | stripe; goat willow
+nuance: Minimal pair with *rauta* (iron). Listen carefully to the diphthong ‘ai’ versus ‘au’.
+forms: genitive = raidan; partitive = raitaa; illative = raitaan; gradation = t : d
+ex: Paidassa on sinisiä ja valkoisia raitoja. | Paidassa on sinisiä ja valkosia raitoja. | The shirt has blue and white stripes.
+> listen | Which word is it? | raita
+rule: Diphthong ‘ai’ gives *raita* (stripe); ‘au’ gives *rauta* (iron).
+vs: raita | stripe | rauta | iron
+options: raita; rauta; ranta
+lang: en
+
+# rauta | rauta | word | noun | A2.2 | iron (metal)
+nuance: Minimal pair with *raita* (stripe). Appears in *rautatieasema* (railway station) and *rautakauppa* (hardware store).
+forms: genitive = raudan; partitive = rautaa; illative = rautaan; gradation = t : d
+ex: Rauta on painava metalli. | Rauta on painava metalli. | Iron is a heavy metal.
+> listen | Which word is it? | rauta
+rule: Diphthong ‘au’ gives *rauta* (iron), contrasting with ‘ai’ in *raita* (stripe).
+vs: rauta | iron | raita | stripe
+options: raita; rauta; ranta
+lang: en
+
+# kato | kato | word | noun | B2.1 | crop failure, loss, disappearance
+nuance: Minimal pair with *katto* (roof). Also heard in *luontokato* (biodiversity loss).
+forms: genitive = kadon; partitive = katoa; illative = katoon; gradation = t : d
+ex: Kuiva kesä aiheutti pahan kadon. | Kuiva kesä aiheutti pahan kadon. | The dry summer caused a bad crop failure.
+> listen | Which word is it? | kato
+rule: Short *t* makes *kato* (loss, crop failure); held *tt* makes *katto* (roof).
+vs: kato | loss, crop failure | katto | roof, ceiling
+options: kato; katto
+lang: en
+
+# katto | katto | word | noun | A1.3 | roof, ceiling
+nuance: Minimal pair with *kato* (loss). Finnish uses *katto* for both the outside roof and the inside ceiling.
+forms: genitive = katon; partitive = kattoa; illative = kattoon; gradation = tt : t
+ex: Huoneen katto maalattiin valkoiseksi. | Huoneen katto maalattiin valkoseksi. | The ceiling of the room was painted white.
+> listen | Which word is it? | katto
+rule: Long *tt* separates *katto* (roof) from single *t* in *kato* (loss).
+vs: katto | roof, ceiling | kato | loss, crop failure
+options: kato; katto
+lang: en
+
+# lupa | lupa | word | noun | A2.1 | permission, permit, licence
+nuance: Notice how *lupa* (noun, short *a*) contrasts with *lupaa* (3rd person present of *luvata*, long *aa*).
+forms: genitive = luvan; partitive = lupaa; illative = lupaan; gradation = p : v
+ex: Oleskelulupa piti uusia ajoissa. | Oleskelulupa piti uusia ajoissa. | The residence permit had to be renewed in time.
+> listen | Which word is it? | lupa
+rule: Short final *a* is the noun *lupa* (permission); long *aa* is *lupaa* (promises / partitive).
+vs: lupa | permission | tupa | main farmhouse room
+options: lupa; tupa; kasa
+lang: en
+
+# tupa | tupa | word | noun | B1.1 | main room of a farmhouse; cottage
+nuance: Appears in everyday compounds like *pyykkitupa* (laundry room) and *tupakeittiö* (open-plan kitchen-living room).
+forms: genitive = tuvan; partitive = tupaa; illative = tupaan; gradation = p : v
+ex: Vanha tupa lämpeni takkatulella. | Vanha tupa lämpeni takkatulella. | The old farmhouse room warmed up with a log fire.
+> listen | Which word is it? | tupa
+rule: *Tupa* has short *u* and short *p*, contrasting with *lupa* (permission).
+vs: tupa | farmhouse room | lupa | permission
+options: tupa; lupa; tapa
+lang: en
+
+# kasa | kasa | word | noun | A2.2 | pile, heap
+nuance: Minimal pair with *kassa* (checkout, till). Used literally (*lumikasa*, snow pile) and informally (*kasa töitä*, a pile of work).
+forms: genitive = kasan; partitive = kasaa; illative = kasaan
+ex: Pöydällä oli korkea kasa kirjoja. | Pöydällä oli korkee kasa kirjoja. | There was a tall pile of books on the table.
+> listen | Which word is it? | kasa
+rule: Short *s* makes *kasa* (pile); long *ss* makes *kassa* (checkout).
+vs: kasa | pile, heap | kassa | checkout, till
+options: kasa; kassa
+lang: en
+
+# takka | takka | word | noun | A2.1 | fireplace, hearth
+nuance: Contrasts cleanly with *takki* (coat) and the prefix ‘taka-’ (back). Held *kk* weakens to *k* in *takassa*.
+forms: genitive = takan; partitive = takkaa; illative = takkaan; gradation = kk : k
+ex: Mökin takka lämmittää koko huoneen. | Mökin takka lämmittää koko huoneen. | The cottage fireplace heats the whole room.
+> listen | Which word is it? | takka
+rule: Held *kk* and final *a* give *takka* (fireplace), distinct from *takki* (coat).
+vs: takka | fireplace | takki | coat
+options: takka; takki; kasa
+lang: en
+
+# haku | haku | word | noun | A2.2 | search; application round
+nuance: Minimal pair with *hakku* (pickaxe). Very common in *yhteishaku* (joint university application) and *työnhaku* (job search).
+forms: genitive = haun; partitive = hakua; illative = hakuun; gradation = k : –
+ex: Yliopistojen yhteishaku alkaa maaliskuussa. | Yliopistojen yhteishaku alkaa maaliskuussa. | The joint application to universities starts in March.
+> listen | Which word is it? | haku
+rule: Short *k* makes *haku* (search, application); long *kk* makes *hakku* (pickaxe).
+vs: haku | search, application | hakku | pickaxe
+options: haku; hakku
+lang: en
+
+# hakku | hakku | word | noun | B1.2 | pickaxe
+nuance: Minimal pair with *haku* (search). Gradates *kk : k* in inflected stems (*hakun*), whereas *haku* drops *k* (*haun*).
+forms: genitive = hakun; partitive = hakkua; illative = hakkuun; gradation = kk : k
+ex: Jään rikkomiseen tarvittiin hakku. | Jään rikkomiseen tarvittiin hakku. | A pickaxe was needed to break the ice.
+> listen | Which word is it? | hakku
+rule: Held *kk* marks *hakku* (pickaxe) against single *k* in *haku* (search).
+vs: hakku | pickaxe | haku | search
+options: haku; hakku
+lang: en
+
+# puro | puro | word | noun | A2.2 | brook, stream
+nuance: Minimal pair with *puuro* (porridge). Short *u* in the first syllable keeps the two words completely separate.
+forms: genitive = puron; partitive = puroa; illative = puroon
+ex: Metsän läpi virtasi kirkas puro. | Metsän läpi virtas kirkas puro. | A clear brook flowed through the forest.
+> listen | Which word is it? | puro
+rule: Short *u* gives *puro* (brook); long *uu* gives *puuro* (porridge).
+vs: puro | brook, stream | puuro | porridge
+options: puro; puuro
+lang: en
+
+# kuru | kuru | word | noun | B1.2 | gorge, ravine
+nuance: Minimal pair with *kura* (mud) and *kuura* (hoarfrost). Well known in Lapland hiking routes (such as Korouoman kuru).
+forms: genitive = kurun; partitive = kurua; illative = kuruun
+ex: Polku laskeutui syvään kuruun. | Polku laskeutu syvään kuruun. | The trail descended into a deep gorge.
+> listen | Which word is it? | kuru
+rule: Final *u* makes *kuru* (gorge), distinct from *kura* (mud) and *puro* (brook).
+vs: kuru | gorge, ravine | puro | brook, stream
+options: kuru; puro; kura
+lang: en
+
+# savu | savu | word | noun | A2.2 | smoke
+nuance: Contrasts with *saavu* (imperative/negative of *saapua*, to arrive). Short *a* versus long *aa*.
+forms: genitive = savun; partitive = savua; illative = savuun
+ex: Savusaunan tuoksu tuntui pihalla asti. | Savusaunan tuoksu tuntu pihalla asti. | The scent of the smoke sauna reached all the way to the yard.
+> listen | Which word is it? | savu
+rule: Short *a* makes *savu* (smoke), distinct from long *aa* in *saavu* (arrive).
+vs: savu | smoke | sade | rain
+options: savu; sade; sumu
+lang: en
+
+# valta | valta | word | noun | B1.1 | power, authority
+nuance: Used in politics and idioms (*valtaosa*, vast majority; *valtatie*, highway). Gradates *lt : ll* (*vallan*).
+forms: genitive = vallan; partitive = valtaa; illative = valtaan; gradation = lt : ll
+ex: Eduskunta käyttää Suomessa lainsäädäntövaltaa. | Eduskunta käyttää Suomessa lainsäädäntövaltaa. | Parliament exercises legislative power in Finland.
+> listen | Which word is it? | valta
+rule: Short final *a* is the nominative *valta* (power); long *aa* is the partitive *valtaa*.
+vs: valta | power | kanta | stance, view
+options: valta; kanta; ranta
+lang: en
+
+# kanta | kanta | word | noun | B1.2 | stance, viewpoint; heel; base; population (of animals)
+nuance: Common in formal and everyday phrases such as *ottaa kantaa* (to take a stand) and *tietokanta* (database).
+forms: genitive = kannan; partitive = kantaa; illative = kantaan; gradation = nt : nn
+ex: En osaa vielä ottaa kantaa tähän asiaan. | Mä en osaa vielä ottaa kantaa tähän asiaan. | I cannot take a stand on this matter yet.
+> listen | Which word is it? | kanta
+rule: *Kanta* (stance, base) contrasts with *ranta* (shore) and *valta* (power).
+vs: kanta | stance, base | ranta | shore
+options: kanta; ranta; valta
+lang: en
+
+# lakki | lakki | word | noun | A2.1 | cap, hat (especially peaked cap or graduation cap)
+nuance: Minimal pair with *laki* (law; summit). *Ylioppilaslakki* is the white Finnish high-school graduation cap worn on May Day.
+forms: genitive = lakin; partitive = lakkia; illative = lakkiin; gradation = kk : k
+ex: Vappuna moni laittaa ylioppilaslakin päähän. | ~ Vappuna moni laittaa lakin päähän. | On May Day many people put on their graduation cap.
+> listen | Which word is it? | lakki
+rule: Long *kk* gives *lakki* (cap); single *k* gives *laki* (law).
+vs: lakki | cap | laki | law
+options: laki; lakki
+lang: en
+
+# kumi | kumi | word | noun | A2.1 | rubber; eraser
+nuance: Minimal pair with *kummi* (godparent). Also heard in *kumisaapas* (rubber boot) and *pyyhekumi* (eraser).
+forms: genitive = kumin; partitive = kumia; illative = kumiin
+ex: Polkupyörän kumi meni rikki. | ~ Pyörän kumi meni rikki. | The bicycle tyre punctured.
+> listen | Which word is it? | kumi
+rule: Short *m* marks *kumi* (rubber) against held *mm* in *kummi* (godparent).
+vs: kumi | rubber, eraser | kummi | godparent
+options: kumi; kummi
+lang: en
+
+# kummi | kummi | word | noun | A2.2 | godparent
+nuance: Minimal pair with *kumi* (rubber). Very common in family talk (*kummitäti*, *kummisetä*, *kummilapsi*).
+forms: genitive = kummin; partitive = kummia; illative = kummiin
+ex: Kummi toi lapselle syntymäpäivälahjan. | Kummi toi lapselle syntymäpäivälahjan. | The godparent brought the child a birthday present.
+> listen | Which word is it? | kummi
+rule: Held *mm* gives *kummi* (godparent); short *m* gives *kumi* (rubber).
+vs: kummi | godparent | kumi | rubber, eraser
+options: kumi; kummi
+lang: en
+
+# tiili | tiili | word | noun | B1.1 | brick
+nuance: Minimal pair with *tili* (account). Tampere’s old Finlayson and Tampella factories are famous for their red-brick (*punatiili*) walls.
+forms: genitive = tiilen; partitive = tiiltä; illative = tiileen
+ex: Tampereen vanhat tehtaat rakennettiin punaisesta tiilestä. | Tampereen vanhat tehtaat rakennettiin punasesta tiilestä. | Tampere’s old factories were built of red brick.
+> listen | Which word is it? | tiili
+rule: Long *ii* separates *tiili* (brick) from short *i* in *tili* (account).
+vs: tiili | brick | tili | account
+options: tili; tiili
+lang: en

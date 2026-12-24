@@ -1,0 +1,259 @@
+key: fi.pack.transport
+prefix: fi.transport
+read: yes
+
+# matkalippu | matkalippu | word | noun | A2.1 | travel ticket
+nuance: A general ticket for bus, tram, or train. In Tampere public transport, Nysse tickets work on both buses and trams.
+forms: genitive = matkalipun; partitive = matkalippua; illative = matkalippuun; gradation = pp : p
+ex: Ostin matkalipun puhelimen sovelluksella. | Mä ostin matkalipun puhelimen sovelluksella. | I bought a travel ticket with the phone app.
+> typed | Ostin ___ sovelluksella. | matkalipun | matkalippu
+no: matkalippun = *pp* weakens to *p* before *-n*: *matkalipun*.
+ex: Ostin matkalipun sovelluksella. | Mä ostin matkalipun sovelluksella. | I bought a travel ticket with the app.
+> listen | Which word is it? | matkalippu
+rule: *Matka* (trip) + *lippu* (ticket).
+vs: matkalippu | travel ticket | arkilippu | weekday ticket
+options: matkalippu; arkilippu; reittiopas
+lang: en
+
+# opiskelija-alennus | opiskelija-alennus | word | noun | A2.2 | student discount
+nuance: Note the hyphen between two identical vowels (‘a-a’) at the compound boundary. Available on VR trains and Nysse passes with a student card.
+forms: genitive = opiskelija-alennuksen; partitive = opiskelija-alennusta; illative = opiskelija-alennukseen
+ex: Saako tällä kortilla opiskelija-alennusta? | Saaks tällä kortilla opiskelija-alennusta? | Can you get a student discount with this card?
+> typed | Saako tällä kortilla ___? | opiskelija-alennusta | opiskelija-alennus
+no: opiskelijaalennusta = When a compound meets two identical vowels, Finnish puts a hyphen between them: *opiskelija-alennusta*.
+> listen | Which word is it? | opiskelija-alennus
+rule: Identical vowels across a compound join take a hyphen: *opiskelija-alennus*.
+vs: opiskelija-alennus | student discount | matkalippu | travel ticket
+options: opiskelija-alennus; matkalippu; vaihtoyhteys
+lang: en
+
+# lahijuna | lähijuna | word | noun | A2.1 | commuter train, local train
+nuance: Short-distance regional trains such as the M and R lines linking Tampere with Nokia, Lempäälä, and Toijala.
+forms: genitive = lähijunan; partitive = lähijunaa; illative = lähijunaan
+ex: Lähijuna Nokiaan lähtee raiteelta kolme. | Lähijuna Nokiaan lähtee raiteelta kolme. | The local train to Nokia leaves from track three.
+> typed | Menin ___ Lempäälään. | lähijunalla | lähijuna
+no: lähijunassa = Travelling by a vehicle uses *-lla*: *lähijunalla*.
+ex: Menin lähijunalla Lempäälään. | Mä menin lähijunalla Lempäälään. | I went to Lempäälä by commuter train.
+> listen | Which word is it? | lähijuna
+rule: *Lähi* (nearby, local) + *juna* (train).
+vs: lähijuna | commuter train | kaukojuna | long-distance train
+options: lähijuna; kaukojuna; linja-auto
+lang: en
+
+# kaukojuna | kaukojuna | word | noun | A2.2 | long-distance train
+nuance: InterCity and Pendolino trains between Finnish cities, where you usually reserve a seat.
+forms: genitive = kaukojunan; partitive = kaukojunaa; illative = kaukojunaan
+ex: Kaukojuna Helsinkiin kestää alle kaksi tuntia. | Kaukojuna Helsinkiin kestää alle kaks tuntia. | The long-distance train to Helsinki takes under two hours.
+> typed | Varasin paikan ___. | kaukojunasta | kaukojuna
+no: kaukojunassa = Reserving a seat from a train uses *-sta* in Finnish: *varasin paikan kaukojunasta*.
+ex: Varasin paikan kaukojunasta. | Mä varasin paikan kaukojunasta. | I reserved a seat on the long-distance train.
+> listen | Which word is it? | kaukojuna
+rule: *Kauko* (long-distance) + *juna* (train).
+vs: kaukojuna | long-distance train | lähijuna | commuter train
+options: kaukojuna; lähijuna; linja-auto
+lang: en
+
+# linja-auto | linja-auto | word | noun | A2.1 | bus, coach (official)
+nuance: The formal and sign-board word for a bus, especially intercity coaches (*linja-autoasema*). Hyphenated because two *a* vowels meet.
+forms: genitive = linja-auton; partitive = linja-autoa; illative = linja-autoon
+ex: Linja-auto pysähtyi torin laidalla. | ~ Bussi pysähty torin laidalla. | The bus stopped at the edge of the market square.
+> typed | Matkustimme ___ Jyväskylään. | linja-autolla | linja-auto
+no: linjaautolla = Remember the hyphen between identical vowels: *linja-autolla*.
+ex: Matkustimme linja-autolla Jyväskylään. | ~ Me matkustettiin bussilla Jyväskylään. | We travelled to Jyväskylä by coach.
+> listen | Which word is it? | linja-auto
+rule: *Linja-auto* is the formal word for *bussi* and appears on station signs.
+vs: linja-auto | bus, coach | lähijuna | commuter train
+options: linja-auto; lähijuna; polkupyörä
+lang: en
+
+# polkupyora | polkupyörä | word | noun | A2.1 | bicycle (full word)
+nuance: Literally ‘pedal wheel’. Everyday speech uses *pyörä* or *fillari*, while rules and signs write *polkupyörä*.
+forms: genitive = polkupyörän; partitive = polkupyörää; illative = polkupyörään
+ex: Polkupyörän valon pitää toimia pimeällä. | ~ Pyörän valon pitää toimia pimeällä. | A bicycle light has to work in the dark.
+> typed | Korjasin ___ renkaan itse. | polkupyörän | polkupyörä
+no: polkupyörää = Possessive modifier (‘the bicycle’s tyre’) takes the genitive *polkupyörän*.
+ex: Korjasin polkupyörän renkaan itse. | ~ Mä korjasin pyörän renkaan itte. | I repaired the bicycle tyre myself.
+> listen | Which word is it? | polkupyörä
+rule: *Polku* (pedal) + *pyörä* (wheel).
+vs: polkupyörä | bicycle | potkulauta | scooter
+options: polkupyörä; potkulauta; kävelytie
+lang: en
+
+# potkulauta | potkulauta | word | noun | A2.2 | scooter, kick scooter
+nuance: Electric rental scooters on city streets are *sähköpotkulauta*. Gradates *t : d* in inflected forms.
+forms: genitive = potkulaudan; partitive = potkulautaa; illative = potkulautaan; gradation = t : d
+ex: Jätä potkulauta siististi tien reunaan. | Jätä potkulauta siististi tien reunaan. | Leave the scooter neatly at the edge of the path.
+> typed | Ajoin ___ asemalle. | potkulaudalla | potkulauta
+no: potkulautalla = *t* weakens to *d* before *-lla*: *potkulaudalla*.
+ex: Ajoin potkulaudalla asemalle. | Mä ajoin potkulaudalla asemalle. | I rode a scooter to the station.
+> listen | Which word is it? | potkulauta
+rule: *Potku* (kick) + *lauta* (board).
+vs: potkulauta | scooter | polkupyörä | bicycle
+options: potkulauta; polkupyörä; jalkakäytävä
+lang: en
+
+# kavelytie | kävelytie | word | noun | A2.1 | footpath, walkway
+nuance: A path for pedestrians, often separated from cars in Finnish suburbs and parks.
+forms: genitive = kävelytien; partitive = kävelytietä; illative = kävelytielle
+ex: Kävelytie kulkee järven rantaa pitkin. | Kävelytie kulkee järven rantaa pitkin. | The footpath runs along the lakeshore.
+> typed | Kävelimme rauhallista ___ pitkin. | kävelytietä | kävelytie
+no: kävelytieä = *Tie* is a monosyllabic stem that takes *-tä* in the partitive: *kävelytietä*.
+ex: Kävelimme rauhallista kävelytietä pitkin. | Me käveltiin rauhallista kävelytietä pitkin. | We walked along a quiet footpath.
+> listen | Which word is it? | kävelytie
+rule: *Kävely* (walking) + *tie* (path, road).
+vs: kävelytie | footpath | jalkakäytävä | pavement
+options: kävelytie; jalkakäytävä; alikulkutunneli
+lang: en
+
+# jalkakaytava | jalkakäytävä | word | noun | A2.2 | pavement, sidewalk
+nuance: The pedestrian strip along a street. Cycling is normally forbidden on a *jalkakäytävä* for adults.
+forms: genitive = jalkakäytävän; partitive = jalkakäytävää; illative = jalkakäytävälle
+ex: Jalkakäytävä on tänään erittäin liukas. | ~ Jalkakäytävä on tänään tosi liukas. | The pavement is very slippery today.
+> flip | Älä pyöräile jalkakäytävällä. | Do not cycle on the pavement.
+ex: Älä pyöräile jalkakäytävällä. | Älä pyöräile jalkakäytävällä. | Do not cycle on the pavement.
+> listen | Which word is it? | jalkakäytävä
+rule: *Jalka* (foot) + *käytävä* (corridor or walkway).
+vs: jalkakäytävä | pavement | kävelytie | footpath
+options: jalkakäytävä; kävelytie; ylikulku
+lang: en
+
+# alikulkutunneli | alikulkutunneli | word | noun | B1.1 | underpass, pedestrian subway
+nuance: Very common at railway stations and busy ring roads in Finland; *ali* means ‘under’.
+forms: genitive = alikulkutunnelin; partitive = alikulkutunnelia; illative = alikulkutunneliin
+ex: Raiteelle kaksi pääsee alikulkutunnelin kautta. | Raiteelle kaks pääsee alikulkutunnelin kautta. | You reach track two via the underpass.
+> typed | Raiteelle kaksi pääsee ___ kautta. | alikulkutunnelin | alikulkutunneli
+no: alikulkutunneli = The postposition *kautta* requires the genitive *alikulkutunnelin*.
+> listen | Which word is it? | alikulkutunneli
+rule: *Ali* (under) + *kulku* (passage) + *tunneli* (tunnel).
+vs: alikulkutunneli | underpass | ylikulku | overpass
+options: alikulkutunneli; ylikulku; kävelytie
+lang: en
+
+# ylikulku | ylikulku | word | noun | B1.1 | overpass, footbridge
+nuance: Contrasts directly with *alikulku* (underpass). *Yli* means ‘over’.
+forms: genitive = ylikulun; partitive = ylikulkua; illative = ylikulkuun; gradation = k : –
+ex: Kävele ylikulun yli toiselle puolelle. | Kävele ylikulun yli toiselle puolelle. | Walk across the overpass to the other side.
+> typed | Kävele ___ yli toiselle puolelle. | ylikulun | ylikulku
+no: ylikulkun = *lk* weakens to *l* in a closed syllable: *ylikulun*.
+> listen | Which word is it? | ylikulku
+rule: *Yli* (over) + *kulku* (passage) contrasts with *ali* (under).
+vs: ylikulku | overpass | alikulkutunneli | underpass
+options: ylikulku; alikulkutunneli; jalkakäytävä
+lang: en
+
+# pysakointialue | pysäköintialue | word | noun | A2.2 | car park, parking area
+nuance: Marked with the blue *P* sign. In everyday speech often *parkkipaikka*.
+forms: genitive = pysäköintialueen; partitive = pysäköintialuetta; illative = pysäköintialueelle
+ex: Pysäköintialue on talon takana. | ~ Parkkipaikka on talon takana. | The parking area is behind the building.
+> typed | Jätin auton ___ reunalle. | pysäköintialueen | pysäköintialue
+no: pysäköintialuen = *Alue* is a *-e* noun, so its stem has a long *-ee-*: *pysäköintialueen*.
+ex: Jätin auton pysäköintialueen reunalle. | ~ Mä jätin auton parkkipaikan reunalle. | I left the car at the edge of the parking area.
+> listen | Which word is it? | pysäköintialue
+rule: *Pysäköinti* (parking) + *alue* (area).
+vs: pysäköintialue | parking area | pysäköintikiekko | parking disc
+options: pysäköintialue; pysäköintikiekko; taksitolppa
+lang: en
+
+# pysakointikiekko | pysäköintikiekko | word | noun | B1.1 | parking disc
+nuance: Required behind the windscreen wherever a Finnish parking sign shows a clock symbol; set it to the next half-hour.
+forms: genitive = pysäköintikiekon; partitive = pysäköintikiekkoa; illative = pysäköintikiekkoon; gradation = kk : k
+ex: Muista laittaa pysäköintikiekko näkyville. | ~ Muista laittaa parkkikiekko näkyville. | Remember to put the parking disc on display.
+> typed | Laitoin ___ näkyville tuulilasiin. | pysäköintikiekon | pysäköintikiekko
+no: pysäköintikiekkon = *kk* weakens to *k* before *-n*: *pysäköintikiekon*.
+ex: Laitoin pysäköintikiekon näkyville tuulilasiin. | ~ Mä laitoin parkkikiekon näkyville tuulilasiin. | I placed the parking disc visibly on the windscreen.
+> listen | Which word is it? | pysäköintikiekko
+rule: *Kiekko* is a disc or puck; *pysäköintikiekko* is a windscreen parking disc.
+vs: pysäköintikiekko | parking disc | pysäköintialue | parking area
+options: pysäköintikiekko; pysäköintialue; matkalippu
+lang: en
+
+# taksitolppa | taksitolppa | word | noun | A2.2 | taxi rank, taxi stand
+nuance: Literally ‘taxi post’, named after the roadside post where taxis queue outside stations and squares.
+forms: genitive = taksitolpan; partitive = taksitolppaa; illative = taksitolpalle; gradation = pp : p
+ex: Taksitolppa on aivan aseman edessä. | Taksitolppa on ihan aseman edessä. | The taxi rank is right in front of the station.
+> typed | Odotimme autoa ___. | taksitolpalla | taksitolppa
+no: taksitolppalla = *pp* weakens to *p* before *-lla*: *taksitolpalla*.
+ex: Odotimme autoa taksitolpalla. | Me odotettiin autoa taksitolpalla. | We waited for a car at the taxi rank.
+> listen | Which word is it? | taksitolppa
+rule: *Taksi* (taxi) + *tolppa* (post) means a taxi rank.
+vs: taksitolppa | taxi rank | lähtöasema | departure station
+options: taksitolppa; lähtöasema; määränpää
+lang: en
+
+# lahtoasema | lähtöasema | word | noun | B1.1 | departure station
+nuance: Used on ticket machines and journey planners alongside *määränpää* (destination).
+forms: genitive = lähtöaseman; partitive = lähtöasemaa; illative = lähtöasemalle
+ex: Valitse ensin lähtöasema ja sitten määränpää. | Valitse eka lähtöasema ja sit määränpää. | Choose the departure station first and then the destination.
+> typed | Juna lähti ___ ajallaan. | lähtöasemalta | lähtöasema
+no: lähtöasemasta = Stations use the outer cases (*asemalla*, *asemalta*, *asemalle*).
+ex: Juna lähti lähtöasemalta ajallaan. | Juna lähti lähtöasemalta ajallaan. | The train left the departure station on time.
+> listen | Which word is it? | lähtöasema
+rule: *Lähtö* (departure) + *asema* (station).
+vs: lähtöasema | departure station | määränpää | destination
+options: lähtöasema; määränpää; vaihtoyhteys
+lang: en
+
+# maaranpaa | määränpää | word | noun | B1.1 | destination
+nuance: Literally ‘the end of the aim’. Works for physical travel and also figuratively for goals.
+forms: genitive = määränpään; partitive = määränpäätä; illative = määränpäähän
+ex: Saavuimme määränpäähän myöhään illalla. | Me saavuttiin määränpäähän myöhään illalla. | We arrived at our destination late in the evening.
+> typed | Saavuimme ___ myöhään illalla. | määränpäähän | määränpää
+no: määränpäälle = *Pää* takes the illative *-hän* after a long vowel: *määränpäähän*.
+is: sisatulento
+> listen | Which word is it? | määränpää
+rule: *Pää* (end) takes the *-hVn* illative: *määränpäähän*.
+vs: määränpää | destination | lähtöasema | departure station
+options: määränpää; lähtöasema; reittiopas
+lang: en
+
+# vaihtoyhteys | vaihtoyhteys | word | noun | B1.2 | connecting service, transfer connection
+nuance: Shown in timetable apps when a journey requires changing from one bus, tram, or train to another.
+forms: genitive = vaihtoyhteyden; partitive = vaihtoyhteyttä; illative = vaihtoyhteyteen
+ex: Vaihtoyhteys lähtee kymmenen minuutin kuluttua. | Vaihtoyhteys lähtee kymmenen minuutin päästä. | The connecting service leaves in ten minutes.
+> typed | Ehdimme juuri ___. | vaihtoyhteyteen | vaihtoyhteys
+no: vaihtoyhteykseen = *Yhteys* is a *-ys/-yde-* noun, so its illative is *vaihtoyhteyteen*.
+ex: Ehdimme juuri vaihtoyhteyteen. | Me ehdittiin just vaihtoyhteyteen. | We just caught the connecting service.
+> listen | Which word is it? | vaihtoyhteys
+rule: *Vaihto* (transfer) + *yhteys* (connection).
+vs: vaihtoyhteys | transfer connection | reittiopas | journey planner
+options: vaihtoyhteys; reittiopas; yövuoro
+lang: en
+
+# reittiopas | reittiopas | word | noun | A2.2 | journey planner, route guide
+nuance: The name of the public-transport route planner in Tampere (Nysse Reittiopas) and Helsinki (HSL Reittiopas).
+forms: genitive = reittioppaan; partitive = reittiopasta; illative = reittioppaaseen; gradation = p : pp
+ex: Katsoin seuraavan bussin reittioppaasta. | Mä katoin seuraavan bussin reittioppaasta. | I checked the next bus in the journey planner.
+> typed | Katsoin aikataulun ___. | reittioppaasta | reittiopas
+no: reittiopasta = *Opas* has reverse gradation (*p : pp*) and long *-aa-*: *reittioppaasta*.
+ex: Katsoin aikataulun reittioppaasta. | Mä katoin aikataulun reittioppaasta. | I checked the timetable in the journey planner.
+> listen | Which word is it? | reittiopas
+rule: *Opas* (guide) doubles *p* in inflected stems: *reittiopas* -> *reittioppaasta*.
+vs: reittiopas | journey planner | vaihtoyhteys | transfer connection
+options: reittiopas; vaihtoyhteys; matkalippu
+lang: en
+
+# arkilippu | arkilippu | word | noun | B1.1 | weekday ticket
+nuance: *Arki* means weekday (Monday to Friday, non-holiday). Contrasts with weekend or night fares.
+forms: genitive = arkilipun; partitive = arkilippua; illative = arkilippuun; gradation = pp : p
+ex: Arkilippu on voimassa maanantaista perjantaihin. | Arkilippu on voimassa maanantaista perjantaihin. | The weekday ticket is valid from Monday to Friday.
+> typed | Ostin ___ työmatkoja varten. | arkilipun | arkilippu
+no: arkilippun = *pp* weakens to *p* before *-n*: *arkilipun*.
+ex: Ostin arkilipun työmatkoja varten. | Mä ostin arkilipun työmatkoja varten. | I bought a weekday ticket for commuting.
+> listen | Which word is it? | arkilippu
+rule: *Arki* (weekday) + *lippu* (ticket).
+vs: arkilippu | weekday ticket | yövuoro | night service
+options: arkilippu; yövuoro; matkalippu
+lang: en
+
+# yovuoro | yövuoro | word | noun | A2.2 | night bus service; night shift
+nuance: Used for both late-night public transport departures (*bussin yövuoro*) and overnight work shifts.
+forms: genitive = yövuoron; partitive = yövuoroa; illative = yövuoroon
+ex: Viimeinen yövuoro lähtee keskustasta kahdelta. | - | The last night bus leaves the centre at two.
+> typed | Menin kotiin ___. | yövuorolla | yövuoro
+no: yövuorossa = Travelling on a night service uses *-lla*: *yövuorolla*.
+ex: Menin kotiin yövuorolla. | Mä menin kotiin yövuorolla. | I went home on the night bus.
+> listen | Which word is it? | yövuoro
+rule: *Yö* (night) + *vuoro* (service turn or shift).
+vs: yövuoro | night service | arkilippu | weekday ticket
+options: yövuoro; arkilippu; vaihtoyhteys
+lang: en

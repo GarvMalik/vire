@@ -778,6 +778,137 @@
       "doubt": null
     },
     {
+      "key": "fi.work.luento",
+      "kind": "word",
+      "lemma": "luento",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "lecture",
+      "detail": {
+        "nuance": "University teaching is divided into *luennot* (lectures), *harjoitukset* (tutorials), and *seminaarit* (seminars).",
+        "spoken": "luento",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "luennon"
+          },
+          {
+            "label": "partitive",
+            "form": "luentoa"
+          },
+          {
+            "label": "illative",
+            "form": "luentoon"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Luento alkaa kello kymmenen päärakennuksessa.",
+            "spoken": "Luento alkaa kymmeneltä päärakennuksessa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The lecture starts at ten in the main building."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Olin aamulla mielenkiintoisella ___.",
+            "cue": "luento",
+            "gloss": "I attended an interesting lecture in the morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luennolla",
+            "accept": [
+              "luennolla"
+            ],
+            "reject": [
+              {
+                "text": "luentolla",
+                "reason": "*nt* weakens to *nn* before *-lla*: *luennolla*."
+              }
+            ],
+            "lemma": "luento",
+            "features": {
+              "SIJAMUOTO": "ulkoolento",
+              "NUMBER": "singular"
+            },
+            "form": "*luento*, adessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olin aamulla mielenkiintoisella luennolla.",
+                "spoken": "Mä olin aamulla mielenkiintosella luennolla.",
+                "regional": null,
+                "gloss": "I attended an interesting lecture in the morning."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "luento",
+              "seminaari",
+              "lukukausi"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "luento",
+            "accept": [
+              "luento"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Attending a lecture uses the outer case *-lla*: *luennolla*.",
+              "contrast": {
+                "a": "luento",
+                "aGloss": "lecture",
+                "b": "seminaari",
+                "bGloss": "seminar"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luento alkaa kello kymmenen päärakennuksessa.",
+                "spoken": "Luento alkaa kymmeneltä päärakennuksessa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The lecture starts at ten in the main building."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.work.kokous",
       "kind": "word",
       "lemma": "kokous",
@@ -2206,6 +2337,509 @@
                 "spoken": null,
                 "regional": null,
                 "gloss": "Thanks in advance for your help."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.opintopiste",
+      "kind": "word",
+      "lemma": "opintopiste",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "study credit (ECTS)",
+      "detail": {
+        "nuance": "Abbreviated ‘op’ in Finnish university course catalogues. One full-time academic year is normally 60 *opintopistettä*.",
+        "spoken": "opintopiste",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "opintopisteen"
+          },
+          {
+            "label": "partitive",
+            "form": "opintopistettä"
+          },
+          {
+            "label": "illative",
+            "form": "opintopisteeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tämä kurssi on viisi opintopistettä.",
+            "spoken": "Tää kurssi on viis opintopistettä.",
+            "regional": null,
+            "gloss": "This course is worth five credits."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Suoritin tänä syksynä kolmekymmentä ___.",
+            "cue": "opintopiste",
+            "gloss": "I completed thirty credits this autumn."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintopistettä",
+            "accept": [
+              "opintopistettä"
+            ],
+            "reject": [
+              {
+                "text": "opintopisteä",
+                "reason": "*Piste* is a *-e* noun, so its partitive ends in *-ttä*: *opintopistettä*."
+              }
+            ],
+            "lemma": "opintopiste",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*opintopiste*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Suoritin tänä syksynä kolmekymmentä opintopistettä.",
+                "spoken": "Mä suoritin tänä syksynä kolkyt opintopistettä.",
+                "regional": null,
+                "gloss": "I completed thirty credits this autumn."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "opintopiste",
+              "opintosuoritus",
+              "opintolaina"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintopiste",
+            "accept": [
+              "opintopiste"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "‘Opinto’ (study) + *piste* (point, credit).",
+              "contrast": {
+                "a": "opintopiste",
+                "aGloss": "study credit",
+                "b": "opintosuoritus",
+                "bGloss": "course credit record"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä kurssi on viisi opintopistettä.",
+                "spoken": "Tää kurssi on viis opintopistettä.",
+                "regional": null,
+                "gloss": "This course is worth five credits."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.lukuvuosi",
+      "kind": "word",
+      "lemma": "lukuvuosi",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "academic year",
+      "detail": {
+        "nuance": "Runs from August or September to May in Finnish universities and consists of two terms (*lukukausi*).",
+        "spoken": "lukuvuosi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lukuvuoden"
+          },
+          {
+            "label": "partitive",
+            "form": "lukuvuotta"
+          },
+          {
+            "label": "illative",
+            "form": "lukuvuoteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Uusi lukuvuosi alkaa syyskuun alussa.",
+            "spoken": "Uus lukuvuosi alkaa syyskuun alussa.",
+            "regional": null,
+            "gloss": "The new academic year starts at the beginning of September."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ilmoittauduin läsnä olevaksi koko ___.",
+            "cue": "lukuvuosi",
+            "gloss": "I enrolled as attending for the whole academic year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukuvuodeksi",
+            "accept": [
+              "lukuvuodeksi"
+            ],
+            "reject": [
+              {
+                "text": "lukuvuosiksi",
+                "reason": "*Vuosi* uses the *-vuode-* stem before *-ksi*: *lukuvuodeksi*."
+              }
+            ],
+            "lemma": "lukuvuosi",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*lukuvuosi*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmoittauduin läsnä olevaksi koko lukuvuodeksi.",
+                "spoken": "Mä ilmottauduin läsnä olevaksi koko lukuvuodeksi.",
+                "regional": null,
+                "gloss": "I enrolled as attending for the whole academic year."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "lukuvuosi",
+              "lukukausi",
+              "palautuspäivä"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukuvuosi",
+            "accept": [
+              "lukuvuosi"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Luku* (reading, study) + *vuosi* (year).",
+              "contrast": {
+                "a": "lukuvuosi",
+                "aGloss": "academic year",
+                "b": "lukukausi",
+                "bGloss": "academic term"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Uusi lukuvuosi alkaa syyskuun alussa.",
+                "spoken": "Uus lukuvuosi alkaa syyskuun alussa.",
+                "regional": null,
+                "gloss": "The new academic year starts at the beginning of September."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.lukukausi",
+      "kind": "word",
+      "lemma": "lukukausi",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "academic term, semester",
+      "detail": {
+        "nuance": "Divided into *syyslukukausi* (autumn term) and *kevätlukukausi* (spring term). Declines like *vuosi* and *kausi*.",
+        "spoken": "lukukausi",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lukukauden"
+          },
+          {
+            "label": "partitive",
+            "form": "lukukautta"
+          },
+          {
+            "label": "illative",
+            "form": "lukukauteen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kevätlukukausi päättyy toukokuun lopussa.",
+            "spoken": "Kevätlukukausi loppuu toukokuun lopussa.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The spring term ends at the end of May."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opiskelen yhden ___ vaihdossa.",
+            "cue": "lukukausi",
+            "gloss": "I am studying for one term on exchange."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukukauden",
+            "accept": [
+              "lukukauden"
+            ],
+            "reject": [
+              {
+                "text": "lukukausin",
+                "reason": "*Kausi* takes the *-kaude-* stem: *lukukauden*."
+              }
+            ],
+            "lemma": "lukukausi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lukukausi*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Opiskelen yhden lukukauden vaihdossa.",
+                "spoken": "Mä opiskelen yhen lukukauden vaihdossa.",
+                "regional": null,
+                "gloss": "I am studying for one term on exchange."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "lukukausi",
+              "lukuvuosi",
+              "luento"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lukukausi",
+            "accept": [
+              "lukukausi"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lukukausi* is one term; *lukuvuosi* is the full academic year.",
+              "contrast": {
+                "a": "lukukausi",
+                "aGloss": "academic term",
+                "b": "lukuvuosi",
+                "bGloss": "academic year"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kevätlukukausi päättyy toukokuun lopussa.",
+                "spoken": "Kevätlukukausi loppuu toukokuun lopussa.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The spring term ends at the end of May."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.ilmoittautua",
+      "kind": "word",
+      "lemma": "ilmoittautua",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to register, sign up, enrol",
+      "detail": {
+        "nuance": "Used for courses, exams, events, and annual university attendance (*ilmoittautua läsnä olevaksi*). Governs the illative (*mihin*).",
+        "spoken": "ilmoittautua",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "ilmoittaudun"
+          },
+          {
+            "label": "I, past",
+            "form": "ilmoittauduin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : d"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ilmoittauduin suomen kurssille eilen.",
+            "spoken": "Mä ilmottauduin suomen kurssille eilen.",
+            "regional": null,
+            "gloss": "I signed up for the Finnish course yesterday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ kurssille viime viikolla.",
+            "cue": "ilmoittautua",
+            "gloss": "I signed up for the course last week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Ilmoittauduin",
+            "accept": [
+              "Ilmoittauduin"
+            ],
+            "reject": [
+              {
+                "text": "Ilmoittautuin",
+                "reason": "*t* weakens to *d* in the closed stem: *ilmoittauduin*."
+              }
+            ],
+            "lemma": "ilmoittautua",
+            "features": {
+              "PERSON": "1",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*ilmoittautua*, I, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Ilmoittauduin kurssille viime viikolla.",
+                "spoken": "Mä ilmottauduin kurssille viime viikolla.",
+                "regional": null,
+                "gloss": "I signed up for the course last week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ilmoittautua",
+              "väitellä",
+              "ohjaaja"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ilmoittautua",
+            "accept": [
+              "ilmoittautua"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Reflexive *-utu-* verb meaning to enrol or register oneself.",
+              "contrast": {
+                "a": "ilmoittautua",
+                "aGloss": "sign up, enrol",
+                "b": "väitellä",
+                "bGloss": "defend a thesis"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ilmoittauduin suomen kurssille eilen.",
+                "spoken": "Mä ilmottauduin suomen kurssille eilen.",
+                "regional": null,
+                "gloss": "I signed up for the Finnish course yesterday."
               }
             ]
           }
@@ -4443,6 +5077,1396 @@
       "doubt": null
     },
     {
+      "key": "fi.work.tiedekunta",
+      "kind": "word",
+      "lemma": "tiedekunta",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "university faculty",
+      "detail": {
+        "nuance": "Tampere University groups its degree programmes into faculties, such as *informaatioteknologian ja viestinnän tiedekunta*.",
+        "spoken": "tiedekunta",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "tiedekunnan"
+          },
+          {
+            "label": "partitive",
+            "form": "tiedekuntaa"
+          },
+          {
+            "label": "illative",
+            "form": "tiedekuntaan"
+          },
+          {
+            "label": "gradation",
+            "form": "nt : nn"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opiskelen kasvatustieteiden tiedekunnassa.",
+            "spoken": "Mä opiskelen kasvatustieteiden tiedekunnassa.",
+            "regional": null,
+            "gloss": "I study in the Faculty of Education."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Opiskelen kasvatustieteiden ___.",
+            "cue": "tiedekunta",
+            "gloss": "I study in the Faculty of Education."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiedekunnassa",
+            "accept": [
+              "tiedekunnassa"
+            ],
+            "reject": [
+              {
+                "text": "tiedekuntassa",
+                "reason": "*nt* weakens to *nn* before *-ssa*: *tiedekunnassa*."
+              }
+            ],
+            "lemma": "tiedekunta",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tiedekunta*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Opiskelen kasvatustieteiden tiedekunnassa.",
+                "spoken": "Mä opiskelen kasvatustieteiden tiedekunnassa.",
+                "regional": null,
+                "gloss": "I study in the Faculty of Education."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tiedekunta",
+              "tutkinto",
+              "seminaari"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiedekunta",
+            "accept": [
+              "tiedekunta"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tiede* (science) + *kunta* (body) forms *tiedekunta*.",
+              "contrast": {
+                "a": "tiedekunta",
+                "aGloss": "faculty",
+                "b": "tutkinto",
+                "bGloss": "degree"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opiskelen kasvatustieteiden tiedekunnassa.",
+                "spoken": "Mä opiskelen kasvatustieteiden tiedekunnassa.",
+                "regional": null,
+                "gloss": "I study in the Faculty of Education."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.paaaine",
+      "kind": "word",
+      "lemma": "pääaine",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "major subject",
+      "detail": {
+        "nuance": "Notice the triple *ä* cannot appear in Finnish spelling without a hyphen; standard spelling is *pääaine* (two *ä*s then *a*). Contrasts with *sivuaine*.",
+        "spoken": "pääaine",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "pääaineen"
+          },
+          {
+            "label": "partitive",
+            "form": "pääainetta"
+          },
+          {
+            "label": "illative",
+            "form": "pääaineeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minun pääaineeni on tietojenkäsittelytiede.",
+            "spoken": "Mun pääaine on tietojenkäsittelytiede.",
+            "regional": null,
+            "gloss": "My major subject is computer science."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valitsin tietojenkäsittelyn ___.",
+            "cue": "pääaine",
+            "gloss": "I chose computer science as my major."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääaineeksi",
+            "accept": [
+              "pääaineeksi"
+            ],
+            "reject": [
+              {
+                "text": "pääaineksi",
+                "reason": "*Aine* is a *-e* noun with a long *-ee-* stem: *pääaineeksi*."
+              }
+            ],
+            "lemma": "pääaine",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*pääaine*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitsin tietojenkäsittelyn pääaineeksi.",
+                "spoken": "Mä valitsin tietojenkäsittelyn pääaineeksi.",
+                "regional": null,
+                "gloss": "I chose computer science as my major."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "pääaine",
+              "sivuaine",
+              "harjoitustyö"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "pääaine",
+            "accept": [
+              "pääaine"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Pää* (main) + *aine* (subject) means your major.",
+              "contrast": {
+                "a": "pääaine",
+                "aGloss": "major subject",
+                "b": "sivuaine",
+                "bGloss": "minor subject"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun pääaineeni on tietojenkäsittelytiede.",
+                "spoken": "Mun pääaine on tietojenkäsittelytiede.",
+                "regional": null,
+                "gloss": "My major subject is computer science."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.sivuaine",
+      "kind": "word",
+      "lemma": "sivuaine",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "minor subject",
+      "detail": {
+        "nuance": "A secondary subject module alongside your major, often 25 credits (*perusopinnot*).",
+        "spoken": "sivuaine",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sivuaineen"
+          },
+          {
+            "label": "partitive",
+            "form": "sivuainetta"
+          },
+          {
+            "label": "illative",
+            "form": "sivuaineeseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valitsin psykologian sivuaineekseni.",
+            "spoken": "Mä valitsin psykologian sivuaineeksi.",
+            "regional": null,
+            "gloss": "I chose psychology as my minor subject."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valitsin psykologian ___.",
+            "cue": "sivuaine",
+            "gloss": "I chose psychology as a minor subject."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sivuaineeksi",
+            "accept": [
+              "sivuaineeksi"
+            ],
+            "reject": [
+              {
+                "text": "sivuaineksi",
+                "reason": "*Aine* is a *-e* noun with a long *-ee-* stem: *sivuaineeksi*."
+              }
+            ],
+            "lemma": "sivuaine",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*sivuaine*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valitsin psykologian sivuaineeksi.",
+                "spoken": "Mä valitsin psykologian sivuaineeksi.",
+                "regional": null,
+                "gloss": "I chose psychology as a minor subject."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "sivuaine",
+              "pääaine",
+              "luento"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sivuaine",
+            "accept": [
+              "sivuaine"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sivu* (side) + *aine* (subject) means a minor subject.",
+              "contrast": {
+                "a": "sivuaine",
+                "aGloss": "minor subject",
+                "b": "pääaine",
+                "bGloss": "major subject"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valitsin psykologian sivuaineekseni.",
+                "spoken": "Mä valitsin psykologian sivuaineeksi.",
+                "regional": null,
+                "gloss": "I chose psychology as my minor subject."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.opintolaina",
+      "kind": "word",
+      "lemma": "opintolaina",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "student loan",
+      "detail": {
+        "nuance": "Government-guaranteed student loan administered with Kela’s study support.",
+        "spoken": "opintolaina",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "opintolainan"
+          },
+          {
+            "label": "partitive",
+            "form": "opintolainaa"
+          },
+          {
+            "label": "illative",
+            "form": "opintolainaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Moni opiskelija nostaa opintolainaa syksyllä.",
+            "spoken": "Moni opiskelija nostaa opintolainaa syksyllä.",
+            "regional": null,
+            "gloss": "Many students draw a student loan in autumn."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Moni opiskelija nostaa ___ syksyllä.",
+            "cue": "opintolaina",
+            "gloss": "Many students draw a student loan in autumn."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintolainaa",
+            "accept": [
+              "opintolainaa"
+            ],
+            "reject": [
+              {
+                "text": "opintolainan",
+                "reason": "Drawing an unspecified amount of loan money takes the partitive *opintolainaa*."
+              }
+            ],
+            "lemma": "opintolaina",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*opintolaina*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Moni opiskelija nostaa opintolainaa syksyllä.",
+                "spoken": "Moni opiskelija nostaa opintolainaa syksyllä.",
+                "regional": null,
+                "gloss": "Many students draw a student loan in autumn."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "opintolaina",
+              "opintosuoritus",
+              "opintopiste"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintolaina",
+            "accept": [
+              "opintolaina"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "‘Opinto’ (study) + *laina* (loan).",
+              "contrast": {
+                "a": "opintolaina",
+                "aGloss": "student loan",
+                "b": "opintosuoritus",
+                "bGloss": "study attainment"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Moni opiskelija nostaa opintolainaa syksyllä.",
+                "spoken": "Moni opiskelija nostaa opintolainaa syksyllä.",
+                "regional": null,
+                "gloss": "Many students draw a student loan in autumn."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.kirjatentti",
+      "kind": "word",
+      "lemma": "kirjatentti",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "book exam",
+      "detail": {
+        "nuance": "A classic Finnish university assessment where you read set textbooks independently and take an exam in an EXAM room.",
+        "spoken": "kirjatentti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kirjatentin"
+          },
+          {
+            "label": "partitive",
+            "form": "kirjatenttiä"
+          },
+          {
+            "label": "illative",
+            "form": "kirjatenttiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ilmoittauduin kirjatenttiin ensi viikoksi.",
+            "spoken": "Mä ilmottauduin kirjatenttiin ens viikoksi.",
+            "regional": null,
+            "gloss": "I signed up for the book exam for next week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Luin kaksi viikkoa ___ varten.",
+            "cue": "kirjatentti",
+            "gloss": "I studied for two weeks for the book exam."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjatenttiä",
+            "accept": [
+              "kirjatenttiä"
+            ],
+            "reject": [
+              {
+                "text": "kirjatentin",
+                "reason": "The postposition *varten* requires the partitive case: *kirjatenttiä varten*."
+              }
+            ],
+            "lemma": "kirjatentti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirjatentti*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Luin kaksi viikkoa kirjatenttiä varten.",
+                "spoken": "Mä luin kaks viikkoa kirjatenttiä varten.",
+                "regional": null,
+                "gloss": "I studied for two weeks for the book exam."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kirjatentti",
+              "harjoitustyö",
+              "väitöskirja"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjatentti",
+            "accept": [
+              "kirjatentti"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kirja* (book) + *tentti* (university exam).",
+              "contrast": {
+                "a": "kirjatentti",
+                "aGloss": "book exam",
+                "b": "harjoitustyö",
+                "bGloss": "coursework assignment"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ilmoittauduin kirjatenttiin ensi viikoksi.",
+                "spoken": "Mä ilmottauduin kirjatenttiin ens viikoksi.",
+                "regional": null,
+                "gloss": "I signed up for the book exam for next week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.seminaari",
+      "kind": "word",
+      "lemma": "seminaari",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "seminar",
+      "detail": {
+        "nuance": "A small-group course where students present drafts of their thesis or papers and give peer feedback.",
+        "spoken": "seminaari",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "seminaarin"
+          },
+          {
+            "label": "partitive",
+            "form": "seminaaria"
+          },
+          {
+            "label": "illative",
+            "form": "seminaariin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Esittelen tutkimussuunnitelmani seminaarissa.",
+            "spoken": "Mä esittelen mun tutkimussuunnitelman seminaarissa.",
+            "regional": null,
+            "gloss": "I will present my research plan in the seminar."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Esittelen suunnitelmani ___.",
+            "cue": "seminaari",
+            "gloss": "I will present my plan in the seminar."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seminaarissa",
+            "accept": [
+              "seminaarissa"
+            ],
+            "reject": [
+              {
+                "text": "seminaarilla",
+                "reason": "Unlike *luennolla*, being in a seminar uses *-ssa*: *seminaarissa*."
+              }
+            ],
+            "lemma": "seminaari",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*seminaari*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Esittelen suunnitelmani seminaarissa.",
+                "spoken": "Mä esittelen mun suunnitelman seminaarissa.",
+                "regional": null,
+                "gloss": "I will present my plan in the seminar."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "seminaari",
+              "luento",
+              "tiedekunta"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "seminaari",
+            "accept": [
+              "seminaari"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *-ssa* for *seminaarissa* (in a seminar) and *-lla* for *luennolla* (at a lecture).",
+              "contrast": {
+                "a": "seminaari",
+                "aGloss": "seminar",
+                "b": "luento",
+                "bGloss": "lecture"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Esittelen tutkimussuunnitelmani seminaarissa.",
+                "spoken": "Mä esittelen mun tutkimussuunnitelman seminaarissa.",
+                "regional": null,
+                "gloss": "I will present my research plan in the seminar."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.harjoitustyo",
+      "kind": "word",
+      "lemma": "harjoitustyö",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "coursework assignment, project work",
+      "detail": {
+        "nuance": "A practical or written graded project completed during a university course, often in pairs or groups.",
+        "spoken": "harjoitustyö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "harjoitustyön"
+          },
+          {
+            "label": "partitive",
+            "form": "harjoitustyötä"
+          },
+          {
+            "label": "illative",
+            "form": "harjoitustyöhön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Palautimme harjoitustyön ennen määräaikaa.",
+            "spoken": "Me palautettiin harjoitustyö ennen määräaikaa.",
+            "regional": null,
+            "gloss": "We submitted the coursework assignment before the deadline."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Palautimme ___ ajoissa.",
+            "cue": "harjoitustyö",
+            "gloss": "We submitted the coursework assignment on time."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "harjoitustyön",
+            "accept": [
+              "harjoitustyön"
+            ],
+            "reject": [
+              {
+                "text": "harjoitustyötä",
+                "reason": "Completing and submitting the assignment takes the total object *harjoitustyön*."
+              }
+            ],
+            "lemma": "harjoitustyö",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*harjoitustyö*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Palautimme harjoitustyön ajoissa.",
+                "spoken": "Me palautettiin harjoitustyö ajoissa.",
+                "regional": null,
+                "gloss": "We submitted the coursework assignment on time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "harjoitustyö",
+              "kirjatentti",
+              "pääaine"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "harjoitustyö",
+            "accept": [
+              "harjoitustyö"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Harjoitus* (practice) + *työ* (work).",
+              "contrast": {
+                "a": "harjoitustyö",
+                "aGloss": "coursework",
+                "b": "kirjatentti",
+                "bGloss": "book exam"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Palautimme harjoitustyön ennen määräaikaa.",
+                "spoken": "Me palautettiin harjoitustyö ennen määräaikaa.",
+                "regional": null,
+                "gloss": "We submitted the coursework assignment before the deadline."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.palautuspaiva",
+      "kind": "word",
+      "lemma": "palautuspäivä",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "submission deadline, due date",
+      "detail": {
+        "nuance": "Used both for coursework due dates and for library book return dates.",
+        "spoken": "palautuspäivä",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "palautuspäivän"
+          },
+          {
+            "label": "partitive",
+            "form": "palautuspäivää"
+          },
+          {
+            "label": "illative",
+            "form": "palautuspäivään"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Esseiden palautuspäivä on ensi perjantaina.",
+            "spoken": "Esseiden palautuspäivä on ens perjantaina.",
+            "regional": null,
+            "gloss": "The submission deadline for the essays is next Friday."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Esseiden ___ siirtyi perjantaiksi.",
+            "cue": null,
+            "gloss": "The submission deadline for the essays moved to Friday."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palautuspäivä",
+            "accept": [
+              "palautuspäivä"
+            ],
+            "reject": [
+              {
+                "text": "palautuspäivän",
+                "reason": "Here *palautuspäivä* is the subject of *siirtyi*, so it stays in the nominative."
+              }
+            ],
+            "lemma": "palautuspäivä",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*palautuspäivä*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Esseiden palautuspäivä siirtyi perjantaiksi.",
+                "spoken": "Esseiden palautuspäivä siirty perjantaiksi.",
+                "regional": null,
+                "gloss": "The submission deadline for the essays moved to Friday."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "palautuspäivä",
+              "lukukausi",
+              "lukuvuosi"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palautuspäivä",
+            "accept": [
+              "palautuspäivä"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Palautus* (return, submission) + *päivä* (day).",
+              "contrast": {
+                "a": "palautuspäivä",
+                "aGloss": "due date",
+                "b": "lukukausi",
+                "bGloss": "academic term"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Esseiden palautuspäivä on ensi perjantaina.",
+                "spoken": "Esseiden palautuspäivä on ens perjantaina.",
+                "regional": null,
+                "gloss": "The submission deadline for the essays is next Friday."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.ohjaaja",
+      "kind": "word",
+      "lemma": "ohjaaja",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "thesis supervisor; instructor, director",
+      "detail": {
+        "nuance": "At university your *graduohjaaja* or *ohjaaja* supervises your thesis; in cinema the same word means film director.",
+        "spoken": "ohjaaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ohjaajan"
+          },
+          {
+            "label": "partitive",
+            "form": "ohjaajaa"
+          },
+          {
+            "label": "illative",
+            "form": "ohjaajaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sovin tapaamisen ohjaajani kanssa.",
+            "spoken": "Mä sovin tapaamisen mun ohjaajan kanssa.",
+            "regional": null,
+            "gloss": "I arranged a meeting with my supervisor."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lähetin luonnoksen ___.",
+            "cue": "ohjaaja",
+            "gloss": "I sent the draft to the supervisor."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ohjaajalle",
+            "accept": [
+              "ohjaajalle"
+            ],
+            "reject": [
+              {
+                "text": "ohjaajaan",
+                "reason": "Sending something to a person takes *-lle*: *ohjaajalle*."
+              }
+            ],
+            "lemma": "ohjaaja",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*ohjaaja*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lähetin luonnoksen ohjaajalle.",
+                "spoken": "Mä lähetin luonnoksen ohjaajalle.",
+                "regional": null,
+                "gloss": "I sent the draft to the supervisor."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ohjaaja",
+              "maisteri",
+              "kandidaatti"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ohjaaja",
+            "accept": [
+              "ohjaaja"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ohjata* (to guide) gives *ohjaaja* (supervisor, instructor).",
+              "contrast": {
+                "a": "ohjaaja",
+                "aGloss": "supervisor",
+                "b": "maisteri",
+                "bGloss": "Master’s graduate"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sovin tapaamisen ohjaajani kanssa.",
+                "spoken": "Mä sovin tapaamisen mun ohjaajan kanssa.",
+                "regional": null,
+                "gloss": "I arranged a meeting with my supervisor."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.kandidaatti",
+      "kind": "word",
+      "lemma": "kandidaatti",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "Bachelor’s graduate; candidate",
+      "detail": {
+        "nuance": "Often shortened to ‘kandi’ in student speech, referring either to the Bachelor’s thesis or the graduate.",
+        "spoken": "kandidaatti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kandidaatin"
+          },
+          {
+            "label": "partitive",
+            "form": "kandidaattia"
+          },
+          {
+            "label": "illative",
+            "form": "kandidaattiin"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Valmistuin kandidaatiksi viime kesänä.",
+            "spoken": "Mä valmistuin kandiks viime kesänä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I graduated with a Bachelor’s degree last summer."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Valmistuin ___ viime kesänä.",
+            "cue": "kandidaatti",
+            "gloss": "I graduated with a Bachelor’s degree last summer."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kandidaatiksi",
+            "accept": [
+              "kandidaatiksi"
+            ],
+            "reject": [
+              {
+                "text": "kandidaattiksi",
+                "reason": "*tt* weakens to *t* before *-ksi*: *kandidaatiksi*."
+              }
+            ],
+            "lemma": "kandidaatti",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*kandidaatti*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Valmistuin kandidaatiksi viime kesänä.",
+                "spoken": "Mä valmistuin kandiks viime kesänä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I graduated with a Bachelor’s degree last summer."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kandidaatti",
+              "maisteri",
+              "ohjaaja"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kandidaatti",
+            "accept": [
+              "kandidaatti"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Valmistua* + *-ksi* expresses graduating as a *kandidaatti* or *maisteri*.",
+              "contrast": {
+                "a": "kandidaatti",
+                "aGloss": "Bachelor’s degree holder",
+                "b": "maisteri",
+                "bGloss": "Master’s degree holder"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valmistuin kandidaatiksi viime kesänä.",
+                "spoken": "Mä valmistuin kandiks viime kesänä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I graduated with a Bachelor’s degree last summer."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.maisteri",
+      "kind": "word",
+      "lemma": "maisteri",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "Master’s graduate",
+      "detail": {
+        "nuance": "A Master’s degree is the standard exit degree at Finnish universities (*filosofian maisteri*, *diplomi-insinööri*).",
+        "spoken": "maisteri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "maisterin"
+          },
+          {
+            "label": "partitive",
+            "form": "maisteria"
+          },
+          {
+            "label": "illative",
+            "form": "maisteriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän valmistuu maisteriksi ensi keväänä.",
+            "spoken": "Se valmistuu maisteriksi ens keväänä.",
+            "regional": null,
+            "gloss": "He or she will graduate with a Master’s degree next spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän valmistuu ___ ensi keväänä.",
+            "cue": "maisteri",
+            "gloss": "He or she will graduate with a Master’s degree next spring."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maisteriksi",
+            "accept": [
+              "maisteriksi"
+            ],
+            "reject": [
+              {
+                "text": "maisterina",
+                "reason": "Graduating into a new status uses the translative *-ksi*, not essive *-na*."
+              }
+            ],
+            "lemma": "maisteri",
+            "features": {
+              "SIJAMUOTO": "tulento",
+              "NUMBER": "singular"
+            },
+            "form": "*maisteri*, translative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän valmistuu maisteriksi ensi keväänä.",
+                "spoken": "Se valmistuu maisteriksi ens keväänä.",
+                "regional": null,
+                "gloss": "He or she will graduate with a Master’s degree next spring."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "maisteri",
+              "kandidaatti",
+              "diplomityö"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maisteri",
+            "accept": [
+              "maisteri"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to graduate with a Master’s.",
+              "contrast": {
+                "a": "maisteri",
+                "aGloss": "Master’s degree holder",
+                "b": "kandidaatti",
+                "bGloss": "Bachelor’s degree holder"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän valmistuu maisteriksi ensi keväänä.",
+                "spoken": "Se valmistuu maisteriksi ens keväänä.",
+                "regional": null,
+                "gloss": "He or she will graduate with a Master’s degree next spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.work.palkkalaskelma",
       "kind": "word",
       "lemma": "palkkalaskelma",
@@ -5798,6 +7822,256 @@
       "doubt": null
     },
     {
+      "key": "fi.work.opintosuoritus",
+      "kind": "word",
+      "lemma": "opintosuoritus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "study attainment, completed course record",
+      "detail": {
+        "nuance": "Appears on your official transcript (*opintosuoritusote*) every time a course grade is registered in Sisu.",
+        "spoken": "opintosuoritus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "opintosuorituksen"
+          },
+          {
+            "label": "partitive",
+            "form": "opintosuoritusta"
+          },
+          {
+            "label": "illative",
+            "form": "opintosuoritukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Opintosuoritus näkyy järjestelmässä kahden viikon sisällä.",
+            "spoken": "Opintosuoritus näkyy järjestelmässä kahen viikon sisällä.",
+            "regional": null,
+            "gloss": "The completed course record appears in the system within two weeks."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tarkistin uuden ___ rekisteristä.",
+            "cue": "opintosuoritus",
+            "gloss": "I checked the new course record in the register."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintosuorituksen",
+            "accept": [
+              "opintosuorituksen"
+            ],
+            "reject": [
+              {
+                "text": "opintosuoritusen",
+                "reason": "*-us* nouns from verbs take the *-ukse-* stem: *opintosuorituksen*."
+              }
+            ],
+            "lemma": "opintosuoritus",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*opintosuoritus*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tarkistin uuden opintosuorituksen rekisteristä.",
+                "spoken": "Mä tarkistin uuden opintosuorituksen rekisteristä.",
+                "regional": null,
+                "gloss": "I checked the new course record in the register."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "opintosuoritus",
+              "opintolaina",
+              "opintopiste"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opintosuoritus",
+            "accept": [
+              "opintosuoritus"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Suoritus* (completion, attainment) forms *opintosuoritus* (study record).",
+              "contrast": {
+                "a": "opintosuoritus",
+                "aGloss": "study attainment",
+                "b": "opintolaina",
+                "bGloss": "student loan"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Opintosuoritus näkyy järjestelmässä kahden viikon sisällä.",
+                "spoken": "Opintosuoritus näkyy järjestelmässä kahen viikon sisällä.",
+                "regional": null,
+                "gloss": "The completed course record appears in the system within two weeks."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.diplomityo",
+      "kind": "word",
+      "lemma": "diplomityö",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "Master’s thesis in engineering or architecture",
+      "detail": {
+        "nuance": "Written for a *diplomi-insinööri* degree (common at Tampere University’s Hervanta campus), parallel to a *pro gradu* thesis in other faculties.",
+        "spoken": "diplomityö",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "diplomityön"
+          },
+          {
+            "label": "partitive",
+            "form": "diplomityötä"
+          },
+          {
+            "label": "illative",
+            "form": "diplomityöhön"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän tekee diplomityötä paikallisessa yrityksessä.",
+            "spoken": "Se tekee diplomityötä paikallisessa yrityksessä.",
+            "regional": null,
+            "gloss": "He or she is writing an engineering Master’s thesis at a local company."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän palautti ___ huhtikuussa.",
+            "cue": "diplomityö",
+            "gloss": "He or she submitted the Master’s thesis in April."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "diplomityön",
+            "accept": [
+              "diplomityön"
+            ],
+            "reject": [
+              {
+                "text": "diplomityötä",
+                "reason": "Handing in the finished thesis takes the total object *diplomityön*."
+              }
+            ],
+            "lemma": "diplomityö",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*diplomityö*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän palautti diplomityön huhtikuussa.",
+                "spoken": "Se palautti diplomityön huhtikuussa.",
+                "regional": null,
+                "gloss": "He or she submitted the Master’s thesis in April."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "diplomityö",
+              "väitöskirja",
+              "harjoitustyö"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "diplomityö",
+            "accept": [
+              "diplomityö"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Diplomityö* is the engineering Master’s thesis, common on the Hervanta campus.",
+              "contrast": {
+                "a": "diplomityö",
+                "aGloss": "engineering Master’s thesis",
+                "b": "väitöskirja",
+                "bGloss": "doctoral dissertation"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän tekee diplomityötä paikallisessa yrityksessä.",
+                "spoken": "Se tekee diplomityötä paikallisessa yrityksessä.",
+                "regional": null,
+                "gloss": "He or she is writing an engineering Master’s thesis at a local company."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.work.lomauttaa",
       "kind": "word",
       "lemma": "lomauttaa",
@@ -6123,6 +8397,257 @@
                 "spoken": null,
                 "regional": null,
                 "gloss": "Ask the shop steward for advice."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.vaitoskirja",
+      "kind": "word",
+      "lemma": "väitöskirja",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "doctoral dissertation",
+      "detail": {
+        "nuance": "The monograph or article compilation defended in a public doctoral defence (*väitöstilaisuus*).",
+        "spoken": "väitöskirja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "väitöskirjan"
+          },
+          {
+            "label": "partitive",
+            "form": "väitöskirjaa"
+          },
+          {
+            "label": "illative",
+            "form": "väitöskirjaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän kirjoittaa väitöskirjaa Tampereen yliopistossa.",
+            "spoken": "Se kirjottaa väitöskirjaa Tampereen yliopistossa.",
+            "regional": null,
+            "gloss": "He or she is writing a doctoral dissertation at Tampere University."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän kirjoittaa ___ Tampereen yliopistossa.",
+            "cue": "väitöskirja",
+            "gloss": "He or she is writing a doctoral dissertation at Tampere University."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väitöskirjaa",
+            "accept": [
+              "väitöskirjaa"
+            ],
+            "reject": [
+              {
+                "text": "väitöskirjan",
+                "reason": "Writing that is still in progress uses the partitive *väitöskirjaa*."
+              }
+            ],
+            "lemma": "väitöskirja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*väitöskirja*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän kirjoittaa väitöskirjaa Tampereen yliopistossa.",
+                "spoken": "Se kirjottaa väitöskirjaa Tampereen yliopistossa.",
+                "regional": null,
+                "gloss": "He or she is writing a doctoral dissertation at Tampere University."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "väitöskirja",
+              "harjoitustyö",
+              "kirjatentti"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väitöskirja",
+            "accept": [
+              "väitöskirja"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Väitös* (defence) + *kirja* (book) is a doctoral thesis.",
+              "contrast": {
+                "a": "väitöskirja",
+                "aGloss": "doctoral dissertation",
+                "b": "harjoitustyö",
+                "bGloss": "coursework assignment"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän kirjoittaa väitöskirjaa Tampereen yliopistossa.",
+                "spoken": "Se kirjottaa väitöskirjaa Tampereen yliopistossa.",
+                "regional": null,
+                "gloss": "He or she is writing a doctoral dissertation at Tampere University."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.work.vaitella",
+      "kind": "word",
+      "lemma": "väitellä",
+      "pos": "verb, type 3",
+      "cefr": "B2.1",
+      "gloss": "to defend a thesis; to argue, debate",
+      "detail": {
+        "nuance": "In academia *väitellä tohtoriksi* means to defend one’s doctoral dissertation; in everyday life *väitellä* means to argue.",
+        "spoken": "väitellä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "väittelen"
+          },
+          {
+            "label": "I, past",
+            "form": "väittelin"
+          },
+          {
+            "label": "gradation",
+            "form": "t : tt"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hän väitteli tohtoriksi viime keväänä.",
+            "spoken": "Se väitteli tohtoriksi viime keväänä.",
+            "regional": null,
+            "gloss": "He or she defended a doctoral thesis last spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän ___ tohtoriksi viime keväänä.",
+            "cue": "väitellä",
+            "gloss": "He or she defended a doctoral thesis last spring."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väitteli",
+            "accept": [
+              "väitteli"
+            ],
+            "reject": [
+              {
+                "text": "väiteli",
+                "reason": "Verb type 3 has reverse gradation: weak *t* in *väitellä* strengthens to *tt* in *väitteli*."
+              }
+            ],
+            "lemma": "väitellä",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*väitellä*, he or she, past",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän väitteli tohtoriksi viime keväänä.",
+                "spoken": "Se väitteli tohtoriksi viime keväänä.",
+                "regional": null,
+                "gloss": "He or she defended a doctoral thesis last spring."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "väitellä",
+              "ilmoittautua",
+              "väitöskirja"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "väitellä",
+            "accept": [
+              "väitellä"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Väitellä* means both to debate and to defend a doctoral dissertation.",
+              "contrast": {
+                "a": "väitellä",
+                "aGloss": "defend a thesis, debate",
+                "b": "ilmoittautua",
+                "bGloss": "register, enrol"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän väitteli tohtoriksi viime keväänä.",
+                "spoken": "Se väitteli tohtoriksi viime keväänä.",
+                "regional": null,
+                "gloss": "He or she defended a doctoral thesis last spring."
               }
             ]
           }

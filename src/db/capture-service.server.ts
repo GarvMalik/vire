@@ -3,9 +3,10 @@
  * holds the typed text and its draft. Nothing reaches `notes` until `acceptCapture`.
  */
 /* eslint-disable @typescript-eslint/no-unused-vars -- every operation has the shape (db, input, now), used or not */
-import { desc, eq, inArray, sql } from 'drizzle-orm'
+import { asc, desc, eq, inArray, sql } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
+import { AUDIO_CACHE_MAX_BYTES, removeRecording } from '../lib/audio/cache.server'
 import { CardAnswer, CardPrompt, Track } from '../lib/shared/card'
 import { AcceptInput, CAPTURE_LIMIT, CaptureKind, DraftNote, type CaptureView, type Suggestion } from '../lib/shared/capture'
 import type { NoteView } from '../lib/shared/library'
@@ -331,4 +332,30 @@ export function acceptCapture(db: Db, input: AcceptInput, now: number): Promise<
 /** Notes that a recording has been saved. The same hash again changes nothing. */
 export async function recordAudio(db: Db, asset: AudioAsset): Promise<void> {
   await db.write(asset.createdAt, () => db.orm.insert(t.audioAssets).values(asset).onConflictDoNothing())
+}
+
+/**
+ * Evicts the oldest cached recordings from `audio_assets` and disk whenever total cached size
+ * exceeds `maxBytes` (REQ-6403). Always retains the newest recording even if it exceeds `maxBytes`.
+ */
+export async function pruneAudioAssets(db: Db, dir: string, maxBytes: number = AUDIO_CACHE_MAX_BYTES): Promise<number> {
+  const rows = await db.orm
+    .select({ hash: t.audioAssets.hash, bytes: t.audioAssets.bytes })
+    .from(t.audioAssets)
+    .orderBy(asc(t.audioAssets.createdAt), asc(t.audioAssets.hash))
+  let total = rows.reduce((sum, row) => sum + row.bytes, 0)
+  if (total <= maxBytes || rows.length <= 1) return 0
+
+  const evict: string[] = []
+  for (let i = 0; i < rows.length - 1 && total > maxBytes; i++) {
+    const row = rows[i]
+    if (!row) continue
+    evict.push(row.hash)
+    total -= row.bytes
+  }
+  if (evict.length === 0) return 0
+
+  await db.write(Date.now(), () => db.orm.delete(t.audioAssets).where(inArray(t.audioAssets.hash, evict)))
+  for (const hash of evict) await removeRecording(dir, hash)
+  return evict.length
 }

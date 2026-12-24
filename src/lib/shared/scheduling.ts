@@ -28,6 +28,12 @@ export type Stage = 'new' | 'acquisition' | 'settled'
 
 export const DEFAULT_TIMEZONE = 'Europe/Helsinki'
 
+export const FinnishVoice = z.enum(['fi-FI-NooraNeural', 'fi-FI-HarriNeural', 'fi-FI-SelmaNeural'])
+export type FinnishVoice = z.infer<typeof FinnishVoice>
+
+export const ElevenLabsModel = z.enum(['eleven_flash_v2_5', 'eleven_v4'])
+export type ElevenLabsModel = z.infer<typeof ElevenLabsModel>
+
 export const Settings = z.object({
   desiredRetention: z.number().min(0.75).max(0.96),
   maximumIntervalDays: z.number().int().min(30).max(36500),
@@ -38,6 +44,8 @@ export const Settings = z.object({
   timezone: z.string().min(1).default(DEFAULT_TIMEZONE),
   languageMicroBlockSize: z.number().int().min(5).max(10).default(7),
   a1NewBlockSize: z.number().int().min(3).max(5).default(4),
+  finnishVoice: FinnishVoice.default('fi-FI-NooraNeural'),
+  elevenLabsModel: ElevenLabsModel.default('eleven_flash_v2_5'),
 })
 export type Settings = z.infer<typeof Settings>
 
@@ -51,4 +59,6 @@ export const DEFAULT_SETTINGS: Settings = {
   timezone: DEFAULT_TIMEZONE,
   languageMicroBlockSize: 7,
   a1NewBlockSize: 4,
+  finnishVoice: 'fi-FI-NooraNeural',
+  elevenLabsModel: 'eleven_flash_v2_5',
 }

@@ -96,6 +96,526 @@
       "doubt": null
     },
     {
+      "key": "fi.spoken-words.taa",
+      "kind": "word",
+      "lemma": "tää",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "this (spoken for tämä)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken form of *tämä*. Inflected stems remain *tän*, *tätä*, *tässä*, *tähän*.",
+        "spoken": "tää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tämä kahvi on todella hyvää.",
+            "spoken": "Tää kahvi on tosi hyvää.",
+            "regional": null,
+            "gloss": "This coffee is really good."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Tää kahvi on tosi hyvää.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This coffee is really good.",
+            "accept": [
+              "This coffee is really good."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tämä kahvi on todella hyvää.",
+                "spoken": "Tää kahvi on tosi hyvää.",
+                "regional": null,
+                "gloss": "This coffee is really good."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tää",
+              "toi",
+              "nää"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tää",
+            "accept": [
+              "tää"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tää* is the universal spoken form of *tämä* (‘this’).",
+              "contrast": {
+                "a": "tää",
+                "aGloss": "this (spoken)",
+                "b": "toi",
+                "bGloss": "that (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tämä kahvi on todella hyvää.",
+                "spoken": "Tää kahvi on tosi hyvää.",
+                "regional": null,
+                "gloss": "This coffee is really good."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.toi",
+      "kind": "word",
+      "lemma": "toi",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "that (spoken for tuo)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken form of *tuo*. Pair it with *tää* (*tämä*) and *nää* (*nämä*).",
+        "spoken": "toi",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tuo talo on tosi vanha.",
+            "spoken": "Toi talo on tosi vanha.",
+            "regional": null,
+            "gloss": "That house is really old."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Toi talo on tosi vanha.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That house is really old.",
+            "accept": [
+              "That house is really old."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tuo talo on tosi vanha.",
+                "spoken": "Toi talo on tosi vanha.",
+                "regional": null,
+                "gloss": "That house is really old."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "toi",
+              "tää",
+              "nää"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "toi",
+            "accept": [
+              "toi"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Toi* is the everyday spoken form of *tuo* (‘that’).",
+              "contrast": {
+                "a": "toi",
+                "aGloss": "that (spoken)",
+                "b": "tää",
+                "bGloss": "this (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tuo talo on tosi vanha.",
+                "spoken": "Toi talo on tosi vanha.",
+                "regional": null,
+                "gloss": "That house is really old."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.mulla",
+      "kind": "word",
+      "lemma": "mulla",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "I have, on me (spoken for minulla)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken adessive of *minä*, heard constantly in *mulla on* (‘I have’) and *mulla ei oo* (‘I don’t have’).",
+        "spoken": "mulla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on kiire töihin.",
+            "spoken": "Mulla on kiire töihin.",
+            "regional": null,
+            "gloss": "I am in a hurry to work."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mulla on nyt vähän kiire.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I am in a bit of a hurry now.",
+            "accept": [
+              "I am in a bit of a hurry now."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on kiire töihin.",
+                "spoken": "Mulla on kiire töihin.",
+                "regional": null,
+                "gloss": "I am in a hurry to work."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "mulla",
+              "sulla",
+              "tää"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mulla",
+            "accept": [
+              "mulla"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Minulla* shortens to *mulla* in everyday speech across Finland.",
+              "contrast": {
+                "a": "mulla",
+                "aGloss": "I have (spoken)",
+                "b": "sulla",
+                "bGloss": "you have (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kiire töihin.",
+                "spoken": "Mulla on kiire töihin.",
+                "regional": null,
+                "gloss": "I am in a hurry to work."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.sulla",
+      "kind": "word",
+      "lemma": "sulla",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "you have, on you (spoken for sinulla)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken adessive of *sinä*, heard constantly in questions like *onks sulla aikaa?* (‘do you have time?’).",
+        "spoken": "sulla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Onko sinulla hetki aikaa?",
+            "spoken": "Onks sulla hetki aikaa?",
+            "regional": null,
+            "gloss": "Do you have a moment?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Onks sulla hetki aikaa?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do you have a moment?",
+            "accept": [
+              "Do you have a moment?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Onko sinulla hetki aikaa?",
+                "spoken": "Onks sulla hetki aikaa?",
+                "regional": null,
+                "gloss": "Do you have a moment?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "sulla",
+              "mulla",
+              "toi"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sulla",
+            "accept": [
+              "sulla"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sinulla* shortens to *sulla* across spoken Finnish.",
+              "contrast": {
+                "a": "sulla",
+                "aGloss": "you have (spoken)",
+                "b": "mulla",
+                "bGloss": "I have (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Onko sinulla hetki aikaa?",
+                "spoken": "Onks sulla hetki aikaa?",
+                "regional": null,
+                "gloss": "Do you have a moment?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.oon",
+      "kind": "word",
+      "lemma": "oon",
+      "pos": "verb",
+      "cefr": "A1.2",
+      "gloss": "I am (spoken for olen)",
+      "detail": {
+        "nuance": "One of the very first spoken forms every learner hears: *mä oon*, *sä oot*.",
+        "spoken": "oon",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen nyt Tampereella.",
+            "spoken": "Mä oon nyt Tampereella.",
+            "regional": null,
+            "gloss": "I am in Tampere now."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mä oon nyt asemalla.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I am at the station now.",
+            "accept": [
+              "I am at the station now."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen nyt Tampereella.",
+                "spoken": "Mä oon nyt Tampereella.",
+                "regional": null,
+                "gloss": "I am in Tampere now."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "oon",
+              "tuun",
+              "meen"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oon",
+            "accept": [
+              "oon"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Olen* contracts to *oon* in spoken Finnish.",
+              "contrast": {
+                "a": "oon",
+                "aGloss": "I am (spoken)",
+                "b": "tuun",
+                "bGloss": "I come (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen nyt Tampereella.",
+                "spoken": "Mä oon nyt Tampereella.",
+                "regional": null,
+                "gloss": "I am in Tampere now."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.spoken-words.kiva",
       "kind": "word",
       "lemma": "kiva",
@@ -325,6 +845,321 @@
                 "spoken": "Okei, nähään huomenna.",
                 "regional": null,
                 "gloss": "Okay, see you tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.naa",
+      "kind": "word",
+      "lemma": "nää",
+      "pos": "pronoun",
+      "cefr": "A1.3",
+      "gloss": "these (spoken for nämä)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken plural of *tää* (*nämä*). Followed by a singular verb in speech: *nää on hyviä*.",
+        "spoken": "nää",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Nämä omenat ovat makeita.",
+            "spoken": "Nää omenat on makeita.",
+            "regional": null,
+            "gloss": "These apples are sweet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Nää omenat on makeita.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "These apples are sweet.",
+            "accept": [
+              "These apples are sweet."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Nämä omenat ovat makeita.",
+                "spoken": "Nää omenat on makeita.",
+                "regional": null,
+                "gloss": "These apples are sweet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "nää",
+              "tää",
+              "toi"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nää",
+            "accept": [
+              "nää"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Nää* is the spoken form of *nämä* (‘these’).",
+              "contrast": {
+                "a": "nää",
+                "aGloss": "these (spoken)",
+                "b": "tää",
+                "bGloss": "this (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Nämä omenat ovat makeita.",
+                "spoken": "Nää omenat on makeita.",
+                "regional": null,
+                "gloss": "These apples are sweet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.tuun",
+      "kind": "word",
+      "lemma": "tuun",
+      "pos": "verb",
+      "cefr": "A1.3",
+      "gloss": "I come, I’m coming (spoken for tulen)",
+      "detail": {
+        "nuance": "Pan-Finnish shortening of *tulen*, alongside *menen* (*meen*) and *olen* (*oon*).",
+        "spoken": "tuun",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tulen sinne kello viisi.",
+            "spoken": "Mä tuun sinne viideltä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I’ll come there at five."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mä tuun sinne ihan kohta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m coming there in a moment.",
+            "accept": [
+              "I’m coming there in a moment."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Tulen sinne kello viisi.",
+                "spoken": "Mä tuun sinne viideltä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I’ll come there at five."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tuun",
+              "meen",
+              "oon"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuun",
+            "accept": [
+              "tuun"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tulen* contracts to *tuun* across almost all spoken Finnish.",
+              "contrast": {
+                "a": "tuun",
+                "aGloss": "I come (spoken)",
+                "b": "meen",
+                "bGloss": "I go (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tulen sinne kello viisi.",
+                "spoken": "Mä tuun sinne viideltä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I’ll come there at five."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.meen",
+      "kind": "word",
+      "lemma": "meen",
+      "pos": "verb",
+      "cefr": "A1.3",
+      "gloss": "I go, I’m going (spoken for menen)",
+      "detail": {
+        "nuance": "Pan-Finnish spoken form of *menen*, dropping the middle *-ne-* and lengthening the vowel.",
+        "spoken": "meen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Menen tänään aikaisin nukkumaan.",
+            "spoken": "Mä meen tänään aikasin nukkumaan.",
+            "regional": null,
+            "gloss": "I’m going to sleep early today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mä meen nyt kotiin.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m going home now.",
+            "accept": [
+              "I’m going home now."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen tänään aikaisin nukkumaan.",
+                "spoken": "Mä meen tänään aikasin nukkumaan.",
+                "regional": null,
+                "gloss": "I’m going to sleep early today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "meen",
+              "tuun",
+              "oon"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "meen",
+            "accept": [
+              "meen"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Menen* contracts to *meen* in everyday speech.",
+              "contrast": {
+                "a": "meen",
+                "aGloss": "I go (spoken)",
+                "b": "tuun",
+                "bGloss": "I come (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menen tänään aikaisin nukkumaan.",
+                "spoken": "Mä meen tänään aikasin nukkumaan.",
+                "regional": null,
+                "gloss": "I’m going to sleep early today."
               }
             ]
           }
@@ -1803,6 +2638,962 @@
                 "spoken": null,
                 "regional": null,
                 "gloss": "Oh no, the key got left inside."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.moro",
+      "kind": "word",
+      "lemma": "moro",
+      "pos": "interjection",
+      "cefr": "A2.1",
+      "gloss": "hi, bye (Tampere greeting)",
+      "detail": {
+        "nuance": "The signature greeting of Tampere and Pirkanmaa, used both on arriving and on leaving. Learn to recognise it immediately; pan-Finnish *moi* works everywhere.",
+        "spoken": "moro",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hei, mitä kuuluu?",
+            "spoken": "Moi, mitä kuuluu?",
+            "regional": "Moro, mitä kuuluu?",
+            "gloss": "Hi, how are you?"
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Moro, mitä kuuluu?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Hi, how are you? (Tampere greeting)",
+            "accept": [
+              "Hi, how are you? (Tampere greeting)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hei, mitä kuuluu?",
+                "spoken": "Moi, mitä kuuluu?",
+                "regional": "Moro, mitä kuuluu?",
+                "gloss": "Hi, how are you?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "moro",
+              "moikka",
+              "oho"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "moro",
+            "accept": [
+              "moro"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Moro* is the everyday Tampere greeting, used both for hello and goodbye.",
+              "contrast": {
+                "a": "moro",
+                "aGloss": "hi, bye (Tampere)",
+                "b": "moikka",
+                "bGloss": "hi, bye (general speech)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hei, mitä kuuluu?",
+                "spoken": "Moi, mitä kuuluu?",
+                "regional": "Moro, mitä kuuluu?",
+                "gloss": "Hi, how are you?"
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.nysse",
+      "kind": "word",
+      "lemma": "nysse",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "Tampere local bus or public transport",
+      "detail": {
+        "nuance": "Originally a joking contraction of *nyt se tulee* (‘now it’s coming’), now also the official brand name of Tampere regional public transport.",
+        "spoken": "nysse",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Bussi tulee jo pysäkille.",
+            "spoken": "Bussi tulee jo pysäkille.",
+            "regional": "Nysse tulee jo pysäkille.",
+            "gloss": "The bus is already coming to the stop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Nysse tulee ihan kohta.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The Tampere bus is coming in a moment.",
+            "accept": [
+              "The Tampere bus is coming in a moment."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Bussi tulee jo pysäkille.",
+                "spoken": "Bussi tulee jo pysäkille.",
+                "regional": "Nysse tulee jo pysäkille.",
+                "gloss": "The bus is already coming to the stop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "nysse",
+              "ratikka",
+              "fillari"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nysse",
+            "accept": [
+              "nysse"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Nysse* is the Tampere name for public transport, from *nyt se tulee*.",
+              "contrast": {
+                "a": "nysse",
+                "aGloss": "Tampere bus",
+                "b": "ratikka",
+                "bGloss": "tram"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Bussi tulee jo pysäkille.",
+                "spoken": "Bussi tulee jo pysäkille.",
+                "regional": "Nysse tulee jo pysäkille.",
+                "gloss": "The bus is already coming to the stop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.ratikka",
+      "kind": "word",
+      "lemma": "ratikka",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "tram (spoken and Tampere official)",
+      "detail": {
+        "nuance": "Spoken across Finland for *raitiovaunu*, and in Tampere also used officially as *Tampereen Ratikka*.",
+        "spoken": "ratikka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ratikan"
+          },
+          {
+            "label": "partitive",
+            "form": "ratikkaa"
+          },
+          {
+            "label": "illative",
+            "form": "ratikkaan"
+          },
+          {
+            "label": "gradation",
+            "form": "kk : k"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Menen keskustaan raitiovaunulla.",
+            "spoken": "Mä meen keskustaan ratikalla.",
+            "regional": null,
+            "gloss": "I am going to the centre by tram."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mennäänkö ratikalla keskustaan?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Shall we take the tram to the centre?",
+            "accept": [
+              "Shall we take the tram to the centre?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen keskustaan raitiovaunulla.",
+                "spoken": "Mä meen keskustaan ratikalla.",
+                "regional": null,
+                "gloss": "I am going to the centre by tram."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ratikka",
+              "nysse",
+              "metro"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ratikka",
+            "accept": [
+              "ratikka"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ratikka* is the spoken (and in Tampere official) word for *raitiovaunu*.",
+              "contrast": {
+                "a": "ratikka",
+                "aGloss": "tram",
+                "b": "nysse",
+                "bGloss": "Tampere bus"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menen keskustaan raitiovaunulla.",
+                "spoken": "Mä meen keskustaan ratikalla.",
+                "regional": null,
+                "gloss": "I am going to the centre by tram."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.tiia",
+      "kind": "word",
+      "lemma": "tiiä",
+      "pos": "verb",
+      "cefr": "A2.1",
+      "gloss": "know (negative stem, spoken for tiedä)",
+      "detail": {
+        "nuance": "Heard constantly in *en tiiä* (‘I don’t know’, standard *en tiedä*), where *d* drops and ‘ie’ assimilates to ‘ii’.",
+        "spoken": "tiiä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En tiedä vielä varmasti.",
+            "spoken": "Mä en tiiä vielä varmasti.",
+            "regional": null,
+            "gloss": "I don’t know for sure yet."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "En tiiä yhtään, missä se on.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I have no idea where it is.",
+            "accept": [
+              "I have no idea where it is."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "En tiedä vielä varmasti.",
+                "spoken": "Mä en tiiä vielä varmasti.",
+                "regional": null,
+                "gloss": "I don’t know for sure yet."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tiiä",
+              "kato",
+              "oon"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tiiä",
+            "accept": [
+              "tiiä"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*En tiedä* is almost universally pronounced *en tiiä* in speech.",
+              "contrast": {
+                "a": "tiiä",
+                "aGloss": "know (negative, spoken)",
+                "b": "kato",
+                "bGloss": "look (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "En tiedä vielä varmasti.",
+                "spoken": "Mä en tiiä vielä varmasti.",
+                "regional": null,
+                "gloss": "I don’t know for sure yet."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.sit",
+      "kind": "word",
+      "lemma": "sit",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "then (spoken for sitten)",
+      "detail": {
+        "nuance": "Extremely high-frequency spoken connector, often heard in *ja sit* (‘and then’) and *sit ku* (‘once, when’).",
+        "spoken": "sit",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Mennään ensin kahville ja sitten kauppaan.",
+            "spoken": "Mennään eka kahville ja sit kauppaan.",
+            "regional": null,
+            "gloss": "Let’s go for coffee first and then to the shop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Nähdään sit huomenna!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "See you tomorrow then!",
+            "accept": [
+              "See you tomorrow then!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Mennään ensin kahville ja sitten kauppaan.",
+                "spoken": "Mennään eka kahville ja sit kauppaan.",
+                "regional": null,
+                "gloss": "Let’s go for coffee first and then to the shop."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "sit",
+              "nyt",
+              "kans"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sit",
+            "accept": [
+              "sit"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Sitten* routinely shortens to *sit* in speech.",
+              "contrast": {
+                "a": "sit",
+                "aGloss": "then (spoken)",
+                "b": "nyt",
+                "bGloss": "now"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Mennään ensin kahville ja sitten kauppaan.",
+                "spoken": "Mennään eka kahville ja sit kauppaan.",
+                "regional": null,
+                "gloss": "Let’s go for coffee first and then to the shop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.ku",
+      "kind": "word",
+      "lemma": "ku",
+      "pos": "conjunction",
+      "cefr": "A2.1",
+      "gloss": "when, because, than (spoken for kun)",
+      "detail": {
+        "nuance": "Drops the final *-n* of *kun*; in spoken Finnish *ku* also covers ‘because’ (*koska*) very often.",
+        "spoken": "ku",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Soitan, kun olen kotona.",
+            "spoken": "Mä soitan, ku oon kotona.",
+            "regional": null,
+            "gloss": "I’ll call when I’m home."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Mä en pääse, ku mulla on vuoro.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I can’t make it because I have a shift.",
+            "accept": [
+              "I can’t make it because I have a shift."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitan, kun olen kotona.",
+                "spoken": "Mä soitan, ku oon kotona.",
+                "regional": null,
+                "gloss": "I’ll call when I’m home."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ku",
+              "et",
+              "mut"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ku",
+            "accept": [
+              "ku"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Spoken *ku* corresponds to standard *kun* and often also *koska*.",
+              "contrast": {
+                "a": "ku",
+                "aGloss": "when, because (spoken)",
+                "b": "et",
+                "bGloss": "that (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitan, kun olen kotona.",
+                "spoken": "Mä soitan, ku oon kotona.",
+                "regional": null,
+                "gloss": "I’ll call when I’m home."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.et",
+      "kind": "word",
+      "lemma": "et",
+      "pos": "conjunction",
+      "cefr": "A2.1",
+      "gloss": "that (spoken for että)",
+      "detail": {
+        "nuance": "Spoken reduction of *että*. Context distinguishes it from the negative verb *et* (‘you don’t’).",
+        "spoken": "et",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Luulen, että huomenna sataa.",
+            "spoken": "Mä luulen, et huomenna sataa.",
+            "regional": null,
+            "gloss": "I think that it will rain tomorrow."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se sano, et se tulee myöhässä.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He or she said they’d arrive late.",
+            "accept": [
+              "He or she said they’d arrive late."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Luulen, että huomenna sataa.",
+                "spoken": "Mä luulen, et huomenna sataa.",
+                "regional": null,
+                "gloss": "I think that it will rain tomorrow."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "et",
+              "mut",
+              "ku"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "et",
+            "accept": [
+              "et"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Että* often clips to *et* in fast speech.",
+              "contrast": {
+                "a": "et",
+                "aGloss": "that (spoken)",
+                "b": "mut",
+                "bGloss": "but (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Luulen, että huomenna sataa.",
+                "spoken": "Mä luulen, et huomenna sataa.",
+                "regional": null,
+                "gloss": "I think that it will rain tomorrow."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.mut",
+      "kind": "word",
+      "lemma": "mut",
+      "pos": "conjunction",
+      "cefr": "A2.1",
+      "gloss": "but (spoken for mutta); me (spoken for minut)",
+      "detail": {
+        "nuance": "Shortened form of both *mutta* (‘but’) and *minut* (‘me’). Position in the clause makes the meaning unmistakable.",
+        "spoken": "mut",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluaisin tulla, mutta en ehdi.",
+            "spoken": "Mä haluaisin tulla, mut en ehdi.",
+            "regional": null,
+            "gloss": "I would like to come, but I don’t have time."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Se on hyvä idea, mut meillä on kiire.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That’s a good idea, but we’re in a hurry.",
+            "accept": [
+              "That’s a good idea, but we’re in a hurry."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluaisin tulla, mutta en ehdi.",
+                "spoken": "Mä haluaisin tulla, mut en ehdi.",
+                "regional": null,
+                "gloss": "I would like to come, but I don’t have time."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "mut",
+              "et",
+              "ku"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mut",
+            "accept": [
+              "mut"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mut* is the everyday spoken clipping of *mutta* (and also *minut*).",
+              "contrast": {
+                "a": "mut",
+                "aGloss": "but (spoken)",
+                "b": "et",
+                "bGloss": "that (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluaisin tulla, mutta en ehdi.",
+                "spoken": "Mä haluaisin tulla, mut en ehdi.",
+                "regional": null,
+                "gloss": "I would like to come, but I don’t have time."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.vahan",
+      "kind": "word",
+      "lemma": "vähän",
+      "pos": "adverb",
+      "cefr": "A2.1",
+      "gloss": "a bit, kind of; really (spoken hedge)",
+      "detail": {
+        "nuance": "Standardly ‘a little’, but in spoken Finnish also a soft softener (*vähän myöhässä*) or an ironic intensifier (*vähän siisti*, really cool).",
+        "spoken": "vähän",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Olen hieman väsynyt tänään.",
+            "spoken": "Mä oon vähän väsyny tänään.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "I’m a bit tired today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Vähän kiva nähdä sua!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "So nice to see you! (spoken intensifier)",
+            "accept": [
+              "So nice to see you! (spoken intensifier)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Olen hieman väsynyt tänään.",
+                "spoken": "Mä oon vähän väsyny tänään.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I’m a bit tired today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "vähän",
+              "tosi",
+              "ihan"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vähän",
+            "accept": [
+              "vähän"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Vähän* softens complaints and, with positive adjectives, can mean ‘really’.",
+              "contrast": {
+                "a": "vähän",
+                "aGloss": "a bit, really",
+                "b": "tosi",
+                "bGloss": "very, really"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Olen hieman väsynyt tänään.",
+                "spoken": "Mä oon vähän väsyny tänään.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I’m a bit tired today."
               }
             ]
           }
@@ -4343,6 +6134,214 @@
                 "spoken": "– Käyks perjantai? – Sopii mulle.",
                 "regional": null,
                 "gloss": "– Is Friday all right? – That suits me."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.kyl",
+      "kind": "word",
+      "lemma": "kyl",
+      "pos": "particle",
+      "cefr": "A2.2",
+      "gloss": "yes, surely (spoken for kyllä)",
+      "detail": {
+        "nuance": "Shortened form of *kyllä*, used both for emphatic ‘yes’ and for soft reassurance (*kyl se siitä*, it’ll be fine).",
+        "spoken": "kyl",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kyllä se onnistuu.",
+            "spoken": "Kyl se onnistuu.",
+            "regional": null,
+            "gloss": "Yes, it will work out."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Kyl se siitä järjestyy.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Don’t worry, it will work itself out.",
+            "accept": [
+              "Don’t worry, it will work itself out."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Kyllä se onnistuu.",
+                "spoken": "Kyl se onnistuu.",
+                "regional": null,
+                "gloss": "Yes, it will work out."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kyl",
+              "joo",
+              "just"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kyl",
+            "accept": [
+              "kyl"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kyl* is the clipped spoken form of *kyllä*.",
+              "contrast": {
+                "a": "kyl",
+                "aGloss": "surely, yes (spoken)",
+                "b": "joo",
+                "bGloss": "yeah (spoken)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kyllä se onnistuu.",
+                "spoken": "Kyl se onnistuu.",
+                "regional": null,
+                "gloss": "Yes, it will work out."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.semmonen",
+      "kind": "word",
+      "lemma": "semmonen",
+      "pos": "adjective",
+      "cefr": "A2.2",
+      "gloss": "that kind of, such (spoken for sellainen)",
+      "detail": {
+        "nuance": "Pairs with *tämmönen* (*tällainen*) and *tommonen* (*tuollainen*) in everyday speech across Finland.",
+        "spoken": "semmonen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Haluaisin ostaa sellaisen takin.",
+            "spoken": "Mä haluaisin ostaa semmosen takin.",
+            "regional": null,
+            "gloss": "I would like to buy a coat like that."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Meillä oli semmonen pieni ongelma.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We had this kind of little problem.",
+            "accept": [
+              "We had this kind of little problem."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Haluaisin ostaa sellaisen takin.",
+                "spoken": "Mä haluaisin ostaa semmosen takin.",
+                "regional": null,
+                "gloss": "I would like to buy a coat like that."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "semmonen",
+              "tommonen",
+              "oikeesti"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "semmonen",
+            "accept": [
+              "semmonen"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Semmonen* is the pan-Finnish spoken form of *sellainen*.",
+              "contrast": {
+                "a": "semmonen",
+                "aGloss": "that kind of",
+                "b": "tommonen",
+                "bGloss": "that kind over there"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Haluaisin ostaa sellaisen takin.",
+                "spoken": "Mä haluaisin ostaa semmosen takin.",
+                "regional": null,
+                "gloss": "I would like to buy a coat like that."
               }
             ]
           }
@@ -8409,6 +10408,110 @@
                 "spoken": "– Meiän pitäis lähtee ajoissa. – Aivan.",
                 "regional": null,
                 "gloss": "– We ought to leave in good time. – Exactly."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.spoken-words.naas",
+      "kind": "word",
+      "lemma": "nääs",
+      "pos": "particle",
+      "cefr": "B1.1",
+      "gloss": "you see, you know (Tampere particle)",
+      "detail": {
+        "nuance": "A classic Häme and Tampere discourse particle meaning ‘you see’, historically from ‘näes’. Today heard mostly from older speakers or used playfully.",
+        "spoken": "nääs",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Niin se vain on.",
+            "spoken": "Niin se vaan on.",
+            "regional": "Niin se vaan on, nääs.",
+            "gloss": "That’s just how it is, you see."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean?",
+            "text": "Niin se vaan on, nääs.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That’s just how it is, you see. (Tampere speech)",
+            "accept": [
+              "That’s just how it is, you see. (Tampere speech)"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Niin se vain on.",
+                "spoken": "Niin se vaan on.",
+                "regional": "Niin se vaan on, nääs.",
+                "gloss": "That’s just how it is, you see."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "nääs",
+              "niinku",
+              "tota"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nääs",
+            "accept": [
+              "nääs"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Nääs* is a receptive Tampere discourse marker meaning ‘you see’.",
+              "contrast": {
+                "a": "nääs",
+                "aGloss": "you see (Tampere)",
+                "b": "niinku",
+                "bGloss": "like (general speech)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Niin se vain on.",
+                "spoken": "Niin se vaan on.",
+                "regional": "Niin se vaan on, nääs.",
+                "gloss": "That’s just how it is, you see."
               }
             ]
           }

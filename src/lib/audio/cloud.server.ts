@@ -7,13 +7,24 @@ type Lang = 'fi' | 'en'
 
 const LIMIT_MS = 10_000
 
+export const AZURE_FI_VOICES = ['fi-FI-NooraNeural', 'fi-FI-HarriNeural', 'fi-FI-SelmaNeural'] as const
+export type AzureFiVoice = (typeof AZURE_FI_VOICES)[number]
+
 export const AZURE_VOICES: Record<Lang, { name: string; locale: string }> = {
   fi: { name: 'fi-FI-NooraNeural', locale: 'fi-FI' },
   en: { name: 'en-GB-SoniaNeural', locale: 'en-GB' },
 }
 /** A premade voice used in ElevenLabs' own API examples. It speaks both languages with this model. */
 export const ELEVEN_VOICE = 'JBFqnCBsd6RMkjVDRZzb'
-export const ELEVEN_MODEL = 'eleven_flash_v2_5'
+export const ELEVEN_MODELS = ['eleven_flash_v2_5', 'eleven_v4'] as const
+export type ElevenModel = (typeof ELEVEN_MODELS)[number]
+export const ELEVEN_MODEL: ElevenModel = 'eleven_flash_v2_5'
+
+export const resolveAzureVoice = (lang: Lang, preferred?: string): string =>
+  lang === 'fi' && preferred && (AZURE_FI_VOICES as readonly string[]).includes(preferred) ? preferred : AZURE_VOICES[lang].name
+
+export const resolveElevenModel = (preferred?: string): ElevenModel =>
+  preferred && (ELEVEN_MODELS as readonly string[]).includes(preferred) ? (preferred as ElevenModel) : ELEVEN_MODEL
 
 /** The region becomes part of a host name, so nothing but letters and digits may be in it. */
 export const isRegion = (region: string): boolean => /^[a-z0-9]{2,40}$/.test(region)
@@ -27,8 +38,17 @@ async function audioFrom(send: Fetch, url: string, init: RequestInit): Promise<B
   return Buffer.from(await response.arrayBuffer())
 }
 
-export function azureRecording(send: Fetch, key: string, region: string, lang: Lang, rate: number, text: string): Promise<Buffer> {
-  const { name, locale } = AZURE_VOICES[lang]
+export function azureRecording(
+  send: Fetch,
+  key: string,
+  region: string,
+  lang: Lang,
+  rate: number,
+  text: string,
+  preferredVoice?: string,
+): Promise<Buffer> {
+  const { locale } = AZURE_VOICES[lang]
+  const name = resolveAzureVoice(lang, preferredVoice)
   const said = rate === 1 ? escapeXml(text) : `<prosody rate="${rate}">${escapeXml(text)}</prosody>`
   return audioFrom(send, `https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
     headers: {
@@ -41,12 +61,20 @@ export function azureRecording(send: Fetch, key: string, region: string, lang: L
   })
 }
 
-export function elevenRecording(send: Fetch, key: string, lang: Lang, rate: number, text: string): Promise<Buffer> {
+export function elevenRecording(
+  send: Fetch,
+  key: string,
+  lang: Lang,
+  rate: number,
+  text: string,
+  preferredModel?: string,
+): Promise<Buffer> {
+  const modelId = resolveElevenModel(preferredModel)
   return audioFrom(send, `https://api.elevenlabs.io/v1/text-to-speech/${ELEVEN_VOICE}?output_format=mp3_44100_128`, {
     headers: { 'xi-api-key': key, 'Content-Type': 'application/json' },
     body: JSON.stringify({
       text,
-      model_id: ELEVEN_MODEL,
+      model_id: modelId,
       language_code: lang,
       ...(rate === 1 ? {} : { voice_settings: { speed: rate } }),
     }),

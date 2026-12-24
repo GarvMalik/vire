@@ -11,6 +11,8 @@ export const AUDIO_TYPES = { m4a: 'audio/mp4', mp3: 'audio/mpeg', wav: 'audio/wa
 export type AudioExt = keyof typeof AUDIO_TYPES
 
 export const MAX_BYTES = 10 * 1024 * 1024
+/** Total on-disk cache budget for cached TTS recordings (REQ-6403). */
+export const AUDIO_CACHE_MAX_BYTES = 250 * 1024 * 1024
 const HASH = /^[0-9a-f]{64}$/
 
 export const audioDir = (): string => join(resolveDataDir(modeFromEnv()), 'audio')
@@ -85,5 +87,13 @@ export async function saveRecording(dir: string, hash: string, ext: AudioExt, da
     await rename(temporary, path)
   } finally {
     await rm(temporary, { force: true })
+  }
+}
+
+/** Removes any cached audio file matching `hash` across supported extensions. */
+export async function removeRecording(dir: string, hash: string): Promise<void> {
+  if (!HASH.test(hash)) return
+  for (const ext of Object.keys(AUDIO_TYPES) as AudioExt[]) {
+    await rm(pathOf(dir, hash, ext), { force: true })
   }
 }

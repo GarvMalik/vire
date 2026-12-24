@@ -1130,6 +1130,162 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.evidential-lunta",
+      "kind": "concept",
+      "lemma": "sataa",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "inferential perfect (on satanut) vs eyewitness past (satoi)",
+      "detail": {
+        "nuance": "Finnish uses the perfect for a past event you did not witness yourself but infer from present evidence (*Oho, maassa on lunta. Yöllä on satanut.*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Oho, maassa on lunta: yöllä on satanut lunta.",
+            "spoken": "Oho, maassa on lunta: yöllä on satanu lunta.",
+            "regional": null,
+            "gloss": "Oh, there is snow on the ground: it must have snowed during the night."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the evidential form",
+            "text": "You wake up, look outside and see fresh snow you did not see falling. Which tense fits?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Yöllä on satanut lunta.",
+              "Yöllä satoi lunta.",
+              "Yöllä sataa lunta."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Yöllä on satanut lunta.",
+            "accept": [
+              "Yöllä on satanut lunta."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "When you infer a past event from visible traces rather than direct memory, Finnish uses the evidential perfect (*on satanut*), not simple past (*satoi*).",
+              "contrast": {
+                "a": "Yöllä on satanut lunta.",
+                "aGloss": "Inferred from traces",
+                "b": "Yöllä satoi lunta.",
+                "bGloss": "Witnessed directly"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Oho, maassa on lunta: yöllä on satanut lunta.",
+                "spoken": "Oho, maassa on lunta: yöllä on satanu lunta.",
+                "regional": null,
+                "gloss": "Oh, there is snow on the ground: it must have snowed during the night."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.verbs.perfect.evidential-kaynyt",
+      "kind": "concept",
+      "lemma": "käydä",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "someone has evidently been here",
+      "detail": {
+        "nuance": "Evidential perfect often pairs with *näköjään* or *varmaan* when deducing an unwitnessed visit or action.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pöydällä on kirje: täällä on käynyt joku.",
+            "spoken": "Pöydällä on kirje: tääl on käyny joku.",
+            "regional": null,
+            "gloss": "There is a letter on the table: someone has evidently been here."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pöydällä on kirje: täällä on ___ joku.",
+            "cue": "käydä",
+            "gloss": "There is a letter on the table: someone has evidently been here."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "käynyt",
+            "accept": [
+              "käynyt"
+            ],
+            "reject": [
+              {
+                "text": "kävi",
+                "reason": "With present evidence (*pöydällä on kirje*) for an unwitnessed event, use the perfect (*on käynyt*)."
+              },
+              {
+                "text": "käy",
+                "reason": "Present tense does not describe an event that already left a trace."
+              }
+            ],
+            "lemma": "käynyt",
+            "features": {
+              "PARTICIPLE": "past_active",
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*käydä*, past active participle (evidential perfect)",
+            "note": {
+              "text": "Deductions from physical evidence use the perfect (*on käynyt*, *on unohtanut*), even when the action happened at a past time.",
+              "contrast": {
+                "a": "Täällä on käynyt joku.",
+                "aGloss": "Deduced from a clue",
+                "b": "Täällä kävi joku eilen.",
+                "bGloss": "Direct report"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pöydällä on kirje: täällä on käynyt joku.",
+                "spoken": "Pöydällä on kirje: tääl on käyny joku.",
+                "regional": null,
+                "gloss": "There is a letter on the table: someone has evidently been here."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

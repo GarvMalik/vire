@@ -393,3 +393,59 @@ describe('a Phase 2 database', () => {
     }
   })
 })
+
+describe('Phase 6.4 real curriculum invariants', () => {
+  it('REQ-6401..6404 verifies >= 150 listen cards, all 16 packs, unique note keys, and consecutive syncContent idempotency', async () => {
+    const contentDir = resolve('src/content')
+    const { readContent } = await import('~/content/read.server')
+    const { content, problems } = readContent(contentDir)
+    expect(problems).toEqual([])
+
+    // All 16 packs preserved, including all 6 custom English packs.
+    const packKeys = content.packs.map((p) => p.key)
+    expect(packKeys).toHaveLength(16)
+    for (const customPack of [
+      'en.pack.idioms',
+      'en.pack.c1-swaps',
+      'en.pack.slang-british',
+      'en.pack.slang-american',
+      'en.pack.slang-genz',
+      'en.pack.rare-finds',
+    ]) {
+      expect(packKeys).toContain(customPack)
+    }
+
+    // Zero duplicate note keys, zero empty fronts/backs, and >= 150 listening cards.
+    const allNotes = [...content.chapters.flatMap((c) => c.notes), ...content.packs.flatMap((p) => p.notes)]
+    const keys = allNotes.map((n) => n.key)
+    expect(new Set(keys).size).toBe(keys.length)
+
+    let listenCards = 0
+    for (const n of allNotes) {
+      for (const c of n.cards) {
+        expect(c.prompt.text.trim().length).toBeGreaterThan(0)
+        expect(c.answer.display.trim().length).toBeGreaterThan(0)
+        if (c.mode === 'listen') listenCards++
+      }
+    }
+    expect(listenCards).toBeGreaterThanOrEqual(150)
+
+    // Consecutive syncContent runs on live src/content produce 0 duplicates and invariant FSRS schedules.
+    const db = await open(contentDir)
+    const notesBefore = (await rows<{ count: number }>(db, 'SELECT COUNT(*) AS count FROM notes'))[0]?.count
+    const cardsBefore = (await rows<{ count: number }>(db, 'SELECT COUNT(*) AS count FROM cards'))[0]?.count
+    await startChapter(db, 'Time spans and measures (osma)')
+    const session = await start(db, at(1))
+    await grade(db, session, 3, at(1, 10, 0))
+    const schedBefore = await schedules(db)
+
+    await rows(db, "DELETE FROM settings WHERE key = 'content'")
+    const resync = await syncContent(db, at(2), contentDir)
+    expect(resync).toMatchObject({ status: 'synced', added: 0, replaced: 0, kept: 0, retired: 0 })
+    const notesAfter = (await rows<{ count: number }>(db, 'SELECT COUNT(*) AS count FROM notes'))[0]?.count
+    const cardsAfter = (await rows<{ count: number }>(db, 'SELECT COUNT(*) AS count FROM cards'))[0]?.count
+    expect(notesAfter).toBe(notesBefore)
+    expect(cardsAfter).toBe(cardsBefore)
+    expect(await schedules(db)).toEqual(schedBefore)
+  })
+})

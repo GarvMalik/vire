@@ -145,3 +145,20 @@ vs: Ruoka on hyvää. | The food is good. | Kirja on hyvä. | The book is good.
 rule: In wishes of this kind both words are in the partitive.
 vs: Hyvää matkaa! | Have a good trip! | Se oli hyvä matka. | It was a good trip.
 ex: Hyvää matkaa! | - | Have a good trip!
+
+# monta-vs-paljon | monta | word | pronoun | A1.2 | many (monta + singular partitive vs paljon + plural/mass)
+nuance: *Monta* behaves like a number and always takes the singular partitive (*monta kirjaa*), whereas *paljon* takes plural partitive for countables (*paljon kirjoja*) and singular partitive for mass nouns (*paljon kahvia*).
+ex: Minulla on monta hyvää ystävää. | Mulla on monta hyvää ystävää. | I have many good friends.
+> typed | Minulla on monta hyvää ___. | ystävää | ystävä
+no: ystäviä = *Monta* takes the singular partitive (*monta ystävää*), never the plural. Use *paljon ystäviä* for the plural.
+no: ystävän = After *monta*, the noun is always singular partitive, never genitive.
+rule: *Monta* + singular partitive (*monta kirjaa*, *monta ihmistä*); *paljon* + plural partitive for countables (*paljon kirjoja*) or singular partitive for uncountables (*paljon lunta*).
+vs: monta kirjaa | many books (sg. part.) | paljon kirjoja | many books (pl. part.)
+form: *ystävä*, singular partitive after *monta*
+lemma: ystävä
+is: osanto
+> decide | Kurssilla on paljon (opiskelija). | opiskelijoita | There are many students on the course.
+rule: With countable nouns, *paljon* takes the plural partitive (*paljon opiskelijoita*), while *monta* takes the singular (*monta opiskelijaa*).
+vs: paljon opiskelijoita | *paljon* + pl. part. | monta opiskelijaa | *monta* + sg. part.
+options: opiskelijoita; opiskelijaa; opiskelijat
+instruction: Choose the form after paljon

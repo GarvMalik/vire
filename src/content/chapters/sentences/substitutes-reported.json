@@ -1172,6 +1172,251 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.finaalirakenne-akseen",
+      "kind": "concept",
+      "lemma": "oppiakseen",
+      "pos": null,
+      "cefr": "C2",
+      "gloss": "in order to (-akseen/-äkseen final clause substitute)",
+      "detail": {
+        "nuance": "Formal written and academic Finnish replaces *jotta hän oppisi* with the long first infinitive + possessive suffix (*oppiakseen*, *saadakseen*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hän harjoitteli päivittäin oppiakseen suomea sujuvasti.",
+            "spoken": "Se treenas joka päivä, et se oppis suomee sujuvasti.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "He or she practised daily in order to learn Finnish fluently."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän harjoitteli päivittäin ___ suomea sujuvasti.",
+            "cue": "oppia",
+            "gloss": "He or she practised daily in order to learn Finnish fluently."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "oppiakseen",
+            "accept": [
+              "oppiakseen"
+            ],
+            "reject": [
+              {
+                "text": "oppimaan",
+                "reason": "*Oppimaan* expresses going into an activity; purpose ‘in order to’ uses the translative infinitive + possessive suffix (*oppiakseen*)."
+              },
+              {
+                "text": "oppiessa",
+                "reason": "*-essa* means ‘while learning’, not ‘in order to learn’."
+              }
+            ],
+            "lemma": "oppia",
+            "features": {
+              "MOOD": "A-infinitive",
+              "NEGATIVE": "both",
+              "POSSESSIVE": "3"
+            },
+            "form": "*oppia*, translative infinitive + 3rd person possessive",
+            "note": {
+              "text": "The final clause substitute (*finaalirakenne*) adds *-kse-* + possessive suffix to the A-infinitive (*oppiakseen*, *ymmärtääkseni*, *saadaksemme*).",
+              "contrast": {
+                "a": "oppiakseen",
+                "aGloss": "in order to learn (C2 written)",
+                "b": "jotta oppisi",
+                "bGloss": "so that he/she would learn"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hän harjoitteli päivittäin oppiakseen suomea sujuvasti.",
+                "spoken": "Se treenas joka päivä, et se oppis suomee sujuvasti.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "He or she practised daily in order to learn Finnish fluently."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.passiivin-referatiivi",
+      "kind": "concept",
+      "lemma": "sanotaan",
+      "pos": null,
+      "cefr": "C2",
+      "gloss": "passive referative (kerrotaan rakennettavan / tehdyn)",
+      "detail": {
+        "nuance": "In journalism and official Finnish, passive present (*-tavan/-tävän*) and passive past (*-tun/-tyn*) participles condense reported passive clauses without *että*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Alueelle kerrotaan rakennettavan uusi raitiovaunulinja.",
+            "spoken": "Alueelle kuulemma rakennetaan uus ratikkalinja.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "A new tram line is reported to be under construction in the area."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the completed-action referative",
+            "text": "Which sentence reports a completed past event in C2 journalistic style?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Päätöksen arvioidaan syntyneen yksimielisesti.",
+              "Päätöksen arvioidaan syntyvän yksimielisesti.",
+              "Päätöksen arvioidaan syntymättä yksimielisesti."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Päätöksen arvioidaan syntyneen yksimielisesti.",
+            "accept": [
+              "Päätöksen arvioidaan syntyneen yksimielisesti."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Present *-van/-vän* reports an ongoing or future action (*syntyvän*), whereas past *-neen* reports a completed action (*syntyneen*).",
+              "contrast": {
+                "a": "Päätöksen arvioidaan syntyvän.",
+                "aGloss": "Expected to emerge",
+                "b": "Päätöksen arvioidaan syntyneen.",
+                "bGloss": "Judged to have emerged"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Alueelle kerrotaan rakennettavan uusi raitiovaunulinja.",
+                "spoken": "Alueelle kuulemma rakennetaan uus ratikkalinja.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "A new tram line is reported to be under construction in the area."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.substitutes-reported.temporaalirakenne-tua",
+      "kind": "concept",
+      "lemma": "valmistuttuaan",
+      "pos": null,
+      "cefr": "C2",
+      "gloss": "after having done (-tuaan/-tyään temporal substitute)",
+      "detail": {
+        "nuance": "Replaces *sen jälkeen kun hän oli valmistunut* in formal prose, biographies and academic writing.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Valmistuttuaan yliopistosta hän muutti Tampereelle.",
+            "spoken": "Kun se valmistu yliopistosta, se muutti Tampereelle.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "After graduating from university, he or she moved to Tampere."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ yliopistosta hän muutti Tampereelle.",
+            "cue": "valmistua",
+            "gloss": "After graduating from university, he or she moved to Tampere."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Valmistuttuaan",
+            "accept": [
+              "Valmistuttuaan"
+            ],
+            "reject": [
+              {
+                "text": "Valmistuessaan",
+                "reason": "*-essaan* means ‘while graduating’ (simultaneous), whereas *-tuaan* means ‘after having graduated’ (anterior)."
+              },
+              {
+                "text": "Valmistunut",
+                "reason": "A bare participle cannot replace a temporal clause; use passive past participle partitive + possessive (*valmistuttuaan*)."
+              }
+            ],
+            "lemma": "valmistuttu",
+            "features": {
+              "PARTICIPLE": "past_passive",
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular",
+              "POSSESSIVE": "3"
+            },
+            "form": "*valmistua*, temporal clause substitute (*-tuaan*)",
+            "note": {
+              "text": "Anterior temporal clauses (*kun oli tehnyt*) condense into passive past participle partitive + possessive suffix: *valmistuttuaan*, *syötyään*, *luettuaan*.",
+              "contrast": {
+                "a": "Valmistuttuaan hän muutti.",
+                "aGloss": "After graduating (anterior)",
+                "b": "Valmistuessaan hän muutti.",
+                "bGloss": "While graduating (simultaneous)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Valmistuttuaan yliopistosta hän muutti Tampereelle.",
+                "spoken": "Kun se valmistu yliopistosta, se muutti Tampereelle.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "After graduating from university, he or she moved to Tampere."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

@@ -8413,6 +8413,1577 @@
       "doubt": null
     },
     {
+      "key": "en.precision.bolster",
+      "kind": "word",
+      "lemma": "bolster",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to strengthen or support an argument, position, or system",
+      "detail": {
+        "nuance": "Stronger and more targeted than *help* or *support*: you bolster something that already exists and needs reinforcement against doubt or pressure.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The follow-up interviews bolstered our initial findings.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, journalism",
+        "collocations": [
+          "bolster an argument",
+          "bolster confidence",
+          "bolster the case for"
+        ],
+        "near": [
+          {
+            "text": "reinforce",
+            "difference": "*Reinforce* applies to structures, habits, and beliefs; *bolster* is especially idiomatic for claims, morale, and evidence."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the precise verb meaning to strengthen a claim",
+            "text": "The newly released logs ___ the witness’s account.",
+            "cue": "bol…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "bolster",
+            "accept": [
+              "bolster",
+              "bolstered"
+            ],
+            "reject": [
+              {
+                "text": "boost",
+                "reason": "*Boost* fits numbers or morale, but *bolster* is the sharper word for supporting an account or argument."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *bolster* when new evidence or resources strengthen an existing claim or position.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The newly released logs bolster the witness’s account.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace the loose phrasing with a concise C1-C2 verb",
+            "text": "The extra measurements really helped make our main claim stronger.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The additional measurements bolster our central claim.",
+            "accept": [
+              "The additional measurements bolster our central claim.",
+              "Our central claim is bolstered by the additional measurements."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Bolster* condenses ‘help make stronger’ into a single precise verb suited to academic prose.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The follow-up interviews bolstered our initial findings.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.precipitate",
+      "kind": "word",
+      "lemma": "precipitate",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to trigger or bring about suddenly, often prematurely or undesirably",
+      "detail": {
+        "nuance": "Distinct from merely *causing*: *precipitate* implies suddenness and usually an unwelcome chain reaction.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Removing the confirmation prompt precipitated a wave of accidental subscriptions.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, journalism, academic",
+        "collocations": [
+          "precipitate a crisis",
+          "precipitate a collapse",
+          "precipitate a shift"
+        ],
+        "near": [
+          {
+            "text": "trigger",
+            "difference": "*Trigger* is neutral; *precipitate* conveys speed and often unintended fallout."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the formal verb meaning to trigger suddenly",
+            "text": "A single misleading default can ___ a costly error.",
+            "cue": "pre…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "precipitate",
+            "accept": [
+              "precipitate"
+            ],
+            "reject": [
+              {
+                "text": "prevent",
+                "reason": "*Prevent* is the opposite; here the default suddenly sets off the error."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *precipitate* when an event suddenly triggers a consequence, especially an unwanted one.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "A single misleading default can precipitate a costly error.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace ‘quickly caused’ with a sharper verb",
+            "text": "That sudden interface change quickly caused a sharp drop in user trust.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That abrupt interface change precipitated a sharp drop in user trust.",
+            "accept": [
+              "That abrupt interface change precipitated a sharp drop in user trust.",
+              "A sharp drop in user trust was precipitated by that abrupt interface change."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Precipitate* folds suddenness and causation into one formal verb.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Removing the confirmation prompt precipitated a wave of accidental subscriptions.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.disentangle",
+      "kind": "word",
+      "lemma": "disentangle",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to separate intertwined causes, variables, or concepts clearly",
+      "detail": {
+        "nuance": "Essential in empirical research when two confounded factors must be analysed apart.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The study design allowed us to disentangle visual salience from time pressure.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "academic, analytical",
+        "collocations": [
+          "disentangle the effects of",
+          "disentangle cause from correlation"
+        ],
+        "near": [
+          {
+            "text": "separate",
+            "difference": "*Separate* applies to anything; *disentangle* implies the elements were genuinely knotted together."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the analytical verb for separating confounded factors",
+            "text": "It is hard to ___ cognitive load from interface friction in observational logs.",
+            "cue": "dis…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "disentangle",
+            "accept": [
+              "disentangle"
+            ],
+            "reject": [
+              {
+                "text": "remove",
+                "reason": "Removing deletes one factor; *disentangle* separates intertwined factors so each can be examined."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *disentangle* when confounded factors must be teased apart analytically.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It is hard to disentangle cognitive load from interface friction in observational logs.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express separating confounded factors cleanly",
+            "text": "Our experiment lets us pull apart the mixed-up effects of speed and accuracy.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Our experiment allows us to disentangle the effects of speed and accuracy.",
+            "accept": [
+              "Our experiment allows us to disentangle the effects of speed and accuracy.",
+              "Through this design we can disentangle speed from accuracy."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Disentangle* is the standard scholarly verb for teasing apart confounded variables.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The study design allowed us to disentangle visual salience from time pressure.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.reconcile",
+      "kind": "word",
+      "lemma": "reconcile",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to bring conflicting accounts, findings, or goals into agreement",
+      "detail": {
+        "nuance": "Works for both data (*reconcile conflicting results*) and competing design values (*reconcile speed with oversight*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Designers must reconcile low-friction automation with meaningful human control.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, policy",
+        "collocations": [
+          "reconcile competing demands",
+          "reconcile conflicting findings",
+          "hard to reconcile with"
+        ],
+        "near": [
+          {
+            "text": "resolve",
+            "difference": "*Resolve* settles a problem; *reconcile* shows how two apparently incompatible things can coexist or align."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to bring competing goals into harmony",
+            "text": "How can we ___ autonomous speed with deliberate user oversight?",
+            "cue": "rec…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "reconcile",
+            "accept": [
+              "reconcile"
+            ],
+            "reject": [
+              {
+                "text": "replace",
+                "reason": "Replacing drops one side; *reconcile* seeks a way to honour both sides together."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *reconcile* when harmonising seemingly opposing findings, requirements, or values.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "How can we reconcile autonomous speed with deliberate user oversight?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Rewrite with a precise C1 verb for balancing tensions",
+            "text": "Teams struggle to make fast automation fit together with careful human checking.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Teams struggle to reconcile rapid automation with careful human oversight.",
+            "accept": [
+              "Teams struggle to reconcile rapid automation with careful human oversight.",
+              "Reconciling rapid automation with meaningful human oversight remains difficult."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Reconcile A with B* frames a design or theoretical tension cleanly.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Designers must reconcile low-friction automation with meaningful human control.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.underpin",
+      "kind": "word",
+      "lemma": "underpin",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to form the conceptual, structural, or evidential foundation of",
+      "detail": {
+        "nuance": "Especially idiomatic for assumptions, theories, mechanisms, and arguments that hold a larger claim up.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Three cognitive mechanisms underpin user susceptibility to default-based dark patterns.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic",
+        "collocations": [
+          "underpin an argument",
+          "theoretical assumptions that underpin",
+          "underpinned by evidence"
+        ],
+        "near": [
+          {
+            "text": "support",
+            "difference": "*Support* can be partial or secondary; *underpin* names the load-bearing base."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to form the foundation of",
+            "text": "Clear mental models ___ reliable human oversight of AI agents.",
+            "cue": "und…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "underpin",
+            "accept": [
+              "underpin"
+            ],
+            "reject": [
+              {
+                "text": "undermine",
+                "reason": "*Undermine* weakens a foundation; *underpin* provides it."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Underpin* identifies the foundational theory, evidence, or mechanism beneath a claim.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Clear mental models underpin reliable human oversight of AI agents.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace the informal metaphor with an exact academic verb",
+            "text": "Two key ideas sit at the bottom and hold up the whole framework.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Two core principles underpin the entire framework.",
+            "accept": [
+              "Two core principles underpin the entire framework.",
+              "The entire framework is underpinned by two core principles."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Underpin* expresses foundational support cleanly without clunky spatial wording.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Three cognitive mechanisms underpin user susceptibility to default-based dark patterns.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.accentuate",
+      "kind": "word",
+      "lemma": "accentuate",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to make a feature, contrast, or problem more noticeable",
+      "detail": {
+        "nuance": "Stronger and cleaner than *highlight* when something unintentionally sharpens an existing asymmetry or risk.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tiny approval buttons accentuate the asymmetry between accepting and declining.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, analytical",
+        "collocations": [
+          "accentuate the contrast",
+          "accentuate existing inequalities",
+          "accentuate a flaw"
+        ],
+        "near": [
+          {
+            "text": "emphasise",
+            "difference": "*Emphasise* is usually an intentional rhetorical choice; *accentuate* can be an effect of a design or condition."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to make a contrast stand out more",
+            "text": "High visual clutter can ___ the asymmetry between default and opt-out controls.",
+            "cue": "acc…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "accentuate",
+            "accept": [
+              "accentuate"
+            ],
+            "reject": [
+              {
+                "text": "invent",
+                "reason": "*Accentuate* sharpens something already present rather than creating it from scratch."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *accentuate* when a factor makes an existing contrast or tendency stand out more starkly.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "High visual clutter can accentuate the asymmetry between default and opt-out controls.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Upgrade the informal phrasing with a precise verb",
+            "text": "Small grey labels make the unfair gap between the two choices stand out even more.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Small grey labels accentuate the asymmetry between the two options.",
+            "accept": [
+              "Small grey labels accentuate the asymmetry between the two options.",
+              "The asymmetry between the two options is accentuated by small grey labels."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Accentuate* pairs naturally with nouns like *asymmetry*, *contrast*, and *disparity*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Tiny approval buttons accentuate the asymmetry between accepting and declining.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.encapsulate",
+      "kind": "word",
+      "lemma": "encapsulate",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to express the essential features of something succinctly",
+      "detail": {
+        "nuance": "Captures both compressing complexity and preserving what matters most.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That single dialogue box encapsulates the tension between helpfulness and manipulation.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, editorial",
+        "collocations": [
+          "encapsulate a dilemma",
+          "neatly encapsulate",
+          "encapsulate the core tension"
+        ],
+        "near": [
+          {
+            "text": "summarise",
+            "difference": "*Summarise* lists main points; *encapsulate* distils the essence in a single phrase, example, or figure."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to capture the essence succinctly",
+            "text": "One short quote from Participant 7 ___ the study’s central dilemma.",
+            "cue": "enc…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "encapsulates",
+            "accept": [
+              "encapsulates",
+              "encapsulated"
+            ],
+            "reject": [
+              {
+                "text": "repeats",
+                "reason": "Repeating copies words; *encapsulate* distils the core meaning concisely."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *encapsulate* when a brief example or phrase captures the heart of a wider issue.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "One short quote from Participant 7 encapsulates the study’s central dilemma.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Condense the sentence using a sharp C1 verb",
+            "text": "This example sums up the whole core problem in a very neat way.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This example neatly encapsulates the core dilemma.",
+            "accept": [
+              "This example neatly encapsulates the core dilemma.",
+              "The core dilemma is neatly encapsulated in this example."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Encapsulate* expresses concise distillation far more cleanly than ‘sum up in a neat way’.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "That single dialogue box encapsulates the tension between helpfulness and manipulation.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.calibrate",
+      "kind": "word",
+      "lemma": "calibrate",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to adjust carefully to match reality, risk, or actual reliability",
+      "detail": {
+        "nuance": "Central to human-AI interaction (*calibrated trust*): neither blind over-reliance nor needless scepticism.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Transparent uncertainty cues help users calibrate their trust in the agent’s proposals.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, technical, academic",
+        "collocations": [
+          "calibrate trust",
+          "carefully calibrated",
+          "poorly calibrated expectations"
+        ],
+        "near": [
+          {
+            "text": "adjust",
+            "difference": "*Adjust* is generic; *calibrate* implies aligning against an objective benchmark or actual performance."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the technical verb for tuning trust to true accuracy",
+            "text": "Good oversight interfaces help users ___ their reliance to the model’s actual accuracy.",
+            "cue": "cal…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "calibrate",
+            "accept": [
+              "calibrate"
+            ],
+            "reject": [
+              {
+                "text": "maximise",
+                "reason": "Maximising reliance invites over-trust; *calibrate* aligns reliance with true reliability."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *calibrate* when tuning judgement, trust, or thresholds to match real-world performance.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Good oversight interfaces help users calibrate their reliance to the model’s actual accuracy.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express accurate trust-matching concisely",
+            "text": "Clear confidence labels help people match their level of trust to how accurate the tool actually is.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Clear confidence labels help users calibrate their trust to the tool’s actual accuracy.",
+            "accept": [
+              "Clear confidence labels help users calibrate their trust to the tool’s actual accuracy.",
+              "Users can calibrate their trust more effectively when confidence labels are clear."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Calibrate trust* is the canonical Human-AI Interaction phrase for matching reliance to reliability.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Transparent uncertainty cues help users calibrate their trust in the agent’s proposals.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.presuppose",
+      "kind": "word",
+      "lemma": "presuppose",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to assume something silently in advance as a necessary condition",
+      "detail": {
+        "nuance": "Reveals hidden premises embedded in a question, model, or design before any argument begins.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Traditional consent banners presuppose that users read every clause before clicking.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, philosophy",
+        "collocations": [
+          "presuppose that",
+          "tacitly presuppose",
+          "presuppose a level of expertise"
+        ],
+        "near": [
+          {
+            "text": "assume",
+            "difference": "*Assume* can be explicit or casual; *presuppose* highlights a built-in logical precondition."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the formal verb meaning to assume as a built-in precondition",
+            "text": "Many oversight proposals ___ that users have enough time to audit every step.",
+            "cue": "pre…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "presuppose",
+            "accept": [
+              "presuppose"
+            ],
+            "reject": [
+              {
+                "text": "prove",
+                "reason": "*Prove* establishes a conclusion; *presuppose* takes a condition for granted from the start."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *presuppose* to expose an unstated condition a theory or design silently depends on.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Many oversight proposals presuppose that users have enough time to audit every step.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Tighten the phrasing using a sharp analytical verb",
+            "text": "This workflow quietly takes it for granted from the start that users already know the legal terms.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "This workflow tacitly presupposes that users understand the legal terms.",
+            "accept": [
+              "This workflow tacitly presupposes that users understand the legal terms.",
+              "Understanding of the legal terms is tacitly presupposed by this workflow."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Presuppose* pinpoints hidden preconditions cleanly in critique and methodology.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Traditional consent banners presuppose that users read every clause before clicking.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.scrutinise",
+      "kind": "word",
+      "lemma": "scrutinise",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to examine closely and critically for flaws or hidden details",
+      "detail": {
+        "nuance": "Implies active, sceptical inspection rather than passive reading. Spelled *scrutinize* in US English.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Participants rarely scrutinised pre-filled checkout fields when the agent sounded confident.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, journalism, academic",
+        "collocations": [
+          "closely scrutinise",
+          "scrutinise the assumptions",
+          "withstand scrutiny"
+        ],
+        "near": [
+          {
+            "text": "check",
+            "difference": "*Check* can be quick and routine; *scrutinise* is thorough, critical inspection."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to examine closely and critically",
+            "text": "Under time pressure, users seldom ___ every parameter the agent selects.",
+            "cue": "scr…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "scrutinise",
+            "accept": [
+              "scrutinise",
+              "scrutinize"
+            ],
+            "reject": [
+              {
+                "text": "glance",
+                "reason": "Glancing is brief and surface-level; *scrutinise* means inspecting closely."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *scrutinise* for careful, critical examination of details, claims, or choices.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Under time pressure, users seldom scrutinise every parameter the agent selects.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace the wordy phrase with a single C1 verb",
+            "text": "Busy users hardly ever look really closely and critically at the small print before approving.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Busy users rarely scrutinise the fine print before approving.",
+            "accept": [
+              "Busy users rarely scrutinise the fine print before approving.",
+              "Under time pressure, the fine print is seldom scrutinised prior to approval."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Scrutinise* captures close, sceptical inspection in one crisp word.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Participants rarely scrutinised pre-filled checkout fields when the agent sounded confident.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.juxtapose",
+      "kind": "word",
+      "lemma": "juxtapose",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to place two things side by side so their contrast stands out",
+      "detail": {
+        "nuance": "Useful when comparing designs, registers, or claims directly so differences become immediately visible.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The interface juxtaposes the agent’s proposed action with its financial consequence.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, design critique",
+        "collocations": [
+          "juxtapose A with B",
+          "starkly juxtaposed"
+        ],
+        "near": [
+          {
+            "text": "compare",
+            "difference": "*Compare* discusses similarities and differences in general; *juxtapose* sets items side by side to let the contrast speak."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to place side by side for contrast",
+            "text": "To expose hidden defaults, the preview ___ the chosen option with the cheaper alternative.",
+            "cue": "jux…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "juxtaposes",
+            "accept": [
+              "juxtaposes"
+            ],
+            "reject": [
+              {
+                "text": "hides",
+                "reason": "Hiding conceals options; *juxtapose* places them side by side for contrast."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *juxtapose* when placing two items next to each other highlights their contrast.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "To expose hidden defaults, the preview juxtaposes the chosen option with the cheaper alternative.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Rewrite concisely using a C1 comparison verb",
+            "text": "Putting the agent’s summary right next to the raw checkout total makes the gap obvious.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Juxtaposing the agent’s summary with the raw checkout total exposes the discrepancy.",
+            "accept": [
+              "Juxtaposing the agent’s summary with the raw checkout total exposes the discrepancy.",
+              "The discrepancy becomes obvious when the agent’s summary is juxtaposed with the raw checkout total."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Juxtapose A with B* frames side-by-side comparison sharply.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The interface juxtaposes the agent’s proposed action with its financial consequence.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.perpetuate",
+      "kind": "word",
+      "lemma": "perpetuate",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to cause an undesirable pattern, myth, or bias to continue indefinitely",
+      "detail": {
+        "nuance": "Almost always carries a critical or cautionary slant; you rarely perpetuate something welcome.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Unchecked templates perpetuate deceptive opt-out flows across new web services.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, policy",
+        "collocations": [
+          "perpetuate a myth",
+          "perpetuate bias",
+          "perpetuate dark patterns"
+        ],
+        "near": [
+          {
+            "text": "continue",
+            "difference": "*Continue* is neutral; *perpetuate* implies keeping a flawed state alive."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the formal verb meaning to keep a flawed pattern going",
+            "text": "Rewarding click-through rate alone tends to ___ manipulative interface patterns.",
+            "cue": "per…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "perpetuate",
+            "accept": [
+              "perpetuate"
+            ],
+            "reject": [
+              {
+                "text": "abolish",
+                "reason": "*Abolish* ends a practice; *perpetuate* keeps it going."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *perpetuate* when a mechanism keeps a flawed pattern or misconception alive.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Rewarding click-through rate alone tends to perpetuate manipulative interface patterns.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace ‘keeps going’ with a sharper formal verb",
+            "text": "Copying old templates keeps these misleading sign-up tricks going from one product to the next.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Reusing legacy templates perpetuates misleading sign-up patterns across products.",
+            "accept": [
+              "Reusing legacy templates perpetuates misleading sign-up patterns across products.",
+              "Misleading sign-up patterns are perpetuated when teams reuse legacy templates."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Perpetuate* expresses the ongoing reproduction of undesirable practices cleanly.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Unchecked templates perpetuate deceptive opt-out flows across new web services.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.compound",
+      "kind": "word",
+      "lemma": "compound",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to make an existing problem or difficulty worse by adding to it",
+      "detail": {
+        "nuance": "Emphasises interaction: a second problem stacks onto a first so the combined damage is heavier.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Vague error messages compounded the confusion caused by the unexpected redirect.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, analytical, journalism",
+        "collocations": [
+          "compound the problem",
+          "compounded by",
+          "compound an error"
+        ],
+        "near": [
+          {
+            "text": "exacerbate",
+            "difference": "*Exacerbate* intensifies any bad situation; *compound* highlights one flaw piling directly onto another."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to worsen a problem by adding to it",
+            "text": "Latency spikes ___ the difficulty of intervening before the agent clicks pay.",
+            "cue": "com…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "compound",
+            "accept": [
+              "compound",
+              "compounded"
+            ],
+            "reject": [
+              {
+                "text": "ease",
+                "reason": "*Ease* relieves difficulty; *compound* piles new difficulty onto existing trouble."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *compound* when a second factor adds to and worsens an already difficult situation.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Latency spikes compound the difficulty of intervening before the agent clicks pay.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Tighten the phrasing with a precise C1 verb",
+            "text": "Having no undo button made the already bad mistake even worse.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The absence of an undo option compounded the original error.",
+            "accept": [
+              "The absence of an undo option compounded the original error.",
+              "The original error was compounded by the absence of an undo option."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Compound* conveys stacked, interacting harm far more concisely than ‘made even worse’.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Vague error messages compounded the confusion caused by the unexpected redirect.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.galvanise",
+      "kind": "word",
+      "lemma": "galvanise",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to jolt or spur people into sudden, energetic action",
+      "detail": {
+        "nuance": "Stronger than *motivate* or *encourage*: implies waking people out of inertia. Spelled *galvanize* in US English.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Public reports of unauthorised agent purchases galvanised regulators into drafting new rules.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, journalism, editorial",
+        "collocations": [
+          "galvanise support",
+          "galvanise action",
+          "galvanise regulators"
+        ],
+        "near": [
+          {
+            "text": "prompt",
+            "difference": "*Prompt* is mild and routine; *galvanise* implies an urgent shock into motion."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the verb meaning to spur suddenly into action",
+            "text": "High-profile privacy breaches helped ___ enforcement of the new consumer rules.",
+            "cue": "gal…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "galvanise",
+            "accept": [
+              "galvanise",
+              "galvanize"
+            ],
+            "reject": [
+              {
+                "text": "delay",
+                "reason": "*Delay* slows action down; *galvanise* jolts it forward."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *galvanise* when an event jolts hesitant actors into decisive movement.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "High-profile privacy breaches helped galvanise enforcement of the new consumer rules.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Upgrade ‘suddenly pushed’ with a vivid C1 verb",
+            "text": "The leaked audit suddenly pushed hesitant teams to fix the consent flow at once.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The leaked audit galvanised hesitant teams into overhauling the consent flow.",
+            "accept": [
+              "The leaked audit galvanised hesitant teams into overhauling the consent flow.",
+              "Hesitant teams were galvanised into action by the leaked audit."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Galvanise* conveys urgent momentum after complacency or hesitation.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Public reports of unauthorised agent purchases galvanised regulators into drafting new rules.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "en.precision.conflate",
       "kind": "word",
       "lemma": "conflate",
@@ -14220,6 +15791,678 @@
             "examples": [
               {
                 "standard": "Cutting the training budget in the busiest year was a brave decision.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.attenuate",
+      "kind": "word",
+      "lemma": "attenuate",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to weaken, reduce in force, or taper off an effect",
+      "detail": {
+        "nuance": "Describes a gradual reduction in intensity, signal strength, or causal force rather than complete elimination.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Introducing a brief confirmation step attenuated impulsive errors without slowing experts down.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, scientific, academic",
+        "collocations": [
+          "attenuate an effect",
+          "attenuate risk",
+          "attenuated response"
+        ],
+        "near": [
+          {
+            "text": "mitigate",
+            "difference": "*Mitigate* is deliberate action to make harm less severe; *attenuate* also describes natural or structural weakening of an effect."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to weaken an effect",
+            "text": "Over time, familiarity can ___ the warning’s impact.",
+            "cue": "att…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "attenuate",
+            "accept": [
+              "attenuate"
+            ],
+            "reject": [
+              {
+                "text": "eliminate",
+                "reason": "*Eliminate* means removing an effect completely; *attenuate* means reducing its strength."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *attenuate* for diminishing the force or magnitude of an effect rather than erasing it.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Over time, familiarity can attenuate the warning’s impact.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Tighten the sentence using an exact C2 verb",
+            "text": "After a few sessions, the warning became much weaker in how much it changed behaviour.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "After several sessions, the warning’s behavioural impact was markedly attenuated.",
+            "accept": [
+              "After several sessions, the warning’s behavioural impact was markedly attenuated.",
+              "Repeated exposure markedly attenuated the warning’s effect on behaviour."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Attenuate* expresses a graded drop in effect size with academic precision.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Introducing a brief confirmation step attenuated impulsive errors without slowing experts down.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.circumscribe",
+      "kind": "word",
+      "lemma": "circumscribe",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to restrict within clear limits or draw a tight boundary around",
+      "detail": {
+        "nuance": "Literally ‘to draw a line around’. Emphasises setting explicit boundaries on scope, power, or claims rather than merely shrinking them.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The policy tightly circumscribes which actions an autonomous agent may execute unattended.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, legal, academic",
+        "collocations": [
+          "tightly circumscribed",
+          "circumscribe authority",
+          "circumscribe the scope"
+        ],
+        "near": [
+          {
+            "text": "restrict",
+            "difference": "*Restrict* is general; *circumscribe* highlights deliberate boundary-setting."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to confine within strict boundaries",
+            "text": "The guidelines narrowly ___ the agent’s autonomy during checkout.",
+            "cue": "cir…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "circumscribe",
+            "accept": [
+              "circumscribe"
+            ],
+            "reject": [
+              {
+                "text": "shrink",
+                "reason": "*Shrink* describes size rather than explicit rules or boundaries."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Circumscribe* means to confine power, scope, or authority within defined limits.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The guidelines narrowly circumscribe the agent’s autonomy during checkout.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express boundary-setting concisely at C2 level",
+            "text": "The rules draw tight limits around what the system is allowed to do on its own.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The rules tightly circumscribe the system’s autonomous actions.",
+            "accept": [
+              "The rules tightly circumscribe the system’s autonomous actions.",
+              "The system’s autonomy is tightly circumscribed by the rules."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Circumscribe* captures both limiting and defining the boundary of permitted action.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The policy tightly circumscribes which actions an autonomous agent may execute unattended.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.elucidate",
+      "kind": "word",
+      "lemma": "elucidate",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to make a complex or obscure matter clear by careful explanation",
+      "detail": {
+        "nuance": "Reserved for genuinely intricate mechanisms, subtle distinctions, or tangled evidence, not trivial facts.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Think-aloud protocols helped elucidate why participants overlooked the pre-checked add-on.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic",
+        "collocations": [
+          "elucidate the mechanism",
+          "elucidate the relationship between",
+          "help elucidate"
+        ],
+        "near": [
+          {
+            "text": "explain",
+            "difference": "*Explain* is universal; *elucidate* signals shedding light on something previously opaque."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to clarify an obscure mechanism",
+            "text": "Qualitative interviews can ___ the reasoning behind seemingly irrational clicks.",
+            "cue": "elu…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "elucidate",
+            "accept": [
+              "elucidate"
+            ],
+            "reject": [
+              {
+                "text": "obscure",
+                "reason": "*Obscure* makes things harder to see; *elucidate* makes them clear."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *elucidate* when shedding analytical light on an obscure process or mechanism.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Qualitative interviews can elucidate the reasoning behind seemingly irrational clicks.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace ‘make it much clearer’ with a precise C2 verb",
+            "text": "The interviews helped make it much clearer why users kept missing that hidden fee.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The interviews helped elucidate why users repeatedly missed the hidden fee.",
+            "accept": [
+              "The interviews helped elucidate why users repeatedly missed the hidden fee.",
+              "Why users repeatedly missed the hidden fee was elucidated by the interviews."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Elucidate* fits academic prose when explaining hidden causal or cognitive processes.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Think-aloud protocols helped elucidate why participants overlooked the pre-checked add-on.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.delineate",
+      "kind": "word",
+      "lemma": "delineate",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to describe, map, or distinguish boundaries with precision",
+      "detail": {
+        "nuance": "Literally ‘to mark out with lines’. Ideal for laying out taxonomies, design spaces, or scope boundaries.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The taxonomy delineates deceptive interface patterns from legitimate persuasive cues.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic",
+        "collocations": [
+          "clearly delineate",
+          "delineate the boundaries of",
+          "delineate three categories"
+        ],
+        "near": [
+          {
+            "text": "outline",
+            "difference": "*Outline* gives a rough sketch; *delineate* draws crisp edges between categories or responsibilities."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to mark boundaries precisely",
+            "text": "Section 2 ___ the boundary between benign nudges and coercive dark patterns.",
+            "cue": "del…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "delineates",
+            "accept": [
+              "delineates"
+            ],
+            "reject": [
+              {
+                "text": "blurs",
+                "reason": "*Blurs* obscures a boundary; *delineate* draws it sharply."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *delineate* when marking clear analytical boundaries or categories.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Section 2 delineates the boundary between benign nudges and coercive dark patterns.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express boundary-drawing concisely at C2 level",
+            "text": "Chapter 2 draws a clear line separating ordinary help prompts from manipulative design tricks.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Chapter 2 clearly delineates ordinary help prompts from manipulative patterns.",
+            "accept": [
+              "Chapter 2 clearly delineates ordinary help prompts from manipulative patterns.",
+              "The boundary between ordinary prompts and manipulative patterns is clearly delineated in Chapter 2."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Delineate* communicates crisp conceptual separation in academic writing.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The taxonomy delineates deceptive interface patterns from legitimate persuasive cues.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.instantiate",
+      "kind": "word",
+      "lemma": "instantiate",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to represent an abstract principle or category in a concrete case",
+      "detail": {
+        "nuance": "Bridges theory and prototype cleanly in HCI, philosophy, and computer science.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Each experimental task instantiates a distinct category from the dark-pattern taxonomy.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "academic, technical",
+        "collocations": [
+          "instantiate a principle",
+          "concretely instantiated in",
+          "instantiate a pattern"
+        ],
+        "near": [
+          {
+            "text": "illustrate",
+            "difference": "*Illustrate* gives an example to clarify; *instantiate* builds or embodies an abstract concept as a concrete instance."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to embody an abstract idea concretely",
+            "text": "The prototype ___ three oversight mechanisms described in the design framework.",
+            "cue": "ins…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "instantiates",
+            "accept": [
+              "instantiates"
+            ],
+            "reject": [
+              {
+                "text": "ignores",
+                "reason": "Ignoring leaves a concept out; *instantiate* realises it concretely."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *instantiate* when a concrete design, example, or test case embodies an abstract concept.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The prototype instantiates three oversight mechanisms described in the design framework.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express turning an abstract principle into a concrete prototype",
+            "text": "Our mock checkout page puts the abstract oversight principle into a real concrete form.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Our mock checkout page instantiates the oversight principle concretely.",
+            "accept": [
+              "Our mock checkout page instantiates the oversight principle concretely.",
+              "The oversight principle is instantiated in our mock checkout prototype."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Instantiate* is the exact scholarly verb connecting conceptual models to concrete artefacts.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Each experimental task instantiates a distinct category from the dark-pattern taxonomy.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "en.precision.ameliorate",
+      "kind": "word",
+      "lemma": "ameliorate",
+      "pos": "verb",
+      "cefr": "C2",
+      "gloss": "to make a bad, painful, or unsatisfactory condition measurably better",
+      "detail": {
+        "nuance": "Applies only to problems or hardships, never to something already good (you improve good performance; you ameliorate harm or friction).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Structured summary cards helped ameliorate alert fatigue during long review sessions.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "formal, academic, policy",
+        "collocations": [
+          "ameliorate the impact",
+          "ameliorate friction",
+          "ameliorate conditions"
+        ],
+        "near": [
+          {
+            "text": "mitigate",
+            "difference": "*Mitigate* softens severity or risk; *ameliorate* actively improves an unsatisfactory state."
+          }
+        ]
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the C2 verb meaning to make a bad condition better",
+            "text": "Grouping low-risk permissions into one digest can ___ notification fatigue.",
+            "cue": "ame…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "ameliorate",
+            "accept": [
+              "ameliorate"
+            ],
+            "reject": [
+              {
+                "text": "worsen",
+                "reason": "*Worsen* deepens a problem; *ameliorate* eases and improves it."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Use *ameliorate* strictly for improving a harmful, uncomfortable, or deficient condition.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Grouping low-risk permissions into one digest can ameliorate notification fatigue.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Replace ‘make much better’ with a precise C2 verb",
+            "text": "Showing only high-risk actions helped make the users’ growing review fatigue much better.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Surfacing only high-risk actions helped ameliorate review fatigue.",
+            "accept": [
+              "Surfacing only high-risk actions helped ameliorate review fatigue.",
+              "Review fatigue was noticeably ameliorated by surfacing only high-risk actions."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ameliorate* is reserved for easing negative conditions such as fatigue, risk, or inequity.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Structured summary cards helped ameliorate alert fatigue during long review sessions.",
                 "spoken": null,
                 "regional": null,
                 "gloss": null

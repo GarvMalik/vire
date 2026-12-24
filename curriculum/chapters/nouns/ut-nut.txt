@@ -1,0 +1,132 @@
+key: fi.nouns.ut-nut
+read: yes
+idea: Three smaller nominal types trip learners up because they look alike in the basic form: short *-ut/-yt* nouns and adjectives (*olut*, *lyhyt*) replace *-t* with *-e-*; *-nut/-nyt* participles (*väsynyt*, *kadonnut*) expand to *-nee-*; and *-tar/-tär* nouns (*tytär*) have reverse Type B gradation (*tytär : tyttären*). Separating these three stems solves a huge share of A2-B1 reading and writing errors.
+confused: fi.nouns.as-ton-in | Words in *-as*, *-ton* and *-in* also change their stem and use Type B reverse gradation, just like *-tar*.
+confused: fi.nouns.us | Words in *-us/-ys* split between *-ukse-* and *-ute-*, while *-ut/-yt* drops *-t* for *-e-* (*oluen*) and *-nut/-nyt* shifts to *-nee-* (*väsyneen*).
+
+== Short *-ut/-yt* words: *-t* becomes *-e-*
+A small, high-frequency group of nouns and adjectives ends in *-ut* or *-yt*: *olut*, *lyhyt*, *kevyt*, *ohut*, *neitsyt*. Drop *-t* and add *-e-* for the vowel stem (*olue-*, *lyhye-*). There is no consonant gradation (Zero KPT). The partitive singular adds *-ta/-tä* directly to the basic form (*olutta*, *lyhyttä*).
+table: Short *-ut/-yt* stems (Zero KPT)
+| Basic form | Genitive | Partitive | Illative | Meaning (en)
+| olut | olue|n | olut|ta | olue|en | beer
+| lyhyt | lyhye|n | lyhyt|tä | lyhye|en | short
+| kevyt | kevye|n | kevyt|tä | kevye|en | light (weight)
+| ohut | ohue|n | ohut|ta | ohue|en | thin
+ex: Tämä takki on kevyt, mutta lämmin. | Tää takki on kevyt, mut lämmin. | This coat is light, yet warm.
+ex: Otin yhden kylmän oluen. | Mä otin yhen kylmän oluen. | I had one cold beer.
+
+== *-nut/-nyt* participles: *-nee-* stem
+Past active participles used as adjectives (*väsynyt*, *onnistunut*, *kadonnut*, *kulunut*, *tottunut*) never behave like *lyhyt*. Replace *-nut/-nyt* with *-nee-* in every vowel-stem case (*väsyneen*, *väsyneet*, *väsyneitä*). The partitive singular adds *-ta/-tä* to the basic form (*väsynyttä*).
+table: *-nut/-nyt* participle adjectives
+| Basic form | Genitive | Plural nominative | Plural partitive | Meaning (en)
+| väsynyt | väsynee|n | väsynee|t | väsyne|itä | tired
+| kadonnut | kadonnee|n | kadonnee|t | kadonne|ita | missing, lost
+| kulunut | kulunee|n | kulunee|t | kulune|ita | worn, past
+ex: Väsyneet opiskelijat menivät kotiin. | Väsyneet opiskelijat meni kotiin. | The tired students went home.
+
+== *-tar/-tär* nouns: reverse Type B gradation
+Nouns ending in *-tar/-tär* (*tytär*, *kuningatar*, *laulajatar*) have a weak basic form and a strong vowel stem in *-ttare-/-ttäre-* (Type B KPT: *t→tt*). The partitive singular adds *-ta/-tä* to the consonant stem (*tytärtä*).
+ex: Hänen tyttärensä opiskelee Tampereella. | Sen tytär opiskelee Tampereella. | His or her daughter studies in Tampere.
+
+# olut | olut | word | noun | A2.1 | beer
+nuance: Short *-ut* word: stem *olue-*, no KPT.
+forms: genitive = oluen; partitive = olutta; illative = olueen; plural partitive = oluita
+ex: Saisinko yhden kylmän oluen? | Saisinks mä yhen kylmän oluen? | Could I have one cold beer?
+> typed | Saisinko yhden kylmän ___? | oluen | olut
+no: olutin = *-ut* words do not add *-i-*; they replace *-t* with *-e-* to form *oluen*.
+no: olutten = *Olut* is not a participle, so there is no double *t* or *-nee-*.
+rule: In *-ut/-yt* words (*olut*, *lyhyt*, *kevyt*, *ohut*), drop *-t* and add *-e-* before case endings: *oluen*.
+vs: olut : oluen | short *-ut* | väsynyt : väsyneen | *-nut* participle | remark
+form: *olut*, genitive (*-ut → -ue-*)
+> listen | Which word is it? | oluen
+rule: Listen for the vowel stem *oluen* (*-ue-*), distinct from partitive *olutta* and plural *oluita*.
+vs: oluen | of a beer | olutta | some beer
+options: oluen; olutta; oluita
+lang: en
+
+# lyhyt | lyhyt | word | adjective | A2.1 | short (length or duration)
+nuance: Follows the same *-ue-/-ye-* pattern as *olut*, with zero gradation.
+forms: genitive = lyhyen; partitive = lyhyttä; plural = lyhyet; plural partitive = lyhyitä
+ex: Talvella päivät ovat hyvin lyhyet. | Talvella päivät on hyvin lyhyet. | In winter the days are very short.
+> typed | Talvella päivät ovat hyvin ___. | lyhyet | lyhyt
+no: lyhytet = Drop *-t* and insert *-e-* to form *lyhyet*.
+no: lyhyneet = *Lyhyt* is a short *-yt* adjective, not a *-nyt* participle.
+rule: Short *-yt* adjectives change *-yt* to *-ye-* in the vowel stem: *lyhyt : lyhyen : lyhyet*.
+vs: lyhyt : lyhyet | short | väsynyt : väsyneet | tired | remark
+form: *lyhyt*, plural nominative
+is: plural nimento
+> listen | Which word is it? | lyhyet
+rule: *Lyhyet* has no *-n-* before *-e-*; compare participle *väsyneet*.
+vs: lyhyet | short (pl.) | lyhyttä | short (part.)
+options: lyhyet; lyhyen; lyhyttä
+lang: en
+
+# kevyt | kevyt | word | adjective | A2.2 | light (in weight)
+nuance: Same *-ye-* stem as *lyhyt*; also used for light meals (*kevyt lounas*).
+forms: genitive = kevyen; partitive = kevyttä; plural = kevyet
+ex: Ostin kevyen repun matkaa varten. | Mä ostin kevyen repun matkaa varten. | I bought a light backpack for the trip.
+> typed | Ostin ___ repun matkaa varten. | kevyen | kevyt
+no: kevytin = Drop *-t* and add *-e-* to form *kevyen*.
+no: kevyneen = *Kevyt* is an *-yt* adjective, not a *-nyt* participle.
+rule: *Kevyt* follows the *-yt → -ye-* stem pattern with zero gradation: *kevyen*.
+vs: kevyt : kevyen | light | ohut : ohuen | thin | remark
+form: *kevyt*, total object *-n*
+is: omanto
+
+# ohut | ohut | word | adjective | A2.2 | thin
+nuance: Contrasts with *paksu* (thick). Same *-ue-* stem as *olut*.
+forms: genitive = ohuen; partitive = ohutta; plural = ohuet
+ex: Syksyllä tarvitsen vain ohuen takin. | Syksyllä mä tarviin vaan ohuen takin. | In autumn I only need a thin coat.
+> typed | Syksyllä tarvitsen vain ___ takin. | ohuen | ohut
+no: ohutin = Replace *-t* with *-e-* to form *ohuen*.
+no: ohuun = The stem vowel is *-e-*, not a lengthened *-u-*.
+rule: *Ohut* belongs to the *-ut → -ue-* group: *ohut : ohuen : ohutta*.
+vs: ohut : ohuen | thin | paksu : paksun | thick | remark
+form: *ohut*, genitive
+is: omanto
+
+# vasynyt | väsynyt | word | adjective | A2.1 | tired
+nuance: Past active participle of *väsyä*, used as an everyday adjective. Stem *väsynee-*.
+forms: genitive = väsyneen; partitive = väsynyttä; plural = väsyneet; plural partitive = väsyneitä
+ex: Opiskelijat olivat todella väsyneitä illalla. | Opiskelijat oli tosi väsyneitä illalla. | The students were really tired in the evening.
+> typed | Opiskelijat olivat todella ___ illalla. | väsyneitä | väsynyt
+no: väsynyitä = *-nyt* participles build their plural on *-nee-* to form *väsyneitä*.
+no: väsynyttä = *Opiskelijat* is plural, so the adjective must be plural partitive (*väsyneitä*), not singular (*väsynyttä*).
+rule: Participle adjectives in *-nut/-nyt* change to *-nee-* in the vowel stem and *-nei-* in the plural: *väsyneet*, *väsyneitä*.
+vs: lyhyt : lyhyitä | short (pl. part.) | väsynyt : väsyneitä | tired (pl. part.) | remark
+form: *väsynyt*, plural partitive
+is: plural osanto
+> listen | Which form is it? | väsyneitä
+rule: Listen for the *-nei-* stem in plural *väsyneitä*, distinct from singular partitive *väsynyttä*.
+vs: väsyneitä | tired (pl.) | väsynyttä | tired (sg.)
+options: väsyneitä; väsynyttä; väsyneen
+lang: en
+
+# kadonnut | kadonnut | word | adjective | A2.2 | missing, lost
+nuance: Past participle of *kadota* (to disappear). Stem *kadonnee-*.
+forms: genitive = kadonneen; partitive = kadonnutta; plural = kadonneet
+ex: Löysin kadonneen avaimen sohvan alta. | Mä löysin kadonneen avaimen sohvan alta. | I found the missing key under the sofa.
+> typed | Löysin ___ avaimen sohvan alta. | kadonneen | kadonnut
+no: kadonnuen = *-nut* participles shift to *-nee-*, not *-ue-*: *kadonneen*.
+no: kadonnutin = Never add *-i-* to a *-nut* participle; use *-nee-*.
+rule: All *-nut/-nyt* participles use the *-nee-* vowel stem: *kadonnut : kadonneen*.
+vs: olut : oluen | *-ut* noun | kadonnut : kadonneen | *-nut* participle | remark
+form: *kadonnut*, genitive
+is: omanto
+
+# tytar | tytär | word | noun | A2.1 | daughter
+nuance: *-tar/-tär* noun with Type B reverse KPT (*t → tt* in the vowel stem *tyttäre-*).
+forms: genitive = tyttären; partitive = tytärtä; plural = tyttäret
+ex: Naapurin tyttäret käyvät samaa koulua. | Naapurin tyttäret käy samaa koulua. | The neighbour’s daughters go to the same school.
+> typed | Naapurin ___ käyvät samaa koulua. | tyttäret | tytär
+no: tytärät = *-tär* nouns use stem *-ttäre-* with reverse Type B gradation (*t→tt*): *tyttäret*.
+no: tytäreit = The vowel stem doubles the *t* (*tyttäre-*), so the plural nominative is *tyttäret*.
+rule: Nouns in *-tar/-tär* add *-e-* and strengthen the consonant (Type B KPT): *tytär : tyttären : tyttäret*.
+vs: tytär | daughter (weak basic) | tyttären | daughter’s (strong stem) | remark
+form: *tytär*, plural nominative, Type B KPT (*t→tt*)
+is: plural nimento
+> listen | Which form is it? | tyttären
+rule: Hear the long *tt* in the strong stem *tyttären* against the short *t* of basic *tytär*.
+vs: tyttären | daughter’s | tytärtä | daughter (part.)
+options: tyttären; tytär; tytärtä
+lang: en

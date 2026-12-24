@@ -1127,6 +1127,163 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.ei-saa-vs-ei-tarvitse",
+      "kind": "concept",
+      "lemma": "ei saa",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "forbidden (ei saa) vs not required (ei tarvitse)",
+      "detail": {
+        "nuance": "Crucial modal contrast: *et saa* means ‘you must not / are not allowed to’, whereas *sinun ei tarvitse* means ‘you do not need to’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kirjastossa ei saa puhua kovaa.",
+            "spoken": "Kirjastossa ei saa puhuu kovaa.",
+            "regional": null,
+            "gloss": "You must not speak loudly in the library."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the matching modal sentence",
+            "text": "It is Sunday, so you do not have to wake up early. Which modal fits?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Sinun ei tarvitse herätä aikaisin.",
+              "Et saa herätä aikaisin.",
+              "Sinun pitää herätä aikaisin."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Sinun ei tarvitse herätä aikaisin.",
+            "accept": [
+              "Sinun ei tarvitse herätä aikaisin."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ei tarvitse* (genitive person) means ‘not necessary’; *ei saa* (nominative person) means ‘prohibited / not allowed’.",
+              "contrast": {
+                "a": "Sinun ei tarvitse tulla.",
+                "aGloss": "You don’t have to come.",
+                "b": "Et saa tulla.",
+                "bGloss": "You must not come."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kirjastossa ei saa puhua kovaa.",
+                "spoken": "Kirjastossa ei saa puhuu kovaa.",
+                "regional": null,
+                "gloss": "You must not speak loudly in the library."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.necessity.tykata-vs-pitaa",
+      "kind": "word",
+      "lemma": "tykätä",
+      "pos": "verb, type 4",
+      "cefr": "A2.1",
+      "gloss": "to like (tykätä + -sta / infinitive vs pitää polysemy)",
+      "detail": {
+        "nuance": "Both *tykätä* and *pitää* take *-sta/-stä* for nouns (*tykkään kahvista* / *pidän kahvista*), and *tykätä* also pairs freely with an infinitive (*tykkään uida*), whereas *pitää* + infinitive means ‘must’ (*minun pitää uida*).",
+        "spoken": "tykätä",
+        "forms": [
+          {
+            "label": "I, present",
+            "form": "tykkään"
+          },
+          {
+            "label": "I, past",
+            "form": "tykkäsin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Tykkään kävellä järven rannalla.",
+            "spoken": "Mä tykkään kävellä järven rannalla.",
+            "regional": null,
+            "gloss": "I like walking by the lakeshore."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the sentence meaning I like to read",
+            "text": "Which sentence means ‘I like to read’ (not ‘I have to read’)?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Tykkään lukea.",
+              "Minun pitää lukea.",
+              "Pidän lukea."
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Tykkään lukea.",
+            "accept": [
+              "Tykkään lukea."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Minun pitää lukea* means ‘I must read’ (necessity). For ‘I like to read’, use *tykkään lukea* or *pidän lukemisesta* (*-minen* noun + *-sta*).",
+              "contrast": {
+                "a": "Tykkään lukea.",
+                "aGloss": "I like to read.",
+                "b": "Minun pitää lukea.",
+                "bGloss": "I have to read."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tykkään kävellä järven rannalla.",
+                "spoken": "Mä tykkään kävellä järven rannalla.",
+                "regional": null,
+                "gloss": "I like walking by the lakeshore."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

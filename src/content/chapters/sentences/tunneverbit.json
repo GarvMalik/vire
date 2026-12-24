@@ -1,0 +1,1141 @@
+{
+  "key": "fi.sentences.tunneverbit",
+  "domain": "sentences",
+  "title": "Feeling causatives: minua väsyttää",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Finnish has a large family of feeling causatives (*tunneverbit* or *tunnekausatiivit*) such as *väsyttää*, *pelottaa*, *harmittaa* and *jännittää*. In these clauses, the person who feels the emotion is not the grammatical subject: they stand in the partitive (*minua*, *sinua*, *meitä*), and the verb stays in the third person singular. Compare passive feeling (*Minua pelottaa*, ‘I feel scared’) with an active verb (*Minä pelkään koiria*, ‘I fear dogs’).",
+    "sections": [
+      {
+        "heading": "The experiencer in the partitive",
+        "text": "In a *tunneverbi* clause, the verb literally means ‘makes (someone) feel X’. Because no person is named as subject, the verb stays in the 3rd person singular (*väsyttää*, *jännittää*, *harmittaa*), and the person experiencing the feeling takes the partitive (*minua*, *sinua*, *häntä*, *opiskelijoita*). In spoken Finnish, *minua* shortens to *mua* and *sinua* to *sua*.",
+        "examples": [
+          {
+            "standard": "Minua jännittää huominen esitelmä.",
+            "spoken": "Mua jännittää huominen esitelmä.",
+            "regional": null,
+            "gloss": "I’m nervous about tomorrow’s presentation."
+          },
+          {
+            "standard": "Minua harmittaa, että myöhästyin bussista.",
+            "spoken": "Mua harmittaa, et myöhästyin bussista.",
+            "regional": null,
+            "gloss": "I’m annoyed that I missed the bus."
+          }
+        ],
+        "table": {
+          "caption": "Common feeling causatives (*tunneverbit*)",
+          "columns": [
+            {
+              "title": "Standard",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "Minua väsyttää.",
+              "I feel tired."
+            ],
+            [
+              "Minua jännittää.",
+              "I feel nervous or excited."
+            ],
+            [
+              "Minua harmittaa.",
+              "I feel annoyed or sorry."
+            ],
+            [
+              "Minua pelottaa.",
+              "I feel scared."
+            ],
+            [
+              "Minua ärsyttää.",
+              "I feel irritated."
+            ],
+            [
+              "Minua palelee.",
+              "I feel cold."
+            ],
+            [
+              "Minua huimaa.",
+              "I feel dizzy."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Feeling causative against active verb",
+        "text": "Many feelings come in pairs. *Minua pelottaa* describes the feeling washing over you; *minä pelkään hämähäkkejä* names you as the subject fearing something specific. Similarly, *minua naurattaa* (‘I feel like laughing’) differs from *minä nauran* (‘I am laughing’).",
+        "examples": [
+          {
+            "standard": "Minua pelottaa kävellä yksin pimeässä.",
+            "spoken": "Mua pelottaa kävellä yksin pimeessä.",
+            "regional": null,
+            "gloss": "I feel scared walking alone in the dark."
+          },
+          {
+            "standard": "Minä pelkään koiria.",
+            "spoken": "Mä pelkään koiria.",
+            "regional": null,
+            "gloss": "I’m afraid of dogs."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.sentences.possession",
+        "why": "Possession puts the person in the adessive (*minulla on nälkä*), whereas feeling causatives put the person in the partitive (*minua väsyttää*)."
+      },
+      {
+        "key": "fi.object.partitive-verbs",
+        "why": "Active partitive verbs (*pelkään pimeää*) have a nominative subject and a partitive object; *tunneverbit* put the experiencer in the partitive and stay in the 3rd person singular."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.sentences.tunneverbit.tunne-vasyttaa",
+      "kind": "word",
+      "lemma": "väsyttää",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to make feel tired",
+      "detail": {
+        "nuance": "One of the most frequent everyday *tunneverbit*. Person in partitive, verb always 3rd sg.",
+        "spoken": "väsyttää",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "väsyttää"
+          },
+          {
+            "label": "it, past",
+            "form": "väsytti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua väsyttää tänään todella paljon.",
+            "spoken": "Mua väsyttää tänään tosi paljon.",
+            "regional": null,
+            "gloss": "I feel really tired today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ väsyttää tänään todella paljon.",
+            "cue": "minä",
+            "gloss": "I feel really tired today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minua",
+            "accept": [
+              "Minua"
+            ],
+            "reject": [
+              {
+                "text": "Minä",
+                "reason": "With *väsyttää*, the tired person is in the partitive (*minua*), never the nominative."
+              },
+              {
+                "text": "Minulla",
+                "reason": "*Minulla* is used with *on* (*minulla on nälkä*), not with *tunneverbit*."
+              }
+            ],
+            "lemma": "minä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*minä*, partitive experiencer",
+            "note": {
+              "text": "With feeling causatives (*väsyttää*, *nukuttaa*), the experiencer is in the partitive (*minua*) and the verb stays in the 3rd person singular.",
+              "contrast": {
+                "a": "Minua väsyttää.",
+                "aGloss": "I feel tired.",
+                "b": "Minulla on nälkä.",
+                "bGloss": "I am hungry."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua väsyttää tänään todella paljon.",
+                "spoken": "Mua väsyttää tänään tosi paljon.",
+                "regional": null,
+                "gloss": "I feel really tired today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minua väsyttää tänään todella paljon.",
+            "cue": null,
+            "gloss": "I feel really tired today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mua väsyttää tänään tosi paljon.",
+            "register": "spoken",
+            "accept": [
+              "Mua väsyttää tänään tosi paljon."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minua väsyttää tänään todella paljon.",
+                "spoken": "Mua väsyttää tänään tosi paljon.",
+                "regional": null,
+                "gloss": "I feel really tired today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-jannittaa",
+      "kind": "word",
+      "lemma": "jännittää",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to make nervous or excited",
+      "detail": {
+        "nuance": "Covers both exam nerves and happy anticipation.",
+        "spoken": "jännittää",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "jännittää"
+          },
+          {
+            "label": "it, past",
+            "form": "jännitti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Sinua taitaa jännittää ennen koetta.",
+            "spoken": "Sua taitaa jännittää ennen koetta.",
+            "regional": null,
+            "gloss": "You seem nervous before the exam."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ taitaa jännittää ennen koetta.",
+            "cue": "sinä",
+            "gloss": "You seem nervous before the exam."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Sinua",
+            "accept": [
+              "Sinua"
+            ],
+            "reject": [
+              {
+                "text": "Sinä",
+                "reason": "The experiencer of *jännittää* takes the partitive (*sinua*)."
+              },
+              {
+                "text": "Sinulla",
+                "reason": "Use partitive *sinua*, not adessive *sinulla*, with *jännittää*."
+              }
+            ],
+            "lemma": "sinä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sinä*, partitive experiencer",
+            "note": {
+              "text": "*Jännittää* puts the nervous person in the partitive (*sinua*, spoken *sua*).",
+              "contrast": {
+                "a": "Sinua jännittää.",
+                "aGloss": "You feel nervous.",
+                "b": "Sinä jännität koetta.",
+                "bGloss": "You are nervous about the exam."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinua taitaa jännittää ennen koetta.",
+                "spoken": "Sua taitaa jännittää ennen koetta.",
+                "regional": null,
+                "gloss": "You seem nervous before the exam."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which verb is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "jännittää",
+              "harmittaa",
+              "ärsyttää"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jännittää",
+            "accept": [
+              "jännittää"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Hear *jännittää* (make nervous) against *harmittaa* (annoy) and *ärsyttää* (irritate).",
+              "contrast": {
+                "a": "jännittää",
+                "aGloss": "makes nervous",
+                "b": "harmittaa",
+                "bGloss": "annoys"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Sinua taitaa jännittää ennen koetta.",
+                "spoken": "Sua taitaa jännittää ennen koetta.",
+                "regional": null,
+                "gloss": "You seem nervous before the exam."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-harmittaa",
+      "kind": "word",
+      "lemma": "harmittaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to annoy, make feel sorry or disappointed",
+      "detail": {
+        "nuance": "Very common for mild regret or frustration (*minua harmittaa, että...*).",
+        "spoken": "harmittaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "harmittaa"
+          },
+          {
+            "label": "it, past",
+            "form": "harmitti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Meitä harmitti, että satoi koko päivän.",
+            "spoken": "Meitä harmitti, et satoi koko päivän.",
+            "regional": null,
+            "gloss": "We were disappointed that it rained all day."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ harmitti, että satoi koko päivän.",
+            "cue": "me",
+            "gloss": "We were disappointed that it rained all day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Meitä",
+            "accept": [
+              "Meitä"
+            ],
+            "reject": [
+              {
+                "text": "Me",
+                "reason": "The experiencer of *harmittaa* is always in the partitive: *meitä*."
+              },
+              {
+                "text": "Meillä",
+                "reason": "*Harmittaa* takes partitive *meitä*, not adessive *meillä*."
+              }
+            ],
+            "lemma": "me",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*me*, partitive experiencer",
+            "note": {
+              "text": "With *harmittaa*, put the person in the partitive (*meitä*) and keep the verb 3rd person singular (*harmitti*).",
+              "contrast": {
+                "a": "Meitä harmitti.",
+                "aGloss": "We felt sorry/annoyed.",
+                "b": "Meillä oli kiire.",
+                "bGloss": "We were in a hurry."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meitä harmitti, että satoi koko päivän.",
+                "spoken": "Meitä harmitti, et satoi koko päivän.",
+                "regional": null,
+                "gloss": "We were disappointed that it rained all day."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which verb is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "harmittaa",
+              "hävettää",
+              "kaduttaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "harmittaa",
+            "accept": [
+              "harmittaa"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Harmittaa* expresses disappointment or mild regret; *hävettää* expresses embarrassment.",
+              "contrast": {
+                "a": "harmittaa",
+                "aGloss": "annoys, disappoints",
+                "b": "hävettää",
+                "bGloss": "embarrasses"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Meitä harmitti, että satoi koko päivän.",
+                "spoken": "Meitä harmitti, et satoi koko päivän.",
+                "regional": null,
+                "gloss": "We were disappointed that it rained all day."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-pelottaa",
+      "kind": "word",
+      "lemma": "pelottaa",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to frighten, make feel scared",
+      "detail": {
+        "nuance": "Contrast *minua pelottaa* (feeling causative) with active *minä pelkään* (to fear).",
+        "spoken": "pelottaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "pelottaa"
+          },
+          {
+            "label": "it, past",
+            "form": "pelotti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Häntä pelotti pimeässä metsässä.",
+            "spoken": "Sitä pelotti pimeessä metsässä.",
+            "regional": null,
+            "gloss": "He or she felt scared in the dark forest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "___ pelotti pimeässä metsässä.",
+            "cue": "hän",
+            "gloss": "He or she felt scared in the dark forest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Häntä",
+            "accept": [
+              "Häntä"
+            ],
+            "reject": [
+              {
+                "text": "Hän",
+                "reason": "*Pelottaa* puts the frightened person in the partitive: *häntä*."
+              },
+              {
+                "text": "Hänellä",
+                "reason": "Use partitive *häntä* with *pelottaa*."
+              }
+            ],
+            "lemma": "hän",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hän*, partitive experiencer",
+            "note": {
+              "text": "*Pelottaa* takes a partitive experiencer (*häntä*); the active verb *pelätä* takes a nominative subject (*hän pelkää*).",
+              "contrast": {
+                "a": "Häntä pelotti.",
+                "aGloss": "He or she felt scared.",
+                "b": "Hän pelkäsi koiraa.",
+                "bGloss": "He or she feared the dog."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Häntä pelotti pimeässä metsässä.",
+                "spoken": "Sitä pelotti pimeessä metsässä.",
+                "regional": null,
+                "gloss": "He or she felt scared in the dark forest."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the active verb frame",
+            "text": "___ pimeää.",
+            "cue": null,
+            "gloss": "I am afraid of the dark.",
+            "options": [
+              "Minä pelkään",
+              "Minua pelottaa",
+              "Minulla on pelko"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Minä pelkään",
+            "accept": [
+              "Minä pelkään"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Pelätä* is an active verb with a nominative subject (*minä pelkään*) and a partitive object (*pimeää*).",
+              "contrast": {
+                "a": "Minä pelkään pimeää.",
+                "aGloss": "I fear the dark.",
+                "b": "Minua pelottaa.",
+                "bGloss": "I feel scared."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Häntä pelotti pimeässä metsässä.",
+                "spoken": "Sitä pelotti pimeessä metsässä.",
+                "regional": null,
+                "gloss": "He or she felt scared in the dark forest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-arsyttaa",
+      "kind": "word",
+      "lemma": "ärsyttää",
+      "pos": "verb, type 1",
+      "cefr": "A2.2",
+      "gloss": "to irritate, annoy",
+      "detail": {
+        "nuance": "Stronger than *harmittaa*; used for irritating noise, delays or habits.",
+        "spoken": "ärsyttää",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "ärsyttää"
+          },
+          {
+            "label": "it, past",
+            "form": "ärsytti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua ärsytti kova melu kirjastossa.",
+            "spoken": "Mua ärsytti kova melu kirjastossa.",
+            "regional": null,
+            "gloss": "Loud noise in the library irritated me."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minua ___ kova melu kirjastossa.",
+            "cue": "ärsyttää",
+            "gloss": "Loud noise in the library irritated me."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ärsytti",
+            "accept": [
+              "ärsytti"
+            ],
+            "reject": [
+              {
+                "text": "ärsytin",
+                "reason": "The verb stays in the 3rd person singular (*ärsytti*), matching the source of irritation (*kova melu*)."
+              },
+              {
+                "text": "ärsyttivät",
+                "reason": "*Kova melu* is singular, so the verb is 3rd person singular *ärsytti*."
+              }
+            ],
+            "lemma": "ärsyttää",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*ärsyttää*, 3rd person singular past",
+            "note": {
+              "text": "In a *tunneverbi* sentence, the verb stays 3rd person singular (*ärsytti*) when the cause is singular or unstated.",
+              "contrast": {
+                "a": "Minua ärsyttää melu.",
+                "aGloss": "Noise irritates me.",
+                "b": "Minua naurattaa.",
+                "bGloss": "I feel like laughing."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua ärsytti kova melu kirjastossa.",
+                "spoken": "Mua ärsytti kova melu kirjastossa.",
+                "regional": null,
+                "gloss": "Loud noise in the library irritated me."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "register",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Say it as you would in everyday speech",
+            "text": "Minua ärsytti kova melu kirjastossa.",
+            "cue": null,
+            "gloss": "Loud noise in the library irritated me."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "Mua ärsytti kova melu kirjastossa.",
+            "register": "spoken",
+            "accept": [
+              "Mua ärsytti kova melu kirjastossa."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minua ärsytti kova melu kirjastossa.",
+                "spoken": "Mua ärsytti kova melu kirjastossa.",
+                "regional": null,
+                "gloss": "Loud noise in the library irritated me."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-palelee",
+      "kind": "word",
+      "lemma": "palella",
+      "pos": "verb, type 3",
+      "cefr": "A2.2",
+      "gloss": "to feel cold (chilly)",
+      "detail": {
+        "nuance": "Unlike *minulla on kylmä*, *palella* is a *tunneverbi* taking a partitive person (*minua palelee*).",
+        "spoken": "palella",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "palelee"
+          },
+          {
+            "label": "it, past",
+            "form": "paleli"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua palelee ulkona ilman pipoa.",
+            "spoken": "Mua palelee ulkona ilman pipoo.",
+            "regional": null,
+            "gloss": "I feel cold outside without a beanie."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minua ___ ulkona ilman pipoa.",
+            "cue": "palella",
+            "gloss": "I feel cold outside without a beanie."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palelee",
+            "accept": [
+              "palelee"
+            ],
+            "reject": [
+              {
+                "text": "palelen",
+                "reason": "Although *palelen* exists, everyday Finnish strongly prefers the impersonal *minua palelee*."
+              },
+              {
+                "text": "palele",
+                "reason": "Affirmative 3rd person singular adds *-e*: *palelee*."
+              }
+            ],
+            "lemma": "palella",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*palella*, 3rd person singular",
+            "note": {
+              "text": "*Palella* (type 3) is used impersonally with a partitive person: *minua palelee*, ‘I’m freezing’.",
+              "contrast": {
+                "a": "Minua palelee.",
+                "aGloss": "I feel cold.",
+                "b": "Minulla on kylmä.",
+                "bGloss": "I am cold."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua palelee ulkona ilman pipoa.",
+                "spoken": "Mua palelee ulkona ilman pipoo.",
+                "regional": null,
+                "gloss": "I feel cold outside without a beanie."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which verb is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "palelee",
+              "huimaa",
+              "janottaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "palelee",
+            "accept": [
+              "palelee"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Palelee* means feeling cold; *huimaa* means feeling dizzy; *janottaa* means feeling thirsty.",
+              "contrast": {
+                "a": "palelee",
+                "aGloss": "feels cold",
+                "b": "huimaa",
+                "bGloss": "feels dizzy"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua palelee ulkona ilman pipoa.",
+                "spoken": "Mua palelee ulkona ilman pipoo.",
+                "regional": null,
+                "gloss": "I feel cold outside without a beanie."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-huimaa",
+      "kind": "word",
+      "lemma": "huimata",
+      "pos": "verb, type 4",
+      "cefr": "A2.2",
+      "gloss": "to make feel dizzy",
+      "detail": {
+        "nuance": "Essential healthcare *tunneverbi*: always partitive person + 3rd sg *huimaa*.",
+        "spoken": "huimata",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "huimaa"
+          },
+          {
+            "label": "it, past",
+            "form": "huimasi"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minua huimaa, kun nousen nopeasti ylös.",
+            "spoken": "Mua huimaa, kun mä nousen nopeesti ylös.",
+            "regional": null,
+            "gloss": "I feel dizzy when I stand up quickly."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minua ___, kun nousen nopeasti ylös.",
+            "cue": "huimata",
+            "gloss": "I feel dizzy when I stand up quickly."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "huimaa",
+            "accept": [
+              "huimaa"
+            ],
+            "reject": [
+              {
+                "text": "huimaan",
+                "reason": "*Huimata* is impersonal: the dizzy person is in the partitive (*minua*) and the verb stays 3rd sg (*huimaa*)."
+              },
+              {
+                "text": "huimasi",
+                "reason": "The clause describes what happens whenever you stand up (present tense)."
+              }
+            ],
+            "lemma": "huimata",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "present_simple"
+            },
+            "form": "*huimata*, 3rd person singular",
+            "note": {
+              "text": "*Huimata* (type 4) stays in the 3rd person singular (*huimaa*) with a partitive experiencer (*minua huimaa*).",
+              "contrast": {
+                "a": "Minua huimaa.",
+                "aGloss": "I feel dizzy.",
+                "b": "Päätä särkee.",
+                "bGloss": "I have a headache."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minua huimaa, kun nousen nopeasti ylös.",
+                "spoken": "Mua huimaa, kun mä nousen nopeesti ylös.",
+                "regional": null,
+                "gloss": "I feel dizzy when I stand up quickly."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "What does this mean, and how is it used?",
+            "text": "huimata",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "to make feel dizzy",
+            "accept": [
+              "to make feel dizzy"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Used at the doctor’s office: *minua huimaa*, ‘I feel dizzy’.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Minua huimaa, kun nousen nopeasti ylös.",
+                "spoken": "Mua huimaa, kun mä nousen nopeesti ylös.",
+                "regional": null,
+                "gloss": "I feel dizzy when I stand up quickly."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.tunneverbit.tunne-ahdistaa",
+      "kind": "word",
+      "lemma": "ahdistaa",
+      "pos": "verb, type 1",
+      "cefr": "B1.1",
+      "gloss": "to make anxious or oppressed",
+      "detail": {
+        "nuance": "Covers both emotional anxiety and tight spaces or pressure.",
+        "spoken": "ahdistaa",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "ahdistaa"
+          },
+          {
+            "label": "it, past",
+            "form": "ahdisti"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Häntä ahdisti kiire töissä.",
+            "spoken": "Sitä ahdisti kiire töissä.",
+            "regional": null,
+            "gloss": "The rush at work made him or her anxious."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Häntä ___ kiire töissä.",
+            "cue": "ahdistaa",
+            "gloss": "The rush at work made him or her anxious."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ahdisti",
+            "accept": [
+              "ahdisti"
+            ],
+            "reject": [
+              {
+                "text": "ahdistin",
+                "reason": "The verb stays 3rd person singular (*ahdisti*), with the experiencer in the partitive (*häntä*)."
+              },
+              {
+                "text": "ahdistivat",
+                "reason": "*Kiire* is singular, so the verb is 3rd person singular *ahdisti*."
+              }
+            ],
+            "lemma": "ahdistaa",
+            "features": {
+              "PERSON": "3",
+              "NUMBER": "singular",
+              "TENSE": "past_imperfective"
+            },
+            "form": "*ahdistaa*, 3rd person singular past",
+            "note": {
+              "text": "*Ahdistaa* follows the exact *tunneverbi* pattern: partitive experiencer + 3rd person singular verb.",
+              "contrast": {
+                "a": "Häntä ahdistaa.",
+                "aGloss": "He or she feels anxious.",
+                "b": "Häntä kaduttaa.",
+                "bGloss": "He or she feels regret."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Häntä ahdisti kiire töissä.",
+                "spoken": "Sitä ahdisti kiire töissä.",
+                "regional": null,
+                "gloss": "The rush at work made him or her anxious."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which verb is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ahdistaa",
+              "suututtaa",
+              "kaduttaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ahdistaa",
+            "accept": [
+              "ahdistaa"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Hear *ahdistaa* (anxious) against *kaduttaa* (regret) and *suututtaa* (angry).",
+              "contrast": {
+                "a": "ahdistaa",
+                "aGloss": "makes anxious",
+                "b": "suututtaa",
+                "bGloss": "makes angry"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Häntä ahdisti kiire töissä.",
+                "spoken": "Sitä ahdisti kiire töissä.",
+                "regional": null,
+                "gloss": "The rush at work made him or her anxious."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

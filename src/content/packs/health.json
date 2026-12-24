@@ -1646,6 +1646,900 @@
       "doubt": null
     },
     {
+      "key": "fi.health.terveyskeskus",
+      "kind": "word",
+      "lemma": "terveyskeskus",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "health centre",
+      "detail": {
+        "nuance": "The older and still widely used word alongside *terveysasema* for a municipal public health centre.",
+        "spoken": "terveyskeskus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "terveyskeskuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "terveyskeskusta"
+          },
+          {
+            "label": "illative",
+            "form": "terveyskeskukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Soitin aamulla terveyskeskukseen.",
+            "spoken": "Mä soitin aamulla terveyskeskukseen.",
+            "regional": null,
+            "gloss": "I called the health centre this morning."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Soitin aamulla ___.",
+            "cue": "terveyskeskus",
+            "gloss": "I called the health centre this morning."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "terveyskeskukseen",
+            "accept": [
+              "terveyskeskukseen"
+            ],
+            "reject": [
+              {
+                "text": "terveyskeskuseen",
+                "reason": "*Keskus* belongs to the *-us/-ukse-* type: *terveyskeskukseen*."
+              }
+            ],
+            "lemma": "terveyskeskus",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*terveyskeskus*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Soitin aamulla terveyskeskukseen.",
+                "spoken": "Mä soitin aamulla terveyskeskukseen.",
+                "regional": null,
+                "gloss": "I called the health centre this morning."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "terveyskeskus",
+              "vastaanotto",
+              "kuntoutus"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "terveyskeskus",
+            "accept": [
+              "terveyskeskus"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Terveys* (health) + *keskus* (centre).",
+              "contrast": {
+                "a": "terveyskeskus",
+                "aGloss": "health centre",
+                "b": "vastaanotto",
+                "bGloss": "clinic appointment"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Soitin aamulla terveyskeskukseen.",
+                "spoken": "Mä soitin aamulla terveyskeskukseen.",
+                "regional": null,
+                "gloss": "I called the health centre this morning."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.resepti",
+      "kind": "word",
+      "lemma": "resepti",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "prescription; recipe",
+      "detail": {
+        "nuance": "In Finland prescriptions are electronic (*sähköinen resepti*), so at the pharmacy you only show your Kela card or ID. Also means a cooking recipe.",
+        "spoken": "resepti",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "reseptin"
+          },
+          {
+            "label": "partitive",
+            "form": "reseptiä"
+          },
+          {
+            "label": "illative",
+            "form": "reseptiin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkäri kirjoitti minulle reseptin.",
+            "spoken": "Lääkäri kirjotti mulle reseptin.",
+            "regional": null,
+            "gloss": "The doctor wrote me a prescription."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri kirjoitti minulle ___.",
+            "cue": "resepti",
+            "gloss": "The doctor wrote me a prescription."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "reseptin",
+            "accept": [
+              "reseptin"
+            ],
+            "reject": [
+              {
+                "text": "reseptiä",
+                "reason": "Writing one complete prescription takes the total object *reseptin*."
+              }
+            ],
+            "lemma": "resepti",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*resepti*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri kirjoitti minulle reseptin.",
+                "spoken": "Lääkäri kirjotti mulle reseptin.",
+                "regional": null,
+                "gloss": "The doctor wrote me a prescription."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "resepti",
+              "lääkekuuri",
+              "kipulääke"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "resepti",
+            "accept": [
+              "resepti"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Resepti* means both a doctor’s prescription and a kitchen recipe.",
+              "contrast": {
+                "a": "resepti",
+                "aGloss": "prescription",
+                "b": "lääkekuuri",
+                "bGloss": "course of medicine"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkäri kirjoitti minulle reseptin.",
+                "spoken": "Lääkäri kirjotti mulle reseptin.",
+                "regional": null,
+                "gloss": "The doctor wrote me a prescription."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.kurkkukipu",
+      "kind": "word",
+      "lemma": "kurkkukipu",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "sore throat",
+      "detail": {
+        "nuance": "Used in *minulla on kurkkukipua* (partitive mass) or *kurkkukipu alkoi eilen* (nominative subject).",
+        "spoken": "kurkkukipu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kurkkukivun"
+          },
+          {
+            "label": "partitive",
+            "form": "kurkkukipua"
+          },
+          {
+            "label": "illative",
+            "form": "kurkkukipuun"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on ollut kurkkukipua kaksi päivää.",
+            "spoken": "Mulla on ollu kurkkukipua kaks päivää.",
+            "regional": null,
+            "gloss": "I have had a sore throat for two days."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on ollut ___ kaksi päivää.",
+            "cue": "kurkkukipu",
+            "gloss": "I have had a sore throat for two days."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kurkkukipua",
+            "accept": [
+              "kurkkukipua"
+            ],
+            "reject": [
+              {
+                "text": "kurkkukipu",
+                "reason": "Pain as an ongoing mass uses the partitive *kurkkukipua*."
+              }
+            ],
+            "lemma": "kurkkukipu",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kurkkukipu*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on ollut kurkkukipua kaksi päivää.",
+                "spoken": "Mulla on ollu kurkkukipua kaks päivää.",
+                "regional": null,
+                "gloss": "I have had a sore throat for two days."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kurkkukipu",
+              "vatsakipu",
+              "päänsärky"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kurkkukipu",
+            "accept": [
+              "kurkkukipu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kurkku* (throat) + *kipu* (pain).",
+              "contrast": {
+                "a": "kurkkukipu",
+                "aGloss": "sore throat",
+                "b": "vatsakipu",
+                "bGloss": "stomach ache"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on ollut kurkkukipua kaksi päivää.",
+                "spoken": "Mulla on ollu kurkkukipua kaks päivää.",
+                "regional": null,
+                "gloss": "I have had a sore throat for two days."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.paansarky",
+      "kind": "word",
+      "lemma": "päänsärky",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "headache",
+      "detail": {
+        "nuance": "*Särky* is a dull, steady ache; *kipu* is broader pain. You say *minulla on päänsärkyä* or *päätäni särkee*.",
+        "spoken": "päänsärky",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "päänsäryn"
+          },
+          {
+            "label": "partitive",
+            "form": "päänsärkyä"
+          },
+          {
+            "label": "illative",
+            "form": "päänsärkyyn"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Päänsärky meni ohi levon jälkeen.",
+            "spoken": "Päänsärky meni ohi levon jälkeen.",
+            "regional": null,
+            "gloss": "The headache passed after a rest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lepo auttoi ___.",
+            "cue": "päänsärky",
+            "gloss": "Rest helped with the headache."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päänsärkyyn",
+            "accept": [
+              "päänsärkyyn"
+            ],
+            "reject": [
+              {
+                "text": "päänsärkyssä",
+                "reason": "*Auttaa* + ailment uses the illative: *auttaa päänsärkyyn*."
+              }
+            ],
+            "lemma": "päänsärky",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*päänsärky*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lepo auttoi päänsärkyyn.",
+                "spoken": "Lepo autto päänsärkyyn.",
+                "regional": null,
+                "gloss": "Rest helped with the headache."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "päänsärky",
+              "hammassärky",
+              "kurkkukipu"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päänsärky",
+            "accept": [
+              "päänsärky"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Pään* (head’s) + *särky* (ache).",
+              "contrast": {
+                "a": "päänsärky",
+                "aGloss": "headache",
+                "b": "hammassärky",
+                "bGloss": "toothache"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Päänsärky meni ohi levon jälkeen.",
+                "spoken": "Päänsärky meni ohi levon jälkeen.",
+                "regional": null,
+                "gloss": "The headache passed after a rest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.hammassarky",
+      "kind": "word",
+      "lemma": "hammassärky",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "toothache",
+      "detail": {
+        "nuance": "A classic reason to call the municipal dental clinic (*hammashoitola*).",
+        "spoken": "hammassärky",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hammassäryn"
+          },
+          {
+            "label": "partitive",
+            "form": "hammassärkyä"
+          },
+          {
+            "label": "illative",
+            "form": "hammassärkyyn"
+          },
+          {
+            "label": "gradation",
+            "form": "k : –"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on kova hammassärky.",
+            "spoken": "Mulla on kova hammassärky.",
+            "regional": null,
+            "gloss": "I have a bad toothache."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Jouduin varaamaan ajan ___ takia.",
+            "cue": "hammassärky",
+            "gloss": "I had to book an appointment because of a toothache."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hammassäryn",
+            "accept": [
+              "hammassäryn"
+            ],
+            "reject": [
+              {
+                "text": "hammassärkyn",
+                "reason": "*k* disappears before *-n* in *särky*: *hammassäryn*."
+              }
+            ],
+            "lemma": "hammassärky",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hammassärky*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Jouduin varaamaan ajan hammassäryn takia.",
+                "spoken": "Mä jouduin varaan ajan hammassäryn takia.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I had to book an appointment because of a toothache."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "hammassärky",
+              "päänsärky",
+              "vatsakipu"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hammassärky",
+            "accept": [
+              "hammassärky"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Hammas* (tooth) + *särky* (ache).",
+              "contrast": {
+                "a": "hammassärky",
+                "aGloss": "toothache",
+                "b": "päänsärky",
+                "bGloss": "headache"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on kova hammassärky.",
+                "spoken": "Mulla on kova hammassärky.",
+                "regional": null,
+                "gloss": "I have a bad toothache."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.vatsakipu",
+      "kind": "word",
+      "lemma": "vatsakipu",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "stomach ache, abdominal pain",
+      "detail": {
+        "nuance": "The standard clinic word; in casual speech people often say *mahakipu*.",
+        "spoken": "vatsakipu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vatsakivun"
+          },
+          {
+            "label": "partitive",
+            "form": "vatsakipua"
+          },
+          {
+            "label": "illative",
+            "form": "vatsakipuun"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Vatsakipu alkoi heti lounaan jälkeen.",
+            "spoken": "Mahakipu alko heti lounaan jälkeen.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The stomach ache started right after lunch."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri kysyi ___ kestosta.",
+            "cue": "vatsakipu",
+            "gloss": "The doctor asked about the duration of the stomach ache."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vatsakivun",
+            "accept": [
+              "vatsakivun"
+            ],
+            "reject": [
+              {
+                "text": "vatsakipun",
+                "reason": "*p* weakens to *v* in a closed syllable: *vatsakivun*."
+              }
+            ],
+            "lemma": "vatsakipu",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vatsakipu*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri kysyi vatsakivun kestosta.",
+                "spoken": "Lääkäri kysy vatsakivun kestosta.",
+                "regional": null,
+                "gloss": "The doctor asked about the duration of the stomach ache."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "vatsakipu",
+              "kurkkukipu",
+              "hammassärky"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vatsakipu",
+            "accept": [
+              "vatsakipu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Vatsa* (stomach) + *kipu* (pain).",
+              "contrast": {
+                "a": "vatsakipu",
+                "aGloss": "stomach ache",
+                "b": "kurkkukipu",
+                "bGloss": "sore throat"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Vatsakipu alkoi heti lounaan jälkeen.",
+                "spoken": "Mahakipu alko heti lounaan jälkeen.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The stomach ache started right after lunch."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.allergia",
+      "kind": "word",
+      "lemma": "allergia",
+      "pos": "noun",
+      "cefr": "A2.1",
+      "gloss": "allergy",
+      "detail": {
+        "nuance": "Notice the Finnish stress stays strictly on the first syllable (AL-ler-gi-a).",
+        "spoken": "allergia",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "allergian"
+          },
+          {
+            "label": "partitive",
+            "form": "allergiaa"
+          },
+          {
+            "label": "illative",
+            "form": "allergiaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla on keväällä paha allergia.",
+            "spoken": "Mulla on keväällä paha allergia.",
+            "regional": null,
+            "gloss": "I have a bad allergy in spring."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on keväällä paha ___.",
+            "cue": null,
+            "gloss": "I have a bad allergy in spring."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "allergia",
+            "accept": [
+              "allergia"
+            ],
+            "reject": [
+              {
+                "text": "allergiaa",
+                "reason": "With an adjective naming a specific condition (*paha allergia*), the nominative is standard."
+              }
+            ],
+            "lemma": "allergia",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*allergia*, basic form",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Minulla on keväällä paha allergia.",
+                "spoken": "Mulla on keväällä paha allergia.",
+                "regional": null,
+                "gloss": "I have a bad allergy in spring."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "allergia",
+              "ihottuma",
+              "nyrjähdys"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "allergia",
+            "accept": [
+              "allergia"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "First-syllable stress and short *l* distinguish *allergia* in Finnish speech.",
+              "contrast": {
+                "a": "allergia",
+                "aGloss": "allergy",
+                "b": "ihottuma",
+                "bGloss": "rash"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on keväällä paha allergia.",
+                "spoken": "Mulla on keväällä paha allergia.",
+                "regional": null,
+                "gloss": "I have a bad allergy in spring."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.health.polvi",
       "kind": "word",
       "lemma": "polvi",
@@ -3099,6 +3993,514 @@
                 "spoken": "Mun täytyy perua aika.",
                 "regional": null,
                 "gloss": "I have to cancel my appointment."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.kipulaake",
+      "kind": "word",
+      "lemma": "kipulääke",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "painkiller, analgesic",
+      "detail": {
+        "nuance": "A direct synonym of *särkylääke*, common on pharmacy shelves and in clinic instructions.",
+        "spoken": "kipulääke",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kipulääkkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "kipulääkettä"
+          },
+          {
+            "label": "illative",
+            "form": "kipulääkkeeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Voit ottaa kipulääkettä tarvittaessa.",
+            "spoken": "Sä voit ottaa kipulääkettä tarvittaessa.",
+            "regional": null,
+            "gloss": "You can take painkillers if needed."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Voit ottaa ___ tarvittaessa.",
+            "cue": "kipulääke",
+            "gloss": "You can take painkillers if needed."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kipulääkettä",
+            "accept": [
+              "kipulääkettä"
+            ],
+            "reject": [
+              {
+                "text": "kipulääkkeen",
+                "reason": "Taking an unspecified amount of medicine takes the partitive *kipulääkettä*."
+              }
+            ],
+            "lemma": "kipulääke",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kipulääke*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Voit ottaa kipulääkettä tarvittaessa.",
+                "spoken": "Sä voit ottaa kipulääkettä tarvittaessa.",
+                "regional": null,
+                "gloss": "You can take painkillers if needed."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kipulääke",
+              "lääkekuuri",
+              "kuumemittari"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kipulääke",
+            "accept": [
+              "kipulääke"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kipu* (pain) + *lääke* (medicine); *-e* nouns double *k* in the stem (*kipulääkkee-*).",
+              "contrast": {
+                "a": "kipulääke",
+                "aGloss": "painkiller",
+                "b": "lääkekuuri",
+                "bGloss": "course of medicine"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Voit ottaa kipulääkettä tarvittaessa.",
+                "spoken": "Sä voit ottaa kipulääkettä tarvittaessa.",
+                "regional": null,
+                "gloss": "You can take painkillers if needed."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.ensiapu",
+      "kind": "word",
+      "lemma": "ensiapu",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "first aid; emergency room",
+      "detail": {
+        "nuance": "Both the immediate help given at an accident (*ensiapukurssi*) and the emergency clinic at a hospital.",
+        "spoken": "ensiapu",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ensiavun"
+          },
+          {
+            "label": "partitive",
+            "form": "ensiapua"
+          },
+          {
+            "label": "illative",
+            "form": "ensiapuun"
+          },
+          {
+            "label": "gradation",
+            "form": "p : v"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Menimme illalla sairaalan ensiapuun.",
+            "spoken": "Me mentiin illalla sairaalan ensiapuun.",
+            "regional": null,
+            "gloss": "We went to the hospital emergency room in the evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menimme illalla sairaalan ___.",
+            "cue": "ensiapu",
+            "gloss": "We went to the hospital emergency room in the evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ensiapuun",
+            "accept": [
+              "ensiapuun"
+            ],
+            "reject": [
+              {
+                "text": "ensiavussa",
+                "reason": "Going to the emergency room takes the illative *ensiapuun*."
+              }
+            ],
+            "lemma": "ensiapu",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*ensiapu*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menimme illalla sairaalan ensiapuun.",
+                "spoken": "Me mentiin illalla sairaalan ensiapuun.",
+                "regional": null,
+                "gloss": "We went to the hospital emergency room in the evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ensiapu",
+              "kuntoutus",
+              "vastaanotto"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ensiapu",
+            "accept": [
+              "ensiapu"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ensi* (first) + *apu* (help).",
+              "contrast": {
+                "a": "ensiapu",
+                "aGloss": "first aid",
+                "b": "kuntoutus",
+                "bGloss": "rehabilitation"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Menimme illalla sairaalan ensiapuun.",
+                "spoken": "Me mentiin illalla sairaalan ensiapuun.",
+                "regional": null,
+                "gloss": "We went to the hospital emergency room in the evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.kuumemittari",
+      "kind": "word",
+      "lemma": "kuumemittari",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "thermometer (medical)",
+      "detail": {
+        "nuance": "Specifically a fever thermometer for body temperature; an outdoor thermometer is *lämpömittari*.",
+        "spoken": "kuumemittari",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuumemittarin"
+          },
+          {
+            "label": "partitive",
+            "form": "kuumemittaria"
+          },
+          {
+            "label": "illative",
+            "form": "kuumemittariin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Kuumemittari näytti kolmekymmentäkahdeksan astetta.",
+            "spoken": null,
+            "regional": null,
+            "gloss": "The thermometer showed thirty-eight degrees."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Oletko nähnyt ___ missään?",
+            "cue": "kuumemittari",
+            "gloss": "Have you seen the thermometer anywhere?"
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuumemittaria",
+            "accept": [
+              "kuumemittaria"
+            ],
+            "reject": [
+              {
+                "text": "kuumemittarin",
+                "reason": "Wait: in an open question asking whether you have seen it anywhere, the partitive *kuumemittaria* is idiomatic."
+              }
+            ],
+            "lemma": "kuumemittari",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuumemittari*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Oletko nähnyt kuumemittaria missään?",
+                "spoken": "Ootsä nähny kuumemittaria missään?",
+                "regional": null,
+                "gloss": "Have you seen the thermometer anywhere?"
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kuumemittari",
+              "kipulääke",
+              "lääkekuuri"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuumemittari",
+            "accept": [
+              "kuumemittari"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kuume* (fever) + *mittari* (meter) means a clinical thermometer.",
+              "contrast": {
+                "a": "kuumemittari",
+                "aGloss": "medical thermometer",
+                "b": "kipulääke",
+                "bGloss": "painkiller"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kuumemittari näytti kolmekymmentäkahdeksan astetta.",
+                "spoken": null,
+                "regional": null,
+                "gloss": "The thermometer showed thirty-eight degrees."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.potilas",
+      "kind": "word",
+      "lemma": "potilas",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "patient",
+      "detail": {
+        "nuance": "Ends in *-as*, so its stem lengthens the vowel before endings: *potilaan*, *potilaalle*, *potilaat*.",
+        "spoken": "potilas",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "potilaan"
+          },
+          {
+            "label": "partitive",
+            "form": "potilasta"
+          },
+          {
+            "label": "illative",
+            "form": "potilaaseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkäri kutsui seuraavan potilaan sisään.",
+            "spoken": "Lääkäri kutsu seuraavan potilaan sisään.",
+            "regional": null,
+            "gloss": "The doctor called the next patient in."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri kutsui seuraavan ___ sisään.",
+            "cue": "potilas",
+            "gloss": "The doctor called the next patient in."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "potilaan",
+            "accept": [
+              "potilaan"
+            ],
+            "reject": [
+              {
+                "text": "potilaksen",
+                "reason": "*Potilas* is an *-as/-aa-* noun, not *-s/-kse-*: *potilaan*."
+              }
+            ],
+            "lemma": "potilas",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*potilas*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri kutsui seuraavan potilaan sisään.",
+                "spoken": "Lääkäri kutsu seuraavan potilaan sisään.",
+                "regional": null,
+                "gloss": "The doctor called the next patient in."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "potilas",
+              "vastaanotto",
+              "syke"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "potilas",
+            "accept": [
+              "potilas"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*-as* nouns like *potilas* have a long *-aa-* stem: *potilaan*.",
+              "contrast": {
+                "a": "potilas",
+                "aGloss": "patient",
+                "b": "vastaanotto",
+                "bGloss": "clinic reception"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkäri kutsui seuraavan potilaan sisään.",
+                "spoken": "Lääkäri kutsu seuraavan potilaan sisään.",
+                "regional": null,
+                "gloss": "The doctor called the next patient in."
               }
             ]
           }
@@ -5272,6 +6674,892 @@
       "doubt": null
     },
     {
+      "key": "fi.health.laakekuuri",
+      "kind": "word",
+      "lemma": "lääkekuuri",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "course of medicine",
+      "detail": {
+        "nuance": "A timed course of treatment, especially antibiotics, that you finish completely even after you feel better.",
+        "spoken": "lääkekuuri",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "lääkekuurin"
+          },
+          {
+            "label": "partitive",
+            "form": "lääkekuuria"
+          },
+          {
+            "label": "illative",
+            "form": "lääkekuuriin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkekuuri kestää seitsemän päivää.",
+            "spoken": "Lääkekuuri kestää seittemän päivää.",
+            "regional": null,
+            "gloss": "The course of medicine lasts seven days."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Söin koko ___ loppuun.",
+            "cue": "lääkekuuri",
+            "gloss": "I finished the entire course of medicine."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lääkekuurin",
+            "accept": [
+              "lääkekuurin"
+            ],
+            "reject": [
+              {
+                "text": "lääkekuuria",
+                "reason": "Finishing the whole course takes the total object *lääkekuurin*."
+              }
+            ],
+            "lemma": "lääkekuuri",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*lääkekuuri*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Söin koko lääkekuurin loppuun.",
+                "spoken": "Mä söin koko lääkekuurin loppuun.",
+                "regional": null,
+                "gloss": "I finished the entire course of medicine."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "lääkekuuri",
+              "kipulääke",
+              "resepti"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "lääkekuuri",
+            "accept": [
+              "lääkekuuri"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lääke* (medicine) + *kuuri* (course or regimen).",
+              "contrast": {
+                "a": "lääkekuuri",
+                "aGloss": "course of medicine",
+                "b": "kipulääke",
+                "bGloss": "painkiller"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkekuuri kestää seitsemän päivää.",
+                "spoken": "Lääkekuuri kestää seittemän päivää.",
+                "regional": null,
+                "gloss": "The course of medicine lasts seven days."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.rontgen",
+      "kind": "word",
+      "lemma": "röntgen",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "X-ray",
+      "detail": {
+        "nuance": "Used both for the imaging department (*mennä röntgeniin*) and for the scan itself (*röntgenkuva*).",
+        "spoken": "röntgen",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "röntgenin"
+          },
+          {
+            "label": "partitive",
+            "form": "röntgeniä"
+          },
+          {
+            "label": "illative",
+            "form": "röntgeniin"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkäri lähetti minut röntgeniin.",
+            "spoken": "Lääkäri lähetti mut röntgeniin.",
+            "regional": null,
+            "gloss": "The doctor sent me for an X-ray."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri lähetti minut ___.",
+            "cue": "röntgen",
+            "gloss": "The doctor sent me for an X-ray."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "röntgeniin",
+            "accept": [
+              "röntgeniin"
+            ],
+            "reject": [
+              {
+                "text": "röntgenissä",
+                "reason": "*Lähettää* takes the illative *röntgeniin*."
+              }
+            ],
+            "lemma": "röntgen",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*röntgen*, illative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri lähetti minut röntgeniin.",
+                "spoken": "Lääkäri lähetti mut röntgeniin.",
+                "regional": null,
+                "gloss": "The doctor sent me for an X-ray."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "röntgen",
+              "resepti",
+              "potilas"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "röntgen",
+            "accept": [
+              "röntgen"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Loanwords ending in a consonant add *-i-* before case endings: *röntgeniin*.",
+              "contrast": {
+                "a": "röntgen",
+                "aGloss": "X-ray",
+                "b": "resepti",
+                "bGloss": "prescription"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkäri lähetti minut röntgeniin.",
+                "spoken": "Lääkäri lähetti mut röntgeniin.",
+                "regional": null,
+                "gloss": "The doctor sent me for an X-ray."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.fysioterapia",
+      "kind": "word",
+      "lemma": "fysioterapia",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "physiotherapy",
+      "detail": {
+        "nuance": "Often prescribed for back, neck, or joint injuries after a visit to the occupational or municipal doctor.",
+        "spoken": "fysioterapia",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "fysioterapian"
+          },
+          {
+            "label": "partitive",
+            "form": "fysioterapiaa"
+          },
+          {
+            "label": "illative",
+            "form": "fysioterapiaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käyn fysioterapiassa kerran viikossa.",
+            "spoken": "Mä käyn fysioterapiassa kerran viikossa.",
+            "regional": null,
+            "gloss": "I go to physiotherapy once a week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn ___ kerran viikossa.",
+            "cue": "fysioterapia",
+            "gloss": "I go to physiotherapy once a week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "fysioterapiassa",
+            "accept": [
+              "fysioterapiassa"
+            ],
+            "reject": [
+              {
+                "text": "fysioterapiaan",
+                "reason": "*Käydä* (to attend regularly) pairs with the static *-ssa* case."
+              }
+            ],
+            "lemma": "fysioterapia",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*fysioterapia*, inessive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käyn fysioterapiassa kerran viikossa.",
+                "spoken": "Mä käyn fysioterapiassa kerran viikossa.",
+                "regional": null,
+                "gloss": "I go to physiotherapy once a week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "fysioterapia",
+              "kuntoutus",
+              "allergia"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "fysioterapia",
+            "accept": [
+              "fysioterapia"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Regular visits with *käydä* use *-ssa*: *käyn fysioterapiassa*.",
+              "contrast": {
+                "a": "fysioterapia",
+                "aGloss": "physiotherapy",
+                "b": "kuntoutus",
+                "bGloss": "rehabilitation"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn fysioterapiassa kerran viikossa.",
+                "spoken": "Mä käyn fysioterapiassa kerran viikossa.",
+                "regional": null,
+                "gloss": "I go to physiotherapy once a week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.ihottuma",
+      "kind": "word",
+      "lemma": "ihottuma",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "rash, skin eruption",
+      "detail": {
+        "nuance": "Derived from *iho* (skin). Used for allergic rashes, eczema flare-ups, and skin irritation.",
+        "spoken": "ihottuma",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "ihottuman"
+          },
+          {
+            "label": "partitive",
+            "form": "ihottumaa"
+          },
+          {
+            "label": "illative",
+            "form": "ihottumaan"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Käteen tuli punaista ihottumaa.",
+            "spoken": "Käteen tuli punasta ihottumaa.",
+            "regional": null,
+            "gloss": "A red rash appeared on my arm."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käteen tuli punaista ___.",
+            "cue": "ihottuma",
+            "gloss": "A red rash appeared on my arm."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ihottumaa",
+            "accept": [
+              "ihottumaa"
+            ],
+            "reject": [
+              {
+                "text": "ihottuma",
+                "reason": "A spreading skin condition is treated as a mass noun and takes the partitive *ihottumaa*."
+              }
+            ],
+            "lemma": "ihottuma",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ihottuma*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Käteen tuli punaista ihottumaa.",
+                "spoken": "Käteen tuli punasta ihottumaa.",
+                "regional": null,
+                "gloss": "A red rash appeared on my arm."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ihottuma",
+              "nyrjähdys",
+              "allergia"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ihottuma",
+            "accept": [
+              "ihottuma"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Iho* (skin) gives *ihottuma* (rash).",
+              "contrast": {
+                "a": "ihottuma",
+                "aGloss": "rash",
+                "b": "nyrjähdys",
+                "bGloss": "sprain"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käteen tuli punaista ihottumaa.",
+                "spoken": "Käteen tuli punasta ihottumaa.",
+                "regional": null,
+                "gloss": "A red rash appeared on my arm."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.hengitys",
+      "kind": "word",
+      "lemma": "hengitys",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "breathing, respiration",
+      "detail": {
+        "nuance": "From *hengittää* (to breathe). Important when describing asthma, colds, or shortness of breath (*hengenahdistus*).",
+        "spoken": "hengitys",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "hengityksen"
+          },
+          {
+            "label": "partitive",
+            "form": "hengitystä"
+          },
+          {
+            "label": "illative",
+            "form": "hengitykseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkäri kuunteli hengitystäni stetoskoopilla.",
+            "spoken": "Lääkäri kuunteli mun hengitystä stetoskoopilla.",
+            "regional": null,
+            "gloss": "The doctor listened to my breathing with a stethoscope."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri kuunteli ___ tarkasti.",
+            "cue": "hengitys",
+            "gloss": "The doctor listened carefully to the breathing."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hengitystä",
+            "accept": [
+              "hengitystä"
+            ],
+            "reject": [
+              {
+                "text": "hengityksen",
+                "reason": "*Kuunnella* is an ongoing activity verb that takes the partitive object *hengitystä*."
+              }
+            ],
+            "lemma": "hengitys",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*hengitys*, partitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri kuunteli hengitystä tarkasti.",
+                "spoken": "Lääkäri kuunteli hengitystä tarkasti.",
+                "regional": null,
+                "gloss": "The doctor listened carefully to the breathing."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "hengitys",
+              "syke",
+              "nyrjähdys"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "hengitys",
+            "accept": [
+              "hengitys"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Hengitys* comes from *hengittää*, to breathe.",
+              "contrast": {
+                "a": "hengitys",
+                "aGloss": "breathing",
+                "b": "syke",
+                "bGloss": "heart rate"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkäri kuunteli hengitystäni stetoskoopilla.",
+                "spoken": "Lääkäri kuunteli mun hengitystä stetoskoopilla.",
+                "regional": null,
+                "gloss": "The doctor listened to my breathing with a stethoscope."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.syke",
+      "kind": "word",
+      "lemma": "syke",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "pulse, heart rate",
+      "detail": {
+        "nuance": "Used both in sport (*sykemittari*, heart-rate monitor) and at the clinic. Belongs to the *-e* type with reverse gradation (*k : kk*).",
+        "spoken": "syke",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "sykkeen"
+          },
+          {
+            "label": "partitive",
+            "form": "sykettä"
+          },
+          {
+            "label": "illative",
+            "form": "sykkeeseen"
+          },
+          {
+            "label": "gradation",
+            "form": "k : kk"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Hoitaja mittasi sykkeeni ja verenpaineeni.",
+            "spoken": "Hoitaja mittas mun sykkeen ja verenpaineen.",
+            "regional": null,
+            "gloss": "The nurse measured my pulse and blood pressure."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hoitaja mittasi ___.",
+            "cue": "syke",
+            "gloss": "The nurse measured the pulse."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sykkeen",
+            "accept": [
+              "sykkeen"
+            ],
+            "reject": [
+              {
+                "text": "syken",
+                "reason": "*-e* nouns take the strong grade and long vowel in the stem: *sykkeen*."
+              }
+            ],
+            "lemma": "syke",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*syke*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hoitaja mittasi sykkeen.",
+                "spoken": "Hoitaja mittas sykkeen.",
+                "regional": null,
+                "gloss": "The nurse measured the pulse."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "syke",
+              "hengitys",
+              "potilas"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "syke",
+            "accept": [
+              "syke"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Syke* is a *-e* noun with reverse gradation: *syke* -> *sykkeen*.",
+              "contrast": {
+                "a": "syke",
+                "aGloss": "pulse",
+                "b": "hengitys",
+                "bGloss": "breathing"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hoitaja mittasi sykkeeni ja verenpaineeni.",
+                "spoken": "Hoitaja mittas mun sykkeen ja verenpaineen.",
+                "regional": null,
+                "gloss": "The nurse measured my pulse and blood pressure."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.vastaanotto",
+      "kind": "word",
+      "lemma": "vastaanotto",
+      "pos": "noun",
+      "cefr": "B1.1",
+      "gloss": "appointment, consultation; reception",
+      "detail": {
+        "nuance": "At a clinic *lääkärin vastaanotto* means the doctor’s consultation or office hours; in a hotel it is the front desk.",
+        "spoken": "vastaanotto",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "vastaanoton"
+          },
+          {
+            "label": "partitive",
+            "form": "vastaanottoa"
+          },
+          {
+            "label": "illative",
+            "form": "vastaanottoon"
+          },
+          {
+            "label": "gradation",
+            "form": "tt : t"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Lääkärin vastaanotto alkaa kello yhdeksän.",
+            "spoken": "Lääkärin vastaanotto alkaa yhdeksältä.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "The doctor’s surgery hours begin at nine o’clock."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Menen lääkärin ___ kello kymmenen.",
+            "cue": "vastaanotto",
+            "gloss": "I am going to the doctor’s appointment at ten o’clock."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vastaanotolle",
+            "accept": [
+              "vastaanotolle"
+            ],
+            "reject": [
+              {
+                "text": "vastaanottolle",
+                "reason": "*tt* weakens to *t* before *-lle*: *vastaanotolle*."
+              }
+            ],
+            "lemma": "vastaanotto",
+            "features": {
+              "SIJAMUOTO": "ulkotulento",
+              "NUMBER": "singular"
+            },
+            "form": "*vastaanotto*, allative",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Menen lääkärin vastaanotolle kello kymmenen.",
+                "spoken": "Mä meen lääkärin vastaanotolle kymmeneltä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "I am going to the doctor’s appointment at ten o’clock."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "vastaanotto",
+              "terveyskeskus",
+              "potilas"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vastaanotto",
+            "accept": [
+              "vastaanotto"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Vastaanotto* covers both clinic consultation (*vastaanotolle*) and reception desk.",
+              "contrast": {
+                "a": "vastaanotto",
+                "aGloss": "consultation",
+                "b": "terveyskeskus",
+                "bGloss": "health centre"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Lääkärin vastaanotto alkaa kello yhdeksän.",
+                "spoken": "Lääkärin vastaanotto alkaa yhdeksältä.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "The doctor’s surgery hours begin at nine o’clock."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
       "key": "fi.health.murtua",
       "kind": "word",
       "lemma": "murtua",
@@ -6013,6 +8301,258 @@
                 "spoken": "Hoidon tarpeen arviointi tehään usein puhelimessa.",
                 "regional": null,
                 "gloss": "The need for care is often assessed on the phone."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.kuntoutus",
+      "kind": "word",
+      "lemma": "kuntoutus",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "rehabilitation",
+      "detail": {
+        "nuance": "Recovery therapy after an injury, operation, or long illness; Kela funds several forms of *kuntoutus*.",
+        "spoken": "kuntoutus",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "kuntoutuksen"
+          },
+          {
+            "label": "partitive",
+            "form": "kuntoutusta"
+          },
+          {
+            "label": "illative",
+            "form": "kuntoutukseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Polven kuntoutus kesti useita kuukausia.",
+            "spoken": "Polven kuntoutus kesti monta kuukautta.",
+            "reworded": true,
+            "regional": null,
+            "gloss": "Rehabilitation of the knee took several months."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Hän aloitti ___ heti leikkauksen jälkeen.",
+            "cue": "kuntoutus",
+            "gloss": "He or she started rehabilitation right after the operation."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuntoutuksen",
+            "accept": [
+              "kuntoutuksen"
+            ],
+            "reject": [
+              {
+                "text": "kuntoutusen",
+                "reason": "Words in *-us* from verbs take the *-ukse-* stem: *kuntoutuksen*."
+              }
+            ],
+            "lemma": "kuntoutus",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kuntoutus*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Hän aloitti kuntoutuksen heti leikkauksen jälkeen.",
+                "spoken": "Se alotti kuntoutuksen heti leikkauksen jälkeen.",
+                "regional": null,
+                "gloss": "He or she started rehabilitation right after the operation."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kuntoutus",
+              "fysioterapia",
+              "ensiapu"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuntoutus",
+            "accept": [
+              "kuntoutus"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kunto* (condition, fitness) gives *kuntoutus* (rehabilitation).",
+              "contrast": {
+                "a": "kuntoutus",
+                "aGloss": "rehabilitation",
+                "b": "fysioterapia",
+                "bGloss": "physiotherapy"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Polven kuntoutus kesti useita kuukausia.",
+                "spoken": "Polven kuntoutus kesti monta kuukautta.",
+                "reworded": true,
+                "regional": null,
+                "gloss": "Rehabilitation of the knee took several months."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.health.nyrjahdys",
+      "kind": "word",
+      "lemma": "nyrjähdys",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "sprain",
+      "detail": {
+        "nuance": "From *nyrjähtää* (to sprain). Common in winter on icy Tampere pavements: *nilkan nyrjähdys*, a sprained ankle.",
+        "spoken": "nyrjähdys",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "nyrjähdyksen"
+          },
+          {
+            "label": "partitive",
+            "form": "nyrjähdystä"
+          },
+          {
+            "label": "illative",
+            "form": "nyrjähdykseen"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Se oli onneksi vain lievä nyrjähdys.",
+            "spoken": "Se oli onneks vaan lievä nyrjähdys.",
+            "regional": null,
+            "gloss": "Fortunately it was only a mild sprain."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Lääkäri totesi nilkan ___.",
+            "cue": "nyrjähdys",
+            "gloss": "The doctor diagnosed an ankle sprain."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nyrjähdyksen",
+            "accept": [
+              "nyrjähdyksen"
+            ],
+            "reject": [
+              {
+                "text": "nyrjähdysen",
+                "reason": "*-ys* nouns derived from verbs use the *-ykse-* stem: *nyrjähdyksen*."
+              }
+            ],
+            "lemma": "nyrjähdys",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*nyrjähdys*, genitive",
+            "note": null,
+            "examples": [
+              {
+                "standard": "Lääkäri totesi nilkan nyrjähdyksen.",
+                "spoken": "Lääkäri totes nilkan nyrjähdyksen.",
+                "regional": null,
+                "gloss": "The doctor diagnosed an ankle sprain."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "nyrjähdys",
+              "ihottuma",
+              "hengitys"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "nyrjähdys",
+            "accept": [
+              "nyrjähdys"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Nyrjähdys* is a sprain; *murtuma* is a fracture.",
+              "contrast": {
+                "a": "nyrjähdys",
+                "aGloss": "sprain",
+                "b": "ihottuma",
+                "bGloss": "rash"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Se oli onneksi vain lievä nyrjähdys.",
+                "spoken": "Se oli onneks vaan lievä nyrjähdys.",
+                "regional": null,
+                "gloss": "Fortunately it was only a mild sprain."
               }
             ]
           }

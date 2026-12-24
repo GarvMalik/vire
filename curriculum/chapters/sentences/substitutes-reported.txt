@@ -157,3 +157,35 @@ vs: Hän sanoi, ettei tule. | He or she said he or she wasn’t coming. | Hän s
 instruction: Type the negative conjunction
 lemma: ettei
 form: *että* and *ei*
+
+# finaalirakenne-akseen | oppiakseen | concept | - | C2 | in order to (-akseen/-äkseen final clause substitute)
+nuance: Formal written and academic Finnish replaces *jotta hän oppisi* with the long first infinitive + possessive suffix (*oppiakseen*, *saadakseen*).
+ex: Hän harjoitteli päivittäin oppiakseen suomea sujuvasti. | ~ Se treenas joka päivä, et se oppis suomee sujuvasti. | He or she practised daily in order to learn Finnish fluently.
+> typed | Hän harjoitteli päivittäin ___ suomea sujuvasti. | oppiakseen | oppia
+no: oppimaan = *Oppimaan* expresses going into an activity; purpose ‘in order to’ uses the translative infinitive + possessive suffix (*oppiakseen*).
+no: oppiessa = *-essa* means ‘while learning’, not ‘in order to learn’.
+rule: The final clause substitute (*finaalirakenne*) adds *-kse-* + possessive suffix to the A-infinitive (*oppiakseen*, *ymmärtääkseni*, *saadaksemme*).
+vs: oppiakseen | in order to learn (C2 written) | jotta oppisi | so that he/she would learn
+form: *oppia*, translative infinitive + 3rd person possessive
+lemma: oppia
+
+# passiivin-referatiivi | sanotaan | concept | - | C2 | passive referative (kerrotaan rakennettavan / tehdyn)
+nuance: In journalism and official Finnish, passive present (*-tavan/-tävän*) and passive past (*-tun/-tyn*) participles condense reported passive clauses without *että*.
+ex: Alueelle kerrotaan rakennettavan uusi raitiovaunulinja. | ~ Alueelle kuulemma rakennetaan uus ratikkalinja. | A new tram line is reported to be under construction in the area.
+> decide | Which sentence reports a completed past event in C2 journalistic style? | Päätöksen arvioidaan syntyneen yksimielisesti.
+rule: Present *-van/-vän* reports an ongoing or future action (*syntyvän*), whereas past *-neen* reports a completed action (*syntyneen*).
+vs: Päätöksen arvioidaan syntyvän. | Expected to emerge | Päätöksen arvioidaan syntyneen. | Judged to have emerged
+options: Päätöksen arvioidaan syntyneen yksimielisesti.; Päätöksen arvioidaan syntyvän yksimielisesti.; Päätöksen arvioidaan syntymättä yksimielisesti.
+instruction: Choose the completed-action referative
+lang: en
+
+# temporaalirakenne-tua | valmistuttuaan | concept | - | C2 | after having done (-tuaan/-tyään temporal substitute)
+nuance: Replaces *sen jälkeen kun hän oli valmistunut* in formal prose, biographies and academic writing.
+ex: Valmistuttuaan yliopistosta hän muutti Tampereelle. | ~ Kun se valmistu yliopistosta, se muutti Tampereelle. | After graduating from university, he or she moved to Tampere.
+> typed | ___ yliopistosta hän muutti Tampereelle. | Valmistuttuaan | valmistua
+no: Valmistuessaan = *-essaan* means ‘while graduating’ (simultaneous), whereas *-tuaan* means ‘after having graduated’ (anterior).
+no: Valmistunut = A bare participle cannot replace a temporal clause; use passive past participle partitive + possessive (*valmistuttuaan*).
+rule: Anterior temporal clauses (*kun oli tehnyt*) condense into passive past participle partitive + possessive suffix: *valmistuttuaan*, *syötyään*, *luettuaan*.
+vs: Valmistuttuaan hän muutti. | After graduating (anterior) | Valmistuessaan hän muutti. | While graduating (simultaneous)
+form: *valmistua*, temporal clause substitute (*-tuaan*)
+lemma: valmistuttu

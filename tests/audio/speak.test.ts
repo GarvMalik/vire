@@ -2,6 +2,9 @@ import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, 
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { pruneAudioAssets, recordAudio } from '~/db/capture-service.server'
+import { openDatabase } from '~/db/open.server'
+import { saveRecording } from '~/lib/audio/cache.server'
 import { speak, type SpeakOptions } from '~/lib/audio/speak.server'
 import { escapeXml, speechText } from '~/lib/audio/text'
 import type { SpeakInput, SpeakView } from '~/lib/shared/audio'
@@ -182,5 +185,51 @@ describe('speech', () => {
     const first = fileOf(await speak(hei, options({ onRecorded })))
     fileOf(await speak(hei, options({ onRecorded })))
     expect(onRecorded.mock.calls).toEqual([[{ hash: first.hash, provider: 'say', voice: 'Satu', rate: 1, bytes: m4a.length }]])
+  })
+
+  it('REQ-6403 supports fi-FI-HarriNeural and fi-FI-SelmaNeural with distinct SHA-256 hashes', async () => {
+    const send = answer()
+    const harri = fileOf(await speak(hei, options({ env: AZURE, fetch: send, finnishVoice: 'fi-FI-HarriNeural' })))
+    const selma = fileOf(await speak(hei, options({ env: AZURE, fetch: send, finnishVoice: 'fi-FI-SelmaNeural' })))
+    expect(harri.voice).toBe('fi-FI-HarriNeural')
+    expect(selma.voice).toBe('fi-FI-SelmaNeural')
+    expect(harri.hash).not.toBe(selma.hash)
+    expect(send.mock.calls[0]?.[1]?.body).toContain('<voice name="fi-FI-HarriNeural">hei</voice>')
+    expect(send.mock.calls[1]?.[1]?.body).toContain('<voice name="fi-FI-SelmaNeural">hei</voice>')
+  })
+
+  it('REQ-6403 supports ElevenLabs eleven_v4 model selection alongside eleven_flash_v2_5', async () => {
+    const send = answer()
+    const flash = fileOf(await speak(hei, options({ env: ELEVEN, fetch: send, elevenLabsModel: 'eleven_flash_v2_5' })))
+    const v4 = fileOf(await speak(hei, options({ env: ELEVEN, fetch: send, elevenLabsModel: 'eleven_v4' })))
+    expect(flash.hash).not.toBe(v4.hash)
+    expect(JSON.parse(send.mock.calls[0]?.[1]?.body as string)).toMatchObject({ model_id: 'eleven_flash_v2_5', language_code: 'fi' })
+    expect(JSON.parse(send.mock.calls[1]?.[1]?.body as string)).toMatchObject({ model_id: 'eleven_v4', language_code: 'fi' })
+  })
+
+  it('REQ-6403 pruneAudioAssets evicts oldest rows and files once total bytes exceed maxBytes', async () => {
+    const dbDir = join(root, 'db')
+    const db = await openDatabase({ mode: 'test', dir: dbDir, now: 1_000, contentDir: join(root, 'empty-content') })
+    try {
+      const h1 = '1'.repeat(64)
+      const h2 = '2'.repeat(64)
+      const h3 = '3'.repeat(64)
+      await saveRecording(dir, h1, 'mp3', mp3)
+      await saveRecording(dir, h2, 'mp3', mp3)
+      await saveRecording(dir, h3, 'mp3', mp3)
+      await recordAudio(db, { hash: h1, provider: 'azure', voice: 'fi-FI-NooraNeural', rate: 1, bytes: 1000, createdAt: 1000 })
+      await recordAudio(db, { hash: h2, provider: 'azure', voice: 'fi-FI-HarriNeural', rate: 1, bytes: 1000, createdAt: 2000 })
+      await recordAudio(db, { hash: h3, provider: 'azure', voice: 'fi-FI-SelmaNeural', rate: 1, bytes: 1000, createdAt: 3000 })
+
+      const evicted = await pruneAudioAssets(db, dir, 1500)
+      expect(evicted).toBe(2)
+      const remaining = (await db.client.execute('SELECT hash FROM audio_assets ORDER BY created_at')).rows.map((r) => r.hash)
+      expect(remaining).toEqual([h3])
+      expect(existsSync(join(dir, '11', `${h1}.mp3`))).toBe(false)
+      expect(existsSync(join(dir, '22', `${h2}.mp3`))).toBe(false)
+      expect(existsSync(join(dir, '33', `${h3}.mp3`))).toBe(true)
+    } finally {
+      await db.close()
+    }
   })
 })

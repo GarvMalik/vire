@@ -1227,6 +1227,313 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.nouns.plural-stem.mansikoita",
+      "kind": "word",
+      "lemma": "mansikka",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "strawberry (long -a noun -> -oita)",
+      "detail": {
+        "nuance": "Long nouns in *-kka/-kkä* drop *-a* for *-o-* in the weak plural stem: *mansikoita* (Type A KPT *kk→k*).",
+        "spoken": "mansikka",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "mansikan"
+          },
+          {
+            "label": "partitive",
+            "form": "mansikkaa"
+          },
+          {
+            "label": "plural partitive",
+            "form": "mansikoita"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Ostin torilta tuoreita mansikoita.",
+            "spoken": "Mä ostin torilta tuoreita mansikoita.",
+            "regional": null,
+            "gloss": "I bought fresh strawberries at the market."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Ostin torilta tuoreita ___.",
+            "cue": "mansikka",
+            "gloss": "I bought fresh strawberries at the market."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mansikoita",
+            "accept": [
+              "mansikoita"
+            ],
+            "reject": [
+              {
+                "text": "mansikkoja",
+                "reason": "Long three-syllable nouns in *-kka* take weak-grade *-oita* (*mansikoita*), not *-oja*."
+              },
+              {
+                "text": "mansikkaita",
+                "reason": "Before plural *-i-*, *-a* rounds to *-o-* and *kk* weakens to *k*: *mansikoita*."
+              }
+            ],
+            "lemma": "mansikka",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*mansikka*, plural partitive (*kk→k*, *-oita*)",
+            "note": {
+              "text": "Three-syllable nouns ending in *-kka* form the plural partitive in weak-grade *-koita*: *mansikka : mansikoita*, *haarukka : haarukoita*.",
+              "contrast": {
+                "a": "mansikka : mansikoita",
+                "aGloss": "long *-kka* noun",
+                "b": "opettaja : opettajia",
+                "bGloss": "*-ja* noun",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin torilta tuoreita mansikoita.",
+                "spoken": "Mä ostin torilta tuoreita mansikoita.",
+                "regional": null,
+                "gloss": "I bought fresh strawberries at the market."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which form is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "mansikoita",
+              "mansikkaa",
+              "mansikan"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "mansikoita",
+            "accept": [
+              "mansikoita"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Hear the single *k* and *-oita* in *mansikoita* against singular partitive *mansikkaa*.",
+              "contrast": {
+                "a": "mansikoita",
+                "aGloss": "strawberries",
+                "b": "mansikkaa",
+                "bGloss": "strawberry (sg.)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Ostin torilta tuoreita mansikoita.",
+                "spoken": "Mä ostin torilta tuoreita mansikoita.",
+                "regional": null,
+                "gloss": "I bought fresh strawberries at the market."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.plural-stem.opettajia",
+      "kind": "word",
+      "lemma": "opettaja",
+      "pos": "noun",
+      "cefr": "A2.2",
+      "gloss": "teacher (-ja/-ma/-va -> -ia)",
+      "detail": {
+        "nuance": "Long words ending in *-ja*, *-ma*, *-va* drop *-a* before plural *-i-* (*opettajia*, *asemia*), unlike *-kka/-la/-na/-ra* nouns.",
+        "spoken": "opettaja",
+        "forms": [
+          {
+            "label": "genitive",
+            "form": "opettajan"
+          },
+          {
+            "label": "plural partitive",
+            "form": "opettajia"
+          },
+          {
+            "label": "plural genitive",
+            "form": "opettajien"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Yliopistolla työskentelee monia hyviä opettajia.",
+            "spoken": "Yliopistolla työskentelee monia hyvii opettajii.",
+            "regional": null,
+            "gloss": "Many good teachers work at the university."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Yliopistolla työskentelee monia hyviä ___.",
+            "cue": "opettaja",
+            "gloss": "Many good teachers work at the university."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opettajia",
+            "accept": [
+              "opettajia"
+            ],
+            "reject": [
+              {
+                "text": "opettajoita",
+                "reason": "Nouns in *-ja*, *-ma* and *-va* always drop *-a* and take *-ia/-iä*: *opettajia*, *asemia*."
+              },
+              {
+                "text": "opettaja",
+                "reason": "After plural *monia hyviä*, the noun must be plural partitive (*opettajia*)."
+              }
+            ],
+            "lemma": "opettaja",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "plural"
+            },
+            "form": "*opettaja*, plural partitive",
+            "note": {
+              "text": "Long words ending in *-ja*, *-ma* or *-va* drop the final vowel before plural *-i-*: *opettajia*, *asemia*, *mukavia*.",
+              "contrast": {
+                "a": "opettaja : opettajia",
+                "aGloss": "*-ja* drops *-a*",
+                "b": "omena : omenoita",
+                "bGloss": "*-na* noun takes *-oita*",
+                "remark": true
+              }
+            },
+            "examples": [
+              {
+                "standard": "Yliopistolla työskentelee monia hyviä opettajia.",
+                "spoken": "Yliopistolla työskentelee monia hyvii opettajii.",
+                "regional": null,
+                "gloss": "Many good teachers work at the university."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.plural-stem.kiharoita-vs-kiharia",
+      "kind": "concept",
+      "lemma": "kihara",
+      "pos": null,
+      "cefr": "B1.1",
+      "gloss": "curls (noun -oita) vs curly (adjective -ia)",
+      "detail": {
+        "nuance": "Classic Suomi 5 trap: *-la/-na/-ra* nouns take *-oita* (*kiharoita*, curls), while adjectives in *-ra/-la/-na* take *-ia* (*kiharia*, curly).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Hänellä on kauniita kiharoita.",
+            "spoken": "Sillä on kauniita kiharoita.",
+            "regional": null,
+            "gloss": "She has beautiful curls."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the plural partitive adjective",
+            "text": "Choose the adjective form in: Hänellä on ___ hiuksia. (curly)",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "kiharia",
+              "kiharoita",
+              "kiharaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kiharia",
+            "accept": [
+              "kiharia"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "As a noun (‘curls’), *kihara* takes *-oita* (*kiharoita*); as an adjective (‘curly’), *-ra/-la/-na* takes *-ia* (*kiharia*).",
+              "contrast": {
+                "a": "kiharoita",
+                "aGloss": "curls (noun)",
+                "b": "kiharia",
+                "bGloss": "curly (adjective)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Hänellä on kauniita kiharoita.",
+                "spoken": "Sillä on kauniita kiharoita.",
+                "regional": null,
+                "gloss": "She has beautiful curls."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

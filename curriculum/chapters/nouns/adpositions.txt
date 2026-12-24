@@ -1,0 +1,138 @@
+key: fi.nouns.adpositions
+read: yes
+idea: Finnish places most spatial words after the noun as postpositions, and the noun before a postposition stands in the genitive (*talon takana*, *pöydän alla*). A smaller set of prepositions stands before the noun and requires the partitive (*ennen iltaa*, *ilman kahvia*). A handful of words (*lähellä*, *keskellä*) work in either direction, changing case with their position.
+confused: fi.nouns.inner-cases | Inner cases (*talossa*) put you inside a space; postpositions (*talon takana*, *talon edessä*) place you relative to it.
+confused: fi.nouns.outer-cases | Outer cases (*pöydällä*) mean ‘on top of’ directly; *pöydän päällä* and *pöydän alla* use genitive + postposition.
+
+== Postpositions take the genitive
+Most Finnish location words are postpositions: the noun comes first in the genitive (*-n*), and the postposition itself carries the directional case (*edessä / eteen / edestä*, *takana / taakse / takaa*, *alla / alle / alta*, *vieressä / viereen / vierestä*).
+table: Core spatial postpositions (genitive + postposition)
+| Where (missä) | Where to (mihin) | Where from (mistä) | Meaning (en)
+| talon ede|ssä | talon eteen | talon ede|stä | in front of the house
+| talon taka|na | talon taakse | talon takaa | behind the house
+| pöydän a|lla | pöydän a|lle | pöydän a|lta | under the table
+| kaupan viere|ssä | kaupan viereen | kaupan viere|stä | next to the shop
+| pöydän pää|llä | pöydän pää|lle | pöydän pää|ltä | on top of the table
+ex: Bussi pysähtyy aseman edessä. | Bussi pysähtyy aseman edessä. | The bus stops in front of the station.
+ex: Kissa meni sängyn alle. | Kissa meni sängyn alle. | The cat went under the bed.
+
+== Prepositions take the partitive
+True prepositions come before the noun and govern the partitive: *ennen* (before), *ilman* (without), *kohti* (towards), *pitkin* (along), *vastapäätä* (opposite). *Ennen* and *ilman* are everyday survival words from week one.
+ex: Juon kahvia ilman maitoa. | Mä juon kahvii ilman maitoo. | I drink coffee without milk.
+ex: Tapaamme ennen luentoa. | Me tavataan ennen luentoo. | We’ll meet before the lecture.
+
+== Bidirectional words: position decides the case
+*Lähellä* (near) and *keskellä* (in the middle of) can stand either before or after the noun. Before the noun they act as prepositions with the partitive (*lähellä asemaa*, *keskellä toria*); after the noun they act as postpositions with the genitive (*aseman lähellä*, *torin keskellä*).
+ex: Asun lähellä keskustaa. | Mä asun lähellä keskustaa. | I live near the city centre.
+ex: Asun keskustan lähellä. | Mä asun keskustan lähellä. | I live near the city centre.
+
+# adp-takana | takana | word | postposition | A1.2 | behind (stationary)
+nuance: Postposition with genitive. Directional trio: *takana* (behind), *taakse* (to behind), *takaa* (from behind).
+ex: Pyöräteline on talon takana. | Pyöräteline on talon takana. | The bike rack is behind the building.
+> typed | Pyöräteline on ___ takana. | talon | talo
+no: taloa = *Takana* is a postposition, so the noun before it takes the genitive (*talon*).
+no: talossa = Do not double-mark location; *takana* already carries the location.
+rule: Postpositions (*takana*, *edessä*, *vieressä*, *alla*) require the noun before them in the genitive (*-n*).
+vs: talon takana | behind the house | ilman taloa | without a house
+form: *talo*, genitive before postposition
+lemma: talo
+is: omanto
+> listen | Which postposition is it? | takana
+rule: Distinguish stationary *takana* (‘behind’) from directional *taakse* (‘to behind’) and *takaa* (‘from behind’).
+vs: takana | behind (where) | taakse | to behind (where to)
+options: takana; taakse; takaa
+lang: en
+
+# adp-edessa | edessä | word | postposition | A1.2 | in front of (stationary)
+nuance: Directional trio: *edessä* (in front), *eteen* (to in front), *edestä* (from in front).
+ex: Odotan sinua kirjaston edessä. | Mä ootan sua kirjaston edessä. | I’m waiting for you in front of the library.
+> typed | Odotan sinua ___ edessä. | kirjaston | kirjasto
+no: kirjastoa = *Edessä* is a postposition, so *kirjasto* takes the genitive (*kirjaston*).
+no: kirjastossa = *Kirjastossa* means ‘inside the library’, not ‘in front of’.
+rule: Put the noun before *edessä* in the genitive: *kirjaston edessä*.
+vs: kirjaston edessä | in front of the library | kirjastossa | inside the library
+form: *kirjasto*, genitive before postposition
+lemma: kirjasto
+is: omanto
+
+# adp-alla | alla | word | postposition | A1.2 | under (stationary)
+nuance: Trio: *alla* (under), *alle* (to under), *alta* (from under).
+ex: Avain on maton alla. | Avain on maton alla. | The key is under the mat.
+> typed | Avain on ___ alla. | maton | matto
+no: matton = The genitive *-n* closes the syllable, so *tt* weakens to *t*: *maton*.
+no: mattoa = *Alla* is a postposition and requires the genitive, not the partitive.
+rule: *Alla* takes the genitive (*maton*), which also triggers weak-grade Type A gradation (*tt→t*).
+vs: maton alla | under the mat | matolla | on the mat
+form: *matto*, genitive (*tt→t*)
+lemma: matto
+is: omanto
+> listen | Which postposition is it? | alla
+rule: Hear stationary *alla* (‘under’) against *alle* (‘to under’) and *alta* (‘from under’).
+vs: alla | under (where) | alle | to under (where to)
+options: alla; alle; alta
+lang: en
+
+# adp-vieressa | vieressä | word | postposition | A1.2 | next to, beside
+nuance: Trio: *vieressä* (next to), *viereen* (to next to), *vierestä* (from next to).
+ex: Apteekki on kaupan vieressä. | Apteekki on kaupan vieressä. | The pharmacy is next to the shop.
+> typed | Apteekki on ___ vieressä. | kaupan | kauppa
+no: kauppan = Genitive *-n* triggers Type A gradation (*pp→p*): *kaupan*.
+no: kauppaa = *Vieressä* is a postposition, so it takes the genitive (*kaupan*).
+rule: Put the noun before *vieressä* in the genitive (*kaupan*, *pp→p*).
+vs: kaupan vieressä | next to the shop | kaupassa | inside the shop
+form: *kauppa*, genitive (*pp→p*)
+lemma: kauppa
+is: omanto
+
+# adp-ennen | ennen | word | preposition | A1.2 | before
+nuance: Preposition taking the partitive (*ennen iltaa*, *ennen kokousta*).
+ex: Käyn kaupassa ennen iltaa. | Mä käyn kaupassa ennen iltaa. | I’ll go to the shop before evening.
+> typed | Käyn kaupassa ennen ___. | iltaa | ilta
+no: illan = *Ennen* is a preposition, so the noun after it must be partitive (*iltaa*), never genitive.
+no: iltana = Essive *iltana* means ‘on an evening’, not ‘before evening’.
+rule: Prepositions (*ennen*, *ilman*) govern the partitive: *ennen iltaa*, *ennen tuntia*.
+vs: ennen iltaa | before evening (prep. + part.) | illan jälkeen | after evening (gen. + postp.)
+form: *ilta*, partitive after preposition
+lemma: ilta
+is: osanto
+> decide | Olemme valmiita ennen (kokous). | kokousta | We’ll be ready before the meeting.
+rule: *Ennen* is a preposition and always takes the partitive: *ennen kokousta*.
+vs: ennen kokousta | before the meeting | kokouksen jälkeen | after the meeting
+options: kokousta; kokouksen; kokouksessa
+instruction: Choose the right case after ennen
+
+# adp-ilman | ilman | word | preposition | A1.2 | without
+nuance: Always precedes its noun and takes the partitive (*ilman sokeria*, *ilman lippua*).
+ex: Juon teetä ilman sokeria. | Mä juon teetä ilman sokerii. | I drink tea without sugar.
+> typed | Juon teetä ilman ___. | sokeria | sokeri
+no: sokerin = *Ilman* is a preposition and takes the partitive (*sokeria*), not the genitive.
+no: sokeri = After *ilman*, the noun must take the partitive ending.
+rule: *Ilman* always takes the partitive: *ilman sokeria*, *ilman takkia*.
+vs: ilman sokeria | without sugar | sokerin kanssa | with sugar
+form: *sokeri*, partitive after preposition
+lemma: sokeri
+is: osanto
+> listen | Which word is it? | ilman
+rule: *Ilman* (‘without’) is a preposition taking the partitive; *kanssa* (‘with’) is a postposition taking the genitive.
+vs: ilman kahvia | without coffee | kahvin kanssa | with coffee
+options: ilman; ennen; kanssa
+lang: en
+
+# adp-lahella | lähellä | word | adposition | A2.1 | near
+nuance: Works as preposition + partitive (*lähellä asemaa*) or postposition + genitive (*aseman lähellä*).
+ex: Asunto on lähellä asemaa. | Asunto on lähellä asemaa. | The flat is near the station.
+> typed | Asunto on lähellä ___. | asemaa | asema
+no: aseman = When *lähellä* stands before the noun, it acts as a preposition and takes the partitive (*lähellä asemaa*).
+no: asemalla = Do not add *-lla* to the noun; *lähellä* itself expresses proximity.
+rule: *Lähellä* takes the partitive when placed first (*lähellä asemaa*) and the genitive when placed after (*aseman lähellä*).
+vs: lähellä asemaa | near the station (prep.) | aseman lähellä | near the station (postp.)
+form: *asema*, partitive after *lähellä*
+lemma: asema
+is: osanto
+> decide | Which two phrases are both standard Finnish? | lähellä toria, torin lähellä
+rule: *Lähellä* and *keskellä* are bidirectional: preposition + partitive or genitive + postposition.
+vs: lähellä toria | near the square | torin lähellä | near the square
+options: lähellä toria, torin lähellä; lähellä torin, toria lähellä; lähellä torilla, torin lähellä
+instruction: Choose the valid pair
+lang: en
+to: en

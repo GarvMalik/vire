@@ -1224,6 +1224,130 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.nouns.partitive.monta-vs-paljon",
+      "kind": "word",
+      "lemma": "monta",
+      "pos": "pronoun",
+      "cefr": "A1.2",
+      "gloss": "many (monta + singular partitive vs paljon + plural/mass)",
+      "detail": {
+        "nuance": "*Monta* behaves like a number and always takes the singular partitive (*monta kirjaa*), whereas *paljon* takes plural partitive for countables (*paljon kirjoja*) and singular partitive for mass nouns (*paljon kahvia*).",
+        "spoken": "monta",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla on monta hyvää ystävää.",
+            "spoken": "Mulla on monta hyvää ystävää.",
+            "regional": null,
+            "gloss": "I have many good friends."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla on monta hyvää ___.",
+            "cue": "ystävä",
+            "gloss": "I have many good friends."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ystävää",
+            "accept": [
+              "ystävää"
+            ],
+            "reject": [
+              {
+                "text": "ystäviä",
+                "reason": "*Monta* takes the singular partitive (*monta ystävää*), never the plural. Use *paljon ystäviä* for the plural."
+              },
+              {
+                "text": "ystävän",
+                "reason": "After *monta*, the noun is always singular partitive, never genitive."
+              }
+            ],
+            "lemma": "ystävä",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ystävä*, singular partitive after *monta*",
+            "note": {
+              "text": "*Monta* + singular partitive (*monta kirjaa*, *monta ihmistä*); *paljon* + plural partitive for countables (*paljon kirjoja*) or singular partitive for uncountables (*paljon lunta*).",
+              "contrast": {
+                "a": "monta kirjaa",
+                "aGloss": "many books (sg. part.)",
+                "b": "paljon kirjoja",
+                "bGloss": "many books (pl. part.)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on monta hyvää ystävää.",
+                "spoken": "Mulla on monta hyvää ystävää.",
+                "regional": null,
+                "gloss": "I have many good friends."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the form after paljon",
+            "text": "Kurssilla on paljon (opiskelija).",
+            "cue": null,
+            "gloss": "There are many students on the course.",
+            "options": [
+              "opiskelijoita",
+              "opiskelijaa",
+              "opiskelijat"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "opiskelijoita",
+            "accept": [
+              "opiskelijoita"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "With countable nouns, *paljon* takes the plural partitive (*paljon opiskelijoita*), while *monta* takes the singular (*monta opiskelijaa*).",
+              "contrast": {
+                "a": "paljon opiskelijoita",
+                "aGloss": "*paljon* + pl. part.",
+                "b": "monta opiskelijaa",
+                "bGloss": "*monta* + sg. part."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla on monta hyvää ystävää.",
+                "spoken": "Mulla on monta hyvää ystävää.",
+                "regional": null,
+                "gloss": "I have many good friends."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

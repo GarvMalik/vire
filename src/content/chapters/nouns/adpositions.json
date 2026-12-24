@@ -1,0 +1,918 @@
+{
+  "key": "fi.nouns.adpositions",
+  "domain": "nouns",
+  "title": "Postpositions and prepositions",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Finnish places most spatial words after the noun as postpositions, and the noun before a postposition stands in the genitive (*talon takana*, *pöydän alla*). A smaller set of prepositions stands before the noun and requires the partitive (*ennen iltaa*, *ilman kahvia*). A handful of words (*lähellä*, *keskellä*) work in either direction, changing case with their position.",
+    "sections": [
+      {
+        "heading": "Postpositions take the genitive",
+        "text": "Most Finnish location words are postpositions: the noun comes first in the genitive (*-n*), and the postposition itself carries the directional case (*edessä / eteen / edestä*, *takana / taakse / takaa*, *alla / alle / alta*, *vieressä / viereen / vierestä*).",
+        "examples": [
+          {
+            "standard": "Bussi pysähtyy aseman edessä.",
+            "spoken": "Bussi pysähtyy aseman edessä.",
+            "regional": null,
+            "gloss": "The bus stops in front of the station."
+          },
+          {
+            "standard": "Kissa meni sängyn alle.",
+            "spoken": "Kissa meni sängyn alle.",
+            "regional": null,
+            "gloss": "The cat went under the bed."
+          }
+        ],
+        "table": {
+          "caption": "Core spatial postpositions (genitive + postposition)",
+          "columns": [
+            {
+              "title": "Where (missä)",
+              "lang": "fi"
+            },
+            {
+              "title": "Where to (mihin)",
+              "lang": "fi"
+            },
+            {
+              "title": "Where from (mistä)",
+              "lang": "fi"
+            },
+            {
+              "title": "Meaning",
+              "lang": "en"
+            }
+          ],
+          "rows": [
+            [
+              "talon ede|ssä",
+              "talon eteen",
+              "talon ede|stä",
+              "in front of the house"
+            ],
+            [
+              "talon taka|na",
+              "talon taakse",
+              "talon takaa",
+              "behind the house"
+            ],
+            [
+              "pöydän a|lla",
+              "pöydän a|lle",
+              "pöydän a|lta",
+              "under the table"
+            ],
+            [
+              "kaupan viere|ssä",
+              "kaupan viereen",
+              "kaupan viere|stä",
+              "next to the shop"
+            ],
+            [
+              "pöydän pää|llä",
+              "pöydän pää|lle",
+              "pöydän pää|ltä",
+              "on top of the table"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Prepositions take the partitive",
+        "text": "True prepositions come before the noun and govern the partitive: *ennen* (before), *ilman* (without), *kohti* (towards), *pitkin* (along), *vastapäätä* (opposite). *Ennen* and *ilman* are everyday survival words from week one.",
+        "examples": [
+          {
+            "standard": "Juon kahvia ilman maitoa.",
+            "spoken": "Mä juon kahvii ilman maitoo.",
+            "regional": null,
+            "gloss": "I drink coffee without milk."
+          },
+          {
+            "standard": "Tapaamme ennen luentoa.",
+            "spoken": "Me tavataan ennen luentoo.",
+            "regional": null,
+            "gloss": "We’ll meet before the lecture."
+          }
+        ],
+        "table": null
+      },
+      {
+        "heading": "Bidirectional words: position decides the case",
+        "text": "*Lähellä* (near) and *keskellä* (in the middle of) can stand either before or after the noun. Before the noun they act as prepositions with the partitive (*lähellä asemaa*, *keskellä toria*); after the noun they act as postpositions with the genitive (*aseman lähellä*, *torin keskellä*).",
+        "examples": [
+          {
+            "standard": "Asun lähellä keskustaa.",
+            "spoken": "Mä asun lähellä keskustaa.",
+            "regional": null,
+            "gloss": "I live near the city centre."
+          },
+          {
+            "standard": "Asun keskustan lähellä.",
+            "spoken": "Mä asun keskustan lähellä.",
+            "regional": null,
+            "gloss": "I live near the city centre."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.nouns.inner-cases",
+        "why": "Inner cases (*talossa*) put you inside a space; postpositions (*talon takana*, *talon edessä*) place you relative to it."
+      },
+      {
+        "key": "fi.nouns.outer-cases",
+        "why": "Outer cases (*pöydällä*) mean ‘on top of’ directly; *pöydän päällä* and *pöydän alla* use genitive + postposition."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.nouns.adpositions.adp-takana",
+      "kind": "word",
+      "lemma": "takana",
+      "pos": "postposition",
+      "cefr": "A1.2",
+      "gloss": "behind (stationary)",
+      "detail": {
+        "nuance": "Postposition with genitive. Directional trio: *takana* (behind), *taakse* (to behind), *takaa* (from behind).",
+        "spoken": "takana",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Pyöräteline on talon takana.",
+            "spoken": "Pyöräteline on talon takana.",
+            "regional": null,
+            "gloss": "The bike rack is behind the building."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Pyöräteline on ___ takana.",
+            "cue": "talo",
+            "gloss": "The bike rack is behind the building."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "talon",
+            "accept": [
+              "talon"
+            ],
+            "reject": [
+              {
+                "text": "taloa",
+                "reason": "*Takana* is a postposition, so the noun before it takes the genitive (*talon*)."
+              },
+              {
+                "text": "talossa",
+                "reason": "Do not double-mark location; *takana* already carries the location."
+              }
+            ],
+            "lemma": "talo",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*talo*, genitive before postposition",
+            "note": {
+              "text": "Postpositions (*takana*, *edessä*, *vieressä*, *alla*) require the noun before them in the genitive (*-n*).",
+              "contrast": {
+                "a": "talon takana",
+                "aGloss": "behind the house",
+                "b": "ilman taloa",
+                "bGloss": "without a house"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pyöräteline on talon takana.",
+                "spoken": "Pyöräteline on talon takana.",
+                "regional": null,
+                "gloss": "The bike rack is behind the building."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which postposition is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "takana",
+              "taakse",
+              "takaa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "takana",
+            "accept": [
+              "takana"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Distinguish stationary *takana* (‘behind’) from directional *taakse* (‘to behind’) and *takaa* (‘from behind’).",
+              "contrast": {
+                "a": "takana",
+                "aGloss": "behind (where)",
+                "b": "taakse",
+                "bGloss": "to behind (where to)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Pyöräteline on talon takana.",
+                "spoken": "Pyöräteline on talon takana.",
+                "regional": null,
+                "gloss": "The bike rack is behind the building."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-edessa",
+      "kind": "word",
+      "lemma": "edessä",
+      "pos": "postposition",
+      "cefr": "A1.2",
+      "gloss": "in front of (stationary)",
+      "detail": {
+        "nuance": "Directional trio: *edessä* (in front), *eteen* (to in front), *edestä* (from in front).",
+        "spoken": "edessä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Odotan sinua kirjaston edessä.",
+            "spoken": "Mä ootan sua kirjaston edessä.",
+            "regional": null,
+            "gloss": "I’m waiting for you in front of the library."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Odotan sinua ___ edessä.",
+            "cue": "kirjasto",
+            "gloss": "I’m waiting for you in front of the library."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kirjaston",
+            "accept": [
+              "kirjaston"
+            ],
+            "reject": [
+              {
+                "text": "kirjastoa",
+                "reason": "*Edessä* is a postposition, so *kirjasto* takes the genitive (*kirjaston*)."
+              },
+              {
+                "text": "kirjastossa",
+                "reason": "*Kirjastossa* means ‘inside the library’, not ‘in front of’."
+              }
+            ],
+            "lemma": "kirjasto",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kirjasto*, genitive before postposition",
+            "note": {
+              "text": "Put the noun before *edessä* in the genitive: *kirjaston edessä*.",
+              "contrast": {
+                "a": "kirjaston edessä",
+                "aGloss": "in front of the library",
+                "b": "kirjastossa",
+                "bGloss": "inside the library"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Odotan sinua kirjaston edessä.",
+                "spoken": "Mä ootan sua kirjaston edessä.",
+                "regional": null,
+                "gloss": "I’m waiting for you in front of the library."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-alla",
+      "kind": "word",
+      "lemma": "alla",
+      "pos": "postposition",
+      "cefr": "A1.2",
+      "gloss": "under (stationary)",
+      "detail": {
+        "nuance": "Trio: *alla* (under), *alle* (to under), *alta* (from under).",
+        "spoken": "alla",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Avain on maton alla.",
+            "spoken": "Avain on maton alla.",
+            "regional": null,
+            "gloss": "The key is under the mat."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Avain on ___ alla.",
+            "cue": "matto",
+            "gloss": "The key is under the mat."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "maton",
+            "accept": [
+              "maton"
+            ],
+            "reject": [
+              {
+                "text": "matton",
+                "reason": "The genitive *-n* closes the syllable, so *tt* weakens to *t*: *maton*."
+              },
+              {
+                "text": "mattoa",
+                "reason": "*Alla* is a postposition and requires the genitive, not the partitive."
+              }
+            ],
+            "lemma": "matto",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*matto*, genitive (*tt→t*)",
+            "note": {
+              "text": "*Alla* takes the genitive (*maton*), which also triggers weak-grade Type A gradation (*tt→t*).",
+              "contrast": {
+                "a": "maton alla",
+                "aGloss": "under the mat",
+                "b": "matolla",
+                "bGloss": "on the mat"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avain on maton alla.",
+                "spoken": "Avain on maton alla.",
+                "regional": null,
+                "gloss": "The key is under the mat."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which postposition is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "alla",
+              "alle",
+              "alta"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "alla",
+            "accept": [
+              "alla"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Hear stationary *alla* (‘under’) against *alle* (‘to under’) and *alta* (‘from under’).",
+              "contrast": {
+                "a": "alla",
+                "aGloss": "under (where)",
+                "b": "alle",
+                "bGloss": "to under (where to)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Avain on maton alla.",
+                "spoken": "Avain on maton alla.",
+                "regional": null,
+                "gloss": "The key is under the mat."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-vieressa",
+      "kind": "word",
+      "lemma": "vieressä",
+      "pos": "postposition",
+      "cefr": "A1.2",
+      "gloss": "next to, beside",
+      "detail": {
+        "nuance": "Trio: *vieressä* (next to), *viereen* (to next to), *vierestä* (from next to).",
+        "spoken": "vieressä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Apteekki on kaupan vieressä.",
+            "spoken": "Apteekki on kaupan vieressä.",
+            "regional": null,
+            "gloss": "The pharmacy is next to the shop."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Apteekki on ___ vieressä.",
+            "cue": "kauppa",
+            "gloss": "The pharmacy is next to the shop."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kaupan",
+            "accept": [
+              "kaupan"
+            ],
+            "reject": [
+              {
+                "text": "kauppan",
+                "reason": "Genitive *-n* triggers Type A gradation (*pp→p*): *kaupan*."
+              },
+              {
+                "text": "kauppaa",
+                "reason": "*Vieressä* is a postposition, so it takes the genitive (*kaupan*)."
+              }
+            ],
+            "lemma": "kauppa",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*kauppa*, genitive (*pp→p*)",
+            "note": {
+              "text": "Put the noun before *vieressä* in the genitive (*kaupan*, *pp→p*).",
+              "contrast": {
+                "a": "kaupan vieressä",
+                "aGloss": "next to the shop",
+                "b": "kaupassa",
+                "bGloss": "inside the shop"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Apteekki on kaupan vieressä.",
+                "spoken": "Apteekki on kaupan vieressä.",
+                "regional": null,
+                "gloss": "The pharmacy is next to the shop."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-ennen",
+      "kind": "word",
+      "lemma": "ennen",
+      "pos": "preposition",
+      "cefr": "A1.2",
+      "gloss": "before",
+      "detail": {
+        "nuance": "Preposition taking the partitive (*ennen iltaa*, *ennen kokousta*).",
+        "spoken": "ennen",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Käyn kaupassa ennen iltaa.",
+            "spoken": "Mä käyn kaupassa ennen iltaa.",
+            "regional": null,
+            "gloss": "I’ll go to the shop before evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Käyn kaupassa ennen ___.",
+            "cue": "ilta",
+            "gloss": "I’ll go to the shop before evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "iltaa",
+            "accept": [
+              "iltaa"
+            ],
+            "reject": [
+              {
+                "text": "illan",
+                "reason": "*Ennen* is a preposition, so the noun after it must be partitive (*iltaa*), never genitive."
+              },
+              {
+                "text": "iltana",
+                "reason": "Essive *iltana* means ‘on an evening’, not ‘before evening’."
+              }
+            ],
+            "lemma": "ilta",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*ilta*, partitive after preposition",
+            "note": {
+              "text": "Prepositions (*ennen*, *ilman*) govern the partitive: *ennen iltaa*, *ennen tuntia*.",
+              "contrast": {
+                "a": "ennen iltaa",
+                "aGloss": "before evening (prep. + part.)",
+                "b": "illan jälkeen",
+                "bGloss": "after evening (gen. + postp.)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn kaupassa ennen iltaa.",
+                "spoken": "Mä käyn kaupassa ennen iltaa.",
+                "regional": null,
+                "gloss": "I’ll go to the shop before evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the right case after ennen",
+            "text": "Olemme valmiita ennen (kokous).",
+            "cue": null,
+            "gloss": "We’ll be ready before the meeting.",
+            "options": [
+              "kokousta",
+              "kokouksen",
+              "kokouksessa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kokousta",
+            "accept": [
+              "kokousta"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ennen* is a preposition and always takes the partitive: *ennen kokousta*.",
+              "contrast": {
+                "a": "ennen kokousta",
+                "aGloss": "before the meeting",
+                "b": "kokouksen jälkeen",
+                "bGloss": "after the meeting"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Käyn kaupassa ennen iltaa.",
+                "spoken": "Mä käyn kaupassa ennen iltaa.",
+                "regional": null,
+                "gloss": "I’ll go to the shop before evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-ilman",
+      "kind": "word",
+      "lemma": "ilman",
+      "pos": "preposition",
+      "cefr": "A1.2",
+      "gloss": "without",
+      "detail": {
+        "nuance": "Always precedes its noun and takes the partitive (*ilman sokeria*, *ilman lippua*).",
+        "spoken": "ilman",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Juon teetä ilman sokeria.",
+            "spoken": "Mä juon teetä ilman sokerii.",
+            "regional": null,
+            "gloss": "I drink tea without sugar."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Juon teetä ilman ___.",
+            "cue": "sokeri",
+            "gloss": "I drink tea without sugar."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "sokeria",
+            "accept": [
+              "sokeria"
+            ],
+            "reject": [
+              {
+                "text": "sokerin",
+                "reason": "*Ilman* is a preposition and takes the partitive (*sokeria*), not the genitive."
+              },
+              {
+                "text": "sokeri",
+                "reason": "After *ilman*, the noun must take the partitive ending."
+              }
+            ],
+            "lemma": "sokeri",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*sokeri*, partitive after preposition",
+            "note": {
+              "text": "*Ilman* always takes the partitive: *ilman sokeria*, *ilman takkia*.",
+              "contrast": {
+                "a": "ilman sokeria",
+                "aGloss": "without sugar",
+                "b": "sokerin kanssa",
+                "bGloss": "with sugar"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Juon teetä ilman sokeria.",
+                "spoken": "Mä juon teetä ilman sokerii.",
+                "regional": null,
+                "gloss": "I drink tea without sugar."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which word is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "ilman",
+              "ennen",
+              "kanssa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "ilman",
+            "accept": [
+              "ilman"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ilman* (‘without’) is a preposition taking the partitive; *kanssa* (‘with’) is a postposition taking the genitive.",
+              "contrast": {
+                "a": "ilman kahvia",
+                "aGloss": "without coffee",
+                "b": "kahvin kanssa",
+                "bGloss": "with coffee"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Juon teetä ilman sokeria.",
+                "spoken": "Mä juon teetä ilman sokerii.",
+                "regional": null,
+                "gloss": "I drink tea without sugar."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.nouns.adpositions.adp-lahella",
+      "kind": "word",
+      "lemma": "lähellä",
+      "pos": "adposition",
+      "cefr": "A2.1",
+      "gloss": "near",
+      "detail": {
+        "nuance": "Works as preposition + partitive (*lähellä asemaa*) or postposition + genitive (*aseman lähellä*).",
+        "spoken": "lähellä",
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asunto on lähellä asemaa.",
+            "spoken": "Asunto on lähellä asemaa.",
+            "regional": null,
+            "gloss": "The flat is near the station."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asunto on lähellä ___.",
+            "cue": "asema",
+            "gloss": "The flat is near the station."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "asemaa",
+            "accept": [
+              "asemaa"
+            ],
+            "reject": [
+              {
+                "text": "aseman",
+                "reason": "When *lähellä* stands before the noun, it acts as a preposition and takes the partitive (*lähellä asemaa*)."
+              },
+              {
+                "text": "asemalla",
+                "reason": "Do not add *-lla* to the noun; *lähellä* itself expresses proximity."
+              }
+            ],
+            "lemma": "asema",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*asema*, partitive after *lähellä*",
+            "note": {
+              "text": "*Lähellä* takes the partitive when placed first (*lähellä asemaa*) and the genitive when placed after (*aseman lähellä*).",
+              "contrast": {
+                "a": "lähellä asemaa",
+                "aGloss": "near the station (prep.)",
+                "b": "aseman lähellä",
+                "bGloss": "near the station (postp.)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asunto on lähellä asemaa.",
+                "spoken": "Asunto on lähellä asemaa.",
+                "regional": null,
+                "gloss": "The flat is near the station."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Choose the valid pair",
+            "text": "Which two phrases are both standard Finnish?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "lähellä toria, torin lähellä",
+              "lähellä torin, toria lähellä",
+              "lähellä torilla, torin lähellä"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "lähellä toria, torin lähellä",
+            "accept": [
+              "lähellä toria, torin lähellä"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Lähellä* and *keskellä* are bidirectional: preposition + partitive or genitive + postposition.",
+              "contrast": {
+                "a": "lähellä toria",
+                "aGloss": "near the square",
+                "b": "torin lähellä",
+                "bGloss": "near the square"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asunto on lähellä asemaa.",
+                "spoken": "Asunto on lähellä asemaa.",
+                "regional": null,
+                "gloss": "The flat is near the station."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

@@ -7,7 +7,17 @@
 import { dirname } from 'node:path'
 import type { SpeakInput, SpeakView } from '~/lib/shared/audio'
 import { audioDir, audioHash, hasRecording, isSound, saveRecording, type AudioExt } from './cache.server'
-import { AZURE_VOICES, azureRecording, ELEVEN_MODEL, ELEVEN_VOICE, elevenRecording, isRegion, type Fetch } from './cloud.server'
+import {
+  azureRecording,
+  ELEVEN_VOICE,
+  elevenRecording,
+  isRegion,
+  resolveAzureVoice,
+  resolveElevenModel,
+  type AzureFiVoice,
+  type ElevenModel,
+  type Fetch,
+} from './cloud.server'
 import { findPiper, PIPER_VOICE, piperRecording, sayRecording, sayVoice } from './local.server'
 import { hasWords, speechText } from './text'
 
@@ -19,6 +29,10 @@ export type SpeakOptions = {
   dir?: string
   /** `say`, at its fixed place unless a test says otherwise. */
   say?: string
+  /** Preferred Azure Finnish neural voice (`fi-FI-NooraNeural`, `fi-FI-HarriNeural`, or `fi-FI-SelmaNeural`). */
+  finnishVoice?: AzureFiVoice
+  /** Preferred ElevenLabs TTS model (`eleven_flash_v2_5` or `eleven_v4`). */
+  elevenLabsModel?: ElevenModel
   /** Called once for a new file. A failure is logged and changes nothing: the file is what counts. */
   onRecorded?: (recording: NewRecording) => Promise<void>
 }
@@ -37,19 +51,21 @@ async function voicesFor({ lang }: SpeakInput, rate: number, text: string, dir: 
   const azureKey = env.AZURE_SPEECH_KEY?.trim()
   const region = env.AZURE_SPEECH_REGION?.trim().toLowerCase() ?? ''
   const elevenKey = env.ELEVENLABS_API_KEY?.trim()
+  const azureVoice = resolveAzureVoice(lang, options.finnishVoice)
+  const elevenModel = resolveElevenModel(options.elevenLabsModel)
 
   const voices: Voice[] = [
     {
       provider: 'azure',
-      voice: AZURE_VOICES[lang].name,
+      voice: azureVoice,
       format: 'mp3',
-      make: azureKey && isRegion(region) ? () => azureRecording(send, azureKey, region, lang, rate, text) : null,
+      make: azureKey && isRegion(region) ? () => azureRecording(send, azureKey, region, lang, rate, text, azureVoice) : null,
     },
     {
       provider: 'elevenlabs',
-      voice: `${ELEVEN_VOICE}:${ELEVEN_MODEL}:${lang}`,
+      voice: `${ELEVEN_VOICE}:${elevenModel}:${lang}`,
       format: 'mp3',
-      make: elevenKey && !azureKey ? () => elevenRecording(send, elevenKey, lang, rate, text) : null,
+      make: elevenKey && !azureKey ? () => elevenRecording(send, elevenKey, lang, rate, text, elevenModel) : null,
     },
   ]
   if (lang === 'fi') {
@@ -101,7 +117,7 @@ export function speak(input: SpeakInput, options: SpeakOptions = {}): Promise<Sp
   const text = speechText(input.text)
   if (!hasWords(text)) return Promise.resolve(null)
   const dir = options.dir ?? audioDir()
-  const key = JSON.stringify([dir, input.lang, input.rate, text])
+  const key = JSON.stringify([dir, input.lang, input.rate, options.finnishVoice ?? '', options.elevenLabsModel ?? '', text])
   let work = pending.get(key)
   if (!work) {
     work = produce(input, text, dir, options).finally(() => pending.delete(key))

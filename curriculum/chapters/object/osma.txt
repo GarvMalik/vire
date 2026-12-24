@@ -1,0 +1,118 @@
+key: fi.object.osma
+read: yes
+idea: Time spans and measured amounts behave like objects in Finnish, even when the verb has no real object. This is called osma (an object-like adverbial of amount). A finished span in a positive clause takes the total shape (*tunnin*, *koko viikon*, *tunti*), while a negated span takes the partitive (*yhtä viikkoa*, *koko päivää*). Contrast *tunnin* (for an hour, duration) with *tunnissa* (in an hour, speed of completion).
+confused: fi.object.decision | The same four-step test governs both real objects and osma time spans: negation always turns the span into the partitive.
+confused: fi.object.total-forms | Singular total spans take *-n* in normal statements (*olin tunnin*) and stay bare in passive, imperative and necessity clauses (*täytyy lukea tunti*).
+
+== Total span or partitive span
+When a time span measures how long an action lasted, it follows the object rules. In a positive statement with a subject, a singular span ends in *-n* (*yhden viikon*, *tunnin*). In an imperative, passive or necessity sentence, it stays in the basic form (*tunti*, *yksi viikko*). In any negative clause, it turns into the partitive (*tuntia*, *yhtä viikkoa*).
+table: Time spans as objects (osma)
+| Sentence type (en) | Singular span | Plural or number span
+| positive statement | Asuin siellä vuode|n. | Asuin siellä kaksi vuot|ta.
+| necessity | Minun täytyy nukkua tunti. | Minun täytyy nukkua kaksi tunti|a.
+| imperative | Odota hetki! | Odota kaksi minuutti|a!
+| negative | En asunut siellä vuot|ta. | En nukkunut kahta tunti|a.
+ex: Asuin Tampereella vuoden. | Mä asuin Tampereella vuoden. | I lived in Tampere for a year.
+ex: En odottanut edes yhtä tuntia. | Mä en odottanu edes yhtä tuntii. | I didn’t wait even one hour.
+
+== Duration (*tunnin*) against completion time (*tunnissa*)
+*Tunnin* answers ‘how long?’ (*kuinka kauan?*). The inessive *tunnissa* answers ‘how fast?’ (*kuinka nopeasti?*), saying the task finished inside that time. Mixing them up changes the meaning completely: *luin kirjan tunnissa* means you finished the book within an hour, while *luin kirjaa tunnin* means you spent an hour reading.
+ex: Luin kirjaa tunnin. | Mä luin kirjaa tunnin. | I read the book for an hour.
+ex: Luin artikkelin tunnissa. | Mä luin artikkelin tunnissa. | I finished reading the article in an hour.
+
+# osma-vuoden | vuosi | concept | - | A2.1 | for a year (total span in -n)
+nuance: Answers *kuinka kauan?* in a positive clause with a subject.
+ex: Asuin Tampereella yhden vuoden. | Mä asuin Tampereella yhen vuoden. | I lived in Tampere for one year.
+> typed | Asuin Tampereella yhden ___. | vuoden | vuosi
+no: vuotta = In a positive completed span, singular *yksi vuosi* takes the total *-n* shape: *yhden vuoden*.
+no: vuodessa = The inessive *vuodessa* means ‘within a year’ or ‘per year’, not ‘for a year’.
+rule: A singular time span after a positive statement takes the total *-n* ending, just like a singular total object.
+vs: Asuin siellä vuoden. | I lived there for a year. | En asunut siellä vuotta. | I didn’t live there for a year.
+form: *vuosi*, total span (osma)
+lemma: vuosi
+is: omanto
+> listen | Which form is it? | vuoden
+rule: Listen for the *-n* ending of a total span (*vuoden*) rather than partitive *vuotta* or inessive *vuodessa*.
+vs: vuoden | for a year | vuodessa | within a year
+options: vuoden; vuotta; vuodessa
+lang: en
+
+# osma-tunti-necessity | tunti | concept | - | A2.1 | for an hour (bare total span)
+nuance: Necessity sentences (*täytyy*, *pitää*), imperatives and passives take the bare basic form for a singular total span.
+ex: Minun täytyy lukea tunti ennen tenttiä. | Mun täytyy lukee tunti ennen tenttii. | I have to study for an hour before the exam.
+> typed | Minun täytyy lukea ___ ennen tenttiä. | tunti | -
+no: tunnin = After *täytyy* (necessity), a singular total span stays bare, without *-n*.
+no: tuntia = The clause is positive and the duration is bounded to one hour, so it is total, not partitive.
+rule: Time-span objects obey the same rule as total objects: after *täytyy*, *pitää*, imperative or passive, a singular span stays in the basic form (*tunti*).
+vs: Luin tunnin. | I studied for an hour. | Täytyy lukea tunti. | One must study for an hour.
+form: *tunti*, bare total span (osma)
+lemma: tunti
+is: nimento
+> decide | Minun pitää odottaa (viikko). | viikko | I have to wait a week.
+rule: After *pitää* (necessity) in a positive sentence, a singular span stays bare: *viikko*.
+vs: Odotin viikon. | I waited a week. | Pitää odottaa viikko. | One has to wait a week.
+options: viikko; viikon; viikkoa
+instruction: Choose the right span form
+
+# osma-negation | viikko | concept | - | A2.1 | not even for a week (negative partitive span)
+nuance: Negation overrides the total span every time, turning both number and noun into the partitive.
+ex: En ollut poissa edes yhtä viikkoa. | Mä en ollu poissa edes yhtä viikkoo. | I wasn’t away even for one week.
+> typed | En ollut poissa edes yhtä ___. | viikkoa | viikko
+no: viikon = The clause is negated (*en ollut*), so the time span must be partitive.
+no: viikko = Bare total spans appear only in positive necessity, imperative or passive clauses.
+rule: Any negative sentence puts its time span in the partitive: *yhden viikon* becomes *yhtä viikkoa*.
+vs: Olin siellä yhden viikon. | I was there for one week. | En ollut siellä yhtä viikkoa. | I wasn’t there for one week.
+form: *viikko*, partitive, negative span
+lemma: viikko
+is: osanto
+> decide | Emme ajaneet (koko päivä). | koko päivää | We didn’t drive all day.
+rule: Negation turns the whole span *koko päivän* into the partitive *koko päivää*.
+vs: Ajoimme koko päivän. | We drove all day. | Emme ajaneet koko päivää. | We didn’t drive all day.
+options: koko päivän; koko päivää; koko päivässä
+instruction: Choose the right span form
+
+# osma-tunnissa | tunti | concept | - | A2.2 | within an hour (inessive completion)
+nuance: Use *-ssa/-ssä* when a task finishes inside a time limit, never for plain duration.
+ex: Tein harjoituksen tunnissa. | Mä tein harjotuksen tunnissa. | I finished the exercise in an hour.
+> typed | Tein harjoituksen ___. | tunnissa | tunti
+no: tunnin = *Tunnin* means you worked for an hour; *tunnissa* with total *harjoituksen* says you finished it within an hour.
+no: tuntia = Partitive *tuntia* appears in negatives or after numbers from two upwards.
+rule: When a total action completes within a time limit, Finnish uses the inessive (*tunnissa*, *kahdessa päivässä*).
+vs: Luin kirjaa tunnin. | I read for an hour. | Luin kirjan tunnissa. | I finished the book in an hour.
+form: *tunti*, inessive, completion time
+lemma: tunti
+is: sisaolento
+> listen | Which form is it? | tunnissa
+rule: *Tunnissa* expresses how fast a task was completed; *tunnin* expresses how long an activity lasted.
+vs: tunnissa | within an hour | tunnin | for an hour
+options: tunnissa; tunnin; tuntia
+lang: en
+
+# osma-kaksi-tuntia | tunti | concept | - | A2.1 | for two hours (number + partitive)
+nuance: Numbers from two upwards keep the noun in the partitive singular even in a positive total span.
+ex: Kävelimme kaksi tuntia metsässä. | Me käveltiin kaks tuntii metsässä. | We walked for two hours in the forest.
+> typed | Kävelimme kaksi ___ metsässä. | tuntia | tunti
+no: tunnin = After *kaksi*, the noun takes the singular partitive: *kaksi tuntia*.
+no: tuntiin = Illative *kahteen tuntiin* is used in negative ‘not for two hours’ sentences.
+rule: After numbers from two upwards, the noun is singular partitive (*kaksi tuntia*). The number itself stays bare in positive spans.
+vs: Kävelin tunnin. | I walked for an hour. | Kävelin kaksi tuntia. | I walked for two hours.
+form: *tunti*, partitive after number
+lemma: tunti
+is: osanto
+
+# osma-koko-paivan | päivä | concept | - | A2.1 | all day (koko + total span)
+nuance: *Koko* does not inflect; only the noun after it takes the case ending.
+ex: Satoi koko päivän. | Satoi koko päivän. | It rained all day.
+> typed | Satoi koko ___. | päivän | päivä
+no: päivää = In a positive statement, ‘all day’ takes the total *-n* ending: *koko päivän*.
+no: päivässä = *Päivässä* means ‘within a day’, not ‘all day long’.
+rule: *Koko* never inflects. In a positive clause, the noun takes the total *-n* ending (*koko päivän*, *koko kesän*).
+vs: Satoi koko päivän. | It rained all day. | Ei satanut koko päivää. | It didn’t rain all day.
+form: *päivä*, total span (osma)
+lemma: päivä
+is: omanto
+> listen | Which form is it? | päivän
+rule: Listen for total *päivän* (‘all day’) against partitive *päivää* and inessive *päivässä*.
+vs: päivän | all day | päivässä | in a day
+options: päivän; päivää; päivässä
+lang: en

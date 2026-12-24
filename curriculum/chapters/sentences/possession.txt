@@ -154,3 +154,51 @@ ex: Talossa on sauna. | - | The house has a sauna.
 rule: After a number the noun is in the partitive singular: *neljä ovea*.
 vs: neljä ovea | four doors | yksi ovi | one door
 ex: Autossa on neljä ovea. | - | The car has four doors.
+
+# ei-ole-kiire | kiire | concept | - | A1.2 | no-partitive physical states (ei ole nälkä / jano / kiire)
+nuance: Physical and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) stay in the basic form even in negation (*Minulla ei ole kiire*), unlike illnesses (*kuumetta*).
+ex: Minulla ei ole kiire tänään. | Mulla ei oo kiire tänään. | I’m not in a hurry today.
+> typed | Minulla ei ole ___ tänään. | kiire | -
+no: kiirettä = *Kiire* stays in the basic form in *minulla ei ole kiire*, just like *nälkä* and *jano*.
+no: kiireessä = Inessive *kiireessä* means ‘in a rush (while doing something)’, not the state *minulla ei ole kiire*.
+rule: Core bodily and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) keep the nominative in negative *minulla ei ole* clauses, whereas illnesses (*kuumetta*, *flunssaa*) take the partitive.
+vs: Minulla ei ole kiire. | State (nominative) | Minulla ei ole kuumetta. | Illness (partitive)
+form: *kiire*, nominative state in negation
+lemma: kiire
+is: nimento
+> decide | Minulla ei ole (kuume). | kuumetta | I don’t have a fever.
+rule: Unlike *nälkä*, *jano* and *kiire*, illnesses and symptoms such as *kuume* take the partitive in negation (*ei ole kuumetta*).
+vs: Minulla ei ole nälkä. | Nominative state | Minulla ei ole kuumetta. | Partitive symptom
+options: kuumetta; kuume; kuumeen
+instruction: Choose the right form in negation
+
+# kipu-sarkee | särkeä | word | verb, type 1 | A2.1 | to ache (partitive body part + särkee)
+nuance: Pain frame 2: aching pain uses partitive body part + 3rd sg *särkee* (*päätä särkee*, *hammasta särkee*).
+forms: it, present = särkee; it, past = särki
+ex: Minulla särkee päätä koko illan. | Mulla särkee päätä koko illan. | My head is aching all evening.
+> typed | Minulla särkee ___ koko illan. | päätä | pää
+no: pää = With *särkee*, the aching body part stands in the partitive (*päätä*, *hammasta*, *selkää*).
+no: päähän = Illative *päähän* goes with *sattuu* or *koskee*, not *särkee*.
+rule: Finnish has three main pain frames: *selkä on kipeä* (nominative), *päätä särkee* (partitive) and *jalkaan sattuu* (illative).
+vs: Päätä särkee. | Partitive + *särkee* | Päähän sattuu. | Illative + *sattuu*
+form: *pää*, partitive with *särkee*
+lemma: pää
+is: osanto
+> listen | Which pain verb is it? | särkee
+rule: *Särkee* takes partitive (*päätä särkee*); *sattuu* and *koskee* take illative (*jalkaan sattuu*).
+vs: särkee | aches (partitive) | sattuu | hurts (illative)
+options: särkee; sattuu; palelee
+lang: en
+
+# kipu-sattuu | sattua | word | verb, type 1 | A2.1 | to hurt (illative body part + sattuu)
+nuance: Pain frame 3: sharp or localized pain uses illative body part + 3rd sg *sattuu* (*jalkaan sattuu*, *vatsaan sattuu*).
+forms: it, present = sattuu; it, past = sattui
+ex: Minulla sattuu jalkaan kävellessä. | Mulla sattuu jalkaan kävellessä. | My leg hurts when walking.
+> typed | Minulla sattuu ___ kävellessä. | jalkaan | jalka
+no: jalkaa = *Sattuu* and *koskee* take the illative (*jalkaan*, *vatsaan*, *kurkkuun*), not the partitive.
+no: jalka = Basic form goes with *on kipeä* (*jalka on kipeä*), not *sattuu*.
+rule: With *sattuu* and *koskee*, put the hurting body part in the illative (*jalkaan*, *kurkkuun*, *päähän*).
+vs: Jalkaan sattuu. | Illative + *sattuu* | Jalka on kipeä. | Nominative + *on kipeä*
+form: *jalka*, illative with *sattuu*
+lemma: jalka
+is: sisatulento

@@ -1,0 +1,804 @@
+{
+  "key": "fi.object.osma",
+  "domain": "object",
+  "title": "Time spans and measures (osma)",
+  "cefr": "A2.1",
+  "body": {
+    "idea": "Time spans and measured amounts behave like objects in Finnish, even when the verb has no real object. This is called osma (an object-like adverbial of amount). A finished span in a positive clause takes the total shape (*tunnin*, *koko viikon*, *tunti*), while a negated span takes the partitive (*yhtä viikkoa*, *koko päivää*). Contrast *tunnin* (for an hour, duration) with *tunnissa* (in an hour, speed of completion).",
+    "sections": [
+      {
+        "heading": "Total span or partitive span",
+        "text": "When a time span measures how long an action lasted, it follows the object rules. In a positive statement with a subject, a singular span ends in *-n* (*yhden viikon*, *tunnin*). In an imperative, passive or necessity sentence, it stays in the basic form (*tunti*, *yksi viikko*). In any negative clause, it turns into the partitive (*tuntia*, *yhtä viikkoa*).",
+        "examples": [
+          {
+            "standard": "Asuin Tampereella vuoden.",
+            "spoken": "Mä asuin Tampereella vuoden.",
+            "regional": null,
+            "gloss": "I lived in Tampere for a year."
+          },
+          {
+            "standard": "En odottanut edes yhtä tuntia.",
+            "spoken": "Mä en odottanu edes yhtä tuntii.",
+            "regional": null,
+            "gloss": "I didn’t wait even one hour."
+          }
+        ],
+        "table": {
+          "caption": "Time spans as objects (osma)",
+          "columns": [
+            {
+              "title": "Sentence type",
+              "lang": "en"
+            },
+            {
+              "title": "Singular span",
+              "lang": "fi"
+            },
+            {
+              "title": "Plural or number span",
+              "lang": "fi"
+            }
+          ],
+          "rows": [
+            [
+              "positive statement",
+              "Asuin siellä vuode|n.",
+              "Asuin siellä kaksi vuot|ta."
+            ],
+            [
+              "necessity",
+              "Minun täytyy nukkua tunti.",
+              "Minun täytyy nukkua kaksi tunti|a."
+            ],
+            [
+              "imperative",
+              "Odota hetki!",
+              "Odota kaksi minuutti|a!"
+            ],
+            [
+              "negative",
+              "En asunut siellä vuot|ta.",
+              "En nukkunut kahta tunti|a."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Duration (*tunnin*) against completion time (*tunnissa*)",
+        "text": "*Tunnin* answers ‘how long?’ (*kuinka kauan?*). The inessive *tunnissa* answers ‘how fast?’ (*kuinka nopeasti?*), saying the task finished inside that time. Mixing them up changes the meaning completely: *luin kirjan tunnissa* means you finished the book within an hour, while *luin kirjaa tunnin* means you spent an hour reading.",
+        "examples": [
+          {
+            "standard": "Luin kirjaa tunnin.",
+            "spoken": "Mä luin kirjaa tunnin.",
+            "regional": null,
+            "gloss": "I read the book for an hour."
+          },
+          {
+            "standard": "Luin artikkelin tunnissa.",
+            "spoken": "Mä luin artikkelin tunnissa.",
+            "regional": null,
+            "gloss": "I finished reading the article in an hour."
+          }
+        ],
+        "table": null
+      }
+    ],
+    "confusedWith": [
+      {
+        "key": "fi.object.decision",
+        "why": "The same four-step test governs both real objects and osma time spans: negation always turns the span into the partitive."
+      },
+      {
+        "key": "fi.object.total-forms",
+        "why": "Singular total spans take *-n* in normal statements (*olin tunnin*) and stay bare in passive, imperative and necessity clauses (*täytyy lukea tunti*)."
+      }
+    ]
+  },
+  "notes": [
+    {
+      "key": "fi.object.osma.osma-vuoden",
+      "kind": "concept",
+      "lemma": "vuosi",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "for a year (total span in -n)",
+      "detail": {
+        "nuance": "Answers *kuinka kauan?* in a positive clause with a subject.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Asuin Tampereella yhden vuoden.",
+            "spoken": "Mä asuin Tampereella yhen vuoden.",
+            "regional": null,
+            "gloss": "I lived in Tampere for one year."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Asuin Tampereella yhden ___.",
+            "cue": "vuosi",
+            "gloss": "I lived in Tampere for one year."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuoden",
+            "accept": [
+              "vuoden"
+            ],
+            "reject": [
+              {
+                "text": "vuotta",
+                "reason": "In a positive completed span, singular *yksi vuosi* takes the total *-n* shape: *yhden vuoden*."
+              },
+              {
+                "text": "vuodessa",
+                "reason": "The inessive *vuodessa* means ‘within a year’ or ‘per year’, not ‘for a year’."
+              }
+            ],
+            "lemma": "vuosi",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*vuosi*, total span (osma)",
+            "note": {
+              "text": "A singular time span after a positive statement takes the total *-n* ending, just like a singular total object.",
+              "contrast": {
+                "a": "Asuin siellä vuoden.",
+                "aGloss": "I lived there for a year.",
+                "b": "En asunut siellä vuotta.",
+                "bGloss": "I didn’t live there for a year."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asuin Tampereella yhden vuoden.",
+                "spoken": "Mä asuin Tampereella yhen vuoden.",
+                "regional": null,
+                "gloss": "I lived in Tampere for one year."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which form is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "vuoden",
+              "vuotta",
+              "vuodessa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "vuoden",
+            "accept": [
+              "vuoden"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Listen for the *-n* ending of a total span (*vuoden*) rather than partitive *vuotta* or inessive *vuodessa*.",
+              "contrast": {
+                "a": "vuoden",
+                "aGloss": "for a year",
+                "b": "vuodessa",
+                "bGloss": "within a year"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Asuin Tampereella yhden vuoden.",
+                "spoken": "Mä asuin Tampereella yhen vuoden.",
+                "regional": null,
+                "gloss": "I lived in Tampere for one year."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.osma.osma-tunti-necessity",
+      "kind": "concept",
+      "lemma": "tunti",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "for an hour (bare total span)",
+      "detail": {
+        "nuance": "Necessity sentences (*täytyy*, *pitää*), imperatives and passives take the bare basic form for a singular total span.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minun täytyy lukea tunti ennen tenttiä.",
+            "spoken": "Mun täytyy lukee tunti ennen tenttii.",
+            "regional": null,
+            "gloss": "I have to study for an hour before the exam."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minun täytyy lukea ___ ennen tenttiä.",
+            "cue": null,
+            "gloss": "I have to study for an hour before the exam."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunti",
+            "accept": [
+              "tunti"
+            ],
+            "reject": [
+              {
+                "text": "tunnin",
+                "reason": "After *täytyy* (necessity), a singular total span stays bare, without *-n*."
+              },
+              {
+                "text": "tuntia",
+                "reason": "The clause is positive and the duration is bounded to one hour, so it is total, not partitive."
+              }
+            ],
+            "lemma": "tunti",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*tunti*, bare total span (osma)",
+            "note": {
+              "text": "Time-span objects obey the same rule as total objects: after *täytyy*, *pitää*, imperative or passive, a singular span stays in the basic form (*tunti*).",
+              "contrast": {
+                "a": "Luin tunnin.",
+                "aGloss": "I studied for an hour.",
+                "b": "Täytyy lukea tunti.",
+                "bGloss": "One must study for an hour."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun täytyy lukea tunti ennen tenttiä.",
+                "spoken": "Mun täytyy lukee tunti ennen tenttii.",
+                "regional": null,
+                "gloss": "I have to study for an hour before the exam."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the right span form",
+            "text": "Minun pitää odottaa (viikko).",
+            "cue": null,
+            "gloss": "I have to wait a week.",
+            "options": [
+              "viikko",
+              "viikon",
+              "viikkoa"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viikko",
+            "accept": [
+              "viikko"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "After *pitää* (necessity) in a positive sentence, a singular span stays bare: *viikko*.",
+              "contrast": {
+                "a": "Odotin viikon.",
+                "aGloss": "I waited a week.",
+                "b": "Pitää odottaa viikko.",
+                "bGloss": "One has to wait a week."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minun täytyy lukea tunti ennen tenttiä.",
+                "spoken": "Mun täytyy lukee tunti ennen tenttii.",
+                "regional": null,
+                "gloss": "I have to study for an hour before the exam."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.osma.osma-negation",
+      "kind": "concept",
+      "lemma": "viikko",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "not even for a week (negative partitive span)",
+      "detail": {
+        "nuance": "Negation overrides the total span every time, turning both number and noun into the partitive.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "En ollut poissa edes yhtä viikkoa.",
+            "spoken": "Mä en ollu poissa edes yhtä viikkoo.",
+            "regional": null,
+            "gloss": "I wasn’t away even for one week."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "En ollut poissa edes yhtä ___.",
+            "cue": "viikko",
+            "gloss": "I wasn’t away even for one week."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "viikkoa",
+            "accept": [
+              "viikkoa"
+            ],
+            "reject": [
+              {
+                "text": "viikon",
+                "reason": "The clause is negated (*en ollut*), so the time span must be partitive."
+              },
+              {
+                "text": "viikko",
+                "reason": "Bare total spans appear only in positive necessity, imperative or passive clauses."
+              }
+            ],
+            "lemma": "viikko",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*viikko*, partitive, negative span",
+            "note": {
+              "text": "Any negative sentence puts its time span in the partitive: *yhden viikon* becomes *yhtä viikkoa*.",
+              "contrast": {
+                "a": "Olin siellä yhden viikon.",
+                "aGloss": "I was there for one week.",
+                "b": "En ollut siellä yhtä viikkoa.",
+                "bGloss": "I wasn’t there for one week."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ollut poissa edes yhtä viikkoa.",
+                "spoken": "Mä en ollu poissa edes yhtä viikkoo.",
+                "regional": null,
+                "gloss": "I wasn’t away even for one week."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the right span form",
+            "text": "Emme ajaneet (koko päivä).",
+            "cue": null,
+            "gloss": "We didn’t drive all day.",
+            "options": [
+              "koko päivän",
+              "koko päivää",
+              "koko päivässä"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "koko päivää",
+            "accept": [
+              "koko päivää"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Negation turns the whole span *koko päivän* into the partitive *koko päivää*.",
+              "contrast": {
+                "a": "Ajoimme koko päivän.",
+                "aGloss": "We drove all day.",
+                "b": "Emme ajaneet koko päivää.",
+                "bGloss": "We didn’t drive all day."
+              }
+            },
+            "examples": [
+              {
+                "standard": "En ollut poissa edes yhtä viikkoa.",
+                "spoken": "Mä en ollu poissa edes yhtä viikkoo.",
+                "regional": null,
+                "gloss": "I wasn’t away even for one week."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.osma.osma-tunnissa",
+      "kind": "concept",
+      "lemma": "tunti",
+      "pos": null,
+      "cefr": "A2.2",
+      "gloss": "within an hour (inessive completion)",
+      "detail": {
+        "nuance": "Use *-ssa/-ssä* when a task finishes inside a time limit, never for plain duration.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Tein harjoituksen tunnissa.",
+            "spoken": "Mä tein harjotuksen tunnissa.",
+            "regional": null,
+            "gloss": "I finished the exercise in an hour."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Tein harjoituksen ___.",
+            "cue": "tunti",
+            "gloss": "I finished the exercise in an hour."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnissa",
+            "accept": [
+              "tunnissa"
+            ],
+            "reject": [
+              {
+                "text": "tunnin",
+                "reason": "*Tunnin* means you worked for an hour; *tunnissa* with total *harjoituksen* says you finished it within an hour."
+              },
+              {
+                "text": "tuntia",
+                "reason": "Partitive *tuntia* appears in negatives or after numbers from two upwards."
+              }
+            ],
+            "lemma": "tunti",
+            "features": {
+              "SIJAMUOTO": "sisaolento",
+              "NUMBER": "singular"
+            },
+            "form": "*tunti*, inessive, completion time",
+            "note": {
+              "text": "When a total action completes within a time limit, Finnish uses the inessive (*tunnissa*, *kahdessa päivässä*).",
+              "contrast": {
+                "a": "Luin kirjaa tunnin.",
+                "aGloss": "I read for an hour.",
+                "b": "Luin kirjan tunnissa.",
+                "bGloss": "I finished the book in an hour."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tein harjoituksen tunnissa.",
+                "spoken": "Mä tein harjotuksen tunnissa.",
+                "regional": null,
+                "gloss": "I finished the exercise in an hour."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which form is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "tunnissa",
+              "tunnin",
+              "tuntia"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tunnissa",
+            "accept": [
+              "tunnissa"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tunnissa* expresses how fast a task was completed; *tunnin* expresses how long an activity lasted.",
+              "contrast": {
+                "a": "tunnissa",
+                "aGloss": "within an hour",
+                "b": "tunnin",
+                "bGloss": "for an hour"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Tein harjoituksen tunnissa.",
+                "spoken": "Mä tein harjotuksen tunnissa.",
+                "regional": null,
+                "gloss": "I finished the exercise in an hour."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.osma.osma-kaksi-tuntia",
+      "kind": "concept",
+      "lemma": "tunti",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "for two hours (number + partitive)",
+      "detail": {
+        "nuance": "Numbers from two upwards keep the noun in the partitive singular even in a positive total span.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Kävelimme kaksi tuntia metsässä.",
+            "spoken": "Me käveltiin kaks tuntii metsässä.",
+            "regional": null,
+            "gloss": "We walked for two hours in the forest."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Kävelimme kaksi ___ metsässä.",
+            "cue": "tunti",
+            "gloss": "We walked for two hours in the forest."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "tuntia",
+            "accept": [
+              "tuntia"
+            ],
+            "reject": [
+              {
+                "text": "tunnin",
+                "reason": "After *kaksi*, the noun takes the singular partitive: *kaksi tuntia*."
+              },
+              {
+                "text": "tuntiin",
+                "reason": "Illative *kahteen tuntiin* is used in negative ‘not for two hours’ sentences."
+              }
+            ],
+            "lemma": "tunti",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*tunti*, partitive after number",
+            "note": {
+              "text": "After numbers from two upwards, the noun is singular partitive (*kaksi tuntia*). The number itself stays bare in positive spans.",
+              "contrast": {
+                "a": "Kävelin tunnin.",
+                "aGloss": "I walked for an hour.",
+                "b": "Kävelin kaksi tuntia.",
+                "bGloss": "I walked for two hours."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Kävelimme kaksi tuntia metsässä.",
+                "spoken": "Me käveltiin kaks tuntii metsässä.",
+                "regional": null,
+                "gloss": "We walked for two hours in the forest."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.object.osma.osma-koko-paivan",
+      "kind": "concept",
+      "lemma": "päivä",
+      "pos": null,
+      "cefr": "A2.1",
+      "gloss": "all day (koko + total span)",
+      "detail": {
+        "nuance": "*Koko* does not inflect; only the noun after it takes the case ending.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Satoi koko päivän.",
+            "spoken": "Satoi koko päivän.",
+            "regional": null,
+            "gloss": "It rained all day."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Satoi koko ___.",
+            "cue": "päivä",
+            "gloss": "It rained all day."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päivän",
+            "accept": [
+              "päivän"
+            ],
+            "reject": [
+              {
+                "text": "päivää",
+                "reason": "In a positive statement, ‘all day’ takes the total *-n* ending: *koko päivän*."
+              },
+              {
+                "text": "päivässä",
+                "reason": "*Päivässä* means ‘within a day’, not ‘all day long’."
+              }
+            ],
+            "lemma": "päivä",
+            "features": {
+              "SIJAMUOTO": "omanto",
+              "NUMBER": "singular"
+            },
+            "form": "*päivä*, total span (osma)",
+            "note": {
+              "text": "*Koko* never inflects. In a positive clause, the noun takes the total *-n* ending (*koko päivän*, *koko kesän*).",
+              "contrast": {
+                "a": "Satoi koko päivän.",
+                "aGloss": "It rained all day.",
+                "b": "Ei satanut koko päivää.",
+                "bGloss": "It didn’t rain all day."
+              }
+            },
+            "examples": [
+              {
+                "standard": "Satoi koko päivän.",
+                "spoken": "Satoi koko päivän.",
+                "regional": null,
+                "gloss": "It rained all day."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which form is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "päivän",
+              "päivää",
+              "päivässä"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päivän",
+            "accept": [
+              "päivän"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Listen for total *päivän* (‘all day’) against partitive *päivää* and inessive *päivässä*.",
+              "contrast": {
+                "a": "päivän",
+                "aGloss": "all day",
+                "b": "päivässä",
+                "bGloss": "in a day"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Satoi koko päivän.",
+                "spoken": "Satoi koko päivän.",
+                "regional": null,
+                "gloss": "It rained all day."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    }
+  ],
+  "source": "Written for Vire",
+  "licence": "Vire original content",
+  "reviewStatus": "reviewed",
+  "doubt": null
+}

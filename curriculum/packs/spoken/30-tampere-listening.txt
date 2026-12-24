@@ -1,0 +1,204 @@
+key: fi.pack.spoken
+prefix: fi.spoken-words
+read: yes
+
+# moro | moro | word | interjection | A2.1 | hi, bye (Tampere greeting)
+nuance: The signature greeting of Tampere and Pirkanmaa, used both on arriving and on leaving. Learn to recognise it immediately; pan-Finnish *moi* works everywhere.
+ex: Hei, mitä kuuluu? | Moi, mitä kuuluu? | Hi, how are you? | Moro, mitä kuuluu?
+> flip | Moro, mitä kuuluu? | Hi, how are you? (Tampere greeting)
+> listen | Which word is it? | moro
+rule: *Moro* is the everyday Tampere greeting, used both for hello and goodbye.
+vs: moro | hi, bye (Tampere) | moikka | hi, bye (general speech)
+options: moro; moikka; oho
+lang: en
+
+# nysse | nysse | word | noun | A2.1 | Tampere local bus or public transport
+nuance: Originally a joking contraction of *nyt se tulee* (‘now it’s coming’), now also the official brand name of Tampere regional public transport.
+ex: Bussi tulee jo pysäkille. | Bussi tulee jo pysäkille. | The bus is already coming to the stop. | Nysse tulee jo pysäkille.
+> flip | Nysse tulee ihan kohta. | The Tampere bus is coming in a moment.
+> listen | Which word is it? | nysse
+rule: *Nysse* is the Tampere name for public transport, from *nyt se tulee*.
+vs: nysse | Tampere bus | ratikka | tram
+options: nysse; ratikka; fillari
+lang: en
+
+# ratikka | ratikka | word | noun | A2.1 | tram (spoken and Tampere official)
+nuance: Spoken across Finland for *raitiovaunu*, and in Tampere also used officially as *Tampereen Ratikka*.
+forms: genitive = ratikan; partitive = ratikkaa; illative = ratikkaan; gradation = kk : k
+ex: Menen keskustaan raitiovaunulla. | Mä meen keskustaan ratikalla. | I am going to the centre by tram.
+> flip | Mennäänkö ratikalla keskustaan? | Shall we take the tram to the centre?
+> listen | Which word is it? | ratikka
+rule: *Ratikka* is the spoken (and in Tampere official) word for *raitiovaunu*.
+vs: ratikka | tram | nysse | Tampere bus
+options: ratikka; nysse; metro
+lang: en
+
+# naas | nääs | word | particle | B1.1 | you see, you know (Tampere particle)
+nuance: A classic Häme and Tampere discourse particle meaning ‘you see’, historically from ‘näes’. Today heard mostly from older speakers or used playfully.
+ex: Niin se vain on. | Niin se vaan on. | That’s just how it is, you see. | Niin se vaan on, nääs.
+> flip | Niin se vaan on, nääs. | That’s just how it is, you see. (Tampere speech)
+> listen | Which word is it? | nääs
+rule: *Nääs* is a receptive Tampere discourse marker meaning ‘you see’.
+vs: nääs | you see (Tampere) | niinku | like (general speech)
+options: nääs; niinku; tota
+lang: en
+
+# taa | tää | word | pronoun | A1.2 | this (spoken for tämä)
+nuance: Pan-Finnish spoken form of *tämä*. Inflected stems remain *tän*, *tätä*, *tässä*, *tähän*.
+ex: Tämä kahvi on todella hyvää. | Tää kahvi on tosi hyvää. | This coffee is really good.
+> flip | Tää kahvi on tosi hyvää. | This coffee is really good.
+> listen | Which word is it? | tää
+rule: *Tää* is the universal spoken form of *tämä* (‘this’).
+vs: tää | this (spoken) | toi | that (spoken)
+options: tää; toi; nää
+lang: en
+
+# toi | toi | word | pronoun | A1.2 | that (spoken for tuo)
+nuance: Pan-Finnish spoken form of *tuo*. Pair it with *tää* (*tämä*) and *nää* (*nämä*).
+ex: Tuo talo on tosi vanha. | Toi talo on tosi vanha. | That house is really old.
+> flip | Toi talo on tosi vanha. | That house is really old.
+> listen | Which word is it? | toi
+rule: *Toi* is the everyday spoken form of *tuo* (‘that’).
+vs: toi | that (spoken) | tää | this (spoken)
+options: toi; tää; nää
+lang: en
+
+# mulla | mulla | word | pronoun | A1.2 | I have, on me (spoken for minulla)
+nuance: Pan-Finnish spoken adessive of *minä*, heard constantly in *mulla on* (‘I have’) and *mulla ei oo* (‘I don’t have’).
+ex: Minulla on kiire töihin. | Mulla on kiire töihin. | I am in a hurry to work.
+> flip | Mulla on nyt vähän kiire. | I am in a bit of a hurry now.
+> listen | Which word is it? | mulla
+rule: *Minulla* shortens to *mulla* in everyday speech across Finland.
+vs: mulla | I have (spoken) | sulla | you have (spoken)
+options: mulla; sulla; tää
+lang: en
+
+# naa | nää | word | pronoun | A1.3 | these (spoken for nämä)
+nuance: Pan-Finnish spoken plural of *tää* (*nämä*). Followed by a singular verb in speech: *nää on hyviä*.
+ex: Nämä omenat ovat makeita. | Nää omenat on makeita. | These apples are sweet.
+> flip | Nää omenat on makeita. | These apples are sweet.
+> listen | Which word is it? | nää
+rule: *Nää* is the spoken form of *nämä* (‘these’).
+vs: nää | these (spoken) | tää | this (spoken)
+options: nää; tää; toi
+lang: en
+
+# sulla | sulla | word | pronoun | A1.2 | you have, on you (spoken for sinulla)
+nuance: Pan-Finnish spoken adessive of *sinä*, heard constantly in questions like *onks sulla aikaa?* (‘do you have time?’).
+ex: Onko sinulla hetki aikaa? | Onks sulla hetki aikaa? | Do you have a moment?
+> flip | Onks sulla hetki aikaa? | Do you have a moment?
+> listen | Which word is it? | sulla
+rule: *Sinulla* shortens to *sulla* across spoken Finnish.
+vs: sulla | you have (spoken) | mulla | I have (spoken)
+options: sulla; mulla; toi
+lang: en
+
+# tuun | tuun | word | verb | A1.3 | I come, I’m coming (spoken for tulen)
+nuance: Pan-Finnish shortening of *tulen*, alongside *menen* (*meen*) and *olen* (*oon*).
+ex: Tulen sinne kello viisi. | ~ Mä tuun sinne viideltä. | I’ll come there at five.
+> flip | Mä tuun sinne ihan kohta. | I’m coming there in a moment.
+> listen | Which word is it? | tuun
+rule: *Tulen* contracts to *tuun* across almost all spoken Finnish.
+vs: tuun | I come (spoken) | meen | I go (spoken)
+options: tuun; meen; oon
+lang: en
+
+# meen | meen | word | verb | A1.3 | I go, I’m going (spoken for menen)
+nuance: Pan-Finnish spoken form of *menen*, dropping the middle *-ne-* and lengthening the vowel.
+ex: Menen tänään aikaisin nukkumaan. | Mä meen tänään aikasin nukkumaan. | I’m going to sleep early today.
+> flip | Mä meen nyt kotiin. | I’m going home now.
+> listen | Which word is it? | meen
+rule: *Menen* contracts to *meen* in everyday speech.
+vs: meen | I go (spoken) | tuun | I come (spoken)
+options: meen; tuun; oon
+lang: en
+
+# oon | oon | word | verb | A1.2 | I am (spoken for olen)
+nuance: One of the very first spoken forms every learner hears: *mä oon*, *sä oot*.
+ex: Olen nyt Tampereella. | Mä oon nyt Tampereella. | I am in Tampere now.
+> flip | Mä oon nyt asemalla. | I am at the station now.
+> listen | Which word is it? | oon
+rule: *Olen* contracts to *oon* in spoken Finnish.
+vs: oon | I am (spoken) | tuun | I come (spoken)
+options: oon; tuun; meen
+lang: en
+
+# tiia | tiiä | word | verb | A2.1 | know (negative stem, spoken for tiedä)
+nuance: Heard constantly in *en tiiä* (‘I don’t know’, standard *en tiedä*), where *d* drops and ‘ie’ assimilates to ‘ii’.
+ex: En tiedä vielä varmasti. | Mä en tiiä vielä varmasti. | I don’t know for sure yet.
+> flip | En tiiä yhtään, missä se on. | I have no idea where it is.
+> listen | Which word is it? | tiiä
+rule: *En tiedä* is almost universally pronounced *en tiiä* in speech.
+vs: tiiä | know (negative, spoken) | kato | look (spoken)
+options: tiiä; kato; oon
+lang: en
+
+# kyl | kyl | word | particle | A2.2 | yes, surely (spoken for kyllä)
+nuance: Shortened form of *kyllä*, used both for emphatic ‘yes’ and for soft reassurance (*kyl se siitä*, it’ll be fine).
+ex: Kyllä se onnistuu. | Kyl se onnistuu. | Yes, it will work out.
+> flip | Kyl se siitä järjestyy. | Don’t worry, it will work itself out.
+> listen | Which word is it? | kyl
+rule: *Kyl* is the clipped spoken form of *kyllä*.
+vs: kyl | surely, yes (spoken) | joo | yeah (spoken)
+options: kyl; joo; just
+lang: en
+
+# sit | sit | word | adverb | A2.1 | then (spoken for sitten)
+nuance: Extremely high-frequency spoken connector, often heard in *ja sit* (‘and then’) and *sit ku* (‘once, when’).
+ex: Mennään ensin kahville ja sitten kauppaan. | Mennään eka kahville ja sit kauppaan. | Let’s go for coffee first and then to the shop.
+> flip | Nähdään sit huomenna! | See you tomorrow then!
+> listen | Which word is it? | sit
+rule: *Sitten* routinely shortens to *sit* in speech.
+vs: sit | then (spoken) | nyt | now
+options: sit; nyt; kans
+lang: en
+
+# ku | ku | word | conjunction | A2.1 | when, because, than (spoken for kun)
+nuance: Drops the final *-n* of *kun*; in spoken Finnish *ku* also covers ‘because’ (*koska*) very often.
+ex: Soitan, kun olen kotona. | Mä soitan, ku oon kotona. | I’ll call when I’m home.
+> flip | Mä en pääse, ku mulla on vuoro. | I can’t make it because I have a shift.
+> listen | Which word is it? | ku
+rule: Spoken *ku* corresponds to standard *kun* and often also *koska*.
+vs: ku | when, because (spoken) | et | that (spoken)
+options: ku; et; mut
+lang: en
+
+# et | et | word | conjunction | A2.1 | that (spoken for että)
+nuance: Spoken reduction of *että*. Context distinguishes it from the negative verb *et* (‘you don’t’).
+ex: Luulen, että huomenna sataa. | Mä luulen, et huomenna sataa. | I think that it will rain tomorrow.
+> flip | Se sano, et se tulee myöhässä. | He or she said they’d arrive late.
+> listen | Which word is it? | et
+rule: *Että* often clips to *et* in fast speech.
+vs: et | that (spoken) | mut | but (spoken)
+options: et; mut; ku
+lang: en
+
+# mut | mut | word | conjunction | A2.1 | but (spoken for mutta); me (spoken for minut)
+nuance: Shortened form of both *mutta* (‘but’) and *minut* (‘me’). Position in the clause makes the meaning unmistakable.
+ex: Haluaisin tulla, mutta en ehdi. | Mä haluaisin tulla, mut en ehdi. | I would like to come, but I don’t have time.
+> flip | Se on hyvä idea, mut meillä on kiire. | That’s a good idea, but we’re in a hurry.
+> listen | Which word is it? | mut
+rule: *Mut* is the everyday spoken clipping of *mutta* (and also *minut*).
+vs: mut | but (spoken) | et | that (spoken)
+options: mut; et; ku
+lang: en
+
+# vahan | vähän | word | adverb | A2.1 | a bit, kind of; really (spoken hedge)
+nuance: Standardly ‘a little’, but in spoken Finnish also a soft softener (*vähän myöhässä*) or an ironic intensifier (*vähän siisti*, really cool).
+ex: Olen hieman väsynyt tänään. | ~ Mä oon vähän väsyny tänään. | I’m a bit tired today.
+> flip | Vähän kiva nähdä sua! | So nice to see you! (spoken intensifier)
+> listen | Which word is it? | vähän
+rule: *Vähän* softens complaints and, with positive adjectives, can mean ‘really’.
+vs: vähän | a bit, really | tosi | very, really
+options: vähän; tosi; ihan
+lang: en
+
+# semmonen | semmonen | word | adjective | A2.2 | that kind of, such (spoken for sellainen)
+nuance: Pairs with *tämmönen* (*tällainen*) and *tommonen* (*tuollainen*) in everyday speech across Finland.
+ex: Haluaisin ostaa sellaisen takin. | Mä haluaisin ostaa semmosen takin. | I would like to buy a coat like that.
+> flip | Meillä oli semmonen pieni ongelma. | We had this kind of little problem.
+> listen | Which word is it? | semmonen
+rule: *Semmonen* is the pan-Finnish spoken form of *sellainen*.
+vs: semmonen | that kind of | tommonen | that kind over there
+options: semmonen; tommonen; oikeesti
+lang: en

@@ -153,3 +153,24 @@ lemma: täytettävä
 > flip | Minun on mentävä. | I must go.
 rule: Weightier and more bookish than *minun täytyy mennä*.
 vs: Minun on mentävä. | I must go. | Minun täytyy mennä. | I have to go.
+
+# ei-saa-vs-ei-tarvitse | ei saa | concept | - | A2.1 | forbidden (ei saa) vs not required (ei tarvitse)
+nuance: Crucial modal contrast: *et saa* means ‘you must not / are not allowed to’, whereas *sinun ei tarvitse* means ‘you do not need to’.
+ex: Kirjastossa ei saa puhua kovaa. | Kirjastossa ei saa puhuu kovaa. | You must not speak loudly in the library.
+> decide | It is Sunday, so you do not have to wake up early. Which modal fits? | Sinun ei tarvitse herätä aikaisin.
+rule: *Ei tarvitse* (genitive person) means ‘not necessary’; *ei saa* (nominative person) means ‘prohibited / not allowed’.
+vs: Sinun ei tarvitse tulla. | You don’t have to come. | Et saa tulla. | You must not come.
+options: Sinun ei tarvitse herätä aikaisin.; Et saa herätä aikaisin.; Sinun pitää herätä aikaisin.
+instruction: Choose the matching modal sentence
+lang: en
+
+# tykata-vs-pitaa | tykätä | word | verb, type 4 | A2.1 | to like (tykätä + -sta / infinitive vs pitää polysemy)
+nuance: Both *tykätä* and *pitää* take *-sta/-stä* for nouns (*tykkään kahvista* / *pidän kahvista*), and *tykätä* also pairs freely with an infinitive (*tykkään uida*), whereas *pitää* + infinitive means ‘must’ (*minun pitää uida*).
+forms: I, present = tykkään; I, past = tykkäsin
+ex: Tykkään kävellä järven rannalla. | Mä tykkään kävellä järven rannalla. | I like walking by the lakeshore.
+> decide | Which sentence means ‘I like to read’ (not ‘I have to read’)? | Tykkään lukea.
+rule: *Minun pitää lukea* means ‘I must read’ (necessity). For ‘I like to read’, use *tykkään lukea* or *pidän lukemisesta* (*-minen* noun + *-sta*).
+vs: Tykkään lukea. | I like to read. | Minun pitää lukea. | I have to read.
+options: Tykkään lukea.; Minun pitää lukea.; Pidän lukea.
+instruction: Choose the sentence meaning I like to read
+lang: en

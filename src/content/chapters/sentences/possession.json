@@ -1232,6 +1232,353 @@
       "licence": "Vire original content",
       "reviewStatus": "reviewed",
       "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.ei-ole-kiire",
+      "kind": "concept",
+      "lemma": "kiire",
+      "pos": null,
+      "cefr": "A1.2",
+      "gloss": "no-partitive physical states (ei ole nälkä / jano / kiire)",
+      "detail": {
+        "nuance": "Physical and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) stay in the basic form even in negation (*Minulla ei ole kiire*), unlike illnesses (*kuumetta*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Minulla ei ole kiire tänään.",
+            "spoken": "Mulla ei oo kiire tänään.",
+            "regional": null,
+            "gloss": "I’m not in a hurry today."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla ei ole ___ tänään.",
+            "cue": null,
+            "gloss": "I’m not in a hurry today."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kiire",
+            "accept": [
+              "kiire"
+            ],
+            "reject": [
+              {
+                "text": "kiirettä",
+                "reason": "*Kiire* stays in the basic form in *minulla ei ole kiire*, just like *nälkä* and *jano*."
+              },
+              {
+                "text": "kiireessä",
+                "reason": "Inessive *kiireessä* means ‘in a rush (while doing something)’, not the state *minulla ei ole kiire*."
+              }
+            ],
+            "lemma": "kiire",
+            "features": {
+              "SIJAMUOTO": "nimento",
+              "NUMBER": "singular"
+            },
+            "form": "*kiire*, nominative state in negation",
+            "note": {
+              "text": "Core bodily and urgency states (*nälkä*, *jano*, *kiire*, *kylmä*, *kuuma*) keep the nominative in negative *minulla ei ole* clauses, whereas illnesses (*kuumetta*, *flunssaa*) take the partitive.",
+              "contrast": {
+                "a": "Minulla ei ole kiire.",
+                "aGloss": "State (nominative)",
+                "b": "Minulla ei ole kuumetta.",
+                "bGloss": "Illness (partitive)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole kiire tänään.",
+                "spoken": "Mulla ei oo kiire tänään.",
+                "regional": null,
+                "gloss": "I’m not in a hurry today."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Choose the right form in negation",
+            "text": "Minulla ei ole (kuume).",
+            "cue": null,
+            "gloss": "I don’t have a fever.",
+            "options": [
+              "kuumetta",
+              "kuume",
+              "kuumeen"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "kuumetta",
+            "accept": [
+              "kuumetta"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Unlike *nälkä*, *jano* and *kiire*, illnesses and symptoms such as *kuume* take the partitive in negation (*ei ole kuumetta*).",
+              "contrast": {
+                "a": "Minulla ei ole nälkä.",
+                "aGloss": "Nominative state",
+                "b": "Minulla ei ole kuumetta.",
+                "bGloss": "Partitive symptom"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla ei ole kiire tänään.",
+                "spoken": "Mulla ei oo kiire tänään.",
+                "regional": null,
+                "gloss": "I’m not in a hurry today."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.kipu-sarkee",
+      "kind": "word",
+      "lemma": "särkeä",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to ache (partitive body part + särkee)",
+      "detail": {
+        "nuance": "Pain frame 2: aching pain uses partitive body part + 3rd sg *särkee* (*päätä särkee*, *hammasta särkee*).",
+        "spoken": "särkeä",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "särkee"
+          },
+          {
+            "label": "it, past",
+            "form": "särki"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla särkee päätä koko illan.",
+            "spoken": "Mulla särkee päätä koko illan.",
+            "regional": null,
+            "gloss": "My head is aching all evening."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla särkee ___ koko illan.",
+            "cue": "pää",
+            "gloss": "My head is aching all evening."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "päätä",
+            "accept": [
+              "päätä"
+            ],
+            "reject": [
+              {
+                "text": "pää",
+                "reason": "With *särkee*, the aching body part stands in the partitive (*päätä*, *hammasta*, *selkää*)."
+              },
+              {
+                "text": "päähän",
+                "reason": "Illative *päähän* goes with *sattuu* or *koskee*, not *särkee*."
+              }
+            ],
+            "lemma": "pää",
+            "features": {
+              "SIJAMUOTO": "osanto",
+              "NUMBER": "singular"
+            },
+            "form": "*pää*, partitive with *särkee*",
+            "note": {
+              "text": "Finnish has three main pain frames: *selkä on kipeä* (nominative), *päätä särkee* (partitive) and *jalkaan sattuu* (illative).",
+              "contrast": {
+                "a": "Päätä särkee.",
+                "aGloss": "Partitive + *särkee*",
+                "b": "Päähän sattuu.",
+                "bGloss": "Illative + *sattuu*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla särkee päätä koko illan.",
+                "spoken": "Mulla särkee päätä koko illan.",
+                "regional": null,
+                "gloss": "My head is aching all evening."
+              }
+            ]
+          }
+        },
+        {
+          "mode": "listen",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Listen, and choose the word you hear",
+            "text": "Which pain verb is it?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "särkee",
+              "sattuu",
+              "palelee"
+            ]
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "särkee",
+            "accept": [
+              "särkee"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Särkee* takes partitive (*päätä särkee*); *sattuu* and *koskee* take illative (*jalkaan sattuu*).",
+              "contrast": {
+                "a": "särkee",
+                "aGloss": "aches (partitive)",
+                "b": "sattuu",
+                "bGloss": "hurts (illative)"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla särkee päätä koko illan.",
+                "spoken": "Mulla särkee päätä koko illan.",
+                "regional": null,
+                "gloss": "My head is aching all evening."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
+    },
+    {
+      "key": "fi.sentences.possession.kipu-sattuu",
+      "kind": "word",
+      "lemma": "sattua",
+      "pos": "verb, type 1",
+      "cefr": "A2.1",
+      "gloss": "to hurt (illative body part + sattuu)",
+      "detail": {
+        "nuance": "Pain frame 3: sharp or localized pain uses illative body part + 3rd sg *sattuu* (*jalkaan sattuu*, *vatsaan sattuu*).",
+        "spoken": "sattua",
+        "forms": [
+          {
+            "label": "it, present",
+            "form": "sattuu"
+          },
+          {
+            "label": "it, past",
+            "form": "sattui"
+          }
+        ],
+        "examples": [
+          {
+            "standard": "Minulla sattuu jalkaan kävellessä.",
+            "spoken": "Mulla sattuu jalkaan kävellessä.",
+            "regional": null,
+            "gloss": "My leg hurts when walking."
+          }
+        ],
+        "strength": null,
+        "register": null,
+        "collocations": [],
+        "near": []
+      },
+      "cards": [
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "fi",
+            "instruction": "Type the missing form",
+            "text": "Minulla sattuu ___ kävellessä.",
+            "cue": "jalka",
+            "gloss": "My leg hurts when walking."
+          },
+          "answer": {
+            "lang": "fi",
+            "display": "jalkaan",
+            "accept": [
+              "jalkaan"
+            ],
+            "reject": [
+              {
+                "text": "jalkaa",
+                "reason": "*Sattuu* and *koskee* take the illative (*jalkaan*, *vatsaan*, *kurkkuun*), not the partitive."
+              },
+              {
+                "text": "jalka",
+                "reason": "Basic form goes with *on kipeä* (*jalka on kipeä*), not *sattuu*."
+              }
+            ],
+            "lemma": "jalka",
+            "features": {
+              "SIJAMUOTO": "sisatulento",
+              "NUMBER": "singular"
+            },
+            "form": "*jalka*, illative with *sattuu*",
+            "note": {
+              "text": "With *sattuu* and *koskee*, put the hurting body part in the illative (*jalkaan*, *kurkkuun*, *päähän*).",
+              "contrast": {
+                "a": "Jalkaan sattuu.",
+                "aGloss": "Illative + *sattuu*",
+                "b": "Jalka on kipeä.",
+                "bGloss": "Nominative + *on kipeä*"
+              }
+            },
+            "examples": [
+              {
+                "standard": "Minulla sattuu jalkaan kävellessä.",
+                "spoken": "Mulla sattuu jalkaan kävellessä.",
+                "regional": null,
+                "gloss": "My leg hurts when walking."
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "reviewed",
+      "doubt": null
     }
   ],
   "source": "Written for Vire",

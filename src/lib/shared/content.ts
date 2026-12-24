@@ -101,7 +101,7 @@ export const Chapter = z.object({
   cefr: Cefr,
   body: ChapterBody,
   /** At least 6, so that a block can be filled although siblings are held back (REQ-026). */
-  notes: z.array(ContentNote).min(6).max(10),
+  notes: z.array(ContentNote).min(6).max(16),
   ...provenance,
 })
 export type Chapter = z.infer<typeof Chapter>

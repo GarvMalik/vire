@@ -1,0 +1,151 @@
+key: fi.sentences.tunneverbit
+read: yes
+idea: Finnish has a large family of feeling causatives (*tunneverbit* or *tunnekausatiivit*) such as *väsyttää*, *pelottaa*, *harmittaa* and *jännittää*. In these clauses, the person who feels the emotion is not the grammatical subject: they stand in the partitive (*minua*, *sinua*, *meitä*), and the verb stays in the third person singular. Compare passive feeling (*Minua pelottaa*, ‘I feel scared’) with an active verb (*Minä pelkään koiria*, ‘I fear dogs’).
+confused: fi.sentences.possession | Possession puts the person in the adessive (*minulla on nälkä*), whereas feeling causatives put the person in the partitive (*minua väsyttää*).
+confused: fi.object.partitive-verbs | Active partitive verbs (*pelkään pimeää*) have a nominative subject and a partitive object; *tunneverbit* put the experiencer in the partitive and stay in the 3rd person singular.
+
+== The experiencer in the partitive
+In a *tunneverbi* clause, the verb literally means ‘makes (someone) feel X’. Because no person is named as subject, the verb stays in the 3rd person singular (*väsyttää*, *jännittää*, *harmittaa*), and the person experiencing the feeling takes the partitive (*minua*, *sinua*, *häntä*, *opiskelijoita*). In spoken Finnish, *minua* shortens to *mua* and *sinua* to *sua*.
+table: Common feeling causatives (*tunneverbit*)
+| Standard | Meaning (en)
+| Minua väsyttää. | I feel tired.
+| Minua jännittää. | I feel nervous or excited.
+| Minua harmittaa. | I feel annoyed or sorry.
+| Minua pelottaa. | I feel scared.
+| Minua ärsyttää. | I feel irritated.
+| Minua palelee. | I feel cold.
+| Minua huimaa. | I feel dizzy.
+ex: Minua jännittää huominen esitelmä. | Mua jännittää huominen esitelmä. | I’m nervous about tomorrow’s presentation.
+ex: Minua harmittaa, että myöhästyin bussista. | Mua harmittaa, et myöhästyin bussista. | I’m annoyed that I missed the bus.
+
+== Feeling causative against active verb
+Many feelings come in pairs. *Minua pelottaa* describes the feeling washing over you; *minä pelkään hämähäkkejä* names you as the subject fearing something specific. Similarly, *minua naurattaa* (‘I feel like laughing’) differs from *minä nauran* (‘I am laughing’).
+ex: Minua pelottaa kävellä yksin pimeässä. | Mua pelottaa kävellä yksin pimeessä. | I feel scared walking alone in the dark.
+ex: Minä pelkään koiria. | Mä pelkään koiria. | I’m afraid of dogs.
+
+# tunne-vasyttaa | väsyttää | word | verb, type 1 | A2.1 | to make feel tired
+nuance: One of the most frequent everyday *tunneverbit*. Person in partitive, verb always 3rd sg.
+forms: it, present = väsyttää; it, past = väsytti
+ex: Minua väsyttää tänään todella paljon. | Mua väsyttää tänään tosi paljon. | I feel really tired today.
+> typed | ___ väsyttää tänään todella paljon. | Minua | minä
+no: Minä = With *väsyttää*, the tired person is in the partitive (*minua*), never the nominative.
+no: Minulla = *Minulla* is used with *on* (*minulla on nälkä*), not with *tunneverbit*.
+rule: With feeling causatives (*väsyttää*, *nukuttaa*), the experiencer is in the partitive (*minua*) and the verb stays in the 3rd person singular.
+vs: Minua väsyttää. | I feel tired. | Minulla on nälkä. | I am hungry.
+form: *minä*, partitive experiencer
+lemma: minä
+is: osanto
+> register | Minua väsyttää tänään todella paljon. | Mua väsyttää tänään tosi paljon.
+to: spoken
+
+# tunne-jannittaa | jännittää | word | verb, type 1 | A2.1 | to make nervous or excited
+nuance: Covers both exam nerves and happy anticipation.
+forms: it, present = jännittää; it, past = jännitti
+ex: Sinua taitaa jännittää ennen koetta. | Sua taitaa jännittää ennen koetta. | You seem nervous before the exam.
+> typed | ___ taitaa jännittää ennen koetta. | Sinua | sinä
+no: Sinä = The experiencer of *jännittää* takes the partitive (*sinua*).
+no: Sinulla = Use partitive *sinua*, not adessive *sinulla*, with *jännittää*.
+rule: *Jännittää* puts the nervous person in the partitive (*sinua*, spoken *sua*).
+vs: Sinua jännittää. | You feel nervous. | Sinä jännität koetta. | You are nervous about the exam.
+form: *sinä*, partitive experiencer
+lemma: sinä
+is: osanto
+> listen | Which verb is it? | jännittää
+rule: Hear *jännittää* (make nervous) against *harmittaa* (annoy) and *ärsyttää* (irritate).
+vs: jännittää | makes nervous | harmittaa | annoys
+options: jännittää; harmittaa; ärsyttää
+lang: en
+
+# tunne-harmittaa | harmittaa | word | verb, type 1 | A2.1 | to annoy, make feel sorry or disappointed
+nuance: Very common for mild regret or frustration (*minua harmittaa, että...*).
+forms: it, present = harmittaa; it, past = harmitti
+ex: Meitä harmitti, että satoi koko päivän. | Meitä harmitti, et satoi koko päivän. | We were disappointed that it rained all day.
+> typed | ___ harmitti, että satoi koko päivän. | Meitä | me
+no: Me = The experiencer of *harmittaa* is always in the partitive: *meitä*.
+no: Meillä = *Harmittaa* takes partitive *meitä*, not adessive *meillä*.
+rule: With *harmittaa*, put the person in the partitive (*meitä*) and keep the verb 3rd person singular (*harmitti*).
+vs: Meitä harmitti. | We felt sorry/annoyed. | Meillä oli kiire. | We were in a hurry.
+form: *me*, partitive experiencer
+lemma: me
+is: osanto
+> listen | Which verb is it? | harmittaa
+rule: *Harmittaa* expresses disappointment or mild regret; *hävettää* expresses embarrassment.
+vs: harmittaa | annoys, disappoints | hävettää | embarrasses
+options: harmittaa; hävettää; kaduttaa
+lang: en
+
+# tunne-pelottaa | pelottaa | word | verb, type 1 | A2.1 | to frighten, make feel scared
+nuance: Contrast *minua pelottaa* (feeling causative) with active *minä pelkään* (to fear).
+forms: it, present = pelottaa; it, past = pelotti
+ex: Häntä pelotti pimeässä metsässä. | Sitä pelotti pimeessä metsässä. | He or she felt scared in the dark forest.
+> typed | ___ pelotti pimeässä metsässä. | Häntä | hän
+no: Hän = *Pelottaa* puts the frightened person in the partitive: *häntä*.
+no: Hänellä = Use partitive *häntä* with *pelottaa*.
+rule: *Pelottaa* takes a partitive experiencer (*häntä*); the active verb *pelätä* takes a nominative subject (*hän pelkää*).
+vs: Häntä pelotti. | He or she felt scared. | Hän pelkäsi koiraa. | He or she feared the dog.
+form: *hän*, partitive experiencer
+lemma: hän
+is: osanto
+> decide | ___ pimeää. | Minä pelkään | I am afraid of the dark.
+rule: *Pelätä* is an active verb with a nominative subject (*minä pelkään*) and a partitive object (*pimeää*).
+vs: Minä pelkään pimeää. | I fear the dark. | Minua pelottaa. | I feel scared.
+options: Minä pelkään; Minua pelottaa; Minulla on pelko
+instruction: Choose the active verb frame
+
+# tunne-arsyttaa | ärsyttää | word | verb, type 1 | A2.2 | to irritate, annoy
+nuance: Stronger than *harmittaa*; used for irritating noise, delays or habits.
+forms: it, present = ärsyttää; it, past = ärsytti
+ex: Minua ärsytti kova melu kirjastossa. | Mua ärsytti kova melu kirjastossa. | Loud noise in the library irritated me.
+> typed | Minua ___ kova melu kirjastossa. | ärsytti | ärsyttää
+no: ärsytin = The verb stays in the 3rd person singular (*ärsytti*), matching the source of irritation (*kova melu*).
+no: ärsyttivät = *Kova melu* is singular, so the verb is 3rd person singular *ärsytti*.
+rule: In a *tunneverbi* sentence, the verb stays 3rd person singular (*ärsytti*) when the cause is singular or unstated.
+vs: Minua ärsyttää melu. | Noise irritates me. | Minua naurattaa. | I feel like laughing.
+form: *ärsyttää*, 3rd person singular past
+> register | Minua ärsytti kova melu kirjastossa. | Mua ärsytti kova melu kirjastossa.
+to: spoken
+
+# tunne-palelee | palella | word | verb, type 3 | A2.2 | to feel cold (chilly)
+nuance: Unlike *minulla on kylmä*, *palella* is a *tunneverbi* taking a partitive person (*minua palelee*).
+forms: it, present = palelee; it, past = paleli
+ex: Minua palelee ulkona ilman pipoa. | Mua palelee ulkona ilman pipoo. | I feel cold outside without a beanie.
+> typed | Minua ___ ulkona ilman pipoa. | palelee | palella
+no: palelen = Although *palelen* exists, everyday Finnish strongly prefers the impersonal *minua palelee*.
+no: palele = Affirmative 3rd person singular adds *-e*: *palelee*.
+rule: *Palella* (type 3) is used impersonally with a partitive person: *minua palelee*, ‘I’m freezing’.
+vs: Minua palelee. | I feel cold. | Minulla on kylmä. | I am cold.
+form: *palella*, 3rd person singular
+> listen | Which verb is it? | palelee
+rule: *Palelee* means feeling cold; *huimaa* means feeling dizzy; *janottaa* means feeling thirsty.
+vs: palelee | feels cold | huimaa | feels dizzy
+options: palelee; huimaa; janottaa
+lang: en
+
+# tunne-huimaa | huimata | word | verb, type 4 | A2.2 | to make feel dizzy
+nuance: Essential healthcare *tunneverbi*: always partitive person + 3rd sg *huimaa*.
+forms: it, present = huimaa; it, past = huimasi
+ex: Minua huimaa, kun nousen nopeasti ylös. | Mua huimaa, kun mä nousen nopeesti ylös. | I feel dizzy when I stand up quickly.
+> typed | Minua ___, kun nousen nopeasti ylös. | huimaa | huimata
+no: huimaan = *Huimata* is impersonal: the dizzy person is in the partitive (*minua*) and the verb stays 3rd sg (*huimaa*).
+no: huimasi = The clause describes what happens whenever you stand up (present tense).
+rule: *Huimata* (type 4) stays in the 3rd person singular (*huimaa*) with a partitive experiencer (*minua huimaa*).
+vs: Minua huimaa. | I feel dizzy. | Päätä särkee. | I have a headache.
+form: *huimata*, 3rd person singular
+> flip
+rule: Used at the doctor’s office: *minua huimaa*, ‘I feel dizzy’.
+
+# tunne-ahdistaa | ahdistaa | word | verb, type 1 | B1.1 | to make anxious or oppressed
+nuance: Covers both emotional anxiety and tight spaces or pressure.
+forms: it, present = ahdistaa; it, past = ahdisti
+ex: Häntä ahdisti kiire töissä. | Sitä ahdisti kiire töissä. | The rush at work made him or her anxious.
+> typed | Häntä ___ kiire töissä. | ahdisti | ahdistaa
+no: ahdistin = The verb stays 3rd person singular (*ahdisti*), with the experiencer in the partitive (*häntä*).
+no: ahdistivat = *Kiire* is singular, so the verb is 3rd person singular *ahdisti*.
+rule: *Ahdistaa* follows the exact *tunneverbi* pattern: partitive experiencer + 3rd person singular verb.
+vs: Häntä ahdistaa. | He or she feels anxious. | Häntä kaduttaa. | He or she feels regret.
+form: *ahdistaa*, 3rd person singular past
+> listen | Which verb is it? | ahdistaa
+rule: Hear *ahdistaa* (anxious) against *kaduttaa* (regret) and *suututtaa* (angry).
+vs: ahdistaa | makes anxious | suututtaa | makes angry
+options: ahdistaa; suututtaa; kaduttaa
+lang: en

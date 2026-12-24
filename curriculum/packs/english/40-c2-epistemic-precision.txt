@@ -1,0 +1,305 @@
+key: en.pack.precision
+prefix: en.precision
+read: yes
+
+// C1-C2 Academic & Epistemic Precision
+
+# bolster | bolster | word | verb | C1 | to strengthen or support an argument, position, or system
+nuance: Stronger and more targeted than *help* or *support*: you bolster something that already exists and needs reinforcement against doubt or pressure.
+register: formal, academic, journalism
+collocations: bolster an argument; bolster confidence; bolster the case for
+near: reinforce = *Reinforce* applies to structures, habits, and beliefs; *bolster* is especially idiomatic for claims, morale, and evidence.
+ex: The follow-up interviews bolstered our initial findings.
+> typed | The newly released logs ___ the witness’s account. | bolster / bolstered | bol…
+no: boost = *Boost* fits numbers or morale, but *bolster* is the sharper word for supporting an account or argument.
+rule: Use *bolster* when new evidence or resources strengthen an existing claim or position.
+instruction: Type the precise verb meaning to strengthen a claim
+ex: The newly released logs bolster the witness’s account.
+> upgrade | The extra measurements really helped make our main claim stronger. | The additional measurements bolster our central claim. / Our central claim is bolstered by the additional measurements.
+instruction: Replace the loose phrasing with a concise C1-C2 verb
+rule: *Bolster* condenses ‘help make stronger’ into a single precise verb suited to academic prose.
+
+# attenuate | attenuate | word | verb | C2 | to weaken, reduce in force, or taper off an effect
+nuance: Describes a gradual reduction in intensity, signal strength, or causal force rather than complete elimination.
+register: formal, scientific, academic
+collocations: attenuate an effect; attenuate risk; attenuated response
+near: mitigate = *Mitigate* is deliberate action to make harm less severe; *attenuate* also describes natural or structural weakening of an effect.
+ex: Introducing a brief confirmation step attenuated impulsive errors without slowing experts down.
+> typed | Over time, familiarity can ___ the warning’s impact. | attenuate | att…
+no: eliminate = *Eliminate* means removing an effect completely; *attenuate* means reducing its strength.
+rule: Use *attenuate* for diminishing the force or magnitude of an effect rather than erasing it.
+instruction: Type the C2 verb meaning to weaken an effect
+ex: Over time, familiarity can attenuate the warning’s impact.
+> upgrade | After a few sessions, the warning became much weaker in how much it changed behaviour. | After several sessions, the warning’s behavioural impact was markedly attenuated. / Repeated exposure markedly attenuated the warning’s effect on behaviour.
+instruction: Tighten the sentence using an exact C2 verb
+rule: *Attenuate* expresses a graded drop in effect size with academic precision.
+
+# circumscribe | circumscribe | word | verb | C2 | to restrict within clear limits or draw a tight boundary around
+nuance: Literally ‘to draw a line around’. Emphasises setting explicit boundaries on scope, power, or claims rather than merely shrinking them.
+register: formal, legal, academic
+collocations: tightly circumscribed; circumscribe authority; circumscribe the scope
+near: restrict = *Restrict* is general; *circumscribe* highlights deliberate boundary-setting.
+ex: The policy tightly circumscribes which actions an autonomous agent may execute unattended.
+> typed | The guidelines narrowly ___ the agent’s autonomy during checkout. | circumscribe | cir…
+no: shrink = *Shrink* describes size rather than explicit rules or boundaries.
+rule: *Circumscribe* means to confine power, scope, or authority within defined limits.
+instruction: Type the C2 verb meaning to confine within strict boundaries
+ex: The guidelines narrowly circumscribe the agent’s autonomy during checkout.
+> upgrade | The rules draw tight limits around what the system is allowed to do on its own. | The rules tightly circumscribe the system’s autonomous actions. / The system’s autonomy is tightly circumscribed by the rules.
+instruction: Express boundary-setting concisely at C2 level
+rule: *Circumscribe* captures both limiting and defining the boundary of permitted action.
+
+# precipitate | precipitate | word | verb | C1 | to trigger or bring about suddenly, often prematurely or undesirably
+nuance: Distinct from merely *causing*: *precipitate* implies suddenness and usually an unwelcome chain reaction.
+register: formal, journalism, academic
+collocations: precipitate a crisis; precipitate a collapse; precipitate a shift
+near: trigger = *Trigger* is neutral; *precipitate* conveys speed and often unintended fallout.
+ex: Removing the confirmation prompt precipitated a wave of accidental subscriptions.
+> typed | A single misleading default can ___ a costly error. | precipitate | pre…
+no: prevent = *Prevent* is the opposite; here the default suddenly sets off the error.
+rule: Use *precipitate* when an event suddenly triggers a consequence, especially an unwanted one.
+instruction: Type the formal verb meaning to trigger suddenly
+ex: A single misleading default can precipitate a costly error.
+> upgrade | That sudden interface change quickly caused a sharp drop in user trust. | That abrupt interface change precipitated a sharp drop in user trust. / A sharp drop in user trust was precipitated by that abrupt interface change.
+instruction: Replace ‘quickly caused’ with a sharper verb
+rule: *Precipitate* folds suddenness and causation into one formal verb.
+
+# disentangle | disentangle | word | verb | C1 | to separate intertwined causes, variables, or concepts clearly
+nuance: Essential in empirical research when two confounded factors must be analysed apart.
+register: academic, analytical
+collocations: disentangle the effects of; disentangle cause from correlation
+near: separate = *Separate* applies to anything; *disentangle* implies the elements were genuinely knotted together.
+ex: The study design allowed us to disentangle visual salience from time pressure.
+> typed | It is hard to ___ cognitive load from interface friction in observational logs. | disentangle | dis…
+no: remove = Removing deletes one factor; *disentangle* separates intertwined factors so each can be examined.
+rule: Use *disentangle* when confounded factors must be teased apart analytically.
+instruction: Type the analytical verb for separating confounded factors
+ex: It is hard to disentangle cognitive load from interface friction in observational logs.
+> upgrade | Our experiment lets us pull apart the mixed-up effects of speed and accuracy. | Our experiment allows us to disentangle the effects of speed and accuracy. / Through this design we can disentangle speed from accuracy.
+instruction: Express separating confounded factors cleanly
+rule: *Disentangle* is the standard scholarly verb for teasing apart confounded variables.
+
+# reconcile | reconcile | word | verb | C1 | to bring conflicting accounts, findings, or goals into agreement
+nuance: Works for both data (*reconcile conflicting results*) and competing design values (*reconcile speed with oversight*).
+register: formal, academic, policy
+collocations: reconcile competing demands; reconcile conflicting findings; hard to reconcile with
+near: resolve = *Resolve* settles a problem; *reconcile* shows how two apparently incompatible things can coexist or align.
+ex: Designers must reconcile low-friction automation with meaningful human control.
+> typed | How can we ___ autonomous speed with deliberate user oversight? | reconcile | rec…
+no: replace = Replacing drops one side; *reconcile* seeks a way to honour both sides together.
+rule: Use *reconcile* when harmonising seemingly opposing findings, requirements, or values.
+instruction: Type the verb meaning to bring competing goals into harmony
+ex: How can we reconcile autonomous speed with deliberate user oversight?
+> upgrade | Teams struggle to make fast automation fit together with careful human checking. | Teams struggle to reconcile rapid automation with careful human oversight. / Reconciling rapid automation with meaningful human oversight remains difficult.
+instruction: Rewrite with a precise C1 verb for balancing tensions
+rule: *Reconcile A with B* frames a design or theoretical tension cleanly.
+
+# underpin | underpin | word | verb | C1 | to form the conceptual, structural, or evidential foundation of
+nuance: Especially idiomatic for assumptions, theories, mechanisms, and arguments that hold a larger claim up.
+register: formal, academic
+collocations: underpin an argument; theoretical assumptions that underpin; underpinned by evidence
+near: support = *Support* can be partial or secondary; *underpin* names the load-bearing base.
+ex: Three cognitive mechanisms underpin user susceptibility to default-based dark patterns.
+> typed | Clear mental models ___ reliable human oversight of AI agents. | underpin | und…
+no: undermine = *Undermine* weakens a foundation; *underpin* provides it.
+rule: *Underpin* identifies the foundational theory, evidence, or mechanism beneath a claim.
+instruction: Type the verb meaning to form the foundation of
+ex: Clear mental models underpin reliable human oversight of AI agents.
+> upgrade | Two key ideas sit at the bottom and hold up the whole framework. | Two core principles underpin the entire framework. / The entire framework is underpinned by two core principles.
+instruction: Replace the informal metaphor with an exact academic verb
+rule: *Underpin* expresses foundational support cleanly without clunky spatial wording.
+
+# accentuate | accentuate | word | verb | C1 | to make a feature, contrast, or problem more noticeable
+nuance: Stronger and cleaner than *highlight* when something unintentionally sharpens an existing asymmetry or risk.
+register: formal, analytical
+collocations: accentuate the contrast; accentuate existing inequalities; accentuate a flaw
+near: emphasise = *Emphasise* is usually an intentional rhetorical choice; *accentuate* can be an effect of a design or condition.
+ex: Tiny approval buttons accentuate the asymmetry between accepting and declining.
+> typed | High visual clutter can ___ the asymmetry between default and opt-out controls. | accentuate | acc…
+no: invent = *Accentuate* sharpens something already present rather than creating it from scratch.
+rule: Use *accentuate* when a factor makes an existing contrast or tendency stand out more starkly.
+instruction: Type the verb meaning to make a contrast stand out more
+ex: High visual clutter can accentuate the asymmetry between default and opt-out controls.
+> upgrade | Small grey labels make the unfair gap between the two choices stand out even more. | Small grey labels accentuate the asymmetry between the two options. / The asymmetry between the two options is accentuated by small grey labels.
+instruction: Upgrade the informal phrasing with a precise verb
+rule: *Accentuate* pairs naturally with nouns like *asymmetry*, *contrast*, and *disparity*.
+
+# encapsulate | encapsulate | word | verb | C1 | to express the essential features of something succinctly
+nuance: Captures both compressing complexity and preserving what matters most.
+register: formal, academic, editorial
+collocations: encapsulate a dilemma; neatly encapsulate; encapsulate the core tension
+near: summarise = *Summarise* lists main points; *encapsulate* distils the essence in a single phrase, example, or figure.
+ex: That single dialogue box encapsulates the tension between helpfulness and manipulation.
+> typed | One short quote from Participant 7 ___ the study’s central dilemma. | encapsulates / encapsulated | enc…
+no: repeats = Repeating copies words; *encapsulate* distils the core meaning concisely.
+rule: Use *encapsulate* when a brief example or phrase captures the heart of a wider issue.
+instruction: Type the verb meaning to capture the essence succinctly
+ex: One short quote from Participant 7 encapsulates the study’s central dilemma.
+> upgrade | This example sums up the whole core problem in a very neat way. | This example neatly encapsulates the core dilemma. / The core dilemma is neatly encapsulated in this example.
+instruction: Condense the sentence using a sharp C1 verb
+rule: *Encapsulate* expresses concise distillation far more cleanly than ‘sum up in a neat way’.
+
+# elucidate | elucidate | word | verb | C2 | to make a complex or obscure matter clear by careful explanation
+nuance: Reserved for genuinely intricate mechanisms, subtle distinctions, or tangled evidence, not trivial facts.
+register: formal, academic
+collocations: elucidate the mechanism; elucidate the relationship between; help elucidate
+near: explain = *Explain* is universal; *elucidate* signals shedding light on something previously opaque.
+ex: Think-aloud protocols helped elucidate why participants overlooked the pre-checked add-on.
+> typed | Qualitative interviews can ___ the reasoning behind seemingly irrational clicks. | elucidate | elu…
+no: obscure = *Obscure* makes things harder to see; *elucidate* makes them clear.
+rule: Use *elucidate* when shedding analytical light on an obscure process or mechanism.
+instruction: Type the C2 verb meaning to clarify an obscure mechanism
+ex: Qualitative interviews can elucidate the reasoning behind seemingly irrational clicks.
+> upgrade | The interviews helped make it much clearer why users kept missing that hidden fee. | The interviews helped elucidate why users repeatedly missed the hidden fee. / Why users repeatedly missed the hidden fee was elucidated by the interviews.
+instruction: Replace ‘make it much clearer’ with a precise C2 verb
+rule: *Elucidate* fits academic prose when explaining hidden causal or cognitive processes.
+
+# calibrate | calibrate | word | verb | C1 | to adjust carefully to match reality, risk, or actual reliability
+nuance: Central to human-AI interaction (*calibrated trust*): neither blind over-reliance nor needless scepticism.
+register: formal, technical, academic
+collocations: calibrate trust; carefully calibrated; poorly calibrated expectations
+near: adjust = *Adjust* is generic; *calibrate* implies aligning against an objective benchmark or actual performance.
+ex: Transparent uncertainty cues help users calibrate their trust in the agent’s proposals.
+> typed | Good oversight interfaces help users ___ their reliance to the model’s actual accuracy. | calibrate | cal…
+no: maximise = Maximising reliance invites over-trust; *calibrate* aligns reliance with true reliability.
+rule: Use *calibrate* when tuning judgement, trust, or thresholds to match real-world performance.
+instruction: Type the technical verb for tuning trust to true accuracy
+ex: Good oversight interfaces help users calibrate their reliance to the model’s actual accuracy.
+> upgrade | Clear confidence labels help people match their level of trust to how accurate the tool actually is. | Clear confidence labels help users calibrate their trust to the tool’s actual accuracy. / Users can calibrate their trust more effectively when confidence labels are clear.
+instruction: Express accurate trust-matching concisely
+rule: *Calibrate trust* is the canonical Human-AI Interaction phrase for matching reliance to reliability.
+
+# presuppose | presuppose | word | verb | C1 | to assume something silently in advance as a necessary condition
+nuance: Reveals hidden premises embedded in a question, model, or design before any argument begins.
+register: formal, academic, philosophy
+collocations: presuppose that; tacitly presuppose; presuppose a level of expertise
+near: assume = *Assume* can be explicit or casual; *presuppose* highlights a built-in logical precondition.
+ex: Traditional consent banners presuppose that users read every clause before clicking.
+> typed | Many oversight proposals ___ that users have enough time to audit every step. | presuppose | pre…
+no: prove = *Prove* establishes a conclusion; *presuppose* takes a condition for granted from the start.
+rule: Use *presuppose* to expose an unstated condition a theory or design silently depends on.
+instruction: Type the formal verb meaning to assume as a built-in precondition
+ex: Many oversight proposals presuppose that users have enough time to audit every step.
+> upgrade | This workflow quietly takes it for granted from the start that users already know the legal terms. | This workflow tacitly presupposes that users understand the legal terms. / Understanding of the legal terms is tacitly presupposed by this workflow.
+instruction: Tighten the phrasing using a sharp analytical verb
+rule: *Presuppose* pinpoints hidden preconditions cleanly in critique and methodology.
+
+# delineate | delineate | word | verb | C2 | to describe, map, or distinguish boundaries with precision
+nuance: Literally ‘to mark out with lines’. Ideal for laying out taxonomies, design spaces, or scope boundaries.
+register: formal, academic
+collocations: clearly delineate; delineate the boundaries of; delineate three categories
+near: outline = *Outline* gives a rough sketch; *delineate* draws crisp edges between categories or responsibilities.
+ex: The taxonomy delineates deceptive interface patterns from legitimate persuasive cues.
+> typed | Section 2 ___ the boundary between benign nudges and coercive dark patterns. | delineates | del…
+no: blurs = *Blurs* obscures a boundary; *delineate* draws it sharply.
+rule: Use *delineate* when marking clear analytical boundaries or categories.
+instruction: Type the C2 verb meaning to mark boundaries precisely
+ex: Section 2 delineates the boundary between benign nudges and coercive dark patterns.
+> upgrade | Chapter 2 draws a clear line separating ordinary help prompts from manipulative design tricks. | Chapter 2 clearly delineates ordinary help prompts from manipulative patterns. / The boundary between ordinary prompts and manipulative patterns is clearly delineated in Chapter 2.
+instruction: Express boundary-drawing concisely at C2 level
+rule: *Delineate* communicates crisp conceptual separation in academic writing.
+
+# scrutinise | scrutinise | word | verb | C1 | to examine closely and critically for flaws or hidden details
+nuance: Implies active, sceptical inspection rather than passive reading. Spelled *scrutinize* in US English.
+register: formal, journalism, academic
+collocations: closely scrutinise; scrutinise the assumptions; withstand scrutiny
+near: check = *Check* can be quick and routine; *scrutinise* is thorough, critical inspection.
+ex: Participants rarely scrutinised pre-filled checkout fields when the agent sounded confident.
+> typed | Under time pressure, users seldom ___ every parameter the agent selects. | scrutinise / scrutinize | scr…
+no: glance = Glancing is brief and surface-level; *scrutinise* means inspecting closely.
+rule: Use *scrutinise* for careful, critical examination of details, claims, or choices.
+instruction: Type the verb meaning to examine closely and critically
+ex: Under time pressure, users seldom scrutinise every parameter the agent selects.
+> upgrade | Busy users hardly ever look really closely and critically at the small print before approving. | Busy users rarely scrutinise the fine print before approving. / Under time pressure, the fine print is seldom scrutinised prior to approval.
+instruction: Replace the wordy phrase with a single C1 verb
+rule: *Scrutinise* captures close, sceptical inspection in one crisp word.
+
+# juxtapose | juxtapose | word | verb | C1 | to place two things side by side so their contrast stands out
+nuance: Useful when comparing designs, registers, or claims directly so differences become immediately visible.
+register: formal, academic, design critique
+collocations: juxtapose A with B; starkly juxtaposed
+near: compare = *Compare* discusses similarities and differences in general; *juxtapose* sets items side by side to let the contrast speak.
+ex: The interface juxtaposes the agent’s proposed action with its financial consequence.
+> typed | To expose hidden defaults, the preview ___ the chosen option with the cheaper alternative. | juxtaposes | jux…
+no: hides = Hiding conceals options; *juxtapose* places them side by side for contrast.
+rule: Use *juxtapose* when placing two items next to each other highlights their contrast.
+instruction: Type the verb meaning to place side by side for contrast
+ex: To expose hidden defaults, the preview juxtaposes the chosen option with the cheaper alternative.
+> upgrade | Putting the agent’s summary right next to the raw checkout total makes the gap obvious. | Juxtaposing the agent’s summary with the raw checkout total exposes the discrepancy. / The discrepancy becomes obvious when the agent’s summary is juxtaposed with the raw checkout total.
+instruction: Rewrite concisely using a C1 comparison verb
+rule: *Juxtapose A with B* frames side-by-side comparison sharply.
+
+# perpetuate | perpetuate | word | verb | C1 | to cause an undesirable pattern, myth, or bias to continue indefinitely
+nuance: Almost always carries a critical or cautionary slant; you rarely perpetuate something welcome.
+register: formal, academic, policy
+collocations: perpetuate a myth; perpetuate bias; perpetuate dark patterns
+near: continue = *Continue* is neutral; *perpetuate* implies keeping a flawed state alive.
+ex: Unchecked templates perpetuate deceptive opt-out flows across new web services.
+> typed | Rewarding click-through rate alone tends to ___ manipulative interface patterns. | perpetuate | per…
+no: abolish = *Abolish* ends a practice; *perpetuate* keeps it going.
+rule: Use *perpetuate* when a mechanism keeps a flawed pattern or misconception alive.
+instruction: Type the formal verb meaning to keep a flawed pattern going
+ex: Rewarding click-through rate alone tends to perpetuate manipulative interface patterns.
+> upgrade | Copying old templates keeps these misleading sign-up tricks going from one product to the next. | Reusing legacy templates perpetuates misleading sign-up patterns across products. / Misleading sign-up patterns are perpetuated when teams reuse legacy templates.
+instruction: Replace ‘keeps going’ with a sharper formal verb
+rule: *Perpetuate* expresses the ongoing reproduction of undesirable practices cleanly.
+
+# compound | compound | word | verb | C1 | to make an existing problem or difficulty worse by adding to it
+nuance: Emphasises interaction: a second problem stacks onto a first so the combined damage is heavier.
+register: formal, analytical, journalism
+collocations: compound the problem; compounded by; compound an error
+near: exacerbate = *Exacerbate* intensifies any bad situation; *compound* highlights one flaw piling directly onto another.
+ex: Vague error messages compounded the confusion caused by the unexpected redirect.
+> typed | Latency spikes ___ the difficulty of intervening before the agent clicks pay. | compound / compounded | com…
+no: ease = *Ease* relieves difficulty; *compound* piles new difficulty onto existing trouble.
+rule: Use *compound* when a second factor adds to and worsens an already difficult situation.
+instruction: Type the verb meaning to worsen a problem by adding to it
+ex: Latency spikes compound the difficulty of intervening before the agent clicks pay.
+> upgrade | Having no undo button made the already bad mistake even worse. | The absence of an undo option compounded the original error. / The original error was compounded by the absence of an undo option.
+instruction: Tighten the phrasing with a precise C1 verb
+rule: *Compound* conveys stacked, interacting harm far more concisely than ‘made even worse’.
+
+# instantiate | instantiate | word | verb | C2 | to represent an abstract principle or category in a concrete case
+nuance: Bridges theory and prototype cleanly in HCI, philosophy, and computer science.
+register: academic, technical
+collocations: instantiate a principle; concretely instantiated in; instantiate a pattern
+near: illustrate = *Illustrate* gives an example to clarify; *instantiate* builds or embodies an abstract concept as a concrete instance.
+ex: Each experimental task instantiates a distinct category from the dark-pattern taxonomy.
+> typed | The prototype ___ three oversight mechanisms described in the design framework. | instantiates | ins…
+no: ignores = Ignoring leaves a concept out; *instantiate* realises it concretely.
+rule: Use *instantiate* when a concrete design, example, or test case embodies an abstract concept.
+instruction: Type the C2 verb meaning to embody an abstract idea concretely
+ex: The prototype instantiates three oversight mechanisms described in the design framework.
+> upgrade | Our mock checkout page puts the abstract oversight principle into a real concrete form. | Our mock checkout page instantiates the oversight principle concretely. / The oversight principle is instantiated in our mock checkout prototype.
+instruction: Express turning an abstract principle into a concrete prototype
+rule: *Instantiate* is the exact scholarly verb connecting conceptual models to concrete artefacts.
+
+# galvanise | galvanise | word | verb | C1 | to jolt or spur people into sudden, energetic action
+nuance: Stronger than *motivate* or *encourage*: implies waking people out of inertia. Spelled *galvanize* in US English.
+register: formal, journalism, editorial
+collocations: galvanise support; galvanise action; galvanise regulators
+near: prompt = *Prompt* is mild and routine; *galvanise* implies an urgent shock into motion.
+ex: Public reports of unauthorised agent purchases galvanised regulators into drafting new rules.
+> typed | High-profile privacy breaches helped ___ enforcement of the new consumer rules. | galvanise / galvanize | gal…
+no: delay = *Delay* slows action down; *galvanise* jolts it forward.
+rule: Use *galvanise* when an event jolts hesitant actors into decisive movement.
+instruction: Type the verb meaning to spur suddenly into action
+ex: High-profile privacy breaches helped galvanise enforcement of the new consumer rules.
+> upgrade | The leaked audit suddenly pushed hesitant teams to fix the consent flow at once. | The leaked audit galvanised hesitant teams into overhauling the consent flow. / Hesitant teams were galvanised into action by the leaked audit.
+instruction: Upgrade ‘suddenly pushed’ with a vivid C1 verb
+rule: *Galvanise* conveys urgent momentum after complacency or hesitation.
+
+# ameliorate | ameliorate | word | verb | C2 | to make a bad, painful, or unsatisfactory condition measurably better
+nuance: Applies only to problems or hardships, never to something already good (you improve good performance; you ameliorate harm or friction).
+register: formal, academic, policy
+collocations: ameliorate the impact; ameliorate friction; ameliorate conditions
+near: mitigate = *Mitigate* softens severity or risk; *ameliorate* actively improves an unsatisfactory state.
+ex: Structured summary cards helped ameliorate alert fatigue during long review sessions.
+> typed | Grouping low-risk permissions into one digest can ___ notification fatigue. | ameliorate | ame…
+no: worsen = *Worsen* deepens a problem; *ameliorate* eases and improves it.
+rule: Use *ameliorate* strictly for improving a harmful, uncomfortable, or deficient condition.
+instruction: Type the C2 verb meaning to make a bad condition better
+ex: Grouping low-risk permissions into one digest can ameliorate notification fatigue.
+> upgrade | Showing only high-risk actions helped make the users’ growing review fatigue much better. | Surfacing only high-risk actions helped ameliorate review fatigue. / Review fatigue was noticeably ameliorated by surfacing only high-risk actions.
+instruction: Replace ‘make much better’ with a precise C2 verb
+rule: *Ameliorate* is reserved for easing negative conditions such as fatigue, risk, or inequity.
