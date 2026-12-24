@@ -202,6 +202,22 @@ describe('queue', () => {
     expect(mixed.fresh.en).toBe(4)
     expect(new Set(mixed.ids)).toEqual(new Set(['a1', 'b1', 'c1', 'a2']))
   })
+
+  it('R7.5.1 with more packs than new cards a day, every started pack gets its turn, on whatever days the user studies', () => {
+    let cards = Array.from({ length: 10 }, (_, p) =>
+      Array.from({ length: 10 }, (_, n) => card(`p${p}-${n}`, { stage: 'new', track: 'en', collectionId: `p${p}`, collectionPosition: p, notePosition: n })),
+    ).flat()
+    const counts = () => Array.from({ length: 10 }, (_, p) => cards.filter((c) => c.collectionId === `p${p}` && c.stage !== 'new').length)
+    const session = () => {
+      const { ids } = buildQueue(input(cards.map((c) => (c.stage === 'new' ? c : { ...c, dueAt: NOW + 9 * 86_400_000 })), { newPerDay: { fi: 0, en: 3 }, mixNewPacks: true }))
+      cards = cards.map((c) => (ids.includes(c.id) ? { ...c, stage: 'settled' as const, state: 2 } : c))
+      return ids
+    }
+    expect(session()).toEqual(['p0-0', 'p1-0', 'p2-0'])
+    expect(session()).toEqual(['p3-0', 'p4-0', 'p5-0'])
+    for (let i = 0; i < 8; i++) session()
+    expect(counts()).toEqual(Array.from({ length: 10 }, () => 3))
+  })
 })
 
 describe('session order', () => {

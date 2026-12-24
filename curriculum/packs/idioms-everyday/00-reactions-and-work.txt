@@ -40,8 +40,8 @@ near: my pleasure = Warm, polished service-industry or formal reply to thanks.
 ex: Sorry I’m five minutes late! No worries at all, I just got here too.
 ex: Thanks for carrying that box upstairs. No worries!
 > flip | Sorry, I forgot to bring your book back today. No worries, next week is fine. | It does not matter at all; next week is completely fine.
-> decide | Which two jobs does *no worries* handle in everyday English? | Brushing off a small apology and replying warmly to ‘thanks’
-options: Brushing off a small apology and replying warmly to ‘thanks’; Refusing a request firmly; Ending a formal legal contract
+> decide | Which two jobs does *no worries* handle in everyday English? | Accepting a small apology and answering ‘thanks’
+options: Accepting a small apology and answering ‘thanks’; Refusing a request firmly and ending a phone call early; Greeting a stranger and asking for help
 lang: en
 to: en
 rule: *No worries* works smoothly after both *sorry* and *thanks*.
@@ -108,7 +108,7 @@ ex: Her joke about the coffee machine immediately broke the ice.
 ex: Let’s do a quick round of names to break the ice.
 > flip | Asking about everyone’s weekend helped break the ice with the new interns. | Asking a light question eased the initial awkwardness.
 > decide | How does *break the ice* differ from *clear the air*? | Break the ice eases initial shyness, while clear the air resolves tension after a conflict
-options: Break the ice eases initial shyness, while clear the air resolves tension after a conflict; Both mean arguing loudly; Break the ice is only for winter sports
+options: Break the ice eases initial shyness, while clear the air resolves tension after a conflict; Break the ice ends a long quarrel, while clear the air helps strangers start talking to each other; Break the ice is about winter, while clear the air is about smoke
 lang: en
 to: en
 rule: Use *break the ice* for unfamiliar groups and *clear the air* after an argument or misunderstanding.
@@ -173,8 +173,8 @@ near: skimp on = Specifically spending too little money or using too little mate
 ex: Don’t cut corners on winter tyres; you’ll regret it on the first icy morning.
 ex: The bridge failed early because the contractor cut corners during construction.
 > flip | You can tell they cut corners on the wiring in this old flat. | They skipped proper steps and lowered quality to save time or money.
-> decide | How does *cut corners* differ from *streamline*? | Cut corners harms quality by skipping vital steps, while streamline removes real waste cleanly
-options: Cut corners harms quality by skipping vital steps, while streamline removes real waste cleanly; Both are compliments; Cut corners means spending extra money
+> decide | How does *cut corners* differ from *streamline*? | Cut corners harms quality, while streamline removes real waste
+options: Cut corners harms quality, while streamline removes real waste; Cut corners removes real waste, while streamline means doing the job badly; Cut corners costs more money, while streamline costs more time
 lang: en
 to: en
 rule: *Cut corners* is always critical of shortcuts that sacrifice safety or quality.
@@ -241,8 +241,8 @@ near: snooze you lose = Playful taunt about losing out by hesitating.
 ex: We waited a week to apply for the grant and totally missed the boat.
 ex: Buy your train tickets early or you’ll miss the boat on the cheap fares.
 > flip | By the time they launched their app, they had already missed the boat. | They acted too late and lost the opportunity.
-> decide | What does ‘I think we missed the boat on that flat’ mean? | We waited too long and someone else took the opportunity
-options: We waited too long and someone else took the opportunity; The ferry left the harbour without us literally; The flat is near a lake
+> decide | What does ‘I think we missed the boat on that flat’ mean? | We waited too long, and it is gone
+options: We waited too long, and it is gone; We could not find the way to the viewing in time; We paid too much for it
 lang: en
 to: en
 rule: *Miss the boat* means losing a time-sensitive opportunity by hesitating.
@@ -307,8 +307,8 @@ near: take a breather = Gentler advice to pause and calm down.
 ex: I took two deep breaths in the hallway to pull myself together before the interview.
 ex: Give me a minute to pull myself together; I can’t stop laughing.
 > flip | She splashed cold water on her face and pulled herself together. | She regained her calm and composure.
-> decide | When is *pull yourself together* kindest and safest to use? | Coaching yourself or joking lightly when you cannot stop laughing
-options: Coaching yourself or joking lightly when you cannot stop laughing; Speaking coldly to someone who just suffered a bereavement; Congratulating someone on a wedding
+> decide | When is *pull yourself together* kindest and safest to use? | When you say it to yourself
+options: When you say it to yourself; When someone has just lost a relative; When you congratulate someone
 lang: en
 to: en
 rule: *Pull yourself together* is brisk self-coaching; aimed sharply at someone truly hurting, it can sound unsympathetic.
@@ -330,8 +330,8 @@ near: smooth sailing = Implies easy progress ahead too, not just up to this poin
 ex: How’s the new flat settling in? So far, so good!
 ex: We’re halfway through the migration: so far, so good.
 > flip | How is the Finnish course going? So far, so good! | It has been going well up to this point.
-> decide | What nuance sits inside *so far, so good*? | Positive progress so far, while acknowledging the job is not finished yet
-options: Positive progress so far, while acknowledging the job is not finished yet; Complete and final victory; Quiet disappointment
+> decide | What nuance sits inside *so far, so good*? | It has gone well, but it is not over yet
+options: It has gone well, but it is not over yet; It went better than anybody dared to hope at the start; It is over, and the result was poor
 lang: en
 to: en
 rule: *So far, so good* celebrates current progress without tempting fate about the rest.
@@ -353,8 +353,8 @@ near: just in time = Simply means arriving right before something starts, withou
 ex: Speak of the devil! We were literally just talking about your trip to Turku.
 ex: Oh, speak of the devil, here comes Leo now.
 > flip | Speak of the devil, I was just about to text you! | What a coincidence, you appeared right as I was thinking or speaking of you!
-> decide | If a colleague smiles and says ‘Speak of the devil!’ as you walk into the kitchen, are they insulting you? | No, it is a playful remark that they were just mentioning you
-options: No, it is a playful remark that they were just mentioning you; Yes, they are calling you dishonest; They want you to leave immediately
+> decide | If a colleague smiles and says ‘Speak of the devil!’ as you walk into the kitchen, are they insulting you? | No, they were just talking about you
+options: No, they were just talking about you; Yes, they think that you have done something dishonest; Yes, they want you to leave
 lang: en
 to: en
 rule: *Speak of the devil* is friendly surprise at someone’s timing, never an insult.
@@ -399,7 +399,7 @@ ex: Good winter boots cost an arm and a leg, but they last ten years.
 ex: Parking in the city centre costs an arm and a leg now.
 > flip | Replacing a broken laptop screen costs an arm and a leg. | Replacing a broken screen is painfully expensive.
 > decide | How does *cost an arm and a leg* differ from *a rip-off*? | Cost an arm and a leg simply means very expensive, while a rip-off implies unfair overcharging
-options: Cost an arm and a leg simply means very expensive, while a rip-off implies unfair overcharging; Cost an arm and a leg means free; Both are formal legal terms
+options: Cost an arm and a leg simply means very expensive, while a rip-off implies unfair overcharging; Cost an arm and a leg means that you were cheated, while a rip-off is simply expensive but honest work; Cost an arm and a leg is about health, while a rip-off is about clothes
 lang: en
 to: en
 rule: Something valuable can *cost an arm and a leg* without being a *rip-off*.
@@ -443,8 +443,8 @@ near: start from scratch = Plain, literal equivalent usable everywhere.
 ex: The prototype leaked during testing, so it’s back to the drawing board.
 ex: Our flight route got cancelled; back to the drawing board for the summer trip.
 > flip | The client rejected all three drafts, so we’re back to the drawing board. | We have to rethink and restart the design from scratch.
-> decide | What attitude does *back to the drawing board* convey? | Practical willingness to rethink a plan that did not work
-options: Practical willingness to rethink a plan that did not work; Giving up permanently; Celebrating an immediate success
+> decide | What attitude does *back to the drawing board* convey? | Practical willingness to start again
+options: Practical willingness to start again; Anger at the people who made the mistake; Pride in a finished design
 lang: en
 to: en
 rule: *Back to the drawing board* frames failure as a clean reset for a better design.
@@ -511,8 +511,8 @@ near: brain surgery = *Not brain surgery* is a parallel joking variant.
 ex: Setting up automatic backups isn’t rocket science; it takes five minutes.
 ex: Honestly, labelling the cables is not rocket science.
 > flip | Don’t let the spreadsheet scare you; it’s really not rocket science. | It is much simpler and less intimidating than it looks.
-> decide | When can saying ‘It’s not rocket science’ sound rude? | When aimed impatiently at someone genuinely struggling to learn
-options: When aimed impatiently at someone genuinely struggling to learn; When reassuring yourself before assembling flat-pack furniture; When explaining why a recipe only has three steps
+> decide | When can saying ‘It’s not rocket science’ sound rude? | When someone is struggling to learn it
+options: When someone is struggling to learn it; When you explain why your recipe has only three steps; When you talk about your own work
 lang: en
 to: en
 rule: *It’s not rocket science* reassures kindly when demystifying a task, but stings if aimed at a struggling person.
@@ -600,8 +600,8 @@ near: compromise = Each side gives something up, whereas *best of both worlds* k
 ex: Working three days in the office and two at home gives you the best of both worlds.
 ex: Living right beside the park and the tram line is the best of both worlds.
 > flip | Studying part-time while keeping my job has been the best of both worlds. | It combines the benefits of both study and income without losing either.
-> decide | How does *the best of both worlds* differ from *a win-win*? | Best of both worlds blends two benefits for one choice, while win-win means two opposing parties both gain
-options: Best of both worlds blends two benefits for one choice, while win-win means two opposing parties both gain; Both describe a painful compromise; Neither can be used at work
+> decide | How does *the best of both worlds* differ from *a win-win*? | One choice gives you two benefits, while in a win-win both sides gain
+options: One choice gives you two benefits, while in a win-win both sides gain; One choice suits two people, while a win-win means that you gain twice yourself; One is about travel, while a win-win is about sport
 lang: en
 to: en
 rule: Use *best of both worlds* for combining two appealing features, and *win-win* for mutually beneficial deals.
@@ -623,8 +623,8 @@ near: see how it goes = Plain, relaxed equivalent usable everywhere.
 ex: The weather forecast keeps changing, so let’s play Saturday by ear.
 ex: We’ll see how tired everyone feels after lunch and play it by ear.
 > flip | Let’s not book dinner yet; let’s play it by ear once we arrive. | Let us decide flexibly once we see how things look when we arrive.
-> decide | How does *play it by ear* differ from *wing it*? | Play it by ear adapts flexibly to unfolding circumstances, while wing it improvises without preparation
-options: Play it by ear adapts flexibly to unfolding circumstances, while wing it improvises without preparation; Play it by ear is only about music; Both mean cancelling plans
+> decide | How does *play it by ear* differ from *wing it*? | You adapt as things unfold, while with wing it you lack preparation
+options: You adapt as things unfold, while with wing it you lack preparation; You prepare everything in detail, while with wing it you adapt as things unfold; You follow a friend’s plan, while with wing it you make your own
 lang: en
 to: en
 rule: *Play it by ear* keeps plans flexible; *wing it* improvises on the spot without preparing.
@@ -668,8 +668,8 @@ near: tipping point = Neutral, analytical term for the moment a system changes d
 ex: The leaky roof and slow replies were bad enough, but losing our spare key was the last straw.
 ex: For her, the third unpaid weekend shift was the final straw.
 > flip | Finding out they’d added another hidden fee was the last straw, so I switched banks. | That final annoyance pushed me past patience into taking action.
-> decide | What must be true before something can be called *the last straw*? | Several smaller frustrations already built up beforehand
-options: Several smaller frustrations already built up beforehand; It is the very first minor mistake; Everyone laughed it off happily
+> decide | What must be true before something can be called *the last straw*? | Several smaller frustrations already built up
+options: Several smaller frustrations already built up; Something terrible must have happened without any warning; Everyone laughed it off happily
 lang: en
 to: en
 rule: *The last straw* is never an isolated mishap; it is the small final push after mounting frustration.

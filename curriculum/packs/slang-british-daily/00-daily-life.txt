@@ -20,7 +20,7 @@ ex: I’m meeting a few mates after work.
 ex: Cheers, mate, you’ve saved me a trip.
 > flip | I’m grabbing lunch with a mate from university. | I am having lunch with a friend from university.
 > decide | A stranger bumps into you and says flatly, ‘Watch it, mate.’ What tone does *mate* carry here? | Cool warning rather than warmth
-options: Cool warning rather than warmth; Deep affection; Formal politeness
+options: Cool warning rather than warmth; Deep affection for an old friend; Formal politeness
 lang: en
 to: en
 rule: *Mate* shifts with tone: warm with friends, coolly distancing when paired with a complaint.
@@ -141,7 +141,7 @@ ex: Could you lend me a fiver until payday?
 ex: Coffee and a pastry came to just under a fiver.
 > flip | I found an old fiver in my winter coat pocket. | I found a five-pound note in my coat pocket.
 > decide | What is the subtle difference between *a fiver* and *five quid*? | A fiver pictures a five-pound note, while five quid is any five pounds
-options: A fiver pictures a five-pound note, while five quid is any five pounds; A fiver means fifty pounds; Five quid is formal legal wording
+options: A fiver pictures a five-pound note, while five quid is any five pounds; A fiver is any five pounds in change, while five quid has to be one banknote; A fiver is used in the North, while five quid belongs to London
 lang: en
 to: en
 rule: Both mean five pounds, though *a fiver* specifically names the note.
@@ -276,7 +276,7 @@ ex: It’s proper cold out there today, take a scarf.
 ex: After a week of sandwiches, I need a proper dinner.
 > flip | That band was proper good live. | That band was genuinely very good live.
 > decide | In ‘It’s proper pouring outside’, what role does *proper* play? | Intensifier meaning ‘really’
-options: Intensifier meaning ‘really’; Adjective meaning ‘polite’; Verb meaning ‘to prepare’
+options: Intensifier meaning ‘really’; Adjective meaning ‘polite and correct’; Verb meaning ‘to prepare’
 lang: en
 to: en
 rule: In UK speech, *proper* intensifies adjectives and verbs much like *really*.
@@ -345,7 +345,7 @@ ex: The weather looks pretty grim for the weekend.
 ex: The canteen coffee was genuinely grim today.
 > flip | It’s been dark and drizzling since noon, proper grim out there. | The weather outside is bleak and miserable.
 > decide | In British conversation, what does ‘The train was a bit grim’ usually mean? | Unpleasant, cramped or dreary
-options: Unpleasant, cramped or dreary; Terrifying and dangerous; Surprisingly fast and empty
+options: Unpleasant, cramped or dreary; Dangerous enough to worry about; Surprisingly fast and empty
 lang: en
 to: en
 rule: Casual British *grim* describes dreary weather, bad food or dismal commutes with dry understatement.
@@ -414,7 +414,7 @@ ex: The team gets on well, there’s always good banter in the kitchen.
 ex: Don’t take it to heart, it’s just a bit of banter.
 > flip | He’s great company, loads of banter without ever being mean. | He is fun to talk to, full of playful teasing without cruelty.
 > decide | What separates genuine *banter* from mockery? | Both sides enjoy the playful back-and-forth
-options: Both sides enjoy the playful back-and-forth; It happens only in formal debates; Only one person is allowed to speak
+options: Both sides enjoy the playful back-and-forth; The jokes are never about the people present; It happens only between close relatives
 lang: en
 to: en
 rule: Real *banter* is mutual, light-hearted teasing rather than one-sided ridicule.
@@ -436,8 +436,8 @@ near: hustle = American-leaning, often implies hard work or a scam.
 ex: Somehow she managed to blag two backstage passes.
 ex: I hadn’t read chapter four, so I had to blag my way through the seminar.
 > flip | He blagged a seat upgrade just by chatting nicely at the desk. | He talked his way into a better seat through charm.
-> decide | Which situation best illustrates *blagging*? | Persuading a venue to let you in free through smooth talk
-options: Persuading a venue to let you in free through smooth talk; Studying all night for an exam; Paying full price online weeks ahead
+> decide | Which situation best illustrates *blagging*? | Charming your way into a sold-out gig for free
+options: Charming your way into a sold-out gig for free; Queuing since early morning for the last cheap ticket; Paying full price online weeks ahead
 lang: en
 to: en
 rule: *Blag* combines quick improvisation with persuasive charm.
@@ -503,8 +503,8 @@ near: fiasco = A complete, embarrassing failure, much stronger than a *kerfuffle
 ex: There was a right kerfuffle at the gate when two people had the same seat number.
 ex: All that kerfuffle over a missing coffee mug.
 > flip | Sorry I’m late, there was a kerfuffle with the train tickets. | Sorry I am late, there was a chaotic fuss over the train tickets.
-> decide | When is *kerfuffle* the right word? | A loud, silly mix-up over seating at a wedding
-options: A loud, silly mix-up over seating at a wedding; A quiet walk through a forest; A major international treaty
+> decide | When is *kerfuffle* the right word? | A silly mix-up over seats at a wedding
+options: A silly mix-up over seats at a wedding; A serious accident that closes the motorway; A quiet walk through a forest
 lang: en
 to: en
 rule: *Kerfuffle* fits a noisy, minor muddle rather than a grave crisis.
@@ -548,7 +548,7 @@ ex: I’m buzzing for the festival this weekend.
 ex: She’s still buzzing after getting the job offer.
 > flip | Everyone in the studio was buzzing after the launch went smoothly. | Everyone felt thrilled and full of energy after the launch.
 > decide | How does *buzzing* differ from *chuffed*? | Buzzing is high-energy excitement, while chuffed is warm, proud pleasure
-options: Buzzing is high-energy excitement, while chuffed is warm, proud pleasure; Buzzing means exhausted; Chuffed means angry
+options: Buzzing is high-energy excitement, while chuffed is warm, proud pleasure; Buzzing is quiet contentment, while chuffed is loud and restless excitement about a plan; Buzzing is about news, while chuffed is about food
 lang: en
 to: en
 rule: *Buzzing* captures electric excitement, whereas *chuffed* is quieter satisfaction.
@@ -570,8 +570,8 @@ near: ripped off = Specifically about being overcharged for money.
 ex: They stitched me up with the Friday night shift again.
 ex: The whole vote felt like a stitch-up from the start.
 > flip | You’ve stitched me up, leaving me to explain the delay to the client! | You put me in an unfair spot by leaving me to explain the delay.
-> decide | If someone calls a contest ‘a complete stitch-up’, what do they mean? | The outcome was rigged or unfairly arranged
-options: The outcome was rigged or unfairly arranged; Everyone sewed their own costumes; The contest ended in a tie
+> decide | If someone calls a contest ‘a complete stitch-up’, what do they mean? | The outcome was unfairly arranged
+options: The outcome was unfairly arranged; The contest was close until the very end; The contest ended in a tie
 lang: en
 to: en
 rule: *Stitch up* means to trap someone unfairly or rig an outcome behind the scenes.
@@ -616,8 +616,8 @@ near: rile up = More American, focused on making someone genuinely angry.
 ex: Relax, I’m only winding you up!
 ex: He gets wound up so easily when his team loses.
 > flip | Don’t listen to him, it’s just a wind-up. | Do not take him seriously, he is only trying to provoke you as a joke.
-> decide | What does ‘Stop winding your brother up’ ask someone to stop doing? | Deliberately teasing him until he loses his temper
-options: Deliberately teasing him until he loses his temper; Helping him pack his bag; Wrapping a scarf around him
+> decide | What does ‘Stop winding your brother up’ ask someone to stop doing? | Teasing him until he loses his temper
+options: Teasing him until he loses his temper; Rushing him when he is trying to get ready; Helping him with his homework
 lang: en
 to: en
 rule: *Wind someone up* means deliberately teasing or irritating them to get a reaction.

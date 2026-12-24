@@ -130,8 +130,8 @@ near: check in = Plain, clear, and avoids any corporate-jargon feel.
 ex: Let’s touch base on Thursday once the numbers are in.
 ex: I just wanted to touch base before I head out on vacation.
 > flip | Can we touch base for five minutes after lunch? | Can we check in briefly for five minutes after lunch?
-> decide | What does *touch base* promise about a conversation? | A short, practical check-in rather than a long meeting
-options: A short, practical check-in rather than a long meeting; A formal disciplinary hearing; A sports practice session
+> decide | What does *touch base* promise about a conversation? | A short, practical check-in
+options: A short, practical check-in; A long meeting with a fixed agenda; A formal complaint
 lang: en
 to: en
 rule: *Touch base* signals a brief alignment check between colleagues.
@@ -154,7 +154,7 @@ ex: Check the reviews first to make sure the seller is legit.
 ex: I’m legit impressed that you built that bookshelf yourself.
 > flip | That’s a legit question, let’s ask the instructor. | That is a genuine, reasonable question.
 > decide | In ‘I legit forgot it was Tuesday’, what does *legit* mean? | Honestly, genuinely
-options: Honestly, genuinely; Legally authorized; Deliberately
+options: Honestly, genuinely; Legally, within the rules; Deliberately
 lang: en
 to: en
 rule: As a casual adverb, *legit* means ‘honestly’ or ‘genuinely’.
@@ -176,8 +176,8 @@ near: awe-inspiring = Preserves the original serious sense of wonder and scale.
 ex: You brought extra snacks? You’re awesome!
 ex: That sounds awesome, count me in for Saturday.
 > flip | Awesome, thanks for sending the link over. | Great, thank you for sending the link.
-> decide | How does everyday American *awesome* compare with British *brilliant*? | Both serve as routine cheerful praise for everyday good news
-options: Both serve as routine cheerful praise for everyday good news; Awesome is strictly formal; Brilliant only means bright light
+> decide | How does everyday American *awesome* compare with British *brilliant*? | Both are routine praise for everyday good news
+options: Both are routine praise for everyday good news; Awesome is for films and music, brilliant only for clever people; Awesome is polite, brilliant is sarcastic
 lang: en
 to: en
 rule: Everyday *awesome* in the US parallels everyday *brilliant* in the UK.
@@ -244,7 +244,7 @@ ex: I’m so psyched for the road trip next month.
 ex: Everyone on the team is psyched about the new studio.
 > flip | We’re super psyched to see you next weekend. | We are really excited to see you next weekend.
 > decide | What is the difference between *psyched* and *psyched out*? | Psyched means excited, while psyched out means rattled or intimidated
-options: Psyched means excited, while psyched out means rattled or intimidated; Both mean exhausted; Psyched means nervous
+options: Psyched means excited, while psyched out means rattled or intimidated; Psyched means nervous, while psyched out means relaxed after a long effort; Psyched is about sport, while psyched out is about exams
 lang: en
 to: en
 rule: Watch the particle: *psyched* (or *psyched up*) is eager excitement, whereas *psyched out* means losing nerve.
@@ -267,7 +267,7 @@ ex: I’m stoked that you got into the master’s program!
 ex: She was super stoked about her first marathon finish.
 > flip | We’re stoked to have you join the band. | We are thrilled to have you join the band.
 > decide | Which mood does *stoked* express? | Warm, upbeat excitement
-options: Warm, upbeat excitement; Mild boredom; Quiet suspicion
+options: Warm, upbeat excitement; Quiet relief after a long worry; Mild boredom
 lang: en
 to: en
 rule: *Stoked* conveys bright, wholehearted enthusiasm.
@@ -290,7 +290,7 @@ ex: I like him, but he’s a little flaky when it comes to weekend plans.
 ex: My internet has been super flaky all afternoon.
 > flip | Don’t count on him for a ride, he’s been pretty flaky lately. | Do not rely on him for a lift, he keeps cancelling plans.
 > decide | How does *flaky* differ from *bail*? | Flaky describes an ongoing habit, while bail is one act of cancelling
-options: Flaky describes an ongoing habit, while bail is one act of cancelling; Flaky is always a compliment; Bail means being punctual
+options: Flaky describes an ongoing habit, while bail is one act of cancelling; Flaky is one cancelled plan, while bail means never keeping any promise at all; Flaky is about objects, while bail is about people
 lang: en
 to: en
 rule: Calling someone *flaky* points to a pattern of unreliability, not just one unavoidable cancellation.
@@ -312,8 +312,8 @@ near: dodgy = British counterpart covering bad food, faulty objects and dishones
 ex: Selling concert tickets at triple price feels pretty shady.
 ex: Something about that contract looked shady from day one.
 > flip | The whole billing setup felt shady, so I cancelled my account. | The billing setup seemed dishonest and untrustworthy.
-> decide | Why does *shady* fit a contract better than a sandwich? | Shady judges honesty or motives, not physical freshness
-options: Shady judges honesty or motives, not physical freshness; Shady only describes sunlight; Shady means too spicy
+> decide | Why does *shady* fit a contract better than a sandwich? | Shady judges honesty, not freshness
+options: Shady judges honesty, not freshness; Shady is only used for written documents; Shady means hard to understand
 lang: en
 to: en
 rule: Use *shady* for dubious motives or dealings; for bad food, British *dodgy* or neutral *off* fits.
@@ -357,8 +357,8 @@ near: crash out = In modern Gen Z US slang means losing control in anger, not sl
 ex: Can I crash on your couch after the late flight?
 ex: I was so tired I crashed at eight thirty with my clothes on.
 > flip | Feel free to crash at our place after the show. | You are welcome to sleep over informally at our home after the show.
-> decide | What does ‘I’m going to crash early tonight’ mean? | Go to sleep early from exhaustion
-options: Go to sleep early from exhaustion; Drive home very fast; Cancel dinner in anger
+> decide | What does ‘I’m going to crash early tonight’ mean? | Go to sleep early, exhausted
+options: Go to sleep early, exhausted; Leave the party without saying goodbye; Drive home very fast
 lang: en
 to: en
 rule: In everyday speech, *crash* means dropping straight into sleep or staying overnight casually.
@@ -402,8 +402,8 @@ near: lose it = Covers anger, tears or uncontrollable laughter.
 ex: Don’t freak out, I have a spare key in my bag.
 ex: Spiders really freak me out.
 > flip | He freaked out when he realized his passport was still at home. | He panicked intensely when he noticed his passport was missing.
-> decide | In ‘That horror movie really freaked me out’, what does *freak out* mean? | Unsettled or scared me strongly
-options: Unsettled or scared me strongly; Made me fall asleep; Taught me something useful
+> decide | In ‘That horror movie really freaked me out’, what does *freak out* mean? | Scared or unsettled me a lot
+options: Scared or unsettled me a lot; Bored me so much that I fell asleep; Made me laugh out loud
 lang: en
 to: en
 rule: Transitive *freak someone out* means to unnerve or frighten them deeply.
@@ -469,8 +469,8 @@ near: estimate = Neutral and appropriate in formal budgets and bids.
 ex: I don’t need the exact total yet, just give me a ballpark figure.
 ex: Their quote wasn’t even in the ballpark of our budget.
 > flip | Could you give us a ballpark number for the printing costs? | Could you give us a rough approximate cost for printing?
-> decide | If someone says your estimate is ‘not even in the ballpark’, what do they mean? | It is wildly far from the real figure
-options: It is wildly far from the real figure; It is exact to the cent; It is ready to sign immediately
+> decide | If someone says your estimate is ‘not even in the ballpark’, what do they mean? | It is far from the real figure
+options: It is far from the real figure; It is close, but not quite exact enough; It is ready to sign
 lang: en
 to: en
 rule: *In the ballpark* means reasonably close; *not even in the ballpark* means way off.
@@ -537,8 +537,8 @@ near: spin = Deliberate political or corporate framing to make something look be
 ex: Everyone talked about that bakery for months, and it really lived up to the hype.
 ex: Good friends hype you up before a scary interview.
 > flip | Honestly, the movie was all hype and no story. | The film had huge publicity, but very little substance.
-> decide | What does it mean to *hype someone up* before a race? | Encourage them enthusiastically to build confidence
-options: Encourage them enthusiastically to build confidence; Tell them to stay quiet; Criticise their training plan
+> decide | What does it mean to *hype someone up* before a race? | Build up their confidence with lots of energy
+options: Build up their confidence with lots of energy; Warn them that the race is harder than they think; Criticise their training plan
 lang: en
 to: en
 rule: *Hype* as a noun can be sceptical (*all hype*), while *hype someone up* is warm encouragement.
@@ -561,7 +561,7 @@ ex: Dibs on the corner desk by the window!
 ex: Sorry, Sam already called dibs on the last slice of pizza.
 > flip | I’m calling dibs on the shower first when we get back from the hike. | I am claiming first turn in the shower when we return.
 > decide | How does *dibs* differ from *call shotgun*? | Dibs claims anything, while call shotgun claims only the front car seat
-options: Dibs claims anything, while call shotgun claims only the front car seat; Dibs is formal legal wording; Call shotgun works for food too
+options: Dibs claims anything, while call shotgun claims only the front car seat; Dibs claims only food and drink, while call shotgun claims any seat in a room; Dibs is said by adults, while call shotgun is for children
 lang: en
 to: en
 rule: *Call dibs on* can claim any seat, snack or turn, whereas *call shotgun* is specifically for the front passenger seat.
@@ -584,7 +584,7 @@ ex: Eighteen dollars for airport parking for an hour is a total rip-off.
 ex: Don’t buy souvenirs right outside the station, they’ll rip you off.
 > flip | That streaming bundle feels like a complete rip-off now. | That subscription bundle feels grossly overpriced.
 > decide | How does *a rip-off* differ from *a lemon*? | A rip-off costs far too much, while a lemon is faulty and keeps breaking
-options: A rip-off costs far too much, while a lemon is faulty and keeps breaking; A rip-off is always broken; A lemon is always expensive
+options: A rip-off costs far too much, while a lemon is faulty and keeps breaking; A rip-off breaks soon after you buy it, while a lemon works well but costs too much; A rip-off is a stolen product, while a lemon is a fake one
 lang: en
 to: en
 rule: *Rip-off* complains about unfair pricing or copying, whereas *lemon* describes a defective purchase.
@@ -653,7 +653,7 @@ ex: Stop goofing off and finish your part of the slides.
 ex: We spent the whole Friday afternoon goofing off in the break room.
 > flip | If we keep goofing off, we’ll never finish packing before dark. | If we keep fooling around and wasting time, we will not finish packing.
 > decide | How does *goof off* differ from *goof around*? | Goof off avoids work, while goof around just means being playful
-options: Goof off avoids work, while goof around just means being playful; Goof off is formal; Both mean working overtime
+options: Goof off avoids work, while goof around just means being playful; Goof off means making a mistake, while goof around means avoiding work; Goof off is British, while goof around is American
 lang: en
 to: en
 rule: *Goof off* specifically implies dodging work or study, while *goof around* is plain silliness.

@@ -20,7 +20,7 @@ ex: Meet outside the cinema at seven? Bet.
 ex: You think you can beat my time? Bet, let’s run it Saturday.
 > flip | Meet at the café at noon? Bet. | Agreed, I will be there at noon.
 > decide | Someone texts ‘Bet’ after you suggest a restaurant time. What do they mean? | Agreed, count me in
-options: Agreed, count me in; I want to gamble money; I cannot attend
+options: Agreed, count me in; I would rather not, but thanks; I want to gamble money
 lang: en
 to: en
 rule: One-word *bet* signals quick casual agreement or accepts a friendly challenge.
@@ -65,8 +65,8 @@ near: petty = Focused on small-minded revenge or nitpicking rather than hurt pri
 ex: He’s still salty about losing that board game last month.
 ex: Don’t get salty just because I picked a faster route.
 > flip | She was a little salty when her team lost the pub quiz by one point. | She felt mildly bitter and annoyed after losing narrowly.
-> decide | When is someone described as *salty*? | When they sulk or sound bitter over a small loss or slight
-options: When they sulk or sound bitter over a small loss or slight; When they are generous with praise; When they have eaten too much sugar
+> decide | When is someone described as *salty*? | When they sulk over a small loss
+options: When they sulk over a small loss; When they are too generous with their praise; When they tell rude jokes
 lang: en
 to: en
 rule: *Salty* teases someone for showing hurt pride or petulant annoyance.
@@ -88,8 +88,8 @@ near: over the top = Understood across every age group with the same meaning.
 ex: Bringing sparklers and a velvet tablecloth to a park lunch is so extra.
 ex: Relax, you’re being extra over a five-minute delay.
 > flip | He showed up to a casual barbecue in a three-piece suit; honestly, so extra. | He was amusingly over the top for a casual event.
-> decide | What does calling a friend ‘so extra’ mean? | They are being dramatic or doing far more than the occasion requires
-options: They are being dramatic or doing far more than the occasion requires; They arrived late; They brought an extra chair for a guest
+> decide | What does calling a friend ‘so extra’ mean? | They are overdoing it for the occasion
+options: They are overdoing it for the occasion; They are a reserve player who rarely gets to join in; They arrived late
 lang: en
 to: en
 rule: Slang *extra* describes exaggerated effort or drama, often with playful affection.
@@ -111,8 +111,8 @@ near: show off = Neutral everyday phrase understood by everyone.
 ex: Leaving your boarding pass in every photo is a pretty obvious flex.
 ex: Sleeping four hours a night is not the flex you think it is.
 > flip | Mentioning your marathon time twice in five minutes is a subtle flex. | Dropping your marathon time into conversation is a quiet way of showing off.
-> decide | What does ‘That’s not a flex’ tell the speaker? | What they are bragging about is nothing to be proud of
-options: What they are bragging about is nothing to be proud of; They need to stretch before exercising; Their claim is completely false
+> decide | What does ‘That’s not a flex’ tell the speaker? | It is nothing to brag about
+options: It is nothing to brag about; It is too good to be true, so prove it; It needs more practice
 lang: en
 to: en
 rule: *Flex* names a boast or display of status; *not a flex* pushes back on bragging about unhealthy or unimpressive habits.
@@ -134,8 +134,8 @@ near: blow off = Cancelling or skipping a single meeting rather than vanishing f
 ex: The company did three interviews and then completely ghosted me.
 ex: It’s kinder to send a short message than to ghost someone.
 > flip | We texted every day for a month, and then he just ghosted me. | He suddenly stopped replying and vanished without explanation.
-> decide | Which situation is genuine *ghosting*? | Vanishing with zero replies after ongoing messages or interviews
-options: Vanishing with zero replies after ongoing messages or interviews; Replying an hour later because you were driving; Sending a polite message to say you are not interested
+> decide | Which situation is genuine *ghosting*? | Never replying again after weeks of messages
+options: Never replying again after weeks of messages; Sending a polite message to say you are not interested; Replying an hour later because you were driving
 lang: en
 to: en
 rule: *Ghosting* means cutting off contact abruptly with no explanation at all.
@@ -203,8 +203,8 @@ near: manipulate = Broader control over someone’s choices or emotions.
 ex: Telling someone a meeting never happened when it’s on the calendar is classic gaslighting.
 ex: People overuse ‘gaslight’ online when they just mean someone disagreed with them.
 > flip | I’m not forgetting things; you’re trying to gaslight me about what you promised. | You are trying to make me doubt my own accurate memory of your promise.
-> decide | What separates real *gaslighting* from an ordinary disagreement? | Deliberately making the other person doubt their own memory or sanity
-options: Deliberately making the other person doubt their own memory or sanity; Having two different opinions about a film; Misremembering a date by accident
+> decide | What separates real *gaslighting* from an ordinary disagreement? | Making someone doubt their own memory
+options: Making someone doubt their own memory; Having two different opinions about the same film; Misremembering a date by accident
 lang: en
 to: en
 rule: Strictly, *gaslighting* is deliberate manipulation of someone’s grasp of reality, not a simple difference of opinion.
@@ -227,7 +227,7 @@ ex: High staff turnover and vague pay bands are major red flags in a job ad.
 ex: Being rude to waiters on a first date is a classic red flag.
 > flip | Refusing to put the rent terms in writing is a huge red flag. | Refusing written terms is a strong warning sign of future trouble.
 > decide | How does *a red flag* differ from *a deal-breaker*? | A red flag is a warning sign, while a deal-breaker immediately ends the arrangement
-options: A red flag is a warning sign, while a deal-breaker immediately ends the arrangement; A red flag is positive; They are opposites of warning
+options: A red flag is a warning sign, while a deal-breaker immediately ends the arrangement; A red flag ends the arrangement at once, while a deal-breaker is only a small sign of trouble ahead; A red flag is about money, while a deal-breaker is about manners
 lang: en
 to: en
 rule: A *red flag* alerts you to potential trouble; a *deal-breaker* is an absolute reason to walk away.
@@ -249,8 +249,8 @@ near: beige flag = Online joke for a harmless, quirky habit that is neither good
 ex: A manager who actually takes time off and tells you not to check email is a huge green flag.
 ex: Remembering how you take your coffee after one visit is such a green flag.
 > flip | Publishing clear salary ranges right in the job post is a major green flag. | Listing clear pay ranges upfront is a reassuring sign of a healthy workplace.
-> decide | Which example best fits *a green flag*? | A landlord who fixes a leaking tap the same afternoon
-options: A landlord who fixes a leaking tap the same afternoon; A landlord who refuses to give receipts; A landlord who paints the hallway beige
+> decide | Which example best fits *a green flag*? | A landlord who fixes a leaking tap the same day
+options: A landlord who fixes a leaking tap the same day; A landlord who asks for the deposit in cash before the visit; A landlord who never answers the phone
 lang: en
 to: en
 rule: *Green flag* highlights a small, concrete sign of trustworthiness or care.
@@ -272,8 +272,8 @@ near: earworm = Specifically a catchy song stuck in your head.
 ex: That ten-second commercial jingle has been living rent free in my head since 2018.
 ex: Why are you still checking his posts? He’s living rent free in your head.
 > flip | That one awkward joke I made in tenth grade still lives rent free in my head. | I still think about that awkward memory far too often.
-> decide | What does ‘That team lives rent free in their heads’ imply? | They obsess over the rival even when the rival is not around
-options: They obsess over the rival even when the rival is not around; The team does not pay stadium rent; They have completely forgotten the rival
+> decide | What does ‘That team lives rent free in their heads’ imply? | They cannot stop thinking about the rival
+options: They cannot stop thinking about the rival; They have forgotten the rival completely by now; They owe the team money
 lang: en
 to: en
 rule: *Live rent free in someone’s head* means occupying their thoughts with zero effort.
@@ -296,7 +296,7 @@ ex: Walking through the snow with headphones on and a warm coffee feels like a m
 ex: Blocking the whole aisle to film a selfie is classic main character syndrome.
 > flip | She walked into the room with full main character energy. | She entered radiating confidence and magnetic presence.
 > decide | How does *main character energy* differ from *main character syndrome*? | Energy praises lively confidence, while syndrome criticises selfish obliviousness
-options: Energy praises lively confidence, while syndrome criticises selfish obliviousness; Both are formal medical terms; Energy is always an insult
+options: Energy praises lively confidence, while syndrome criticises selfish obliviousness; Energy criticises people who talk too much, while syndrome praises people who take the lead; Energy is about actors, while syndrome is about viewers
 lang: en
 to: en
 rule: Pair the noun carefully: *energy* is complimentary, while *syndrome* mocks selfishness.
@@ -318,8 +318,8 @@ near: raise an eyebrow = Slightly older, quieter expression of mild surprise or 
 ex: The whole table gave him the side-eye when he claimed he never checks his phone.
 ex: My dog gave me serious side-eye when I packed my suitcase.
 > flip | She gave the contract a quick side-eye before asking about hidden fees. | She looked at the contract with clear scepticism.
-> decide | What emotion does *the side-eye* communicate? | Quiet scepticism or silent disapproval
-options: Quiet scepticism or silent disapproval; Total agreement; Sleepiness
+> decide | What emotion does *the side-eye* communicate? | Silent doubt or disapproval
+options: Silent doubt or disapproval; Open anger that ends in shouting; Sleepiness
 lang: en
 to: en
 rule: *Side-eye* captures a sideways look of doubt or silent judgement.
@@ -341,8 +341,8 @@ near: gut check = Checking your own instinct about whether a choice feels right.
 ex: The new café plays quiet jazz and has plenty of outlets; it definitely passed the vibe check.
 ex: Quick vibe check before we start: is everyone feeling good about the timeline?
 > flip | Our new flatmate brought biscuits on moving day and immediately passed the vibe check. | Our new flatmate made a great, warm first impression.
-> decide | What does ‘He passed the vibe check’ mean? | His attitude and energy felt welcoming and right for the group
-options: His attitude and energy felt welcoming and right for the group; He passed a written grammar test; He checked the building’s electricity
+> decide | What does ‘He passed the vibe check’ mean? | His attitude felt right for the group
+options: His attitude felt right for the group; His clothes were right for a formal dinner party; His taste in music was old-fashioned
 lang: en
 to: en
 rule: Passing a *vibe check* means matching the warmth, humour or tone of the group effortlessly.
@@ -388,7 +388,7 @@ ex: The exam starts in twenty minutes and I read the wrong chapter; I’m cooked
 ex: Wait, don’t interrupt her idea yet, let her cook.
 > flip | Three trains cancelled in a row? Yeah, we’re cooked. | With three trains cancelled, our schedule is completely doomed.
 > decide | How does ‘I’m cooked’ differ from ‘Let him cook’? | I’m cooked means doomed or finished, while let him cook means let him create something great
-options: I’m cooked means doomed or finished, while let him cook means let him create something great; Both refer to making dinner; Both mean failing badly
+options: I’m cooked means doomed or finished, while let him cook means let him create something great; I’m cooked means I am about to win, while let him cook means he should leave the rest of us alone; Both mean that dinner is almost ready
 lang: en
 to: en
 rule: *Cooked* (adjective) means doomed or burnt out, whereas *let someone cook* praises their creative momentum.
@@ -410,8 +410,8 @@ near: dialled in = Slightly older sports slang for sharp precision and readiness
 ex: Headphones on, phone in another room: I’m completely locked in for the next two hours.
 ex: It’s two weeks before finals, time to lock in.
 > flip | Don’t disturb her right now, she’s totally locked in on her thesis draft. | She is deeply focused and completely absorbed in her draft.
-> decide | What does ‘Time to lock in’ signal before an exam or deadline? | Time to cut distractions and focus intensely
-options: Time to cut distractions and focus intensely; Time to close the building doors; Time to take a long holiday
+> decide | What does ‘Time to lock in’ signal before an exam or deadline? | Time to cut distractions and focus
+options: Time to cut distractions and focus; Time to lock the door and go home for the night; Time to take a long holiday
 lang: en
 to: en
 rule: Slang *lock in* / *locked in* means committing full, unbroken focus to a task.
@@ -479,8 +479,8 @@ near: tease = Broader word for hinting at news ahead of time.
 ex: She soft-launched her new partner with a photo of two pasta bowls and one mysterious watch.
 ex: We’re doing a quiet soft launch of the podcast before telling everyone.
 > flip | Posting a photo of two tickets without tagging anyone is a classic soft launch. | It hints at a new partner subtly without naming or showing them directly.
-> decide | What makes a relationship post a *soft launch* instead of a *hard launch*? | It drops subtle hints rather than showing the person clearly
-options: It drops subtle hints rather than showing the person clearly; It announces a breakup; It is posted only on paper
+> decide | What makes a relationship post a *soft launch* instead of a *hard launch*? | It hints rather than showing the person
+options: It hints rather than showing the person; It is visible only to a few close friends for one day; It announces a breakup
 lang: en
 to: en
 rule: A *soft launch* teases news subtly; a *hard launch* makes it unmistakably official.
@@ -525,8 +525,8 @@ near: binge-watch = Watching many TV episodes in a row, usually for pleasure rat
 ex: Put your phone in the hallway so you don’t doomscroll past midnight.
 ex: I meant to check the weather and ended up doomscrolling for forty minutes.
 > flip | Half an hour of doomscrolling before breakfast ruined my mood. | Compulsively reading bleak news feeds left me anxious.
-> decide | What distinguishes *doomscrolling* from ordinary scrolling? | Compulsively reading alarming or depressing posts even as they make you feel worse
-options: Compulsively reading alarming or depressing posts even as they make you feel worse; Saving recipes for dinner; Shopping slowly for winter boots
+> decide | What distinguishes *doomscrolling* from ordinary scrolling? | Reading on through bad news although it makes you feel worse
+options: Reading on through bad news although it makes you feel worse; Scrolling very fast because you are looking for one particular post; Shopping slowly for winter boots
 lang: en
 to: en
 rule: *Doomscrolling* specifically names anxious, compulsive scrolling through bad news.
@@ -548,8 +548,8 @@ near: niche = Neutral word for something known only to a small group.
 ex: Trying to explain that meme to my parents made me realize how chronically online I am.
 ex: Arguing for three hours about a fictional character’s tax bracket is chronically online behaviour.
 > flip | Nobody outside Twitter cares about this drama; it’s a chronically online take. | That opinion only makes sense if you live inside internet debates.
-> decide | What does calling a joke ‘chronically online’ mean? | You would only understand it if you spend way too much time on social media
-options: You would only understand it if you spend way too much time on social media; Your Wi-Fi router never disconnects; The joke was published in a print newspaper
+> decide | What does calling a joke ‘chronically online’ mean? | Only people who live online would get it
+options: Only people who live online would get it; It has been repeated online so often that nobody laughs; It was first told on the radio
 lang: en
 to: en
 rule: *Chronically online* describes views or references shaped entirely by niche internet culture.
@@ -571,8 +571,8 @@ near: paper trail = Workplace and investigative term for written records.
 ex: He claimed he never agreed to that deadline, so I brought receipts from last Tuesday’s email.
 ex: Don’t make accusations online unless you have the receipts.
 > flip | She kept receipts of every single promise they broke. | She saved screenshots and messages proving every broken promise.
-> decide | In slang, what does ‘She came with receipts’ mean? | She brought saved proof such as screenshots or emails
-options: She brought saved proof such as screenshots or emails; She returned shoes to a shop; She asked to split the restaurant bill
+> decide | In slang, what does ‘She came with receipts’ mean? | She brought saved proof
+options: She brought saved proof; She brought back everything she had bought; She asked to split the bill
 lang: en
 to: en
 rule: Slang *receipts* always means concrete proof that settles a dispute.
@@ -595,7 +595,7 @@ ex: You saw them leaving the restaurant together? Come on, spill the tea!
 ex: I’m just sitting here sipping my tea while they argue in the group chat.
 > flip | Don’t leave me hanging, spill the tea about what happened at the reunion! | Tell me all the juicy gossip from the reunion!
 > decide | What does *tea* stand for in *spill the tea*? | Gossip or the candid truth
-options: Gossip or the candid truth; A hot drink from a kettle; A formal agenda
+options: Gossip or the candid truth; A secret that must never be told; A hot drink
 lang: en
 to: en
 rule: *Tea* means juicy news or candid truth, so *spill the tea* invites someone to share the story.
@@ -640,8 +640,8 @@ near: backlash = Mainstream word for strong public pushback.
 ex: The airline posted a tone-deaf joke about lost bags and got brutally ratioed within ten minutes.
 ex: You know a take is unpopular when even a one-word reply ratios it.
 > flip | He deleted the post after getting ratioed by his own fans. | He deleted the post after critical replies got far more likes than his post.
-> decide | On social media, what does it mean to *get ratioed*? | Replies disagreeing with your post get far more engagement than the post itself
-options: Replies disagreeing with your post get far more engagement than the post itself; Your account is suspended automatically; You split a restaurant bill equally
+> decide | On social media, what does it mean to *get ratioed*? | Replies against your post get more likes than the post
+options: Replies against your post get more likes than the post; Your post gets exactly as many likes as the one before it; Your account is suspended
 lang: en
 to: en
 rule: Online *ratio* measures public pushback via replies outscoring the original post.
@@ -663,8 +663,8 @@ near: freak out = A sudden outward burst of panic rather than an inward loop.
 ex: Take a breath and step away from your inbox before you start spiralling.
 ex: One vague ‘can we talk?’ message made me spiral for twenty minutes.
 > flip | He didn’t reply for an hour and I immediately started spiralling. | I fell into an escalating loop of anxious overthinking.
-> decide | What does ‘Stop spiralling’ gently tell a friend? | Pause the escalating cycle of anxious worst-case thoughts
-options: Pause the escalating cycle of anxious worst-case thoughts; Walk up the staircase slower; Turn down the music volume
+> decide | What does ‘Stop spiralling’ gently tell a friend? | Stop the chain of worst-case thoughts
+options: Stop the chain of worst-case thoughts; Stop talking about other people’s private problems; Stop changing the plan every day
 lang: en
 to: en
 rule: Modern conversational *spiral* describes an anxious chain of worst-case thoughts feeding on itself.
@@ -687,7 +687,7 @@ ex: After a ten-hour shift, all I can handle is twenty minutes of pure brain rot
 ex: That song has three words and a dancing cat; it is peak brain rot.
 > flip | Put the phone down, those clips are giving us both brain rot. | Those mindless short videos are making our brains feel foggy.
 > decide | How does *brain rot* differ from *doomscrolling*? | Brain rot is silly, mindless clips, while doomscrolling is anxious scrolling through bleak news
-options: Brain rot is silly, mindless clips, while doomscrolling is anxious scrolling through bleak news; Both mean studying medicine; Brain rot is formal journalism
+options: Brain rot is silly, mindless clips, while doomscrolling is anxious scrolling through bleak news; Brain rot is serious news about health, while doomscrolling is watching silly clips for hours on end; Brain rot is about reading, while doomscrolling is about music
 lang: en
 to: en
 rule: *Brain rot* jokes about silly, numbing internet clips, whereas *doomscrolling* is driven by anxiety over bad news.

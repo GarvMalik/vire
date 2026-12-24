@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
@@ -407,6 +407,38 @@ describe('R7.4.1 listening distractors', () => {
           }
         }
       }
+    }
+  })
+
+  it('R7.4.1 the dictionary form is not a safe guess on the cards that ask which form is heard', () => {
+    const asked = new Map<string, boolean[]>()
+    for (const pack of ['housing', 'health', 'transport', 'work', 'spoken']) {
+      for (const n of (JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack).notes)
+        for (const c of n.cards) if (c.mode === 'listen' && c.prompt.text === 'Which form do you hear?') asked.set(pack, [...(asked.get(pack) ?? []), c.answer.display === n.lemma])
+    }
+    expect([...asked.values()].flat().length).toBeGreaterThanOrEqual(80)
+    for (const [pack, dictionary] of asked) if (dictionary.length >= 10) expect(dictionary.filter(Boolean).length / dictionary.length, pack).toBeLessThanOrEqual(0.4)
+  })
+
+  it('R7.4.2 no listening card offers two sentences that sound the same', () => {
+    // A command lengthens the next consonant, so `tule tänne` sounds like `tulet tänne`.
+    const heard = (s: string) => s.toLowerCase().replace(/[.,!?]/gu, '').replace(/t (?=t)/gu, ' ')
+    const files = readdirSync('src/content', { recursive: true, encoding: 'utf8' }).filter((f) => /^(?:chapters|packs)\/.+\.json$/u.test(f))
+    expect(files.length).toBeGreaterThan(90)
+    for (const file of files) {
+      for (const n of (JSON.parse(readFileSync(`src/content/${file}`, 'utf8')) as Pack).notes)
+        for (const c of n.cards) if (c.mode === 'listen' && c.prompt.options) expect(new Set(c.prompt.options.map(heard)).size, n.key).toBe(c.prompt.options.length)
+    }
+  })
+
+  it('R7.5.3 the length of an answer does not give it away on the English choice cards', () => {
+    for (const pack of ['slang-british-daily', 'slang-american-daily', 'slang-genz-social', 'idioms-everyday']) {
+      const cards = (JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack).notes.flatMap((n) => n.cards).filter((c) => c.mode === 'decide' && c.prompt.options)
+      const others = (c: (typeof cards)[number]) => (c.prompt.options ?? []).filter((o) => o !== c.answer.display).map((o) => o.length)
+      const longest = cards.filter((c) => c.answer.display.length > Math.max(...others(c))).length
+      const shortest = cards.filter((c) => c.answer.display.length < Math.min(...others(c))).length
+      expect(longest / cards.length, `${pack}, longest`).toBeLessThanOrEqual(0.4)
+      expect(shortest / cards.length, `${pack}, shortest`).toBeLessThanOrEqual(0.4)
     }
   })
 

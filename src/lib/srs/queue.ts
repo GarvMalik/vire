@@ -106,6 +106,8 @@ export function buildQueue(input: QueueInput): Queue {
   const candidates = input.cards.filter((c) => c.stage === 'new' && !graded.has(c.noteId)).sort(byPosition)
   if (input.mixNewPacks) {
     // R7.5.1: take new cards round-robin across started collections within each track, preserving tier order inside each.
+    // The round goes on from pack to pack over the days: the number of cards begun so far says whose turn it is.
+    // Starting at the first pack every day would leave out the packs after the daily limit for good.
     for (const track of ['fi', 'en'] as const) {
       const buckets = new Map<string, QueueCard[]>()
       for (const c of candidates) {
@@ -114,7 +116,9 @@ export function buildQueue(input: QueueInput): Queue {
         if (list) list.push(c)
         else buckets.set(c.collectionId, [c])
       }
-      const queues = [...buckets.values()]
+      const packs = [...buckets.values()]
+      const turn = packs.length === 0 ? 0 : input.cards.filter((c) => c.track === track && c.stage !== 'new').length % packs.length
+      const queues = [...packs.slice(turn), ...packs.slice(0, turn)]
       let progressed = true
       while (room[track] > 0 && progressed) {
         progressed = false
