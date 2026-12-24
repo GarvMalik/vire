@@ -11,7 +11,7 @@ import { Check, TextField } from '../ui/Field'
 import { Skeleton } from '../ui/Loading'
 import { useLoad } from '../useLoad'
 
-export function Profiles({ onChanged }: { onChanged?: () => void }) {
+export function Profiles({ onChanged, showResets = true }: { onChanged?: () => void; showResets?: boolean }) {
   const recovery = useRecovery()
   const { state, retry } = useLoad('profiles', () => profilesApi.listProfiles())
   const [name, setName] = useState('')
@@ -86,7 +86,7 @@ export function Profiles({ onChanged }: { onChanged?: () => void }) {
             ))}
           </ul>
 
-          <form onSubmit={(e) => void create(e)} noValidate className="mt-6 flex flex-col gap-4 border-b border-border pb-6">
+          <form onSubmit={(e) => void create(e)} noValidate className={`mt-6 flex flex-col gap-4 ${showResets ? 'border-b border-border pb-6' : ''}`}>
             <h3 className="type-ui">Create profile</h3>
             <TextField label="Profile name" value={name} onChange={(e) => setName(e.target.value)} autoComplete="off" />
             <Check
@@ -102,20 +102,22 @@ export function Profiles({ onChanged }: { onChanged?: () => void }) {
             </div>
           </form>
 
-          <div className="mt-6 flex flex-col gap-3">
-            <h3 className="type-ui">Study resets</h3>
-            <p className="type-body text-ink-muted">
-              Every reset takes a verified safety snapshot first so you can inspect or restore your earlier state at any time.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Button variant="secondary" aria-disabled={busy !== '' || recovery.active} onClick={() => setDialog({ kind: 'memory-reset' })}>
-                Memory-Only Reset
-              </Button>
-              <Button variant="secondary" aria-disabled={busy !== '' || recovery.active} onClick={() => setDialog({ kind: 'clean-seed' })}>
-                Reset to Clean Seed
-              </Button>
+          {showResets && (
+            <div className="mt-6 flex flex-col gap-3">
+              <h3 className="type-ui">Study resets</h3>
+              <p className="type-body text-ink-muted">
+                Every reset takes a verified safety snapshot first so you can inspect or restore your earlier state at any time.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <Button variant="secondary" aria-disabled={busy !== '' || recovery.active} onClick={() => setDialog({ kind: 'memory-reset' })}>
+                  Memory-Only Reset
+                </Button>
+                <Button variant="secondary" aria-disabled={busy !== '' || recovery.active} onClick={() => setDialog({ kind: 'clean-seed' })}>
+                  Reset to Clean Seed
+                </Button>
+              </div>
             </div>
-          </div>
+          )}
         </>
       )}
 
@@ -293,5 +295,44 @@ function DeleteProfileDialog({
         </Button>
       </div>
     </Dialog>
+  )
+}
+
+/** Standalone Tier 1-2 study reset controls for the collapsed "Reset options" disclosure (R8.3.1). */
+export function ResetOptions({ onChanged }: { onChanged?: () => void }) {
+  const recovery = useRecovery()
+  const [notice, setNotice] = useState('')
+  const [dialog, setDialog] = useState<null | { kind: 'memory-reset' } | { kind: 'clean-seed' }>(null)
+
+  return (
+    <div className="max-w-measure">
+      <p className="type-body text-ink-muted">
+        Every reset takes a verified safety snapshot first so you can inspect or restore your earlier state at any time.
+      </p>
+      <div className="mt-4 flex flex-wrap gap-4">
+        <Button variant="secondary" aria-disabled={recovery.active} onClick={() => setDialog({ kind: 'memory-reset' })}>
+          Memory-Only Reset
+        </Button>
+        <Button variant="secondary" aria-disabled={recovery.active} onClick={() => setDialog({ kind: 'clean-seed' })}>
+          Reset to Clean Seed
+        </Button>
+      </div>
+      <p role="status" className="mt-3 type-data text-ink-muted">
+        {notice}
+      </p>
+      {dialog?.kind === 'memory-reset' && (
+        <MemoryResetDialog
+          onDone={(msg) => {
+            setDialog(null)
+            setNotice(msg)
+            onChanged?.()
+          }}
+          onClose={() => setDialog(null)}
+        />
+      )}
+      {dialog?.kind === 'clean-seed' && (
+        <CleanSeedDialog onDone={() => window.location.reload()} onClose={() => setDialog(null)} />
+      )}
+    </div>
   )
 }

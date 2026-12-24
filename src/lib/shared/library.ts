@@ -82,7 +82,18 @@ export type NoteView = NoteHit & {
   pos: string | null
   origin: 'supplied' | 'user'
   detail: NoteDetail
-  cards: (NoteCard & { id: string; version: number; suspended: boolean; /** Left the course in an update. */ withdrawn: boolean })[]
+  cards: (NoteCard & {
+    id: string
+    version: number
+    suspended: boolean
+    /** Left the course in an update. */
+    withdrawn: boolean
+    state: number
+    /** Days until predicted recall falls to 90% (scheduler.s90); 0 for a new card. */
+    s90Days: number
+    dueAt: number
+    buriedUntilDay: string | null
+  })[]
   collections: { id: string; title: string }[]
   source: string
   licence: string

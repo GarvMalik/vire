@@ -4,6 +4,7 @@ import { expect, test } from './helpers'
 for (const back of ['the browser', 'the link'] as const) {
   test(`REQ-017 going back to the chapters with ${back} finds the one that was open`, async ({ page, course }) => {
     await page.goto(`${course.url}/finnish`)
+    await page.getByRole('button', { name: 'Expand all' }).click()
     const chapter = page.getByRole('link', { name: /^Discourse particles/ })
     await chapter.press('Enter')
     await expect(page.getByRole('heading', { level: 1, name: 'Discourse particles' })).toBeVisible()
@@ -36,6 +37,7 @@ const PACKS = ['English precision, C1 to C2', 'Idioms with places and peoples', 
 
 test('REQ-025 REQ-026 Decks holds the English packs, and Words only Finnish', async ({ page, course }) => {
   await page.goto(`${course.url}/decks`)
+  await page.getByRole('button', { name: 'Expand all' }).click()
   for (const name of PACKS) await expect(page.getByRole('button', { name: new RegExp(`^Show words.*${name}`) })).toBeVisible()
   await page.getByRole('button', { name: /^Show words.*Gen Z slang/ }).press('Enter')
   await expect(page.getByRole('list', { name: 'Gen Z slang' }).getByRole('link')).toHaveCount(12)
@@ -46,12 +48,13 @@ test('REQ-025 REQ-026 Decks holds the English packs, and Words only Finnish', as
   await page.goto(`${course.url}/words`)
   await expect(page.getByRole('button', { name: /^Show words/ }).first()).toBeVisible()
   await expect(page.getByRole('button', { name: /^Show words.*(slang|English)/ })).toHaveCount(0)
+  await page.getByRole('tab', { name: 'All words' }).click()
   await page.getByLabel('Search').fill('gobsmacked')
   await expect(page.getByText('Nothing matches “gobsmacked”.')).toBeVisible()
 })
 
 test('REQ-025 an old address of the English section leads to Decks', async ({ page, course }) => {
-  await page.goto(`${course.url}/decks`)
+  await page.goto(`${course.url}/decks?tab=all`)
   await page.getByRole('list', { name: 'Decks' }).getByRole('link').first().click()
   await expect(page).toHaveURL(/\/decks\/./)
   const item = page.url()

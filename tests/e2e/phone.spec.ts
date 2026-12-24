@@ -45,7 +45,14 @@ test('R7.1.6 on a phone an open pack starts with its first word in view', async 
 
 test('R7.1.6 the packs of Decks stand under their headings, and Words has none', async ({ page, course }) => {
   await gotoReady(page, `${course.url}/decks`)
-  await expect(page.locator('#content h3')).toHaveText(['British slang', 'American slang', 'Gen Z & internet', 'Everyday idioms & reactions', 'Precision & C1 swaps'])
+  await expect(page.locator('#content h3')).toHaveText([
+    /British slang/,
+    /American slang/,
+    /Gen Z & internet/,
+    /Everyday idioms & reactions/,
+    /Precision & C1 swaps/,
+  ])
+  await page.getByRole('button', { name: 'Expand all' }).click()
   await expect(page.getByRole('button', { name: /^Show words/ })).toHaveCount(11)
   await gotoReady(page, `${course.url}/words`)
   await expect(page.getByRole('button', { name: /^Show words/ })).toHaveCount(11)
@@ -57,12 +64,14 @@ test('R7.1.6 Finnish and Today point to the next chapter, and nothing is locked'
     await gotoReady(page, `${course.url}${path}`)
     const line = page.getByText(/^Next chapter:/).locator('..')
     await expect(line).toContainText('A1.1')
-    const name = await line.getByRole('link').innerText()
-    await line.getByRole('link').click()
+    const link = line.getByRole('link').first()
+    const name = await link.innerText()
+    await link.click()
     await expect(page.getByRole('heading', { level: 1 })).toHaveText(name)
   }
   // Any other chapter opens as well, the last one too.
   await gotoReady(page, `${course.url}/finnish`)
+  await page.getByRole('button', { name: 'Expand all' }).click()
   await page.locator('#content li a').last().click()
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
 })
@@ -126,12 +135,12 @@ test('R7.1.6 with doubled text at 320px nothing runs off the side', async ({ pag
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Page.enable')
   await cdp.send('Page.setFontSizes', { fontSizes: { standard: 32 } })
-  for (const path of ['/', '/finnish', '/words', '/decks', '/settings', '/capture']) {
+  for (const path of ['/', '/finnish', '/words', '/decks', '/settings?tab=data', '/capture']) {
     await gotoReady(page, `${course.url}${path}`)
     await expect(page.locator('#content')).not.toBeEmpty()
     if (path === '/decks') await page.getByRole('button', { name: /^Start pack/ }).first().click()
     if (path === '/decks') await expect(page.getByRole('button', { name: /^Stop new cards/ })).toBeVisible()
-    if (path === '/settings') await expect(page.getByRole('link', { name: 'Instructions for an AI' })).toBeVisible()
+    if (path === '/settings?tab=data') await expect(page.getByRole('link', { name: 'Instructions for an AI' })).toBeVisible()
     expect([path, await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)]).toEqual([path, 0])
   }
 })

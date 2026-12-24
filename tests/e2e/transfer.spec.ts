@@ -7,7 +7,7 @@ const importing = (page: Page) => page.getByRole('region', { name: 'Import' })
 const backups = (page: Page) => page.getByRole('region', { name: 'Backups' })
 
 async function chooseFile(page: Page, app: App, name: string, text: string | Buffer) {
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   await page.getByLabel('File to import').setInputFiles({ name, mimeType: 'text/plain', buffer: Buffer.from(text) })
   await expect(importing(page).getByRole('heading', { name: `What ${name} would do` })).toBeFocused()
 }
@@ -49,7 +49,7 @@ test('REQ-014 an export imported into another installation gives the same schedu
   const before = history(app)
   expect(before.logs).toHaveLength(6)
 
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   const { name, text } = await download(page, /Everything/)
   expect(name).toMatch(/^vire-\d{4}-\d\d-\d\d\.json$/)
 
@@ -83,11 +83,11 @@ test('REQ-014 an export imported into another installation gives the same schedu
 
 test('REQ-014 a file that is not whole or not ours is refused and changes nothing', async ({ page, app }) => {
   await openReview(page, app.url)
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   const { text } = await download(page, /Everything/)
   const before = history(app)
   for (const bad of [text.slice(0, text.length / 2), '{"format":"vire"}', '[1,2']) {
-    await page.goto(`${app.url}/settings`)
+    await page.goto(`${app.url}/settings?tab=data`)
     await page.getByLabel('File to import').setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from(bad) })
     await expect(importing(page).getByRole('alert')).not.toBeEmpty()
     await expect(importing(page).getByRole('button', { name: 'Import what is new' })).toHaveCount(0)
@@ -98,7 +98,7 @@ test('REQ-014 a file that is not whole or not ours is refused and changes nothin
 const ANKI = ['#separator:tab', '#html:true', '#columns:Front\tBack', 'majava\t<b>beaver</b>', 'näätä\tpine marten<br>(a mustelid)', 'yksinäinen'].join('\n')
 
 test('REQ-014 the template, filled in, becomes cards with their level, note and both registers', async ({ page, app }) => {
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   expect((await download(page, /Instructions for an AI/)).name).toBe('vire-instructions-for-ai.md')
   const template = await download(page, /Template to fill in/)
   expect(template.name).toBe('vire-words.csv')
@@ -107,7 +107,7 @@ test('REQ-014 the template, filled in, becomes cards with their level, note and 
   await expect(importing(page)).toContainText('Also reads these columns: level, note, example, spoken example, example meaning.')
   await runImport(page)
 
-  await page.goto(`${app.url}/words`)
+  await page.goto(`${app.url}/words?tab=all`)
   await page.getByLabel('Level').selectOption('B1')
   await page.getByRole('searchbox', { name: 'Search' }).fill('viitsiä')
   await page.getByRole('list', { name: 'Words' }).getByRole('link', { name: /viitsiä/ }).first().click()
@@ -146,6 +146,7 @@ test('REQ-014 CSV and Anki text become decks that can be studied, and bad rows a
 
   await page.goto(`${app.url}/words`)
   for (const deck of ['elaimet', 'pohjola']) await expect(page.getByRole('button', { name: new RegExp(`^Show words.*${deck}$`) })).toBeVisible()
+  await page.getByRole('tab', { name: 'All words' }).click()
   await page.getByRole('searchbox', { name: 'Search' }).fill('majava')
   await expect(page.getByRole('list', { name: 'Words' }).getByRole('listitem')).toHaveCount(1)
 
@@ -170,7 +171,7 @@ test('REQ-014 CSV and Anki text become decks that can be studied, and bad rows a
   expect(texts).toEqual(expect.arrayContaining(['majava', 'orava', 'hirvi; iso', 'näätä']))
 
   // Out again: a formula is escaped for a spreadsheet, and Anki's file holds the cards.
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   const out = await download(page, /Cards \(CSV\)/)
   expect(out.text).toContain("'=1+1")
   expect(out.text).not.toMatch(/(^|,|")=1\+1/m)
@@ -184,7 +185,8 @@ test('REQ-020 a backup made and restored from settings: it names the newer revie
   await openReview(page, app.url)
   await reveal(page)
   await gradeSaved(page, '3')
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
+  await page.getByRole('button', { name: /Older file backups/ }).click()
   await backups(page).getByRole('button', { name: 'Make a backup now' }).press('Enter')
   await expect(backups(page).getByText('Backup made.')).toBeVisible()
   const kept = history(app)
@@ -194,7 +196,8 @@ test('REQ-020 a backup made and restored from settings: it names the newer revie
     await gradeSaved(page, key)
   }
 
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
+  await page.getByRole('button', { name: /Older file backups/ }).click()
   const copy = backups(page).getByRole('button', { name: /^Restore the copy.*Made by you$/ })
   await copy.press('Enter')
   const question = page.getByRole('dialog', { name: 'Restore a backup' })
@@ -208,6 +211,7 @@ test('REQ-020 a backup made and restored from settings: it names the newer revie
   const reloaded = page.waitForEvent('load')
   await question.getByRole('button', { name: 'Restore and set aside 2 reviews' }).press('Enter')
   await reloaded
+  await page.getByRole('button', { name: /Older file backups/ }).click()
   await expect(backups(page)).toContainText('Made before a restore, 3 reviews')
   expect(history(app)).toEqual(kept)
   // And study goes on from there.
@@ -220,7 +224,7 @@ test('REQ-020 a backup made and restored from settings: it names the newer revie
 
 test('REQ-014 REQ-6106 B8 a large file that takes a while to read is waited for', async ({ page, app }) => {
   await page.clock.install()
-  await gotoReady(page, `${app.url}/settings`)
+  await gotoReady(page, `${app.url}/settings?tab=data`)
   let send = () => {}
   const held = new Promise<void>((done) => (send = done))
   let asked = 0

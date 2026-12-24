@@ -59,7 +59,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
     expect(logs(app.dir).length).toBeGreaterThan(5)
 
     // Search by a form that is not in the text.
-    await page.goto(`${app.url}/words`)
+    await page.goto(`${app.url}/words?tab=all`)
     const lemma = query<{ lemma: string }>(app.dir, "SELECT lemma FROM notes WHERE track = 'fi' ORDER BY id LIMIT 1")[0]?.lemma ?? ''
     await page.getByRole('searchbox', { name: 'Search' }).fill(lemma)
     await expect(page.getByRole('list', { name: 'Words' }).getByRole('link').first()).toBeVisible()

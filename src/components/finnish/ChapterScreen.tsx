@@ -9,7 +9,7 @@ import { Registers } from '../Registers'
 import { Forms, Gloss } from '../review/Forms'
 import { Back } from '../shell/Back'
 import { useSettings } from '../shell/settings'
-import { Button } from '../ui/Button'
+import { BUTTON, Button } from '../ui/Button'
 import { Failed } from '../ui/Failed'
 import { Skeleton } from '../ui/Loading'
 import { useLoad, useTitle } from '../useLoad'
@@ -236,10 +236,12 @@ function ExampleRow({ example }: { example: Example }) {
   )
 }
 
-/** "Start this chapter" or "Stop new cards" (REQ-024). */
+/** Practice-Just-This (R8.3.4) plus "Start this chapter" / "Stop new cards" (REQ-024). */
 function Start({ view, onChange }: { view: ChapterView; onChange: (view: ChapterView) => void }) {
   const [busy, setBusy] = useState(false)
   const [said, setSaid] = useState('')
+  const [batch, setBatch] = useState(10)
+  const caughtUp = view.total > 0 && view.settled >= view.total
   const toggle = async () => {
     if (busy) return
     setBusy(true)
@@ -256,7 +258,41 @@ function Start({ view, onChange }: { view: ChapterView; onChange: (view: Chapter
         <span>{settledWords(view)}</span>
         {view.started && <span className="text-ink">started</span>}
       </p>
-      <Button variant={view.started ? 'secondary' : 'primary'} aria-disabled={busy} onClick={() => void toggle()}>
+      {view.total > 0 && (
+        <div className="mb-3 flex flex-col items-start gap-2">
+          <Link
+            to="/review"
+            search={
+              caughtUp
+                ? { collection: view.id, mode: 'cram', preset: 'all' }
+                : { collection: view.id, mode: 'scheduled', maxNew: batch }
+            }
+            className={BUTTON.primary}
+          >
+            Practise this chapter
+          </Link>
+          {!caughtUp && (
+            <div role="group" aria-label="New cards per session" className="flex items-center gap-2 type-data text-ink-muted">
+              <span>New batch:</span>
+              {([5, 10, 20] as const).map((n) => (
+                <button
+                  key={n}
+                  type="button"
+                  aria-pressed={batch === n}
+                  onClick={() => setBatch(n)}
+                  className={`min-h-target min-w-target px-2 type-data ${batch === n ? 'text-ink underline underline-offset-4' : 'text-ink-muted pointer-fine:hover:text-ink'}`}
+                >
+                  {n}
+                </button>
+              ))}
+            </div>
+          )}
+          <Link to="/review" search={{ collection: view.id, mode: 'cram', preset: 'all' }} className={BUTTON.quiet}>
+            Drill all (no schedule change)
+          </Link>
+        </div>
+      )}
+      <Button variant={view.total > 0 ? 'secondary' : view.started ? 'secondary' : 'primary'} aria-disabled={busy} onClick={() => void toggle()}>
         {view.started ? 'Stop new cards' : 'Start this chapter'}
       </Button>
       <p role="status" className="mt-2 type-data text-ink-muted">

@@ -32,7 +32,7 @@ test('REQ-027 what was studied last comes first, with the day', async ({ page, l
   await expect(page.locator('#content li a').first()).toContainText(/seen (today|yesterday|\d+ days ago)/)
   await clean(page, 'chapters by when they were seen')
 
-  await gotoReady(page, `${lived.url}/words`)
+  await gotoReady(page, `${lived.url}/words?tab=all`)
   await page.getByLabel('Order').selectOption('Recently seen')
   const list = page.getByRole('list', { name: 'Words' })
   await expect(list.getByRole('link').first()).toContainText(/seen (today|yesterday|\d+ days ago)/)
@@ -40,7 +40,7 @@ test('REQ-027 what was studied last comes first, with the day', async ({ page, l
 })
 
 test('REQ-027 filters work with search, a pack and the pages of the list', async ({ page, course }) => {
-  await gotoReady(page, `${course.url}/words`)
+  await gotoReady(page, `${course.url}/words?tab=all`)
   const status = page.locator('#content p[role=status]')
   // The first request of a new app loads the whole course.
   await expect(status).toContainText('1 to 50 of', { timeout: 20_000 })
@@ -53,13 +53,15 @@ test('REQ-027 filters work with search, a pack and the pages of the list', async
   await expect(status).toHaveText(/^\d+ items?$/)
   await page.getByLabel('Progress').selectOption('Settled')
   await expect(status).toHaveText('Nothing matches “talo” with these filters.')
+  await page.getByRole('tab', { name: /^Packs/ }).click()
   await page.getByRole('button', { name: /^Show words.*Core vocabulary/ }).click()
   await expect(page.getByLabel('Level')).toHaveValue('')
   await page.getByRole('button', { name: 'Back to packs' }).click()
+  await page.getByRole('tab', { name: 'All words' }).click()
   await expect(status).toHaveText(all)
   await page.getByLabel('Order').selectOption('Recently seen')
   await expect(page.getByRole('list', { name: 'Words' }).getByRole('link').first()).toContainText('not seen yet')
-  await gotoReady(page, `${course.url}/decks`)
+  await gotoReady(page, `${course.url}/decks?tab=all`)
   await page.getByLabel('Level').selectOption('C2')
   await expect(page.getByRole('list', { name: 'Decks' }).getByRole('link').first()).toContainText('C2')
 })
@@ -72,6 +74,7 @@ test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page
   // The introduction comes with the pack.
   await expect(page.getByText('Slang you will hear every day in Britain')).toBeVisible()
   const list = page.getByRole('list', { name: 'British slang' })
+  await page.getByRole('button', { name: /^More filters/ }).click()
   await page.getByLabel('Rudeness').selectOption('Safe at work')
   await expect(status).toHaveText('10 items')
   await expect(list.getByRole('link', { name: /gutted/ })).toBeVisible()
@@ -80,20 +83,22 @@ test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page
   await expect(status).toHaveText('1 item')
   await page.getByRole('button', { name: 'Show all' }).click()
   await page.getByRole('button', { name: 'Back to packs' }).click()
+  await page.getByRole('tab', { name: 'All items' }).click()
   await page.getByLabel('Region').selectOption('Australian')
   await expect(status).toHaveText('2 items')
   await clean(page, 'decks by region')
 
   await page.getByRole('link', { name: /arvo/ }).click()
-  await expect(page.getByText('How common: Very common')).toBeVisible()
-  await expect(page.getByText('In use: Here to stay (checked December 2026)')).toBeVisible()
+  await expect(page.getByText('Very common')).toBeVisible()
+  await expect(page.getByText('Here to stay (checked December 2026)')).toBeVisible()
   // Words is for Finnish, which has no such fields.
-  await gotoReady(page, `${course.url}/words`)
+  await gotoReady(page, `${course.url}/words?tab=all`)
   await expect(page.getByLabel('Region')).toHaveCount(0)
 })
 
 test('R7.5.1 R7.5.2 Batch 1 sub-packs appear under their Decks groups and mix-new-packs saves in Settings', async ({ page, course }) => {
   await gotoReady(page, `${course.url}/decks`)
+  await page.getByRole('button', { name: 'Expand all' }).click()
   for (const title of ['Daily life and moods', 'Plans and reactions', 'Social and online', 'Everyday idioms and reactions']) {
     await expect(page.getByRole('button', { name: new RegExp(`^Show words.*${title}`) })).toBeVisible()
   }
@@ -111,7 +116,7 @@ test('R7.5.1 R7.5.2 Batch 1 sub-packs appear under their Decks groups and mix-ne
 })
 
 test('R7.2.4 lists what nobody has read apart from what is in doubt', async ({ page, course }) => {
-  await gotoReady(page, `${course.url}/words`)
+  await gotoReady(page, `${course.url}/words?tab=all`)
   const status = page.locator('#content p[role=status]')
   await expect(status).toContainText('1 to 50 of', { timeout: 20_000 })
   const reading = page.getByLabel('Reading')
@@ -126,7 +131,7 @@ test('R7.2.4 lists what nobody has read apart from what is in doubt', async ({ p
   for (const text of await list.allInnerTexts()) expect(text).toContain('in doubt')
   await clean(page, 'words in doubt')
   // The page of doubtful items holds the same ones, and none of the many that only wait for a reader.
-  await page.getByRole('link', { name: 'Doubtful items' }).click()
+  await page.getByRole('link', { name: /^Doubtful items/ }).click()
   await expect(page.getByRole('heading', { name: 'The author was not sure' })).toBeVisible()
   await expect(page.locator('#content li')).toHaveCount(inDoubt)
   expect(inDoubt).toBeLessThan(30)
@@ -144,7 +149,7 @@ test('REQ-027 QA5-19 a list that got shorter through study does not come back em
   const flip = (c: Card) => c.mode === 'flip'
   const app = await part({ items: Array.from({ length: 52 }, () => ({ find: (n: { key: string; cards: Card[] }) => n.key.startsWith('fi.') && n.cards.some(flip), cards: flip })) })
   start(app, PICKED)
-  await gotoReady(page, `${app.url}/words`)
+  await gotoReady(page, `${app.url}/words?tab=all`)
   const status = page.locator('#content p[role=status]')
   await page.getByLabel('Progress').selectOption('Not seen yet')
   await expect(status).toHaveText('1 to 50 of 52')
@@ -166,7 +171,7 @@ test('REQ-027 QA5-19 a list that got shorter through study does not come back em
 })
 
 test('REQ-027 a slow answer to an earlier filter does not replace the list of the later one', async ({ page, course }) => {
-  await gotoReady(page, `${course.url}/words`)
+  await gotoReady(page, `${course.url}/words?tab=all`)
   const status = page.locator('#content p[role=status]')
   await expect(status).toContainText('1 to 50 of', { timeout: 20_000 })
   let arrive = () => {}
@@ -191,7 +196,7 @@ test('REQ-027 a slow answer to an earlier filter does not replace the list of th
 })
 
 test('REQ-027 QA5-20 QA5-25 "Show all" leaves focus on the filters, and a search says how it is ordered', async ({ page, course }) => {
-  await gotoReady(page, `${course.url}/words`)
+  await gotoReady(page, `${course.url}/words?tab=all`)
   await expect(page.locator('#content p[role=status]')).toContainText('1 to 50 of', { timeout: 20_000 })
   await page.getByLabel('Level').selectOption('B1')
   await page.getByRole('button', { name: 'Show all' }).press('Enter')
@@ -227,13 +232,13 @@ for (const [width, px] of [[320, 16], [390, 32]] as const)
     const cdp = await page.context().newCDPSession(page)
     await cdp.send('Page.enable')
     await cdp.send('Page.setFontSizes', { fontSizes: { standard: px } })
-    await gotoReady(page, `${lived.url}/words`)
+    await gotoReady(page, `${lived.url}/words?tab=all`)
     const row = page.getByRole('list', { name: 'Words' }).getByRole('link').first()
     await row.click()
     await page.getByRole('button', { name: /^Mark as doubtful/ }).click()
     if (await page.getByRole('button', { name: 'Mark it' }).isVisible()) await page.getByRole('button', { name: 'Mark it' }).click()
     await expect(page.getByText('Marked as doubtful.')).toBeAttached()
-    await gotoReady(page, `${lived.url}/words`)
+    await gotoReady(page, `${lived.url}/words?tab=all`)
     await page.getByRole('button', { name: 'Filters' }).click()
     await page.getByLabel('Order').selectOption('Recently seen')
     await expect(row).toContainText('seen')
@@ -249,7 +254,8 @@ for (const [width, px] of [[320, 16], [390, 32]] as const)
     })
     expect(covered).toEqual([])
     // Whatever is chosen, in every drop-down of Decks, which has the most.
-    await gotoReady(page, `${lived.url}/decks`)
+    await gotoReady(page, `${lived.url}/decks?tab=all`)
     await page.getByRole('button', { name: 'Filters' }).click()
+    await page.getByRole('button', { name: /^More filters/ }).click()
     expect(await cutChoices(page)).toEqual([])
   })

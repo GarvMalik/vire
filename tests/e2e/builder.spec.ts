@@ -15,6 +15,9 @@ const answer = (page: Page) => builder(page).getByRole('group', { name: /The ans
 
 async function open(page: Page, app: App, title: string) {
   await gotoReady(page, `${app.url}/finnish`)
+  await expect(page.locator('h2 button[aria-expanded]').first()).toBeVisible()
+  const expandAll = page.getByRole('button', { name: 'Expand all' })
+  if (await expandAll.isVisible()) await expandAll.click()
   await page.getByRole('link', { name: title }).first().click()
   await expect(builder(page)).toBeVisible()
 }

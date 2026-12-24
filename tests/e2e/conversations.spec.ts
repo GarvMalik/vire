@@ -57,7 +57,7 @@ test('REQ-034 the turns so far can be read, heard and switched, and nothing of t
 
 test('REQ-034 the page of a conversation shows all of it, and finds it by a word that is said in it', async ({ page, part }) => {
   const app = await part(CAFE)
-  await gotoReady(page, `${app.url}/words`)
+  await gotoReady(page, `${app.url}/words?tab=all`)
   await page.getByRole('searchbox').fill('korvapuusti')
   await expect(page.getByRole('link', { name: /koira|kissa/ })).toHaveCount(0)
   await page.getByRole('link', { name: /kahvilassa/ }).first().click()

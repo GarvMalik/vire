@@ -126,10 +126,12 @@ for (const [width, height] of [[1440, 900], [390, 844], [320, 568], [720, 450]] 
         stops.push(now)
       }
       bad.push(...stops.filter((s) => !s.seen).map((s) => `${path}: out of sight: ${s.what}`), ...stops.filter((s) => !s.ring).map((s) => `${path}: no mark: ${s.what}`))
-      // A group of radio buttons is one stop.
+      // A group of radio buttons or a WAI-ARIA tablist is one Tab stop (arrow keys move inside).
       const radios = await page.locator('input[type=radio]:visible').count()
       const groups = await page.locator('input[type=radio]:visible').evaluateAll((list) => new Set(list.map((e) => (e as HTMLInputElement).name)).size)
-      expect.soft(stops.length, `${path}: stops, of ${all} controls`).toBeGreaterThanOrEqual(all - radios + groups)
+      const tabs = await page.locator('[role="tab"]:visible').count()
+      const tablists = await page.locator('[role="tablist"]:visible').count()
+      expect.soft(stops.length, `${path}: stops, of ${all} controls`).toBeGreaterThanOrEqual(all - radios + groups - tabs + tablists)
     }
     expect(bad).toEqual([])
     await context.close()
@@ -176,7 +178,8 @@ for (const [width, height] of [[1440, 900], [390, 844]] as const)
     await page.keyboard.press('Enter')
     await expect(page.getByRole('heading', { level: 1, name: 'Oma luku' })).toBeVisible()
     for (const name of ['Add or take out items', 'Contrast sets']) await layer(page, page.getByRole('button', { name }), () => page.keyboard.press('Enter'), page.getByRole('dialog'), name)
-    await go('/settings')
+    await go('/settings?tab=data')
+    await page.getByRole('button', { name: /Older file backups/ }).click()
     const restore = page.getByRole('button', { name: /^Restore the copy/ }).first()
     await layer(page, restore, () => page.keyboard.press('Enter'), page.getByRole('dialog', { name: 'Restore a backup' }), 'restore')
     await context.close()

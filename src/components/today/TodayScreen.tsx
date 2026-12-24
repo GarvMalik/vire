@@ -75,7 +75,7 @@ export function TodayScreen() {
 /** Not needed for study, so a failure to read it is not worth a message here. */
 function SuggestedChapter() {
   const { state } = useLoad('collections', () => libraryApi.listCollections(), true)
-  return state.status === 'ready' ? <NextChapter collections={state.data} className="mt-4" /> : null
+  return state.status === 'ready' ? <NextChapter collections={state.data} className="mt-4" showPractise /> : null
 }
 
 function Ready({ today, now }: { today: TodayView; now: number }) {
@@ -131,7 +131,7 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
         )}
         <Link to="/finnish" className={nothingStarted ? BUTTON.primary : BUTTON.quiet}>
           <BookText size={18} strokeWidth={1.5} aria-hidden="true" />
-          {nothingStarted ? 'Choose a chapter' : 'Practise a chapter'}
+          {nothingStarted ? 'Choose a chapter' : 'Browse chapters'}
         </Link>
         <Link to="/capture" className={BUTTON.quiet}>
           <Plus size={18} strokeWidth={1.5} aria-hidden="true" />

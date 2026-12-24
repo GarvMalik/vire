@@ -5,7 +5,10 @@ import { STUDY_MODES, type Register, type Track, type Turn } from '~/lib/shared/
 import type { NoteCard, NoteDetail } from '~/lib/shared/content'
 import type { NoteView } from '~/lib/shared/library'
 import { Accent, PlayButtons, PlayerProvider } from '../audio/Play'
+import { studyDayOf } from '~/lib/shared/day'
 import { BringBack } from '../BringBack'
+import { studyApi } from '../study-client'
+import { whenAt } from '../review/format'
 import { call } from '../call'
 import { libraryApi } from '../library-client'
 import { Registers } from '../Registers'
@@ -122,14 +125,20 @@ function Detail({ detail, lang, lemma, play }: { detail: NoteDetail; lang: Track
         </p>
       )}
       {detail.dialogue && <Conversation turns={detail.dialogue} />}
-      {facts.map(
-        ([label, value]) =>
-          value && (
-            <p key={label} className="mt-2 type-body">
-              <span className="text-ink-muted">{label}: </span>
-              <Forms text={value} lang={lang} />
-            </p>
-          ),
+      {facts.some(([, value]) => Boolean(value)) && (
+        <dl className="mt-4 grid max-w-measure grid-cols-answer items-baseline gap-x-6 gap-y-2 border-t border-border pt-3">
+          {facts.map(
+            ([label, value]) =>
+              value && (
+                <div key={label} className="contents">
+                  <dt className="type-data text-ink-muted">{label}</dt>
+                  <dd className="type-body">
+                    <Forms text={value} lang={lang} />
+                  </dd>
+                </div>
+              ),
+          )}
+        </dl>
       )}
       {detail.forms.length > 0 && (
         <dl className="mt-4 grid grid-cols-answer items-baseline gap-x-6">
@@ -263,6 +272,19 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
         })
       : null
 
+  const [now] = useState(() => Date.now())
+  const today = studyDayOf(now)
+  const firstCollectionId = note.collections[0]?.id ?? null
+  const hasActiveCards = note.cards.some((c) => !c.suspended && !c.withdrawn)
+
+  async function burySingleCard(cardId: string, index: number) {
+    setActionError('')
+    const result = await call(() => studyApi.buryCard({ data: { cardId, days: 1, siblings: false } }))
+    if (!result.ok) return setActionError(result.error.message)
+    setNotice(`Card ${index + 1} buried until ${result.data.buriedUntilDay}.`)
+    onEdited()
+  }
+
   async function removeNote() {
     setActionError('')
     const result = await call(() => libraryApi.deleteNote({ data: { id: note.id } }))
@@ -322,8 +344,17 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
       {/* With a newer version waiting, "Yours" above already shows this. */}
       {!note.update && <Detail detail={note.detail} lang={note.track} lemma={note.lemma} play />}
 
-      {/* What the item says comes first, and what can be done with it after (R7.1.6). */}
+      {/* What the item says comes first, and what can be done with it after (R7.1.6, R8.3.5). */}
       <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+        {firstCollectionId && hasActiveCards && (
+          <Link
+            to="/review"
+            search={{ collection: firstCollectionId, mode: 'cram', preset: 'all', note: note.id }}
+            className="inline-flex min-h-target items-center type-ui text-fjord underline underline-offset-4"
+          >
+            Practise this item
+          </Link>
+        )}
         <Doubt noteId={note.id} note={note} onSaved={onChange} />
         <Button variant="secondary" onClick={() => setEditingNote(true)}>
           Edit item
@@ -366,6 +397,11 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
           {note.cards.map((card, i) => (
             <li key={card.id} tabIndex={-1} data-quiet-focus data-card={card.id} className="border-b border-border py-3">
               <CardText card={card} lang={note.track} />
+              {!card.withdrawn && !card.suspended && (
+                <p className="mt-1 type-data text-ink-muted">
+                  {cardScheduleText(card, now, today)}
+                </p>
+              )}
               {card.withdrawn && <p className="type-data text-ink-muted">No longer part of the course: not reviewed.</p>}
               {card.suspended && !card.withdrawn && (
                 <div className="my-2">
@@ -386,6 +422,11 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
                 <Button className="-ml-2" onClick={() => setEditing(card)}>
                   Edit<span className="sr-only"> card {i + 1}</span>
                 </Button>
+                {!card.withdrawn && !card.suspended && (!card.buriedUntilDay || card.buriedUntilDay <= today) && (
+                  <Button onClick={() => void burySingleCard(card.id, i)}>
+                    Bury until tomorrow<span className="sr-only"> card {i + 1}</span>
+                  </Button>
+                )}
                 <Button onClick={() => void removeCard(card.id, i)}>
                   Delete<span className="sr-only"> card {i + 1}</span>
                 </Button>
@@ -428,6 +469,17 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
       {addingCard && <AddCardDialog note={note} onClose={() => setAddingCard(false)} onSaved={onChange} />}
     </>
   )
+}
+
+/** Plain-English memory strength (S90) and next review line for one card (R8.3.5). */
+function cardScheduleText(card: NoteView['cards'][number], now: number, today: string): string {
+  const snooze = card.buriedUntilDay && card.buriedUntilDay > today ? ` · Buried until ${card.buriedUntilDay}` : ''
+  if (card.state === 0) return `New card${snooze}`
+  if (card.state === 1 || card.state === 3) return `In learning · next ready ${whenAt(card.dueAt, now)}${snooze}`
+  const days = Math.max(1, Math.round(card.s90Days))
+  const recall = days === 1 ? '90% recall for about 1 day' : `90% recall for about ${days} days`
+  const due = card.dueAt <= now ? 'due now' : `next ready ${whenAt(card.dueAt, now)}`
+  return `${recall} · ${due}${snooze}`
 }
 
 /** An item both edited and updated: the two versions, and the choice (REQ-012). */

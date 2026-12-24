@@ -86,7 +86,7 @@ test('REQ-028 a phone signs in, studies and signs out, and nothing is answered b
     await device.getByRole('group', { name: 'How well did you remember it?' }).getByRole('button', { name: /Good/ }).click()
     await expect(device.getByRole('button', { name: /^Undo/ })).toBeVisible()
 
-    await gotoReady(device, `${site}/settings`)
+    await gotoReady(device, `${site}/settings?tab=devices`)
     const devices = device.getByRole('region', { name: 'Other devices' })
     await expect(devices).toContainText('Only this device is signed in.')
     await clean(device, 'settings with other devices')
@@ -101,8 +101,10 @@ test('REQ-028 a phone signs in, studies and signs out, and nothing is answered b
 })
 
 test('REQ-028 the Mac signs in too, an ended session says so, and off means off', async ({ app, page }) => {
-  await gotoReady(page, `${app.url}/settings`)
+  await gotoReady(page, `${app.url}/settings?tab=devices`)
   await expect(page.getByRole('region', { name: 'Other devices' })).toContainText('Off. Only this Mac can open Vire.')
+  await page.getByRole('tab', { name: 'Study' }).click()
+  await expect(page.getByRole('button', { name: 'Save settings' })).toBeVisible()
   phone(app, ['on', HOST], `${PASSWORD}\n${PASSWORD}\n`)
   // The page was open already: what it asks for now is refused, and it says why.
   await page.getByRole('button', { name: 'Save settings' }).click()
@@ -122,6 +124,8 @@ test('REQ-028 the Mac signs in too, an ended session says so, and off means off'
   await expect(page.getByText('You are signed out. Try again to sign in.')).toHaveCount(0)
 
   // A download says why it does not come, and comes after signing in.
+  await page.getByRole('tab', { name: 'Data & recovery' }).click()
+  await expect(page.getByRole('link', { name: 'Everything (JSON)' })).toBeVisible()
   for (const [link, ending] of [['Everything (JSON)', /\.json$/], ['Template to fill in', /\.csv$/]] as const) {
     phone(app, ['sign-out'])
     await page.getByRole('link', { name: link }).click()

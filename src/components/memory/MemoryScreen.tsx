@@ -25,7 +25,7 @@ export function MemoryScreen() {
     <Page
       title="Memory"
       aside={
-        <Link to="/settings" hash="memory-settings" className={LINK}>
+        <Link to="/settings" search={{ tab: 'memory' }} className={LINK}>
           Memory settings
         </Link>
       }
@@ -172,11 +172,20 @@ function Weakest({ rows }: { rows: MemoryStats['weakest'] }) {
                   {row.title}
                 </Link>
               )}
-              {row.setId !== null && (
-                <Link to="/review" search={{ drill: row.setId }} className={LINK}>
-                  Practise contrast<span className="sr-only">: {row.title}</span>
+              <div className="flex flex-wrap gap-x-4">
+                <Link
+                  to="/review"
+                  search={{ collection: row.collectionId, mode: 'cram', preset: 'shakiest' }}
+                  className={LINK}
+                >
+                  Practise weak cards<span className="sr-only">: {row.title}</span>
                 </Link>
-              )}
+                {row.setId !== null && (
+                  <Link to="/review" search={{ drill: row.setId }} className={LINK}>
+                    Practise contrast<span className="sr-only">: {row.title}</span>
+                  </Link>
+                )}
+              </div>
             </th>
             <td className="py-2 pl-3 text-right type-data">{count(row.lapses)}</td>
             <td className="py-2 pl-3 text-right type-data">{count(row.reviews)}</td>

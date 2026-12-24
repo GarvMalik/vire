@@ -2,7 +2,7 @@ import { useBlocker } from '@tanstack/react-router'
 import { useCallback, useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
 import type { AppError } from '~/lib/shared/result'
 import type { Grade } from '~/lib/shared/scheduling'
-import type { AnswerCheck, GradeInput, StudyCard } from '~/lib/shared/study'
+import type { AnswerCheck, CramPreset, GradeInput, PracticeMode, StudyCard } from '~/lib/shared/study'
 import { call } from '../call'
 import { memoryApi } from '../memory-client'
 import { studyApi } from '../study-client'
@@ -14,8 +14,38 @@ const unsure = (error: AppError) => error.code === 'unavailable' || error.code =
 /** The panel that was open when the reader went to the rule, so that the way back leads to the same card (R7.3.4). */
 let parked: Ready | null = null
 
-/** `drill`: the confusion set of a contrast drill. Null for the day's session. */
-export function useReview(drill: string | null = null) {
+export type ReviewScope =
+  | { kind: 'today' }
+  | { kind: 'contrast'; setId: string }
+  | {
+      kind: 'scoped'
+      collectionId: string
+      practiceMode: PracticeMode
+      preset?: CramPreset
+      sectionIndex?: number | null
+      maxNew?: number | null
+      noteId?: string | null
+    }
+
+function startScope(scope: ReviewScope) {
+  if (scope.kind === 'contrast') return studyApi.startContrast({ data: { setId: scope.setId } })
+  if (scope.kind === 'scoped') {
+    return studyApi.startScopedSession({
+      data: {
+        collectionId: scope.collectionId,
+        practiceMode: scope.practiceMode,
+        ...(scope.preset ? { preset: scope.preset } : {}),
+        ...(scope.sectionIndex !== undefined ? { sectionIndex: scope.sectionIndex } : {}),
+        ...(scope.maxNew !== undefined ? { maxNew: scope.maxNew } : {}),
+        ...(scope.noteId !== undefined ? { noteId: scope.noteId } : {}),
+      },
+    })
+  }
+  return studyApi.startSession()
+}
+
+/** Runs Today's session, a contrast drill, or a scoped single-chapter/pack session (R8.2.2, R8.2.3, R8.3.4). */
+export function useReview(scope: ReviewScope = { kind: 'today' }) {
   const [state, dispatch] = useReducer(reduce, initialState)
   const latest = useRef<ReviewState>(state)
   const shownAt = useRef(0)
@@ -32,8 +62,11 @@ export function useReview(drill: string | null = null) {
     shownAt.current = performance.now()
   }, [turn])
 
+  const scopeKey = JSON.stringify(scope)
+  const scopeRef = useRef(scope)
+  scopeRef.current = scope
   const load = useCallback(async (notice?: Notice) => {
-    const result = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
+    const result = await call(() => startScope(scopeRef.current))
     const kept = parked
     if (result.ok && !notice && kept?.card && canResume(kept, result.data)) {
       // It may have been edited, suspended or deleted on the page of the rule, or in another tab.
@@ -43,7 +76,7 @@ export function useReview(drill: string | null = null) {
     }
     else if (result.ok) dispatch(notice ? { type: 'loaded', view: result.data, notice } : { type: 'loaded', view: result.data })
     else dispatch({ type: 'loadFailed', error: result.error })
-  }, [drill])
+  }, [scopeKey])
 
   useEffect(() => {
     void load()
@@ -188,7 +221,7 @@ export function useReview(drill: string | null = null) {
     } else if (step.kind === 'suspend') {
       const result = await call(() => memoryApi.setSuspended({ data: { cardId: step.cardId, suspended: true } }))
       if (result.ok) {
-        const reloaded = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
+        const reloaded = await call(() => startScope(scope))
         if (reloaded.ok) apply({ type: 'suspended', view: reloaded.data })
         else await load({ kind: 'info', message: 'Card suspended. You can bring it back in Leeches.' })
         return true
@@ -320,6 +353,29 @@ export function useReview(drill: string | null = null) {
     return true
   }, [apply, load, teachBusy])
 
+  const [burying, setBurying] = useState(false)
+
+  /** Quick-buries the active card and its siblings until tomorrow's 04:00 study day without mutating FSRS state (R8.2.4, R8.3.4). */
+  const buryCurrent = useCallback(async (): Promise<boolean> => {
+    const now = latest.current
+    if (now.status !== 'ready' || !now.card || now.view.practiceMode === 'cram' || now.pending || now.undo || burying) return false
+    setBurying(true)
+    const buried = await call(() => studyApi.buryCard({ data: { cardId: now.card?.id ?? '', days: 1, siblings: true } }))
+    if (!buried.ok) {
+      setBurying(false)
+      apply({ type: 'loaded', view: now.view, notice: { kind: 'info', message: buried.error.message } })
+      return false
+    }
+    const refreshed = await call(() => studyApi.getSession({ data: { sessionId: now.view.sessionId } }))
+    setBurying(false)
+    if (refreshed.ok) {
+      apply({ type: 'loaded', view: refreshed.data, notice: { kind: 'info', message: 'Buried until tomorrow.' } })
+      return true
+    }
+    await load({ kind: 'info', message: 'Buried until tomorrow.' })
+    return true
+  }, [apply, burying, load])
+
   const swap = async (cardId: string): Promise<string | null> => {
     const now = latest.current
     if (now.status !== 'ready' || now.card?.id !== cardId || now.revealed || now.pending || now.undo) return null
@@ -380,6 +436,8 @@ export function useReview(drill: string | null = null) {
     teachBusy,
     introduce,
     buryTeach,
+    burying,
+    buryCurrent,
     reload: () => {
       dispatch({ type: 'load' })
       void load()

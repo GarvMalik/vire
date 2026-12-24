@@ -521,6 +521,7 @@ export async function noteView(conn: repo.Conn, id: string): Promise<NoteView | 
     .where(eq(t.collectionNotes.noteId, id))
     .orderBy(t.collections.position, t.collections.id)
   const pending = note.pendingUpdate === null ? null : readJson(PendingUpdate, note.pendingUpdate)
+  const { scheduler } = await schedulerFor(conn)
   return {
     id: note.id,
     track: note.track,
@@ -540,6 +541,10 @@ export async function noteView(conn: repo.Conn, id: string): Promise<NoteView | 
       version: c.version,
       suspended: c.suspendedAt !== null,
       withdrawn: c.withdrawnAt !== null,
+      state: c.state,
+      s90Days: c.state === 0 ? 0 : scheduler.s90(repo.toCard(c)),
+      dueAt: c.dueAt,
+      buriedUntilDay: c.buriedUntilDay,
       mode: c.mode,
       prompt: readJson(CardPrompt, c.prompt),
       answer: readJson(CardAnswer, c.answer),

@@ -74,7 +74,7 @@ test('REQ-012 REQ-005 REQ-015 own chapters, an own item, search, study and a con
   await expect(page.getByRole('dialog')).toContainText(SET)
 
   // Search.
-  await page.goto(`${app.url}/words`)
+  await page.goto(`${app.url}/words?tab=all`)
   await page.getByRole('searchbox', { name: 'Search' }).fill('sarvikuo')
   await page.getByRole('list', { name: 'Words' }).getByRole('link', { name: WORD }).press('Enter')
   await expect(page.getByRole('heading', { level: 1, name: WORD })).toBeVisible()

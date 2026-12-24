@@ -26,7 +26,7 @@ test('REQ-029 a picture comes with the answer and never before it', async ({ pag
 
 test('REQ-029 the page of a word has its picture, in the colours of the theme', async ({ page, part }) => {
   const app = await part(KOIRA)
-  await gotoReady(page, `${app.url}/words`)
+  await gotoReady(page, `${app.url}/words?tab=all`)
   await page.getByRole('link', { name: /koira/ }).first().click()
   const shape = page.locator('[data-picture=koira] svg [fill^="var(--pic-"]').first()
   await expect(shape).toBeVisible()

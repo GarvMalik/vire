@@ -131,6 +131,7 @@ export const ScopedStudyInput = z.object({
   preset: z.enum(['all', 'shakiest', 'recent_lapses']).optional(),
   sectionIndex: z.number().int().min(1).max(20).nullable().optional(),
   maxNew: z.number().int().min(0).max(100).nullable().optional(),
+  noteId: id.nullable().optional(),
 })
 export type ScopedStudyInput = z.input<typeof ScopedStudyInput>
 export const BuryInput = z.object({

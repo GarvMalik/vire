@@ -217,7 +217,7 @@ describe('REQ-003 settings stay within their limits', () => {
 describe('REQ-012 what is said after an item is saved', () => {
   type View = Parameters<typeof editedWords>[0]
   const card = (id: string, version: number, text: string, display: string): View['cards'][number] => ({
-    id, version, suspended: false, withdrawn: false, mode: 'flip',
+    id, version, suspended: false, withdrawn: false, state: 0, s90Days: 0, dueAt: 0, buriedUntilDay: null, mode: 'flip',
     prompt: { lang: 'fi', instruction: 'What does this mean?', text, cue: null, gloss: null },
     answer: { lang: 'en', display, accept: [display], reject: [], lemma: null, features: null, form: null, note: null, examples: [] },
   })

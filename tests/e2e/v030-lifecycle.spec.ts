@@ -38,7 +38,7 @@ test('REQ-6601 v0.3.0 lifecycle: review, inline edit, delete+undo card, blank pr
   await expect(page.getByText('Card restored.')).toBeVisible()
 
   // 3. Create Blank Profile and switch back and forth.
-  await gotoReady(page, `${app.url}/settings`)
+  await gotoReady(page, `${app.url}/settings?tab=data`)
   await page.getByLabel('Profile name').fill('Blank Sandbox')
   await page.getByLabel('Start blank (no pre-seeded course cards)').check()
   await page.getByRole('button', { name: 'Create profile' }).click()
@@ -52,13 +52,14 @@ test('REQ-6601 v0.3.0 lifecycle: review, inline edit, delete+undo card, blank pr
   await gotoReady(page, `${app.url}/words`)
   await expect(page.getByText('Nothing here yet. Capture adds your own words.')).toBeVisible()
 
-  await gotoReady(page, `${app.url}/settings`)
+  await gotoReady(page, `${app.url}/settings?tab=data`)
   const defaultRow = page.locator('ul[aria-label="Profiles"] li', { hasText: 'Default' })
   await defaultRow.getByRole('button', { name: 'Switch' }).click()
   await page.waitForLoadState('networkidle')
   await expect(page.locator('ul[aria-label="Profiles"] li', { hasText: 'Default' })).toContainText('(active)')
 
   // 4. Memory-Only Reset: verify Reset modal Escape/Tab keyboard focus, 200% zoom no-clipping, then run reset.
+  await page.getByRole('button', { name: /Reset options/ }).click()
   await page.getByRole('button', { name: 'Memory-Only Reset' }).click()
   const resetDialog = page.getByRole('dialog', { name: 'Memory-Only Reset' })
   await expect(resetDialog).toBeVisible()
@@ -88,6 +89,7 @@ test('REQ-6601 v0.3.0 lifecycle: review, inline edit, delete+undo card, blank pr
   await expect(banner).toContainText('Live profile untouched.')
 
   // Verify mutating /settings save returns HTTP 409 / read-only block while in Recovery Mode.
+  await page.getByRole('tab', { name: 'Study' }).click()
   const saveResponsePromise = page.waitForResponse((r) => r.url().includes('/_serverFn/') && r.request().method() === 'POST')
   await page.getByLabel('Maximum interval (days)').fill('500')
   await page.getByRole('button', { name: 'Save settings' }).click()
@@ -103,6 +105,7 @@ test('REQ-6601 v0.3.0 lifecycle: review, inline edit, delete+undo card, blank pr
   await page.waitForLoadState('networkidle')
 
   await expect(page.getByRole('region', { name: 'Recovery preview' })).toHaveCount(0)
+  await gotoReady(page, `${app.url}/settings?tab=data`)
   await expect(page.locator('ul[aria-label="Verified snapshots"] li', { hasText: 'pre-promote' }).first()).toBeVisible()
 })
 
@@ -111,9 +114,10 @@ for (const colorScheme of ['light', 'dark'] as const) {
     test.setTimeout(90_000)
     const context = await browser.newContext({ colorScheme })
     const page = await context.newPage()
-    await gotoReady(page, `${app.url}/settings`)
+    await gotoReady(page, `${app.url}/settings?tab=data`)
 
     // Open Memory-Only Reset modal and run axe-core WCAG 2.2 AA + overflow + stuck-control checks.
+    await page.getByRole('button', { name: /Reset options/ }).click()
     await page.getByRole('button', { name: 'Memory-Only Reset' }).click()
     await expect(page.getByRole('dialog', { name: 'Memory-Only Reset' })).toBeVisible()
     await clean(page, `Memory-Only Reset dialog (${colorScheme})`)

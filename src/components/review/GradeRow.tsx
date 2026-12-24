@@ -11,6 +11,7 @@ export function GradeRow({
   chosen,
   allowed,
   onGrade,
+  hideIntervals = false,
 }: {
   intervals: Record<Grade, number>
   suggested: Grade | null
@@ -18,6 +19,8 @@ export function GradeRow({
   chosen: Grade | null
   allowed: (grade: Grade) => boolean
   onGrade: (grade: Grade) => void
+  /** Omitted in Lane B cram drills where grading never modifies FSRS schedule (R8.3.4). */
+  hideIntervals?: boolean
 }) {
   const marked = chosen ?? suggested
   return (
@@ -37,10 +40,14 @@ export function GradeRow({
           </span>
           {/* A grade that cannot be given now loses its colour. */}
           <span className={`type-ui ${allowed(grade) ? ACCENT[grade] : 'text-ink-subtle'}`}>{GRADE_WORDS[grade]}</span>
-          {' '}
-          <span className={`type-data ${allowed(grade) ? 'text-ink-muted' : 'text-ink-subtle'}`}>{shortInterval(intervals[grade])}</span>
-          {/* Added after the visible words, so that the name starts with what is on screen. */}
-          <span className="sr-only">, next in {longInterval(intervals[grade])}</span>
+          {!hideIntervals && (
+            <>
+              {' '}
+              <span className={`type-data ${allowed(grade) ? 'text-ink-muted' : 'text-ink-subtle'}`}>{shortInterval(intervals[grade])}</span>
+              {/* Added after the visible words, so that the name starts with what is on screen. */}
+              <span className="sr-only">, next in {longInterval(intervals[grade])}</span>
+            </>
+          )}
           {/* Every column gets the line when one does, so that the words stay level. */}
           {marked === grade ? (
             <span className="type-hint text-ink">

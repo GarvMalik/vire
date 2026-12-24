@@ -95,7 +95,7 @@ test('REQ-009 REQ-010 letters typed as two characters are the same letters: capt
   await expect(panel.getByRole('status')).toContainText('Added 1 card')
   expect(query(course.dir, "SELECT lemma FROM notes WHERE lemma = 'pöytäliina'")).toHaveLength(1)
 
-  await page.goto(`${course.url}/words`)
+  await page.goto(`${course.url}/words?tab=all`)
   await page.getByRole('searchbox', { name: 'Search' }).fill('pöytäl'.normalize('NFD'))
   await expect(page.locator('#content').getByRole('link', { name: /pöytäliina/ })).toBeVisible()
 

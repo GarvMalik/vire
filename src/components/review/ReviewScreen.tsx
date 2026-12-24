@@ -24,21 +24,23 @@ import { Options } from './Options'
 import { Prompt } from './Prompt'
 import { hasSpoken, isTalk, soundPlaces } from './say'
 import { TeachActions, TeachCard } from './TeachCard'
-import { useReview } from './useReview'
+import { useReview, type ReviewScope } from './useReview'
 import { Leeches } from './Leeches'
 
 const SHEET = 'mx-auto flex w-full max-w-sheet flex-1 flex-col px-5 lg:px-12'
 
-export function ReviewScreen({ drill = null }: { drill?: string | null }) {
+export function ReviewScreen({ scope, drill = null }: { scope?: ReviewScope; drill?: string | null }) {
+  const resolved: ReviewScope = scope ?? (drill ? { kind: 'contrast', setId: drill } : { kind: 'today' })
   return (
     <PlayerProvider placed>
-      <Review drill={drill} />
+      <Review scope={resolved} />
     </PlayerProvider>
   )
 }
 
-function Review({ drill }: { drill: string | null }) {
-  const review = useReview(drill)
+function Review({ scope }: { scope: ReviewScope }) {
+  const drill = scope.kind === 'contrast' ? scope.setId : null
+  const review = useReview(scope)
   const openHelp = useOpenHelp()
   const { state } = review
   const [editing, setEditing] = useState(false)
@@ -183,8 +185,11 @@ function Review({ drill }: { drill: string | null }) {
         if (!switchable) return false
         switchRegister()
         return true
-      case 'know':
       case 'bury':
+        if (!ready || ready.view.practiceMode === 'cram' || ready.pending || ready.undo || review.burying) return false
+        void review.buryCurrent()
+        return true
+      case 'know':
       case 'play':
       case 'doubt':
       case 'capture':
@@ -195,18 +200,33 @@ function Review({ drill }: { drill: string | null }) {
     }
   })
 
+  const cram = ready?.view.practiceMode === 'cram'
+  const canBury = Boolean(ready && card && !cram && !ready.pending && !ready.undo && !ready.miss)
+
   return (
     <Accent value={(teach?.region ?? card?.region) ?? undefined}>
     {/* The sheet moves aside for the drawer, so that the card stays in view beside it. */}
     <div className={`flex flex-1 flex-col ${ready?.miss ? 'lg:pr-drawer' : ''}`}>
     <main id="content" ref={sheet} tabIndex={-1} data-quiet-focus="sheet" aria-label="Study sheet" className={SHEET}>
       <h1 className="sr-only">Review</h1>
-      <div className="flex min-h-16 items-center justify-between gap-4">
-        <p aria-live="polite" className="type-data text-ink-muted">
-          {/* While a grade is being saved, the counts are those before it: only the server knows the next ones. */}
-          {ready && (teach || card) ? progressWords(ready.pending?.before ?? ready.view) : ''}
-        </p>
-        <div className="flex items-center gap-4">
+      <div className="flex min-h-16 flex-wrap items-center justify-between gap-x-2 gap-y-1 sm:gap-x-4">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <p aria-live="polite" className="type-data text-ink-muted">
+            {/* While a grade is being saved, the counts are those before it: only the server knows the next ones. */}
+            {ready && (teach || card) ? progressWords(ready.pending?.before ?? ready.view) : ''}
+          </p>
+          {cram && ready && (
+            <p className="border-l-2 border-ochre pl-2 type-data text-ink">
+              Practice drill · Schedule unchanged
+            </p>
+          )}
+        </div>
+        <div className="flex flex-wrap items-center justify-end gap-x-2 gap-y-1 sm:gap-x-4">
+          {canBury && (
+            <Button aria-disabled={review.burying} aria-keyshortcuts="B" onClick={() => void review.buryCurrent()}>
+              Bury <Kbd single>B</Kbd>
+            </Button>
+          )}
           {ready && card && revealed && !ready.pending && !ready.undo && (
             <Button onClick={() => setEditing(true)} aria-keyshortcuts="E">
               Edit <Kbd single>E</Kbd>
@@ -237,7 +257,7 @@ function Review({ drill }: { drill: string | null }) {
         </div>
       )}
 
-      {ready && !teach && !card && <Finished state={ready} drill={drill !== null} ref={finished} />}
+      {ready && !teach && !card && <Finished state={ready} drill={drill !== null} scope={scope} ref={finished} />}
 
       {ready && teach && (
         <div key={`teach-${turn}`} className="flex flex-1 flex-col">
@@ -296,7 +316,14 @@ function Review({ drill }: { drill: string | null }) {
           )}
           {!teach && card && revealed && (
             <div className="min-h-24">
-              <GradeRow intervals={card.intervals} suggested={suggestedGrade(ready)} chosen={ready.pending?.status === 'failed' ? ready.pending.input.grade : (ready.queued?.grade ?? null)} allowed={(g) => canGrade(ready, g)} onGrade={review.grade} />
+              <GradeRow
+                intervals={card.intervals}
+                suggested={suggestedGrade(ready)}
+                chosen={ready.pending?.status === 'failed' ? ready.pending.input.grade : (ready.queued?.grade ?? null)}
+                allowed={(g) => canGrade(ready, g)}
+                onGrade={review.grade}
+                hideIntervals={Boolean(cram)}
+              />
             </div>
           )}
         </div>
@@ -387,12 +414,16 @@ type NoticeProps = { state: Ready; slowLeave: boolean; inField: boolean; onUndo:
 /** In an answer field a plain Z is a letter, so the hint names the chord. */
 const chord = () => (/Mac|iPhone|iPad/.test(navigator.platform) ? 'Cmd Z' : 'Ctrl Z')
 
-function noticeText({ notice, pending, queued, undo }: Ready, slowLeave: boolean) {
+function noticeText({ notice, pending, queued, undo, view }: Ready, slowLeave: boolean) {
   if (slowLeave) return 'Still saving. You will leave as soon as it is done.'
   if (pending?.status === 'failed' && notice?.kind === 'failed') return `${notice.message} ${GRADE_WORDS[pending.input.grade]} is not saved yet.`
   if (undo?.status === 'failed' && notice?.kind === 'failed') return `${notice.message} The undo may not have gone through.`
   if (queued) return `${GRADE_WORDS[queued.grade]} chosen. It is saved after the last grade.`
-  if (notice?.kind === 'graded') return `Graded ${GRADE_WORDS[notice.grade]}, next in ${longInterval(notice.inMs)}.`
+  if (notice?.kind === 'graded') {
+    return view.practiceMode === 'cram'
+      ? `Rated ${GRADE_WORDS[notice.grade]}. Schedule unchanged.`
+      : `Graded ${GRADE_WORDS[notice.grade]}, next in ${longInterval(notice.inMs)}.`
+  }
   return notice?.kind === 'info' ? notice.message : ''
 }
 
@@ -422,25 +453,73 @@ function NoticeLine({ state, slowLeave, inField, onUndo, onRetry, onRetryUndo }:
   )
 }
 
-function Finished({ state, drill, ref }: { state: Ready; drill: boolean; ref: Ref<HTMLDivElement> }) {
-  const { done, nextDueAt } = state.view
+function Finished({ state, drill, scope, ref }: { state: Ready; drill: boolean; scope: ReviewScope; ref: Ref<HTMLDivElement> }) {
+  const { done, nextDueAt, practiceMode, scopedCollection } = state.view
+  const scoped = scopedCollection !== null
+  const cram = practiceMode === 'cram'
   // As on Today: no started chapter or pack has a card.
-  const nothingStarted = !drill && done === 0 && nextDueAt === null
+  const nothingStarted = !drill && !scoped && done === 0 && nextDueAt === null
   const [now] = useState(() => Date.now())
   if (state.pending) return <Skeleton />
+
+  const heading = nothingStarted
+    ? 'Nothing is started yet.'
+    : cram
+      ? 'Practice drill done.'
+      : scoped
+        ? scopedCollection.kind === 'chapter'
+          ? 'Chapter practice done.'
+          : 'Pack practice done.'
+        : drill
+          ? 'The drill is done.'
+          : 'Nothing left to review now.'
+
   return (
     <div className="flex-1 pt-12">
       <div ref={ref} tabIndex={-1} data-quiet-focus>
-      <p className="type-title">{nothingStarted ? 'Nothing is started yet.' : drill ? 'The drill is done.' : 'Nothing left to review now.'}</p>
-      <p className="mt-4 type-body text-ink-muted">
-        {nothingStarted ? 'Start a Finnish chapter, and its cards come up here.' : done === 1 ? '1 review done.' : `${done} reviews done.`}
-        {nextDueAt !== null && ` The next card is ready ${whenAt(nextDueAt, now)}.`}
-      </p>
+        <p className="type-title">{heading}</p>
+        <p className="mt-4 max-w-measure type-body text-ink-muted">
+          {nothingStarted
+            ? 'Start a Finnish chapter, and its cards come up here.'
+            : cram
+              ? `${done === 1 ? '1 card practised.' : `${done} cards practised.`} Schedule unchanged.`
+              : `${done === 1 ? '1 review done.' : `${done} reviews done.`}`}
+          {scoped && !cram && done > 0 && ' Cards you studied will return in Today when they are due.'}
+          {scoped && !cram && done === 0 && ' Everything in this topic is caught up for now. You can drill all cards below without changing your schedule.'}
+          {!scoped && nextDueAt !== null && ` The next card is ready ${whenAt(nextDueAt, now)}.`}
+        </p>
       </div>
       <Leeches />
-      <Link to="/" className={`${BUTTON.secondary} mt-8`}>
-        Back to Today
-      </Link>
+      <div className="mt-8 flex flex-wrap items-center gap-4">
+        {scoped && (
+          <Link
+            to="/review"
+            search={{
+              collection: scopedCollection.id,
+              mode: 'cram',
+              preset: scope.kind === 'scoped' && scope.preset ? scope.preset : 'all',
+              ...(scope.kind === 'scoped' && scope.sectionIndex ? { section: scope.sectionIndex } : {}),
+              ...(scope.kind === 'scoped' && scope.noteId ? { note: scope.noteId } : {}),
+            }}
+            className={BUTTON.secondary}
+          >
+            Drill again (no schedule change)
+          </Link>
+        )}
+        {scoped && scopedCollection.kind === 'chapter' && (
+          <Link to="/finnish/$id" params={{ id: scopedCollection.id }} className={BUTTON.quiet}>
+            Back to chapter
+          </Link>
+        )}
+        {scoped && scopedCollection.kind === 'deck' && (
+          <Link to={scopedCollection.track === 'fi' ? '/words' : '/decks'} search={{ pack: scopedCollection.id }} className={BUTTON.quiet}>
+            Back to pack
+          </Link>
+        )}
+        <Link to="/" className={scoped ? BUTTON.quiet : BUTTON.secondary}>
+          Back to Today
+        </Link>
+      </div>
     </div>
   )
 }

@@ -659,7 +659,7 @@ export function startScopedSession(db: Db, input: ScopedStudyInput, now: number)
   return guard(async () => {
     const parsed = ScopedStudyInput.safeParse(input)
     if (!parsed.success) return badInput()
-    const { collectionId, practiceMode, preset = 'all', sectionIndex = null, maxNew: requestedNew } = parsed.data
+    const { collectionId, practiceMode, preset = 'all', sectionIndex = null, maxNew: requestedNew, noteId = null } = parsed.data
 
     const outcome = await db.write(now, async () => {
       const conn = db.orm
@@ -675,11 +675,9 @@ export function startScopedSession(db: Db, input: ScopedStudyInput, now: number)
           return ok(open)
         }
         const maxNew = requestedNew ?? DEFAULT_SCOPED_NEW[col.track]
-        const [scoped, gradedToday, aside] = await Promise.all([
-          repo.scopedLightCards(conn, collectionId),
-          repo.gradedOn(conn, day),
-          repo.setAsideOn(conn, day),
-        ])
+        const scoped = await repo.scopedLightCards(conn, collectionId)
+        const gradedToday = await repo.gradedOn(conn, day)
+        const aside = await repo.setAsideOn(conn, day)
         const queueCards = scoped.filter((c) => !aside.has(c.id)).map((c) => toQueueCard(c, scheduler, now))
         const queue = buildScopedQueue({
           cards: queueCards,
@@ -713,10 +711,9 @@ export function startScopedSession(db: Db, input: ScopedStudyInput, now: number)
         if (!section) return fail('not_found', 'That section does not exist.')
         itemKeys = section.items ?? []
       }
-      const [scoped, lapsed] = await Promise.all([
-        repo.scopedLightCards(conn, collectionId, itemKeys),
-        preset === 'recent_lapses' ? repo.recentLapseCardIds(conn, collectionId, now - RULE_WINDOW_MS) : Promise.resolve(new Set<string>()),
-      ])
+      const rawScoped = await repo.scopedLightCards(conn, collectionId, itemKeys)
+      const scoped = noteId ? rawScoped.filter((c) => c.noteId === noteId) : rawScoped
+      const lapsed = preset === 'recent_lapses' ? await repo.recentLapseCardIds(conn, collectionId, now - RULE_WINDOW_MS) : new Set<string>()
       const cramCards = scoped.map((c) => ({
         id: c.id,
         noteId: c.noteId,

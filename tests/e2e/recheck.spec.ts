@@ -193,7 +193,7 @@ for (const [width, height] of [[390, 844], [320, 568], [720, 450]] as const)
   })
 
 test('REQ-014 QA5-08 the choice about the first row changes before the file has been read again', async ({ page, app }) => {
-  await page.goto(`${app.url}/settings`)
+  await page.goto(`${app.url}/settings?tab=data`)
   await page.getByLabel('File to import').setInputFiles({ name: 'words.csv', mimeType: 'text/csv', buffer: Buffer.from('finnish;english\nkissala;cat place\nkoirala;dog place\n') })
   const first = page.getByRole('checkbox', { name: 'The first row names the columns' })
   await expect(first).not.toBeChecked()
