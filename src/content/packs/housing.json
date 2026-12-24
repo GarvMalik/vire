@@ -85,13 +85,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "makuuhuone",
-              "olohuone",
-              "kylpyhuone"
+              "makuuhuoneen",
+              "makuuhuoneet"
             ]
           },
           "answer": {
@@ -105,7 +105,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Makuuhuone* is a *-e* noun, so its stem ends in *-ee-*.",
+              "text": "*Makuuhuone* is a *-e* noun, so its inflected stem lengthens to *-ee-* in *makuuhuoneen* and *makuuhuoneet*.",
               "contrast": {
                 "a": "makuuhuone",
                 "aGloss": "bedroom",
@@ -210,13 +210,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "olohuone",
-              "makuuhuone",
-              "kerhohuone"
+              "olohuoneen",
+              "olohuoneet"
             ]
           },
           "answer": {
@@ -230,7 +230,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Olo* (being) + *huone* (room) gives *olohuone*.",
+              "text": "*Olo* (being) + *huone* (room) gives *olohuone*. Listen for the short *-e* versus the lengthened stem in *olohuoneen* and *olohuoneet*.",
               "contrast": {
                 "a": "olohuone",
                 "aGloss": "living room",
@@ -1545,13 +1545,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "soluasunto",
-              "omistusasunto",
-              "kerrostalo"
+              "soluasunnon",
+              "soluasuntoa"
             ]
           },
           "answer": {
@@ -1565,7 +1565,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Solu* is a cell or unit; a *soluasunto* is a shared student flat.",
+              "text": "*Solu* is a cell or unit; a *soluasunto* is a shared student flat. Listen for the basic form versus genitive *soluasunnon* (*nt* weakens to *nn*) and partitive *soluasuntoa*.",
               "contrast": {
                 "a": "soluasunto",
                 "aGloss": "shared student flat",
@@ -1671,13 +1671,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "rivitalo",
-              "kerrostalo",
-              "omakotitalo"
+              "rivitalon",
+              "rivitaloa"
             ]
           },
           "answer": {
@@ -1691,7 +1691,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Rivi* means row, so *rivitalo* is a row of joined houses.",
+              "text": "*Rivi* means row, so *rivitalo* is a row of joined houses. Listen for the final vowel versus *-n* and *-a*.",
               "contrast": {
                 "a": "rivitalo",
                 "aGloss": "terraced house",
@@ -1797,13 +1797,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "omakotitalo",
-              "rivitalo",
-              "kerrostalo"
+              "omakotitalon",
+              "omakotitaloa"
             ]
           },
           "answer": {
@@ -1817,7 +1817,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Oma* (own) + *koti* (home) + *talo* (house).",
+              "text": "*Oma* (own) + *koti* (home) + *talo* (house). Listen for the basic form versus *omakotitalon* and *omakotitaloa*.",
               "contrast": {
                 "a": "omakotitalo",
                 "aGloss": "detached house",
@@ -1922,13 +1922,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
-              "yksiö",
               "kaksio",
-              "kolmio"
+              "kaksion",
+              "kaksiota"
             ]
           },
           "answer": {
@@ -1942,7 +1942,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Finnish counts living rooms and bedrooms together: *yksiö* (1), *kaksio* (2), *kolmio* (3).",
+              "text": "Finnish counts living rooms and bedrooms together: *yksiö* (1), *kaksio* (2), *kolmio* (3). Listen for the ending on *kaksio* versus *kaksion* and *kaksiota*.",
               "contrast": {
                 "a": "kaksio",
                 "aGloss": "two-room flat",
@@ -2048,13 +2048,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
-              "yksiö",
-              "kaksio",
-              "kolmio"
+              "kolmio",
+              "kolmion",
+              "kolmiota"
             ]
           },
           "answer": {
@@ -2068,7 +2068,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Three rooms plus kitchen is a *kolmio*.",
+              "text": "Three rooms plus kitchen is a *kolmio*. Listen for the basic form versus *kolmion* and *kolmiota*.",
               "contrast": {
                 "a": "kolmio",
                 "aGloss": "three-room flat",
@@ -2178,13 +2178,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "postilaatikko",
-              "ovikoodi",
-              "palovaroitin"
+              "postilaatikon",
+              "postilaatikkoa"
             ]
           },
           "answer": {
@@ -2198,7 +2198,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Posti* (mail) + *laatikko* (box).",
+              "text": "*Posti* (mail) + *laatikko* (box). Listen for double *kk* versus weak *k* in *postilaatikon* and partitive *-a*.",
               "contrast": {
                 "a": "postilaatikko",
                 "aGloss": "letterbox",
@@ -3543,13 +3543,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "keittokomero",
-              "kellarikomero",
-              "makuuhuone"
+              "keittokomeron",
+              "keittokomeroa"
             ]
           },
           "answer": {
@@ -3563,7 +3563,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Keitto* (cooking) + *komero* (cupboard or alcove).",
+              "text": "*Keitto* (cooking) + *komero* (cupboard or alcove). Listen for the ending: basic form versus *keittokomeron* and *keittokomeroa*.",
               "contrast": {
                 "a": "keittokomero",
                 "aGloss": "kitchenette",
@@ -3672,13 +3672,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "vesimaksu",
-              "vuokravakuus",
-              "kaukolämpö"
+              "vesimaksun",
+              "vesimaksua"
             ]
           },
           "answer": {
@@ -3692,7 +3692,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Vesi* (water) + *maksu* (fee).",
+              "text": "*Vesi* (water) + *maksu* (fee). Listen for the ending: basic form versus *vesimaksun* and *vesimaksua*.",
               "contrast": {
                 "a": "vesimaksu",
                 "aGloss": "water charge",
@@ -3799,13 +3799,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "pyörävarasto",
-              "varastokoppi",
-              "kellarikomero"
+              "pyörävaraston",
+              "pyörävarastoa"
             ]
           },
           "answer": {
@@ -3819,7 +3819,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Pyörä* (bike) + *varasto* (storage room).",
+              "text": "*Pyörä* (bike) + *varasto* (storage room). Listen for the basic form versus *pyörävaraston* and *pyörävarastoa*.",
               "contrast": {
                 "a": "pyörävarasto",
                 "aGloss": "bike storage",
@@ -3930,13 +3930,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "varastokoppi",
-              "pyörävarasto",
-              "kellarikomero"
+              "varastokopin",
+              "varastokoppia"
             ]
           },
           "answer": {
@@ -3950,7 +3950,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Koppi* is a small cubicle or booth; *varastokoppi* is your flat’s storage cage.",
+              "text": "*Koppi* is a small cubicle or booth; *varastokoppi* is your flat’s storage cage. Listen for double *pp* versus weak *p* in *varastokopin*.",
               "contrast": {
                 "a": "varastokoppi",
                 "aGloss": "storage locker",
@@ -4055,13 +4055,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kerhohuone",
-              "olohuone",
-              "kylpyhuone"
+              "kerhohuoneen",
+              "kerhohuoneet"
             ]
           },
           "answer": {
@@ -4075,7 +4075,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kerho* (club) + *huone* (room).",
+              "text": "*Kerho* (club) + *huone* (room). Listen for the short *-e* versus the long *-ee-* stem in *kerhohuoneen* and *kerhohuoneet*.",
               "contrast": {
                 "a": "kerhohuone",
                 "aGloss": "common room",
@@ -4180,13 +4180,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "ovikoodi",
-              "postilaatikko",
-              "yleisavain"
+              "ovikoodin",
+              "ovikoodia"
             ]
           },
           "answer": {
@@ -4200,7 +4200,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Ovi* (door) + *koodi* (code).",
+              "text": "*Ovi* (door) + *koodi* (code). Listen for the basic form versus *ovikoodin* and *ovikoodia*.",
               "contrast": {
                 "a": "ovikoodi",
                 "aGloss": "door code",
@@ -6517,13 +6517,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "omistusasunto",
-              "soluasunto",
-              "vuokrasopimus"
+              "omistusasunnon",
+              "omistusasuntoa"
             ]
           },
           "answer": {
@@ -6537,7 +6537,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Omistus* comes from *omistaa*, to own.",
+              "text": "*Omistus* comes from *omistaa*, to own. Listen for the basic form versus genitive *omistusasunnon* and partitive *omistusasuntoa*.",
               "contrast": {
                 "a": "omistusasunto",
                 "aGloss": "owner-occupied flat",
@@ -6643,13 +6643,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "vuokravakuus",
-              "vesimaksu",
-              "vuokrasopimus"
+              "vuokravakuuden",
+              "vuokravakuutta"
             ]
           },
           "answer": {
@@ -6663,7 +6663,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Vakuus* means security or collateral, so *vuokravakuus* is a rental deposit.",
+              "text": "*Vakuus* means security or collateral, so *vuokravakuus* is a rental deposit. Listen for *-us* versus *-uden* and *-utta*.",
               "contrast": {
                 "a": "vuokravakuus",
                 "aGloss": "rental deposit",
@@ -6768,13 +6768,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "huoltoyhtiö",
-              "taloyhtiö",
-              "kiinteistöhuolto"
+              "huoltoyhtiön",
+              "huoltoyhtiöt"
             ]
           },
           "answer": {
@@ -6788,7 +6788,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Huolto* (maintenance) + *yhtiö* (company).",
+              "text": "*Huolto* (maintenance) + *yhtiö* (company). Listen for the bare ending versus *-n* and *-t*.",
               "contrast": {
                 "a": "huoltoyhtiö",
                 "aGloss": "maintenance company",
@@ -6897,13 +6897,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kiinteistöhuolto",
-              "huoltoyhtiö",
-              "kotivakuutus"
+              "kiinteistöhuollon",
+              "kiinteistöhuoltoa"
             ]
           },
           "answer": {
@@ -6917,7 +6917,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kiinteistö* (property) + *huolto* (maintenance).",
+              "text": "*Kiinteistö* (property) + *huolto* (maintenance). Listen for *lt* versus weak *ll* in *kiinteistöhuollon* and partitive *-a*.",
               "contrast": {
                 "a": "kiinteistöhuolto",
                 "aGloss": "building maintenance",
@@ -7024,13 +7024,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kellarikomero",
-              "keittokomero",
-              "varastokoppi"
+              "kellarikomeron",
+              "kellarikomeroa"
             ]
           },
           "answer": {
@@ -7044,7 +7044,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kellari* (basement) + *komero* (cupboard or small room).",
+              "text": "*Kellari* (basement) + *komero* (cupboard or small room). Listen for the basic form versus *kellarikomeron* and *kellarikomeroa*.",
               "contrast": {
                 "a": "kellarikomero",
                 "aGloss": "basement storage",
@@ -8544,13 +8544,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kaukolämpö",
-              "vesimaksu",
-              "kotivakuutus"
+              "kaukolämmön",
+              "kaukolämpöä"
             ]
           },
           "answer": {
@@ -8564,7 +8564,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kauko* (distant) + *lämpö* (heat) refers to city district heating.",
+              "text": "*Kauko* (distant) + *lämpö* (heat) refers to city district heating. Listen for *mp* versus weak *mm* in *kaukolämmön* and final *-ä* in *kaukolämpöä*.",
               "contrast": {
                 "a": "kaukolämpö",
                 "aGloss": "district heating",

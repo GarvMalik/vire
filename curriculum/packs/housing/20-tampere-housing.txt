@@ -7,10 +7,10 @@ forms: genitive = soluasunnon; partitive = soluasuntoa; illative = soluasuntoon
 ex: Asuin ensimmäisen vuoden soluasunnossa Hervannassa. | Mä asuin ekan vuoden soluasunnossa Hervannassa. | I lived in a shared student flat in Hervanta during my first year.
 > typed | Asuin ensimmäisen vuoden ___ Hervannassa. | soluasunnossa | soluasunto
 no: soluasuntossa = Gradation weakens *nt* to *nn* before *-ssa*: *soluasunnossa*.
-> listen | Which word is it? | soluasunto
-rule: *Solu* is a cell or unit; a *soluasunto* is a shared student flat.
+> listen | Which form do you hear? | soluasunto
+rule: *Solu* is a cell or unit; a *soluasunto* is a shared student flat. Listen for the basic form versus genitive *soluasunnon* (*nt* weakens to *nn*) and partitive *soluasuntoa*.
 vs: soluasunto | shared student flat | omistusasunto | owner-occupied flat
-options: soluasunto; omistusasunto; kerrostalo
+options: soluasunto; soluasunnon; soluasuntoa
 lang: en
 
 # omistusasunto | omistusasunto | word | noun | B1.1 | owner-occupied flat
@@ -19,10 +19,10 @@ forms: genitive = omistusasunnon; partitive = omistusasuntoa; illative = omistus
 ex: He ostivat omistusasunnon Kalevasta. | Ne osti omistusasunnon Kalevasta. | They bought an owner-occupied flat in Kaleva.
 > typed | He ostivat ___ Kalevasta. | omistusasunnon | omistusasunto
 no: omistusasuntoa = The purchase is completed, so the object takes the genitive total form.
-> listen | Which word is it? | omistusasunto
-rule: *Omistus* comes from *omistaa*, to own.
+> listen | Which form do you hear? | omistusasunto
+rule: *Omistus* comes from *omistaa*, to own. Listen for the basic form versus genitive *omistusasunnon* and partitive *omistusasuntoa*.
 vs: omistusasunto | owner-occupied flat | soluasunto | shared student flat
-options: omistusasunto; soluasunto; vuokrasopimus
+options: omistusasunto; omistusasunnon; omistusasuntoa
 lang: en
 
 # rivitalo | rivitalo | word | noun | A2.1 | terraced house, townhouse
@@ -32,10 +32,10 @@ forms: genitive = rivitalon; partitive = rivitaloa; illative = rivitaloon
 ex: Perhe muutti rivitaloon rauhalliselle alueelle. | Perhe muutti rivitaloon rauhalliselle alueelle. | The family moved into a terraced house in a quiet area.
 > typed | Perhe muutti ___ rauhalliselle alueelle. | rivitaloon | rivitalo
 no: rivitalossa = *Muuttaa* asks *mihin*, where into, so use the illative *-on*.
-> listen | Which word is it? | rivitalo
-rule: *Rivi* means row, so *rivitalo* is a row of joined houses.
+> listen | Which form do you hear? | rivitalo
+rule: *Rivi* means row, so *rivitalo* is a row of joined houses. Listen for the final vowel versus *-n* and *-a*.
 vs: rivitalo | terraced house | kerrostalo | block of flats
-options: rivitalo; kerrostalo; omakotitalo
+options: rivitalo; rivitalon; rivitaloa
 lang: en
 
 # omakotitalo | omakotitalo | word | noun | A2.1 | detached house
@@ -45,10 +45,10 @@ forms: genitive = omakotitalon; partitive = omakotitaloa; illative = omakotitalo
 ex: Omakotitalossa pitää tehdä lumityöt itse. | Omakotitalossa pitää tehä lumityöt itte. | In a detached house you have to shovel the snow yourself.
 > typed | ___ pitää tehdä lumityöt itse. | omakotitalossa | omakotitalo
 no: omakotitalolla = Living inside a house uses the inner case *-ssa*.
-> listen | Which word is it? | omakotitalo
-rule: *Oma* (own) + *koti* (home) + *talo* (house).
+> listen | Which form do you hear? | omakotitalo
+rule: *Oma* (own) + *koti* (home) + *talo* (house). Listen for the basic form versus *omakotitalon* and *omakotitaloa*.
 vs: omakotitalo | detached house | rivitalo | terraced house
-options: omakotitalo; rivitalo; kerrostalo
+options: omakotitalo; omakotitalon; omakotitaloa
 lang: en
 
 # kaksio | kaksio | word | noun | A2.1 | two-room flat
@@ -57,10 +57,10 @@ forms: genitive = kaksion; partitive = kaksiota; illative = kaksioon
 ex: Etsimme valoisaa kaksiota keskustan läheltä. | Me etsitään valoisaa kaksiota keskustan läheltä. | We are looking for a bright two-room flat near the centre.
 > typed | Etsimme valoisaa ___ keskustan läheltä. | kaksiota | kaksio
 no: kaksioa = Words in *-io* take *-ta* in the partitive: *kaksiota*.
-> listen | Which word is it? | kaksio
-rule: Finnish counts living rooms and bedrooms together: *yksiö* (1), *kaksio* (2), *kolmio* (3).
+> listen | Which form do you hear? | kaksio
+rule: Finnish counts living rooms and bedrooms together: *yksiö* (1), *kaksio* (2), *kolmio* (3). Listen for the ending on *kaksio* versus *kaksion* and *kaksiota*.
 vs: kaksio | two-room flat | kolmio | three-room flat
-options: yksiö; kaksio; kolmio
+options: kaksio; kaksion; kaksiota
 lang: en
 
 # kolmio | kolmio | word | noun | A2.1 | three-room flat; triangle
@@ -70,10 +70,10 @@ ex: Kolmio sopii hyvin pienelle perheelle. | Kolmio sopii hyvin pienelle perheel
 > typed | Muutamme ensi kuussa uuteen ___. | kolmioon / kolmioomme | kolmio
 no: kolmiossa = Moving into a new home takes the illative *kolmioon*.
 ex: Muutamme ensi kuussa uuteen kolmioon. | Me muutetaan ens kuussa uuteen kolmioon. | We are moving into a new three-room flat next month.
-> listen | Which word is it? | kolmio
-rule: Three rooms plus kitchen is a *kolmio*.
+> listen | Which form do you hear? | kolmio
+rule: Three rooms plus kitchen is a *kolmio*. Listen for the basic form versus *kolmion* and *kolmiota*.
 vs: kolmio | three-room flat | kaksio | two-room flat
-options: yksiö; kaksio; kolmio
+options: kolmio; kolmion; kolmiota
 lang: en
 
 # keittokomero | keittokomero | word | noun | A2.2 | kitchenette
@@ -85,10 +85,10 @@ no: keittokomeron = In an existential sentence with a countable singular noun, t
 no: keittonurkkaus = Good Finnish for a kitchenette too. The card asks for *keittokomero*.
 lemma: keittokomero
 ex: Yksiössä on vain pieni keittokomero. | Yksiössä on vaan pieni keittokomero. | The studio only has a small kitchenette.
-> listen | Which word is it? | keittokomero
-rule: *Keitto* (cooking) + *komero* (cupboard or alcove).
+> listen | Which form do you hear? | keittokomero
+rule: *Keitto* (cooking) + *komero* (cupboard or alcove). Listen for the ending: basic form versus *keittokomeron* and *keittokomeroa*.
 vs: keittokomero | kitchenette | kylpyhuone | bathroom
-options: keittokomero; kellarikomero; makuuhuone
+options: keittokomero; keittokomeron; keittokomeroa
 lang: en
 
 # makuuhuone | makuuhuone | word | noun | A1.3 | bedroom
@@ -99,10 +99,10 @@ ex: Makuuhuoneen ikkuna on pihalle päin. | Makuuhuoneen ikkuna on pihalle päin
 > typed | Sänky on ___. | makuuhuoneessa | makuuhuone
 no: makuuhuonessa = *Huone* lengthens its final vowel before case endings: *makuuhuoneessa*.
 ex: Sänky on makuuhuoneessa. | Sänky on makuuhuoneessa. | The bed is in the bedroom.
-> listen | Which word is it? | makuuhuone
-rule: *Makuuhuone* is a *-e* noun, so its stem ends in *-ee-*.
+> listen | Which form do you hear? | makuuhuone
+rule: *Makuuhuone* is a *-e* noun, so its inflected stem lengthens to *-ee-* in *makuuhuoneen* and *makuuhuoneet*.
 vs: makuuhuone | bedroom | olohuone | living room
-options: makuuhuone; olohuone; kylpyhuone
+options: makuuhuone; makuuhuoneen; makuuhuoneet
 lang: en
 
 # olohuone | olohuone | word | noun | A1.3 | living room
@@ -112,10 +112,10 @@ forms: genitive = olohuoneen; partitive = olohuonetta; illative = olohuoneeseen
 ex: Istuimme olohuoneessa ja joimme kahvia. | Me istuttiin olkkarissa ja juotiin kahvia. | We sat in the living room and drank coffee.
 > typed | Istuimme ___ ja joimme kahvia. | olohuoneessa | olohuone
 no: olohuonessa = Remember the long *-ee-* stem of *huone*: *olohuoneessa*.
-> listen | Which word is it? | olohuone
-rule: *Olo* (being) + *huone* (room) gives *olohuone*.
+> listen | Which form do you hear? | olohuone
+rule: *Olo* (being) + *huone* (room) gives *olohuone*. Listen for the short *-e* versus the lengthened stem in *olohuoneen* and *olohuoneet*.
 vs: olohuone | living room | makuuhuone | bedroom
-options: olohuone; makuuhuone; kerhohuone
+options: olohuone; olohuoneen; olohuoneet
 lang: en
 
 # vuokravakuus | vuokravakuus | word | noun | B1.1 | rental deposit, security deposit
@@ -125,10 +125,10 @@ ex: Vuokravakuus maksetaan ennen avainten luovutusta. | Vuokravakuus maksetaan e
 > typed | Maksoin ___ eilen pankissa. | vuokravakuuden / vuokravakuuteni | vuokravakuus
 no: vuokravakuuksen = *Vakuus* is a *-us/-ude-* noun, so its genitive is *vuokravakuuden*.
 ex: Maksoin vuokravakuuden eilen pankissa. | Mä maksoin vuokravakuuden eilen pankissa. | I paid the rental deposit at the bank yesterday.
-> listen | Which word is it? | vuokravakuus
-rule: *Vakuus* means security or collateral, so *vuokravakuus* is a rental deposit.
+> listen | Which form do you hear? | vuokravakuus
+rule: *Vakuus* means security or collateral, so *vuokravakuus* is a rental deposit. Listen for *-us* versus *-uden* and *-utta*.
 vs: vuokravakuus | rental deposit | vesimaksu | water charge
-options: vuokravakuus; vesimaksu; vuokrasopimus
+options: vuokravakuus; vuokravakuuden; vuokravakuutta
 lang: en
 
 # vesimaksu | vesimaksu | word | noun | A2.2 | water charge, water fee
@@ -140,10 +140,10 @@ no: vesimaksun = *Vesimaksu* is the subject of *kuuluuko*, so it stays in the no
 no: vesi = Good Finnish: *Kuuluuko vesi vuokraan?* The card asks for the charge, *vesimaksu*.
 lemma: vesimaksu
 ex: Kuuluuko vesimaksu vuokraan? | Kuuluuks vesimaksu vuokraan? | Is the water charge included in the rent?
-> listen | Which word is it? | vesimaksu
-rule: *Vesi* (water) + *maksu* (fee).
+> listen | Which form do you hear? | vesimaksu
+rule: *Vesi* (water) + *maksu* (fee). Listen for the ending: basic form versus *vesimaksun* and *vesimaksua*.
 vs: vesimaksu | water charge | vuokravakuus | rental deposit
-options: vesimaksu; vuokravakuus; kaukolämpö
+options: vesimaksu; vesimaksun; vesimaksua
 lang: en
 
 # kaukolampo | kaukolämpö | word | noun | B1.2 | district heating
@@ -152,10 +152,10 @@ forms: genitive = kaukolämmön; partitive = kaukolämpöä; illative = kaukolä
 ex: Talo lämpenee kaukolämmöllä. | Talo lämpenee kaukolämmöllä. | The building is heated by district heating.
 > typed | Talo lämpenee ___. | kaukolämmöllä | kaukolämpö
 no: kaukolämpöllä = Gradation turns *mp* into *mm* before *-llä*: *kaukolämmöllä*.
-> listen | Which word is it? | kaukolämpö
-rule: *Kauko* (distant) + *lämpö* (heat) refers to city district heating.
+> listen | Which form do you hear? | kaukolämpö
+rule: *Kauko* (distant) + *lämpö* (heat) refers to city district heating. Listen for *mp* versus weak *mm* in *kaukolämmön* and final *-ä* in *kaukolämpöä*.
 vs: kaukolämpö | district heating | vesimaksu | water charge
-options: kaukolämpö; vesimaksu; kotivakuutus
+options: kaukolämpö; kaukolämmön; kaukolämpöä
 lang: en
 
 # pyoravarasto | pyörävarasto | word | noun | A2.2 | bicycle storage room
@@ -165,10 +165,10 @@ ex: Laitoin polkupyörän pyörävarastoon talveksi. | ~ Mä laitoin pyörän py
 > typed | Laitoin pyörän ___ talveksi. | pyörävarastoon / pyörävarastoomme | pyörävarasto
 no: pyörävarastossa = *Laittaa* takes a destination case (*mihin*): *pyörävarastoon*.
 ex: Laitoin pyörän pyörävarastoon talveksi. | Mä laitoin pyörän pyörävarastoon talveksi. | I put the bicycle in the bike storage room for winter.
-> listen | Which word is it? | pyörävarasto
-rule: *Pyörä* (bike) + *varasto* (storage room).
+> listen | Which form do you hear? | pyörävarasto
+rule: *Pyörä* (bike) + *varasto* (storage room). Listen for the basic form versus *pyörävaraston* and *pyörävarastoa*.
 vs: pyörävarasto | bike storage | varastokoppi | storage locker
-options: pyörävarasto; varastokoppi; kellarikomero
+options: pyörävarasto; pyörävaraston; pyörävarastoa
 lang: en
 
 # varastokoppi | varastokoppi | word | noun | A2.2 | storage locker, storage cage
@@ -177,10 +177,10 @@ forms: genitive = varastokopin; partitive = varastokoppia; illative = varastokop
 ex: Matkalaukut ovat meidän varastokopissa. | Matkalaukut on meidän varastokopissa. | The suitcases are in our storage locker.
 > typed | Matkalaukut ovat meidän ___. | varastokopissa / varastokopissamme | varastokoppi
 no: varastokoppissa = *pp* weakens to *p* before *-ssa*: *varastokopissa*.
-> listen | Which word is it? | varastokoppi
-rule: *Koppi* is a small cubicle or booth; *varastokoppi* is your flat’s storage cage.
+> listen | Which form do you hear? | varastokoppi
+rule: *Koppi* is a small cubicle or booth; *varastokoppi* is your flat’s storage cage. Listen for double *pp* versus weak *p* in *varastokopin*.
 vs: varastokoppi | storage locker | pyörävarasto | bike storage
-options: varastokoppi; pyörävarasto; kellarikomero
+options: varastokoppi; varastokopin; varastokoppia
 lang: en
 
 # huoltoyhtio | huoltoyhtiö | word | noun | B1.1 | property maintenance company
@@ -189,10 +189,10 @@ forms: genitive = huoltoyhtiön; partitive = huoltoyhtiötä; illative = huoltoy
 ex: Soitin huoltoyhtiöön, koska hana vuotaa. | Mä soitin huoltoyhtiöön, ku hana vuotaa. | I called the maintenance company because the tap is leaking.
 > typed | Soitin ___, koska hana vuotaa. | huoltoyhtiöön | huoltoyhtiö
 no: huoltoyhtiölle = Good Finnish too: you can ring *huoltoyhtiölle*. The card asks for the illative, *huoltoyhtiöön*.
-> listen | Which word is it? | huoltoyhtiö
-rule: *Huolto* (maintenance) + *yhtiö* (company).
+> listen | Which form do you hear? | huoltoyhtiö
+rule: *Huolto* (maintenance) + *yhtiö* (company). Listen for the bare ending versus *-n* and *-t*.
 vs: huoltoyhtiö | maintenance company | taloyhtiö | housing company
-options: huoltoyhtiö; taloyhtiö; kiinteistöhuolto
+options: huoltoyhtiö; huoltoyhtiön; huoltoyhtiöt
 lang: en
 
 # kiinteistohuolto | kiinteistöhuolto | word | noun | B1.1 | building maintenance service
@@ -201,10 +201,10 @@ forms: genitive = kiinteistöhuollon; partitive = kiinteistöhuoltoa; illative =
 ex: Kiinteistöhuollon numero on ilmoitustaululla. | Kiinteistöhuollon numero on ilmoitustaululla. | The building maintenance number is on the noticeboard.
 > typed | ___ numero on ilmoitustaululla. | kiinteistöhuollon | kiinteistöhuolto
 no: kiinteistöhuolton = *lt* weakens to *ll* in a closed syllable: *kiinteistöhuollon*.
-> listen | Which word is it? | kiinteistöhuolto
-rule: *Kiinteistö* (property) + *huolto* (maintenance).
+> listen | Which form do you hear? | kiinteistöhuolto
+rule: *Kiinteistö* (property) + *huolto* (maintenance). Listen for *lt* versus weak *ll* in *kiinteistöhuollon* and partitive *-a*.
 vs: kiinteistöhuolto | building maintenance | huoltoyhtiö | maintenance company
-options: kiinteistöhuolto; huoltoyhtiö; kotivakuutus
+options: kiinteistöhuolto; kiinteistöhuollon; kiinteistöhuoltoa
 lang: en
 
 # kellarikomero | kellarikomero | word | noun | B1.1 | basement storage room
@@ -214,10 +214,10 @@ ex: Kävin hakemassa talvitakin kellarikomerosta. | ~ Mä kävin hakeen talvitak
 > typed | Hain talvitakin ___. | kellarikomerosta / kellarikomerostani | kellarikomero
 no: kellarikomerossa = Fetching something from inside takes *-sta*: *kellarikomerosta*.
 ex: Hain talvitakin kellarikomerosta. | Mä hain talvitakin kellarikomerosta. | I fetched my winter coat from the basement storage room.
-> listen | Which word is it? | kellarikomero
-rule: *Kellari* (basement) + *komero* (cupboard or small room).
+> listen | Which form do you hear? | kellarikomero
+rule: *Kellari* (basement) + *komero* (cupboard or small room). Listen for the basic form versus *kellarikomeron* and *kellarikomeroa*.
 vs: kellarikomero | basement storage | keittokomero | kitchenette
-options: kellarikomero; keittokomero; varastokoppi
+options: kellarikomero; kellarikomeron; kellarikomeroa
 lang: en
 
 # kerhohuone | kerhohuone | word | noun | A2.2 | residents’ clubroom, common room
@@ -227,10 +227,10 @@ ex: Varasimme kerhohuoneen lauantai-illaksi. | Me varattiin kerhohuone lauantai-
 > typed | Kokous pidetään talon ___. | kerhohuoneessa | kerhohuone
 no: kerhohuonessa = Remember the long *-ee-* stem of *huone*: *kerhohuoneessa*.
 ex: Kokous pidetään talon kerhohuoneessa. | Kokous pidetään talon kerhohuoneessa. | The meeting will be held in the building’s common room.
-> listen | Which word is it? | kerhohuone
-rule: *Kerho* (club) + *huone* (room).
+> listen | Which form do you hear? | kerhohuone
+rule: *Kerho* (club) + *huone* (room). Listen for the short *-e* versus the long *-ee-* stem in *kerhohuoneen* and *kerhohuoneet*.
 vs: kerhohuone | common room | olohuone | living room
-options: kerhohuone; olohuone; kylpyhuone
+options: kerhohuone; kerhohuoneen; kerhohuoneet
 lang: en
 
 # postilaatikko | postilaatikko | word | noun | A2.1 | letterbox, mailbox
@@ -241,10 +241,10 @@ ex: Hae posti postilaatikosta. | Hae posti postilaatikosta. | Fetch the mail fro
 > typed | Hain kirjeen ___. | postilaatikosta | postilaatikko
 no: postilaatikkosta = *kk* weakens to *k* before *-sta*: *postilaatikosta*.
 ex: Hain kirjeen postilaatikosta. | Mä hain kirjeen postilaatikosta. | I fetched the letter from the letterbox.
-> listen | Which word is it? | postilaatikko
-rule: *Posti* (mail) + *laatikko* (box).
+> listen | Which form do you hear? | postilaatikko
+rule: *Posti* (mail) + *laatikko* (box). Listen for double *kk* versus weak *k* in *postilaatikon* and partitive *-a*.
 vs: postilaatikko | letterbox | ovikoodi | door code
-options: postilaatikko; ovikoodi; palovaroitin
+options: postilaatikko; postilaatikon; postilaatikkoa
 lang: en
 
 # ovikoodi | ovikoodi | word | noun | A2.2 | door entry code
@@ -254,8 +254,8 @@ ex: Lähetän sinulle ovikoodin tekstiviestillä. | Mä lähetän sulle ovikoodi
 > typed | Muistatko alaoven ___? | ovikoodin | ovikoodi
 no: ovikoodia = Remembering a specific code takes the total object *ovikoodin*.
 ex: Muistatko alaoven ovikoodin? | - | Do you remember the downstairs door code?
-> listen | Which word is it? | ovikoodi
-rule: *Ovi* (door) + *koodi* (code).
+> listen | Which form do you hear? | ovikoodi
+rule: *Ovi* (door) + *koodi* (code). Listen for the basic form versus *ovikoodin* and *ovikoodia*.
 vs: ovikoodi | door code | postilaatikko | letterbox
-options: ovikoodi; postilaatikko; yleisavain
+options: ovikoodi; ovikoodin; ovikoodia
 lang: en

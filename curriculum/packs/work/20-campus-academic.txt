@@ -8,10 +8,10 @@ ex: Tämä kurssi on viisi opintopistettä. | Tää kurssi on viis opintopistett
 > typed | Suoritin tänä syksynä kolmekymmentä ___. | opintopistettä | opintopiste
 no: opintopisteä = *Piste* is a *-e* noun, so its partitive ends in *-ttä*: *opintopistettä*.
 ex: Suoritin tänä syksynä kolmekymmentä opintopistettä. | Mä suoritin tänä syksynä kolkyt opintopistettä. | I completed thirty credits this autumn.
-> listen | Which word is it? | opintopiste
-rule: ‘Opinto’ (study) + *piste* (point, credit).
+> listen | Which form do you hear? | opintopiste
+rule: ‘Opinto’ (study) + *piste* (point, credit). Listen for short *-e* versus the long *-ee-* stem in *opintopisteen* and *opintopisteet*.
 vs: opintopiste | study credit | opintosuoritus | course credit record
-options: opintopiste; opintosuoritus; opintolaina
+options: opintopiste; opintopisteen; opintopisteet
 lang: en
 
 # tiedekunta | tiedekunta | word | noun | B1.1 | university faculty
@@ -20,10 +20,10 @@ forms: genitive = tiedekunnan; partitive = tiedekuntaa; illative = tiedekuntaan;
 ex: Opiskelen kasvatustieteiden tiedekunnassa. | Mä opiskelen kasvatustieteiden tiedekunnassa. | I study in the Faculty of Education.
 > typed | Opiskelen kasvatustieteiden ___. | tiedekunnassa | tiedekunta
 no: tiedekuntassa = *nt* weakens to *nn* before *-ssa*: *tiedekunnassa*.
-> listen | Which word is it? | tiedekunta
-rule: *Tiede* (science) + *kunta* (body) forms *tiedekunta*.
+> listen | Which form do you hear? | tiedekunta
+rule: *Tiede* (science) + *kunta* (body) forms *tiedekunta*. Listen for *nt* versus weak *nn* in *tiedekunnan* and long *-aa* in *tiedekuntaa*.
 vs: tiedekunta | faculty | tutkinto | degree
-options: tiedekunta; tutkinto; seminaari
+options: tiedekunta; tiedekunnan; tiedekuntaa
 lang: en
 
 # paaaine | pääaine | word | noun | B1.1 | major subject
@@ -33,10 +33,10 @@ ex: Minun pääaineeni on tietojenkäsittelytiede. | Mun pääaine on tietojenk�
 > typed | Valitsin tietojenkäsittelyn ___. | pääaineeksi / pääaineekseni | pääaine
 no: pääaineksi = *Aine* is a *-e* noun with a long *-ee-* stem: *pääaineeksi*.
 ex: Valitsin tietojenkäsittelyn pääaineeksi. | Mä valitsin tietojenkäsittelyn pääaineeksi. | I chose computer science as my major.
-> listen | Which word is it? | pääaine
-rule: *Pää* (main) + *aine* (subject) means your major.
+> listen | Which form do you hear? | pääaine
+rule: *Pää* (main) + *aine* (subject) means your major. Listen for short *-e* versus the long *-ee-* stem in *pääaineen* and *pääaineet*.
 vs: pääaine | major subject | sivuaine | minor subject
-options: pääaine; sivuaine; harjoitustyö
+options: pääaine; pääaineen; pääaineet
 lang: en
 
 # sivuaine | sivuaine | word | noun | B1.1 | minor subject
@@ -46,10 +46,10 @@ ex: Valitsin psykologian sivuaineekseni. | Mä valitsin psykologian sivuaineeksi
 > typed | Valitsin psykologian ___. | sivuaineeksi / sivuaineekseni | sivuaine
 no: sivuaineksi = *Aine* is a *-e* noun with a long *-ee-* stem: *sivuaineeksi*.
 ex: Valitsin psykologian sivuaineeksi. | Mä valitsin psykologian sivuaineeksi. | I chose psychology as a minor subject.
-> listen | Which word is it? | sivuaine
-rule: *Sivu* (side) + *aine* (subject) means a minor subject.
+> listen | Which form do you hear? | sivuaine
+rule: *Sivu* (side) + *aine* (subject) means a minor subject. Listen for short *-e* versus *sivuaineen* and *sivuaineet*.
 vs: sivuaine | minor subject | pääaine | major subject
-options: sivuaine; pääaine; luento
+options: sivuaine; sivuaineen; sivuaineet
 lang: en
 
 # vaitoskirja | väitöskirja | word | noun | B2.1 | doctoral dissertation
@@ -58,10 +58,10 @@ forms: genitive = väitöskirjan; partitive = väitöskirjaa; illative = väitö
 ex: Hän kirjoittaa väitöskirjaa Tampereen yliopistossa. | Se kirjottaa väitöskirjaa Tampereen yliopistossa. | He or she is writing a doctoral dissertation at Tampere University.
 > typed | Hän kirjoittaa ___ Tampereen yliopistossa. | väitöskirjaa / väitöskirjaansa | väitöskirja
 no: väitöskirjan = Writing that is still in progress uses the partitive *väitöskirjaa*.
-> listen | Which word is it? | väitöskirja
-rule: *Väitös* (defence) + *kirja* (book) is a doctoral thesis.
+> listen | Which form do you hear? | väitöskirja
+rule: *Väitös* (defence) + *kirja* (book) is a doctoral thesis. Listen for short final *-a* versus *-an* and long *-aa*.
 vs: väitöskirja | doctoral dissertation | harjoitustyö | coursework assignment
-options: väitöskirja; harjoitustyö; kirjatentti
+options: väitöskirja; väitöskirjan; väitöskirjaa
 lang: en
 
 # vaitella | väitellä | word | verb, type 3 | B2.1 | to defend a thesis; to argue, debate
@@ -70,10 +70,10 @@ forms: I, present = väittelen; I, past = väittelin; gradation = t : tt
 ex: Hän väitteli tohtoriksi viime keväänä. | Se väitteli tohtoriksi viime keväänä. | He or she defended a doctoral thesis last spring.
 > typed | Hän ___ tohtoriksi viime keväänä. | väitteli | väitellä
 no: väiteli = Verb type 3 has reverse gradation: weak *t* in *väitellä* strengthens to *tt* in *väitteli*.
-> listen | Which word is it? | väitellä
-rule: *Väitellä* means both to debate and to defend a doctoral dissertation.
+> listen | Which form do you hear? | väitellä
+rule: *Väitellä* means both to debate and to defend a doctoral dissertation. Listen for the infinitive with weak *t* versus past *väitteli* and passive *väitellään*.
 vs: väitellä | defend a thesis, debate | ilmoittautua | register, enrol
-options: väitellä; ilmoittautua; väitöskirja
+options: väitellä; väitteli; väitellään
 lang: en
 
 # opintolaina | opintolaina | word | noun | B1.1 | student loan
@@ -82,10 +82,10 @@ forms: genitive = opintolainan; partitive = opintolainaa; illative = opintolaina
 ex: Moni opiskelija nostaa opintolainaa syksyllä. | Moni opiskelija nostaa opintolainaa syksyllä. | Many students draw a student loan in autumn.
 > typed | Moni opiskelija nostaa ___ syksyllä. | opintolainaa | opintolaina
 no: opintolainan = Good Finnish for taking out one particular loan. The card means drawing loan money in general: *opintolainaa*.
-> listen | Which word is it? | opintolaina
-rule: ‘Opinto’ (study) + *laina* (loan).
+> listen | Which form do you hear? | opintolaina
+rule: ‘Opinto’ (study) + *laina* (loan). Listen for short final *-a* versus *-an* and long *-aa*.
 vs: opintolaina | student loan | opintosuoritus | study attainment
-options: opintolaina; opintosuoritus; opintopiste
+options: opintolaina; opintolainan; opintolainaa
 lang: en
 
 # opintosuoritus | opintosuoritus | word | noun | B1.2 | study attainment, completed course record
@@ -95,10 +95,10 @@ ex: Opintosuoritus näkyy järjestelmässä kahden viikon sisällä. | Opintosuo
 > typed | Tarkistin uuden ___ rekisteristä. | opintosuorituksen | opintosuoritus
 no: opintosuoritusen = *-us* nouns from verbs take the *-ukse-* stem: *opintosuorituksen*.
 ex: Tarkistin uuden opintosuorituksen rekisteristä. | Mä tarkistin uuden opintosuorituksen rekisteristä. | I checked the new course record in the register.
-> listen | Which word is it? | opintosuoritus
-rule: *Suoritus* (completion, attainment) forms *opintosuoritus* (study record).
+> listen | Which form do you hear? | opintosuoritus
+rule: *Suoritus* (completion, attainment) forms *opintosuoritus* (study record). Listen for *-us* versus *-usta* and *-uksen*.
 vs: opintosuoritus | study attainment | opintolaina | student loan
-options: opintosuoritus; opintolaina; opintopiste
+options: opintosuoritus; opintosuoritusta; opintosuorituksen
 lang: en
 
 # kirjatentti | kirjatentti | word | noun | B1.1 | book exam
@@ -108,10 +108,10 @@ ex: Ilmoittauduin kirjatenttiin ensi viikoksi. | Mä ilmottauduin kirjatenttiin 
 > typed | Luin kaksi viikkoa ___ varten. | kirjatenttiä | kirjatentti
 no: kirjatentin = The postposition *varten* requires the partitive case: *kirjatenttiä varten*.
 ex: Luin kaksi viikkoa kirjatenttiä varten. | Mä luin kaks viikkoa kirjatenttiä varten. | I studied for two weeks for the book exam.
-> listen | Which word is it? | kirjatentti
-rule: *Kirja* (book) + *tentti* (university exam).
+> listen | Which form do you hear? | kirjatentti
+rule: *Kirja* (book) + *tentti* (university exam). Listen for double *tt* versus weak *t* in *kirjatentin* and partitive *-ä*.
 vs: kirjatentti | book exam | harjoitustyö | coursework assignment
-options: kirjatentti; harjoitustyö; väitöskirja
+options: kirjatentti; kirjatentin; kirjatenttiä
 lang: en
 
 # luento | luento | word | noun | A2.1 | lecture
@@ -122,9 +122,9 @@ ex: Luento alkaa kello kymmenen päärakennuksessa. | ~ Luento alkaa kymmeneltä
 no: luentolla = *nt* weakens to *nn* before *-lla*: *luennolla*.
 ex: Olin aamulla mielenkiintoisella luennolla. | Mä olin aamulla mielenkiintosella luennolla. | I attended an interesting lecture in the morning.
 > listen | Which word is it? | luento
-rule: Attending a lecture uses the outer case *-lla*: *luennolla*.
-vs: luento | lecture | seminaari | seminar
-options: luento; seminaari; lukukausi
+rule: Attending a lecture uses the outer case *-lla*: *luennolla*. Listen for *e* in *luento* (lecture) versus *o* in *luonto* (nature) and weak *nn* in *luennon*.
+vs: luento | lecture | luonto | nature
+options: luento; luonto; luennon
 lang: en
 
 # seminaari | seminaari | word | noun | B1.1 | seminar
@@ -134,10 +134,10 @@ ex: Esittelen tutkimussuunnitelmani seminaarissa. | Mä esittelen mun tutkimussu
 > typed | Esittelen suunnitelmani ___. | seminaarissa | seminaari
 no: seminaarilla = Unlike *luennolla*, being in a seminar uses *-ssa*: *seminaarissa*.
 ex: Esittelen suunnitelmani seminaarissa. | Mä esittelen mun suunnitelman seminaarissa. | I will present my plan in the seminar.
-> listen | Which word is it? | seminaari
-rule: Use *-ssa* for *seminaarissa* (in a seminar) and *-lla* for *luennolla* (at a lecture).
+> listen | Which form do you hear? | seminaari
+rule: Use *-ssa* for *seminaarissa* (in a seminar) and *-lla* for *luennolla* (at a lecture). Listen for the basic form versus *-n* and *-a*.
 vs: seminaari | seminar | luento | lecture
-options: seminaari; luento; tiedekunta
+options: seminaari; seminaarin; seminaaria
 lang: en
 
 # harjoitustyo | harjoitustyö | word | noun | B1.1 | coursework assignment, project work
@@ -147,10 +147,10 @@ ex: Palautimme harjoitustyön ennen määräaikaa. | Me palautettiin harjoitusty
 > typed | Palautimme ___ ajoissa. | harjoitustyön / harjoitustyömme | harjoitustyö
 no: harjoitustyötä = Completing and submitting the assignment takes the total object *harjoitustyön*.
 ex: Palautimme harjoitustyön ajoissa. | Me palautettiin harjoitustyö ajoissa. | We submitted the coursework assignment on time.
-> listen | Which word is it? | harjoitustyö
-rule: *Harjoitus* (practice) + *työ* (work).
+> listen | Which form do you hear? | harjoitustyö
+rule: *Harjoitus* (practice) + *työ* (work). Listen for the bare ending versus *-n* and partitive *-tä*.
 vs: harjoitustyö | coursework | kirjatentti | book exam
-options: harjoitustyö; kirjatentti; pääaine
+options: harjoitustyö; harjoitustyön; harjoitustyötä
 lang: en
 
 # lukuvuosi | lukuvuosi | word | noun | A2.2 | academic year
@@ -160,10 +160,10 @@ ex: Uusi lukuvuosi alkaa syyskuun alussa. | Uus lukuvuosi alkaa syyskuun alussa.
 > typed | Ilmoittauduin läsnä olevaksi koko ___. | lukuvuodeksi | lukuvuosi
 no: lukuvuosiksi = *Vuosi* uses the *-vuode-* stem before *-ksi*: *lukuvuodeksi*.
 ex: Ilmoittauduin läsnä olevaksi koko lukuvuodeksi. | Mä ilmottauduin läsnä olevaksi koko lukuvuodeksi. | I enrolled as attending for the whole academic year.
-> listen | Which word is it? | lukuvuosi
-rule: *Luku* (reading, study) + *vuosi* (year).
+> listen | Which form do you hear? | lukuvuosi
+rule: *Luku* (reading, study) + *vuosi* (year). Contrast *lukuvuosi* (year) with *lukukausi* (term) and genitive *lukuvuoden*.
 vs: lukuvuosi | academic year | lukukausi | academic term
-options: lukuvuosi; lukukausi; palautuspäivä
+options: lukuvuosi; lukukausi; lukuvuoden
 lang: en
 
 # lukukausi | lukukausi | word | noun | A2.2 | academic term, semester
@@ -173,10 +173,10 @@ ex: Kevätlukukausi päättyy toukokuun lopussa. | ~ Kevätlukukausi loppuu touk
 > typed | Opiskelen yhden ___ vaihdossa. | lukukauden | lukukausi
 no: lukukausin = *Kausi* takes the *-kaude-* stem: *lukukauden*.
 ex: Opiskelen yhden lukukauden vaihdossa. | Mä opiskelen yhen lukukauden vaihdossa. | I am studying for one term on exchange.
-> listen | Which word is it? | lukukausi
-rule: *Lukukausi* is one term; *lukuvuosi* is the full academic year.
+> listen | Which form do you hear? | lukukausi
+rule: *Lukukausi* is one term; *lukuvuosi* is the full academic year, and *lukukauden* is the genitive.
 vs: lukukausi | academic term | lukuvuosi | academic year
-options: lukukausi; lukuvuosi; luento
+options: lukukausi; lukuvuosi; lukukauden
 lang: en
 
 # ilmoittautua | ilmoittautua | word | verb, type 1 | A2.2 | to register, sign up, enrol
@@ -186,10 +186,10 @@ ex: Ilmoittauduin suomen kurssille eilen. | Mä ilmottauduin suomen kurssille ei
 > typed | ___ kurssille viime viikolla. | Ilmoittauduin | ilmoittautua
 no: Ilmoittautuin = *t* weakens to *d* in the closed stem: *ilmoittauduin*.
 ex: Ilmoittauduin kurssille viime viikolla. | Mä ilmottauduin kurssille viime viikolla. | I signed up for the course last week.
-> listen | Which word is it? | ilmoittautua
-rule: Reflexive *-utu-* verb meaning to enrol or register oneself.
+> listen | Which form do you hear? | ilmoittautua
+rule: Reflexive *-utu-* verb meaning to enrol or register oneself. Listen for infinitive *-ua* versus third-person *-uu* and first-person *ilmoittaudun*.
 vs: ilmoittautua | sign up, enrol | väitellä | defend a thesis
-options: ilmoittautua; väitellä; ohjaaja
+options: ilmoittautua; ilmoittautuu; ilmoittaudun
 lang: en
 
 # palautuspaiva | palautuspäivä | word | noun | B1.1 | submission deadline, due date
@@ -201,10 +201,10 @@ no: palautuspäivän = Here *palautuspäivä* is the subject of *siirtyi*, so it
 no: määräaika = A good word for a deadline too. The card asks for *palautuspäivä*.
 lemma: palautuspäivä
 ex: Esseiden palautuspäivä siirtyi perjantaiksi. | Esseiden palautuspäivä siirty perjantaiksi. | The submission deadline for the essays moved to Friday.
-> listen | Which word is it? | palautuspäivä
-rule: *Palautus* (return, submission) + *päivä* (day).
+> listen | Which form do you hear? | palautuspäivä
+rule: *Palautus* (return, submission) + *päivä* (day). Listen for short final *-ä* versus *-än* and long *-ää*.
 vs: palautuspäivä | due date | lukukausi | academic term
-options: palautuspäivä; lukukausi; lukuvuosi
+options: palautuspäivä; palautuspäivän; palautuspäivää
 lang: en
 
 # ohjaaja | ohjaaja | word | noun | B1.1 | thesis supervisor; instructor, director
@@ -214,10 +214,10 @@ ex: Sovin tapaamisen ohjaajani kanssa. | Mä sovin tapaamisen mun ohjaajan kanss
 > typed | Lähetin luonnoksen ___. | ohjaajalle / ohjaajalleni | ohjaaja
 no: ohjaajaan = Sending something to a person takes *-lle*: *ohjaajalle*.
 ex: Lähetin luonnoksen ohjaajalle. | Mä lähetin luonnoksen ohjaajalle. | I sent the draft to the supervisor.
-> listen | Which word is it? | ohjaaja
-rule: *Ohjata* (to guide) gives *ohjaaja* (supervisor, instructor).
+> listen | Which form do you hear? | ohjaaja
+rule: *Ohjata* (to guide) gives *ohjaaja* (supervisor, instructor). Listen for short final *-a* versus *-an* and long *-aa*.
 vs: ohjaaja | supervisor | maisteri | Master’s graduate
-options: ohjaaja; maisteri; kandidaatti
+options: ohjaaja; ohjaajan; ohjaajaa
 lang: en
 
 # diplomityo | diplomityö | word | noun | B1.2 | Master’s thesis in engineering or architecture
@@ -227,10 +227,10 @@ ex: Hän tekee diplomityötä paikallisessa yrityksessä. | Se tekee diplomityö
 > typed | Hän palautti ___ huhtikuussa. | diplomityön / diplomityönsä | diplomityö
 no: diplomityötä = Handing in the finished thesis takes the total object *diplomityön*.
 ex: Hän palautti diplomityön huhtikuussa. | Se palautti diplomityön huhtikuussa. | He or she submitted the Master’s thesis in April.
-> listen | Which word is it? | diplomityö
-rule: *Diplomityö* is the engineering Master’s thesis, common on the Hervanta campus.
+> listen | Which form do you hear? | diplomityö
+rule: *Diplomityö* is the engineering Master’s thesis, common on the Hervanta campus. Listen for the basic form versus *-n* and partitive *-tä*.
 vs: diplomityö | engineering Master’s thesis | väitöskirja | doctoral dissertation
-options: diplomityö; väitöskirja; harjoitustyö
+options: diplomityö; diplomityön; diplomityötä
 lang: en
 
 # kandidaatti | kandidaatti | word | noun | B1.1 | Bachelor’s graduate; candidate
@@ -240,10 +240,10 @@ ex: Valmistuin kandidaatiksi viime kesänä. | ~ Mä valmistuin kandiks viime ke
 > typed | Valmistuin ___ viime kesänä. | kandidaatiksi | kandidaatti
 no: kandidaattiksi = *tt* weakens to *t* before *-ksi*: *kandidaatiksi*.
 ex: Valmistuin kandidaatiksi viime kesänä. | ~ Mä valmistuin kandiks viime kesänä. | I graduated with a Bachelor’s degree last summer.
-> listen | Which word is it? | kandidaatti
-rule: *Valmistua* + *-ksi* expresses graduating as a *kandidaatti* or *maisteri*.
+> listen | Which form do you hear? | kandidaatti
+rule: *Valmistua* + *-ksi* expresses graduating as a *kandidaatti* or *maisteri*. Listen for double *tt* versus weak *t* in *kandidaatin* and partitive *-a*.
 vs: kandidaatti | Bachelor’s degree holder | maisteri | Master’s degree holder
-options: kandidaatti; maisteri; ohjaaja
+options: kandidaatti; kandidaatin; kandidaattia
 lang: en
 
 # maisteri | maisteri | word | noun | B1.1 | Master’s graduate
@@ -252,10 +252,10 @@ forms: genitive = maisterin; partitive = maisteria; illative = maisteriin
 ex: Hän valmistuu maisteriksi ensi keväänä. | Se valmistuu maisteriksi ens keväänä. | He or she will graduate with a Master’s degree next spring.
 > typed | Hän valmistuu ___ ensi keväänä. | maisteriksi | maisteri
 no: maisterina = Graduating into a new status uses the translative *-ksi*, not essive *-na*.
-> listen | Which word is it? | maisteri
-rule: *Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to graduate with a Master’s.
+> listen | Which form do you hear? | maisteri
+rule: *Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to graduate with a Master’s. Listen for the basic form versus *-n* and *-a*.
 vs: maisteri | Master’s degree holder | kandidaatti | Bachelor’s degree holder
-options: maisteri; kandidaatti; diplomityö
+options: maisteri; maisterin; maisteria
 lang: en
 
 # gradu | gradu | word | noun | B1.1 | Master’s thesis

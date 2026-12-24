@@ -356,3 +356,36 @@ describe('R7.1.4 English items', () => {
     }
   })
 })
+
+function editDistance(a: string, b: string): number {
+  const dp = Array.from({ length: b.length + 1 }, (_, j) => j)
+  for (let i = 1; i <= a.length; i++) {
+    let prev = dp[0]!
+    dp[0] = i
+    for (let j = 1; j <= b.length; j++) {
+      const cur = dp[j]!
+      dp[j] = a[i - 1] === b[j - 1] ? prev : 1 + Math.min(prev, dp[j]!, dp[j - 1]!)
+      prev = cur
+    }
+  }
+  return dp[b.length]!
+}
+
+describe('R7.4.1 listening distractors', () => {
+  it('R7.4.1 keeps every word-level listening distractor in Finnish packs within 3 edits of the answer', () => {
+    for (const pack of ['housing', 'health', 'transport', 'work', 'spoken', 'core']) {
+      const data = JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack
+      for (const n of data.notes) {
+        for (const c of n.cards) {
+          if (c.mode !== 'listen' || !c.prompt.options || c.prompt.audio) continue
+          const target = c.answer.display.toLowerCase()
+          const distractors = c.prompt.options.filter((o) => o.toLowerCase() !== target)
+          expect(distractors.length, n.key).toBeGreaterThanOrEqual(1)
+          for (const option of distractors) {
+            expect(editDistance(target, option.toLowerCase()), `${n.key}: ${target} vs ${option}`).toBeLessThanOrEqual(3)
+          }
+        }
+      }
+    }
+  })
+})

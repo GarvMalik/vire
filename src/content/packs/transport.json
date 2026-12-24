@@ -1575,13 +1575,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "matkalippu",
-              "arkilippu",
-              "reittiopas"
+              "matkalipun",
+              "matkalippua"
             ]
           },
           "answer": {
@@ -1595,7 +1595,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Matka* (trip) + *lippu* (ticket).",
+              "text": "*Matka* (trip) + *lippu* (ticket). Listen for double *pp* versus weak *p* in *matkalipun* and partitive *-a*.",
               "contrast": {
                 "a": "matkalippu",
                 "aGloss": "travel ticket",
@@ -1701,13 +1701,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "lähijuna",
-              "kaukojuna",
-              "linja-auto"
+              "lähijunan",
+              "lähijunaa"
             ]
           },
           "answer": {
@@ -1721,7 +1721,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Lähi* (nearby, local) + *juna* (train).",
+              "text": "*Lähi* (nearby, local) + *juna* (train). Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "lähijuna",
                 "aGloss": "commuter train",
@@ -1829,13 +1829,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "linja-auto",
-              "lähijuna",
-              "polkupyörä"
+              "linja-auton",
+              "linja-autoa"
             ]
           },
           "answer": {
@@ -1849,7 +1849,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Linja-auto* is the formal word for *bussi* and appears on station signs.",
+              "text": "*Linja-auto* is the formal word for *bussi* and appears on station signs. Listen for the basic form versus *-n* and *-a*.",
               "contrast": {
                 "a": "linja-auto",
                 "aGloss": "bus, coach",
@@ -1959,13 +1959,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "polkupyörä",
-              "potkulauta",
-              "kävelytie"
+              "polkupyörän",
+              "polkupyörää"
             ]
           },
           "answer": {
@@ -1979,7 +1979,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Polkea* (to pedal) + *pyörä* (wheel).",
+              "text": "*Polkea* (to pedal) + *pyörä* (wheel). Listen for short final *-ä* versus *-än* and long *-ää*.",
               "contrast": {
                 "a": "polkupyörä",
                 "aGloss": "bicycle",
@@ -2085,13 +2085,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kävelytie",
-              "jalkakäytävä",
-              "alikulkutunneli"
+              "kävelytien",
+              "kävelytietä"
             ]
           },
           "answer": {
@@ -2105,7 +2105,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kävely* (walking) + *tie* (path, road).",
+              "text": "*Kävely* (walking) + *tie* (path, road). Listen for the bare ending versus *-n* and partitive *-tä*.",
               "contrast": {
                 "a": "kävelytie",
                 "aGloss": "footpath",
@@ -4374,13 +4374,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "opiskelija-alennus",
-              "matkalippu",
-              "vaihtoyhteys"
+              "opiskelija-alennusta",
+              "opiskelija-alennuksen"
             ]
           },
           "answer": {
@@ -4394,7 +4394,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Identical vowels across a compound join take a hyphen: *opiskelija-alennus*.",
+              "text": "Identical vowels across a compound join take a hyphen: *opiskelija-alennus*. Listen for *-us* versus *-usta* and *-uksen*.",
               "contrast": {
                 "a": "opiskelija-alennus",
                 "aGloss": "student discount",
@@ -4504,13 +4504,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kaukojuna",
-              "lähijuna",
-              "linja-auto"
+              "kaukojunan",
+              "kaukojunaa"
             ]
           },
           "answer": {
@@ -4524,7 +4524,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kauko* (long-distance) + *juna* (train).",
+              "text": "*Kauko* (long-distance) + *juna* (train). Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "kaukojuna",
                 "aGloss": "long-distance train",
@@ -4633,13 +4633,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "potkulauta",
-              "polkupyörä",
-              "jalkakäytävä"
+              "potkulaudan",
+              "potkulautaa"
             ]
           },
           "answer": {
@@ -4653,7 +4653,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Potku* (kick) + *lauta* (board).",
+              "text": "*Potku* (kick) + *lauta* (board). Listen for *t* versus weak *d* in *potkulaudan* and long *-aa* in *potkulautaa*.",
               "contrast": {
                 "a": "potkulauta",
                 "aGloss": "scooter",
@@ -4751,13 +4751,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "jalkakäytävä",
-              "kävelytie",
-              "ylikulku"
+              "jalkakäytävän",
+              "jalkakäytävää"
             ]
           },
           "answer": {
@@ -4771,7 +4771,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Jalka* (foot) + *käytävä* (corridor or walkway).",
+              "text": "*Jalka* (foot) + *käytävä* (corridor or walkway). Listen for short final *-ä* versus *-än* and long *-ää*.",
               "contrast": {
                 "a": "jalkakäytävä",
                 "aGloss": "pavement",
@@ -4879,13 +4879,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "pysäköintialue",
-              "pysäköintikiekko",
-              "taksitolppa"
+              "pysäköintialueen",
+              "pysäköintialueet"
             ]
           },
           "answer": {
@@ -4899,7 +4899,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Pysäköinti* (parking) + *alue* (area).",
+              "text": "*Pysäköinti* (parking) + *alue* (area). Listen for short *-e* versus the long *-ee-* stem in *pysäköintialueen* and *pysäköintialueet*.",
               "contrast": {
                 "a": "pysäköintialue",
                 "aGloss": "parking area",
@@ -5009,13 +5009,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "taksitolppa",
-              "lähtöasema",
-              "määränpää"
+              "taksitolpan",
+              "taksitolppaa"
             ]
           },
           "answer": {
@@ -5029,7 +5029,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Taksi* (taxi) + *tolppa* (post) means a taxi rank.",
+              "text": "*Taksi* (taxi) + *tolppa* (post) means a taxi rank. Listen for double *pp* versus weak *p* in *taksitolpan* and long *-aa* in *taksitolppaa*.",
               "contrast": {
                 "a": "taksitolppa",
                 "aGloss": "taxi rank",
@@ -5138,13 +5138,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "reittiopas",
-              "vaihtoyhteys",
-              "matkalippu"
+              "reittiopasta",
+              "reittioppaan"
             ]
           },
           "answer": {
@@ -5158,7 +5158,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Opas* (guide) doubles *p* in inflected stems: *reittiopas* -> *reittioppaasta*.",
+              "text": "*Opas* (guide) doubles *p* and lengthens *a* in inflected stems: *reittiopas* versus *reittioppaan* and partitive *reittiopasta*.",
               "contrast": {
                 "a": "reittiopas",
                 "aGloss": "journey planner",
@@ -5263,13 +5263,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "yövuoro",
-              "arkilippu",
-              "vaihtoyhteys"
+              "yövuoron",
+              "yövuoroa"
             ]
           },
           "answer": {
@@ -5283,7 +5283,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Yö* (night) + *vuoro* (service turn or shift).",
+              "text": "*Yö* (night) + *vuoro* (service turn or shift). Listen for the basic form versus *-n* and *-a*.",
               "contrast": {
                 "a": "yövuoro",
                 "aGloss": "night service",
@@ -7262,13 +7262,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "alikulkutunneli",
-              "ylikulku",
-              "kävelytie"
+              "alikulkutunnelin",
+              "alikulkutunnelia"
             ]
           },
           "answer": {
@@ -7282,7 +7282,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Ali* (under) + *kulku* (passage) + *tunneli* (tunnel).",
+              "text": "*Ali* (under) + *kulku* (passage) + *tunneli* (tunnel). Listen for the basic form versus *-n* and *-a*.",
               "contrast": {
                 "a": "alikulkutunneli",
                 "aGloss": "underpass",
@@ -7391,13 +7391,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "ylikulku",
-              "alikulkutunneli",
-              "jalkakäytävä"
+              "ylikulun",
+              "ylikulkua"
             ]
           },
           "answer": {
@@ -7411,7 +7411,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Yli* (over) + *kulku* (passage) contrasts with *ali* (under).",
+              "text": "*Yli* (over) + *kulku* (passage) contrasts with *ali* (under). Listen for *k* versus its loss in *ylikulun* and partitive *-a*.",
               "contrast": {
                 "a": "ylikulku",
                 "aGloss": "overpass",
@@ -7522,13 +7522,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "pysäköintikiekko",
-              "pysäköintialue",
-              "matkalippu"
+              "pysäköintikiekon",
+              "pysäköintikiekkoa"
             ]
           },
           "answer": {
@@ -7542,7 +7542,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kiekko* is a disc or puck; *pysäköintikiekko* is a windscreen parking disc.",
+              "text": "*Kiekko* is a disc or puck; *pysäköintikiekko* is a windscreen parking disc. Listen for double *kk* versus weak *k* in *pysäköintikiekon*.",
               "contrast": {
                 "a": "pysäköintikiekko",
                 "aGloss": "parking disc",
@@ -7648,13 +7648,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "lähtöasema",
-              "määränpää",
-              "vaihtoyhteys"
+              "lähtöaseman",
+              "lähtöasemaa"
             ]
           },
           "answer": {
@@ -7668,7 +7668,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Lähtö* (departure) + *asema* (station).",
+              "text": "*Lähtö* (departure) + *asema* (station). Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "lähtöasema",
                 "aGloss": "departure station",
@@ -7774,13 +7774,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "määränpää",
-              "lähtöasema",
-              "reittiopas"
+              "määränpään",
+              "määränpäätä"
             ]
           },
           "answer": {
@@ -7794,7 +7794,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Pää* (end) takes the *-hVn* illative: *määränpäähän*.",
+              "text": "*Pää* (end) takes the *-hVn* illative: *määränpäähän*. Listen for bare *-pää* versus *-pään* and *-päätä*.",
               "contrast": {
                 "a": "määränpää",
                 "aGloss": "destination",
@@ -7903,13 +7903,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "arkilippu",
-              "yövuoro",
-              "matkalippu"
+              "arkilipun",
+              "arkilippua"
             ]
           },
           "answer": {
@@ -7923,7 +7923,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Arki* (weekday) + *lippu* (ticket).",
+              "text": "*Arki* (weekday) + *lippu* (ticket). Listen for double *pp* versus weak *p* in *arkilipun* and partitive *-a*.",
               "contrast": {
                 "a": "arkilippu",
                 "aGloss": "weekday ticket",
@@ -8148,13 +8148,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "vaihtoyhteys",
-              "reittiopas",
-              "yövuoro"
+              "vaihtoyhteyttä",
+              "vaihtoyhteyden"
             ]
           },
           "answer": {
@@ -8168,7 +8168,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Vaihto* (transfer) + *yhteys* (connection).",
+              "text": "*Vaihto* (transfer) + *yhteys* (connection). Listen for *-ys* versus *-yttä* and *-yden*.",
               "contrast": {
                 "a": "vaihtoyhteys",
                 "aGloss": "transfer connection",

@@ -868,8 +868,8 @@
             "gloss": null,
             "options": [
               "luento",
-              "seminaari",
-              "lukukausi"
+              "luonto",
+              "luennon"
             ]
           },
           "answer": {
@@ -883,12 +883,12 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Attending a lecture uses the outer case *-lla*: *luennolla*.",
+              "text": "Attending a lecture uses the outer case *-lla*: *luennolla*. Listen for *e* in *luento* (lecture) versus *o* in *luonto* (nature) and weak *nn* in *luennon*.",
               "contrast": {
                 "a": "luento",
                 "aGloss": "lecture",
-                "b": "seminaari",
-                "bGloss": "seminar"
+                "b": "luonto",
+                "bGloss": "nature"
               }
             },
             "examples": [
@@ -2428,13 +2428,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "opintopiste",
-              "opintosuoritus",
-              "opintolaina"
+              "opintopisteen",
+              "opintopisteet"
             ]
           },
           "answer": {
@@ -2448,7 +2448,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "‘Opinto’ (study) + *piste* (point, credit).",
+              "text": "‘Opinto’ (study) + *piste* (point, credit). Listen for short *-e* versus the long *-ee-* stem in *opintopisteen* and *opintopisteet*.",
               "contrast": {
                 "a": "opintopiste",
                 "aGloss": "study credit",
@@ -2553,13 +2553,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "lukuvuosi",
               "lukukausi",
-              "palautuspäivä"
+              "lukuvuoden"
             ]
           },
           "answer": {
@@ -2573,7 +2573,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Luku* (reading, study) + *vuosi* (year).",
+              "text": "*Luku* (reading, study) + *vuosi* (year). Contrast *lukuvuosi* (year) with *lukukausi* (term) and genitive *lukuvuoden*.",
               "contrast": {
                 "a": "lukuvuosi",
                 "aGloss": "academic year",
@@ -2679,13 +2679,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "lukukausi",
               "lukuvuosi",
-              "luento"
+              "lukukauden"
             ]
           },
           "answer": {
@@ -2699,7 +2699,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Lukukausi* is one term; *lukuvuosi* is the full academic year.",
+              "text": "*Lukukausi* is one term; *lukuvuosi* is the full academic year, and *lukukauden* is the genitive.",
               "contrast": {
                 "a": "lukukausi",
                 "aGloss": "academic term",
@@ -2806,13 +2806,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "ilmoittautua",
-              "väitellä",
-              "ohjaaja"
+              "ilmoittautuu",
+              "ilmoittaudun"
             ]
           },
           "answer": {
@@ -2826,7 +2826,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Reflexive *-utu-* verb meaning to enrol or register oneself.",
+              "text": "Reflexive *-utu-* verb meaning to enrol or register oneself. Listen for infinitive *-ua* versus third-person *-uu* and first-person *ilmoittaudun*.",
               "contrast": {
                 "a": "ilmoittautua",
                 "aGloss": "sign up, enrol",
@@ -5161,13 +5161,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "tiedekunta",
-              "tutkinto",
-              "seminaari"
+              "tiedekunnan",
+              "tiedekuntaa"
             ]
           },
           "answer": {
@@ -5181,7 +5181,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Tiede* (science) + *kunta* (body) forms *tiedekunta*.",
+              "text": "*Tiede* (science) + *kunta* (body) forms *tiedekunta*. Listen for *nt* versus weak *nn* in *tiedekunnan* and long *-aa* in *tiedekuntaa*.",
               "contrast": {
                 "a": "tiedekunta",
                 "aGloss": "faculty",
@@ -5287,13 +5287,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "pääaine",
-              "sivuaine",
-              "harjoitustyö"
+              "pääaineen",
+              "pääaineet"
             ]
           },
           "answer": {
@@ -5307,7 +5307,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Pää* (main) + *aine* (subject) means your major.",
+              "text": "*Pää* (main) + *aine* (subject) means your major. Listen for short *-e* versus the long *-ee-* stem in *pääaineen* and *pääaineet*.",
               "contrast": {
                 "a": "pääaine",
                 "aGloss": "major subject",
@@ -5413,13 +5413,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "sivuaine",
-              "pääaine",
-              "luento"
+              "sivuaineen",
+              "sivuaineet"
             ]
           },
           "answer": {
@@ -5433,7 +5433,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Sivu* (side) + *aine* (subject) means a minor subject.",
+              "text": "*Sivu* (side) + *aine* (subject) means a minor subject. Listen for short *-e* versus *sivuaineen* and *sivuaineet*.",
               "contrast": {
                 "a": "sivuaine",
                 "aGloss": "minor subject",
@@ -5538,13 +5538,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "opintolaina",
-              "opintosuoritus",
-              "opintopiste"
+              "opintolainan",
+              "opintolainaa"
             ]
           },
           "answer": {
@@ -5558,7 +5558,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "‘Opinto’ (study) + *laina* (loan).",
+              "text": "‘Opinto’ (study) + *laina* (loan). Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "opintolaina",
                 "aGloss": "student loan",
@@ -5667,13 +5667,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kirjatentti",
-              "harjoitustyö",
-              "väitöskirja"
+              "kirjatentin",
+              "kirjatenttiä"
             ]
           },
           "answer": {
@@ -5687,7 +5687,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Kirja* (book) + *tentti* (university exam).",
+              "text": "*Kirja* (book) + *tentti* (university exam). Listen for double *tt* versus weak *t* in *kirjatentin* and partitive *-ä*.",
               "contrast": {
                 "a": "kirjatentti",
                 "aGloss": "book exam",
@@ -5792,13 +5792,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "seminaari",
-              "luento",
-              "tiedekunta"
+              "seminaarin",
+              "seminaaria"
             ]
           },
           "answer": {
@@ -5812,7 +5812,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "Use *-ssa* for *seminaarissa* (in a seminar) and *-lla* for *luennolla* (at a lecture).",
+              "text": "Use *-ssa* for *seminaarissa* (in a seminar) and *-lla* for *luennolla* (at a lecture). Listen for the basic form versus *-n* and *-a*.",
               "contrast": {
                 "a": "seminaari",
                 "aGloss": "seminar",
@@ -5918,13 +5918,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "harjoitustyö",
-              "kirjatentti",
-              "pääaine"
+              "harjoitustyön",
+              "harjoitustyötä"
             ]
           },
           "answer": {
@@ -5938,7 +5938,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Harjoitus* (practice) + *työ* (work).",
+              "text": "*Harjoitus* (practice) + *työ* (work). Listen for the bare ending versus *-n* and partitive *-tä*.",
               "contrast": {
                 "a": "harjoitustyö",
                 "aGloss": "coursework",
@@ -6047,13 +6047,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "palautuspäivä",
-              "lukukausi",
-              "lukuvuosi"
+              "palautuspäivän",
+              "palautuspäivää"
             ]
           },
           "answer": {
@@ -6067,7 +6067,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Palautus* (return, submission) + *päivä* (day).",
+              "text": "*Palautus* (return, submission) + *päivä* (day). Listen for short final *-ä* versus *-än* and long *-ää*.",
               "contrast": {
                 "a": "palautuspäivä",
                 "aGloss": "due date",
@@ -6173,13 +6173,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "ohjaaja",
-              "maisteri",
-              "kandidaatti"
+              "ohjaajan",
+              "ohjaajaa"
             ]
           },
           "answer": {
@@ -6193,7 +6193,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Ohjata* (to guide) gives *ohjaaja* (supervisor, instructor).",
+              "text": "*Ohjata* (to guide) gives *ohjaaja* (supervisor, instructor). Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "ohjaaja",
                 "aGloss": "supervisor",
@@ -6304,13 +6304,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "kandidaatti",
-              "maisteri",
-              "ohjaaja"
+              "kandidaatin",
+              "kandidaattia"
             ]
           },
           "answer": {
@@ -6324,7 +6324,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Valmistua* + *-ksi* expresses graduating as a *kandidaatti* or *maisteri*.",
+              "text": "*Valmistua* + *-ksi* expresses graduating as a *kandidaatti* or *maisteri*. Listen for double *tt* versus weak *t* in *kandidaatin* and partitive *-a*.",
               "contrast": {
                 "a": "kandidaatti",
                 "aGloss": "Bachelor’s degree holder",
@@ -6430,13 +6430,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "maisteri",
-              "kandidaatti",
-              "diplomityö"
+              "maisterin",
+              "maisteria"
             ]
           },
           "answer": {
@@ -6450,7 +6450,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to graduate with a Master’s.",
+              "text": "*Maisteri* is a Master’s graduate; *valmistua maisteriksi* means to graduate with a Master’s. Listen for the basic form versus *-n* and *-a*.",
               "contrast": {
                 "a": "maisteri",
                 "aGloss": "Master’s degree holder",
@@ -8145,13 +8145,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "opintosuoritus",
-              "opintolaina",
-              "opintopiste"
+              "opintosuoritusta",
+              "opintosuorituksen"
             ]
           },
           "answer": {
@@ -8165,7 +8165,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Suoritus* (completion, attainment) forms *opintosuoritus* (study record).",
+              "text": "*Suoritus* (completion, attainment) forms *opintosuoritus* (study record). Listen for *-us* versus *-usta* and *-uksen*.",
               "contrast": {
                 "a": "opintosuoritus",
                 "aGloss": "study attainment",
@@ -8271,13 +8271,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "diplomityö",
-              "väitöskirja",
-              "harjoitustyö"
+              "diplomityön",
+              "diplomityötä"
             ]
           },
           "answer": {
@@ -8291,7 +8291,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Diplomityö* is the engineering Master’s thesis, common on the Hervanta campus.",
+              "text": "*Diplomityö* is the engineering Master’s thesis, common on the Hervanta campus. Listen for the basic form versus *-n* and partitive *-tä*.",
               "contrast": {
                 "a": "diplomityö",
                 "aGloss": "engineering Master’s thesis",
@@ -8733,13 +8733,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "väitöskirja",
-              "harjoitustyö",
-              "kirjatentti"
+              "väitöskirjan",
+              "väitöskirjaa"
             ]
           },
           "answer": {
@@ -8753,7 +8753,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Väitös* (defence) + *kirja* (book) is a doctoral thesis.",
+              "text": "*Väitös* (defence) + *kirja* (book) is a doctoral thesis. Listen for short final *-a* versus *-an* and long *-aa*.",
               "contrast": {
                 "a": "väitöskirja",
                 "aGloss": "doctoral dissertation",
@@ -8859,13 +8859,13 @@
           "prompt": {
             "lang": "en",
             "instruction": "Listen, and choose the word you hear",
-            "text": "Which word is it?",
+            "text": "Which form do you hear?",
             "cue": null,
             "gloss": null,
             "options": [
               "väitellä",
-              "ilmoittautua",
-              "väitöskirja"
+              "väitteli",
+              "väitellään"
             ]
           },
           "answer": {
@@ -8879,7 +8879,7 @@
             "features": null,
             "form": null,
             "note": {
-              "text": "*Väitellä* means both to debate and to defend a doctoral dissertation.",
+              "text": "*Väitellä* means both to debate and to defend a doctoral dissertation. Listen for the infinitive with weak *t* versus past *väitteli* and passive *väitellään*.",
               "contrast": {
                 "a": "väitellä",
                 "aGloss": "defend a thesis, debate",

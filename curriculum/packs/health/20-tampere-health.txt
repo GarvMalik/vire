@@ -8,10 +8,10 @@ ex: Soitin aamulla terveyskeskukseen. | Mä soitin aamulla terveyskeskukseen. | 
 > typed | Soitin aamulla ___. | terveyskeskukseen | terveyskeskus
 no: terveyskeskuseen = *Keskus* belongs to the *-us/-ukse-* type: *terveyskeskukseen*.
 no: terveyskeskukselle = Also said when you ring a place. The card asks for the illative, *terveyskeskukseen*.
-> listen | Which word is it? | terveyskeskus
-rule: *Terveys* (health) + *keskus* (centre).
+> listen | Which form do you hear? | terveyskeskus
+rule: *Terveys* (health) + *keskus* (centre). Listen for *-us* versus partitive *-usta* and genitive *-uksen*.
 vs: terveyskeskus | health centre | vastaanotto | clinic appointment
-options: terveyskeskus; vastaanotto; kuntoutus
+options: terveyskeskus; terveyskeskusta; terveyskeskuksen
 lang: en
 
 # resepti | resepti | word | noun | A2.1 | prescription; recipe
@@ -20,10 +20,10 @@ forms: genitive = reseptin; partitive = reseptiä; illative = reseptiin
 ex: Lääkäri kirjoitti minulle reseptin. | Lääkäri kirjotti mulle reseptin. | The doctor wrote me a prescription.
 > typed | Lääkäri kirjoitti minulle ___. | reseptin | resepti
 no: reseptiä = Writing one complete prescription takes the total object *reseptin*.
-> listen | Which word is it? | resepti
-rule: *Resepti* means both a doctor’s prescription and a kitchen recipe.
+> listen | Which form do you hear? | resepti
+rule: *Resepti* means both a doctor’s prescription and a kitchen recipe. Listen for the ending: basic form versus *reseptin* and *reseptiä*.
 vs: resepti | prescription | lääkekuuri | course of medicine
-options: resepti; lääkekuuri; kipulääke
+options: resepti; reseptin; reseptiä
 lang: en
 
 # laakekuuri | lääkekuuri | word | noun | B1.1 | course of medicine
@@ -33,10 +33,10 @@ ex: Lääkekuuri kestää seitsemän päivää. | Lääkekuuri kestää seittem�
 > typed | Söin koko ___ loppuun. | lääkekuurin / lääkekuurini | lääkekuuri
 no: lääkekuuria = Finishing the whole course takes the total object *lääkekuurin*.
 ex: Söin koko lääkekuurin loppuun. | Mä söin koko lääkekuurin loppuun. | I finished the entire course of medicine.
-> listen | Which word is it? | lääkekuuri
-rule: *Lääke* (medicine) + *kuuri* (course or regimen).
+> listen | Which form do you hear? | lääkekuuri
+rule: *Lääke* (medicine) + *kuuri* (course or regimen). Listen for the basic form versus *lääkekuurin* and *lääkekuuria*.
 vs: lääkekuuri | course of medicine | kipulääke | painkiller
-options: lääkekuuri; kipulääke; resepti
+options: lääkekuuri; lääkekuurin; lääkekuuria
 lang: en
 
 # kipulaake | kipulääke | word | noun | A2.2 | painkiller, analgesic
@@ -45,10 +45,10 @@ forms: genitive = kipulääkkeen; partitive = kipulääkettä; illative = kipul�
 ex: Voit ottaa kipulääkettä tarvittaessa. | Sä voit ottaa kipulääkettä tarvittaessa. | You can take painkillers if needed.
 > typed | Voit ottaa ___ tarvittaessa. | kipulääkettä | kipulääke
 no: kipulääkkeen = Good Finnish for one dose, ‘a painkiller’. The card asks for an unspecified amount, ‘painkillers’: *kipulääkettä*.
-> listen | Which word is it? | kipulääke
-rule: *Kipu* (pain) + *lääke* (medicine); *lääke* has *kk* in its inflected stem (*kipulääkkee-*).
+> listen | Which form do you hear? | kipulääke
+rule: *Kipu* (pain) + *lääke* (medicine); *lääke* doubles *k* and lengthens *e* in *kipulääkkeen* and *kipulääkkeet*.
 vs: kipulääke | painkiller | lääkekuuri | course of medicine
-options: kipulääke; lääkekuuri; kuumemittari
+options: kipulääke; kipulääkkeen; kipulääkkeet
 lang: en
 
 # kurkkukipu | kurkkukipu | word | noun | A2.1 | sore throat
@@ -57,10 +57,10 @@ forms: genitive = kurkkukivun; partitive = kurkkukipua; illative = kurkkukipuun;
 ex: Minulla on ollut kurkkukipua kaksi päivää. | Mulla on ollu kurkkukipua kaks päivää. | I have had a sore throat for two days.
 > typed | Minulla on ollut ___ kaksi päivää. | kurkkukipua | kurkkukipu
 no: kurkkukipu = Possible Finnish, but the usual way to report a symptom you have had for a while is the partitive, *kurkkukipua*.
-> listen | Which word is it? | kurkkukipu
-rule: *Kurkku* (throat) + *kipu* (pain).
+> listen | Which form do you hear? | kurkkukipu
+rule: *Kurkku* (throat) + *kipu* (pain). Listen for strong *p* versus weak *v* in *kurkkukivun* and partitive *-a*.
 vs: kurkkukipu | sore throat | vatsakipu | stomach ache
-options: kurkkukipu; vatsakipu; päänsärky
+options: kurkkukipu; kurkkukivun; kurkkukipua
 lang: en
 
 # paansarky | päänsärky | word | noun | A2.1 | headache
@@ -71,10 +71,10 @@ ex: Päänsärky meni ohi levon jälkeen. | Päänsärky meni ohi levon jälkeen
 > typed | Lepo auttoi ___. | päänsärkyyn | päänsärky
 no: päänsärkyssä = *Auttaa* + ailment uses the illative: *auttaa päänsärkyyn*.
 ex: Lepo auttoi päänsärkyyn. | Lepo autto päänsärkyyn. | Rest helped with the headache.
-> listen | Which word is it? | päänsärky
-rule: *Pään* (head’s) + *särky* (ache).
+> listen | Which form do you hear? | päänsärky
+rule: *Pään* (head’s) + *särky* (ache). Listen for *k* versus its loss in *päänsäryn* and partitive *-ä*.
 vs: päänsärky | headache | hammassärky | toothache
-options: päänsärky; hammassärky; kurkkukipu
+options: päänsärky; päänsäryn; päänsärkyä
 lang: en
 
 # hammassarky | hammassärky | word | noun | A2.1 | toothache
@@ -84,10 +84,10 @@ ex: Minulla on kova hammassärky. | Mulla on kova hammassärky. | I have a bad t
 > typed | Jouduin varaamaan ajan ___ takia. | hammassäryn | hammassärky
 no: hammassärkyn = *k* disappears before *-n* in *särky*: *hammassäryn*.
 ex: Jouduin varaamaan ajan hammassäryn takia. | ~ Mä jouduin varaan ajan hammassäryn takia. | I had to book an appointment because of a toothache.
-> listen | Which word is it? | hammassärky
-rule: *Hammas* (tooth) + *särky* (ache).
+> listen | Which form do you hear? | hammassärky
+rule: *Hammas* (tooth) + *särky* (ache). Listen for *k* versus weak *hammassäryn* and partitive *hammassärkyä*.
 vs: hammassärky | toothache | päänsärky | headache
-options: hammassärky; päänsärky; vatsakipu
+options: hammassärky; hammassäryn; hammassärkyä
 lang: en
 
 # vatsakipu | vatsakipu | word | noun | A2.1 | stomach ache, abdominal pain
@@ -97,10 +97,10 @@ ex: Vatsakipu alkoi heti lounaan jälkeen. | ~ Mahakipu alko heti lounaan jälke
 > typed | Lääkäri kysyi ___ kestosta. | vatsakivun | vatsakipu
 no: vatsakipun = *p* weakens to *v* in a closed syllable: *vatsakivun*.
 ex: Lääkäri kysyi vatsakivun kestosta. | Lääkäri kysy vatsakivun kestosta. | The doctor asked about the duration of the stomach ache.
-> listen | Which word is it? | vatsakipu
-rule: *Vatsa* (stomach) + *kipu* (pain).
+> listen | Which form do you hear? | vatsakipu
+rule: *Vatsa* (stomach) + *kipu* (pain). Listen for *p* versus weak *v* in *vatsakivun* and partitive *vatsakipua*.
 vs: vatsakipu | stomach ache | kurkkukipu | sore throat
-options: vatsakipu; kurkkukipu; hammassärky
+options: vatsakipu; vatsakivun; vatsakipua
 lang: en
 
 # ensiapu | ensiapu | word | noun | A2.2 | first aid; emergency room
@@ -109,10 +109,10 @@ forms: genitive = ensiavun; partitive = ensiapua; illative = ensiapuun; gradatio
 ex: Menimme illalla sairaalan ensiapuun. | Me mentiin illalla sairaalan ensiapuun. | We went to the hospital emergency room in the evening.
 > typed | Menimme illalla sairaalan ___. | ensiapuun | ensiapu
 no: ensiavussa = Going to the emergency room takes the illative *ensiapuun*.
-> listen | Which word is it? | ensiapu
-rule: *Ensi* (first) + *apu* (help).
+> listen | Which form do you hear? | ensiapu
+rule: *Ensi* (first) + *apu* (help). Listen for *p* versus weak *v* in *ensiavun* and partitive *ensiapua*.
 vs: ensiapu | first aid | kuntoutus | rehabilitation
-options: ensiapu; kuntoutus; vastaanotto
+options: ensiapu; ensiavun; ensiapua
 lang: en
 
 # allergia | allergia | word | noun | A2.1 | allergy
@@ -123,10 +123,10 @@ ex: Minulla on keväällä paha allergia. | Mulla on keväällä paha allergia. 
 no: allergiaa = *Paha* is in the basic form, and the noun after it takes the same form: *paha allergia*.
 lemma: allergia
 ex: Minulla on keväällä paha allergia. | Mulla on keväällä paha allergia. | I have a bad allergy in spring.
-> listen | Which word is it? | allergia
-rule: The stress is on the first syllable and the double *ll* is held.
+> listen | Which form do you hear? | allergia
+rule: The stress is on the first syllable and the double *ll* is held. Listen for short final *-a* versus *-an* and long *-aa*.
 vs: allergia | allergy | ihottuma | rash
-options: allergia; ihottuma; nyrjähdys
+options: allergia; allergian; allergiaa
 lang: en
 
 # rontgen | röntgen | word | noun | B1.1 | X-ray
@@ -135,10 +135,10 @@ forms: genitive = röntgenin; partitive = röntgeniä; illative = röntgeniin
 ex: Lääkäri lähetti minut röntgeniin. | Lääkäri lähetti mut röntgeniin. | The doctor sent me for an X-ray.
 > typed | Lääkäri lähetti minut ___. | röntgeniin | röntgen
 no: röntgenissä = *Lähettää* takes the illative *röntgeniin*.
-> listen | Which word is it? | röntgen
-rule: Loanwords ending in a consonant add *-i-* before case endings: *röntgeniin*.
+> listen | Which form do you hear? | röntgen
+rule: Loanwords ending in a consonant add *-i-* before case endings: *röntgenin*, *röntgeniä*.
 vs: röntgen | X-ray | resepti | prescription
-options: röntgen; resepti; potilas
+options: röntgen; röntgenin; röntgeniä
 lang: en
 
 # kuntoutus | kuntoutus | word | noun | B1.2 | rehabilitation
@@ -148,10 +148,10 @@ ex: Polven kuntoutus kesti useita kuukausia. | ~ Polven kuntoutus kesti monta ku
 > typed | Hän aloitti ___ heti leikkauksen jälkeen. | kuntoutuksen / kuntoutuksensa | kuntoutus
 no: kuntoutusen = Words in *-us* from verbs take the *-ukse-* stem: *kuntoutuksen*.
 ex: Hän aloitti kuntoutuksen heti leikkauksen jälkeen. | Se alotti kuntoutuksen heti leikkauksen jälkeen. | He or she started rehabilitation right after the operation.
-> listen | Which word is it? | kuntoutus
-rule: *Kunto* (condition, fitness) gives *kuntoutus* (rehabilitation).
+> listen | Which form do you hear? | kuntoutus
+rule: *Kunto* (condition, fitness) gives *kuntoutus* (rehabilitation). Listen for *-us* versus *-usta* and *-uksen*.
 vs: kuntoutus | rehabilitation | fysioterapia | physiotherapy
-options: kuntoutus; fysioterapia; ensiapu
+options: kuntoutus; kuntoutusta; kuntoutuksen
 lang: en
 
 # fysioterapia | fysioterapia | word | noun | B1.1 | physiotherapy
@@ -160,10 +160,10 @@ forms: genitive = fysioterapian; partitive = fysioterapiaa; illative = fysiotera
 ex: Käyn fysioterapiassa kerran viikossa. | Mä käyn fysioterapiassa kerran viikossa. | I go to physiotherapy once a week.
 > typed | Käyn ___ kerran viikossa. | fysioterapiassa | fysioterapia
 no: fysioterapiaan = *Käydä* (to attend regularly) pairs with the static *-ssa* case.
-> listen | Which word is it? | fysioterapia
-rule: Regular visits with *käydä* use *-ssa*: *käyn fysioterapiassa*.
+> listen | Which form do you hear? | fysioterapia
+rule: Regular visits with *käydä* use *-ssa*: *käyn fysioterapiassa*. Listen for short final *-a* versus *-an* and long *-aa*.
 vs: fysioterapia | physiotherapy | kuntoutus | rehabilitation
-options: fysioterapia; kuntoutus; allergia
+options: fysioterapia; fysioterapian; fysioterapiaa
 lang: en
 
 # kuumemittari | kuumemittari | word | noun | A2.2 | thermometer (medical)
@@ -173,10 +173,10 @@ ex: Kuumemittari näytti kolmekymmentäkahdeksan astetta. | - | The thermometer 
 > typed | Oletko nähnyt ___ missään? | kuumemittaria | kuumemittari
 no: kuumemittarin = Good Finnish in *Oletko nähnyt kuumemittarin?* With *missään*, ‘anywhere’, the partitive *kuumemittaria* is usual.
 ex: Oletko nähnyt kuumemittaria missään? | Ootsä nähny kuumemittaria missään? | Have you seen the thermometer anywhere?
-> listen | Which word is it? | kuumemittari
-rule: *Kuume* (fever) + *mittari* (meter) means a clinical thermometer.
+> listen | Which form do you hear? | kuumemittari
+rule: *Kuume* (fever) + *mittari* (meter) means a clinical thermometer. Listen for the ending: basic form versus *-n* and *-a*.
 vs: kuumemittari | medical thermometer | kipulääke | painkiller
-options: kuumemittari; kipulääke; lääkekuuri
+options: kuumemittari; kuumemittarin; kuumemittaria
 lang: en
 
 # ihottuma | ihottuma | word | noun | B1.1 | rash, skin eruption
@@ -185,10 +185,10 @@ forms: genitive = ihottuman; partitive = ihottumaa; illative = ihottumaan
 ex: Käteen tuli punaista ihottumaa. | Käteen tuli punasta ihottumaa. | A red rash appeared on my arm.
 > typed | Käteen tuli punaista ___. | ihottumaa | ihottuma
 no: ihottuma = A spreading skin condition is treated as a mass noun and takes the partitive *ihottumaa*.
-> listen | Which word is it? | ihottuma
-rule: *Iho* (skin) gives *ihottuma* (rash).
+> listen | Which form do you hear? | ihottuma
+rule: *Iho* (skin) gives *ihottuma* (rash). Listen for short final *-a* versus *-an* and long *-aa*.
 vs: ihottuma | rash | nyrjähdys | sprain
-options: ihottuma; nyrjähdys; allergia
+options: ihottuma; ihottuman; ihottumaa
 lang: en
 
 # nyrjahdys | nyrjähdys | word | noun | B1.2 | sprain
@@ -198,10 +198,10 @@ ex: Se oli onneksi vain lievä nyrjähdys. | Se oli onneks vaan lievä nyrjähdy
 > typed | Lääkäri totesi nilkan ___. | nyrjähdyksen | nyrjähdys
 no: nyrjähdysen = *-ys* nouns derived from verbs use the *-ykse-* stem: *nyrjähdyksen*.
 ex: Lääkäri totesi nilkan nyrjähdyksen. | Lääkäri totes nilkan nyrjähdyksen. | The doctor diagnosed an ankle sprain.
-> listen | Which word is it? | nyrjähdys
-rule: *Nyrjähdys* is a sprain; *murtuma* is a fracture.
+> listen | Which form do you hear? | nyrjähdys
+rule: *Nyrjähdys* is a sprain; *murtuma* is a fracture. Listen for *-ys* versus *-ystä* and *-yksen*.
 vs: nyrjähdys | sprain | ihottuma | rash
-options: nyrjähdys; ihottuma; hengitys
+options: nyrjähdys; nyrjähdystä; nyrjähdyksen
 lang: en
 
 # hengitys | hengitys | word | noun | B1.1 | breathing, respiration
@@ -211,10 +211,10 @@ ex: Lääkäri kuunteli hengitystäni stetoskoopilla. | Lääkäri kuunteli mun 
 > typed | Lääkäri kuunteli ___ tarkasti. | hengitystä / hengitystäni | hengitys
 no: hengityksen = *Kuunnella* is an ongoing activity verb that takes the partitive object *hengitystä*.
 ex: Lääkäri kuunteli hengitystä tarkasti. | Lääkäri kuunteli hengitystä tarkasti. | The doctor listened carefully to the breathing.
-> listen | Which word is it? | hengitys
-rule: *Hengitys* comes from *hengittää*, to breathe.
+> listen | Which form do you hear? | hengitys
+rule: *Hengitys* comes from *hengittää*, to breathe. Listen for *-ys* versus *-ystä* and *-yksen*.
 vs: hengitys | breathing | syke | heart rate
-options: hengitys; syke; nyrjähdys
+options: hengitys; hengitystä; hengityksen
 lang: en
 
 # syke | syke | word | noun | B1.1 | pulse, heart rate
@@ -224,10 +224,10 @@ ex: Hoitaja mittasi sykkeeni ja verenpaineeni. | Hoitaja mittas mun sykkeen ja v
 > typed | Hoitaja mittasi ___. | sykkeen / sykkeeni | syke
 no: syken = *-e* nouns take the strong grade and long vowel in the stem: *sykkeen*.
 ex: Hoitaja mittasi sykkeen. | Hoitaja mittas sykkeen. | The nurse measured the pulse.
-> listen | Which word is it? | syke
-rule: *Syke* is a *-e* noun with reverse gradation: *syke* -> *sykkeen*.
+> listen | Which form do you hear? | syke
+rule: *Syke* is a *-e* noun with reverse gradation: single *k* and short *e* in *syke* versus *kk* and long *ee* in *sykkeen* and *sykkeet*.
 vs: syke | pulse | hengitys | breathing
-options: syke; hengitys; potilas
+options: syke; sykkeen; sykkeet
 lang: en
 
 # potilas | potilas | word | noun | A2.2 | patient
@@ -236,10 +236,10 @@ forms: genitive = potilaan; partitive = potilasta; illative = potilaaseen
 ex: Lääkäri kutsui seuraavan potilaan sisään. | Lääkäri kutsu seuraavan potilaan sisään. | The doctor called the next patient in.
 > typed | Lääkäri kutsui seuraavan ___ sisään. | potilaan | potilas
 no: potilaksen = *Potilas* is an *-as/-aa-* noun, not *-s/-kse-*: *potilaan*.
-> listen | Which word is it? | potilas
-rule: *-as* nouns like *potilas* have a long *-aa-* stem: *potilaan*.
+> listen | Which form do you hear? | potilas
+rule: *-as* nouns like *potilas* have a long *-aa-* stem in *potilaan* and *potilaat*.
 vs: potilas | patient | vastaanotto | clinic reception
-options: potilas; vastaanotto; syke
+options: potilas; potilaan; potilaat
 lang: en
 
 # vastaanotto | vastaanotto | word | noun | B1.1 | appointment, consultation; reception
@@ -249,8 +249,8 @@ ex: Lääkärin vastaanotto alkaa kello yhdeksän. | ~ Lääkärin vastaanotto a
 > typed | Menen lääkärin ___ kello kymmenen. | vastaanotolle | vastaanotto
 no: vastaanottolle = *tt* weakens to *t* before *-lle*: *vastaanotolle*.
 ex: Menen lääkärin vastaanotolle kello kymmenen. | ~ Mä meen lääkärin vastaanotolle kymmeneltä. | I’m going to see the doctor at ten o’clock.
-> listen | Which word is it? | vastaanotto
-rule: *Vastaanotto* covers both clinic consultation (*vastaanotolle*) and reception desk.
+> listen | Which form do you hear? | vastaanotto
+rule: *Vastaanotto* covers both clinic consultation (*vastaanotolle*) and reception desk. Listen for double *tt* versus weak *t* in *vastaanoton* and partitive *-a*.
 vs: vastaanotto | consultation | terveyskeskus | health centre
-options: vastaanotto; terveyskeskus; potilas
+options: vastaanotto; vastaanoton; vastaanottoa
 lang: en
