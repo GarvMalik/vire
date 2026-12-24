@@ -1,0 +1,3851 @@
+{
+  "key": "en.pack.slang-british-daily",
+  "track": "en",
+  "title": "Daily life and moods",
+  "intro": "Thirty high-frequency British expressions for daily life, money, moods and social friction. Tier 1 items are heard constantly across the UK; rude entries are included for recognition so you never miss what someone means.",
+  "notes": [
+    {
+      "key": "en.slang-british-daily.mate",
+      "kind": "word",
+      "lemma": "mate",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "friend; also a casual way to address someone",
+      "detail": {
+        "nuance": "Used for close friends (*my best mate*) and to address strangers politely or warily (*cheers, mate*; *watch it, mate*). Tone tells you whether it is warm or frosty.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m meeting a few mates after work.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Cheers, mate, you’ve saved me a trip.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Australian; not rude",
+        "collocations": [
+          "best mate",
+          "flatmate",
+          "cheers, mate",
+          "old mate"
+        ],
+        "near": [
+          {
+            "text": "pal",
+            "difference": "Warmer in Scotland and Northern England, though *pal* to a stranger can sound tense."
+          },
+          {
+            "text": "buddy",
+            "difference": "Strongly North American; in Britain it can sound slightly patronising."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "warm or wry depending on intonation",
+        "registerBoundary": "fine with colleagues you know; skip in formal correspondence",
+        "neutralEquivalent": "friend"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "I’m grabbing lunch with a mate from university.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I am having lunch with a friend from university.",
+            "accept": [
+              "I am having lunch with a friend from university."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m meeting a few mates after work.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "A stranger bumps into you and says flatly, ‘Watch it, mate.’ What tone does *mate* carry here?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Cool warning rather than warmth",
+              "Deep affection",
+              "Formal politeness"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Cool warning rather than warmth",
+            "accept": [
+              "Cool warning rather than warmth"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mate* shifts with tone: warm with friends, coolly distancing when paired with a complaint.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’m meeting a few mates after work.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it sound naturally British and casual",
+            "text": "I’m going out with a friend from work tonight.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I’m going out with a mate from work tonight.",
+            "accept": [
+              "I’m going out with a mate from work tonight.",
+              "I’m heading out with a work mate tonight."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mate* replaces *friend* effortlessly in everyday UK conversation.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’m meeting a few mates after work.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.cheers",
+      "kind": "word",
+      "lemma": "cheers",
+      "pos": "interjection",
+      "cefr": "B1.2",
+      "gloss": "thanks; goodbye; a toast before drinking",
+      "detail": {
+        "nuance": "In Britain *cheers* is said as often for a quick ‘thanks’ or email sign-off as for clinking glasses.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Cheers for holding the door.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Cheers, see you on Monday!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British, Irish and Australian; not rude",
+        "collocations": [
+          "cheers, mate",
+          "cheers for that",
+          "cheers then",
+          "big cheers"
+        ],
+        "near": [
+          {
+            "text": "ta",
+            "difference": "Even shorter and more casual, especially in the North and Midlands."
+          },
+          {
+            "text": "thanks",
+            "difference": "Neutral and universal across every variety of English."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "friendly, brisk",
+        "registerBoundary": "common in everyday emails to colleagues; use *kind regards* for formal letters",
+        "neutralEquivalent": "thank you"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Cheers for sending the notes over so quickly.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Thanks for sending the notes over so quickly.",
+            "accept": [
+              "Thanks for sending the notes over so quickly."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Cheers for holding the door.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "When an office colleague ends an email with ‘Cheers, Sam’, what does it mean?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Friendly thanks or sign-off",
+              "An invitation to the pub",
+              "A formal apology"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Friendly thanks or sign-off",
+            "accept": [
+              "Friendly thanks or sign-off"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In UK workplaces, *cheers* works as a light, friendly email sign-off.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Cheers for holding the door.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it brief and naturally British among colleagues",
+            "text": "Thank you very much for lending me your charger.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Cheers for lending me your charger.",
+            "accept": [
+              "Cheers for lending me your charger.",
+              "Cheers, thanks for the charger."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Cheers for + -ing* handles quick everyday favours smoothly.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Cheers for holding the door.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.loo",
+      "kind": "word",
+      "lemma": "loo",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "toilet",
+      "detail": {
+        "nuance": "The polite, universal everyday word in Britain, comfortably used in someone’s home or at a smart dinner where *toilet* can feel blunt.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Excuse me, where’s the loo?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "I’ll just nip to the loo before the film starts.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; polite",
+        "collocations": [
+          "go to the loo",
+          "nip to the loo",
+          "loo roll",
+          "where’s the loo?"
+        ],
+        "near": [
+          {
+            "text": "restroom",
+            "difference": "Standard polite American English; rarely said by British speakers."
+          },
+          {
+            "text": "bog",
+            "difference": "Much cruder British slang for a toilet, kept for close friends."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "polite, everyday",
+        "registerBoundary": "safe in almost any social or office setting in the UK",
+        "neutralEquivalent": "toilet"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Don’t forget to pick up loo roll on the way home.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do not forget to buy toilet paper on the way home.",
+            "accept": [
+              "Do not forget to buy toilet paper on the way home."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Excuse me, where’s the loo?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "At a polite dinner party in London, which wording sounds most natural?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Could you point me towards the loo?",
+              "Where is the bog?",
+              "I require the lavatory facility."
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Could you point me towards the loo?",
+            "accept": [
+              "Could you point me towards the loo?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Loo* is relaxed and polite in Britain, whereas *bog* is crude.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Excuse me, where’s the loo?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.cuppa",
+      "kind": "word",
+      "lemma": "cuppa",
+      "pos": "noun",
+      "cefr": "B1.2",
+      "gloss": "cup of tea",
+      "detail": {
+        "nuance": "Short for *cup of*, almost always meaning tea rather than coffee. *Stick the kettle on, I’ll make a cuppa* is standard British hospitality.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Sit down and I’ll put the kettle on for a cuppa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Nothing fixes a grey afternoon like a proper cuppa.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British, Irish and Australian; not rude",
+        "collocations": [
+          "fancy a cuppa?",
+          "make a cuppa",
+          "a nice cuppa",
+          "stop for a cuppa"
+        ],
+        "near": [
+          {
+            "text": "brew",
+            "difference": "Also means a cup of tea in northern England (*put the kettle on for a brew*)."
+          },
+          {
+            "text": "cup of tea",
+            "difference": "The neutral form, and also the idiom *not my cup of tea*."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "cosy, welcoming",
+        "registerBoundary": "everyday speech and messages; not formal writing",
+        "neutralEquivalent": "cup of tea"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Fancy a cuppa before we start?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Would you like a cup of tea before we start?",
+            "accept": [
+              "Would you like a cup of tea before we start?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Sit down and I’ll put the kettle on for a cuppa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "If a British host asks ‘Fancy a cuppa?’, what are they almost certainly offering?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "A cup of tea",
+              "A glass of wine",
+              "A bowl of soup"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "A cup of tea",
+            "accept": [
+              "A cup of tea"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Cuppa* means a cup of tea by default in Britain.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Sit down and I’ll put the kettle on for a cuppa.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.brilliant",
+      "kind": "word",
+      "lemma": "brilliant",
+      "pos": "adjective",
+      "cefr": "B1.2",
+      "gloss": "great, wonderful (everyday approval)",
+      "detail": {
+        "nuance": "In British English *brilliant* is routine daily praise for anything from a clear spreadsheet to a sunny afternoon, far lighter than American ‘genius’.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "You found my keys? Oh, brilliant, thank you!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "That’s brilliant news about the flat.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal to neutral; British; not rude",
+        "collocations": [
+          "brilliant news",
+          "that’s brilliant",
+          "brilliant, thanks",
+          "absolutely brilliant"
+        ],
+        "near": [
+          {
+            "text": "awesome",
+            "difference": "The everyday American counterpart with similarly broad praise."
+          },
+          {
+            "text": "clever",
+            "difference": "Specifically praises intelligence, whereas UK *brilliant* often just means ‘great’."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "upbeat, warm",
+        "registerBoundary": "safe at work and with friends; can also be sarcastic when said flatly",
+        "neutralEquivalent": "great"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Brilliant, I’ll see you at half past two then.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Great, I will see you at two thirty then.",
+            "accept": [
+              "Great, I will see you at two thirty then."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "You found my keys? Oh, brilliant, thank you!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Your British colleague replies ‘Brilliant, thanks!’ to a routine calendar invite. What does it signal?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Everyday cheerful approval",
+              "Astonishment at rare genius",
+              "Quiet sarcasm by default"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Everyday cheerful approval",
+            "accept": [
+              "Everyday cheerful approval"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Everyday British *brilliant* equals casual *great*, unless delivered with a flat sarcastic tone after a setback.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "You found my keys? Oh, brilliant, thank you!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.have-a-go",
+      "kind": "phrase",
+      "lemma": "have a go",
+      "pos": "verb phrase",
+      "cefr": "B1.2",
+      "gloss": "to try something; also to criticise someone sharply (*have a go at*)",
+      "detail": {
+        "nuance": "Two distinct everyday senses: *have a go at pottery* means give it a try, while *have a go at someone* means snap at or criticise them.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’ve never baked sourdough, but I’ll have a go this Sunday.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Why are you having a go at me? I didn’t break the printer!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Australian; not rude",
+        "collocations": [
+          "have a go at",
+          "give it a go",
+          "don’t have a go at me"
+        ],
+        "near": [
+          {
+            "text": "give it a shot",
+            "difference": "Slightly more American for trying something new."
+          },
+          {
+            "text": "snap at",
+            "difference": "Specifically a quick, irritable remark."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "encouraging (try) or defensive (criticise)",
+        "registerBoundary": "fine in casual workplaces; avoid the criticism sense in formal HR notes",
+        "neutralEquivalent": "to try; to criticise"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Don’t have a go at me, I only just got here!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do not snap at or blame me, I just arrived!",
+            "accept": [
+              "Do not snap at or blame me, I just arrived!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’ve never baked sourdough, but I’ll have a go this Sunday.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "In ‘She had a go at fixing the tap herself’, which sense of *have a go* is used?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "She tried to do it",
+              "She shouted at the plumber",
+              "She broke the tap on purpose"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "She tried to do it",
+            "accept": [
+              "She tried to do it"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Have a go at + task* means try; *have a go at + person* means criticise.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’ve never baked sourdough, but I’ll have a go this Sunday.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.bloke",
+      "kind": "word",
+      "lemma": "bloke",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "man, guy",
+      "detail": {
+        "nuance": "Completely ordinary and friendly in Britain and Australia, used for a man whose name you do not know or are mentioning casually.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "A nice bloke on the train helped me lift my suitcase.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Who was that bloke you were talking to?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Australian; not rude",
+        "collocations": [
+          "a nice bloke",
+          "some bloke",
+          "a decent bloke",
+          "poor bloke"
+        ],
+        "near": [
+          {
+            "text": "guy",
+            "difference": "Used everywhere now, slightly more American in origin."
+          },
+          {
+            "text": "lad",
+            "difference": "Usually a younger man or boy, or men out drinking together (*the lads*)."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "casual, neutral",
+        "registerBoundary": "conversation only; use *man* or *person* in writing",
+        "neutralEquivalent": "man"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "He’s a decent bloke once you get to know him.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He is a kind, reliable man once you know him.",
+            "accept": [
+              "He is a kind, reliable man once you know him."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "A nice bloke on the train helped me lift my suitcase.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Which sentence uses *bloke* most naturally?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Some bloke left his umbrella on the bus.",
+              "The bloke signed the diplomatic treaty.",
+              "She is a very talented bloke."
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Some bloke left his umbrella on the bus.",
+            "accept": [
+              "Some bloke left his umbrella on the bus."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Bloke* is informal and refers to a man, never a woman or formal official role.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "A nice bloke on the train helped me lift my suitcase.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.ta",
+      "kind": "word",
+      "lemma": "ta",
+      "pos": "interjection",
+      "cefr": "B2.1",
+      "gloss": "thank you (very brief)",
+      "detail": {
+        "nuance": "A single syllable heard constantly in shops, buses and family life, especially across northern England and Wales. Often taught to toddlers as *say ta*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Here’s your receipt. Oh, ta!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Could you pass the salt? Ta very much.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "ta very much",
+          "oh, ta",
+          "ta, love"
+        ],
+        "near": [
+          {
+            "text": "cheers",
+            "difference": "Equally British, slightly wider across workplace emails too."
+          },
+          {
+            "text": "thank you",
+            "difference": "Neutral and appropriate in every setting."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "light, everyday",
+        "registerBoundary": "casual spoken favours only; never in formal writing",
+        "neutralEquivalent": "thanks"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Here’s your change. Oh, ta!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Here is your change. Oh, thanks!",
+            "accept": [
+              "Here is your change. Oh, thanks!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Here’s your receipt. Oh, ta!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Where does *ta* sound most out of place?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Closing a formal job application",
+              "Taking a coffee from a barista",
+              "Asking a friend to pass the milk"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Closing a formal job application",
+            "accept": [
+              "Closing a formal job application"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Ta* is strictly spoken and casual, suited to quick daily exchanges.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Here’s your receipt. Oh, ta!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.quid",
+      "kind": "word",
+      "lemma": "quid",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "pound sterling (money)",
+      "detail": {
+        "nuance": "Never takes *-s* in the plural: *five quid*, *twenty quid*, never *quids*. *Quids in* means making a neat profit.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The train ticket was only twelve quid with a railcard.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Have you got a couple of quid for the parking machine?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British; not rude",
+        "collocations": [
+          "ten quid",
+          "a few quid",
+          "fifty quid",
+          "quids in"
+        ],
+        "near": [
+          {
+            "text": "buck",
+            "difference": "The American equivalent for one dollar, which does take *-s* (*five bucks*)."
+          },
+          {
+            "text": "pound",
+            "difference": "The neutral standard word, usable everywhere."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "everyday, informal",
+        "registerBoundary": "spoken conversation; write *pounds* or £ on invoices and reports",
+        "neutralEquivalent": "pound"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "It cost me forty quid just to get a cab home.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "It cost me forty pounds just to take a taxi home.",
+            "accept": [
+              "It cost me forty pounds just to take a taxi home."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The train ticket was only twelve quid with a railcard.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the British slang for pounds",
+            "text": "That secondhand jacket was a bargain at fifteen ___.",
+            "cue": "q…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "quid",
+            "accept": [
+              "quid"
+            ],
+            "reject": [
+              {
+                "text": "quids",
+                "reason": "*Quid* stays singular after numbers: *fifteen quid*."
+              }
+            ],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Quid* never adds *-s* in the plural when counting pounds.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "That secondhand jacket was a bargain at fifteen quid.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.fiver",
+      "kind": "word",
+      "lemma": "fiver",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "five-pound note",
+      "detail": {
+        "nuance": "Always refers to five pounds in Britain (or five dollars in some other regions). Pairs naturally with *tenner*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Could you lend me a fiver until payday?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Coffee and a pastry came to just under a fiver.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "lend someone a fiver",
+          "a crisp fiver",
+          "cost a fiver"
+        ],
+        "near": [
+          {
+            "text": "tenner",
+            "difference": "A ten-pound note, equally common."
+          },
+          {
+            "text": "five quid",
+            "difference": "Refers to the amount of five pounds, whether note or coins."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "casual, practical",
+        "registerBoundary": "everyday speech; use *five pounds* in formal writing",
+        "neutralEquivalent": "five-pound note"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "I found an old fiver in my winter coat pocket.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I found a five-pound note in my coat pocket.",
+            "accept": [
+              "I found a five-pound note in my coat pocket."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Could you lend me a fiver until payday?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What is the subtle difference between *a fiver* and *five quid*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "A fiver pictures a five-pound note, while five quid is any five pounds",
+              "A fiver means fifty pounds",
+              "Five quid is formal legal wording"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "A fiver pictures a five-pound note, while five quid is any five pounds",
+            "accept": [
+              "A fiver pictures a five-pound note, while five quid is any five pounds"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Both mean five pounds, though *a fiver* specifically names the note.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Could you lend me a fiver until payday?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.tenner",
+      "kind": "word",
+      "lemma": "tenner",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "ten-pound note",
+      "detail": {
+        "nuance": "Everyday shorthand for ten pounds, used both for a physical note and for a rough price (*about a tenner*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Entry is a tenner on the door, or eight online.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "I still owe you a tenner for dinner.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "about a tenner",
+          "owe someone a tenner",
+          "split a tenner"
+        ],
+        "near": [
+          {
+            "text": "fiver",
+            "difference": "Half the amount: five pounds."
+          },
+          {
+            "text": "ten quid",
+            "difference": "Any combination of notes or coins adding up to ten pounds."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "casual, everyday",
+        "registerBoundary": "spoken English; use *ten pounds* in formal contexts",
+        "neutralEquivalent": "ten-pound note"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Tickets are only a tenner if you book early.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Tickets cost only ten pounds if you book early.",
+            "accept": [
+              "Tickets cost only ten pounds if you book early."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Entry is a tenner on the door, or eight online.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the British word for ten pounds",
+            "text": "Keep the change, it’s only a ___ anyway.",
+            "cue": "ten…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "tenner",
+            "accept": [
+              "tenner"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Tenner* is the everyday British word for a ten-pound note or sum.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Keep the change, it’s only a tenner anyway.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.brekkie",
+      "kind": "word",
+      "lemma": "brekkie",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "breakfast",
+      "detail": {
+        "nuance": "Friendly shortened form heard across Britain, Australia and New Zealand, especially for a relaxed weekend breakfast.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Shall we grab some brekkie at the café round the corner?",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "I didn’t have time for brekkie before the early train.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Australian; not rude",
+        "collocations": [
+          "grab some brekkie",
+          "full brekkie",
+          "weekend brekkie"
+        ],
+        "near": [
+          {
+            "text": "brunch",
+            "difference": "A late meal replacing both breakfast and lunch."
+          },
+          {
+            "text": "breakfast",
+            "difference": "Neutral and standard everywhere."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "cheerful, casual",
+        "registerBoundary": "friends, family and café menus; not formal writing",
+        "neutralEquivalent": "breakfast"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "We’re meeting for brekkie at nine on Sunday.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "We are meeting for breakfast at nine on Sunday.",
+            "accept": [
+              "We are meeting for breakfast at nine on Sunday."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Shall we grab some brekkie at the café round the corner?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Which sentence fits the tone of *brekkie*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Let’s grab a quick brekkie before the walk.",
+              "The hotel serves complimentary brekkie in the diplomatic suite.",
+              "She skipped brekkie to sign the merger."
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let’s grab a quick brekkie before the walk.",
+            "accept": [
+              "Let’s grab a quick brekkie before the walk."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Brekkie* is light and domestic, suited to relaxed everyday plans.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Shall we grab some brekkie at the café round the corner?",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.sorted",
+      "kind": "word",
+      "lemma": "sorted",
+      "pos": "adjective",
+      "cefr": "B2.1",
+      "gloss": "arranged, settled, taken care of",
+      "detail": {
+        "nuance": "Said on its own (*Sorted!*) to confirm a plan is fixed, or in *get it sorted* for solving a nagging problem.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The flights and hotel are booked, so we’re all sorted.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Don’t worry about the Wi-Fi, IT got it sorted this morning.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "all sorted",
+          "get it sorted",
+          "sorted!",
+          "nicely sorted"
+        ],
+        "near": [
+          {
+            "text": "all set",
+            "difference": "Closer to American English; means ready to go."
+          },
+          {
+            "text": "resolved",
+            "difference": "Formal, used for disputes or technical incidents."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "reassuring, brisk",
+        "registerBoundary": "fine in UK office chat; use *resolved* or *arranged* in formal reports",
+        "neutralEquivalent": "arranged; resolved"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Right, train tickets are booked. Sorted!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Train tickets are booked. Everything is arranged!",
+            "accept": [
+              "Train tickets are booked. Everything is arranged!"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The flights and hotel are booked, so we’re all sorted.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Make it sound relaxed and naturally British",
+            "text": "Don’t worry, we have arranged the hotel and the keys.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Don’t worry, we’re all sorted with the hotel and keys.",
+            "accept": [
+              "Don’t worry, we’re all sorted with the hotel and keys.",
+              "Don’t worry, the hotel and keys are all sorted."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*All sorted* wraps up practical arrangements crisply.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The flights and hotel are booked, so we’re all sorted.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.proper",
+      "kind": "word",
+      "lemma": "proper",
+      "pos": "adverb",
+      "cefr": "B2.1",
+      "gloss": "really, genuinely, thoroughly (informal intensifier)",
+      "detail": {
+        "nuance": "Used before adjectives or verbs across Britain (*proper tired*, *proper good*) as well as before nouns for the real thing (*a proper meal*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "It’s proper cold out there today, take a scarf.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "After a week of sandwiches, I need a proper dinner.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "proper good",
+          "proper tired",
+          "a proper meal",
+          "proper British weather"
+        ],
+        "near": [
+          {
+            "text": "dead",
+            "difference": "Another British intensifier (*dead easy*, *dead funny*), slightly sharper."
+          },
+          {
+            "text": "really",
+            "difference": "Neutral intensifier usable in every variety of English."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "emphatic, earnest",
+        "registerBoundary": "casual speech; avoid as an adverb in formal writing",
+        "neutralEquivalent": "really; genuine"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "That band was proper good live.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That band was genuinely very good live.",
+            "accept": [
+              "That band was genuinely very good live."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "It’s proper cold out there today, take a scarf.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "In ‘It’s proper pouring outside’, what role does *proper* play?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Intensifier meaning ‘really’",
+              "Adjective meaning ‘polite’",
+              "Verb meaning ‘to prepare’"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Intensifier meaning ‘really’",
+            "accept": [
+              "Intensifier meaning ‘really’"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In UK speech, *proper* intensifies adjectives and verbs much like *really*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It’s proper cold out there today, take a scarf.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.grim",
+      "kind": "word",
+      "lemma": "grim",
+      "pos": "adjective",
+      "cefr": "B2.1",
+      "gloss": "bleak, miserable, unpleasant (often weather or food)",
+      "detail": {
+        "nuance": "While formal *grim* describes grave news, everyday British *grim* is used lightly for soggy weather, bleak commuter trains or awful coffee.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The weather looks pretty grim for the weekend.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "The canteen coffee was genuinely grim today.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "looking a bit grim",
+          "grim weather",
+          "pretty grim",
+          "taste grim"
+        ],
+        "near": [
+          {
+            "text": "bleak",
+            "difference": "More serious and literary, about prospects or bare landscapes."
+          },
+          {
+            "text": "rough",
+            "difference": "Broader; *a rough morning* focuses on feeling unwell or tired."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "dry, understated",
+        "registerBoundary": "everyday speech and reviews; formal writing keeps its graver sense",
+        "neutralEquivalent": "unpleasant; bleak"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "It’s been dark and drizzling since noon, proper grim out there.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The weather outside is bleak and miserable.",
+            "accept": [
+              "The weather outside is bleak and miserable."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The weather looks pretty grim for the weekend.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "In British conversation, what does ‘The train was a bit grim’ usually mean?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Unpleasant, cramped or dreary",
+              "Terrifying and dangerous",
+              "Surprisingly fast and empty"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Unpleasant, cramped or dreary",
+            "accept": [
+              "Unpleasant, cramped or dreary"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Casual British *grim* describes dreary weather, bad food or dismal commutes with dry understatement.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The weather looks pretty grim for the weekend.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.banter",
+      "kind": "word",
+      "lemma": "banter",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "playful, teasing conversation between friends",
+      "detail": {
+        "nuance": "Good *banter* goes both ways with no real malice. Sometimes people excuse unkind remarks as *just banter*, which is why context matters.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The team gets on well, there’s always good banter in the kitchen.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Don’t take it to heart, it’s just a bit of banter.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Irish; not rude",
+        "collocations": [
+          "good banter",
+          "office banter",
+          "a bit of banter",
+          "top banter"
+        ],
+        "near": [
+          {
+            "text": "teasing",
+            "difference": "Neutral, and can be one-sided."
+          },
+          {
+            "text": "ribbing",
+            "difference": "Gentle poking fun at someone’s habits or mistakes."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "playful, witty",
+        "registerBoundary": "casual social and workplace talk; avoid excusing rudeness with it",
+        "neutralEquivalent": "playful teasing"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "He’s great company, loads of banter without ever being mean.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He is fun to talk to, full of playful teasing without cruelty.",
+            "accept": [
+              "He is fun to talk to, full of playful teasing without cruelty."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The team gets on well, there’s always good banter in the kitchen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What separates genuine *banter* from mockery?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Both sides enjoy the playful back-and-forth",
+              "It happens only in formal debates",
+              "Only one person is allowed to speak"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Both sides enjoy the playful back-and-forth",
+            "accept": [
+              "Both sides enjoy the playful back-and-forth"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Real *banter* is mutual, light-hearted teasing rather than one-sided ridicule.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The team gets on well, there’s always good banter in the kitchen.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.brolly",
+      "kind": "word",
+      "lemma": "brolly",
+      "pos": "noun",
+      "cefr": "B2.1",
+      "gloss": "umbrella",
+      "detail": {
+        "nuance": "A cheerful, universal British shortening of *umbrella*, heard constantly in weather forecasts and hallways.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Take a brolly, those clouds look heavy.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "I left my brolly on the bus again.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Australian; not rude",
+        "collocations": [
+          "grab a brolly",
+          "forget your brolly",
+          "put up your brolly"
+        ],
+        "near": [
+          {
+            "text": "mac",
+            "difference": "Short for *mackintosh*, a light British raincoat."
+          },
+          {
+            "text": "umbrella",
+            "difference": "Neutral and understood everywhere."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "light, everyday",
+        "registerBoundary": "conversation and news headlines; use *umbrella* in product specs",
+        "neutralEquivalent": "umbrella"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Don’t forget your brolly, it’s meant to chuck it down later.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do not forget your umbrella, heavy rain is forecast later.",
+            "accept": [
+              "Do not forget your umbrella, heavy rain is forecast later."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Take a brolly, those clouds look heavy.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the British casual word for an umbrella",
+            "text": "It started pouring the moment I stepped out without a ___.",
+            "cue": "br…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "brolly",
+            "accept": [
+              "brolly"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Brolly* is the standard casual UK shortening of *umbrella*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "It started pouring the moment I stepped out without a brolly.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.fuming",
+      "kind": "word",
+      "lemma": "fuming",
+      "pos": "adjective",
+      "cefr": "B2.1",
+      "gloss": "furious, seething with anger",
+      "detail": {
+        "nuance": "Heard constantly in British and Irish speech for hot, immediate anger (*I was absolutely fuming*), often about unfair treatment or poor service.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "She was fuming when they cancelled the train two minutes before departure.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "He’s still fuming about the parking fine.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and global; not rude",
+        "collocations": [
+          "absolutely fuming",
+          "still fuming",
+          "fuming about",
+          "fuming at"
+        ],
+        "near": [
+          {
+            "text": "livid",
+            "difference": "Even stronger, cold or white-hot rage."
+          },
+          {
+            "text": "annoyed",
+            "difference": "Much milder irritation."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "heated, indignant",
+        "registerBoundary": "everyday speech; use *furious* or *deeply dissatisfied* in formal complaints",
+        "neutralEquivalent": "furious"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "My landlord raised the rent again and I’m absolutely fuming.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I am furious that my landlord raised the rent again.",
+            "accept": [
+              "I am furious that my landlord raised the rent again."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "She was fuming when they cancelled the train two minutes before departure.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "upgrade",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Express strong British indignation naturally",
+            "text": "I was very angry when they lost my luggage twice.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "I was absolutely fuming when they lost my luggage twice.",
+            "accept": [
+              "I was absolutely fuming when they lost my luggage twice.",
+              "I was fuming when they lost my luggage twice."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Fuming* conveys hot, vivid anger more naturally than *very angry*.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "She was fuming when they cancelled the train two minutes before departure.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.buzzing",
+      "kind": "word",
+      "lemma": "buzzing",
+      "pos": "adjective",
+      "cefr": "B2.1",
+      "gloss": "thrilled, full of excited energy",
+      "detail": {
+        "nuance": "Used for both anticipation (*buzzing for the concert*) and the afterglow of good news (*still buzzing after the match*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m buzzing for the festival this weekend.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "She’s still buzzing after getting the job offer.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British and Irish; not rude",
+        "collocations": [
+          "absolutely buzzing",
+          "buzzing for",
+          "still buzzing",
+          "buzzing about"
+        ],
+        "near": [
+          {
+            "text": "stoked",
+            "difference": "The American and surf-leaning counterpart with similar excitement."
+          },
+          {
+            "text": "chuffed",
+            "difference": "Warmer, quieter pride rather than high-energy excitement."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "excited, energetic",
+        "registerBoundary": "friends and casual workplace chat; use *delighted* formally",
+        "neutralEquivalent": "thrilled"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Everyone in the studio was buzzing after the launch went smoothly.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Everyone felt thrilled and full of energy after the launch.",
+            "accept": [
+              "Everyone felt thrilled and full of energy after the launch."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m buzzing for the festival this weekend.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "How does *buzzing* differ from *chuffed*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Buzzing is high-energy excitement, while chuffed is warm, proud pleasure",
+              "Buzzing means exhausted",
+              "Chuffed means angry"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Buzzing is high-energy excitement, while chuffed is warm, proud pleasure",
+            "accept": [
+              "Buzzing is high-energy excitement, while chuffed is warm, proud pleasure"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Buzzing* captures electric excitement, whereas *chuffed* is quieter satisfaction.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "I’m buzzing for the festival this weekend.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.wind-up",
+      "kind": "phrase",
+      "lemma": "wind someone up",
+      "pos": "verb phrase",
+      "cefr": "B2.1",
+      "gloss": "to tease or deliberately provoke someone",
+      "detail": {
+        "nuance": "Pronounced with the long *i* of *wind a clock*: you twist the key until they react. *A wind-up* is a joke meant to get a rise out of someone.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Relax, I’m only winding you up!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "He gets wound up so easily when his team loses.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British and Irish; not rude",
+        "collocations": [
+          "only winding you up",
+          "stop winding me up",
+          "a total wind-up",
+          "get wound up"
+        ],
+        "near": [
+          {
+            "text": "pull someone’s leg",
+            "difference": "Lighter, strictly about telling a harmless fib."
+          },
+          {
+            "text": "rile up",
+            "difference": "More American, focused on making someone genuinely angry."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "mischievous, teasing",
+        "registerBoundary": "everyday speech; use *provoke* or *tease* in formal contexts",
+        "neutralEquivalent": "to tease; to provoke"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Don’t listen to him, it’s just a wind-up.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do not take him seriously, he is only trying to provoke you as a joke.",
+            "accept": [
+              "Do not take him seriously, he is only trying to provoke you as a joke."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Relax, I’m only winding you up!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What does ‘Stop winding your brother up’ ask someone to stop doing?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Deliberately teasing him until he loses his temper",
+              "Helping him pack his bag",
+              "Wrapping a scarf around him"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Deliberately teasing him until he loses his temper",
+            "accept": [
+              "Deliberately teasing him until he loses his temper"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Wind someone up* means deliberately teasing or irritating them to get a reaction.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Relax, I’m only winding you up!",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.mental",
+      "kind": "word",
+      "lemma": "mental",
+      "pos": "adjective",
+      "cefr": "B2.2",
+      "gloss": "wild, chaotic, hard to believe",
+      "detail": {
+        "nuance": "Used for hectic days, absurd prices or wild weather (*the traffic was mental*). Avoid aiming it seriously at people’s health.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The airport queue was absolutely mental this morning.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Paying twelve pounds for a sandwich is mental.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British; mildly insensitive if aimed at people",
+        "collocations": [
+          "absolutely mental",
+          "go mental",
+          "a mental week",
+          "prices are mental"
+        ],
+        "near": [
+          {
+            "text": "mad",
+            "difference": "Similar British slang for wild or astonishing (*that’s mad*)."
+          },
+          {
+            "text": "hectic",
+            "difference": "Neutral and safe at work for a busy schedule."
+          }
+        ],
+        "region": "british",
+        "rudeness": "mild",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "exaggerated, vivid",
+        "registerBoundary": "casual chat about events or schedules; avoid in formal or clinical settings",
+        "neutralEquivalent": "chaotic; unbelievable"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Work has been mental all week, I barely had time for lunch.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Work has been wildly hectic all week.",
+            "accept": [
+              "Work has been wildly hectic all week."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The airport queue was absolutely mental this morning.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Which use of British slang *mental* matches everyday UK speech without sounding cruel?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "The wind was mental last night.",
+              "The doctor gave a mental diagnosis.",
+              "That quiet library is mental."
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The wind was mental last night.",
+            "accept": [
+              "The wind was mental last night."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Slang *mental* describes chaotic situations, crowds or extremes rather than calm scenes.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The airport queue was absolutely mental this morning.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.lush",
+      "kind": "word",
+      "lemma": "lush",
+      "pos": "adjective",
+      "cefr": "B2.2",
+      "gloss": "lovely, delicious, really nice",
+      "detail": {
+        "nuance": "Strongly associated with South Wales, Bristol and the North East, now understood across Britain for tasty food, cosy jumpers or great views.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That homemade soup smells lush.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "What a lush little cottage by the sea.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British (especially Welsh and regional); not rude",
+        "collocations": [
+          "absolutely lush",
+          "looks lush",
+          "a lush curry",
+          "oh, that’s lush"
+        ],
+        "near": [
+          {
+            "text": "lovely",
+            "difference": "Standard British warmth, heard everywhere across all ages."
+          },
+          {
+            "text": "gorgeous",
+            "difference": "Stronger praise for appearance or food."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "warm, enthusiastic",
+        "registerBoundary": "friendly spoken conversation; formal *lush* means thick green vegetation",
+        "neutralEquivalent": "lovely; delicious"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Oh, that jumper is lush, where did you get it?",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That sweater is really lovely, where did you buy it?",
+            "accept": [
+              "That sweater is really lovely, where did you buy it?"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That homemade soup smells lush.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What does *lush* mean when someone in Cardiff praises a cake?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Delicious and lovely",
+              "Overgrown with plants",
+              "Too wet to eat"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Delicious and lovely",
+            "accept": [
+              "Delicious and lovely"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "In Welsh and wider UK slang, *lush* means lovely or delicious rather than green foliage.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "That homemade soup smells lush.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.mint",
+      "kind": "word",
+      "lemma": "mint",
+      "pos": "adjective",
+      "cefr": "B2.2",
+      "gloss": "excellent, top-notch (especially northern UK)",
+      "detail": {
+        "nuance": "From *mint condition*, meaning brand-new from the coin mint. In Manchester and northern England it is general praise for anything great.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The new bike path through the park is mint.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Your new trainers are looking mint.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British (especially northern); not rude",
+        "collocations": [
+          "absolute mint",
+          "looking mint",
+          "that’s mint",
+          "in mint condition"
+        ],
+        "near": [
+          {
+            "text": "class",
+            "difference": "Another northern and Irish slang word for ‘excellent’ (*that gig was class*)."
+          },
+          {
+            "text": "spotless",
+            "difference": "Only about cleanliness, not general quality."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "upbeat, punchy",
+        "registerBoundary": "casual speech; formal *mint condition* applies to collectables",
+        "neutralEquivalent": "excellent"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "That gig last night was mint.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That concert last night was excellent.",
+            "accept": [
+              "That concert last night was excellent."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The new bike path through the park is mint.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Where does slang *mint* (‘excellent’) come from?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Coins in brand-new mint condition",
+              "Fresh garden herbs",
+              "Cold winter air"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Coins in brand-new mint condition",
+            "accept": [
+              "Coins in brand-new mint condition"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Mint* shifted from *mint condition* (flawless) to general casual praise.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The new bike path through the park is mint.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.kip",
+      "kind": "word",
+      "lemma": "kip",
+      "pos": "noun or verb",
+      "cefr": "B2.2",
+      "gloss": "a short sleep, a nap; to sleep",
+      "detail": {
+        "nuance": "Everyday British word for a quick afternoon nap (*have a kip*) or crashing at a friend’s flat (*kip on the sofa*).",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "I’m going to have a quick kip before dinner.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "You can kip on our sofa if you miss the last train.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "have a quick kip",
+          "grab a kip",
+          "kip on the sofa",
+          "get some kip"
+        ],
+        "near": [
+          {
+            "text": "snooze",
+            "difference": "A very light, brief sleep, often unplanned."
+          },
+          {
+            "text": "crash",
+            "difference": "To fall asleep suddenly from exhaustion, or stay overnight informally."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "cosy, relaxed",
+        "registerBoundary": "casual conversation; use *nap* or *sleep* in formal writing",
+        "neutralEquivalent": "nap; sleep"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Let me grab twenty minutes of kip and I’ll be fine.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Let me take a twenty-minute nap and I will feel fine.",
+            "accept": [
+              "Let me take a twenty-minute nap and I will feel fine."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "I’m going to have a quick kip before dinner.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "typed",
+          "prompt": {
+            "lang": "en",
+            "instruction": "Type the British slang verb for sleeping over casually",
+            "text": "If it’s too late to catch the bus, you can ___ on our spare bed.",
+            "cue": "k…",
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "kip",
+            "accept": [
+              "kip"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "As a verb, *kip* means to sleep somewhere casually for the night or take a nap.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "If it’s too late to catch the bus, you can kip on our spare bed.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.pissed",
+      "kind": "word",
+      "lemma": "pissed",
+      "pos": "adjective",
+      "cefr": "B2.2",
+      "gloss": "drunk (British); angry (American)",
+      "detail": {
+        "nuance": "One of the sharpest UK–US false friends: in Britain *pissed* alone means drunk, while *pissed off* means annoyed. In the US *pissed* alone means angry.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Two pints on an empty stomach and he was already pissed. (British: drunk)",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Wait, in London ‘pissed’ means drunk, not angry!",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British and American; rude, for friends only",
+        "collocations": [
+          "get pissed",
+          "completely pissed",
+          "pissed off"
+        ],
+        "near": [
+          {
+            "text": "tipsy",
+            "difference": "Mildly affected by alcohol, completely polite."
+          },
+          {
+            "text": "hammered",
+            "difference": "Blunt slang for very drunk, understood on both sides of the Atlantic."
+          }
+        ],
+        "region": "british",
+        "rudeness": "rude",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 1,
+        "emotionalTone": "blunt, informal",
+        "registerBoundary": "strictly among close friends; never use in workplaces or formal settings",
+        "neutralEquivalent": "drunk (UK); angry (US)"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "He got completely pissed at the office party in Leeds.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He got very drunk at the office party.",
+            "accept": [
+              "He got very drunk at the office party."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Two pints on an empty stomach and he was already pissed. (British: drunk)",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "A British friend texts ‘I’m pissed’ after a wedding, while an American friend texts ‘I’m pissed’ after a meeting. What do they mean?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "British means drunk, American means angry",
+              "British means angry, American means drunk",
+              "Both mean tired"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "British means drunk, American means angry",
+            "accept": [
+              "British means drunk, American means angry"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "Watch the UK–US split: British *pissed* means drunk (and *pissed off* means angry), whereas American *pissed* means angry.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Two pints on an empty stomach and he was already pissed. (British: drunk)",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.blag",
+      "kind": "word",
+      "lemma": "blag",
+      "pos": "verb",
+      "cefr": "C1",
+      "gloss": "to talk your way into something or improvise convincingly",
+      "detail": {
+        "nuance": "Covers getting a free upgrade through charm (*blag a ticket*) as well as bluffing your way through a question you barely prepared for.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "Somehow she managed to blag two backstage passes.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "I hadn’t read chapter four, so I had to blag my way through the seminar.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British; not rude",
+        "collocations": [
+          "blag your way in",
+          "blag a freebie",
+          "blag an extension",
+          "total blag"
+        ],
+        "near": [
+          {
+            "text": "wing it",
+            "difference": "Focuses on improvising without preparation, not persuading anyone."
+          },
+          {
+            "text": "hustle",
+            "difference": "American-leaning, often implies hard work or a scam."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "cheeky, resourceful",
+        "registerBoundary": "informal chat; never admit to *blagging* in an audit or formal review",
+        "neutralEquivalent": "to talk your way into; to improvise"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "He blagged a seat upgrade just by chatting nicely at the desk.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "He talked his way into a better seat through charm.",
+            "accept": [
+              "He talked his way into a better seat through charm."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "Somehow she managed to blag two backstage passes.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Which situation best illustrates *blagging*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Persuading a venue to let you in free through smooth talk",
+              "Studying all night for an exam",
+              "Paying full price online weeks ahead"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Persuading a venue to let you in free through smooth talk",
+            "accept": [
+              "Persuading a venue to let you in free through smooth talk"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Blag* combines quick improvisation with persuasive charm.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "Somehow she managed to blag two backstage passes.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.kerfuffle",
+      "kind": "word",
+      "lemma": "kerfuffle",
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "a noisy fuss or commotion over something minor",
+      "detail": {
+        "nuance": "Playful word for a muddle of arguments, delays or panic that looks slightly absurd in hindsight.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "There was a right kerfuffle at the gate when two people had the same seat number.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "All that kerfuffle over a missing coffee mug.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal, playful; British and Commonwealth; not rude",
+        "collocations": [
+          "a bit of a kerfuffle",
+          "cause a kerfuffle",
+          "whole kerfuffle"
+        ],
+        "near": [
+          {
+            "text": "fuss",
+            "difference": "Simpler and universal for unnecessary bother or worry."
+          },
+          {
+            "text": "fiasco",
+            "difference": "A complete, embarrassing failure, much stronger than a *kerfuffle*."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "amused, light",
+        "registerBoundary": "conversation and journalism; too playful for serious emergencies",
+        "neutralEquivalent": "commotion; fuss"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Sorry I’m late, there was a kerfuffle with the train tickets.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Sorry I am late, there was a chaotic fuss over the train tickets.",
+            "accept": [
+              "Sorry I am late, there was a chaotic fuss over the train tickets."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "There was a right kerfuffle at the gate when two people had the same seat number.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "When is *kerfuffle* the right word?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "A loud, silly mix-up over seating at a wedding",
+              "A quiet walk through a forest",
+              "A major international treaty"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "A loud, silly mix-up over seating at a wedding",
+            "accept": [
+              "A loud, silly mix-up over seating at a wedding"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Kerfuffle* fits a noisy, minor muddle rather than a grave crisis.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "There was a right kerfuffle at the gate when two people had the same seat number.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.stitched-up",
+      "kind": "phrase",
+      "lemma": "stitched up",
+      "pos": "adjective phrase",
+      "cefr": "C1",
+      "gloss": "unfairly trapped, set up, or left with the worst deal",
+      "detail": {
+        "nuance": "From getting sewn tightly into a corner. Used lightly when a friend gives you an awkward task (*you’ve stitched me up there*) or seriously for an unfair contract or accusation.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "They stitched me up with the Friday night shift again.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "The whole vote felt like a stitch-up from the start.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British; not rude",
+        "collocations": [
+          "proper stitched up",
+          "stitch someone up",
+          "a complete stitch-up"
+        ],
+        "near": [
+          {
+            "text": "set up",
+            "difference": "More global, often implying a deliberate trap or prank."
+          },
+          {
+            "text": "ripped off",
+            "difference": "Specifically about being overcharged for money."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "aggrieved or teasingly indignant",
+        "registerBoundary": "conversation and news; use *misled* or *unfairly treated* in legal writing",
+        "neutralEquivalent": "set up unfairly"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "You’ve stitched me up, leaving me to explain the delay to the client!",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "You put me in an unfair spot by leaving me to explain the delay.",
+            "accept": [
+              "You put me in an unfair spot by leaving me to explain the delay."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "They stitched me up with the Friday night shift again.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "If someone calls a contest ‘a complete stitch-up’, what do they mean?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "The outcome was rigged or unfairly arranged",
+              "Everyone sewed their own costumes",
+              "The contest ended in a tie"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "The outcome was rigged or unfairly arranged",
+            "accept": [
+              "The outcome was rigged or unfairly arranged"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Stitch up* means to trap someone unfairly or rig an outcome behind the scenes.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "They stitched me up with the Friday night shift again.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.take-the-biscuit",
+      "kind": "phrase",
+      "lemma": "take the biscuit",
+      "pos": "verb phrase",
+      "cefr": "C1",
+      "gloss": "to be the most outrageous or annoying thing yet",
+      "detail": {
+        "nuance": "Said when a series of small annoyances hits a peak (*that really takes the biscuit*). The American equivalent is *take the cake*.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "The train was late, the seat was wet, and charging four pounds for cold tea really took the biscuit.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Forgetting my birthday was bad, but asking me to pay for dinner takes the biscuit.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "informal; British; not rude",
+        "collocations": [
+          "really takes the biscuit",
+          "that takes the biscuit"
+        ],
+        "near": [
+          {
+            "text": "take the cake",
+            "difference": "The American cousin, used for both absurd and outrageous things."
+          },
+          {
+            "text": "the last straw",
+            "difference": "The final annoyance that makes you lose patience and act."
+          }
+        ],
+        "region": "british",
+        "rudeness": "none",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "exasperated, wry",
+        "registerBoundary": "everyday conversation; too colloquial for formal complaints",
+        "neutralEquivalent": "to be the worst yet"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Charging extra just to print your own ticket really takes the biscuit.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That extra fee is the most absurd annoyance yet.",
+            "accept": [
+              "That extra fee is the most absurd annoyance yet."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "The train was late, the seat was wet, and charging four pounds for cold tea really took the biscuit.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What is the American counterpart to *take the biscuit*?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "Take the cake",
+              "Take a rain check",
+              "Spill the beans"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Take the cake",
+            "accept": [
+              "Take the cake"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "British *take the biscuit* and American *take the cake* both mark the peak of absurdity.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "The train was late, the seat was wet, and charging four pounds for cold tea really took the biscuit.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    },
+    {
+      "key": "en.slang-british-daily.bollocks",
+      "kind": "word",
+      "lemma": "bollocks",
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "nonsense, rubbish; also an exclamation of frustration",
+      "detail": {
+        "nuance": "Strong British swear word, yet often treated more lightly in the UK than American equivalents. *The dog’s bollocks* bizarrely means ‘the very best’. Learn for recognition.",
+        "spoken": null,
+        "forms": [],
+        "examples": [
+          {
+            "standard": "That rumour is absolute bollocks, don’t believe a word of it.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          },
+          {
+            "standard": "Oh, bollocks, I left my pass on the kitchen table.",
+            "spoken": null,
+            "regional": null,
+            "gloss": null
+          }
+        ],
+        "strength": null,
+        "register": "slang; British and Irish; rude, strong swearing",
+        "collocations": [
+          "absolute bollocks",
+          "load of bollocks",
+          "oh, bollocks"
+        ],
+        "near": [
+          {
+            "text": "rubbish",
+            "difference": "Polite British word for nonsense, safe anywhere."
+          },
+          {
+            "text": "nonsense",
+            "difference": "Neutral and standard in every variety of English."
+          }
+        ],
+        "region": "british",
+        "rudeness": "rude",
+        "currency": "established",
+        "checkedAt": "2026-12",
+        "tier": 2,
+        "emotionalTone": "blunt, dismissive",
+        "registerBoundary": "recognition only unless with very close UK friends; never at work",
+        "neutralEquivalent": "nonsense"
+      },
+      "cards": [
+        {
+          "mode": "flip",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "Don’t listen to that article, it’s a load of bollocks.",
+            "cue": null,
+            "gloss": null
+          },
+          "answer": {
+            "lang": "en",
+            "display": "Do not trust that article, it is complete nonsense.",
+            "accept": [
+              "Do not trust that article, it is complete nonsense."
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": null,
+            "examples": [
+              {
+                "standard": "That rumour is absolute bollocks, don’t believe a word of it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        },
+        {
+          "mode": "decide",
+          "prompt": {
+            "lang": "en",
+            "instruction": "What does this mean?",
+            "text": "What does a British speaker mean by ‘That’s absolute bollocks’?",
+            "cue": null,
+            "gloss": null,
+            "options": [
+              "That claim is complete nonsense",
+              "That plan is brilliantly organized",
+              "That gift is generous"
+            ]
+          },
+          "answer": {
+            "lang": "en",
+            "display": "That claim is complete nonsense",
+            "accept": [
+              "That claim is complete nonsense"
+            ],
+            "reject": [],
+            "lemma": null,
+            "features": null,
+            "form": null,
+            "note": {
+              "text": "*Bollocks* is strong British slang for nonsense or a sudden mistake; learn to recognise it and use *rubbish* or *nonsense* in polite company.",
+              "contrast": null
+            },
+            "examples": [
+              {
+                "standard": "That rumour is absolute bollocks, don’t believe a word of it.",
+                "spoken": null,
+                "regional": null,
+                "gloss": null
+              }
+            ]
+          }
+        }
+      ],
+      "source": "Written for Vire",
+      "licence": "Vire original content",
+      "reviewStatus": "needs-review",
+      "doubt": null
+    }
+  ]
+}

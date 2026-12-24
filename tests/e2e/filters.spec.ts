@@ -92,6 +92,24 @@ test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page
   await expect(page.getByLabel('Region')).toHaveCount(0)
 })
 
+test('R7.5.1 R7.5.2 Batch 1 sub-packs appear under their Decks groups and mix-new-packs saves in Settings', async ({ page, course }) => {
+  await gotoReady(page, `${course.url}/decks`)
+  for (const title of ['Daily life and moods', 'Plans and reactions', 'Social and online', 'Everyday idioms and reactions']) {
+    await expect(page.getByRole('button', { name: new RegExp(`^Show words.*${title}`) })).toBeVisible()
+  }
+  await page.getByRole('button', { name: /^Show words.*Daily life and moods/ }).click()
+  await expect(page.getByRole('list', { name: 'Daily life and moods' }).getByRole('link')).toHaveCount(30)
+
+  await gotoReady(page, `${course.url}/settings`)
+  const mix = page.getByLabel('Mix new cards across started packs')
+  await expect(mix).not.toBeChecked()
+  await mix.check()
+  await page.getByRole('button', { name: 'Save' }).click()
+  await expect(page.getByText('Settings saved.')).toBeVisible()
+  await page.reload()
+  await expect(page.getByLabel('Mix new cards across started packs')).toBeChecked()
+})
+
 test('R7.2.4 lists what nobody has read apart from what is in doubt', async ({ page, course }) => {
   await gotoReady(page, `${course.url}/words`)
   const status = page.locator('#content p[role=status]')

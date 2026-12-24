@@ -484,9 +484,9 @@ describe('Phase 6.4 real curriculum invariants', () => {
     const { content, problems } = readContent(contentDir)
     expect(problems).toEqual([])
 
-    // All 18 packs preserved, including all 6 custom English packs.
+    // All 18 baseline packs preserved plus Batch 1 Phase 7.5 thematic sub-packs (22 packs total).
     const packKeys = content.packs.map((p) => p.key)
-    expect(packKeys).toHaveLength(18)
+    expect(packKeys).toHaveLength(22)
     for (const customPack of [
       'en.pack.idioms',
       'en.pack.c1-swaps',
@@ -494,6 +494,10 @@ describe('Phase 6.4 real curriculum invariants', () => {
       'en.pack.slang-american',
       'en.pack.slang-genz',
       'en.pack.rare-finds',
+      'en.pack.slang-british-daily',
+      'en.pack.slang-american-daily',
+      'en.pack.slang-genz-social',
+      'en.pack.idioms-everyday',
     ]) {
       expect(packKeys).toContain(customPack)
     }
@@ -521,6 +525,10 @@ describe('Phase 6.4 real curriculum invariants', () => {
     const session = await start(db, at(1))
     await grade(db, session, 3, at(1, 10, 0))
     const schedBefore = await schedules(db)
+    const logsBefore = await rows<{ id: string; rating: number; epoch_id: number }>(db, 'SELECT id, rating, epoch_id FROM review_logs ORDER BY rowid')
+    const epochsBefore = await rows<{ id: number; started_at: number; ended_at: number | null }>(db, 'SELECT id, started_at, ended_at FROM study_epochs ORDER BY id')
+    // Mark an English slang note as user-edited to verify R7.5.4 preserves user edits across repeated syncContent.
+    await rows(db, "UPDATE notes SET lemma = 'custom mate', edited_at = 123456 WHERE content_key = 'en.slang-british-daily.mate'")
 
     await rows(db, "DELETE FROM settings WHERE key = 'content'")
     const resync = await syncContent(db, at(2), contentDir)
@@ -530,6 +538,9 @@ describe('Phase 6.4 real curriculum invariants', () => {
     expect(notesAfter).toBe(notesBefore)
     expect(cardsAfter).toBe(cardsBefore)
     expect(await schedules(db)).toEqual(schedBefore)
+    expect(await rows(db, 'SELECT id, rating, epoch_id FROM review_logs ORDER BY rowid')).toEqual(logsBefore)
+    expect(await rows(db, 'SELECT id, started_at, ended_at FROM study_epochs ORDER BY id')).toEqual(epochsBefore)
+    expect((await rows<{ lemma: string }>(db, "SELECT lemma FROM notes WHERE content_key = 'en.slang-british-daily.mate'"))[0]?.lemma).toBe('custom mate')
   })
 })
 

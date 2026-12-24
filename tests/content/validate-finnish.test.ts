@@ -350,9 +350,30 @@ describe('R7.1.4 English items', () => {
   })
 
   it('R7.1.4 the course has the fields for all its slang and idioms', () => {
-    for (const pack of ['slang-british', 'slang-american', 'slang-genz', 'idioms', 'rare-finds']) {
+    for (const pack of ['slang-british', 'slang-american', 'slang-genz', 'idioms', 'rare-finds', 'slang-british-daily', 'slang-american-daily', 'slang-genz-social', 'idioms-everyday']) {
       for (const n of (JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack).notes)
         expect([n.detail.region, n.detail.rudeness, n.detail.currency, n.detail.checkedAt, n.detail.tier, n.detail.neutralEquivalent], n.key).not.toContain(undefined)
+    }
+  })
+
+  it('R7.5.2 R7.5.3 Phase 7.5 Batch 1 sub-packs meet C1-C2 depth, recognition-first ordering, and needs-review provenance', () => {
+    for (const pack of ['slang-british-daily', 'slang-american-daily', 'slang-genz-social', 'idioms-everyday']) {
+      const data = JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack
+      expect(data.notes.length, pack).toBeGreaterThanOrEqual(25)
+      expect(data.notes.length, pack).toBeLessThanOrEqual(35)
+      for (const n of data.notes) {
+        expect(n.reviewStatus, n.key).toBe('needs-review')
+        expect(n.detail.readBy, n.key).toBeUndefined()
+        expect([n.detail.region, n.detail.rudeness, n.detail.currency, n.detail.checkedAt, n.detail.tier, n.detail.emotionalTone, n.detail.registerBoundary, n.detail.neutralEquivalent], n.key).not.toContain(undefined)
+        expect(n.detail.examples.length, n.key).toBeGreaterThanOrEqual(2)
+        expect(n.detail.near.length, n.key).toBeGreaterThanOrEqual(2)
+        expect(n.cards.length, n.key).toBeGreaterThanOrEqual(2)
+        expect(n.cards.length, n.key).toBeLessThanOrEqual(3)
+        // Contextual recognition first for Gen Z, rude, and regional items.
+        if (pack === 'slang-genz-social' || n.detail.rudeness === 'rude' || n.detail.region === 'british' || n.detail.region === 'american') {
+          expect(n.cards[0]?.mode, n.key).toBe('flip')
+        }
+      }
     }
   })
 })
