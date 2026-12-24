@@ -120,8 +120,8 @@ export function buildQueue(input: QueueInput): Queue {
         progressed = false
         for (const list of queues) {
           if (room[track] === 0) break
-          while (list.length > 0 && taken.has(list[0]!.noteId)) list.shift()
-          const next = list.shift()
+          let next = list.shift()
+          while (next && taken.has(next.noteId)) next = list.shift()
           if (!next) continue
           taken.add(next.noteId)
           room[track] -= 1
