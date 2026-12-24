@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
-import { checkPicture, describe as line, readPictures, validateContent, variants, words } from '../../scripts/validate-finnish'
+import { checkPicture, describe as line, headword, readPictures, validateContent, variants, words } from '../../scripts/validate-finnish'
 import { loadAnalyzer, type FinnishAnalyzer } from '../../src/lib/nlp/finnish-analyzer'
 import type { Chapter, ContentNote, Manifest, Pack } from '../../src/lib/shared/content'
 
@@ -66,6 +66,14 @@ function run(change: (f: Fixture) => void = () => {}, complete = false, pictures
   const report = validateContent(dir, analyzer, { complete, ...(pictures ? { pictures } : {}) })
   return { ...report, text: report.problems.map(line).join('\n') }
 }
+const plain: ContentNote['detail'] = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }
+/** Puts these notes into an English pack beside the Finnish one. */
+function english(f: Fixture, ...items: Partial<ContentNote>[]) {
+  f.manifest.packs.push({ key: 'en.pack.test', track: 'en', title: 'English', items: items.length })
+  const card: ContentNote['cards'][number] = { mode: 'flip', prompt: { lang: 'en', instruction: 'What?', text: 'x', cue: null, gloss: null }, answer: { lang: 'en', display: 'y', accept: ['y'], reject: [], lemma: null, features: null, form: null, note: null, examples: [] } }
+  const notes = items.map((item, i): ContentNote => ({ key: `en.test.n${i}`, kind: 'word', lemma: `word${i}`, pos: 'noun', cefr: 'C1', gloss: 'g', detail: plain, cards: [card], ...supplied, ...item }))
+  f.extra['packs/english.json'] = { key: 'en.pack.test', track: 'en', title: 'English', intro: 'Intro.', notes } satisfies Pack
+}
 const first = (f: Fixture) => f.chapter.notes[0] as ContentNote
 const card = (f: Fixture) => first(f).cards[0] as ContentNote['cards'][number]
 
@@ -99,6 +107,9 @@ describe('the content check', () => {
     ['no licence', (f) => void (first(f).licence = ''), 'licence'],
     ['too few notes', (f) => void f.chapter.notes.splice(0, 1), 'notes'],
     ['a duplicate key', (f) => void (f.pack.notes = [note('fi.nouns.test.n1')]), 'duplicate key'],
+    ['R7.1.4 an English headword twice, written another way', (f) => english(f, { lemma: 'cop-out' }, { lemma: 'to cop out', pos: 'verb' }), 'the same English headword is already in the packs as en.test.n0'],
+    ['R7.1.4 a judgement of currency without its month', (f) => english(f, { detail: { ...plain, currency: 'current' } }), '"currency:" and "checked:" go together'],
+    ['R7.1.4 slang that does not say how rude it is', (f) => english(f, { detail: { ...plain, register: 'slang; British' } }), 'slang needs "region:" and "rudeness:"'],
     ['the same word twice in the packs', (f) => void (f.pack.notes = [note('fi.pack.a'), note('fi.pack.b')]), 'already in the packs'],
     ['a title unlike the manifest', (f) => void (f.chapter.title = 'Other'), 'differs from the manifest'],
     ['an unknown chapter', (f) => void f.chapter.body.confusedWith.push({ key: 'fi.nouns.none', why: 'x' }), 'unknown chapter key'],
@@ -188,5 +199,27 @@ describe('the content check', () => {
     expect(variants('talossa').has('talos')).toBe(true)
     expect(variants('pöydällä').has('pöyrällä')).toBe(false)
     expect(variants('pöydällä', true).has('pöyrällä')).toBe(true)
+  })
+})
+
+describe('R7.1.4 English items', () => {
+  it('R7.1.4 compares headwords without articles, case, accents and punctuation', () => {
+    for (const same of ['a cop-out', 'Cop out', 'to cop out', 'the COP‑OUT!']) expect(headword(same)).toBe('cop out')
+    expect(headword('can’t be arsed')).toBe(headword("can't be arsed"))
+    expect(headword('déjà vu')).toBe('deja vu')
+    // An article alone, or inside, is part of the word.
+    expect([headword('the'), headword('take a rain check'), headword('another')]).toEqual(['the', 'take a rain check', 'another'])
+  })
+
+  it('R7.1.4 different headwords with every new field pass', () => {
+    const detail = { ...plain, register: 'slang', region: 'british', rudeness: 'none', currency: 'current', checkedAt: '2026-12', tier: 1, emotionalTone: 'warm', registerBoundary: 'not in a letter', neutralEquivalent: 'tired', literalMeaning: 'x', origin: 'London' } as const
+    expect(run((f) => english(f, { lemma: 'bail', detail }, { lemma: 'bail out' })).text).toBe('')
+  })
+
+  it('R7.1.4 the course has the fields for all its slang and idioms', () => {
+    for (const pack of ['slang-british', 'slang-american', 'slang-genz', 'idioms', 'rare-finds']) {
+      for (const n of (JSON.parse(readFileSync(`src/content/packs/${pack}.json`, 'utf8')) as Pack).notes)
+        expect([n.detail.region, n.detail.rudeness, n.detail.currency, n.detail.checkedAt, n.detail.tier, n.detail.neutralEquivalent], n.key).not.toContain(undefined)
+    }
   })
 })

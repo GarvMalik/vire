@@ -31,6 +31,7 @@ import {
   type NoteHit,
   type NoteList,
   type NoteView,
+  type PackView,
 } from '../lib/shared/library'
 import { followEdit } from '../lib/shared/follow'
 import { fail, ok, type Result } from '../lib/shared/result'
@@ -115,7 +116,7 @@ export function listCollections(db: Db, _input: unknown, _now: number): Promise<
   return guard(async () => ok((await summaries(db.orm)).map(summary)))
 }
 
-export function getChapter(db: Db, input: { id: string }, _now: number): Promise<Result<ChapterView>> {
+export function getPack(db: Db, input: { id: string }, _now: number): Promise<Result<PackView>> {
   return guard(async () => {
     const parsed = IdInput.safeParse(input)
     if (!parsed.success) return badInput()
@@ -133,11 +134,19 @@ export function getChapter(db: Db, input: { id: string }, _now: number): Promise
         .get()
       if (other) related.push({ key, ...other })
     }
+    return ok({ ...summary(found), body, intro, related })
+  })
+}
+
+export async function getChapter(db: Db, input: { id: string }, now: number): Promise<Result<ChapterView>> {
+  const pack = await getPack(db, input, now)
+  if (!pack.ok) return pack
+  return guard(async () => {
     const notes = await hits(
       db.orm,
-      sql`FROM collection_notes cn JOIN notes n ON n.id = cn.note_id WHERE cn.collection_id = ${found.id} AND n.deleted_at IS NULL ORDER BY cn.position, n.id`,
+      sql`FROM collection_notes cn JOIN notes n ON n.id = cn.note_id WHERE cn.collection_id = ${pack.data.id} AND n.deleted_at IS NULL ORDER BY cn.position, n.id`,
     )
-    return ok({ ...summary(found), body, intro, related, notes: notes.map(toHit) })
+    return ok({ ...pack.data, notes: notes.map(toHit) })
   })
 }
 
@@ -351,9 +360,13 @@ const matching = async (conn: repo.Conn, table: 'search_words' | 'search_parts',
 /** What the user typed, as a string that FTS5 reads as text and never as syntax. */
 const quoted = (text: string): string => `"${text.replaceAll('"', '""')}"`
 const fold = (text: string): string => text.toLowerCase().replaceAll('ä', 'a').replaceAll('ö', 'o')
+/** What the two search indexes hold beside the lemma. The same as in migration 0006, for the search without an index. */
+const SEARCHED = ['text', 'gloss', 'detail.nuance', 'detail.neutralEquivalent', 'detail.region', 'detail.rudeness', 'detail.currency']
+  .map((field) => `coalesce(nullif(json_extract(n.data, '$.${field}'), 'none'), '')`)
+  .join(` || ' ' || `)
 /** SQLite's lower() knows ASCII only, so Ä and Ö are replaced by name. */
 const folded = sql.raw(
-  `replace(replace(replace(replace(lower(n.lemma || ' ' || coalesce(json_extract(n.data, '$.text'), '') || ' ' || coalesce(json_extract(n.data, '$.gloss'), '')), 'Ä', 'a'), 'Ö', 'o'), 'ä', 'a'), 'ö', 'o')`,
+  `replace(replace(replace(replace(lower(n.lemma || ' ' || ${SEARCHED}), 'Ä', 'a'), 'Ö', 'o'), 'ä', 'a'), 'ö', 'o')`,
 )
 
 /**
@@ -376,9 +389,10 @@ async function search(
 
   const exact = await filtered(conn, [...ids], only)
   if (exact.length > 0) {
-    const wanted = text.toLowerCase()
-    const same = (row: HitRow) => Number(row.lemma.toLowerCase() === wanted)
-    return { rows: exact.sort((a, b) => same(b) - same(a)), folded: false }
+    const wanted = text.trim().toLowerCase()
+    // The word itself, then what means it, then what only mentions it.
+    const near = (row: HitRow) => (row.lemma.toLowerCase() === wanted ? 2 : Number(`${row.lemma} ${row.gloss ?? ''}`.toLowerCase().includes(wanted)))
+    return { rows: exact.sort((a, b) => near(b) - near(a)), folded: false }
   }
 
   const conditions = tokens.map((token) => {
@@ -418,13 +432,25 @@ async function ofProgress(conn: repo.Conn, progress: Filters['progress']): Promi
   return sql`AND n.id IN (SELECT value FROM json_each(${JSON.stringify(ids)}))`
 }
 
+/** Region, rudeness and tier of English items (R7.1.5), as SQL on `n`. A supplied item without a word on rudeness has none. */
+function ofEnglish({ region, rudeness, tier }: Pick<Filters, 'region' | 'rudeness' | 'tier'>): SQL {
+  const field = (name: string) => sql`json_extract(n.data, ${`$.detail.${name}`})`
+  const parts: SQL[] = []
+  if (region !== null) parts.push(sql`AND ${field('region')} = ${region}`)
+  if (tier !== null) parts.push(sql`AND ${field('tier')} = ${tier}`)
+  if (rudeness === 'safe') parts.push(sql`AND coalesce(${field('rudeness')}, CASE WHEN n.origin = 'supplied' THEN 'none' END) = 'none'`)
+  if (rudeness === 'mild') parts.push(sql`AND ${field('rudeness')} = 'mild'`)
+  if (rudeness === 'rude') parts.push(sql`AND ${field('rudeness')} IN ('rude', 'offensive')`)
+  return sql.join(parts, sql` `)
+}
+
 export function listNotes(db: Db, input: z.input<typeof ListNotesInput>, _now: number): Promise<Result<NoteList>> {
   return guard(async () => {
     const parsed = ListNotesInput.safeParse(input)
     if (!parsed.success) return badInput()
-    const { track, collectionId, query, offset, level, progress, order } = parsed.data
+    const { track, collectionId, query, offset, level, progress, order, region, rudeness, tier } = parsed.data
     const inTrack = track === null ? sql`` : sql`AND n.track = ${track}`
-    const only = sql`${inTrack} ${level === null ? sql`` : sql`AND n.cefr LIKE ${`${level}%`}`} ${await ofProgress(db.orm, progress)}`
+    const only = sql`${inTrack} ${level === null ? sql`` : sql`AND n.cefr LIKE ${`${level}%`}`} ${await ofProgress(db.orm, progress)} ${ofEnglish({ region, rudeness, tier })}`
     const page = (rows: HitRow[]) => rows.slice(offset, offset + PAGE_SIZE).map(toHit)
 
     if (query !== '') {

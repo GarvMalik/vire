@@ -66,6 +66,20 @@ picture: porkkana
 
 `spoken` is needed only when speech differs from the lemma. English notes also have `strength:`, `register:`, `collocations: a; b; c` and one or more `near: word = difference`.
 
+English slang, idioms and phrasal verbs have these lines too. They feed the filters on Decks, the search and the choice of voice. Leave out what is not known.
+
+| Line | Holds |
+|---|---|
+| `region:` | `british`, `american`, `australian`, or `global` if it is at home everywhere. Where it is used now, not where it was born |
+| `rudeness:` | `none` (safe at work), `mild`, `rude`, or `offensive` (to recognise only) |
+| `currency:` and `checked:` | `established`, `current` (popular, may pass) or `dated`, and the month of that judgement: `2026-12`. Always both |
+| `tier:` | `1` heard every day, `2` common, `3` rare |
+| `neutral:` | What to say where the item does not fit |
+| `tone:`, `boundary:` | The feeling it carries, and where it stops fitting |
+| `literal:`, `origin:` | What the words say one by one, and where the expression comes from. Only from a source that can be named |
+
+`content:check` compares English headwords across all packs without articles, a leading *to*, capitals, accents and punctuation, so *a cop-out* and *cop out* cannot both be items. It also asks for region and rudeness wherever the register says *slang*.
+
 **A card** follows its note:
 
 ```

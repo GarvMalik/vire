@@ -27,6 +27,10 @@ export const getChapter = createServerFn({ method: 'GET' })
   .validator(unchecked<typeof IdInput>)
   .handler(handlers.getChapter)
 
+export const getPack = createServerFn({ method: 'GET' })
+  .validator(unchecked<typeof IdInput>)
+  .handler(handlers.getPack)
+
 export const startCollection = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof StartCollectionInput>)
   .handler(handlers.startCollection)

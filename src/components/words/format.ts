@@ -1,4 +1,5 @@
 /** What the word lists and the note page say in words. Pure. */
+import type { Currency } from '~/lib/shared/content'
 import { mentions } from '~/lib/shared/follow'
 import type { NoteView } from '~/lib/shared/library'
 
@@ -18,6 +19,11 @@ export function pageRange(offset: number, shown: number, total: number): string 
 }
 
 export const MODE_LABELS = { flip: 'Recall', typed: 'Typed', register: 'Register', listen: 'Listening', decide: 'Decision', upgrade: 'Rewrite' } as const
+
+export const CURRENCY_NAMES: Record<Currency, string> = { established: 'Here to stay', current: 'Popular now, and may pass', dated: 'Sounds a little dated' }
+
+/** `2026-12` as `December 2026` */
+export const monthOf = (month: string) => new Date(`${month}-01T00:00:00Z`).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' })
 
 type Edited = Pick<NoteView, 'lemma' | 'gloss' | 'detail' | 'cards'>
 

@@ -1,6 +1,8 @@
 import { afterAll, describe, expect, it } from 'vitest'
 import * as library from '~/db/library-service.server'
 import type { Db } from '~/db/open.server'
+import { NoteData, readJson, writeJson } from '~/db/json.server'
+import type { NoteDetail } from '~/lib/shared/content'
 import { NO_FILTERS, PROGRESS, type Filters } from '~/lib/shared/library'
 import { at, cleanUp, rows, start, unwrap } from './helpers'
 import { collectionId, finish, studying } from './phase4-helpers'
@@ -88,5 +90,55 @@ describe('REQ-027 filters in the long lists', () => {
     const { db } = await studying()
     for (const wrong of [{ level: '%' }, { progress: 'old' }, { order: 'n.id; DROP TABLE notes' }])
       expect((await library.listNotes(db, { track: null, collectionId: null, query: '', offset: 0, ...(wrong as object) }, at(1))).ok).toBe(false)
+  })
+})
+
+describe('R7.1.5 English items in search and filters', () => {
+  /** Puts fields on the first items of the test course, as the content of a pack does. */
+  async function withDetails(...details: Partial<NoteDetail>[]) {
+    const { db } = await studying()
+    const notes = (await rows<{ id: string; lemma: string; data: string }>(db, 'SELECT id, lemma, data FROM notes ORDER BY lemma, id')).slice(0, details.length)
+    for (const [i, note] of notes.entries()) {
+      const data = readJson(NoteData, note.data)
+      await db.client.execute({ sql: 'UPDATE notes SET data = ? WHERE id = ?', args: [writeJson(NoteData, { ...data, detail: { ...data.detail, ...details[i] } }), note.id] })
+    }
+    return { db, lemmas: notes.map((n) => n.lemma) }
+  }
+
+  it('R7.1.5 filters by region, how common, and what is safe at work', async () => {
+    const { db, lemmas } = await withDetails({ region: 'british', rudeness: 'rude', tier: 1 }, { region: 'american', rudeness: 'none', tier: 2 }, { region: 'british', rudeness: 'offensive' }, { rudeness: 'mild' })
+    const [rude, clean, offensive, mild] = lemmas
+    expect((await names(db, { region: 'british' })).sort()).toEqual([rude, offensive].sort())
+    expect(await names(db, { region: 'british', tier: 1 })).toEqual([rude])
+    expect(await names(db, { rudeness: 'mild' })).toEqual([mild])
+    expect((await names(db, { rudeness: 'rude' })).sort()).toEqual([rude, offensive].sort())
+    const safe = await names(db, { rudeness: 'safe' })
+    expect(safe).toContain(clean)
+    for (const word of [rude, offensive, mild]) expect(safe).not.toContain(word)
+    // The user's own item has not been judged, so it is not called safe.
+    await rows(db, `UPDATE notes SET origin = 'user', data = json_remove(data, '$.detail.rudeness') WHERE lemma = '${clean}' RETURNING id`)
+    expect(await names(db, { rudeness: 'safe' })).not.toContain(clean)
+    expect((await library.listNotes(db, { track: null, collectionId: null, query: '', offset: 0, region: "x' OR 1" as never }, at(1))).ok).toBe(false)
+  })
+
+  it('R7.1.5 finds an item by its nuance, neutral word, region, rudeness and currency', async () => {
+    const { db, lemmas } = await withDetails({ nuance: 'Said of a *zebracorn* car.', neutralEquivalent: 'exhaustified', region: 'australian', rudeness: 'offensive', currency: 'dated' }, { rudeness: 'none' })
+    for (const query of ['zebracorn', 'zebracorn car', 'exhaustified', 'australian', 'offensive', 'dated', 'brac', 'zebräcorn']) expect(await names(db, {}, { query }), query).toEqual([lemmas[0]])
+    expect(await names(db, {}, { query: 'none' })).toEqual([])
+  })
+
+  it('R7.1.5 an item that means the word stands before one that only mentions it', async () => {
+    const { db, lemmas } = await withDetails({ nuance: 'zebracorn zebracorn zebracorn' }, {})
+    await rows(db, `UPDATE notes SET data = json_set(data, '$.gloss', 'a zebracorn, a large and very long gloss for a small animal') WHERE lemma = '${lemmas[1]}' RETURNING id`)
+    expect(await names(db, {}, { query: 'zebracorn' })).toEqual([lemmas[1], lemmas[0]])
+  })
+
+  it('R7.1.5 a pack opens without its items, which come 50 at a time', async () => {
+    const { db } = await studying()
+    const id = await collectionId(db, 'Alpha')
+    const { notes, ...rest } = unwrap(await library.getChapter(db, { id }, at(1)))
+    expect(notes.length).toBeGreaterThan(0)
+    expect(unwrap(await library.getPack(db, { id }, at(1)))).toEqual(rest)
+    expect((await library.getPack(db, { id: crypto.randomUUID() }, at(1))).ok).toBe(false)
   })
 })

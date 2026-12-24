@@ -21,7 +21,7 @@ describe('REQ-027 filters on chapters', () => {
   it('combines level, progress and order', () => {
     expect(ids(fitting(all, NO_FILTERS))).toBe('abcde')
     expect(ids(fitting(all, { ...NO_FILTERS, level: 'A2' }))).toBe('bc')
-    expect(ids(fitting(all, { level: 'A2', progress: 'learning', order: 'seen' }))).toBe('cb')
+    expect(ids(fitting(all, { ...NO_FILTERS, level: 'A2', progress: 'learning', order: 'seen' }))).toBe('cb')
     expect(ids(fitting(all, { ...NO_FILTERS, order: 'seen' }))).toBe('dcabe')
     expect(ids(all)).toBe('abcde')
   })

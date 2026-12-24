@@ -3,7 +3,7 @@ import { useNavigate } from '@tanstack/react-router'
 import { Plus } from 'lucide-react'
 import { useEffect, useState, type FormEvent } from 'react'
 import { Cefr, type Track } from '~/lib/shared/card'
-import type { ChapterView, CollectionSummary, ConfusionSetView, NoteHit, NoteView } from '~/lib/shared/library'
+import type { ChapterView, CollectionSummary, ConfusionSetView, NoteHit, NoteView, PackView } from '~/lib/shared/library'
 import { call } from '../call'
 import { libraryApi } from '../library-client'
 import { Button } from '../ui/Button'
@@ -92,7 +92,7 @@ export function MakeCollection({ kind, track, onMade }: { kind: 'chapter' | 'dec
 const noun = (view: Pick<ChapterView, 'kind'>) => (view.kind === 'chapter' ? 'chapter' : 'deck')
 
 /** The controls on a chapter or deck of the learner's own. */
-export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged: () => void }) {
+export function OwnControls({ view, onChanged }: { view: PackView; onChanged: () => void }) {
   const navigate = useNavigate()
   const [open, setOpen] = useState<'change' | 'items' | 'sets' | 'delete' | null>(null)
   const [deleteError, setDeleteError] = useState('')
@@ -145,7 +145,7 @@ export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged:
       )}
       {open === 'items' && (
         <Dialog title={`Items in ${view.title}`} onClose={close}>
-          <ItemPicker view={view} onChanged={onChanged} />
+          <Items id={view.id} onChanged={onChanged} />
         </Dialog>
       )}
       {open === 'sets' && (
@@ -175,6 +175,13 @@ export function OwnControls({ view, onChanged }: { view: ChapterView; onChanged:
       )}
     </div>
   )
+}
+
+/** What is in it is read only when it is asked for: a deck can be long. */
+function Items({ id, onChanged }: { id: string; onChanged: () => void }) {
+  const { state, retry } = useLoad(id, () => libraryApi.getChapter({ data: { id } }))
+  if (state.status === 'error') return <Failed message={state.message} onRetry={retry} />
+  return state.status === 'ready' ? <ItemPicker view={state.data} onChanged={onChanged} /> : <Skeleton />
 }
 
 function ItemPicker({ view, onChanged }: { view: ChapterView; onChanged: () => void }) {
@@ -248,7 +255,7 @@ function ItemPicker({ view, onChanged }: { view: ChapterView; onChanged: () => v
 type Draft = { id: string | null; title: string; members: string[] }
 
 /** The sets this chapter or deck is in, and a form to make or change one of the learner's own. */
-function Sets({ collection }: { collection: ChapterView }) {
+function Sets({ collection }: { collection: PackView }) {
   const sets = useLoad('sets', () => libraryApi.listConfusionSets())
   const all = useLoad('collections', () => libraryApi.listCollections(), true)
   const [draft, setDraft] = useState<Draft | null>(null)

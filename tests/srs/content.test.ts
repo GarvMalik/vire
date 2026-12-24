@@ -374,7 +374,11 @@ describe('a Phase 2 database', () => {
       // 0003 adds one column to sessions, empty in every old row, and rebuilds nothing.
       expect(await kept('SELECT DISTINCT confusion_set_id FROM sessions')).toEqual([{ confusion_set_id: null }])
       const afterTriggers = await kept("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name")
-      for (const prev of before.triggers) expect(afterTriggers).toContainEqual(prev)
+      const guards = before.triggers.filter((tr) => typeof tr.name === 'string' && tr.name.startsWith('review_logs_'))
+      expect(guards).toHaveLength(3)
+      for (const prev of guards) expect(afterTriggers).toContainEqual(prev)
+      // 0006 replaces the two that fill the search indexes, and none is lost.
+      for (const prev of before.triggers) expect(afterTriggers.map((tr) => tr.name)).toContain(prev.name)
       expect(afterTriggers.some((tr) => tr.name === 'review_logs_no_update_epoch')).toBe(true)
 
       const list = unwrap(await library.listCollections(db, null, at(1, 12)))

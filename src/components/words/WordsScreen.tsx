@@ -67,7 +67,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
     },
     true,
   )
-  const list = useLoad(`${title} ${where.pack} ${where.filters.level} ${where.filters.progress} ${where.filters.order} ${where.offset} ${where.query}`, async () => {
+  const list = useLoad(`${title} ${where.pack} ${Object.values(where.filters).join(' ')} ${where.offset} ${where.query}`, async () => {
       const result = await libraryApi.listNotes({ data: { track, collectionId: where.pack, query: where.query, offset: where.offset, ...where.filters } })
       // Study, or a filter set meanwhile, may leave fewer pages than there were: the last one takes the place of one that is gone.
       if (result.ok && result.data.hits.length === 0 && result.data.total > 0) {
@@ -153,6 +153,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
         <FilterBar
           value={where.filters}
           onChange={(filters) => setWhere((w) => ({ ...w, filters, offset: 0 }))}
+          english={track === 'en' && pack?.key !== null}
           words={{ fresh: 'Not seen yet', usual: where.query ? 'Best match first' : pack ? 'As in the pack' : 'A to Z' }}
         >
           <p role="status" className="type-data text-ink-muted">
@@ -204,7 +205,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
 
 /** What the shown pack is for, and the controls on a deck of the learner's own. */
 function Deck({ id, track, onChanged }: { id: string; track: Track; onChanged: () => void }) {
-  const { state, reload } = useLoad(id, () => libraryApi.getChapter({ data: { id } }))
+  const { state, reload } = useLoad(id, () => libraryApi.getPack({ data: { id } }))
   if (state.status !== 'ready') return null
   return (
     <>

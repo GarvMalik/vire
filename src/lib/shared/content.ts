@@ -17,6 +17,19 @@ export type ReviewStatus = z.infer<typeof ReviewStatus>
 /** A file in src/pictures, without `.svg`. */
 export const PictureName = z.string().max(60).regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
+/** Where an English item belongs. Decides the voice as well (R7.1.7). `global` is at home everywhere. */
+export const Region = z.enum(['british', 'american', 'australian', 'global'])
+export type Region = z.infer<typeof Region>
+/** `none` is safe at work. `offensive` is for recognition only. */
+export const Rudeness = z.enum(['none', 'mild', 'rude', 'offensive'])
+export type Rudeness = z.infer<typeof Rudeness>
+/** `current` is popular now and may pass, `established` has lasted, `dated` sounds old-fashioned. */
+export const Currency = z.enum(['established', 'current', 'dated'])
+export type Currency = z.infer<typeof Currency>
+/** 1 is heard every day, 2 is common, 3 is rare. New cards of a pack come in this order from Phase 7.5. */
+export const Tier = z.union([z.literal(1), z.literal(2), z.literal(3)])
+export type Tier = z.infer<typeof Tier>
+
 /** The part of a note that is read, not tested. */
 export const NoteDetail = z.object({
   /** How it is used, and what the gloss does not say. */
@@ -34,6 +47,21 @@ export const NoteDetail = z.object({
   near: z.array(z.object({ text: line, difference: line })).max(4).default([]),
   /** Shows the meaning (REQ-029). Absent, never null, when there is none: a default would change the hash of every item. */
   picture: PictureName.optional(),
+  /** English items (R7.1.4). Absent, never null, for the same reason. */
+  region: Region.optional(),
+  rudeness: Rudeness.optional(),
+  currency: Currency.optional(),
+  /** The month in which `currency` was last judged, such as `2026-12`. */
+  checkedAt: z.string().regex(/^20\d\d-(0[1-9]|1[0-2])$/).optional(),
+  tier: Tier.optional(),
+  /** The feeling it carries, and where it stops fitting. */
+  emotionalTone: line.optional(),
+  registerBoundary: line.optional(),
+  /** What to say where slang does not fit. */
+  neutralEquivalent: line.optional(),
+  literalMeaning: line.optional(),
+  /** Where the expression comes from. Where the item comes from is `source`. */
+  origin: line.optional(),
 })
 export type NoteDetail = z.infer<typeof NoteDetail>
 

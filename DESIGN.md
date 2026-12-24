@@ -142,7 +142,7 @@ Neutral wording throughout. Never "Wrong", "Oops" or "Incorrect!".
 
 The index is a table of contents: domain, then chapters with their CEFR level and a count of settled cards, in one column with leader space and no boxes. A chapter page runs: title, the idea in one paragraph, worked examples, reference table, what it is confused with, cards. Tables use horizontal rules only, and morphemes are marked by weight (stem 400, ending 600).
 
-Above the contents, and above the list on Words and Decks, stand three labelled drop-downs: Level, Progress, Order. They are two to a row on a phone and one row from 640px. Below them one `data` line says how much fits, with "Show all" beside it once anything is chosen. By "Recently seen first" the domains give way to one list, and each row says when it was last seen.
+Above the contents, and above the list on Words and Decks, stand three labelled drop-downs: Level, Progress, Order. Decks adds Region, Rudeness and How common. They are two to a row on a phone and one row from 640px. Below them one `data` line says how much fits, with "Show all" beside it once anything is chosen. By "Recently seen first" the domains give way to one list, and each row says when it was last seen.
 
 The object decision tree is a list of four yes/no questions that open in turn. Answers are `1` for yes and `2` for no, or arrow keys and `Enter`. It can be read without colour, and it is not drawn as a node diagram.
 

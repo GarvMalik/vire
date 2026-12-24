@@ -1,8 +1,9 @@
 /** The filters of the long lists (REQ-027), in words and applied to chapters. The items are filtered by the database. Pure. */
+import type { Region, Rudeness, Tier } from '~/lib/shared/content'
 import { DAY_MS, studyDayOf } from '~/lib/shared/day'
-import type { CollectionSummary, Filters } from '~/lib/shared/library'
+import { NO_FILTERS, type CollectionSummary, type Filters } from '~/lib/shared/library'
 
-export const isFiltered = ({ level, progress, order }: Filters): boolean => level !== null || progress !== null || order !== 'usual'
+export const isFiltered = (filters: Filters): boolean => (Object.keys(NO_FILTERS) as (keyof Filters)[]).some((name) => filters[name] !== NO_FILTERS[name])
 
 type Standing = Pick<CollectionSummary, 'started' | 'settled' | 'total' | 'seenAt'>
 
@@ -10,6 +11,10 @@ export function progressOf({ started, settled, total, seenAt }: Standing): NonNu
   if (total > 0 && settled === total) return 'settled'
   return started || seenAt !== null ? 'learning' : 'new'
 }
+
+export const REGION_NAMES: Record<Region, string> = { british: 'British', american: 'American', australian: 'Australian', global: 'Everywhere' }
+export const TIER_NAMES: Record<Tier, string> = { 1: 'Heard every day', 2: 'Common', 3: 'Rare' }
+export const RUDENESS_NAMES: Record<Rudeness, string> = { none: 'Not rude', mild: 'Mildly rude', rude: 'Rude', offensive: 'Offensive, to know but not to say' }
 
 /** The chapters that fit, in the order asked for. Those never seen stay in the usual order, at the end. */
 export function fitting<C extends Standing & Pick<CollectionSummary, 'cefr'>>(chapters: readonly C[], { level, progress, order }: Filters): C[] {

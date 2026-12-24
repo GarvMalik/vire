@@ -26,7 +26,7 @@ const POSTS = [
 ]
 const GETS = [
   'getToday', 'getSession', 'getSettings',
-  'listCollections', 'getChapter', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
+  'listCollections', 'getChapter', 'getPack', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
   'getMemoryStats', 'getLifetimeMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
   'getAccess', 'listProfiles', 'listSnapshots', 'getRecoveryState',
 ]

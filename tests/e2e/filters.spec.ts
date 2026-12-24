@@ -63,6 +63,34 @@ test('REQ-027 filters work with search, a pack and the pages of the list', async
   await expect(page.getByRole('list', { name: 'Decks' }).getByRole('link').first()).toContainText('C2')
 })
 
+test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page, course }) => {
+  await gotoReady(page, `${course.url}/decks`)
+  const status = page.locator('#content p[role=status]').last()
+  await page.getByRole('button', { name: /^Show words.*British slang/ }).click()
+  await expect(status).toHaveText('12 items')
+  // The introduction comes with the pack.
+  await expect(page.getByText('Slang you will hear every day in Britain')).toBeVisible()
+  const list = page.getByRole('list', { name: 'British slang' })
+  await page.getByLabel('Rudeness').selectOption('Safe at work')
+  await expect(status).toHaveText('10 items')
+  await expect(list.getByRole('link', { name: /gutted/ })).toBeVisible()
+  await expect(list.getByRole('link', { name: /knackered|arsed/ })).toHaveCount(0)
+  await page.getByLabel('Rudeness').selectOption('Rude')
+  await expect(status).toHaveText('1 item')
+  await page.getByRole('button', { name: 'Show all' }).click()
+  await page.getByRole('button', { name: 'Back to packs' }).click()
+  await page.getByLabel('Region').selectOption('Australian')
+  await expect(status).toHaveText('2 items')
+  await clean(page, 'decks by region')
+
+  await page.getByRole('link', { name: /arvo/ }).click()
+  await expect(page.getByText('How common: Heard every day')).toBeVisible()
+  await expect(page.getByText('In use: Here to stay (checked December 2026)')).toBeVisible()
+  // Words is for Finnish, which has no such fields.
+  await gotoReady(page, `${course.url}/words`)
+  await expect(page.getByLabel('Region')).toHaveCount(0)
+})
+
 test('REQ-027 QA5-19 a list that got shorter through study does not come back empty', async ({ page, part }) => {
   const flip = (c: Card) => c.mode === 'flip'
   const app = await part({ items: Array.from({ length: 52 }, () => ({ find: (n: { key: string; cards: Card[] }) => n.key.startsWith('fi.') && n.cards.some(flip), cards: flip })) })

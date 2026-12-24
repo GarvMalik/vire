@@ -141,6 +141,17 @@ export function variants(word: string, regional = false): Set<string> {
 
 type Language = 'standard' | 'spoken'
 
+/** An English headword as it is compared: *a cop-out*, *Cop out* and *to cop out* are one (R7.1.4). */
+export const headword = (text: string) =>
+  text
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/['’ʼ]/gu, '')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .replace(/^(?:(?:a|an|the|to) )+(?=.)/u, '')
+
 export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlySet<string> } = {}): Report {
   const { content, problems: schema } = readContent(dir)
   const problems: Finding[] = schema.map((p) => ({ ...p, word: null }))
@@ -430,6 +441,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
 
   /** One word is one item, whichever pack it stands in. *Aika* the noun and *aika* the adverb are two. */
   const entries = new Map<string, string>()
+  const heads = new Map<string, string>()
   for (const pack of packs) {
     const file = files.get(pack.key) ?? pack.key
     unique(file, keys, pack.key, 'key')
@@ -445,6 +457,15 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       unique(file, keys, n.key, `notes.${i}.key`)
       const word = `${pack.track} ${n.lemma.toLowerCase()} (${(n.pos ?? n.kind).split(',')[0]})`
       const other = entries.get(word)
+      if (pack.track === 'en') {
+        const head = headword(n.lemma)
+        const same = heads.get(head)
+        if (same && !other) add(file, `notes.${i} (${n.key})`, `the same English headword is already in the packs as ${same}`, n.lemma)
+        else if (!same) heads.set(head, n.key)
+      }
+      const { currency, checkedAt, region, rudeness, register } = n.detail
+      if ((currency === undefined) !== (checkedAt === undefined)) add(file, `notes.${i} (${n.key})`, '"currency:" and "checked:" go together', n.lemma)
+      if (/\bslang\b/iu.test(register ?? '') && (region === undefined || rudeness === undefined)) add(file, `notes.${i} (${n.key})`, 'slang needs "region:" and "rudeness:"', n.lemma)
       if (other) add(file, `notes.${i} (${n.key})`, `the same word is already in the packs as ${other}`, n.lemma)
       else entries.set(word, n.key)
       note(file, `notes.${i} (${n.key})`, n, pack.key === 'fi.pack.spoken')

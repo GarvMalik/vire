@@ -72,6 +72,37 @@ describe('review log guards', () => {
   })
 })
 
+describe('R7.1.5 migration 0006', () => {
+  it('R7.1.5 fills the search again for items that exist, and changes no item, card or review', async () => {
+    // The app as it was before: the migrations up to 0005.
+    const folder = join(tempDir(), 'migrations')
+    cpSync('src/db/migrations', folder, { recursive: true })
+    const journalFile = join(folder, 'meta/_journal.json')
+    const journal = JSON.parse(readFileSync(journalFile, 'utf8')) as { entries: { idx: number }[] }
+    writeFileSync(journalFile, JSON.stringify({ ...journal, entries: journal.entries.filter((e) => e.idx <= 5) }))
+    process.env.VIRE_MIGRATIONS_DIR = folder
+    const old = await reviewed()
+    const mine = (await rows<{ id: string }>(old, 'SELECT id FROM notes ORDER BY id LIMIT 1'))[0]!.id
+    await rows(old, `UPDATE notes SET edited_at = 7, data = json_set(data, '$.detail', json('{"nuance":"Of a *zebracorn*.","neutralEquivalent":"plain word","region":"british"}')) WHERE id = '${mine}'`)
+    const found = (db: Db, q: string) => rows(db, `SELECT note_id FROM search_words WHERE search_words MATCH '"${q}"'`)
+    expect(await found(old, 'zebracorn')).toEqual([])
+    const all = async (db: Db) => ({
+      notes: await rows(db, 'SELECT * FROM notes ORDER BY id'),
+      cards: await rows(db, 'SELECT * FROM cards ORDER BY id'),
+      logs: await rows(db, 'SELECT * FROM review_logs ORDER BY rowid'),
+    })
+    const before = await all(old)
+    await old.close()
+
+    delete process.env.VIRE_MIGRATIONS_DIR
+    const db = await openTest(old.dir, at(1, 12))
+    expect(await all(db)).toEqual(before)
+    for (const q of ['zebracorn', 'plain word', 'british']) expect(await found(db, q), q).toEqual([{ note_id: mine }])
+    for (const table of ['search_words', 'search_parts'])
+      expect(await rows(db, `SELECT count(*) AS n FROM ${table}`)).toEqual(await rows(db, 'SELECT count(*) AS n FROM notes WHERE deleted_at IS NULL'))
+  })
+})
+
 describe('opening', () => {
   it('REQ-020 takes a verified backup before a pending migration on a filled database', async () => {
     const db = await reviewed()

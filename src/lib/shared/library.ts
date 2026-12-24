@@ -1,7 +1,7 @@
 /** Chapters, words, search and doubtful items: shapes that cross between the server functions and the interface. */
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, Cefr, Example, Track } from './card'
-import type { ChapterBody, Domain, NoteCard, NoteDetail, NoteKind, ReviewStatus } from './content'
+import { Region, Tier, type ChapterBody, type Domain, type NoteCard, type NoteDetail, type NoteKind, type ReviewStatus } from './content'
 import type { Result } from './result'
 
 const id = z.uuid()
@@ -28,8 +28,17 @@ export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const
 /** Everything is in exactly one: nothing seen, something seen, or all that is studied settled. */
 export const PROGRESS = ['new', 'learning', 'settled'] as const
 export const ORDERS = ['usual', 'seen'] as const
-export type Filters = { level: (typeof LEVELS)[number] | null; progress: (typeof PROGRESS)[number] | null; order: (typeof ORDERS)[number] }
-export const NO_FILTERS: Filters = { level: null, progress: null, order: 'usual' }
+/** `safe` is what may be said at work. `rude` takes in what is offensive. For Decks only (R7.1.5). */
+export const RUDENESS = ['safe', 'mild', 'rude'] as const
+export type Filters = {
+  level: (typeof LEVELS)[number] | null
+  progress: (typeof PROGRESS)[number] | null
+  order: (typeof ORDERS)[number]
+  region: Region | null
+  rudeness: (typeof RUDENESS)[number] | null
+  tier: Tier | null
+}
+export const NO_FILTERS: Filters = { level: null, progress: null, order: 'usual', region: null, rudeness: null, tier: null }
 
 export type NoteHit = {
   id: string
@@ -58,6 +67,8 @@ export type ChapterView = CollectionSummary & {
   notes: NoteHit[]
 }
 
+export type PackView = Omit<ChapterView, 'notes'>
+
 export type NoteView = NoteHit & {
   pos: string | null
   origin: 'supplied' | 'user'
@@ -84,6 +95,9 @@ export const ListNotesInput = z.object({
   level: z.enum(LEVELS).nullable().default(null),
   progress: z.enum(PROGRESS).nullable().default(null),
   order: z.enum(ORDERS).default('usual'),
+  region: Region.nullable().default(null),
+  rudeness: z.enum(RUDENESS).nullable().default(null),
+  tier: Tier.nullable().default(null),
 })
 export type ListNotesInput = z.input<typeof ListNotesInput>
 export type NoteList = {
@@ -145,6 +159,8 @@ export interface LibraryApi {
   saveConfusionSet(args: { data: z.input<typeof SaveSetInput> }): Promise<Result<ConfusionSetView[]>>
   listCollections(): Promise<Result<CollectionSummary[]>>
   getChapter(args: { data: { id: string } }): Promise<Result<ChapterView>>
+  /** A chapter or deck without its items, which `listNotes` gives page by page (R7.1.5). */
+  getPack(args: { data: { id: string } }): Promise<Result<PackView>>
   /** Stopping keeps cards already seen in review, and only holds back the new ones. */
   startCollection(args: { data: { id: string; started: boolean } }): Promise<Result<CollectionSummary>>
   listNotes(args: { data: ListNotesInput }): Promise<Result<NoteList>>

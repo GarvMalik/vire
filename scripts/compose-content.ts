@@ -120,6 +120,12 @@ function example(rest: string): Example {
 
 const flat = (text: string) => text.replace(/[.,;:!?…"“”]/gu, ' ').replace(/\s+/gu, ' ').trim().toLowerCase()
 
+/** The optional lines of an English note, and the fields they fill. */
+const ENGLISH = {
+  region: 'region', rudeness: 'rudeness', currency: 'currency', checked: 'checkedAt', tier: 'tier', tone: 'emotionalTone',
+  boundary: 'registerBoundary', neutral: 'neutralEquivalent', literal: 'literalMeaning', origin: 'origin',
+} as const
+
 type DraftCard = { mode: Mode; parts: string[]; line: number; own: Line[] }
 
 const answers = (text: string | undefined) => (text ?? '').split(' / ').map((a) => a.trim()).filter((a) => a !== '')
@@ -276,7 +282,7 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
     const own = firstCard < 0 ? body : body.slice(0, firstCard)
     try {
       const [slug = '', lemma = '', kind = '', pos, cefr = '', gloss] = fields(start.rest)
-      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture'])
+      const known = new Set(['nuance', 'spoken', 'forms', 'ex', 'strength', 'register', 'collocations', 'near', 'doubt', 'picture', ...(fi ? [] : Object.keys(ENGLISH))])
       for (const l of own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a note`)
       const get = (name: string) => own.find((l) => l.head === name)?.rest
       const examples = own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
@@ -327,6 +333,12 @@ function notes(all: Line[], prefix: string, read: boolean, analyzer: FinnishAnal
             return [{ text: l.rest.slice(0, at).trim(), difference: l.rest.slice(at + 3).trim() }]
           }),
           ...(get('picture') ? { picture: get('picture') } : {}),
+          ...Object.fromEntries(
+            Object.entries(ENGLISH).flatMap(([name, field]) => {
+              const value = orNull(get(name))
+              return value === null ? [] : [[field, field === 'tier' ? Number(value) : value]]
+            }),
+          ),
         },
         cards,
         ...SOURCE,

@@ -19,6 +19,7 @@ import { handle, handleNoInput } from './server-fn.server'
 export const listCollections = handleNoInput('listCollections', () => withDb((db, now) => service.listCollections(db, null, now)))
 export const listDoubtful = handleNoInput('listDoubtful', () => withDb((db, now) => service.listDoubtful(db, null, now)))
 
+export const getPack = handle('getPack', IdInput, (input) => withDb((db, now) => service.getPack(db, input, now)))
 export const getChapter = handle('getChapter', IdInput, (input) => withDb((db, now) => service.getChapter(db, input, now)))
 export const startCollection = handle('startCollection', StartCollectionInput, (input) =>
   withDb((db, now) => service.startCollection(db, input, now)),

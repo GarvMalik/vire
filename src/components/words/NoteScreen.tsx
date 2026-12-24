@@ -19,7 +19,8 @@ import { Picture } from '../ui/Picture'
 import { useLoad, useTitle } from '../useLoad'
 import { Membership } from './Collections'
 import { Doubt } from './Doubt'
-import { editedWords, MODE_LABELS, statusWords } from './format'
+import { REGION_NAMES, RUDENESS_NAMES, TIER_NAMES } from './filters'
+import { CURRENCY_NAMES, editedWords, MODE_LABELS, monthOf, statusWords } from './format'
 import { AddCardDialog, EditNoteDialog } from './NoteDialogs'
 
 export function NoteScreen({ id, under }: { id: string; under: '/words' | '/decks' }) {
@@ -87,7 +88,15 @@ function Detail({ detail, lang, lemma, play }: { detail: NoteDetail; lang: Track
   const { regionalNotes } = useSettings()
   const facts = [
     ['Strength', detail.strength],
-    ['Register', detail.register],
+    // The register line of the first packs says both in words.
+    ['Register', detail.register ?? (([detail.region && REGION_NAMES[detail.region], detail.rudeness && RUDENESS_NAMES[detail.rudeness]].filter(Boolean).join('; ') || null))],
+    ['Tone', detail.emotionalTone],
+    ['Where it stops fitting', detail.registerBoundary],
+    ['Neutral', detail.neutralEquivalent],
+    ['Word for word', detail.literalMeaning],
+    ['Where it comes from', detail.origin],
+    ['How common', detail.tier && TIER_NAMES[detail.tier]],
+    ['In use', detail.currency && `${CURRENCY_NAMES[detail.currency]}${detail.checkedAt ? ` (checked ${monthOf(detail.checkedAt)})` : ''}`],
   ] as const
   return (
     <>
