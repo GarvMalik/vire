@@ -55,7 +55,7 @@ const fixture = (): Fixture => ({
   extra: { 'repeated-words.json': ['pöytä'] },
 })
 
-function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Set<string>) {
+function run(change: (f: Fixture) => void = () => {}, complete = false, pictures?: Map<string, string>) {
   const f = fixture()
   change(f)
   const dir = mkdtempSync(join(tmpdir(), 'vire-content-'))
@@ -189,9 +189,30 @@ describe('the content check', () => {
 
   it('REQ-029 an item cannot name a missing picture, and a rule has none', () => {
     const named = (f: Fixture) => void (first(f).detail.picture = 'poyta')
-    expect(run(named, false, new Set(['poyta'])).problems).toEqual([])
-    expect(run(named, false, new Set(['talo'])).text).toContain('there is no picture called poyta')
-    expect(run((f) => { named(f); first(f).kind = 'concept' }, false, new Set(['poyta'])).text).toContain('not for a rule')
+    expect(run(named, false, new Map([['poyta', 'a table']])).problems).toEqual([])
+    expect(run(named, false, new Map([['talo', 'a house']])).text).toContain('there is no picture called poyta')
+    expect(run((f) => { named(f); first(f).kind = 'concept' }, false, new Map([['poyta', 'a table']])).text).toContain('not for a rule')
+  })
+
+  it('REQ-029 a picture that is the question does not say the Finnish word, and is one of the supplied ones', () => {
+    const asks = (alt: string) => (f: Fixture) => {
+      const { cards } = first(f)
+      Object.assign(cards[0]!.prompt, { text: 'Kirja on ___.', gloss: null, picture: { name: 'poyta', alt } })
+    }
+    const pictures = (alt: string) => new Map([['poyta', alt]])
+    expect(run(asks('a table'), false, pictures('a table')).problems).toEqual([])
+    expect(run(asks('a book on it: pöydällä'), false, pictures('a book on it: pöydällä')).text).toContain('the answer is visible')
+    expect(run(asks('a chair'), false, pictures('a table')).text).toContain('there is no picture poyta that shows “a chair”')
+  })
+
+  it('REQ-012 R7.2.2 a card that asks for a spoken form may stand in a spoken sentence', () => {
+    const spoken = (register?: 'spoken') => (f: Fixture) => {
+      const { answer, prompt } = first(f).cards[0]!
+      prompt.text = 'Mä oon ___.'
+      Object.assign(answer, { display: 'pöydäl', accept: ['pöydäl'], lemma: null, features: null, reject: [], examples: [{ standard: 'Minä olen pöydällä.', spoken: 'Mä oon pöydäl.', regional: null, gloss: null }], ...(register ? { register } : {}) })
+    }
+    expect(run(spoken('spoken')).text).not.toContain('cards.0.prompt.text')
+    expect(run(spoken()).text).toContain('cards.0.prompt.text')
   })
 
   it.each([

@@ -32,6 +32,9 @@ export type Example = z.infer<typeof Example>
 export const Turn = Example.extend({ who: z.enum(['you', 'they']) })
 export type Turn = z.infer<typeof Turn>
 
+/** A file in src/pictures, without `.svg`. */
+export const PictureName = z.string().max(60).regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
+
 /** `*form*` marks a cited word form in notes, reasons, glosses and the `form` line. It gets the card's `lang`, and italics in running text (DESIGN.md 2.3). */
 export function splitForms(text: string): { text: string; form: boolean }[] {
   return text
@@ -60,6 +63,8 @@ export const CardPrompt = z.object({
   options: z.array(line).min(2).max(4).optional(),
   /** A conversation: what was said before the turn that is asked for, and nothing if that one opens it. Absent on every other card. */
   turns: z.array(Turn).max(3).optional(),
+  /** A picture that is itself the question (REQ-029). `alt` says in English what it shows, and never the Finnish word. */
+  picture: z.object({ name: PictureName, alt: line }).optional(),
 })
 export type CardPrompt = z.infer<typeof CardPrompt>
 

@@ -20,20 +20,26 @@ export async function loadPicture(name: string | null | undefined): Promise<stri
   }
 }
 
-/** A teaching picture beside its word (DESIGN.md section 5). The text says the same, so screen readers skip it. */
-export function Picture({ name }: { name: string }) {
-  const [late, setLate] = useState<{ name: string; svg: string } | null>(null)
+/**
+ * A teaching picture (DESIGN.md section 5). Beside its word the text says the same, so screen readers skip it.
+ * With `alt` it is the question itself: screen readers say it, and it stands in if the picture cannot be loaded.
+ */
+export function Picture({ name, alt }: { name: string; alt?: string }) {
+  const [late, setLate] = useState<{ name: string; svg: string | null } | null>(null)
   const svg = loaded.get(name) ?? (late?.name === name ? late.svg : null)
   useEffect(() => {
     let wanted = true
     void loadPicture(name).then((text) => {
-      if (wanted && text) setLate({ name, svg: text })
+      if (wanted) setLate({ name, svg: text })
     })
     return () => {
       wanted = false
     }
   }, [name])
-  if (!files[`../../pictures/${name}.svg`]) return null
+  const missing = !files[`../../pictures/${name}.svg`] || (late?.name === name && !svg)
+  if (alt && missing) return <p className="type-reading">{alt}</p>
+  if (missing) return null
   // Our own files, which `pnpm content:check` allows to hold plain shapes only. The space is kept while one loads.
-  return <div aria-hidden="true" data-picture={name} className="size-24 shrink-0 sm:size-32" {...(svg ? { dangerouslySetInnerHTML: { __html: svg } } : {})} />
+  const seen = alt ? { role: 'img', 'aria-label': alt } : { 'aria-hidden': true }
+  return <div {...seen} data-picture={name} className="size-24 shrink-0 sm:size-32" {...(svg ? { dangerouslySetInnerHTML: { __html: svg } } : {})} />
 }

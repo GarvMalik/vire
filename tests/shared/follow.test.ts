@@ -31,6 +31,18 @@ describe('a card after its item was edited', () => {
     expect(followEdit(reverse, item, after)?.answer).toMatchObject({ display: 'rakennus', accept: ['rakennus'], lemma: 'rakennus' })
   })
 
+  it('REQ-029 a card that asked with a picture asks by the meaning once the word is another', () => {
+    const shown = (display: string) => card({ text: 'Kuvassa on ___.', cue: 't…', picture: { name: 'talo', alt: 'a house' } }, { lang: 'fi', display, accept: [display], reject: [{ text: 'koti', reason: 'A home.' }], lemma: 'talo' })
+    const next = followEdit(shown('talo'), item, { ...item, lemma: 'koti', gloss: 'home' })
+    expect(next).toMatchObject({ prompt: { gloss: 'home', cue: null }, answer: { display: 'koti', accept: ['koti'], reject: [], lemma: null } })
+    expect(next?.prompt).not.toHaveProperty('picture')
+    // Another form of the old word stays the answer, and only its picture goes.
+    const form = followEdit(shown('talot'), item, { ...item, lemma: 'koti' })
+    expect(form).toMatchObject({ prompt: { gloss: 'a house' }, answer: { display: 'talot' } })
+    expect(form?.prompt).not.toHaveProperty('picture')
+    expect(followEdit(shown('talo'), item, { ...item, gloss: 'building' })).toBeNull()
+  })
+
   it('REQ-012 leaves a card with wording of its own', () => {
     const after = { ...item, lemma: 'koti', gloss: 'home' }
     expect(followEdit(gap, item, after)).toBeNull()

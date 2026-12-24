@@ -51,7 +51,7 @@ export function Answer({ card, typed, register, ref }: { card: StudyCard; typed:
             </>
           )}
         </div>
-        {card.picture && <Picture name={card.picture} />}
+        {card.picture && !card.prompt.picture && <Picture name={card.picture} />}
       </div>
       {card.mode === 'register' && others.length > 0 && (
         <div className="mt-4">

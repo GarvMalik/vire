@@ -1,6 +1,6 @@
 /** What a thing to learn is made of, whoever wrote it, and the format of the files in src/content. */
 import { z } from 'zod'
-import { CardAnswer, CardPrompt, Cefr, Example, Mode, Track, Turn } from './card'
+import { CardAnswer, CardPrompt, Cefr, Example, Mode, PictureName, Track, Turn } from './card'
 
 const line = z.string().trim().min(1).max(600)
 /** Running text. `*form*` marks a cited word form (see `splitForms`). */
@@ -13,9 +13,6 @@ export const NoteKind = z.enum(['word', 'phrase', 'sentence', 'concept'])
 export type NoteKind = z.infer<typeof NoteKind>
 export const ReviewStatus = z.enum(['needs-review', 'reviewed'])
 export type ReviewStatus = z.infer<typeof ReviewStatus>
-
-/** A file in src/pictures, without `.svg`. */
-export const PictureName = z.string().max(60).regex(/^[a-z0-9]+(-[a-z0-9]+)*$/)
 
 /** Where an English item belongs. Decides the voice as well (R7.1.7). `global` is at home everywhere. */
 export const Region = z.enum(['british', 'american', 'australian', 'global'])

@@ -218,6 +218,7 @@ function CardText({ card, lang }: { card: NoteCard; lang: Track }) {
         <Forms text={card.prompt.text} lang={lang} />
         {card.prompt.cue && <span className="text-ink-muted"> ({card.prompt.cue})</span>}
       </p>
+      {card.prompt.picture && <p className="type-body text-ink-muted">Picture: {card.prompt.picture.alt}</p>}
       <p className="type-body">
         <span className="text-ink-muted">Answer: </span>
         <span lang={card.answer.lang}>{card.answer.display}</span>

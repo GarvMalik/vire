@@ -55,6 +55,17 @@ describe('card edit', () => {
     expect(change({ display: 'Pöydällä' })).toMatchObject({ lemma: 'pöytä', features: taught.answer.features, reject: taught.answer.reject, accept: ['Pöydällä', 'pöydällä', 'pöydälläni'] })
   })
 
+  it('REQ-029 another answer takes the picture away, and its English stays as the question', () => {
+    const shown = { ...card, prompt: { ...card.prompt, picture: { name: 'poyta', alt: 'a table' } } }
+    const prompt = (changes: Partial<Record<EditField, string>>) => {
+      const next = readEdit(shown, (name) => ({ ...filled, ...changes })[name])
+      return next.ok ? next.prompt : null
+    }
+    expect(prompt({ note: 'My own rule' })).toMatchObject({ gloss: null, picture: { name: 'poyta' } })
+    expect(prompt({ display: 'tuolilla' })).toMatchObject({ gloss: 'a table' })
+    expect(prompt({ display: 'tuolilla' })).not.toHaveProperty('picture')
+  })
+
   it('REQ-010 a form the user starts to accept is no longer refused', () => {
     expect(change({ accept: 'pöydällä\npöydässä' })).toMatchObject({ accept: ['pöydällä', 'pöydässä'], reject: [] })
   })

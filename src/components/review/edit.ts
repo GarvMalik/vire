@@ -55,7 +55,17 @@ export function readEdit({ mode, prompt, answer }: Pick<StudyCard, 'mode' | 'pro
   const options = prompt.options?.map((o) => (o === answer.display ? display : o))
   if (options && (!options.includes(display) || new Set(options).size < options.length))
     return refuse('Answer must stay one of the choices, and differ from the others.')
-  const nextPrompt = CardPrompt.safeParse({ ...prompt, ...(options ? { options } : {}), instruction: read('instruction'), text: read('text'), cue: read('cue') || null, gloss: read('gloss') || null })
+  // Another answer is another thing, which the picture does not show (REQ-029). Its English stands in.
+  const { picture, ...rest } = prompt
+  const nextPrompt = CardPrompt.safeParse({
+    ...rest,
+    ...(options ? { options } : {}),
+    ...(picture && !changed ? { picture } : {}),
+    instruction: read('instruction'),
+    text: read('text'),
+    cue: read('cue') || null,
+    gloss: read('gloss') || (picture && changed ? picture.alt : null),
+  })
   const nextAnswer = CardAnswer.safeParse({
     ...answer,
     // The base word, its grammar and the forms to refuse describe the old answer, and would let it count as right.

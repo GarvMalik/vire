@@ -32,6 +32,17 @@ describe('REQ-026 the course as it is written', () => {
     expect(compose(`${talo}picture: ../talo.svg\n> flip`).errors).toHaveLength(1)
   })
 
+  it('REQ-029 a card can ask with a picture, and says in English what it shows', () => {
+    const huivi = '# huivi | huivi | word | noun | A1.2 | scarf\nex: Laita huivi kaulaan. | - | Put on a scarf.\n'
+    const [card] = compose(`${huivi}> typed | Kuvassa on ___. | huivi |\npicture: huivi`).notes[0]?.cards ?? []
+    expect(card).toMatchObject({
+      prompt: { instruction: 'Name what the picture shows', cue: 'h…', gloss: null, picture: { name: 'huivi', alt: 'a scarf' } },
+      answer: { accept: ['huivi'], lemma: 'huivi', examples: [{ standard: 'Laita huivi kaulaan.' }] },
+    })
+    expect(compose(`${huivi}> typed | Kuvassa on ___. | huivi |\npicture: nothing`).errors[0]).toContain('no picture called nothing')
+    expect(compose(`${huivi}> flip\npicture: huivi`).errors[0]).toContain('only a typed Finnish card')
+  })
+
   it('REQ-022 R7.2.4 only a person, or an early AI reading, makes an item reviewed, and no reader lifts a doubt', () => {
     const status = (readers: ReadersOf, body = `${talo}> flip`) => compose(body, readers).notes.map((n) => [n.reviewStatus, n.doubt, n.detail.readBy])[0]
     expect(status(by())).toEqual(['needs-review', null, undefined])

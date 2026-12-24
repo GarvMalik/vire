@@ -10,7 +10,7 @@ import { dirname, join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import type { z } from 'zod'
 import { loadAnalyzer, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
-import type { CardAnswer, Example, Mode, RuleNote, Turn } from '../src/lib/shared/card'
+import type { CardAnswer, CardPrompt, Example, Mode, RuleNote, Turn } from '../src/lib/shared/card'
 import { Chapter, ContentNote, Manifest, Pack, type ReferenceTable } from '../src/lib/shared/content'
 import { CHAPTER_TEXT, parseReadingLog, readersOf, staleLines, type Reader } from './reading-log'
 
@@ -233,27 +233,39 @@ function talkCard(draft: DraftCard, dialogue: Turn[] | null): Card {
   }
 }
 
+let shows: Map<string, string> | undefined
+/** The picture that a card asks with, and what a screen reader says for it (REQ-029). */
+function pictured(name: string | undefined): CardPrompt['picture'] {
+  if (!name) return undefined
+  shows ??= new Map((JSON.parse(readFileSync('src/pictures/pictures.json', 'utf8')) as { name: string; description: string }[]).map((p) => [p.name, p.description]))
+  const alt = shows.get(name)
+  if (alt === undefined) throw new ComposeError(`there is no picture called ${name}`)
+  return { name, alt }
+}
+
 function card(draft: DraftCard, note: { lemma: string; kind: string; examples: Example[]; dialogue: Turn[] | null }, fi: boolean, analyzer: FinnishAnalyzer): Card {
   const { mode, parts } = draft
   if (draft.talk) return talkCard(draft, note.dialogue)
   if (mode === 'register') return registerCard(draft, note, fi)
   if (mode === 'upgrade') return upgradeCard(draft, note, fi)
   const get = (name: string) => draft.own.find((l) => l.head === name)?.rest
-  const known = new Set(['no', 'rule', 'vs', 'form', 'lemma', 'features', 'is', 'instruction', 'ex', 'reg', 'options', 'lang', 'to'])
+  const known = new Set(['no', 'rule', 'vs', 'form', 'lemma', 'features', 'is', 'instruction', 'ex', 'reg', 'options', 'lang', 'to', 'picture'])
   for (const l of draft.own) if (!known.has(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a card`)
 
+  const picture = pictured(get('picture'))
+  if (picture && (!fi || mode !== 'typed')) throw new ComposeError('only a typed Finnish card can ask with a picture')
   const text = orNull(parts[0]) ?? note.lemma
   const accept = (parts[1] ?? '').split(' / ').map((a) => a.trim()).filter((a) => a !== '')
   const display = accept[0]
   if (display === undefined) throw new ComposeError('the card has no answer')
-  const cue = mode === 'typed' ? orNull(parts[2]) : null
+  const cue = mode === 'typed' ? orNull(parts[2]) ?? (picture ? `${display.slice(0, 1)}…` : null) : null
   const givenGloss = orNull(parts[mode === 'typed' ? 3 : 2])
 
   const own = draft.own.filter((l) => l.head === 'ex').map((l) => example(l.rest))
   const filled = accept.map((a) => flat(text.replace('___', a)))
   const isIt = (e: Example) => [e.standard, e.spoken].some((s) => s !== null && filled.includes(flat(s)))
   const match = own.find(isIt) ?? note.examples.find(isIt)
-  if (own.length === 0 && mode === 'typed' && text.includes('___') && !match) {
+  if (own.length === 0 && mode === 'typed' && text.includes('___') && !match && !picture) {
     throw new ComposeError(`no example says "${text.replace('___', display)}"; add it to the note or to the card with "ex:"`)
   }
   const examples = own.length > 0 ? own : match ? [match] : note.examples.slice(0, 1)
@@ -279,7 +291,9 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
 
   const instruction =
     get('instruction') ??
-    (mode === 'typed'
+    (picture
+      ? 'Name what the picture shows'
+      : mode === 'typed'
       ? spoken ? 'Type the spoken form' : 'Type the missing form'
       : mode === 'listen'
         ? 'Listen, and choose the word you hear'
@@ -300,7 +314,7 @@ function card(draft: DraftCard, note: { lemma: string; kind: string; examples: E
     note: note_,
     examples,
   }
-  return { mode, prompt: { lang: promptLang, instruction, text, cue, gloss, ...(options ? { options } : {}) }, answer }
+  return { mode, prompt: { lang: promptLang, instruction, text, cue, gloss, ...(options ? { options } : {}), ...(picture ? { picture } : {}) }, answer }
 }
 
 function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: FinnishAnalyzer, errors: string[]): Note[] {

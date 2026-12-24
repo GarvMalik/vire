@@ -194,11 +194,14 @@ Every supplied item SHALL carry its source, its licence and a review status, and
 ### REQ-029 Teaching pictures (ubiquitous) — added on 2026-12-24
 Where a picture makes a supplied word clearer, the app SHALL show it beside the answer and on the word's own page.
 
-- A picture SHALL NOT be in the page before the answer is revealed. During study it belongs to the answer (REQ-006).
-- Beside the word it only repeats what the text says, so it is hidden from screen readers. A picture that is itself the question would need a description, and a check by someone who does not know the word. No card does that yet.
+- A picture beside a word SHALL NOT be in the page before the answer is revealed. During study it belongs to the answer (REQ-006).
+- Beside the word it only repeats what the text says, so it is hidden from screen readers.
+- **A picture can be the question** (since Phase 7.2). It then stands above the gap from the start, and is not shown again beside the answer. IF a picture is the question, THEN it SHALL have an English description for screen readers, which SHALL NOT hold the Finnish word. If the picture cannot be loaded, the description is shown in its place.
+- Only a picture that can be named without its word may be a question. The candidates are shown to the user on a sheet, and one that is not clear is dropped.
 - Pictures are part of the app: they work offline and nothing is loaded from the internet. They have a light and a dark form, and do not move.
 - `content:check` fails if an item names a picture that does not exist, or a picture has no description, holds a colour of its own, or holds anything but shapes.
 - WHEN the user changes the word of an item, its picture SHALL go, because it may no longer fit.
+- A card that asked with that picture then asks by the meaning. The same holds WHEN the user changes the answer of such a card.
 - Adding a picture to an item changes no card and no schedule.
 - No pictures for abstract words, grammar concepts or English slang.
 

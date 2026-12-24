@@ -86,8 +86,10 @@ function Review({ drill }: { drill: string | null }) {
   }, [turn])
 
   // The pictures of this card and the next come in ahead, but are not in the page before the answer (REQ-029).
-  const picture = card?.picture
-  const nextPicture = ready?.view.upcoming?.picture
+  // One that is the question is in the page from the start.
+  const picture = card?.prompt.picture?.name ?? card?.picture
+  const next = ready?.view.upcoming
+  const nextPicture = next?.prompt.picture?.name ?? next?.picture
   useEffect(() => {
     void loadPicture(picture)
     void loadPicture(nextPicture)

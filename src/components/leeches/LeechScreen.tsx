@@ -118,6 +118,7 @@ function Leech({ leech, first, onDone, onStale }: { leech: LeechView; first: boo
           <Forms text={prompt.text} lang={leech.track} />
           {prompt.cue && <> ({prompt.cue})</>}
         </dd>
+        {prompt.picture && <dd className="type-body text-ink-muted">Picture: {prompt.picture.alt}</dd>}
         {prompt.gloss && (
           <dd className="type-body text-ink-muted">
             <Gloss text={prompt.gloss} lang={leech.track} />

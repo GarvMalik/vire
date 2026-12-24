@@ -1,6 +1,7 @@
 /** Schemas of the JSON columns that are not already in ~/lib/shared. Every read and write parses. */
 import { z } from 'zod'
-import { ContentNote, NoteDetail, PictureName, Region } from '../lib/shared/content'
+import { PictureName } from '../lib/shared/card'
+import { ContentNote, NoteDetail, Region } from '../lib/shared/content'
 
 const SEARCH_TEXT_LIMIT = 20_000
 export const NO_DETAIL: NoteDetail = { nuance: null, spoken: null, forms: [], examples: [], strength: null, register: null, collocations: [], near: [] }

@@ -20,6 +20,7 @@ const PAIRS = [
 ] as const
 
 const NOTE_LIMIT = 900
+const ASK_BY_MEANING = 'Type the word for this'
 
 const sameExample = (a: Example, b: Example): boolean =>
   a.standard === b.standard && a.spoken === b.spoken && a.regional === b.regional && a.gloss === b.gloss && Boolean(a.reworded) === Boolean(b.reworded)
@@ -64,6 +65,16 @@ export function followEdit(card: Card, before: ItemText, after: ItemText): Card 
     // The grammar line and the base form were about the old word.
     const { lemma } = next.answer
     next = { ...next, answer: { ...next.answer, form: null, lemma: lemma === before.lemma ? after.lemma : lemma } }
+  }
+
+  // A picture shows the old word (REQ-029), so the card asks by the meaning, and for the new word if it asked for the old one.
+  if (next.prompt.picture && before.lemma !== after.lemma) {
+    const { picture, ...prompt } = next.prompt
+    const gloss = after.gloss ?? picture.alt
+    next =
+      next.answer.display === before.lemma
+        ? { prompt: { ...prompt, instruction: ASK_BY_MEANING, cue: null, gloss }, answer: { ...next.answer, display: after.lemma, accept: [after.lemma], reject: [], lemma: null, features: null, form: null } }
+        : { ...next, prompt: { ...prompt, instruction: ASK_BY_MEANING, gloss: picture.alt } }
   }
 
   // An example in the same place is the same one with new text. If their number changed, only what is gone is known.

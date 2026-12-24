@@ -1,5 +1,5 @@
 import { clean } from './clean'
-import { answer, expect, gotoReady, openReview, PICKED, prompt, reveal, start, test, type Part } from './helpers'
+import { answer, answerWith, expect, field, gotoReady, openReview, PICKED, prompt, reveal, start, test, type Part } from './helpers'
 
 const KOIRA: Part = { items: [{ find: (n) => n.key === 'fi.core.koira', cards: (c) => c.mode === 'flip' }] }
 
@@ -37,4 +37,36 @@ test('REQ-029 the page of a word has its picture, in the colours of the theme', 
   expect(await colour()).not.toBe(light)
   expect(light).toMatch(/^rgb/)
   await clean(page, 'a word with a picture')
+})
+
+const HUIVI: Part = { items: [{ find: (n) => n.key === 'fi.foundations.huivi', cards: (c) => c.prompt.picture !== undefined }] }
+
+test('REQ-029 a picture can be the question: it is described without the word, and is not shown twice', async ({ page, part }) => {
+  const app = await part(HUIVI)
+  start(app, PICKED)
+  await openReview(page, app.url)
+  const picture = page.getByRole('img', { name: 'a scarf' })
+  await expect(picture.locator('svg')).toBeVisible()
+  await expect(prompt(page)).toContainText('Name what the picture shows')
+  // Nothing on the page says the word before it is written.
+  expect((await page.locator('body').innerText()).toLowerCase()).not.toContain('huivi')
+  await clean(page, 'a picture as the question')
+  await page.setViewportSize({ width: 390, height: 844 })
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
+  await expect(field(page)).toBeInViewport({ ratio: 1 })
+  await clean(page, 'a picture as the question on a phone')
+
+  await answerWith(page, 'huivi')
+  await expect(answer(page)).toContainText('huivi')
+  await expect(page.locator('[data-picture]')).toHaveCount(1)
+  await clean(page, 'the answer to a picture')
+})
+
+test('REQ-029 a picture that cannot be loaded leaves its description, so the card can still be answered', async ({ page, part }) => {
+  const app = await part(HUIVI)
+  start(app, PICKED)
+  await page.route(/huivi/, (route) => route.abort())
+  await openReview(page, app.url)
+  await expect(prompt(page)).toContainText('a scarf')
+  await expect(page.getByRole('img', { name: 'a scarf' })).toHaveCount(0)
 })

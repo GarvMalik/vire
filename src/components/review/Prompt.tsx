@@ -2,6 +2,7 @@ import type { Ref } from 'react'
 import type { Register } from '~/lib/shared/card'
 import type { StudyCard } from '~/lib/shared/study'
 import { Dialogue } from '../ui/Dialogue'
+import { Picture } from '../ui/Picture'
 import { Forms, Gloss } from './Forms'
 import { promptType } from './format'
 
@@ -37,6 +38,11 @@ export function PromptText({ card, register = 'standard' }: { card: StudyCard; r
       {prompt.turns && prompt.turns.length > 0 && (
         <div className="mt-4 mb-6">
           <Dialogue turns={prompt.turns} register={register} label="The conversation so far" />
+        </div>
+      )}
+      {prompt.picture && (
+        <div className="mt-4">
+          <Picture name={prompt.picture.name} alt={prompt.picture.alt} />
         </div>
       )}
       <p lang={prompt.lang} className={`mt-3 ${promptType(prompt.text)}`}>

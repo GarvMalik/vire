@@ -11,8 +11,8 @@ import { pathToFileURL } from 'node:url'
 import { z } from 'zod'
 import { readContent } from '../src/content/read.server'
 import { loadAnalyzer, type Analysis, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
-import { splitForms, type CardAnswer, type Example } from '../src/lib/shared/card'
-import { PictureName, type ContentNote } from '../src/lib/shared/content'
+import { PictureName, splitForms, type CardAnswer, type Example } from '../src/lib/shared/card'
+import type { ContentNote } from '../src/lib/shared/content'
 
 const line = z.string().trim().min(1)
 /** `addable`: speech may add the word where the standard sentence has none, such as a pronoun. */
@@ -46,19 +46,19 @@ export function checkPicture(svg: string, known: ReadonlySet<string>): string[] 
   return [...found]
 }
 
-/** The names that items may use, and what is wrong with the files. */
-export function readPictures(dir: string, tokens: string): { names: Set<string>; problems: Finding[] } {
+/** The names that items may use, each with what it shows, and what is wrong with the files. */
+export function readPictures(dir: string, tokens: string): { names: Map<string, string>; problems: Finding[] } {
   const problems: Finding[] = []
   const add = (file: string, message: string) => problems.push({ file: `pictures/${file}`, path: '', word: null, message })
   const known = new Set([...tokens.matchAll(/^\s*(--pic-[a-z-]+):/gmu)].map((m) => m[1] ?? ''))
   const files = new Set(readdirSync(dir).filter((f) => f.endsWith('.svg')).map((f) => f.slice(0, -4)))
   const listed = Pictures.safeParse(JSON.parse(readFileSync(join(dir, 'pictures.json'), 'utf8')))
-  const names = new Set<string>()
+  const names = new Map<string, string>()
   if (!listed.success) for (const issue of listed.error.issues) add('pictures.json', `${issue.path.join('.')}: ${issue.message}`)
   else
     for (const { name, word, description } of listed.data) {
       if (names.has(name)) add(name, 'is listed twice')
-      names.add(name)
+      names.set(name, description)
       if (!files.has(name)) add(name, 'has no file')
       if (lower(description).split(/[^\p{L}-]+/u).includes(lower(word)) && !SAME_IN_BOTH.has(word)) add(name, 'the description gives the Finnish word away')
     }
@@ -152,7 +152,7 @@ export const headword = (text: string) =>
     .trim()
     .replace(/^(?:(?:a|an|the|to) )+(?=.)/u, '')
 
-export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlySet<string> } = {}): Report {
+export function validateContent(dir: string, analyzer: FinnishAnalyzer, options: { complete?: boolean; pictures?: ReadonlyMap<string, string> } = {}): Report {
   const { content, problems: schema } = readContent(dir)
   const problems: Finding[] = schema.map((p) => ({ ...p, word: null }))
   const pending: string[] = []
@@ -365,7 +365,12 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
       for (const entry of answer.reject) {
         if (accepted.includes(plain(entry.text))) add(file, `${path}.answer.reject`, 'rejected and also accepted', entry.text)
       }
-      const shown = [prompt.text, prompt.cue, prompt.gloss, ...(prompt.turns ?? []).flatMap((t) => [t.standard, t.spoken])].map((text) => ` ${plain(text ?? '')} `)
+      if (prompt.picture) {
+        if (!fi || mode !== 'typed') add(file, path, 'only a typed Finnish card can ask with a picture')
+        const { name, alt } = prompt.picture
+        if (options.pictures && options.pictures.get(name) !== alt) add(file, `${path}.prompt.picture`, `there is no picture ${name} that shows “${alt}”`)
+      }
+      const shown = [prompt.text, prompt.cue, prompt.gloss, prompt.picture?.alt, ...(prompt.turns ?? []).flatMap((t) => [t.standard, t.spoken])].map((text) => ` ${plain(text ?? '')} `)
       for (const form of new Set(accepted)) {
         const seen = (text: string) => shown.some((s) => s.includes(` ${text} `))
         // A choice may be named in its question, as long as the others are named too.
@@ -382,7 +387,8 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
 
       if (mode !== 'typed' || answer.lang !== 'fi') return
       typedCard(file, `${path}.answer`, answer, spokenItem || answer.register === 'spoken')
-      if (!prompt.text.includes('___')) return
+      // *Kuvassa on ___.* is the question of a picture, not a sentence to learn.
+      if (!prompt.text.includes('___') || prompt.picture) return
       // Speech may show a shorter accepted form than the model answer, so any accepted form may fill the gap.
       const filled = answer.accept.map((form) => plain(prompt.text.replace('___', form)))
       if (!answer.examples.some((e) => filled.includes(plain(e.standard)) || (e.spoken !== null && filled.includes(plain(e.spoken))))) {

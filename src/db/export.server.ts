@@ -178,7 +178,7 @@ async function* csv(tx: Transaction): AsyncGenerator<string> {
   for await (const cards of cardPages(tx))
     yield cards
       .map((c) =>
-        csvLine([c.prompt.text, c.answer.display, c.prompt.instruction, c.prompt.cue ?? '', c.prompt.gloss ?? '', c.track, c.mode, c.collection]),
+        csvLine([c.prompt.text, c.answer.display, c.prompt.instruction, c.prompt.cue ?? '', c.prompt.gloss ?? c.prompt.picture?.alt ?? '', c.track, c.mode, c.collection]),
       )
       .join('')
 }
@@ -188,7 +188,9 @@ async function* anki(tx: Transaction): AsyncGenerator<string> {
   for await (const cards of cardPages(tx))
     yield cards
       .map((c) => {
-        const front = c.prompt.cue ? `${c.prompt.text} (${c.prompt.cue})` : c.prompt.text
+        const { text, cue, picture } = c.prompt
+        // The file holds text only, so a picture is told in words.
+        const front = [text, cue && `(${cue})`, picture && `[picture: ${picture.alt}]`].filter(Boolean).join(' ')
         return [c.id, front, c.answer.display].map(ankiField).join('\t') + '\n'
       })
       .join('')
