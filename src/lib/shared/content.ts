@@ -1,6 +1,7 @@
 /** What a thing to learn is made of, whoever wrote it, and the format of the files in src/content. */
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, Cefr, Example, Mode, PictureName, Track, Turn } from './card'
+import { Exercise } from './practice'
 
 const line = z.string().trim().min(1).max(600)
 /** Running text. `*form*` marks a cited word form (see `splitForms`). */
@@ -107,7 +108,17 @@ export const ChapterBody = z.object({
   /** The idea in one paragraph: understand it before memorising. */
   idea: text,
   sections: z
-    .array(z.object({ heading: line, text, examples: z.array(Example).max(8), table: ReferenceTable.nullable() }))
+    .array(
+      z.object({
+        heading: line,
+        text,
+        examples: z.array(Example).max(8),
+        table: ReferenceTable.nullable(),
+        /** The items this section explains, so that a mistake leads here (R7.3.4). Absent, never empty, in a chapter that does not say. */
+        items: z.array(ContentKey).min(1).max(20).optional(),
+        exercises: z.array(Exercise).min(1).max(8).optional(),
+      }),
+    )
     .min(1)
     .max(8),
   /** Chapters this one is mixed up with, and how to tell them apart. */

@@ -19,6 +19,16 @@ table: The four rules
 | 4: *t* becomes *s* | ymmärtää | ymmärs|in | ymmärs|i | to understand
 | 4 | löytää | löys|in | löys|i | to find
 ex: Lapset nukkuivat, ja minä luin lehteä. | Lapset nukkui ja mä luin lehtee. | The children were asleep, and I was reading the paper.
+items: rule-one rule-two rule-three rule-four
+
+try: lapset-lauloivat | Lapset ___ koko matkan. | lauloivat | laulaa | The children sang all the way.
+no: laulivat = *Laulaa* has two syllables and *a* as its first vowel, so rule 3 turns the *a* into *o*.
+no: laulavat = That is the present.
+rule: Rule 3: two syllables with *a* as the first vowel, so *a* becomes *o* before the *i*: *lauloivat*.
+more: aiti-antoi | Äiti ___ minulle rahaa. | antoi | antaa | Mother gave me some money.
+no: ansi = The *t* stays where rule 3 gives *o*.
+no: antaa = That is the present.
+rule: Rule 3 gives *o*, and then the *t* stays: *antaa*, *antoi*.
 
 == The other types
 Type 2 loses the first of its two vowels: *syö-*, *söi-*; *saa-*, *sai-*. Verbs in *-ida* stay as they are, so *voin* is both ‘I can’ and ‘I could’. In types 3, 5 and 6 the *e* of the stem gives way to *i*. Type 4 has *-si-* in place of the last *a* or *ä* of its stem. In type 2, *käydä*, *tehdä* and *nähdä* have forms of their own.
@@ -34,6 +44,14 @@ table: The past in types 2 to 6
 | 5 | valita | valits|in | valits|i | to choose
 | 6 | vanheta | vanhen|in | vanhen|i | to grow old
 ex: Kävin kaupungilla ja tapasin Annan. | Mä kävin kaupungilla ja tapasin Annan. | I went into town and met Anna.
+items: type-two-past type-three-past type-four-past
+
+try: tulimme-kotiin | Me ___ kotiin kello kymmenen. | tulimme | tulla | We came home at ten.
+no: tulemme = That is the present.
+rule: Type 3: the *e* of the stem *tule-* gives way to *i*: *tulimme*.
+more: naimme-elokuvan | Me ___ illalla hyvän elokuvan. | näimme | nähdä | We saw a good film in the evening.
+no: näemme = That is the present.
+rule: *Nähdä* has a form of its own, like *tehdä*: *näin*, *näki*, *näimme*.
 
 == Denying the past
 The verb of denial stays as it was, and the main verb is the participle in *-nut* or *-nyt*, with *-neet* in the plural: *en sanonut*, *emme sanoneet*. Types 1 and 2 add it to the stem, with the strong grade: *nukkunut*. Three to learn separately are *tehnyt*, *nähnyt* and *tiennyt*. In type 3 the *n* takes the shape of the consonant before it: *tullut*, *noussut*. Types 4, 5 and 6 have *-nnut*: *avannut*, *valinnut*, *vanhennut*. In speech *me* takes the passive here too, and *ne* the same short form as *se*: *me ei menty*, *ne ei menny*.
@@ -46,6 +64,18 @@ table: From the basic form to the denied past
 | tavata | tavan|nut | tavan|neet | didn’t meet
 | valita | valin|nut | valin|neet | didn’t choose
 ex: Emme löytäneet parkkipaikkaa. | Me ei löydetty parkkipaikkaa. | We didn’t find a parking space.
+items: denied-past spoken-denied
+
+try: ei-vastannut | Hän ei ___ sähköpostiin. | vastannut | vastata | He or she didn’t answer the email.
+lemma: vastannut
+no: vastasi = That is the past without a denial. After *ei* comes the participle.
+no: vastaa = That denies the present: ‘doesn’t answer’.
+rule: Type 4 has *-nnut*: *ei vastannut*.
+more: emme-kuulleet | Emme ___ mitään. | kuulleet | kuulla | We didn’t hear anything.
+lemma: kuullut
+no: kuullut = After *emme* the participle is plural: *-leet*.
+no: kuule = That denies the present: ‘we don’t hear’.
+rule: Type 3: the *n* takes the shape of the *l* before it, and the plural ends in *-leet*: *emme kuulleet*.
 
 # rule-one | sanoa | concept | - | A2.1 | Rule 1: o, ö, u and y stay
 nuance: The easiest group: add *i* and nothing else happens.

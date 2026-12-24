@@ -2,6 +2,7 @@
 import { z } from 'zod'
 import { CardAnswer, CardPrompt, Cefr, Example, Track } from './card'
 import { Region, Tier, type ChapterBody, type Domain, type NoteCard, type NoteDetail, type NoteKind, type ReviewStatus } from './content'
+import type { ExerciseCheck, ExerciseInput } from './practice'
 import type { Result } from './result'
 
 const id = z.uuid()
@@ -179,6 +180,8 @@ export interface LibraryApi {
   listDoubtful(): Promise<Result<DoubtfulHit[]>>
   /** Settles an item that has both an edit and a newer supplied version. Schedules are kept either way. */
   chooseVersion(args: { data: z.input<typeof ChooseVersionInput> }): Promise<Result<NoteView>>
+  /** Checks an exercise of a chapter (REQ-035). Writes nothing. */
+  checkExercise(args: { data: ExerciseInput }): Promise<Result<ExerciseCheck>>
   /** B4: edits an item's lemma, gloss, level, nuance, spoken form, and examples, updating FTS5 atomically. */
   editNote(args: { data: EditNoteInput }): Promise<Result<NoteView>>
   /** B4: attaches a new card to an existing item. */

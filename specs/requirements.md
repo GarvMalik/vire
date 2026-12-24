@@ -214,6 +214,15 @@ The app SHALL offer short everyday conversations of 3 or 4 turns, in which one t
 - Every turn and every good answer has its written form, its spoken form and its English. The conversation starts in its spoken form, and `R` shows the written one, before the answer too.
 - Every line can be played, always from the spoken spelling (REQ-011). Nothing plays by itself.
 
+### REQ-035 Exercises inside a chapter (event) — added on 2026-12-24
+WHEN the learner answers an exercise on a chapter page, the app SHALL say at once whether it is right and why, and SHALL change no card, log, session, date or epoch.
+
+- Two kinds: a gap to fill, and a sentence to build from pieces, some of which are base words that need a form (R7.3.1, R7.3.3).
+- Forms are checked as on a typed card (REQ-010). A right order is one that the exercise lists. Finnish order is free, so an order that is not listed is called unknown, not wrong, and one that says something else gets its meaning.
+- Nothing on the page gives an answer away before it is asked for (REQ-006). No points and no praise.
+- Each section can name the items it explains, so that a mistake can lead to it (R7.3.4).
+- The sentences follow REQ-022: until a person has read them, the page says so.
+
 ### REQ-026 Supplied curriculum (ubiquitous) — added
 The app SHALL come with the chapters, vocabulary packs and English set listed in the content manifest in `specs/tasks.md`, covering all seven Finnish grammar domains and the levels stated there.
 
@@ -348,6 +357,7 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-022, 026 | T3.2 to T3.5, T3.10, Phase 7.2 | content check, content sync test, unit `reading-log`, `filters` |
 | REQ-029 | Phase 7.2 | unit, content check, e2e `pictures.spec.ts` |
 | REQ-034 | Phase 7.2 | unit `compose`, `validate-finnish`, e2e `conversations.spec.ts` |
+| REQ-035 | Phase 7.3 | unit `build`, `exercise`, `compose`, `validate-finnish` |
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |

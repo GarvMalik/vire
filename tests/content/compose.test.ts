@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { loadAnalyzer, type FinnishAnalyzer } from '~/lib/nlp/finnish-analyzer'
-import { Manifest, Pack } from '~/lib/shared/content'
-import { composePack, type ReadersOf } from '../../scripts/compose-content'
+import { Chapter, Manifest, Pack } from '~/lib/shared/content'
+import { composeChapter, composePack, type ReadersOf } from '../../scripts/compose-content'
 
 let analyzer: FinnishAnalyzer
 beforeAll(async () => {
@@ -15,6 +15,49 @@ const compose = (text: string, readers = by('early-ai')) => {
   return { errors, notes: errors.length > 0 ? [] : Pack.parse(pack).notes }
 }
 const talo = '# talo | talo | word | noun | A1.1 | house\nex: Asun talossa. | Mä asun talossa. | I live in a house.\n'
+
+describe('REQ-035 the exercises of a chapter', () => {
+  const items = Array.from({ length: 6 }, (_, i) => `# n${i} | talo | concept | - | A1.1 | x\nex: Asun talossa. | - | I live in a house.\n> typed | Asun ___. | talossa | talo`).join('\n')
+  const chapter = (section: string, readers?: ReadersOf, top = '') => {
+    const made = composeChapter(`key: fi.object.decision\n${top}idea: An idea.\n== One\nText.\n${section}\n${items}`, manifest, analyzer, readers)
+    return { errors: made.errors.join('\n'), section: made.errors.length > 0 ? null : Chapter.parse(made.chapter).body.sections[0] }
+  }
+  const gap = 'try: silta | Seison ___. | sillalla | silta | I’m on the bridge.\nno: siltalla = Weak.\nrule: Weak.'
+  const build = 'build: avain | I found the key today. | löysin + avain > avaimen + tänään\nalso: tänään + löysin + avaimen\nnot: avaimen + tänään + löysin = Odd.\nno: avain > avainta = Found.\nrule: Total.'
+
+  it('REQ-035 fills in the grammar of a gap and of a base word, and the places of the pieces', () => {
+    expect(chapter(`${gap}\n${build}`).section?.exercises).toMatchObject([
+      { kind: 'try', slug: 'silta', prompt: { text: 'Seison ___.', cue: 'silta' }, answer: { accept: ['sillalla'], lemma: 'silta', features: { SIJAMUOTO: 'ulkoolento' }, examples: [{ standard: 'Seison sillalla.' }] } },
+      {
+        kind: 'build', end: '.', orders: [[0, 1, 2], [2, 0, 1]], otherwise: [{ order: [1, 2, 0], reason: 'Odd.' }],
+        pieces: [{ text: 'löysin' }, { text: 'avaimen', form: { base: 'avain', accept: ['avaimen'], reject: [{ text: 'avainta', reason: 'Found.' }], lemma: 'avain', features: { SIJAMUOTO: 'omanto' } } }, { text: 'tänään' }],
+      },
+    ])
+  })
+
+  it('REQ-035 a chapter without exercises has no such field, and only a person counts as a reader', () => {
+    expect(Object.keys(chapter('').section ?? {})).toEqual(['heading', 'text', 'examples', 'table'])
+    expect('readBy' in (chapter(gap, by('ai')).section?.exercises?.[0] ?? {})).toBe(false)
+    expect(chapter(gap, by('person')).section?.exercises?.[0]?.readBy).toBe('person')
+  })
+
+  it.each([
+    ['an item without a section', 'items: n0 n1', 'no "items:" line names fi.object.decision.n2'],
+    ['a gap without a rule', 'try: a | Seison ___. | sillalla | silta | x', 'needs a "rule:"'],
+    ['a gap without its meaning', 'try: a | Seison ___. | sillalla | silta\nrule: x', 'what it means'],
+    ['a form of another word', 'build: a | x | löysin + katu > avaimen + tänään\nrule: x', 'does not read "avaimen" as katu'],
+    ['an order with a piece missing', `${build}\nalso: löysin + avaimen`, 'not the same pieces'],
+    ['an order written twice', `${build}\nalso: löysin + avaimen + tänään`, 'written twice'],
+    ['a wrong form of no piece', `${build}\nno: katu > kadun = x`, 'no piece shows "katu"'],
+    ['two pieces alike', 'build: a | x | tänään + löysin + tänään\nrule: x', 'two pieces are alike'],
+  ])('REQ-035 refuses %s', (_name, section, message) => {
+    expect(chapter(section).errors).toContain(message)
+  })
+
+  it('REQ-035 an item that no section explains is named at the top', () => {
+    expect(chapter('items: n0 n1 n2 n3', undefined, 'unexplained: n4 n5\n').errors).toBe('')
+  })
+})
 
 describe('REQ-026 the course as it is written', () => {
   it('REQ-026 fills in grammar, gloss and example from the sentence', () => {

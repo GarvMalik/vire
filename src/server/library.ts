@@ -17,6 +17,7 @@ import type {
   StartCollectionInput,
   UpdateCollectionInput,
 } from '~/lib/shared/library'
+import type { ExerciseInput } from '~/lib/shared/practice'
 import * as handlers from './library-handlers.server'
 import { unchecked } from './server-fn.server'
 
@@ -96,6 +97,11 @@ export const deleteCard = createServerFn({ method: 'POST' })
 export const restoreCard = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof IdInput>)
   .handler(handlers.restoreCard)
+
+/** POST, so that what was typed is not in an address. */
+export const checkExercise = createServerFn({ method: 'POST' })
+  .validator(unchecked<typeof ExerciseInput>)
+  .handler(handlers.checkExercise)
 
 export const deleteCollection = createServerFn({ method: 'POST' })
   .validator(unchecked<typeof IdInput>)

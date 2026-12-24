@@ -1,4 +1,5 @@
 key: fi.sentences.possession
+unexplained: kipu-sarkee kipu-sattuu
 idea: Finnish has no everyday verb for ‘to have’. It says that something is at someone: *minulla on veli*, literally ‘at me is a brother’. The owner takes *-lla* or *-llä*, the verb is *on* whoever the owner is, and the thing owned comes last. What needs attention is the form of that last word.
 confused: fi.sentences.existential | The same pattern with a place instead of an owner: *pihalla on auto*, ‘there is a car in the yard’.
 confused: fi.sentences.necessity | *Minun täytyy* means having to do something, and its person is in the genitive.
@@ -18,6 +19,17 @@ table: Who has it
 | Liisa | Liisa|lla on | Liisa|lla ei ole | onko Liisa|lla? | Liisa
 ex: Minulla on veli. | Mulla on veli. | I have a brother.
 ex: Liisalla on uusi puhelin. | - | Liisa has a new phone.
+items: minulla-on hanella-on
+
+build: onko-teilla-koira | Do you have a dog? (to several people) | onko + te > teillä + koira | ?
+rule: In a question *onko* comes first, then the owner in *-lla* or *-llä*: *onko teillä*.
+build: naapurilla-oli-kissa | The neighbour used to have a cat. | naapuri > naapurilla + oli + ennen + kissa
+also: ennen + naapurilla + oli + kissa
+no: naapuri > naapurin = That is the genitive, ‘the neighbour’s’. The owner in a sentence with *on* or *oli* takes *-lla*.
+rule: The owner takes *-lla*, and the verb is *oli* whoever it is: *naapurilla oli*.
+more: meilla-on-poikaa | ___ on kaksi poikaa. | meillä | me | We have two sons.
+no: meidän = That is ‘our’. The owner in this sentence takes *-llä*.
+rule: The owner takes *-lla* or *-llä*, and the verb stays *on*: *meillä on*.
 
 == The thing you have
 One thing stays in the basic form. The partitive is needed for some of a substance and for an open number of things, and in the negative for nearly everything. A known set of things ends in *-t*. States such as *nälkä*, ‘hunger’, and *kiire*, ‘hurry’, are the exception you meet at once: in the negative they often keep the basic form, *minulla ei ole nälkä*, though *nälkää* is right too.
@@ -30,10 +42,37 @@ table: The form of what you have
 | a counted number | kaksi las|ta | kah|ta las|ta
 ex: Minulla ei ole pyörää. | Mulla ei oo pyörää. | I don’t have a bike.
 ex: Onko sinulla lapsia? | Onks sulla lapsia? | Do you have children?
+items: ei-ole rahaa lapsia avaimet nalka ei-ole-kiire
+
+build: ei-ole-aikaa | I don’t have time today. | minulla + ei ole + tänään + aika > aikaa
+also: minulla + ei ole + aikaa + tänään
+also: tänään + minulla + ei ole + aikaa
+also: aikaa + minulla + ei ole + tänään
+rule: What you do not have is in the partitive: *aikaa*.
+build: onko-kysymyksia | Do you have any questions left? (to one person) | onko + sinulla + vielä + kysymys > kysymyksiä | ?
+also: onko + sinulla + kysymyksiä + vielä
+no: kysymys > kysymykset = That is a known set, ‘the questions’. Here nobody knows how many there are.
+no: kysymys > kysymystä = That is the partitive of one question. ‘Any questions’ leaves the number open, so it is plural.
+rule: The number of things is open, so they are in the plural partitive: *kysymyksiä*.
+more: ei-ole-kelloa | Minulla ei ole ___. | kelloa | kello | I don’t have a watch.
+no: kello = The basic form belongs to *minulla on kello*. What you do not have is in the partitive.
+rule: In the negative nearly everything is in the partitive: *minulla ei ole kelloa*.
 
 == When the owner is a thing
 A house or a car does not take *-lla* for its parts. They are inside it, so it takes *-ssa* or *-ssä*.
 ex: Autossa on neljä ovea. | - | The car has four doors.
+items: talossa-on
+
+build: asunnossa-on-parveke | The flat has a big balcony. | asunto > asunnossa + on + iso parveke
+no: asunto > asunnolla = *-lla* is for people who own something. A flat has its parts inside it.
+rule: The balcony is a part of the flat, so the flat takes *-ssa*: *asunnossa on*.
+build: takissa-on-taskua | The coat has four pockets. | takki > takissa + on + neljä + tasku > taskua
+no: takki > takilla = *-lla* is for people who own something. A coat takes *-ssa*.
+no: tasku > taskut = After a number the word is in the singular partitive.
+rule: A thing takes *-ssa* for its parts, *takissa*, and after the number comes the partitive, *taskua*.
+more: huoneessa-on-ikkunaa | ___ on kaksi ikkunaa. | huoneessa | huone | The room has two windows.
+no: huoneella = *-lla* is for people who own something. A room takes *-ssa*.
+rule: The windows are parts of the room: *huoneessa on kaksi ikkunaa*.
 
 # minulla-on | minulla on | phrase | - | A1.1 | I have
 nuance: For owning, for family and for what you have with you. A verb *omistaa*, ‘to own’, exists, but it is about property.

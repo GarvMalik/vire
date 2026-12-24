@@ -75,7 +75,213 @@
               "– (ei pitäisi: should not)"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.necessity.taytyy",
+          "fi.sentences.necessity.pitaa",
+          "fi.sentences.necessity.on-pakko",
+          "fi.sentences.necessity.ei-tarvitse",
+          "fi.sentences.necessity.ei-saa",
+          "fi.sentences.necessity.pitaisi",
+          "fi.sentences.necessity.on-mentava",
+          "fi.sentences.necessity.ei-saa-vs-ei-tarvitse",
+          "fi.sentences.necessity.ei-tartte"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "hanen-taytyy-soittaa",
+            "gloss": "He or she has to call the doctor today.",
+            "pieces": [
+              {
+                "text": "hänen",
+                "form": {
+                  "base": "hän",
+                  "accept": [
+                    "hänen"
+                  ],
+                  "reject": [],
+                  "lemma": "hän",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "täytyy"
+              },
+              {
+                "text": "soittaa"
+              },
+              {
+                "text": "lääkärille"
+              },
+              {
+                "text": "tänään"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                4,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                2,
+                4,
+                3
+              ],
+              [
+                4,
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                3,
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "rule": {
+              "text": "The person is in the genitive, *hänen*, and the verb of necessity does not follow the person: *täytyy*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "lasten-ei-tarvitse",
+            "gloss": "The children don’t have to go to school tomorrow.",
+            "pieces": [
+              {
+                "text": "lasten",
+                "form": {
+                  "base": "lapset",
+                  "accept": [
+                    "lasten",
+                    "lapsien"
+                  ],
+                  "reject": [
+                    {
+                      "text": "lapset",
+                      "reason": "The person who has to do something is in the genitive, also when there are several."
+                    }
+                  ],
+                  "lemma": "lapsi",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "ei tarvitse"
+              },
+              {
+                "text": "mennä"
+              },
+              {
+                "text": "kouluun"
+              },
+              {
+                "text": "huomenna"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                4,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                2,
+                4,
+                3
+              ],
+              [
+                4,
+                0,
+                1,
+                2,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "‘Don’t have to’ is *ei tarvitse*, and the persons are in the genitive: *lasten ei tarvitse*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "meidan-taytyy-herata",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ täytyy herätä aikaisin.",
+              "cue": "me",
+              "gloss": "We have to wake up early."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "meidän",
+              "accept": [
+                "meidän"
+              ],
+              "reject": [
+                {
+                  "text": "me",
+                  "reason": "The person who has to do something is in the genitive."
+                }
+              ],
+              "lemma": "me",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "plural"
+              },
+              "form": "*me*, genitive, plural",
+              "note": {
+                "text": "The person is in the genitive and the verb stays the same: *meidän täytyy*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Meidän täytyy herätä aikaisin.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We have to wake up early."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The object stays bare",
@@ -94,7 +300,145 @@
             "gloss": "I have to drink some water."
           }
         ],
-        "table": null
+        "table": null,
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "maksaa-lasku",
+            "gloss": "We have to pay the bill today.",
+            "pieces": [
+              {
+                "text": "meidän",
+                "form": {
+                  "base": "me",
+                  "accept": [
+                    "meidän"
+                  ],
+                  "reject": [],
+                  "lemma": "me",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "täytyy"
+              },
+              {
+                "text": "maksaa"
+              },
+              {
+                "text": "lasku"
+              },
+              {
+                "text": "tänään"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                0,
+                1,
+                4,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                2,
+                4,
+                3
+              ],
+              [
+                4,
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                3,
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "rule": {
+              "text": "The *-n* is on the person, *meidän*, and not on the object. After *täytyy* one whole thing stays bare: *maksaa lasku*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "vieda-roskat",
+            "gloss": "You have to take out the rubbish. (to one person)",
+            "pieces": [
+              {
+                "text": "sinun"
+              },
+              {
+                "text": "täytyy"
+              },
+              {
+                "text": "viedä"
+              },
+              {
+                "text": "roskat",
+                "form": {
+                  "base": "roska",
+                  "accept": [
+                    "roskat"
+                  ],
+                  "reject": [
+                    {
+                      "text": "roskan",
+                      "reason": "One whole thing would stay bare here, and never has *-n*. Rubbish is taken out as a set, *roskat*."
+                    }
+                  ],
+                  "lemma": "roska",
+                  "features": {
+                    "SIJAMUOTO": "nimento",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "ulos"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                0,
+                1,
+                2,
+                4
+              ]
+            ],
+            "rule": {
+              "text": "Only the singular loses its ending. A known set of things has *-t* here as anywhere: *viedä roskat*.",
+              "contrast": null
+            }
+          }
+        ]
       },
       {
         "heading": "Past and perfect",
@@ -113,7 +457,191 @@
             "gloss": "We have had to move."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.sentences.necessity.piti"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "taytyi-lahtea",
+            "gloss": "Yesterday I had to leave early.",
+            "pieces": [
+              {
+                "text": "eilen"
+              },
+              {
+                "text": "minun"
+              },
+              {
+                "text": "täytyi",
+                "form": {
+                  "base": "täytyy",
+                  "accept": [
+                    "täytyi"
+                  ],
+                  "reject": [],
+                  "lemma": "täytyä",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "past_imperfective"
+                  }
+                }
+              },
+              {
+                "text": "lähteä"
+              },
+              {
+                "text": "aikaisin"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                0,
+                3,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                0,
+                4
+              ],
+              [
+                1,
+                2,
+                3,
+                4,
+                0
+              ]
+            ],
+            "rule": {
+              "text": "Only the verb of necessity goes into the past, *täytyi*. The person stays in the genitive and the other verb in its basic form.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "oli-pakko-muuttaa",
+            "gloss": "They had no choice but to move away.",
+            "pieces": [
+              {
+                "text": "heidän",
+                "form": {
+                  "base": "he",
+                  "accept": [
+                    "heidän"
+                  ],
+                  "reject": [],
+                  "lemma": "he",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "oli",
+                "form": {
+                  "base": "on",
+                  "accept": [
+                    "oli"
+                  ],
+                  "reject": [
+                    {
+                      "text": "olivat",
+                      "reason": "The verb does not follow the person. It stays in the third person singular."
+                    }
+                  ],
+                  "lemma": "olla",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "past_imperfective"
+                  }
+                }
+              },
+              {
+                "text": "pakko"
+              },
+              {
+                "text": "muuttaa"
+              },
+              {
+                "text": "pois"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            "rule": {
+              "text": "*On pakko* becomes *oli pakko*, also when there are several people: *heidän oli pakko*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "taytyi-jaada",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Hänen ___ jäädä kotiin, koska lapsi oli sairas.",
+              "cue": "täytyä",
+              "gloss": "He or she had to stay at home because the child was ill."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "täytyi",
+              "accept": [
+                "täytyi"
+              ],
+              "reject": [
+                {
+                  "text": "täytyy",
+                  "reason": "That is the present. The rest of the sentence is in the past."
+                }
+              ],
+              "lemma": "täytyä",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*täytyä*, he or she, past",
+              "note": {
+                "text": "The past is on the verb of necessity: *hänen täytyi jäädä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Hänen täytyi jäädä kotiin, koska lapsi oli sairas.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "He or she had to stay at home because the child was ill."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

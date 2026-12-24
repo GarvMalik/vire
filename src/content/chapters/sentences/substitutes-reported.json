@@ -78,7 +78,57 @@
               "ollee|n"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.substitutes-reported.kuuntelemalla",
+          "fi.sentences.substitutes-reported.sanomatta",
+          "fi.sentences.substitutes-reported.tietamattani",
+          "fi.sentences.substitutes-reported.juosten"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "voitin-harjoittelemalla",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Voitin kilpailun ___ joka päivä.",
+              "cue": "harjoitella",
+              "gloss": "I won the competition by practising every day."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "harjoittelemalla",
+              "accept": [
+                "harjoittelemalla"
+              ],
+              "reject": [
+                {
+                  "text": "harjoittelematta",
+                  "reason": "That is ‘without practising’."
+                }
+              ],
+              "lemma": "harjoitella",
+              "features": {
+                "MOOD": "MA-infinitive",
+                "SIJAMUOTO": "ulkoolento"
+              },
+              "form": "*harjoitella*, MA-infinitive, adessive",
+              "note": {
+                "text": "A method, ‘by doing’, is *-malla* or *-mällä* on the stem: *harjoittelemalla*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Voitin kilpailun harjoittelemalla joka päivä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I won the competition by practising every day."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "What was said: whose action, and when",
@@ -130,7 +180,63 @@
               "someone else, already"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.substitutes-reported.tulevansa",
+          "fi.sentences.substitutes-reported.maksaneensa",
+          "fi.sentences.substitutes-reported.liisan-muuttaneen",
+          "fi.sentences.substitutes-reported.hanen-tulevan"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "sanoi-syoneensa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Hän sanoi ___ liikaa.",
+              "cue": "syödä",
+              "gloss": "The person said that he or she, the same person, had eaten too much."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "syöneensä",
+              "accept": [
+                "syöneensä"
+              ],
+              "reject": [
+                {
+                  "text": "syövänsä",
+                  "reason": "That is ‘was eating’ or ‘would eat’. The eating came before the telling."
+                },
+                {
+                  "text": "syöneen",
+                  "reason": "Without the suffix the report is about someone else, who would be in the genitive."
+                }
+              ],
+              "lemma": "syönyt",
+              "features": {
+                "PARTICIPLE": "past_active",
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "singular",
+                "POSSESSIVE": "3"
+              },
+              "form": "*syönyt*, participle, basic form, possessive",
+              "note": {
+                "text": "The eating came first, so *-neen*, and the person reports on himself or herself, so the suffix: *syöneensä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Hän sanoi syöneensä liikaa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The person said that he or she, the same person, had eaten too much."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "When a plain clause is better",
@@ -143,7 +249,63 @@
             "gloss": "He or she said he or she wasn’t coming."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.sentences.substitutes-reported.ettei",
+          "fi.sentences.substitutes-reported.hanen-kerrotaan",
+          "fi.sentences.substitutes-reported.passiivin-referatiivi"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "lupasivat-etteivat",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "He lupasivat, ___ myöhästy.",
+              "cue": "että + ei",
+              "gloss": "They promised that they wouldn’t be late."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "etteivät",
+              "accept": [
+                "etteivät",
+                "että eivät",
+                "etteivät he",
+                "että he eivät"
+              ],
+              "reject": [
+                {
+                  "text": "ettei",
+                  "reason": "That is the form for one person. The promise is made by several: *eivät*."
+                },
+                {
+                  "text": "että",
+                  "reason": "This leaves out the negative."
+                }
+              ],
+              "lemma": "ettei",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "plural"
+              },
+              "form": "*ettei*, they",
+              "note": {
+                "text": "The reported forms cannot be negated, so the clause stays. *Että* and *eivät* join into *etteivät*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "He lupasivat, etteivät myöhästy.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "They promised that they wouldn’t be late."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

@@ -1,4 +1,5 @@
 key: fi.sentences.necessity
+unexplained: tykata-vs-pitaa
 idea: Finnish does not say that a person must; it says that for that person there is a must. The person is in the genitive, the verb does not agree with them, and the action follows in the A infinitive. The differences between the expressions are of strength and register.
 confused: fi.sentences.possession | Possession uses *-lla*: *minulla on auto*. Necessity uses the genitive: *minun täytyy*.
 confused: fi.sentences.on-hauskaa | Also a genitive person, *minun on kylmä*, but it describes a state.
@@ -15,16 +16,61 @@ table: Strength and register
 | pitäisi | ought to | neutral | – (ei pitäisi: should not)
 ex: Täytyy muistaa maksaa vuokra. | - | Got to remember to pay the rent.
 ex: Meidän täytyy odottaa. | Meiän täytyy oottaa. | We have to wait.
+items: taytyy pitaa on-pakko ei-tarvitse ei-saa pitaisi on-mentava ei-saa-vs-ei-tarvitse ei-tartte
+
+build: hanen-taytyy-soittaa | He or she has to call the doctor today. | hän > hänen + täytyy + soittaa + lääkärille + tänään
+also: hänen + täytyy + tänään + soittaa + lääkärille
+also: hänen + täytyy + soittaa + tänään + lääkärille
+also: tänään + hänen + täytyy + soittaa + lääkärille
+also: lääkärille + hänen + täytyy + soittaa + tänään
+rule: The person is in the genitive, *hänen*, and the verb of necessity does not follow the person: *täytyy*.
+build: lasten-ei-tarvitse | The children don’t have to go to school tomorrow. | lapset > lasten / lapsien + ei tarvitse + mennä + kouluun + huomenna
+also: lasten + ei tarvitse + huomenna + mennä + kouluun
+also: lasten + ei tarvitse + mennä + huomenna + kouluun
+also: huomenna + lasten + ei tarvitse + mennä + kouluun
+lemma: lasten = lapsi
+no: lapset > lapset = The person who has to do something is in the genitive, also when there are several.
+rule: ‘Don’t have to’ is *ei tarvitse*, and the persons are in the genitive: *lasten ei tarvitse*.
+more: meidan-taytyy-herata | ___ täytyy herätä aikaisin. | meidän | me | We have to wake up early.
+no: me = The person who has to do something is in the genitive.
+rule: The person is in the genitive and the verb stays the same: *meidän täytyy*.
 
 == The object stays bare
 A singular total object after these verbs has no *-n*: the verb has no subject to agree with, and the object stays in the basic form. The partitive is used as usual, so a negative or unfinished action still takes it.
 ex: Minun täytyy ostaa lippu. | Mun täytyy ostaa lippu. | I have to buy a ticket.
 ex: Minun täytyy juoda vettä. | Mun täytyy juoda vettä. | I have to drink some water.
 
+build: maksaa-lasku | We have to pay the bill today. | me > meidän + täytyy + maksaa + lasku + tänään
+also: meidän + täytyy + tänään + maksaa + lasku
+also: meidän + täytyy + maksaa + tänään + lasku
+also: tänään + meidän + täytyy + maksaa + lasku
+also: lasku + meidän + täytyy + maksaa + tänään
+rule: The *-n* is on the person, *meidän*, and not on the object. After *täytyy* one whole thing stays bare: *maksaa lasku*.
+build: vieda-roskat | You have to take out the rubbish. (to one person) | sinun + täytyy + viedä + roska > roskat + ulos
+also: roskat + sinun + täytyy + viedä + ulos
+no: roska > roskan = One whole thing would stay bare here, and never has *-n*. Rubbish is taken out as a set, *roskat*.
+rule: Only the singular loses its ending. A known set of things has *-t* here as anywhere: *viedä roskat*.
+
 == Past and perfect
 Only the verb of necessity changes: *täytyi*, *piti*, *oli pakko*, and in the perfect *on täytynyt*, *on pitänyt*, *on ollut pakko*. The person stays in the genitive.
 ex: Meidän oli pakko lähteä. | Meiän oli pakko lähtee. | We had to leave.
 ex: Meidän on täytynyt muuttaa. | Meiän on täytyny muuttaa. | We have had to move.
+items: piti
+
+build: taytyi-lahtea | Yesterday I had to leave early. | eilen + minun + täytyy > täytyi + lähteä + aikaisin
+also: minun + täytyi + eilen + lähteä + aikaisin
+also: minun + täytyi + lähteä + eilen + aikaisin
+also: minun + täytyi + lähteä + aikaisin + eilen
+lemma: täytyi = täytyä
+rule: Only the verb of necessity goes into the past, *täytyi*. The person stays in the genitive and the other verb in its basic form.
+build: oli-pakko-muuttaa | They had no choice but to move away. | he > heidän + on > oli + pakko + muuttaa + pois
+lemma: oli = olla
+is: oli = singular
+no: on > olivat = The verb does not follow the person. It stays in the third person singular.
+rule: *On pakko* becomes *oli pakko*, also when there are several people: *heidän oli pakko*.
+more: taytyi-jaada | Hänen ___ jäädä kotiin, koska lapsi oli sairas. | täytyi | täytyä | He or she had to stay at home because the child was ill.
+no: täytyy = That is the present. The rest of the sentence is in the past.
+rule: The past is on the verb of necessity: *hänen täytyi jäädä*.
 
 # taytyy | täytyä | word | verb | A2.1 | must, to have to
 nuance: Neutral in speech and writing. Used only in the third person in this meaning.

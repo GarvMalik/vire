@@ -13,6 +13,11 @@ import {
   StartCollectionInput,
   UpdateCollectionInput,
 } from '~/lib/shared/library'
+import { ExerciseInput, type ExerciseCheck } from '~/lib/shared/practice'
+import { checkBuild } from '~/lib/finnish/build'
+import { checkAnswer } from '~/lib/nlp/check-answer'
+import { loadAnalyzer } from '~/lib/nlp/finnish-analyzer'
+import { fail, ok, type Result } from '~/lib/shared/result'
 import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
@@ -47,4 +52,20 @@ export const deleteNote = handle('deleteNote', IdInput, (input) => withDb((db, n
 export const restoreNote = handle('restoreNote', IdInput, (input) => withDb((db, now) => service.restoreNote(db, input, now)))
 export const deleteCard = handle('deleteCard', IdInput, (input) => withDb((db, now) => service.deleteCard(db, input, now)))
 export const restoreCard = handle('restoreCard', IdInput, (input) => withDb((db, now) => service.restoreCard(db, input, now)))
+
+/** REQ-035. Reads the exercise and writes nothing. Without the analyser its own lists still work (REQ-010). */
+export const checkExercise = handle('checkExercise', ExerciseInput, ({ chapterId, slug, given }) =>
+  withDb(async (db): Promise<Result<ExerciseCheck>> => {
+    const found = await service.getExercise(db, chapterId, slug)
+    if (!found.ok) return found
+    const exercise = found.data
+    const analyzer = await loadAnalyzer().catch(() => null)
+    if (exercise.kind !== 'build') return 'text' in given ? ok({ kind: 'gap', check: checkAnswer(exercise.answer, given.text, analyzer) }) : wrongKind()
+    if (!('pieces' in given)) return wrongKind()
+    const check = checkBuild(exercise, given.pieces, (answer, typed) => checkAnswer(answer, typed, analyzer))
+    return check ? ok({ kind: 'build', check }) : fail('invalid', 'The sentence is not complete yet.')
+  }),
+)
+const wrongKind = () => fail('invalid', 'The request was not valid.')
+
 export const deleteCollection = handle('deleteCollection', IdInput, (input) => withDb((db, now) => service.deleteCollection(db, input, now)))

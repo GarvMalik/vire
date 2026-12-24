@@ -1,4 +1,5 @@
 key: fi.nouns.plural-stem
+unexplained: kiharoita-vs-kiharia
 idea: The *-t* of *talot* is only the plural of the basic form. In every other case the plural is an *i* between the stem and the ending: *taloissa*, ‘in the houses’. The endings are the ones you know. What takes practice is the meeting of the stem vowel and that *i*, and once you have it for one case you have it for nearly all of them.
 confused: fi.nouns.basic-forms | The *t*-plural means a known whole set. The plural partitive here means ‘some’ or ‘any’.
 confused: fi.nouns.old-new-i | The *i* of *pankki* is part of the word. The *i* of *ovissa* is the plural.
@@ -19,6 +20,12 @@ table: The stem vowel before the plural i
 | long becomes short | maa | maissa | country
 | first vowel goes | työ | töissä | work
 ex: Kaikissa huoneissa on ikkuna. | - | There is a window in every room.
+items: kaupoissa huoneissa mansikoita opettajia
+
+try: naissa-lehdissa | Näissä ___ on paljon kuvia. | lehdissä | lehti | There are a lot of pictures in these magazines.
+no: lehdeissä = The *e* of the stem *lehde-* disappears before the *i*.
+no: lehdessä = That is one magazine.
+rule: The stem is *lehde-*. Its *e* disappears before the plural *i*: *lehdissä*.
 
 == The partitive, the genitive and the illative
 Between two vowels the plural *i* is written *j*: *taloja*. The partitive has *-a* after a short vowel, and *-ta* where the *i* comes after another vowel in the same syllable: *huoneita*. The genitive nearly always follows it: *-ja* goes with *-jen*, *-ia* with *-ien* and *-ita* with *-iden*. New words in *-i* are one exception, *pankkeja* but *pankkien*, and words that add *-ten* to a consonant are another: *naisten*. In words such as *pankki* and *kauppa* these three cases have the strong grade, and the other local cases the weak: *pankeissa*.
@@ -36,10 +43,26 @@ table: Plural forms side by side
 | omena | omenoita / omenia | omenoiden / omenien | omenoihin / omeniin | apple
 ex: Puistossa on koiria. | - | There are dogs in the park.
 ex: Luen paljon kirjoja. | Mä luen paljon kirjoja. | I read a lot of books.
+items: kirja koira ystavia kursseja toihin hyvia
+
+try: ostan-banaaneja | Ostan ___. | banaaneja | banaani | I’m buying some bananas.
+no: banaania = That is the singular partitive.
+no: banaanit = That is ‘the bananas’, a known set.
+rule: The *i* of a new word becomes *e*, and the plural *i* is written *j* between two vowels: *banaaneja*.
+more: vanhoja-kuvia | Katselen vanhoja ___. | kuvia | kuva | I’m looking at some old pictures.
+no: kuvoja = The first vowel is *u*, so the *a* disappears.
+no: kuvaa = That is one picture. *Vanhoja* is plural.
+rule: Two syllables with *u* as the first vowel: the *a* disappears before the *i*, and the partitive is *kuvia*.
 
 == Two right answers
 Many words have two or more plural forms with the same meaning. *Omenoita* and *omenia* are both standard. Every genitive in *-iden* has a twin in *-itten*: *huoneiden*, *huoneitten*. *Lapsi* has *lasten* and *lapsien*, *kieli* has *kielten* and *kielien*, with the shorter form the more common. Learn one and recognise the other.
 ex: Lasten huone on yläkerrassa. | - | The children’s room is upstairs.
+items: omena lasten
+
+try: vieraiden-kengat | ___ kengät ovat eteisessä. | vieraiden / vieraitten | vieras | The guests’ shoes are in the hall.
+no: vieraan = That is one guest.
+no: vieraat = That is the *t*-plural, ‘the guests’. The owner is in the genitive.
+rule: Two forms are right: *vieraiden* and its twin *vieraitten*.
 
 # omena | omena | word | noun | A1.1 | apple
 picture: omena

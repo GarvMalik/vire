@@ -59,6 +59,28 @@ ex: Standard sentence. | Spoken sentence. | English. | Regional, only where docu
 
 A table column holds Finnish unless its title ends in ` (en)`. In a Finnish cell a bar with no spaces, `puhu|n`, marks an ending. At most 6 columns, 24 rows, 8 sections, 8 examples in a section, 4 `confused`. Text is at most 1200 characters, one line of any other kind 600, and a `rule` 900.
 
+A section can say which items it explains and hold exercises (REQ-035). They come last in the section, in this order:
+
+```
+items: negation partitive-verb
+try: slug | Seison ___. | sillalla | silta | I’m standing on the bridge.
+no: siltalla = The ending closes the syllable, so *lt* weakens to *ll*.
+rule: Why this is the form.
+more: slug | written like `try:`
+build: slug | I found the key under the sofa. | löysin + avain > avaimen + sohvan alta | .
+also: sohvan alta + löysin + avaimen
+not: puhelin + on + laukussa = What this order says instead.
+no: avain > avainta = Why this form is wrong.
+lemma: lasten = lapsi
+is: autoa = osanto
+rule: Why the sentence is like this.
+```
+
+- Once a chapter has an `items:` line, every item stands in exactly one section, or in `unexplained:` at the top of the file. A mistake on the item then leads to that section, so name only a section that states its rule.
+- `try:` stands after its section, `more:` is kept for a mistake, and `build:` stands at the end of the chapter. The slug is one of a kind in the chapter and never changes: the reading log uses it.
+- In `build:`, a piece with `>` shows its base word, and the learner types the form. Write every natural order as an `also:` line. An order that is not listed is called unknown, not wrong, and one that means something else gets a `not:` line.
+- The sentences are new: none may stand in the chapter already. The answer to a `try:` may not stand in the section above it.
+
 **A pack** is a folder, `curriculum/packs/<name>/`, of files that each start with `key: fi.pack.<name>`, `prefix: fi.<name>` and, in the first file, `intro:`. Items are ordered by level when they are put together.
 
 **A note**, in both:

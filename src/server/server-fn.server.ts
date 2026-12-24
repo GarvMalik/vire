@@ -23,6 +23,7 @@ const RECOVERY_ALLOWED_FNS = new Set([
   'getSettings',
   'listCollections',
   'getChapter',
+  'checkExercise',
   'getPack',
   'getNote',
   'listDoubtful',

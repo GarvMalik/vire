@@ -63,7 +63,191 @@
               "Ostan auto|n."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.object.decision.negation",
+          "fi.object.decision.partitive-verb",
+          "fi.object.decision.amount"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "emme-myy-asuntoa",
+            "gloss": "We aren’t selling the flat yet.",
+            "pieces": [
+              {
+                "text": "emme"
+              },
+              {
+                "text": "myy"
+              },
+              {
+                "text": "asuntoa",
+                "form": {
+                  "base": "asunto",
+                  "accept": [
+                    "asuntoa"
+                  ],
+                  "reject": [
+                    {
+                      "text": "asunnon",
+                      "reason": "The sentence is negative, so the matter ends at step 1."
+                    }
+                  ],
+                  "lemma": "asunto",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "vielä"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                3,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ],
+              [
+                3,
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                0,
+                1,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "*Emme* makes the clause negative. That is step 1, and the object is in the partitive: *asuntoa*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "odotan-ystavaa",
+            "gloss": "I’m waiting for a friend at the station.",
+            "pieces": [
+              {
+                "text": "odotan"
+              },
+              {
+                "text": "ystävää",
+                "form": {
+                  "base": "ystävä",
+                  "accept": [
+                    "ystävää",
+                    "ystävääni"
+                  ],
+                  "reject": [
+                    {
+                      "text": "ystävän",
+                      "reason": "That is the total object, and *odottaa* does not take one: waiting reaches no result."
+                    }
+                  ],
+                  "lemma": "ystävä",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "asemalla"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                2,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "*Odottaa* is a partitive verb. That is step 2, so the object is *ystävää*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "en-loyda-puhelinta",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "En löydä ___.",
+              "cue": "puhelin",
+              "gloss": "I can’t find my phone."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "puhelinta",
+              "accept": [
+                "puhelinta",
+                "puhelintani"
+              ],
+              "reject": [
+                {
+                  "text": "puhelimen",
+                  "reason": "That would be the total object, and this sentence is negative."
+                }
+              ],
+              "lemma": "puhelin",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*puhelin*, partitive",
+              "note": {
+                "text": "A negative clause ends the matter at step 1: *en löydä puhelinta*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "En löydä puhelinta.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I can’t find my phone."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Which form the total object takes",
@@ -128,7 +312,171 @@
               "Täytyy viedä häne|t."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.object.decision.total-n",
+          "fi.object.decision.plural-pronoun",
+          "fi.object.decision.bare"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "loysin-avaimen",
+            "gloss": "I found the key under the sofa.",
+            "pieces": [
+              {
+                "text": "löysin"
+              },
+              {
+                "text": "avaimen",
+                "form": {
+                  "base": "avain",
+                  "accept": [
+                    "avaimen"
+                  ],
+                  "reject": [
+                    {
+                      "text": "avainta",
+                      "reason": "The key was found, so there is a whole result, and the object is total."
+                    }
+                  ],
+                  "lemma": "avain",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "sohvan alta"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                0,
+                1
+              ],
+              [
+                0,
+                2,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "Not negative, not a partitive verb, not unfinished: step 4. A singular total object ends in *-n*, *avaimen*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "kutsuin-heidat",
+            "gloss": "I invited them to the party.",
+            "pieces": [
+              {
+                "text": "kutsuin"
+              },
+              {
+                "text": "heidät",
+                "form": {
+                  "base": "he",
+                  "accept": [
+                    "heidät"
+                  ],
+                  "reject": [
+                    {
+                      "text": "heitä",
+                      "reason": "That is the partitive. The invitation was made, so the object is total."
+                    }
+                  ],
+                  "lemma": "he",
+                  "features": {
+                    "SIJAMUOTO": "kohdanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "juhliin"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "Step 4 again. A personal pronoun has a total object of its own in *-t*: *heidät*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "suljin-ikkunan",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Suljin ___.",
+              "cue": "ikkuna",
+              "gloss": "I closed the window."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "ikkunan",
+              "accept": [
+                "ikkunan"
+              ],
+              "reject": [
+                {
+                  "text": "ikkunaa",
+                  "reason": "That says that the closing went on. The meaning here is that it is shut."
+                }
+              ],
+              "lemma": "ikkuna",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*ikkuna*, genitive",
+              "note": {
+                "text": "The window is shut, so there is a whole result. One thing ends in *-n*: *suljin ikkunan*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Suljin ikkunan.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I closed the window."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "When the answer is both",
@@ -141,7 +489,164 @@
             "gloss": "I read my book for an hour and went to bed."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.object.decision.ongoing"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "katsoin-elokuvaa",
+            "gloss": "I watched the film for only an hour.",
+            "pieces": [
+              {
+                "text": "katsoin"
+              },
+              {
+                "text": "elokuvaa",
+                "form": {
+                  "base": "elokuva",
+                  "accept": [
+                    "elokuvaa"
+                  ],
+                  "reject": [
+                    {
+                      "text": "elokuvan",
+                      "reason": "That says that you saw it to the end. An hour of it is not the whole."
+                    }
+                  ],
+                  "lemma": "elokuva",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "vain tunnin"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                0,
+                2,
+                1
+              ]
+            ],
+            "rule": {
+              "text": "*Vain tunnin* says how long it went on, not that it was finished. So the object is in the partitive: *elokuvaa*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "soin-keiton",
+            "gloss": "I finished the soup in ten minutes.",
+            "pieces": [
+              {
+                "text": "söin"
+              },
+              {
+                "text": "keiton",
+                "form": {
+                  "base": "keitto",
+                  "accept": [
+                    "keiton"
+                  ],
+                  "reject": [
+                    {
+                      "text": "keittoa",
+                      "reason": "That says that you ate some soup. *Kymmenessä minuutissa* says how long it took to finish."
+                    }
+                  ],
+                  "lemma": "keitto",
+                  "features": {
+                    "SIJAMUOTO": "omanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "kymmenessä minuutissa"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                0,
+                2
+              ],
+              [
+                2,
+                0,
+                1
+              ]
+            ],
+            "rule": {
+              "text": "*Kymmenessä minuutissa* tells how long it took to reach the end. The soup is gone, so the object is total: *keiton*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "rakennamme-taloa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Rakennamme ___, ja se valmistuu ensi vuonna.",
+              "cue": "talo",
+              "gloss": "We are building a house, and it will be finished next year."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "taloa",
+              "accept": [
+                "taloa"
+              ],
+              "reject": [
+                {
+                  "text": "talon",
+                  "reason": "That would mean that the house gets built as a whole. The rest of the sentence says that the work is still going on."
+                }
+              ],
+              "lemma": "talo",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*talo*, partitive",
+              "note": {
+                "text": "The house is not ready yet. An unfinished action takes the partitive: *rakennamme taloa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Rakennamme taloa, ja se valmistuu ensi vuonna.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We are building a house, and it will be finished next year."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

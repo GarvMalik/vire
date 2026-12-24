@@ -1,4 +1,5 @@
 key: fi.sentences.substitutes-reported
+unexplained: finaalirakenne-akseen temporaalirakenne-tua
 idea: Two more kinds of clause can be packed into a verb form. One tells how something is done or left undone: *tekemällä*, ‘by doing’, *tekemättä*, ‘without doing’. The other reports what is said, thought or seen, and replaces an *että* clause: *hän kertoi tulevansa*. In the reported kind everything hangs on two choices: is it the same person or another, and does the event come before the telling or not.
 confused: fi.sentences.substitutes-time | There a personal pronoun has two marks, *hänen tullessaan*. In reported speech another person has only the genitive: *hänen tulevan*.
 confused: fi.verbs.ma-infinitive | *Tekemällä* and *tekemättä* are cases of the MA infinitive. That chapter shows its other cases.
@@ -15,6 +16,11 @@ table: The forms
 | avata | avaa|malla | avaa|matta | avaava|n | avannee|n
 | olla | ole|malla | ole|matta | oleva|n | ollee|n
 ex: Opin suomea kuuntelemalla radiota. | Mä opin suomee kuuntelemalla radiota. | I learn Finnish by listening to the radio.
+items: kuuntelemalla sanomatta tietamattani juosten
+
+try: voitin-harjoittelemalla | Voitin kilpailun ___ joka päivä. | harjoittelemalla | harjoitella | I won the competition by practising every day.
+no: harjoittelematta = That is ‘without practising’.
+rule: A method, ‘by doing’, is *-malla* or *-mällä* on the stem: *harjoittelemalla*.
 
 == What was said: whose action, and when
 After verbs such as *kertoa*, *sanoa*, *luulla*, *uskoa*, *väittää*, *kuulla* and *nähdä*, the form in *-van* or *-vän* is for what happens at the same time or later, and the form in *-neen* for what happened before. If the subject reports on itself, the possessive suffix is added and nothing else: *kertoi tulevansa*. If the report is about someone else, that person is in the genitive and there is no suffix.
@@ -25,10 +31,24 @@ table: He or she said that …
 | Hän kertoi, että Liisa tulee. | Hän kertoi Liisan tulevan. | someone else, not yet
 | Hän kertoi, että Liisa oli tullut. | Hän kertoi Liisan tulleen. | someone else, already
 ex: Hän kertoi tulevansa huomenna. | ~ Se sano, et se tulee huomenna. | He or she said he or she would come tomorrow.
+items: tulevansa maksaneensa liisan-muuttaneen hanen-tulevan
+
+try: sanoi-syoneensa | Hän sanoi ___ liikaa. | syöneensä | syödä | The person said that he or she, the same person, had eaten too much.
+lemma: syönyt
+no: syövänsä = That is ‘was eating’ or ‘would eat’. The eating came before the telling.
+no: syöneen = Without the suffix the report is about someone else, who would be in the genitive.
+rule: The eating came first, so *-neen*, and the person reports on himself or herself, so the suffix: *syöneensä*.
 
 == When a plain clause is better
 The reported forms cannot be negated, so ‘said that he wasn’t coming’ has to be *sanoi, ettei tule*. They do not carry a question either. In speech *että* is the natural choice, and in writing a long or many-sided report is clearer with it. News language, on the other hand, is fond of the passive with these forms: *hänen kerrotaan muuttaneen*, ‘he or she is said to have moved’.
 ex: Hän sanoi, ettei tule. | Se sano, et se ei tuu. | He or she said he or she wasn’t coming.
+items: ettei hanen-kerrotaan passiivin-referatiivi
+
+try: lupasivat-etteivat | He lupasivat, ___ myöhästy. | etteivät / että eivät / etteivät he / että he eivät | että + ei | They promised that they wouldn’t be late.
+lemma: ettei
+no: ettei = That is the form for one person. The promise is made by several: *eivät*.
+no: että = This leaves out the negative.
+rule: The reported forms cannot be negated, so the clause stays. *Että* and *eivät* join into *etteivät*.
 
 # kuuntelemalla | kuunnella | concept | - | B2.1 | By doing: -malla
 nuance: English often leaves the ‘by’ out: *säästin rahaa pyöräilemällä*, ‘I saved money cycling’.

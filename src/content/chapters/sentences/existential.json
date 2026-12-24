@@ -69,7 +69,141 @@
               "The tea is in the cup."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.existential.kadulla-on",
+          "fi.sentences.existential.tavallinen"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "laukussa-on-puhelin",
+            "gloss": "There’s a phone in the bag.",
+            "pieces": [
+              {
+                "text": "laukussa",
+                "form": {
+                  "base": "laukku",
+                  "accept": [
+                    "laukussa"
+                  ],
+                  "reject": [],
+                  "lemma": "laukku",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "on"
+              },
+              {
+                "text": "puhelin"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "otherwise": [
+              {
+                "order": [
+                  2,
+                  1,
+                  0
+                ],
+                "reason": "That says ‘the phone is in the bag’, about a phone you both know of."
+              }
+            ],
+            "rule": {
+              "text": "The phone is news, so the place comes first: *laukussa on puhelin*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "lapset-kirjastossa",
+            "gloss": "The children are in the library.",
+            "pieces": [
+              {
+                "text": "lapset"
+              },
+              {
+                "text": "ovat"
+              },
+              {
+                "text": "kirjastossa",
+                "form": {
+                  "base": "kirjasto",
+                  "accept": [
+                    "kirjastossa"
+                  ],
+                  "reject": [],
+                  "lemma": "kirjasto",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "The children are known, so they come first as an ordinary subject, and the verb is plural: *lapset ovat*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "taskussa-on-avain",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ on avain.",
+              "cue": "tasku",
+              "gloss": "There’s a key in the pocket."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "taskussa",
+              "accept": [
+                "taskussa",
+                "taskussani"
+              ],
+              "reject": [],
+              "lemma": "tasku",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "singular"
+              },
+              "form": "*tasku*, inessive",
+              "note": {
+                "text": "The key is news. The sentence starts with the place, here with *-ssa*, ‘in’: *taskussa on avain*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Taskussa on avain.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "There’s a key in the pocket."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The verb and the thing",
@@ -126,7 +260,173 @@
               "Pihalla ei ole kah|ta auto|a."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.existential.yksi-asia",
+          "fi.sentences.existential.ainetta",
+          "fi.sentences.existential.monta",
+          "fi.sentences.existential.ei-ole-siella",
+          "fi.sentences.existential.onko-taalla"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "metsassa-on-sienia",
+            "gloss": "There are a lot of mushrooms in the forest.",
+            "pieces": [
+              {
+                "text": "metsässä",
+                "form": {
+                  "base": "metsä",
+                  "accept": [
+                    "metsässä"
+                  ],
+                  "reject": [],
+                  "lemma": "metsä",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "on"
+              },
+              {
+                "text": "paljon"
+              },
+              {
+                "text": "sieniä",
+                "form": {
+                  "base": "sieni",
+                  "accept": [
+                    "sieniä"
+                  ],
+                  "reject": [
+                    {
+                      "text": "sientä",
+                      "reason": "*Paljon* takes the plural of things you can count: *sieniä*."
+                    },
+                    {
+                      "text": "sienet",
+                      "reason": "That is a known set. After *paljon* the number is open."
+                    }
+                  ],
+                  "lemma": "sieni",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "The verb is *on* however many there are, and the number is open, so the word is in the plural partitive: *sieniä*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "ei-ole-pankkia",
+            "gloss": "There’s no bank here any more.",
+            "pieces": [
+              {
+                "text": "täällä"
+              },
+              {
+                "text": "ei ole"
+              },
+              {
+                "text": "enää"
+              },
+              {
+                "text": "pankkia",
+                "form": {
+                  "base": "pankki",
+                  "accept": [
+                    "pankkia"
+                  ],
+                  "reject": [],
+                  "lemma": "pankki",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "What is not there is in the partitive: *täällä ei ole pankkia*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "lasissa-on-vetta",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Lasissa on ___.",
+              "cue": "vesi",
+              "gloss": "There’s water in the glass."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "vettä",
+              "accept": [
+                "vettä"
+              ],
+              "reject": [
+                {
+                  "text": "vesi",
+                  "reason": "The basic form is for one thing. Some of a substance is in the partitive."
+                }
+              ],
+              "lemma": "vesi",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*vesi*, partitive",
+              "note": {
+                "text": "Water is a substance and the amount is open, so it is in the partitive: *vettä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Lasissa on vettä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "There’s water in the glass."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Other verbs than on",
@@ -139,7 +439,168 @@
             "gloss": "There’s a man standing at the door."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.sentences.existential.muut-verbit"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "ylakerrassa-asuu",
+            "gloss": "An old man lives upstairs.",
+            "pieces": [
+              {
+                "text": "yläkerrassa",
+                "form": {
+                  "base": "yläkerta",
+                  "accept": [
+                    "yläkerrassa"
+                  ],
+                  "reject": [],
+                  "lemma": "yläkerta",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "asuu",
+                "form": {
+                  "base": "asua",
+                  "accept": [
+                    "asuu"
+                  ],
+                  "reject": [],
+                  "lemma": "asua",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "present_simple"
+                  }
+                }
+              },
+              {
+                "text": "vanha mies"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "otherwise": [
+              {
+                "order": [
+                  2,
+                  1,
+                  0
+                ],
+                "reason": "That says ‘the old man lives upstairs’, about a man you both know of."
+              }
+            ],
+            "rule": {
+              "text": "The man is news, so the place comes first. *Asuu* stands where *on* could stand.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "puutarhassa-kasvaa",
+            "gloss": "There are flowers growing in the garden.",
+            "pieces": [
+              {
+                "text": "puutarhassa"
+              },
+              {
+                "text": "kasvaa"
+              },
+              {
+                "text": "kukkia",
+                "form": {
+                  "base": "kukka",
+                  "accept": [
+                    "kukkia"
+                  ],
+                  "reject": [
+                    {
+                      "text": "kukat",
+                      "reason": "That is a known set, ‘the flowers’, and then they would come first: *kukat kasvavat puutarhassa*."
+                    }
+                  ],
+                  "lemma": "kukka",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                1,
+                0
+              ]
+            ],
+            "rule": {
+              "text": "*Kasvaa* stands in the place of *on* and is singular. The number of flowers is open: *kukkia*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "bussissa-istuu",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Bussissa ___ vain kaksi ihmistä.",
+              "cue": "istua",
+              "gloss": "There are only two people sitting on the bus."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "istuu",
+              "accept": [
+                "istuu"
+              ],
+              "reject": [
+                {
+                  "text": "istuvat",
+                  "reason": "After a place and before something new the verb is singular, also with a number."
+                }
+              ],
+              "lemma": "istua",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular",
+                "TENSE": "present_simple"
+              },
+              "form": "*istua*, he or she, present",
+              "note": {
+                "text": "The verb is singular here, as *on* would be: *bussissa istuu kaksi ihmistä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Bussissa istuu vain kaksi ihmistä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "There are only two people sitting on the bus."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

@@ -16,15 +16,35 @@ table: One word of each type through the cases
 | t-plural | pöydä|t | osoittee|t | hampaa|t
 ex: Pöydällä on lappu, jossa on osoite. | Pöydällä on lappu, missä on osote. | On the table there is a note with an address on it.
 ex: Auton ovi on auki. | - | The car door is open.
+items: poyta ilta
+
+try: seison-sillalla | Seison ___. | sillalla | silta | I’m standing on the bridge.
+no: siltalla = The ending closes the syllable, so *lt* weakens to *ll*.
+rule: Type A: the dictionary shows the strong *lt*, and the ending closes the syllable, so it weakens to *ll*: *sillalla*.
+more: kaupungin-valot | ___ valot ovat kirkkaat. | kaupungin | kaupunki | The city lights are bright.
+no: kaupunkin = The *-n* closes the syllable, so *nk* weakens to *ng*.
+rule: Type A: *nk* weakens to *ng* before the *-n* that closes the syllable: *kaupungin*.
 
 == How to recognise type B
 Most type B words end in *-e*, such as *ranne*, *liike* and *huone*, or in *-as* and *-äs*, such as *hammas*, *tehdas* and *rakas*. In these two kinds the stem before endings ends in a long vowel: *huoneen*, *hampaan*. The long vowel does not by itself mean that there is something to grade, as *huone* shows. Other kinds of type B word have no long vowel: *soitin : soittimen*, *tytär : tyttären*, *työtön : työttömän*.
 ex: Huoneessa on kylmä. | - | It’s cold in the room.
+items: ranne hammas tehdas liike
+
+try: uivat-altaassa | Lapset uivat ___. | altaassa | allas | The children are swimming in the pool.
+no: allassa = The stem before endings is *altaa-*, with a long vowel and the strong *lt*.
+no: allaassa = The long vowel is right, but the strong grade comes back: *lt*.
+rule: *Allas* ends in *-as*, so it is type B: a long vowel and the strong grade before the ending, *altaassa*.
 
 == Where each type stays strong or weak
 In type A the illative, the partitive singular, the essive and the forms with a possessive suffix are strong: *pöytään*, *pöytää*, *pöytänä*, *pöytäni*, *pöytämme*. In type B, among the common singular forms that take an ending, the partitive is the weak one: *osoitetta*, *hammasta*.
 ex: Laitan lautaset pöytään. | Mä laitan lautaset pöytään. | I’ll put the plates on the table.
 ex: Meidän pöytämme on valmis. | Meiän pöytä on valmis. | Our table is ready.
+items: kauppa osoite
+
+try: lahden-helsinkiin | Lähden huomenna ___. | Helsinkiin | Helsinki | I’m leaving for Helsinki tomorrow.
+no: Helsingiin = The illative of a type A word keeps the strong grade: *nk*.
+no: Helsingissä = That is ‘in Helsinki’.
+rule: The illative stays strong in type A: *Helsinkiin*, but *Helsingissä*.
 
 # poyta | pöytä | word | noun | A1.2 | table
 picture: poyta

@@ -99,7 +99,61 @@
               "work"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.nouns.plural-stem.kaupoissa",
+          "fi.nouns.plural-stem.huoneissa",
+          "fi.nouns.plural-stem.mansikoita",
+          "fi.nouns.plural-stem.opettajia"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "naissa-lehdissa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Näissä ___ on paljon kuvia.",
+              "cue": "lehti",
+              "gloss": "There are a lot of pictures in these magazines."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "lehdissä",
+              "accept": [
+                "lehdissä"
+              ],
+              "reject": [
+                {
+                  "text": "lehdeissä",
+                  "reason": "The *e* of the stem *lehde-* disappears before the *i*."
+                },
+                {
+                  "text": "lehdessä",
+                  "reason": "That is one magazine."
+                }
+              ],
+              "lemma": "lehti",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "plural"
+              },
+              "form": "*lehti*, inessive, plural",
+              "note": {
+                "text": "The stem is *lehde-*. Its *e* disappears before the plural *i*: *lehdissä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Näissä lehdissä on paljon kuvia.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "There are a lot of pictures in these magazines."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The partitive, the genitive and the illative",
@@ -214,7 +268,109 @@
               "apple"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.nouns.plural-stem.kirja",
+          "fi.nouns.plural-stem.koira",
+          "fi.nouns.plural-stem.ystavia",
+          "fi.nouns.plural-stem.kursseja",
+          "fi.nouns.plural-stem.toihin",
+          "fi.nouns.plural-stem.hyvia"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "ostan-banaaneja",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Ostan ___.",
+              "cue": "banaani",
+              "gloss": "I’m buying some bananas."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "banaaneja",
+              "accept": [
+                "banaaneja"
+              ],
+              "reject": [
+                {
+                  "text": "banaania",
+                  "reason": "That is the singular partitive."
+                },
+                {
+                  "text": "banaanit",
+                  "reason": "That is ‘the bananas’, a known set."
+                }
+              ],
+              "lemma": "banaani",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "plural"
+              },
+              "form": "*banaani*, partitive, plural",
+              "note": {
+                "text": "The *i* of a new word becomes *e*, and the plural *i* is written *j* between two vowels: *banaaneja*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Ostan banaaneja.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’m buying some bananas."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "vanhoja-kuvia",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Katselen vanhoja ___.",
+              "cue": "kuva",
+              "gloss": "I’m looking at some old pictures."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kuvia",
+              "accept": [
+                "kuvia"
+              ],
+              "reject": [
+                {
+                  "text": "kuvoja",
+                  "reason": "The first vowel is *u*, so the *a* disappears."
+                },
+                {
+                  "text": "kuvaa",
+                  "reason": "That is one picture. *Vanhoja* is plural."
+                }
+              ],
+              "lemma": "kuva",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "plural"
+              },
+              "form": "*kuva*, partitive, plural",
+              "note": {
+                "text": "Two syllables with *u* as the first vowel: the *a* disappears before the *i*, and the partitive is *kuvia*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Katselen vanhoja kuvia.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’m looking at some old pictures."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Two right answers",
@@ -227,7 +383,60 @@
             "gloss": "The children’s room is upstairs."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.nouns.plural-stem.omena",
+          "fi.nouns.plural-stem.lasten"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "vieraiden-kengat",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ kengät ovat eteisessä.",
+              "cue": "vieras",
+              "gloss": "The guests’ shoes are in the hall."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "vieraiden",
+              "accept": [
+                "vieraiden",
+                "vieraitten"
+              ],
+              "reject": [
+                {
+                  "text": "vieraan",
+                  "reason": "That is one guest."
+                },
+                {
+                  "text": "vieraat",
+                  "reason": "That is the *t*-plural, ‘the guests’. The owner is in the genitive."
+                }
+              ],
+              "lemma": "vieras",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "plural"
+              },
+              "form": "*vieras*, genitive, plural",
+              "note": {
+                "text": "Two forms are right: *vieraiden* and its twin *vieraitten*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Vieraiden kengät ovat eteisessä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The guests’ shoes are in the hall."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

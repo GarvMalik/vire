@@ -5,6 +5,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { checkPicture, describe as line, headword, readPictures, validateContent, variants, words } from '../../scripts/validate-finnish'
 import { loadAnalyzer, type FinnishAnalyzer } from '../../src/lib/nlp/finnish-analyzer'
 import type { Chapter, ContentNote, Manifest, Pack } from '../../src/lib/shared/content'
+import type { BuildExercise, GapExercise } from '../../src/lib/shared/practice'
 
 let analyzer: FinnishAnalyzer
 const made: string[] = []
@@ -261,6 +262,41 @@ describe('the content check', () => {
     expect(variants('talossa').has('talos')).toBe(true)
     expect(variants('pöydällä').has('pöyrällä')).toBe(false)
     expect(variants('pöydällä', true).has('pöyrällä')).toBe(true)
+  })
+})
+
+describe('REQ-035 the exercises of a chapter', () => {
+  const gap = (): GapExercise => ({
+    kind: 'try', slug: 'on-the-bridge',
+    prompt: { lang: 'fi', instruction: 'Type the missing form', text: 'Seison ___.', cue: 'silta', gloss: 'I’m on the bridge.' },
+    answer: { lang: 'fi', display: 'sillalla', accept: ['sillalla'], reject: [], lemma: 'silta', features: { SIJAMUOTO: 'ulkoolento', NUMBER: 'singular' }, form: null, note: { text: 'Weak.', contrast: null }, examples: [{ standard: 'Seison sillalla.', spoken: null, regional: null, gloss: null }] },
+  })
+  const build = (): BuildExercise => ({
+    kind: 'build', slug: 'found-the-key', gloss: 'I found the key today.', end: '.', orders: [[0, 1, 2]], rule: { text: 'Total.', contrast: null },
+    pieces: [{ text: 'löysin' }, { text: 'avaimen', form: { base: 'avain', accept: ['avaimen'], reject: [], lemma: 'avain', features: { SIJAMUOTO: 'omanto', NUMBER: 'singular' } } }, { text: 'tänään' }],
+  })
+  const check = (change: (g: GapExercise, b: BuildExercise, f: Fixture) => void = () => {}) =>
+    run((f) => {
+      const [g, b] = [gap(), build()]
+      f.chapter.body.sections[0]!.exercises = [g, b]
+      change(g, b, f)
+    }).text
+
+  it('REQ-035 passes good exercises', () => expect(check()).toBe(''))
+
+  it.each<[string, (g: GapExercise, b: BuildExercise, f: Fixture) => void, string]>([
+    ['an answer that the section says', (_g, _b, f) => void (f.chapter.body.sections[0]!.text = 'As in *sillalla*.'), 'the section just above says the answer'],
+    ['an answer in the prompt', (g) => void (g.prompt.gloss = 'sillalla'), 'the answer is visible'],
+    ['an unknown form', (_g, b) => void (b.pieces[2]!.text = 'tänäänn'), '“tänäänn”'],
+    ['a form that is not of its base word', (_g, b) => void (b.pieces[1]!.form!.lemma = 'katu'), 'does not read this as katu'],
+    ['a base word that is its own answer', (_g, b) => void (b.pieces[1]!.form!.accept = ['avaimen', 'avain']), 'visible in a piece'],
+    ['a name that an item has', (g) => void (g.slug = 'n1'), 'already has an item or exercise with this name'],
+    ['a sentence that the chapter says', (g, b) => void (b.pieces = [{ text: 'seison' }, { text: 'sillalla' }, { text: 'nyt' }], (g.prompt.text = 'Seison ___ nyt.')), 'already says this sentence'],
+    ['an item that is not there', (_g, _b, f) => void (f.chapter.body.sections[0]!.items = ['fi.nouns.test.n9']), 'has no such item'],
+    ['an item under two sections', (_g, _b, f) => void (f.chapter.body.sections = ['A', 'B'].map((heading) => ({ heading, text: 'T.', examples: [], table: null, items: ['fi.nouns.test.n1'] }))), 'already explained by section 1'],
+    ['an order that uses a piece twice', (_g, b) => void (b.orders = [[0, 1, 1]]), 'does not use every piece once'],
+  ])('REQ-035 finds %s', (_name, change, message) => {
+    expect(check(change)).toContain(message)
   })
 })
 

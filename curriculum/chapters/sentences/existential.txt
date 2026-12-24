@@ -14,6 +14,15 @@ table: Two sentences from the same words
 | Kupissa on teetä. | There’s tea in the cup. | Tee on kupissa. | The tea is in the cup.
 ex: Pöydällä on kirje. | - | There’s a letter on the table.
 ex: Kirje on pöydällä. | - | The letter is on the table.
+items: kadulla-on tavallinen
+
+build: laukussa-on-puhelin | There’s a phone in the bag. | laukku > laukussa + on + puhelin
+not: puhelin + on + laukussa = That says ‘the phone is in the bag’, about a phone you both know of.
+rule: The phone is news, so the place comes first: *laukussa on puhelin*.
+build: lapset-kirjastossa | The children are in the library. | lapset + ovat + kirjasto > kirjastossa
+rule: The children are known, so they come first as an ordinary subject, and the verb is plural: *lapset ovat*.
+more: taskussa-on-avain | ___ on avain. | taskussa / taskussani | tasku | There’s a key in the pocket.
+rule: The key is news. The sentence starts with the place, here with *-ssa*, ‘in’: *taskussa on avain*.
 
 == The verb and the thing
 The verb is singular however many things there are: *pihalla on lapsia*. One thing is in the basic form. Some of a substance and an open number of things are in the partitive, and so is whatever is absent. After a number the usual rule holds: *kaksi autoa*. A few things that come as a set take the plural in *-t* and still have *on*: *talossa on portaat*, ‘the house has stairs’.
@@ -25,10 +34,34 @@ table: The form of the thing
 | a number | Pihalla on kaksi auto|a. | Pihalla ei ole kah|ta auto|a.
 ex: Jääkaapissa on maitoa. | - | There’s milk in the fridge.
 ex: Täällä ei ole hissiä. | Täällä ei oo hissii. | There’s no lift here.
+items: yksi-asia ainetta monta ei-ole-siella onko-taalla
+
+build: metsassa-on-sienia | There are a lot of mushrooms in the forest. | metsä > metsässä + on + paljon + sieni > sieniä
+no: sieni > sientä = *Paljon* takes the plural of things you can count: *sieniä*.
+no: sieni > sienet = That is a known set. After *paljon* the number is open.
+rule: The verb is *on* however many there are, and the number is open, so the word is in the plural partitive: *sieniä*.
+build: ei-ole-pankkia | There’s no bank here any more. | täällä + ei ole + enää + pankki > pankkia
+also: täällä + ei ole + pankkia + enää
+rule: What is not there is in the partitive: *täällä ei ole pankkia*.
+more: lasissa-on-vetta | Lasissa on ___. | vettä | vesi | There’s water in the glass.
+no: vesi = The basic form is for one thing. Some of a substance is in the partitive.
+rule: Water is a substance and the amount is open, so it is in the partitive: *vettä*.
 
 == Other verbs than on
 Verbs of being somewhere, coming and growing can stand in the place of *on*: *asua*, *seisoa*, *tulla*, *kasvaa*. The verb is singular here too.
 ex: Ovella seisoo mies. | - | There’s a man standing at the door.
+items: muut-verbit
+
+build: ylakerrassa-asuu | An old man lives upstairs. | yläkerta > yläkerrassa + asua > asuu + vanha mies
+not: vanha mies + asuu + yläkerrassa = That says ‘the old man lives upstairs’, about a man you both know of.
+rule: The man is news, so the place comes first. *Asuu* stands where *on* could stand.
+build: puutarhassa-kasvaa | There are flowers growing in the garden. | puutarhassa + kasvaa + kukka > kukkia
+also: kukkia + kasvaa + puutarhassa
+no: kukka > kukat = That is a known set, ‘the flowers’, and then they would come first: *kukat kasvavat puutarhassa*.
+rule: *Kasvaa* stands in the place of *on* and is singular. The number of flowers is open: *kukkia*.
+more: bussissa-istuu | Bussissa ___ vain kaksi ihmistä. | istuu | istua | There are only two people sitting on the bus.
+no: istuvat = After a place and before something new the verb is singular, also with a number.
+rule: The verb is singular here, as *on* would be: *bussissa istuu kaksi ihmistä*.
 
 # kadulla-on | katu | concept | - | A1.3 | The place comes first
 nuance: The place answers *missä*: *kadulla*, *talossa*, *täällä*.

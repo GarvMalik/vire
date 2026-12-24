@@ -105,7 +105,150 @@
               "Liisa"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.possession.minulla-on",
+          "fi.sentences.possession.hanella-on"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "onko-teilla-koira",
+            "gloss": "Do you have a dog? (to several people)",
+            "pieces": [
+              {
+                "text": "onko"
+              },
+              {
+                "text": "teillä",
+                "form": {
+                  "base": "te",
+                  "accept": [
+                    "teillä"
+                  ],
+                  "reject": [],
+                  "lemma": "te",
+                  "features": {
+                    "SIJAMUOTO": "ulkoolento",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "koira"
+              }
+            ],
+            "end": "?",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "In a question *onko* comes first, then the owner in *-lla* or *-llä*: *onko teillä*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "naapurilla-oli-kissa",
+            "gloss": "The neighbour used to have a cat.",
+            "pieces": [
+              {
+                "text": "naapurilla",
+                "form": {
+                  "base": "naapuri",
+                  "accept": [
+                    "naapurilla"
+                  ],
+                  "reject": [
+                    {
+                      "text": "naapurin",
+                      "reason": "That is the genitive, ‘the neighbour’s’. The owner in a sentence with *on* or *oli* takes *-lla*."
+                    }
+                  ],
+                  "lemma": "naapuri",
+                  "features": {
+                    "SIJAMUOTO": "ulkoolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "oli"
+              },
+              {
+                "text": "ennen"
+              },
+              {
+                "text": "kissa"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                2,
+                0,
+                1,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "The owner takes *-lla*, and the verb is *oli* whoever it is: *naapurilla oli*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "meilla-on-poikaa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ on kaksi poikaa.",
+              "cue": "me",
+              "gloss": "We have two sons."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "meillä",
+              "accept": [
+                "meillä"
+              ],
+              "reject": [
+                {
+                  "text": "meidän",
+                  "reason": "That is ‘our’. The owner in this sentence takes *-llä*."
+                }
+              ],
+              "lemma": "me",
+              "features": {
+                "SIJAMUOTO": "ulkoolento",
+                "NUMBER": "plural"
+              },
+              "form": "*me*, adessive, plural",
+              "note": {
+                "text": "The owner takes *-lla* or *-llä*, and the verb stays *on*: *meillä on*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Meillä on kaksi poikaa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We have two sons."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The thing you have",
@@ -167,7 +310,180 @@
               "kah|ta las|ta"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.possession.ei-ole",
+          "fi.sentences.possession.rahaa",
+          "fi.sentences.possession.lapsia",
+          "fi.sentences.possession.avaimet",
+          "fi.sentences.possession.nalka",
+          "fi.sentences.possession.ei-ole-kiire"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "ei-ole-aikaa",
+            "gloss": "I don’t have time today.",
+            "pieces": [
+              {
+                "text": "minulla"
+              },
+              {
+                "text": "ei ole"
+              },
+              {
+                "text": "tänään"
+              },
+              {
+                "text": "aikaa",
+                "form": {
+                  "base": "aika",
+                  "accept": [
+                    "aikaa"
+                  ],
+                  "reject": [],
+                  "lemma": "aika",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ],
+              [
+                2,
+                0,
+                1,
+                3
+              ],
+              [
+                3,
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "What you do not have is in the partitive: *aikaa*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "onko-kysymyksia",
+            "gloss": "Do you have any questions left? (to one person)",
+            "pieces": [
+              {
+                "text": "onko"
+              },
+              {
+                "text": "sinulla"
+              },
+              {
+                "text": "vielä"
+              },
+              {
+                "text": "kysymyksiä",
+                "form": {
+                  "base": "kysymys",
+                  "accept": [
+                    "kysymyksiä"
+                  ],
+                  "reject": [
+                    {
+                      "text": "kysymykset",
+                      "reason": "That is a known set, ‘the questions’. Here nobody knows how many there are."
+                    },
+                    {
+                      "text": "kysymystä",
+                      "reason": "That is the partitive of one question. ‘Any questions’ leaves the number open, so it is plural."
+                    }
+                  ],
+                  "lemma": "kysymys",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              }
+            ],
+            "end": "?",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "The number of things is open, so they are in the plural partitive: *kysymyksiä*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "ei-ole-kelloa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Minulla ei ole ___.",
+              "cue": "kello",
+              "gloss": "I don’t have a watch."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kelloa",
+              "accept": [
+                "kelloa"
+              ],
+              "reject": [
+                {
+                  "text": "kello",
+                  "reason": "The basic form belongs to *minulla on kello*. What you do not have is in the partitive."
+                }
+              ],
+              "lemma": "kello",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*kello*, partitive",
+              "note": {
+                "text": "In the negative nearly everything is in the partitive: *minulla ei ole kelloa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Minulla ei ole kelloa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I don’t have a watch."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "When the owner is a thing",
@@ -180,7 +496,165 @@
             "gloss": "The car has four doors."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.sentences.possession.talossa-on"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "asunnossa-on-parveke",
+            "gloss": "The flat has a big balcony.",
+            "pieces": [
+              {
+                "text": "asunnossa",
+                "form": {
+                  "base": "asunto",
+                  "accept": [
+                    "asunnossa"
+                  ],
+                  "reject": [
+                    {
+                      "text": "asunnolla",
+                      "reason": "*-lla* is for people who own something. A flat has its parts inside it."
+                    }
+                  ],
+                  "lemma": "asunto",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "on"
+              },
+              {
+                "text": "iso parveke"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "The balcony is a part of the flat, so the flat takes *-ssa*: *asunnossa on*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "takissa-on-taskua",
+            "gloss": "The coat has four pockets.",
+            "pieces": [
+              {
+                "text": "takissa",
+                "form": {
+                  "base": "takki",
+                  "accept": [
+                    "takissa"
+                  ],
+                  "reject": [
+                    {
+                      "text": "takilla",
+                      "reason": "*-lla* is for people who own something. A coat takes *-ssa*."
+                    }
+                  ],
+                  "lemma": "takki",
+                  "features": {
+                    "SIJAMUOTO": "sisaolento",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "on"
+              },
+              {
+                "text": "neljä"
+              },
+              {
+                "text": "taskua",
+                "form": {
+                  "base": "tasku",
+                  "accept": [
+                    "taskua"
+                  ],
+                  "reject": [
+                    {
+                      "text": "taskut",
+                      "reason": "After a number the word is in the singular partitive."
+                    }
+                  ],
+                  "lemma": "tasku",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "A thing takes *-ssa* for its parts, *takissa*, and after the number comes the partitive, *taskua*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "huoneessa-on-ikkunaa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ on kaksi ikkunaa.",
+              "cue": "huone",
+              "gloss": "The room has two windows."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "huoneessa",
+              "accept": [
+                "huoneessa"
+              ],
+              "reject": [
+                {
+                  "text": "huoneella",
+                  "reason": "*-lla* is for people who own something. A room takes *-ssa*."
+                }
+              ],
+              "lemma": "huone",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "singular"
+              },
+              "form": "*huone*, inessive",
+              "note": {
+                "text": "The windows are parts of the room: *huoneessa on kaksi ikkunaa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Huoneessa on kaksi ikkunaa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The room has two windows."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

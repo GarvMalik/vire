@@ -1,13 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { parseReadingLog, readersOf, staleLines } from '../../scripts/reading-log'
-import { readingSheet, toRead } from '../../scripts/reading-sheet'
+import { exercisesOf, readingSheet, toRead } from '../../scripts/reading-sheet'
 import { readContent } from '~/content/read.server'
 
 const source = readFileSync('curriculum/reading-log.txt', 'utf8')
 const { content } = readContent('src/content')
 const all = [...content.chapters, ...content.packs].flatMap((c) => c.notes)
 const notes = new Map(all.map((n) => [n.key, n]))
+const exercises = exercisesOf(content.chapters)
 
 describe('R7.2.4 who has read what', () => {
   it('R7.2.4 reads a line, and says what is wrong with one', () => {
@@ -51,16 +52,18 @@ describe('R7.2.4 who has read what', () => {
 
   it('R7.2.4 the sheet holds what no person has read, and nothing in an item can break out of the page', () => {
     const { log } = parseReadingLog(source)
-    const unread = toRead('curriculum', notes, log, { track: 'fi', unread: true })
+    const unread = toRead('curriculum', notes, exercises, log, { track: 'fi', unread: true })
     expect(unread.length).toBeGreaterThanOrEqual(177)
-    expect(unread.every((i) => i.note.reviewStatus === 'needs-review')).toBe(true)
-    expect(toRead('curriculum', notes, log, { track: 'fi', unread: false }).length).toBeGreaterThan(unread.length)
-    const [one] = unread
+    expect(unread.every((i) => 'exercise' in i || i.note.reviewStatus === 'needs-review')).toBe(true)
+    // Every sentence of the exercises is on it (REQ-035).
+    expect(unread.filter((i) => 'exercise' in i)).toHaveLength(exercises.size)
+    expect(toRead('curriculum', notes, exercises, log, { track: 'fi', unread: false }).length).toBeGreaterThan(unread.length)
+    const one = unread.find((i) => 'note' in i)
     const page = readingSheet([{ ...one!, note: { ...one!.note, lemma: '</article><script>alert(1)</script>' } }], 'fi')
     expect(page).not.toContain('<script>alert')
     // Every kind of item: conversations, choices, pictures.
     for (const track of ['fi', 'en'] as const) {
-      const every = toRead('curriculum', notes, log, { track, unread: false })
+      const every = toRead('curriculum', notes, exercises, log, { track, unread: false })
       expect(readingSheet(every, track).split('<article').length - 1).toBe(every.length)
     }
     expect(page).toContain('lang="fi"')

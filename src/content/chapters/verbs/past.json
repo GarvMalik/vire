@@ -113,7 +113,109 @@
               "to find"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.verbs.past.rule-one",
+          "fi.verbs.past.rule-two",
+          "fi.verbs.past.rule-three",
+          "fi.verbs.past.rule-four"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "lapset-lauloivat",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Lapset ___ koko matkan.",
+              "cue": "laulaa",
+              "gloss": "The children sang all the way."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "lauloivat",
+              "accept": [
+                "lauloivat"
+              ],
+              "reject": [
+                {
+                  "text": "laulivat",
+                  "reason": "*Laulaa* has two syllables and *a* as its first vowel, so rule 3 turns the *a* into *o*."
+                },
+                {
+                  "text": "laulavat",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "laulaa",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "plural",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*laulaa*, they, past",
+              "note": {
+                "text": "Rule 3: two syllables with *a* as the first vowel, so *a* becomes *o* before the *i*: *lauloivat*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Lapset lauloivat koko matkan.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The children sang all the way."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "aiti-antoi",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Äiti ___ minulle rahaa.",
+              "cue": "antaa",
+              "gloss": "Mother gave me some money."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "antoi",
+              "accept": [
+                "antoi"
+              ],
+              "reject": [
+                {
+                  "text": "ansi",
+                  "reason": "The *t* stays where rule 3 gives *o*."
+                },
+                {
+                  "text": "antaa",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "antaa",
+              "features": {
+                "PERSON": "3",
+                "NUMBER": "singular",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*antaa*, he or she, past",
+              "note": {
+                "text": "Rule 3 gives *o*, and then the *t* stays: *antaa*, *antoi*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Äiti antoi minulle rahaa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "Mother gave me some money."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The other types",
@@ -215,7 +317,100 @@
               "to grow old"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.verbs.past.type-two-past",
+          "fi.verbs.past.type-three-past",
+          "fi.verbs.past.type-four-past"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "tulimme-kotiin",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Me ___ kotiin kello kymmenen.",
+              "cue": "tulla",
+              "gloss": "We came home at ten."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "tulimme",
+              "accept": [
+                "tulimme"
+              ],
+              "reject": [
+                {
+                  "text": "tulemme",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "tulla",
+              "features": {
+                "PERSON": "1",
+                "NUMBER": "plural",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*tulla*, we, past",
+              "note": {
+                "text": "Type 3: the *e* of the stem *tule-* gives way to *i*: *tulimme*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Me tulimme kotiin kello kymmenen.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We came home at ten."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "naimme-elokuvan",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Me ___ illalla hyvän elokuvan.",
+              "cue": "nähdä",
+              "gloss": "We saw a good film in the evening."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "näimme",
+              "accept": [
+                "näimme"
+              ],
+              "reject": [
+                {
+                  "text": "näemme",
+                  "reason": "That is the present."
+                }
+              ],
+              "lemma": "nähdä",
+              "features": {
+                "PERSON": "1",
+                "NUMBER": "plural",
+                "TENSE": "past_imperfective"
+              },
+              "form": "*nähdä*, we, past",
+              "note": {
+                "text": "*Nähdä* has a form of its own, like *tehdä*: *näin*, *näki*, *näimme*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Me näimme illalla hyvän elokuvan.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We saw a good film in the evening."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Denying the past",
@@ -286,7 +481,107 @@
               "didn’t choose"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.verbs.past.denied-past",
+          "fi.verbs.past.spoken-denied"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "ei-vastannut",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Hän ei ___ sähköpostiin.",
+              "cue": "vastata",
+              "gloss": "He or she didn’t answer the email."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "vastannut",
+              "accept": [
+                "vastannut"
+              ],
+              "reject": [
+                {
+                  "text": "vastasi",
+                  "reason": "That is the past without a denial. After *ei* comes the participle."
+                },
+                {
+                  "text": "vastaa",
+                  "reason": "That denies the present: ‘doesn’t answer’."
+                }
+              ],
+              "lemma": "vastannut",
+              "features": {
+                "PARTICIPLE": "past_active",
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "singular"
+              },
+              "form": "*vastannut*, participle, basic form",
+              "note": {
+                "text": "Type 4 has *-nnut*: *ei vastannut*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Hän ei vastannut sähköpostiin.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "He or she didn’t answer the email."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "emme-kuulleet",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Emme ___ mitään.",
+              "cue": "kuulla",
+              "gloss": "We didn’t hear anything."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kuulleet",
+              "accept": [
+                "kuulleet"
+              ],
+              "reject": [
+                {
+                  "text": "kuullut",
+                  "reason": "After *emme* the participle is plural: *-leet*."
+                },
+                {
+                  "text": "kuule",
+                  "reason": "That denies the present: ‘we don’t hear’."
+                }
+              ],
+              "lemma": "kuullut",
+              "features": {
+                "PARTICIPLE": "past_active",
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "plural"
+              },
+              "form": "*kuullut*, participle, basic form, plural",
+              "note": {
+                "text": "Type 3: the *n* takes the shape of the *l* before it, and the plural ends in *-leet*: *emme kuulleet*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Emme kuulleet mitään.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We didn’t hear anything."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

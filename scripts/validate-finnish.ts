@@ -9,10 +9,11 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { z } from 'zod'
-import { readContent } from '../src/content/read.server'
+import { readContent, type Content } from '../src/content/read.server'
+import { answerOf, sentenceOf, shownOrder, shownText } from '../src/lib/finnish/build'
 import { loadAnalyzer, type Analysis, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
 import { PictureName, splitForms, type CardAnswer, type Example } from '../src/lib/shared/card'
-import type { ContentNote } from '../src/lib/shared/content'
+import { NoteDetail, type ContentNote } from '../src/lib/shared/content'
 
 const line = z.string().trim().min(1)
 /** `addable`: speech may add the word where the standard sentence has none, such as a pronoun. */
@@ -255,7 +256,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
   const prose = (file: string, path: string, value: unknown) => {
     if (typeof value === 'string') check(file, path, marks(value), true)
     else if (value && typeof value === 'object') {
-      for (const [key, inner] of Object.entries(value)) if (key !== 'doubt') prose(file, path ? `${path}.${key}` : key, inner)
+      for (const [key, inner] of Object.entries(value)) if (key !== 'doubt' && key !== 'exercises') prose(file, path ? `${path}.${key}` : key, inner)
     }
   }
 
@@ -406,6 +407,56 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
     })
   }
 
+  /**
+   * The exercises of a chapter (REQ-035) and which items its sections explain (R7.3.4). A gap is held to the
+   * rules of a typed card, and so is every base word of a sentence to build.
+   */
+  const exercises = (file: string, chapter: Content['chapters'][number], spokenItem: boolean) => {
+    const { body } = chapter
+    const slugs = new Set(chapter.notes.map((n) => n.key.slice(chapter.key.length + 1)))
+    const said = new Set([...body.sections.flatMap((s) => s.examples), ...chapter.notes.flatMap((n) => [...n.detail.examples, ...n.cards.flatMap((c) => c.answer.examples)])].map((e) => plain(e.standard)))
+    const explained = new Map<string, number>()
+    body.sections.forEach((section, i) => {
+      const at = `body.sections.${i}`
+      for (const key of section.items ?? []) {
+        if (!chapter.notes.some((n) => n.key === key)) add(file, `${at}.items`, 'the chapter has no such item', key)
+        else if (explained.has(key)) add(file, `${at}.items`, `already explained by section ${(explained.get(key) ?? 0) + 1}`, key)
+        explained.set(key, i)
+      }
+      const inSight = new Set(words([section.text.replaceAll('*', ' '), ...section.examples.map((e) => e.standard), ...(section.table?.rows ?? []).flat().map((cell) => cell.replaceAll('|', ''))].join(' ')).map(lower))
+      section.exercises?.forEach((exercise, j) => {
+        const path = `${at}.exercises.${j} (${exercise.slug})`
+        if (slugs.has(exercise.slug)) add(file, path, 'the chapter already has an item or exercise with this name', exercise.slug)
+        slugs.add(exercise.slug)
+        const sentence = exercise.kind === 'build' ? sentenceOf(exercise) : exercise.prompt.text.replace('___', exercise.answer.display)
+        if (said.has(plain(sentence))) add(file, path, 'the chapter already says this sentence', sentence)
+        said.add(plain(sentence))
+        if (exercise.kind !== 'build') {
+          const { prompt, answer } = exercise
+          note(file, path, { key: `${chapter.key}.${exercise.slug}`, kind: 'concept', lemma: exercise.slug, pos: null, cefr: chapter.cefr, gloss: null, detail: NoteDetail.parse({ nuance: null, spoken: null, forms: [], examples: [] }), cards: [{ mode: 'typed', prompt, answer }], source: chapter.source, licence: chapter.licence, reviewStatus: 'needs-review', doubt: null }, spokenItem)
+          if (exercise.kind === 'try') for (const form of answer.accept) if (inSight.has(lower(form))) add(file, path, 'the section just above says the answer', form)
+          return
+        }
+        prose(file, `${path}.rule`, [exercise.rule, exercise.otherwise?.map((o) => o.reason)])
+        const shown = exercise.pieces.map((p) => ` ${plain(shownText(p))} `).concat(` ${plain(exercise.gloss)} `)
+        for (const piece of exercise.pieces) {
+          check(file, `${path}.pieces`, words(`${piece.text} ${piece.form?.base ?? ''}`), spokenItem)
+          if (!piece.form) continue
+          typedCard(file, `${path}.pieces`, answerOf(piece.form), spokenItem)
+          for (const { text, reason } of piece.form.reject) {
+            prose(file, `${path}.reject`, reason)
+            if (piece.form.accept.some((a) => plain(a) === plain(text))) add(file, `${path}.reject`, 'rejected and also accepted', text)
+          }
+          for (const form of piece.form.accept) if (shown.some((s) => s.includes(` ${plain(form)} `))) add(file, path, 'the answer is visible in a piece or the meaning', form)
+        }
+        for (const order of [...exercise.orders, ...(exercise.otherwise ?? []).map((o) => o.order)]) {
+          if (new Set(order).size !== exercise.pieces.length || order.length !== exercise.pieces.length || order.some((k) => k >= exercise.pieces.length)) add(file, `${path}.orders`, 'an order does not use every piece once', order.join(' '))
+        }
+        if (exercise.orders.some((order) => String(order) === String(shownOrder(exercise)))) add(file, path, 'the pieces are shown in a right order')
+      })
+    })
+  }
+
   /* files, keys and the manifest */
   const files = new Map<string, string>()
   for (const folder of ['chapters', 'packs']) {
@@ -466,6 +517,7 @@ export function validateContent(dir: string, analyzer: FinnishAnalyzer, options:
         })
       })
     })
+    exercises(file, chapter, spokenItem)
     chapter.notes.forEach((n, i) => {
       unique(file, keys, n.key, `notes.${i}.key`)
       note(file, `notes.${i} (${n.key})`, n, spokenItem)

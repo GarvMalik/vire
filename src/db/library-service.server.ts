@@ -34,6 +34,7 @@ import {
   type PackView,
 } from '../lib/shared/library'
 import { followEdit } from '../lib/shared/follow'
+import type { Exercise } from '../lib/shared/practice'
 import { fail, ok, type Result } from '../lib/shared/result'
 import type { SchedulerState } from '../lib/shared/scheduling'
 import type { Scheduler } from '../lib/srs/scheduler'
@@ -163,6 +164,14 @@ export async function getChapter(db: Db, input: { id: string }, now: number): Pr
     )
     return ok({ ...pack.data, notes: notes.map(toHit) })
   })
+}
+
+/** One exercise of a chapter (REQ-035), for its answer to be checked. */
+export async function getExercise(db: Db, chapterId: string, slug: string): Promise<Result<Exercise>> {
+  const chapter = await getPack(db, { id: chapterId }, 0)
+  if (!chapter.ok) return chapter
+  const found = chapter.data.body?.sections.flatMap((s) => s.exercises ?? []).find((e) => e.slug === slug)
+  return found ? ok(found) : fail('not_found', 'That exercise is no longer there.')
 }
 
 /** Stopping holds back only the new cards; what has been seen stays in review (REQ-024). */

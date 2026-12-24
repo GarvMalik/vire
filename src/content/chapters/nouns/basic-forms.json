@@ -141,7 +141,58 @@
               "by hand"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.nouns.basic-forms.groups"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "istumme-autossa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Istumme ___.",
+              "cue": "auto",
+              "gloss": "We’re sitting in the car."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "autossa",
+              "accept": [
+                "autossa"
+              ],
+              "reject": [
+                {
+                  "text": "autoon",
+                  "reason": "That is ‘into the car’. *Istumme*, ‘we are sitting’, says where you are already."
+                },
+                {
+                  "text": "autolla",
+                  "reason": "That is ‘by car’."
+                }
+              ],
+              "lemma": "auto",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "singular"
+              },
+              "form": "*auto*, inessive",
+              "note": {
+                "text": "‘In’ belongs to the inside group, and for being there it is the inessive *-ssa*: *autossa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Istumme autossa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "We’re sitting in the car."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The genitive: -n",
@@ -224,7 +275,58 @@
               "*e* becomes long"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.nouns.basic-forms.naapuri",
+          "fi.nouns.basic-forms.pankki",
+          "fi.nouns.basic-forms.katu",
+          "fi.nouns.basic-forms.suomi",
+          "fi.nouns.basic-forms.kenen"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "opettajan-kirja",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Tämä on ___ kirja.",
+              "cue": "opettaja",
+              "gloss": "This is the teacher’s book."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "opettajan",
+              "accept": [
+                "opettajan"
+              ],
+              "reject": [
+                {
+                  "text": "opettajat",
+                  "reason": "That is the *t*-plural, ‘the teachers’."
+                }
+              ],
+              "lemma": "opettaja",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*opettaja*, genitive",
+              "note": {
+                "text": "The owner stands before the other noun and ends in *-n*: *opettajan kirja*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Tämä on opettajan kirja.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "This is the teacher’s book."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "The t-plural",
@@ -243,7 +345,103 @@
             "gloss": "The old houses are in the centre."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.nouns.basic-forms.kenka",
+          "fi.nouns.basic-forms.lapsi",
+          "fi.nouns.basic-forms.agreement",
+          "fi.nouns.basic-forms.housut"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "kirjat-poydalla",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ ovat pöydällä.",
+              "cue": "kirja",
+              "gloss": "The books are on the table."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kirjat",
+              "accept": [
+                "kirjat"
+              ],
+              "reject": [
+                {
+                  "text": "kirjan",
+                  "reason": "That is the genitive. The plural has *-t* in the same place."
+                },
+                {
+                  "text": "kirjoja",
+                  "reason": "That is ‘some books’. ‘The books’ is a known set, and it takes *-t*."
+                }
+              ],
+              "lemma": "kirja",
+              "features": {
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "plural"
+              },
+              "form": "*kirja*, basic form, plural",
+              "note": {
+                "text": "A known set takes *-t* where the genitive has *-n*: *kirjan*, *kirjat*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kirjat ovat pöydällä.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The books are on the table."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "kaupat-auki",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ ovat auki.",
+              "cue": "kauppa",
+              "gloss": "The shops are open."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kaupat",
+              "accept": [
+                "kaupat"
+              ],
+              "reject": [
+                {
+                  "text": "kauppat",
+                  "reason": "*Pp* weakens to *p* before *-t*, as it does before *-n*: *kaupan*, *kaupat*."
+                }
+              ],
+              "lemma": "kauppa",
+              "features": {
+                "SIJAMUOTO": "nimento",
+                "NUMBER": "plural"
+              },
+              "form": "*kauppa*, basic form, plural",
+              "note": {
+                "text": "Put *-t* where the genitive has *-n*, on the same weak stem: *kaupan*, *kaupat*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kaupat ovat auki.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The shops are open."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

@@ -16,11 +16,36 @@ table: Common feeling causatives (*tunneverbit*)
 | Minua huimaa. | I feel dizzy.
 ex: Minua jännittää huominen esitelmä. | Mua jännittää huominen esitelmä. | I’m nervous about tomorrow’s presentation.
 ex: Minua harmittaa, että myöhästyin bussista. | Mua harmittaa, et myöhästyin bussista. | I’m annoyed that I missed the bus.
+items: tunne-vasyttaa tunne-jannittaa tunne-harmittaa tunne-arsyttaa tunne-palelee tunne-huimaa tunne-ahdistaa tunne-kaduttaa
+
+build: hanta-vasyttaa | He or she always feels tired in the morning. | hän > häntä + väsyttää + aina + aamulla
+also: aamulla + häntä + väsyttää + aina
+also: häntä + väsyttää + aamulla + aina
+also: häntä + aina + väsyttää + aamulla
+no: hän > hänellä = *Hänellä* is for having, as in *hänellä on nälkä*. With *väsyttää* the person is in the partitive.
+rule: The one who feels it is in the partitive, *häntä*, and the verb stays in the third person singular.
+build: meita-arsytti-jono | The long queue irritated us. | me > meitä + ärsyttää > ärsytti + pitkä jono
+also: pitkä jono + ärsytti + meitä
+rule: The queue is what causes the feeling, and those who feel it are in the partitive: *meitä*. The past of *ärsyttää* is *ärsytti*.
+more: vasyttaako-sinua | Väsyttääkö ___? | sinua | sinä | Are you tired?
+no: sinä = The one who feels it is not the subject, so it is not in the basic form.
+rule: The one who feels it is in the partitive: *väsyttääkö sinua*.
 
 == Feeling causative against active verb
 Many feelings come in pairs. *Minua pelottaa* describes the feeling washing over you; *minä pelkään hämähäkkejä* names you as the subject fearing something specific. Similarly, *minua naurattaa* (‘I feel like laughing’) differs from *minä nauran* (‘I am laughing’).
 ex: Minua pelottaa kävellä yksin pimeässä. | Mua pelottaa kävellä yksin pimeessä. | I feel scared walking alone in the dark.
 ex: Minä pelkään koiria. | Mä pelkään koiria. | I’m afraid of dogs.
+items: tunne-pelottaa
+
+build: minua-pelottaa-lentaa | Flying scares me. | minä > minua + pelottaa + lentää
+no: minä > minä = *Minä* would be the subject of *pelkään*. With *pelottaa* the person is in the partitive.
+rule: *Pelottaa* names the feeling, and the one who feels it is in the partitive: *minua pelottaa*. What scares can be a verb in its basic form.
+build: lapsi-pelkaa | The child is afraid of the dark. | lapsi + pelätä > pelkää + pimeä > pimeää
+no: pelätä > pelottaa = *Pelottaa* would need the child in the partitive: *lasta pelottaa*.
+rule: *Pelätä* has an ordinary subject, *lapsi*, and what is feared is in the partitive: *pimeää*.
+more: heita-pelottaa | ___ pelottaa korkealla. | heitä | he | They get scared high up.
+no: he = *He pelkäävät* has a subject. With *pelottaa* the persons are in the partitive.
+rule: With *pelottaa* the ones who feel it are in the partitive, and the verb stays singular: *heitä pelottaa*.
 
 == When something makes you want to
 Many of these verbs are made from another verb with *-ttaa* or *-ttää*. The new verb says that something brings the action on, whether you do it or not: *nauraa*, *naurattaa*; *itkeä*, *itkettää*; *nukkua*, *nukuttaa*.
@@ -30,6 +55,18 @@ table: From doing to feeling like it
 | Itken. | Minua itke|ttää. | I feel like crying.
 | Nukun. | Minua nuku|ttaa. | I feel sleepy.
 ex: Minua nukuttaa. | Mua nukuttaa. | I feel sleepy.
+items: tunne-naurattaa tunne-nukuttaa tunne-itkettaa tunne-janottaa
+
+build: elokuva-itketti | The film made us cry. | elokuva + itkettää > itketti + me > meitä
+also: meitä + itketti + elokuva
+rule: *Itkettää* is made from *itkeä* and says that something brings the crying on. Those who cry are in the partitive: *meitä*.
+build: tarina-naurattaa | The story still makes me laugh. | tarina + naurattaa + minä > minua + vieläkin
+also: tarina + naurattaa + vieläkin + minua
+also: vieläkin + tarina + naurattaa + minua
+rule: *Naurattaa* says that something brings the laughing on. The one who laughs is in the partitive: *minua*.
+more: vitsi-nauratti | Vitsi nauratti ___. | kaikkia | kaikki | The joke made everyone laugh.
+no: kaikki = The ones who laugh are not the subject here. The joke is.
+rule: The joke brings the laughing on, and those who laugh are in the partitive: *kaikkia*.
 
 # tunne-vasyttaa | väsyttää | word | verb, type 1 | A2.1 | to make feel tired
 picture: vasynyt

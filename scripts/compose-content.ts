@@ -12,6 +12,7 @@ import type { z } from 'zod'
 import { loadAnalyzer, type FinnishAnalyzer } from '../src/lib/nlp/finnish-analyzer'
 import type { CardAnswer, CardPrompt, Example, Mode, RuleNote, Turn } from '../src/lib/shared/card'
 import { Chapter, ContentNote, Manifest, Pack, type ReferenceTable } from '../src/lib/shared/content'
+import type { BuildExercise, Exercise, GapExercise } from '../src/lib/shared/practice'
 import { CHAPTER_TEXT, parseReadingLog, readersOf, staleLines, type Reader } from './reading-log'
 
 type Note = z.input<typeof ContentNote>
@@ -406,8 +407,71 @@ function notes(all: Line[], prefix: string, readers: ReadersOf, analyzer: Finnis
   return out
 }
 
-function chapterBody(all: Line[]) {
-  const sections: { heading: string; text: string; examples: Example[]; table: ReferenceTable | null }[] = []
+/* ---------------------------------------------------------------- exercises inside a chapter */
+
+const EXERCISES = ['try', 'more', 'build']
+type DraftExercise = { kind: string; line: Line; own: Line[] }
+
+/** `try: slug | Eilen ___ töihin. | menin | mennä | Yesterday I went to work.` Written like a typed card. */
+function gapExercise({ kind, line, own }: DraftExercise, analyzer: FinnishAnalyzer): Omit<GapExercise, 'readBy'> {
+  const [slug = '', text = '', answer = '', cue = '', gloss = ''] = fields(line.rest)
+  if (!text.includes('___') || orNull(cue) === null || orNull(gloss) === null) throw new ComposeError('needs a sentence with ___, an answer, a cue and what it means')
+  const filled = text.replace('___', answers(answer)[0] ?? '')
+  const examples = [{ standard: `${filled.charAt(0).toUpperCase()}${filled.slice(1)}`, spoken: null, regional: null, gloss }]
+  const made = card({ mode: 'typed', talk: false, parts: [text, answer, cue, gloss], line: line.n, own }, { lemma: cue, kind: 'sentence', examples, dialogue: null }, true, analyzer)
+  if (!made.answer.note) throw new ComposeError('needs a "rule:"')
+  return { kind: kind as GapExercise['kind'], slug, prompt: made.prompt, answer: made.answer }
+}
+
+/** `build: slug | I’m not buying a car. | en + osta + auto > autoa`. A piece with `>` shows its base word only. */
+function buildExercise({ line, own }: DraftExercise, analyzer: FinnishAnalyzer): Omit<BuildExercise, 'readBy'> {
+  const [slug = '', gloss = '', written = '', end = '.'] = fields(line.rest)
+  for (const l of own) if (!['also', 'not', 'no', 'lemma', 'is', 'rule'].includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head}:" does not belong to a sentence to build`)
+  const split = (text: string) => text.split(' + ').map((part) => part.trim())
+  // `lemma: heitä = he`, `is: autoa = osanto`, `no: auto > auton = why`: a line says which piece it is about.
+  const about = (name: string, piece: string) => own.filter((l) => l.head === name).flatMap((l) => {
+    const [form, value] = pairs(l.rest)[0] ?? []
+    return form === piece && value !== undefined ? [value] : []
+  })
+  const no = own.filter((l) => l.head === 'no').map((l) => {
+    const at = l.rest.indexOf(' = ')
+    const [base = '', form = ''] = l.rest.slice(0, at).split(' > ')
+    if (at < 0 || form === '') throw new ComposeError(`line ${l.n}: "no:" needs "base > form = reason"`)
+    return { base: base.trim(), text: form.trim(), reason: l.rest.slice(at + 3).trim(), line: l.n }
+  })
+  const pieces = split(written).map((part) => {
+    const [base = '', forms] = part.split(' > ')
+    if (forms === undefined) return { text: base }
+    const accept = answers(forms)
+    const text = accept[0] ?? ''
+    const lemma = about('lemma', text)[0] ?? base
+    return { text, form: { base, accept, reject: no.filter((n) => n.base === base).map((n) => ({ text: n.text, reason: n.reason })), lemma, features: grammar(analyzer, text, lemma, about('is', text).flatMap((v) => v.split(' '))) } }
+  })
+  const lost = no.find((n) => !pieces.some((p) => p.form?.base === n.base))
+  if (lost) throw new ComposeError(`line ${lost.line}: no piece shows "${lost.base}"`)
+  if (new Set(pieces.map((p) => p.text)).size !== pieces.length) throw new ComposeError('two pieces are alike')
+  const placed = (text: string, n: number) => {
+    const order = split(text).map((part) => pieces.findIndex((p) => p.text === part))
+    if (order.length !== pieces.length || new Set(order).size !== order.length || order.includes(-1)) throw new ComposeError(`line ${n}: not the same pieces in another order`)
+    return order
+  }
+  const orders = [pieces.map((_, i) => i), ...own.filter((l) => l.head === 'also').map((l) => placed(l.rest, l.n))]
+  // `not: puhelin + on + laukussa = what that says instead`
+  const otherwise = own.filter((l) => l.head === 'not').map((l) => {
+    const [order = '', reason = ''] = pairs(l.rest)[0] ?? []
+    return { order: placed(order, l.n), reason }
+  })
+  if (new Set([...orders, ...otherwise.map((o) => o.order)].map(String)).size !== orders.length + otherwise.length) throw new ComposeError('an order is written twice')
+  const rule = own.find((l) => l.head === 'rule')?.rest
+  if (!rule) throw new ComposeError('needs a "rule:"')
+  return { kind: 'build', slug, gloss, pieces, end: end as BuildExercise['end'], orders, ...(otherwise.length > 0 ? { otherwise } : {}), rule: { text: rule, contrast: null } }
+}
+
+type Section = { heading: string; text: string; examples: Example[]; table: ReferenceTable | null; items?: string[]; exercises?: Exercise[] }
+
+function chapterBody(all: Line[], key: string, readers: ReadersOf, analyzer: FinnishAnalyzer) {
+  const sections: Section[] = []
+  const drafts: { section: Section; draft: DraftExercise }[] = []
   let idea = ''
   const confusedWith: { key: string; why: string }[] = []
   for (const l of all) {
@@ -418,6 +482,10 @@ function chapterBody(all: Line[]) {
       const [key = '', why = ''] = fields(l.rest)
       confusedWith.push({ key, why })
     } else if (l.head === '==') sections.push({ heading: l.rest, text: '', examples: [], table: null })
+    // After the first exercise of a section, every line belongs to an exercise.
+    else if (EXERCISES.includes(l.head) && section) drafts.push({ section, draft: { kind: l.head, line: l, own: [] } })
+    else if (section && drafts.at(-1)?.section === section) drafts.at(-1)?.draft.own.push(l)
+    else if (l.head === 'items' && section) section.items = l.rest.split(/\s+/u).map((slug) => `${key}.${slug}`)
     else if (l.head === '' && section) section.text = `${section.text} ${l.rest}`.trim()
     else if (l.head === 'ex' && section) section.examples.push(example(l.rest))
     else if (l.head === 'table' && section) section.table = { caption: l.rest, columns: [], rows: [] }
@@ -426,7 +494,15 @@ function chapterBody(all: Line[]) {
       if (section.table.columns.length === 0) {
         section.table.columns = cells.map((c) => (c.endsWith(' (en)') ? { title: c.slice(0, -5), lang: 'en' } : { title: c, lang: 'fi' }))
       } else section.table.rows.push(cells)
-    } else if (!['key', 'doubt', 'prefix'].includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head || l.rest.slice(0, 40)}" is not expected here`)
+    } else if (!['key', 'doubt', 'prefix', 'unexplained'].includes(l.head)) throw new ComposeError(`line ${l.n}: "${l.head || l.rest.slice(0, 40)}" is not expected here`)
+  }
+  for (const { section, draft } of drafts) {
+    try {
+      const made = draft.kind === 'build' ? buildExercise(draft, analyzer) : gapExercise(draft, analyzer)
+      ;(section.exercises ??= []).push({ ...made, ...(readers(made.slug).has('person') ? { readBy: 'person' as const } : {}) })
+    } catch (error) {
+      throw new ComposeError(`line ${draft.line.n}: ${error instanceof Error ? error.message : String(error)}`)
+    }
   }
   return { idea, sections, confusedWith }
 }
@@ -445,7 +521,7 @@ export function composeChapter(source: string, manifest: Manifest, analyzer: Fin
   const headDoubt = orNull(all.slice(0, all.findIndex((l) => l.head === '==')).find((l) => l.head === 'doubt')?.rest)
   let body
   try {
-    body = chapterBody(all)
+    body = chapterBody(all, key, readers, analyzer)
   } catch (error) {
     return { chapter: null, errors: [error instanceof Error ? error.message : String(error)] }
   }
@@ -453,6 +529,9 @@ export function composeChapter(source: string, manifest: Manifest, analyzer: Fin
     key, domain: entry.domain, title: entry.title, cefr: entry.cefr, body, notes: notes(all, key, readers, analyzer, errors), ...SOURCE,
     ...statusOf(readers(CHAPTER_TEXT), headDoubt),
   }
+  // A chapter says for every item which section explains it, or that none does, so that no mistake is left without an answer.
+  const explained = new Set([...body.sections.flatMap((s) => s.items ?? []), ...(head('unexplained') ?? '').split(/\s+/u).filter(Boolean).map((slug) => `${key}.${slug}`)])
+  if (explained.size > 0) for (const n of chapter.notes) if (!explained.has(n.key)) errors.push(`no "items:" line names ${n.key}; if no section explains it, "unexplained:" does`)
   if (errors.length === 0) {
     const parsed = Chapter.safeParse(chapter)
     if (!parsed.success) for (const issue of parsed.error.issues) errors.push(`${issue.path.join('.')}: ${issue.message}`)
@@ -496,7 +575,7 @@ function main(args: string[], analyzer: FinnishAnalyzer) {
   const { log, errors: logErrors } = parseReadingLog(readFileSync(join(from, 'reading-log.txt'), 'utf8'))
   const readersIn = (file: string): ReadersOf => (slug) => readersOf(log, file, slug)
   const written = readdirSync(from, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.txt') && f !== 'reading-log.txt')
-  logErrors.push(...staleLines(log, new Map(written.map((f) => [f.slice(0, -4), new Set(lines(readFileSync(join(from, f), 'utf8')).flatMap((l) => (l.head === '#' ? [fields(l.rest)[0] ?? ''] : [])))]))))
+  logErrors.push(...staleLines(log, new Map(written.map((f) => [f.slice(0, -4), new Set(lines(readFileSync(join(from, f), 'utf8')).flatMap((l) => (l.head === '#' || EXERCISES.includes(l.head) ? [fields(l.rest)[0] ?? ''] : [])))]))))
   if (logErrors.length > 0) {
     console.error(`reading-log.txt: ${logErrors.length} problem(s), nothing written\n  ${logErrors.join('\n  ')}`)
     process.exitCode = 1

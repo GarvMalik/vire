@@ -65,7 +65,186 @@
               "I feel dizzy."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.tunneverbit.tunne-vasyttaa",
+          "fi.sentences.tunneverbit.tunne-jannittaa",
+          "fi.sentences.tunneverbit.tunne-harmittaa",
+          "fi.sentences.tunneverbit.tunne-arsyttaa",
+          "fi.sentences.tunneverbit.tunne-palelee",
+          "fi.sentences.tunneverbit.tunne-huimaa",
+          "fi.sentences.tunneverbit.tunne-ahdistaa",
+          "fi.sentences.tunneverbit.tunne-kaduttaa"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "hanta-vasyttaa",
+            "gloss": "He or she always feels tired in the morning.",
+            "pieces": [
+              {
+                "text": "häntä",
+                "form": {
+                  "base": "hän",
+                  "accept": [
+                    "häntä"
+                  ],
+                  "reject": [
+                    {
+                      "text": "hänellä",
+                      "reason": "*Hänellä* is for having, as in *hänellä on nälkä*. With *väsyttää* the person is in the partitive."
+                    }
+                  ],
+                  "lemma": "hän",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "väsyttää"
+              },
+              {
+                "text": "aina"
+              },
+              {
+                "text": "aamulla"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                3,
+                0,
+                1,
+                2
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ],
+              [
+                0,
+                2,
+                1,
+                3
+              ]
+            ],
+            "rule": {
+              "text": "The one who feels it is in the partitive, *häntä*, and the verb stays in the third person singular.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "meita-arsytti-jono",
+            "gloss": "The long queue irritated us.",
+            "pieces": [
+              {
+                "text": "meitä",
+                "form": {
+                  "base": "me",
+                  "accept": [
+                    "meitä"
+                  ],
+                  "reject": [],
+                  "lemma": "me",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              },
+              {
+                "text": "ärsytti",
+                "form": {
+                  "base": "ärsyttää",
+                  "accept": [
+                    "ärsytti"
+                  ],
+                  "reject": [],
+                  "lemma": "ärsyttää",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "past_imperfective"
+                  }
+                }
+              },
+              {
+                "text": "pitkä jono"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                1,
+                0
+              ]
+            ],
+            "rule": {
+              "text": "The queue is what causes the feeling, and those who feel it are in the partitive: *meitä*. The past of *ärsyttää* is *ärsytti*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "vasyttaako-sinua",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Väsyttääkö ___?",
+              "cue": "sinä",
+              "gloss": "Are you tired?"
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "sinua",
+              "accept": [
+                "sinua"
+              ],
+              "reject": [
+                {
+                  "text": "sinä",
+                  "reason": "The one who feels it is not the subject, so it is not in the basic form."
+                }
+              ],
+              "lemma": "sinä",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "singular"
+              },
+              "form": "*sinä*, partitive",
+              "note": {
+                "text": "The one who feels it is in the partitive: *väsyttääkö sinua*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Väsyttääkö sinua?",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "Are you tired?"
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Feeling causative against active verb",
@@ -84,7 +263,157 @@
             "gloss": "I’m afraid of dogs."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.sentences.tunneverbit.tunne-pelottaa"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "minua-pelottaa-lentaa",
+            "gloss": "Flying scares me.",
+            "pieces": [
+              {
+                "text": "minua",
+                "form": {
+                  "base": "minä",
+                  "accept": [
+                    "minua"
+                  ],
+                  "reject": [
+                    {
+                      "text": "minä",
+                      "reason": "*Minä* would be the subject of *pelkään*. With *pelottaa* the person is in the partitive."
+                    }
+                  ],
+                  "lemma": "minä",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "pelottaa"
+              },
+              {
+                "text": "lentää"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "*Pelottaa* names the feeling, and the one who feels it is in the partitive: *minua pelottaa*. What scares can be a verb in its basic form.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "lapsi-pelkaa",
+            "gloss": "The child is afraid of the dark.",
+            "pieces": [
+              {
+                "text": "lapsi"
+              },
+              {
+                "text": "pelkää",
+                "form": {
+                  "base": "pelätä",
+                  "accept": [
+                    "pelkää"
+                  ],
+                  "reject": [
+                    {
+                      "text": "pelottaa",
+                      "reason": "*Pelottaa* would need the child in the partitive: *lasta pelottaa*."
+                    }
+                  ],
+                  "lemma": "pelätä",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "present_simple"
+                  }
+                }
+              },
+              {
+                "text": "pimeää",
+                "form": {
+                  "base": "pimeä",
+                  "accept": [
+                    "pimeää"
+                  ],
+                  "reject": [],
+                  "lemma": "pimeä",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "*Pelätä* has an ordinary subject, *lapsi*, and what is feared is in the partitive: *pimeää*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "heita-pelottaa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ pelottaa korkealla.",
+              "cue": "he",
+              "gloss": "They get scared high up."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "heitä",
+              "accept": [
+                "heitä"
+              ],
+              "reject": [
+                {
+                  "text": "he",
+                  "reason": "*He pelkäävät* has a subject. With *pelottaa* the persons are in the partitive."
+                }
+              ],
+              "lemma": "he",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "plural"
+              },
+              "form": "*he*, partitive, plural",
+              "note": {
+                "text": "With *pelottaa* the ones who feel it are in the partitive, and the verb stays singular: *heitä pelottaa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Heitä pelottaa korkealla.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "They get scared high up."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "When something makes you want to",
@@ -130,7 +459,171 @@
               "I feel sleepy."
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.sentences.tunneverbit.tunne-naurattaa",
+          "fi.sentences.tunneverbit.tunne-nukuttaa",
+          "fi.sentences.tunneverbit.tunne-itkettaa",
+          "fi.sentences.tunneverbit.tunne-janottaa"
+        ],
+        "exercises": [
+          {
+            "kind": "build",
+            "slug": "elokuva-itketti",
+            "gloss": "The film made us cry.",
+            "pieces": [
+              {
+                "text": "elokuva"
+              },
+              {
+                "text": "itketti",
+                "form": {
+                  "base": "itkettää",
+                  "accept": [
+                    "itketti"
+                  ],
+                  "reject": [],
+                  "lemma": "itkettää",
+                  "features": {
+                    "PERSON": "3",
+                    "NUMBER": "singular",
+                    "TENSE": "past_imperfective"
+                  }
+                }
+              },
+              {
+                "text": "meitä",
+                "form": {
+                  "base": "me",
+                  "accept": [
+                    "meitä"
+                  ],
+                  "reject": [],
+                  "lemma": "me",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "plural"
+                  }
+                }
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                2,
+                1,
+                0
+              ]
+            ],
+            "rule": {
+              "text": "*Itkettää* is made from *itkeä* and says that something brings the crying on. Those who cry are in the partitive: *meitä*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "build",
+            "slug": "tarina-naurattaa",
+            "gloss": "The story still makes me laugh.",
+            "pieces": [
+              {
+                "text": "tarina"
+              },
+              {
+                "text": "naurattaa"
+              },
+              {
+                "text": "minua",
+                "form": {
+                  "base": "minä",
+                  "accept": [
+                    "minua"
+                  ],
+                  "reject": [],
+                  "lemma": "minä",
+                  "features": {
+                    "SIJAMUOTO": "osanto",
+                    "NUMBER": "singular"
+                  }
+                }
+              },
+              {
+                "text": "vieläkin"
+              }
+            ],
+            "end": ".",
+            "orders": [
+              [
+                0,
+                1,
+                2,
+                3
+              ],
+              [
+                0,
+                1,
+                3,
+                2
+              ],
+              [
+                3,
+                0,
+                1,
+                2
+              ]
+            ],
+            "rule": {
+              "text": "*Naurattaa* says that something brings the laughing on. The one who laughs is in the partitive: *minua*.",
+              "contrast": null
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "vitsi-nauratti",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Vitsi nauratti ___.",
+              "cue": "kaikki",
+              "gloss": "The joke made everyone laugh."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kaikkia",
+              "accept": [
+                "kaikkia"
+              ],
+              "reject": [
+                {
+                  "text": "kaikki",
+                  "reason": "The ones who laugh are not the subject here. The joke is."
+                }
+              ],
+              "lemma": "kaikki",
+              "features": {
+                "SIJAMUOTO": "osanto",
+                "NUMBER": "plural"
+              },
+              "form": "*kaikki*, partitive, plural",
+              "note": {
+                "text": "The joke brings the laughing on, and those who laugh are in the partitive: *kaikkia*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Vitsi nauratti kaikkia.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The joke made everyone laugh."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

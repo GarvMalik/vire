@@ -81,7 +81,97 @@
               "hampaa|t"
             ]
           ]
-        }
+        },
+        "items": [
+          "fi.nouns.gradation.poyta",
+          "fi.nouns.gradation.ilta"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "seison-sillalla",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Seison ___.",
+              "cue": "silta",
+              "gloss": "I’m standing on the bridge."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "sillalla",
+              "accept": [
+                "sillalla"
+              ],
+              "reject": [
+                {
+                  "text": "siltalla",
+                  "reason": "The ending closes the syllable, so *lt* weakens to *ll*."
+                }
+              ],
+              "lemma": "silta",
+              "features": {
+                "SIJAMUOTO": "ulkoolento",
+                "NUMBER": "singular"
+              },
+              "form": "*silta*, adessive",
+              "note": {
+                "text": "Type A: the dictionary shows the strong *lt*, and the ending closes the syllable, so it weakens to *ll*: *sillalla*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Seison sillalla.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’m standing on the bridge."
+                }
+              ]
+            }
+          },
+          {
+            "kind": "more",
+            "slug": "kaupungin-valot",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "___ valot ovat kirkkaat.",
+              "cue": "kaupunki",
+              "gloss": "The city lights are bright."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "kaupungin",
+              "accept": [
+                "kaupungin"
+              ],
+              "reject": [
+                {
+                  "text": "kaupunkin",
+                  "reason": "The *-n* closes the syllable, so *nk* weakens to *ng*."
+                }
+              ],
+              "lemma": "kaupunki",
+              "features": {
+                "SIJAMUOTO": "omanto",
+                "NUMBER": "singular"
+              },
+              "form": "*kaupunki*, genitive",
+              "note": {
+                "text": "Type A: *nk* weakens to *ng* before the *-n* that closes the syllable: *kaupungin*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Kaupungin valot ovat kirkkaat.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The city lights are bright."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "How to recognise type B",
@@ -94,7 +184,61 @@
             "gloss": "It’s cold in the room."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.nouns.gradation.ranne",
+          "fi.nouns.gradation.hammas",
+          "fi.nouns.gradation.tehdas",
+          "fi.nouns.gradation.liike"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "uivat-altaassa",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Lapset uivat ___.",
+              "cue": "allas",
+              "gloss": "The children are swimming in the pool."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "altaassa",
+              "accept": [
+                "altaassa"
+              ],
+              "reject": [
+                {
+                  "text": "allassa",
+                  "reason": "The stem before endings is *altaa-*, with a long vowel and the strong *lt*."
+                },
+                {
+                  "text": "allaassa",
+                  "reason": "The long vowel is right, but the strong grade comes back: *lt*."
+                }
+              ],
+              "lemma": "allas",
+              "features": {
+                "SIJAMUOTO": "sisaolento",
+                "NUMBER": "singular"
+              },
+              "form": "*allas*, inessive",
+              "note": {
+                "text": "*Allas* ends in *-as*, so it is type B: a long vowel and the strong grade before the ending, *altaassa*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Lapset uivat altaassa.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "The children are swimming in the pool."
+                }
+              ]
+            }
+          }
+        ]
       },
       {
         "heading": "Where each type stays strong or weak",
@@ -113,7 +257,59 @@
             "gloss": "Our table is ready."
           }
         ],
-        "table": null
+        "table": null,
+        "items": [
+          "fi.nouns.gradation.kauppa",
+          "fi.nouns.gradation.osoite"
+        ],
+        "exercises": [
+          {
+            "kind": "try",
+            "slug": "lahden-helsinkiin",
+            "prompt": {
+              "lang": "fi",
+              "instruction": "Type the missing form",
+              "text": "Lähden huomenna ___.",
+              "cue": "Helsinki",
+              "gloss": "I’m leaving for Helsinki tomorrow."
+            },
+            "answer": {
+              "lang": "fi",
+              "display": "Helsinkiin",
+              "accept": [
+                "Helsinkiin"
+              ],
+              "reject": [
+                {
+                  "text": "Helsingiin",
+                  "reason": "The illative of a type A word keeps the strong grade: *nk*."
+                },
+                {
+                  "text": "Helsingissä",
+                  "reason": "That is ‘in Helsinki’."
+                }
+              ],
+              "lemma": "Helsinki",
+              "features": {
+                "SIJAMUOTO": "sisatulento",
+                "NUMBER": "singular"
+              },
+              "form": "*Helsinki*, illative",
+              "note": {
+                "text": "The illative stays strong in type A: *Helsinkiin*, but *Helsingissä*.",
+                "contrast": null
+              },
+              "examples": [
+                {
+                  "standard": "Lähden huomenna Helsinkiin.",
+                  "spoken": null,
+                  "regional": null,
+                  "gloss": "I’m leaving for Helsinki tomorrow."
+                }
+              ]
+            }
+          }
+        ]
       }
     ],
     "confusedWith": [

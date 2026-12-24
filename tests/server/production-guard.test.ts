@@ -17,7 +17,7 @@ const POSTS = [
   'startSession', 'checkAnswer', 'gradeCard', 'undoGrade', 'editCard', 'endSession', 'saveSettings',
   'startContrast', 'swapCard', 'chooseCause', 'finishRemediation',
   'startCollection', 'listNotes', 'markDoubt', 'chooseVersion', 'createCollection', 'updateCollection', 'setMembership', 'saveConfusionSet',
-  'editNote', 'addCard', 'deleteNote', 'restoreNote', 'deleteCard', 'restoreCard', 'deleteCollection',
+  'editNote', 'addCard', 'deleteNote', 'restoreNote', 'deleteCard', 'restoreCard', 'deleteCollection', 'checkExercise',
   'recognise', 'enrich', 'accept', 'discard', 'speak',
   'simulateLoad', 'moveDueDates', 'fitWeights', 'acceptFit', 'useWeights', 'reformulate', 'suggestReformulation', 'setSuspended',
   'previewImport', 'runImport', 'undoImport', 'makeBackup', 'previewRestore', 'restoreBackup',
