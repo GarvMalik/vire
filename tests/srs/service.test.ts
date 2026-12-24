@@ -339,4 +339,20 @@ describe('order and agreement', () => {
     expect(today.due.fi + today.due.en + today.fresh.fi + today.fresh.en).toBe(view.remaining)
     expect(view.remaining).toBeGreaterThan(0)
   })
+
+  it('REQ-6204 disperses a mature sibling card away from an active sibling due on the same study day', async () => {
+    const db = await seeded()
+    const view = await start(db, at(1))
+    const targetCard = view.current!
+    const siblings = await rows<{ id: string }>(db, `SELECT id FROM cards WHERE note_id = '${targetCard.noteId}' AND id <> '${targetCard.id}'`)
+    expect(siblings.length).toBeGreaterThan(0)
+    const siblingId = siblings[0]!.id
+    const expectedDay = studyDayOf(at(1) + 4 * DAY_MS)
+    // Put the active sibling in Review state due on the exact study day that grading targetCard Easy (4d) would land.
+    await rows(db, `UPDATE cards SET state = 2, schedule_status = 'review', due_at = ${at(1) + 4 * DAY_MS}, scheduled_days = 4 WHERE id = '${siblingId}'`)
+    await grade(db, view, 4, at(1))
+    const [updated] = await rows<{ due_at: number; scheduled_days: number }>(db, `SELECT due_at, scheduled_days FROM cards WHERE id = '${targetCard.id}'`)
+    expect(studyDayOf(updated!.due_at)).not.toBe(expectedDay)
+    expect(updated!.scheduled_days).toBeGreaterThanOrEqual(4)
+  })
 })

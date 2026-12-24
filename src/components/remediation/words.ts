@@ -17,4 +17,9 @@ export function causeWords(cause: 'slip' | 'gap', changed: boolean, { intervals 
 }
 
 /** What a failed step is called. */
-export const STEP_NAMES = { cause: 'Your choice', finish: 'This step', override: 'Taking the grade back' } as const
+export const STEP_NAMES = {
+  cause: 'Your choice',
+  finish: 'This step',
+  override: 'Taking the grade back',
+  suspend: 'Suspending the card',
+} as const

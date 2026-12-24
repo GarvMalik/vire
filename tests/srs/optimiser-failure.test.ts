@@ -1,10 +1,14 @@
 import { randomUUID } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
 import { sql } from 'drizzle-orm'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import * as memory from '~/db/memory-service.server'
 import { runFit, type FitJob } from '~/db/optimise-worker.server'
 import type * as Worker from '~/db/optimise-worker.server'
-import { DEFAULT_WEIGHTS } from '~/lib/srs/scheduler'
+import { studyDayOf } from '~/lib/shared/day'
+import { isBetter, trainingSet } from '~/lib/srs/optimise'
+import { DEFAULT_WEIGHTS, WEIGHT_COUNT } from '~/lib/srs/scheduler'
 import { at, cleanUp, rows, seeded, unwrap } from './helpers'
 
 // Whole histories are written and fitted here, which is slow beside other test files on a busy machine.
@@ -70,4 +74,61 @@ describe('the optimiser fails', () => {
       expect(await rows(db, 'SELECT count(*) AS n FROM weight_sets')).toEqual([{ n: 1 }])
     })
   }
+})
+
+describe('REQ-6203 safe FSRS-7 optimisation', () => {
+  it('passes modelVersion FSRS-7 explicitly and never calls computeOptimalSteps', () => {
+    const src = readFileSync(resolve('src/db/optimise-worker.server.ts'), 'utf8')
+    expect(src).toContain("modelVersion: 'FSRS-7'")
+    expect(src).not.toContain('computeOptimalSteps')
+  })
+
+  it('respects IANA timezone day boundaries (Europe/Helsinki) and epoch filtering in trainingSet', () => {
+    // 2026-12-01 01:30 UTC = 03:30 Helsinki (2026-11-30 study day, before 04:00)
+    // 2026-12-01 02:30 UTC = 04:30 Helsinki (2026-12-01 study day, after 04:00)
+    const beforeBoundary = Date.UTC(2026, 11, 1, 1, 30)
+    const afterBoundary = Date.UTC(2026, 11, 1, 2, 30)
+    expect(studyDayOf(beforeBoundary, 'Europe/Helsinki')).toBe('2026-11-30')
+    expect(studyDayOf(afterBoundary, 'Europe/Helsinki')).toBe('2026-12-01')
+    expect(studyDayOf(afterBoundary, 'UTC')).toBe('2026-11-30')
+
+    const set = trainingSet(
+      [
+        { cardId: 'c1', rating: 3, reviewedAt: beforeBoundary, studyDay: '2026-12-01', state: 0, epochId: 2 },
+        { cardId: 'c1', rating: 3, reviewedAt: afterBoundary, studyDay: '2026-12-01', state: 2, epochId: 2 },
+        { cardId: 'c2', rating: 3, reviewedAt: beforeBoundary, studyDay: '2026-11-30', state: 0, epochId: 1 },
+        { cardId: 'c2', rating: 3, reviewedAt: afterBoundary, studyDay: '2026-12-01', state: 2, epochId: 1 },
+      ],
+      0,
+      { timeZone: 'Europe/Helsinki', epochId: 2 },
+    )
+    expect(set.usable).toBe(2)
+    expect(set.cards).toHaveLength(1)
+  })
+
+  it('rejects overfitted or degraded weights on noisy synthetic review logs', async () => {
+    expect(isBetter({ logLoss: 0.45, rmse: 0.08 }, { logLoss: 0.5, rmse: 0.09 })).toBe(true)
+    expect(isBetter({ logLoss: 0.45, rmse: 0.1 }, { logLoss: 0.5, rmse: 0.09 })).toBe(false)
+    expect(isBetter({ logLoss: Number.NaN, rmse: 0.05 }, { logLoss: 0.5, rmse: 0.09 })).toBe(false)
+
+    // Regime-shift synthetic log: training window is almost all Good, held-out tail flips to heavy Again lapses,
+    // so fitting exclusively to the early regime degrades held-out log-loss/RMSE vs FSRS-7 defaults.
+    const cards: FitJob['cards'] = []
+    const train: number[] = []
+    const test: number[] = []
+    for (let c = 0; c < 40; c++) {
+      const ratings = [3, 3, 3, 3, 3, 3, 1, 1]
+      const deltas = [0, 1, 2, 4, 8, 16, 1, 1]
+      cards.push({ ratings, deltas })
+      for (let len = 2; len <= 6; len++) train.push(c, len)
+      for (let len = 7; len <= 8; len++) test.push(c, len)
+    }
+    const result = await runFit({ cards, train, test, current: DEFAULT_WEIGHTS, evaluateSplits: true })
+    expect(result.weights).toHaveLength(WEIGHT_COUNT)
+    expect(result.current).not.toBeNull()
+    expect(result.fitted).not.toBeNull()
+    expect(result.splits).not.toBeNull()
+    expect(result.splits?.logLoss).toBeGreaterThan(0)
+    expect(isBetter(result.fitted!, result.current!)).toBe(false)
+  })
 })

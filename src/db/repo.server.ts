@@ -2,10 +2,11 @@
 import { and, desc, eq, isNull, lt, ne, or, sql, type SQL } from 'drizzle-orm'
 import type { LibSQLDatabase } from 'drizzle-orm/libsql'
 import { v7 as uuidv7 } from 'uuid'
+import { DISPERSION_MIN_DAYS, disperseSiblingDueAt } from '../lib/srs/due'
 import { pick, type Scheduler, type SchedulerCard } from '../lib/srs/scheduler'
 import { isLeech, isMiss, summarise } from '../lib/srs/stage'
 import { CardAnswer, CardPrompt, STUDY_MODES, type Mode, type Track } from '../lib/shared/card'
-import { studyDayEnd, type StudyDay } from '../lib/shared/day'
+import { studyDayEnd, studyDayOf, type StudyDay } from '../lib/shared/day'
 import { DEFAULT_SETTINGS, Grade, Settings, type SchedulerState } from '../lib/shared/scheduling'
 import { LogSettings, NoteData, readJson, SessionQueue, Weights, writeJson } from './json.server'
 import * as t from './schema'
@@ -38,6 +39,7 @@ export type LightCard = {
   collectionTitle: string
   collectionPosition: number
   notePosition: number
+  collectionCefr: string | null
 }
 
 /**
@@ -76,7 +78,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
   // supplied chapter counts as started even if the chapter is not.
   return sql`
     WITH main AS MATERIALIZED (
-      SELECT cn.note_id, col.id, col.title, col.position, cn.position AS note_position,
+      SELECT cn.note_id, col.id, col.title, col.position, col.cefr, cn.position AS note_position,
              sum(col.started_at IS NOT NULL) AS started, sum(col.origin = 'supplied') AS supplied,
              min((col.started_at IS NULL) || printf('%012d', col.position + 1000000) || col.id) AS first
       FROM collection_notes cn JOIN collections col ON col.id = cn.collection_id
@@ -85,7 +87,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
     SELECT json_group_array(json_array(
       c.id, c.note_id, n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at, c.last_review_at,
       c.success_days, c.first_rating, coalesce(main.id, ''), coalesce(main.title, ''),
-      coalesce(main.position, 0), coalesce(main.note_position, 0)
+      coalesce(main.position, 0), coalesce(main.note_position, 0), main.cefr
     )) AS rows
     FROM cards c
     JOIN notes n ON n.id = c.note_id
@@ -98,7 +100,7 @@ export function lightCardsQuery(dueBy?: { now: number; day: StudyDay }): SQL {
 export async function lightCards(conn: Conn, dueBy?: { now: number; day: StudyDay }): Promise<LightCard[]> {
   return packed<LightCard>(conn, lightCardsQuery(dueBy), [
     'id', 'noteId', 'track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt', 'lastReviewAt',
-    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition',
+    'successDays', 'firstRating', 'collectionId', 'collectionTitle', 'collectionPosition', 'notePosition', 'collectionCefr',
   ])
 }
 
@@ -285,7 +287,27 @@ export type NewReview = {
 /** Saves the new card state and its log row. Call inside one transaction. */
 export async function saveReview(conn: Conn, scheduler: Scheduler, input: NewReview): Promise<void> {
   const { card, grade, slip } = input
-  const { state, record } = scheduler.review(toCard(card), grade, input.now)
+  const { state: reviewed, record } = scheduler.review(toCard(card), grade, input.now)
+  let state = reviewed
+  // REQ-6204: disperse mature review cards (>= 4 days) away from active sibling due days.
+  if (state.state === 2 && state.scheduledDays >= DISPERSION_MIN_DAYS) {
+    const siblings = await conn
+      .select({ dueAt: t.cards.dueAt })
+      .from(t.cards)
+      .where(
+        and(
+          eq(t.cards.noteId, card.noteId),
+          ne(t.cards.id, card.id),
+          eq(t.cards.state, 2),
+          isNull(t.cards.deletedAt),
+          isNull(t.cards.suspendedAt),
+        ),
+      )
+    if (siblings.length > 0) {
+      const siblingDays = new Set(siblings.map((s) => studyDayOf(s.dueAt)))
+      state = { ...state, ...disperseSiblingDueAt(state.dueAt, state.scheduledDays, siblingDays, input.settings.maximumIntervalDays) }
+    }
+  }
   await conn.insert(t.reviewLogs).values({
     id: uuidv7(),
     cardId: card.id,

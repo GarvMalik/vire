@@ -25,8 +25,8 @@ export function summarise(reviews: readonly GradedReview[]): { successDays: numb
 export function stageOf(card: { state: number; s90: number; successDays: number; firstRating: number | null }): Stage {
   if (card.state === 0) return 'new'
   if (card.s90 < SETTLED_S90_DAYS) return 'acquisition'
-  // Easy the first time it is seen counts as already known.
-  return card.successDays >= SETTLED_SUCCESS_DAYS || card.firstRating === 4 ? 'settled' : 'acquisition'
+  // REQ-6201: require successes on at least two distinct study days before leaving acquisition.
+  return card.successDays >= SETTLED_SUCCESS_DAYS ? 'settled' : 'acquisition'
 }
 
 /** A lapse, or a slip on a card in the review state. */

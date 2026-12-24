@@ -1,5 +1,7 @@
 import * as fc from 'fast-check'
 import { describe, expect, it } from 'vitest'
+import { DAY_MS, studyDayOf } from '~/lib/shared/day'
+import { disperseSiblingDueAt } from '~/lib/srs/due'
 import { buildQueue, type QueueCard, type QueueInput } from '~/lib/srs/queue'
 import { estimateMinutes, nextCard, progress } from '~/lib/srs/session'
 
@@ -82,6 +84,91 @@ describe('queue', () => {
     expect(buildQueue(input(cards.slice(1), { usualDailyLoad: 30 })).newHeldBack).toBe(false)
     // Little history: a handful of overdue cards is not a backlog.
     expect(buildQueue(input(cards.slice(-10))).newHeldBack).toBe(false)
+  })
+
+  it('REQ-6205 B5 interleaves settled due cards across >= 3 chapters with zero consecutive same-chapter cards over 1,000 randomized runs', async () => {
+    const arb = fc.array(
+      fc.record({
+        chapter: fc.constantFrom('ch1', 'ch2', 'ch3', 'ch4'),
+        r: fc.double({ min: 0.1, max: 0.95, noNaN: true }),
+      }),
+      { minLength: 6, maxLength: 36 },
+    )
+    await fc.assert(
+      fc.property(arb, (specs) => {
+        const cards = specs.map((s, i) =>
+          card(`s${String(i).padStart(3, '0')}`, {
+            stage: 'settled',
+            collectionId: s.chapter,
+            retrievability: s.r,
+          }),
+        )
+        const counts = new Map<string, number>()
+        for (const c of cards) counts.set(c.collectionId, (counts.get(c.collectionId) ?? 0) + 1)
+        if (counts.size < 3) return
+        const ids = buildQueue(input(cards)).ids
+        const ordered = ids.map((id) => cards.find((c) => c.id === id)!)
+        expect(ordered).toHaveLength(cards.length)
+        if (Math.max(...counts.values()) <= Math.ceil(ordered.length / 2)) {
+          for (let i = 1; i < ordered.length; i++) {
+            expect(ordered[i]!.collectionId).not.toBe(ordered[i - 1]!.collectionId)
+          }
+        }
+      }),
+      { numRuns: 1000 },
+    )
+  })
+
+  it('REQ-6205 serves Finnish and English settled due cards in calm configurable micro-blocks (default 7)', () => {
+    const fi = Array.from({ length: 14 }, (_, i) =>
+      card(`fi-${String(i).padStart(2, '0')}`, {
+        track: 'fi',
+        collectionId: `fi-c${i % 3}`,
+        retrievability: 0.5 + i * 0.01,
+      }),
+    )
+    const en = Array.from({ length: 14 }, (_, i) =>
+      card(`en-${String(i).padStart(2, '0')}`, {
+        track: 'en',
+        collectionId: `en-c${i % 3}`,
+        retrievability: 0.55 + i * 0.01,
+      }),
+    )
+    const ids = buildQueue(input([...fi, ...en])).ids
+    const tracks = ids.map((id) => (id.startsWith('fi-') ? 'fi' : 'en'))
+    expect(tracks.slice(0, 7).every((t) => t === 'fi')).toBe(true)
+    expect(tracks.slice(7, 14).every((t) => t === 'en')).toBe(true)
+    expect(tracks.slice(14, 21).every((t) => t === 'fi')).toBe(true)
+    expect(tracks.slice(21, 28).every((t) => t === 'en')).toBe(true)
+
+    const custom = buildQueue(input([...fi, ...en], { languageMicroBlockSize: 5 })).ids
+    const customTracks = custom.map((id) => (id.startsWith('fi-') ? 'fi' : 'en'))
+    expect(customTracks.slice(0, 5).every((t) => t === 'fi')).toBe(true)
+    expect(customTracks.slice(5, 10).every((t) => t === 'en')).toBe(true)
+  })
+
+  it('REQ-6206 blocks new A1 cards in tighter 3-5 card encoding chunks (default 4) before rotating chapters', () => {
+    const a1First = many(6, 'a', { stage: 'new', collectionId: 'a1-ch1', collectionPosition: 0, cefr: 'A1.1' })
+    const a1Second = many(6, 'b', { stage: 'new', collectionId: 'a1-ch2', collectionPosition: 1, cefr: 'A1.2' })
+    const ids = buildQueue(input([...a1First, ...a1Second], { newPerDay: { fi: 12, en: 5 } })).ids
+    expect(ids.map((id) => id[0]).join('')).toBe('aaaabbbbaabb')
+
+    const custom = buildQueue(input([...a1First, ...a1Second], { newPerDay: { fi: 12, en: 5 }, a1NewBlockSize: 3 })).ids
+    expect(custom.map((id) => id[0]).join('')).toBe('aaabbbaaabbb')
+  })
+
+  it('REQ-6204 disperses mature sibling due dates by at least 1 day when colliding with an active sibling', () => {
+    const dueAt = NOW + 10 * DAY_MS
+    const targetDay = studyDayOf(dueAt)
+    const shifted = disperseSiblingDueAt(dueAt, 10, new Set([targetDay]), 365)
+    expect(studyDayOf(shifted.dueAt)).not.toBe(targetDay)
+    expect(Math.abs(shifted.dueAt - dueAt)).toBeGreaterThanOrEqual(DAY_MS)
+    expect(shifted.scheduledDays).toBe(11)
+
+    // Short intervals (< 4 days) are left untouched by mature dispersion.
+    const young = disperseSiblingDueAt(NOW + 2 * DAY_MS, 2, new Set([studyDayOf(NOW + 2 * DAY_MS)]), 365)
+    expect(young.dueAt).toBe(NOW + 2 * DAY_MS)
+    expect(young.scheduledDays).toBe(2)
   })
 })
 

@@ -240,7 +240,7 @@ function Review({ drill }: { drill: string | null }) {
         </div>
       )}
 
-      {ready?.miss && card && <Drawer state={ready} actions={review} />}
+      {ready?.miss && card && <Drawer state={ready} actions={{ ...review, edit: () => setEditing(true) }} />}
 
       {review.leaving && <LeaveDialog failed={review.leaving.failed} onAnswer={review.leaving.answer} />}
 

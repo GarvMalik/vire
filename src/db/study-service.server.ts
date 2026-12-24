@@ -50,6 +50,7 @@ const toQueueCard = (c: repo.LightCard, scheduler: Scheduler, now: number): Queu
     collectionId: c.collectionId,
     collectionPosition: c.collectionPosition,
     notePosition: c.notePosition,
+    cefr: c.collectionCefr,
   }
 }
 
@@ -64,6 +65,8 @@ async function queueFor(conn: repo.Conn, cards: readonly QueueCard[], day: Study
     usualDailyLoad: await repo.usualDailyLoad(conn, since, day),
     now,
     studyDay: day,
+    languageMicroBlockSize: settings.languageMicroBlockSize,
+    a1NewBlockSize: settings.a1NewBlockSize,
   })
 }
 

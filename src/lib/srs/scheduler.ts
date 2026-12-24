@@ -86,18 +86,24 @@ function fromFsrs(card: FsrsCard): SchedulerState {
   }
 }
 
+/** Cold-start graduation caps when default FSRS-7 weights are active (REQ-6201). */
+export const COLD_START_GOOD_GRADUATION_DAYS = 1
+export const COLD_START_EASY_GRADUATION_DAYS = 4
+
 export async function createScheduler(options: SchedulerOptions): Promise<Scheduler> {
   const fsrs = await DefaultScheduler({
     version: 'FSRS-7',
     desiredRetention: options.desiredRetention,
     ...(options.weights ? { weights: options.weights } : {}),
     enableShortTerm: true,
-    learningSteps: ['1m', '10m', '1d'],
+    learningSteps: ['1m', '10m'],
     relearningSteps: ['10m'],
-    allowModelOverride: false, // D3
+    graduatingInterval: 1,
+    allowModelOverride: false, // D3, REQ-6201
     enableFuzz: true, // seeded with cardId + reps
     maximumInterval: options.maximumIntervalDays, // D4
   })
+  const defaultWeights = options.weights === null
   type Input = Parameters<typeof fsrs.review>[0]['card']
   const input = (card: SchedulerCard) => toFsrs(card) as Input
   // A clock set back must not make a review happen before the one before it.
@@ -108,8 +114,17 @@ export async function createScheduler(options: SchedulerOptions): Promise<Schedu
     const time = at(card, now)
     const result = fsrs.review({ card: input(card), grade, now: time })
     const { cardId, ...before } = card
+    let state = fromFsrs(result.card as FsrsCard)
+    // Cold-start guardrail (REQ-6201): FSRS-7 default weights jump to ~10d on Good graduation and ~53d on first-sight Easy.
+    // Cap only the initial New/Learning -> Review transition when no personal weights are active.
+    if (defaultWeights && (card.state === 0 || card.state === 1) && state.state === 2) {
+      const cap = Math.min(options.maximumIntervalDays, grade === 4 ? COLD_START_EASY_GRADUATION_DAYS : COLD_START_GOOD_GRADUATION_DAYS)
+      if (state.scheduledDays > cap) {
+        state = { ...state, scheduledDays: cap, dueAt: time.getTime() + Math.round(cap * DAY_MS) }
+      }
+    }
     return {
-      state: fromFsrs(result.card as FsrsCard),
+      state,
       record: { cardId, rating: grade, reviewedAt: time.getTime(), before: pick(before) },
     }
   }

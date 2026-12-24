@@ -26,13 +26,18 @@ export const LEARN_AHEAD_MS = 10 * 60_000
 /** Acquisition or settled, as defined in specs/requirements.md. */
 export type Stage = 'new' | 'acquisition' | 'settled'
 
+export const DEFAULT_TIMEZONE = 'Europe/Helsinki'
+
 export const Settings = z.object({
   desiredRetention: z.number().min(0.75).max(0.96),
-  maximumIntervalDays: z.number().int().min(30).max(3650),
+  maximumIntervalDays: z.number().int().min(30).max(36500),
   newPerDay: z.object({ fi: z.number().int().min(0).max(100), en: z.number().int().min(0).max(100) }),
   singleKeyShortcuts: z.boolean(),
   regionalNotes: z.boolean(),
   theme: z.enum(['system', 'light', 'dark']),
+  timezone: z.string().min(1).default(DEFAULT_TIMEZONE),
+  languageMicroBlockSize: z.number().int().min(5).max(10).default(7),
+  a1NewBlockSize: z.number().int().min(3).max(5).default(4),
 })
 export type Settings = z.infer<typeof Settings>
 
@@ -43,4 +48,7 @@ export const DEFAULT_SETTINGS: Settings = {
   singleKeyShortcuts: true,
   regionalNotes: false,
   theme: 'system',
+  timezone: DEFAULT_TIMEZONE,
+  languageMicroBlockSize: 7,
+  a1NewBlockSize: 4,
 }

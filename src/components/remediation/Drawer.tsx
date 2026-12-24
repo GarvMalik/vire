@@ -1,3 +1,4 @@
+import { Link } from '@tanstack/react-router'
 import { Check, X } from 'lucide-react'
 import { useEffect, useId, useRef, useState, type FormEvent, type RefObject } from 'react'
 import { PlayButtons } from '../audio/Play'
@@ -10,7 +11,7 @@ import { canOverride, type Cause, type Ready } from '../review/machine'
 import { Options } from '../review/Options'
 import { Forms } from '../review/Forms'
 import { PromptText } from '../review/Prompt'
-import { Button, ICON_AT_END } from '../ui/Button'
+import { BUTTON, Button, ICON_AT_END } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
 import { Compare } from './Compare'
 import { causeWords, STEP_NAMES } from './words'
@@ -22,6 +23,8 @@ export type DrawerActions = {
   correct: (text: string) => Promise<void>
   skip: () => void
   override: () => void
+  edit: () => void
+  suspend: () => void
   undo: () => Promise<boolean>
   retryStep: () => void
   retryUndo: () => void
@@ -218,21 +221,34 @@ export function Drawer({ state, actions }: { state: Ready; actions: DrawerAction
       )}
       {miss.asking && <Asking onStay={actions.stay} onClose={actions.abandon} />}
 
-      <div ref={foot} className="mt-6 flex scroll-mb-5 flex-wrap items-center gap-x-6 gap-y-2">
-        {cause && written ? (
-          <Button variant="primary" onClick={actions.skip} aria-disabled={busy || failed}>
-            Next card
-          </Button>
-        ) : (
-          !failed && (
-            <Button onClick={actions.skip} aria-disabled={busy}>
-              Skip this step
+      <div ref={foot} className="mt-6 flex scroll-mb-5 flex-col gap-4 border-t border-border pt-4">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          {cause && written ? (
+            <Button variant="primary" onClick={actions.skip} aria-disabled={busy || failed}>
+              Next card
             </Button>
-          )
-        )}
-        <Button onClick={() => void actions.undo()} aria-disabled={busy} aria-keyshortcuts="Z">
-          Undo <Kbd single>Z</Kbd>
-        </Button>
+          ) : (
+            !failed && (
+              <Button onClick={actions.skip} aria-disabled={busy}>
+                Skip this step
+              </Button>
+            )
+          )}
+          <Button onClick={() => void actions.undo()} aria-disabled={busy} aria-keyshortcuts="Z">
+            Undo <Kbd single>Z</Kbd>
+          </Button>
+        </div>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <Button onClick={actions.edit} aria-disabled={busy || failed}>
+            Edit card
+          </Button>
+          <Button onClick={actions.suspend} aria-disabled={busy || failed}>
+            Suspend card
+          </Button>
+          <Link to="/leeches" className={BUTTON.quiet}>
+            Leeches
+          </Link>
+        </div>
       </div>
     </dialog>
   )

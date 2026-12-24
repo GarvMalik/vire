@@ -4,6 +4,7 @@ import type { AppError } from '~/lib/shared/result'
 import type { Grade } from '~/lib/shared/scheduling'
 import type { AnswerCheck, GradeInput, StudyCard } from '~/lib/shared/study'
 import { call } from '../call'
+import { memoryApi } from '../memory-client'
 import { studyApi } from '../study-client'
 import { canGrade, canUndo, gradesItself, GRADE_WORDS, initialState, failedSave, leaveRule, reduce, unsaved, type Action, type Cause, type Failed, type Notice, type ReviewState, type Step } from './machine'
 
@@ -173,6 +174,15 @@ export function useReview(drill: string | null = null) {
         return true
       }
       failure = result.error
+    } else if (step.kind === 'suspend') {
+      const result = await call(() => memoryApi.setSuspended({ data: { cardId: step.cardId, suspended: true } }))
+      if (result.ok) {
+        const reloaded = await call(() => (drill ? studyApi.startContrast({ data: { setId: drill } }) : studyApi.startSession()))
+        if (reloaded.ok) apply({ type: 'suspended', view: reloaded.data })
+        else await load({ kind: 'info', message: 'Card suspended. You can bring it back in Leeches.' })
+        return true
+      }
+      failure = result.error
     } else {
       const result = await call(() => studyApi.undoGrade({ data: { sessionId, attemptId } }))
       if (result.ok) {
@@ -329,6 +339,7 @@ export function useReview(drill: string | null = null) {
     correct,
     skip: () => step({ type: 'finish', retryText: null }),
     override: () => step({ type: 'override' }),
+    suspend: () => step({ type: 'suspend' }),
     retryStep: () => step({ type: 'retryStep' }),
     askClose: () => apply({ type: 'askClose' }),
     stay: () => apply({ type: 'stay' }),

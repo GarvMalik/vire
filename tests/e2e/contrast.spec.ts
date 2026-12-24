@@ -6,14 +6,14 @@ const ASPECT = 'What the object’s case says about the action'
 const VERBS = 'Verbs that take the partitive'
 const SET = 'Total or partitive'
 const chapters = ['fi.object.aspect', 'fi.object.partitive-verbs']
-/** A new card graded Easy counts as known, so it is settled at once (Definitions). */
-async function gradeAll(page: Page, app: App): Promise<Asked[]> {
+/** Grade every card shown in the session with `key` ('3' Good or '4' Easy). */
+async function gradeAll(page: Page, app: App, key: '1' | '2' | '3' | '4' = '4'): Promise<Asked[]> {
   const seen: Asked[] = []
   while (await prompt(page).count()) {
     const card = await asked(page, app)
     seen.push(card)
     await reveal(page)
-    await gradeSaved(page, '4')
+    await gradeSaved(page, key)
     expect(seen.length).toBeLessThan(40)
   }
   return seen
@@ -61,12 +61,16 @@ test('REQ-005 blocks of one chapter, then a contrast drill that names no chapter
     { chapter: ASPECT, n: 1 },
   ])
 
-  // The notes have been graded today, so the drill waits for another day.
+  // First day alone does not settle cards (REQ-6201 requires two distinct study days).
   await page.goto(app.url)
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible()
   await expect(page.getByText(/Nothing to review now|to review/)).toBeVisible()
   await expect(page.getByRole('link', { name: /contrast drill/ })).toHaveCount(0)
 
+  // Advance to when the cold-start Easy cards (4d) are due, review a second study day to settle them, then advance a day.
+  await app.later(4 * DAY)
+  await openReview(page, app.url)
+  await gradeAll(page, app, '3')
   await app.later(DAY)
   await page.goto(app.url)
   const drill = page.getByRole('link', { name: `Start contrast drill: ${SET}` })
@@ -104,12 +108,12 @@ test('REQ-005 blocks of one chapter, then a contrast drill that names no chapter
 test('REQ-005 REQ-002 undo in a drill hides the chapter again, and leaving comes back to the same drill', async ({ page, part }) => {
   const app = await part({ chapters })
   start(app)
-  // Settled a day ago: seen once and graded Easy, through the app itself.
+  // Settled across two study days through the app itself (REQ-6201).
   await openReview(page, app.url)
   await gradeAll(page, app)
-  await app.later(DAY)
+  await app.later(4 * DAY)
   await openReview(page, app.url)
-  await gradeAll(page, app)
+  await gradeAll(page, app, '3')
   await app.later(DAY)
   await page.goto(app.url)
   await page.getByRole('link', { name: `Start contrast drill: ${SET}` }).press('Enter')

@@ -28,6 +28,7 @@ export type Step =
   | { kind: 'cause'; cause: Cause; replacementId: string }
   | { kind: 'finish'; retryText: string | null }
   | { kind: 'override' }
+  | { kind: 'suspend'; cardId: string }
 
 /** The drawer after a miss (REQ-007). The card and what was typed stay in the state around it. */
 export type Miss = {
@@ -91,6 +92,8 @@ export type Action =
   | { type: 'finished' }
   | { type: 'override' }
   | { type: 'overridden'; view: SessionView }
+  | { type: 'suspend' }
+  | { type: 'suspended'; view: SessionView }
   | { type: 'stepFailed'; error: AppError }
   | { type: 'retryStep' }
   | { type: 'askClose' }
@@ -333,6 +336,14 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       return { ...next, revealed: true, typed: state.typed, overridden: true, options: state.options }
     }
 
+    case 'suspend':
+      if (!stepping(state.miss) || !state.card || state.miss.failed || state.undo) return state
+      return { ...state, miss: { ...state.miss, saving: { kind: 'suspend', cardId: state.card.id }, error: null } }
+
+    case 'suspended':
+      if (state.miss?.saving?.kind !== 'suspend') return state
+      return present(action.view, state.turn + 1, { kind: 'info', message: 'Card suspended. You can bring it back in Leeches.' })
+
     case 'stepFailed':
       if (!state.miss?.saving) return state
       return { ...state, miss: { ...state.miss, saving: null, failed: state.miss.saving, error: action.error.message } }
@@ -362,7 +373,8 @@ export function reduce(state: ReviewState, action: Action): ReviewState {
       // The server answers as outside a drill: a drill goes on hiding the chapter.
       const card = state.view.contrast ? { ...action.card, collection: null, collectionAfterReveal: state.card.collectionAfterReveal } : action.card
       const same = JSON.stringify(card.prompt.options) === JSON.stringify(state.card.prompt.options)
-      return { ...state, card, options: same ? state.options : optionsOf(state.view, card), view: { ...state.view, current: card }, notice: { kind: 'info', message: 'Card saved.' } }
+      const view = state.miss ? state.view : { ...state.view, current: card }
+      return { ...state, card, options: same ? state.options : optionsOf(state.view, card), view, notice: { kind: 'info', message: 'Card saved.' } }
     }
   }
 }

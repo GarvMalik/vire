@@ -75,7 +75,8 @@ describe('a learner', () => {
     expect((await today(db, 1)).contrast).toEqual([])
     const first = await finish(db, await start(db, at(1)), 1)
     const chapters = first.shown.slice(0, 10).map((c) => c.collection)
-    expect(chapters).toEqual([...Array<string>(6).fill('Alpha'), ...Array<string>(4).fill('Beta')])
+    // REQ-6206: A1 chapters introduce new cards in 4-card encoding blocks before rotating.
+    expect(chapters).toEqual([...Array<string>(4).fill('Alpha'), ...Array<string>(4).fill('Beta'), ...Array<string>(2).fill('Alpha')])
     expect((await today(db, 1, 12)).contrast).toEqual([])
 
     // The second day's successful recalls settle them, but their notes are graded that day.
@@ -152,7 +153,7 @@ describe('a learner', () => {
     const setId = (await today(db, 3)).contrast[0]!.setId
     let view = await start(db, at(3))
     const graded = new Set<string>()
-    while (view.current && graded.size < 6) {
+    while (view.current && graded.size < 7) {
       graded.add(view.current.noteId)
       view = await grade(db, view, 3, at(3, 10, graded.size))
     }

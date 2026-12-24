@@ -113,6 +113,25 @@ describe('REQ-007 Again opens the drawer', () => {
     expect(canOverride(pressed)).toBe(false)
     expect(canOverride(run(...open))).toBe(true)
   })
+
+  it('REQ-6207 supports 1-click suspend from the remediation drawer and preserves next card on in-drawer edit', () => {
+    const edited = run(...open, { type: 'edited', card: { ...card('a'), version: 2 } })
+    expect(edited.card?.version).toBe(2)
+    // Editing while the drawer is open must not overwrite the upcoming card held in view.current.
+    expect(edited.view.current?.id).toBe('b')
+
+    const suspending = run(...open, { type: 'suspend' })
+    expect(suspending.miss?.saving).toEqual({ kind: 'suspend', cardId: 'a' })
+    expect(unsaved(suspending)).toBe(true)
+
+    const failed = reduce(suspending, { type: 'stepFailed', error }) as Ready
+    expect(failed.miss?.failed).toEqual({ kind: 'suspend', cardId: 'a' })
+
+    const done = run(...open, { type: 'suspend' }, { type: 'suspended', view: after })
+    expect(done.miss).toBeNull()
+    expect(done.card?.id).toBe('b')
+    expect(done.notice).toEqual({ kind: 'info', message: 'Card suspended. You can bring it back in Leeches.' })
+  })
 })
 
 describe('REQ-002 undo and leaving with the drawer open', () => {

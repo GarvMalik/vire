@@ -5,6 +5,8 @@ import type { Stage } from '../shared/scheduling'
 import { isDue, studyDayStart } from './due'
 
 export const BLOCK_SIZE = 8
+export const DEFAULT_A1_NEW_BLOCK_SIZE = 4
+export const DEFAULT_LANGUAGE_MICRO_BLOCK_SIZE = 7
 export const BACKLOG_DAYS = 2
 /** Stands in for the usual daily load while there is little history, so that a few overdue cards are not a backlog. */
 export const MIN_USUAL_LOAD = 20
@@ -22,6 +24,8 @@ export type QueueCard = {
   collectionId: string
   collectionPosition: number
   notePosition: number
+  /** Optional CEFR level of the card's primary chapter, used for A1 initial encoding blocks (REQ-6206). */
+  cefr?: string | null
 }
 
 export type QueueInput = {
@@ -35,6 +39,10 @@ export type QueueInput = {
   usualDailyLoad: number
   now: number
   studyDay: StudyDay
+  /** Configurable calm language micro-block size for settled due reviews (5..10, default 7; REQ-6205). */
+  languageMicroBlockSize?: number
+  /** Configurable initial encoding block size for new A1 cards (3..5, default 4; REQ-6206). */
+  a1NewBlockSize?: number
 }
 
 export type Queue = {
@@ -97,18 +105,29 @@ export function buildQueue(input: QueueInput): Queue {
     fresh.push(c)
   }
 
-  // Step 5: acquisition and new cards first, in blocks from one chapter; then settled, mixed.
+  // Step 5: acquisition and new cards first, in chapter blocks (tighter 3-5 blocks for new A1);
+  // then settled cards, interleaved within each language and served in calm language micro-blocks (REQ-6205, REQ-6206).
   const learning = [...due.filter((c) => c.stage === 'acquisition'), ...fresh]
   const settled = due.filter((c) => c.stage === 'settled')
+  const a1Block = clamp(input.a1NewBlockSize ?? DEFAULT_A1_NEW_BLOCK_SIZE, 3, 5)
+  const microBlock = clamp(input.languageMicroBlockSize ?? DEFAULT_LANGUAGE_MICRO_BLOCK_SIZE, 5, 10)
+  const orderedSettled = orderSettled(settled, microBlock)
   const count = (cards: QueueCard[]) => ({
     fi: cards.filter((c) => c.track === 'fi').length,
     en: cards.filter((c) => c.track === 'en').length,
   })
-  return { ids: [...blocks(learning), ...settled].map((c) => c.id), due: count(due), fresh: count(fresh), newHeldBack }
+  return { ids: [...blocks(learning, a1Block), ...orderedSettled].map((c) => c.id), due: count(due), fresh: count(fresh), newHeldBack }
 }
 
-/** Blocks of up to 8 from one chapter. Chapters take turns, so two blocks of one chapter do not merge needlessly. */
-function blocks(cards: QueueCard[]): QueueCard[] {
+const clamp = (value: number, min: number, max: number) => Math.max(min, Math.min(max, Math.round(value)))
+
+const isA1New = (card: QueueCard): boolean => card.stage === 'new' && typeof card.cefr === 'string' && card.cefr.startsWith('A1')
+
+/**
+ * Blocks of up to 8 from one chapter (or 3-5 for newly introduced A1 cards, REQ-6206).
+ * Chapters take turns, so two blocks of one chapter do not merge needlessly.
+ */
+function blocks(cards: QueueCard[], a1NewBlockSize: number): QueueCard[] {
   const chapters = new Map<string, QueueCard[]>()
   for (const c of [...cards].sort((a, b) => a.collectionPosition - b.collectionPosition || byText(a.collectionId, b.collectionId))) {
     const list = chapters.get(c.collectionId)
@@ -119,6 +138,83 @@ function blocks(cards: QueueCard[]): QueueCard[] {
   for (const list of chapters.values())
     list.sort((a, b) => Number(a.stage === 'new') - Number(b.stage === 'new') || (a.stage === 'new' ? byPosition(a, b) : byRecall(a, b)))
   const out: QueueCard[] = []
-  while (out.length < cards.length) for (const list of chapters.values()) out.push(...list.splice(0, BLOCK_SIZE))
+  while (out.length < cards.length) {
+    for (const list of chapters.values()) {
+      const head = list[0]
+      if (!head) continue
+      const limit = isA1New(head) ? a1NewBlockSize : BLOCK_SIZE
+      out.push(...list.splice(0, limit))
+    }
+  }
+  return out
+}
+
+/**
+ * REQ-6205 (B5): intra-language constrained interleaving for settled due cards.
+ * Preserves urgency (lowest retrievability first) while forbidding consecutive cards from the same
+ * chapter whenever mathematically feasible (and always when >= 2 chapters remain unless one dominates).
+ */
+function interleaveTrack(cards: QueueCard[]): QueueCard[] {
+  if (cards.length <= 1) return cards
+  const buckets = new Map<string, QueueCard[]>()
+  for (const c of cards) {
+    const list = buckets.get(c.collectionId)
+    if (list) list.push(c)
+    else buckets.set(c.collectionId, [c])
+  }
+  for (const list of buckets.values()) list.sort(byRecall)
+  if (buckets.size === 1) return [...buckets.values()][0] ?? []
+
+  const out: QueueCard[] = []
+  let last: string | null = null
+  let remaining = cards.length
+  while (remaining > 0) {
+    const active: [string, QueueCard[]][] = []
+    for (const entry of buckets) if (entry[1].length > 0) active.push(entry)
+
+    const eligible = active.filter(([id]) => id !== last)
+    const pool = eligible.length > 0 ? eligible : active
+
+    // Pigeonhole guard: if one chapter holds more than half of the remaining cards, pick it now
+    // so it is never forced into consecutive duplicates at the tail.
+    const dominant = pool.filter(([, list]) => list.length * 2 > remaining)
+    const candidates = dominant.length > 0 ? dominant : pool
+    candidates.sort((a, b) => {
+      if (dominant.length > 0 && b[1].length !== a[1].length) return b[1].length - a[1].length
+      return byRecall(a[1][0] as QueueCard, b[1][0] as QueueCard)
+    })
+
+    const [chosenId, chosenList] = candidates[0] as [string, QueueCard[]]
+    out.push(chosenList.shift() as QueueCard)
+    last = chosenId
+    remaining -= 1
+  }
+  return out
+}
+
+/**
+ * REQ-6205: interleave chapters inside each language, then alternate Finnish and English in calm
+ * micro-blocks (default 7 cards) instead of jarring per-card language switching.
+ */
+function orderSettled(settled: QueueCard[], microBlockSize: number): QueueCard[] {
+  const fi = interleaveTrack(settled.filter((c) => c.track === 'fi'))
+  const en = interleaveTrack(settled.filter((c) => c.track === 'en'))
+  if (fi.length === 0) return en
+  if (en.length === 0) return fi
+
+  const [first, second] = byRecall(fi[0] as QueueCard, en[0] as QueueCard) <= 0 ? [fi, en] : [en, fi]
+  const out: QueueCard[] = []
+  let i = 0
+  let j = 0
+  while (i < first.length || j < second.length) {
+    if (i < first.length) {
+      const end = Math.min(first.length, i + microBlockSize)
+      for (; i < end; i++) out.push(first[i] as QueueCard)
+    }
+    if (j < second.length) {
+      const end = Math.min(second.length, j + microBlockSize)
+      for (; j < end; j++) out.push(second[j] as QueueCard)
+    }
+  }
   return out
 }

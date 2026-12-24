@@ -6,7 +6,7 @@
 import { eq, sql } from 'drizzle-orm'
 import { v7 as uuidv7 } from 'uuid'
 import { z } from 'zod'
-import { isBetter, MIN_USABLE, offer, trainingSet, type TrainingReview } from '../lib/srs/optimise'
+import { DEFAULT_OPTIMISER_TIMEZONE, isBetter, MIN_USABLE, offer, trainingSet, type TrainingReview } from '../lib/srs/optimise'
 import { createScheduler, DEFAULT_WEIGHTS, pick, WEIGHT_COUNT, type Scheduler } from '../lib/srs/scheduler'
 import { simulateLoad as simulate, typicalInterval } from '../lib/srs/simulate'
 import { summarise } from '../lib/srs/stage'
@@ -300,7 +300,9 @@ async function clearPendingFit(conn: repo.Conn): Promise<void> {
 export function fitWeights(db: Db, _input: unknown, now: number): Promise<Result<FitReport>> {
   return guard(async () => {
     const conn = db.orm
-    const set = trainingSet(await trainingReviews(conn))
+    const settings = await repo.readSettings(conn)
+    const timeZone = settings.timezone || DEFAULT_OPTIMISER_TIMEZONE
+    const set = trainingSet(await trainingReviews(conn), undefined, { timeZone })
     if (set.usable < MIN_USABLE)
       return fail('invalid', `Fitting needs ${MIN_USABLE} reviews of cards studied on two days or more. There are ${set.usable}.`)
     if (set.train.length === 0 || set.test.length === 0) return fail('invalid', 'There is not enough history to fit weights yet.')
@@ -334,7 +336,9 @@ export function acceptFit(db: Db, input: z.input<typeof AcceptFitInput>, now: nu
     const report = await readPendingFit(db.orm)
     if (!report || report.fitId !== fitId) return fail('not_found', 'That fit is no longer there. Fit again.')
     // Once more on everything. This takes a while, so it is done before anything is locked.
-    const set = trainingSet(await trainingReviews(db.orm), 0)
+    const settings = await repo.readSettings(db.orm)
+    const timeZone = settings.timezone || DEFAULT_OPTIMISER_TIMEZONE
+    const set = trainingSet(await trainingReviews(db.orm), 0, { timeZone })
     const result = await fitted({ cards: set.cards, train: set.train, test: [], current: null })
     if (!result) return notFitted()
     const { weights } = result

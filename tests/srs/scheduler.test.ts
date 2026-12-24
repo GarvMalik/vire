@@ -84,8 +84,20 @@ describe('scheduler', () => {
     for (const { after } of run(steps).records) expect(after.scheduledDays).toBeLessThanOrEqual(365)
   })
 
-  it('REQ-001 Good every time gives 10 minutes, 1 day, then weeks; S90 is not raw stability', () => {
-    let card = fresh()
+  it('REQ-6201 cold-start Good and Easy are bounded (no 20d or 53d jumps); S90 is not raw stability', () => {
+    const newCard = fresh()
+    const first = scheduler.preview(newCard, at(1))
+    expect(first[1].dueAt - at(1)).toBe(60_000)
+    expect(first[2].dueAt - at(1)).toBeGreaterThan(60_000)
+    expect(first[2].dueAt - at(1)).toBeLessThan(10 * 60_000)
+    expect(first[3].dueAt - at(1)).toBe(10 * 60_000)
+    // First-sight Easy must be bounded (<= 10d), never 53d.
+    expect(first[4].state).toBe(2)
+    expect(first[4].scheduledDays).toBeGreaterThanOrEqual(2)
+    expect(first[4].scheduledDays).toBeLessThanOrEqual(10)
+    expect(first[4].dueAt - at(1)).toBeLessThanOrEqual(10 * DAY_MS)
+
+    let card = newCard
     let now = at(1)
     const intervals: number[] = []
     for (let i = 0; i < 3; i++) {
@@ -94,23 +106,44 @@ describe('scheduler', () => {
       now = card.dueAt
     }
     expect(intervals[0]).toBe(10 * 60_000)
+    // Graduating Good must be bounded (<= 4d, 1d graduating step), never jumping to 10d-20d on first graduation.
     expect(intervals[1]).toBe(DAY_MS)
-    expect(intervals[2]! / DAY_MS).toBeGreaterThan(14)
+    expect(intervals[2]! / DAY_MS).toBeGreaterThan(2)
     expect(scheduler.s90(card)).not.toBeCloseTo(card.stability, 0)
     expect(scheduler.retrievability(card, card.lastReviewAt! + scheduler.s90(card) * DAY_MS)).toBeCloseTo(0.9, 3)
     expect(scheduler.s90(fresh())).toBe(0)
+  })
+
+  it('REQ-6202 fractional sub-day scheduledDays and FSRS-7 memory parameters persist without integer flooring', async () => {
+    const db = await seeded()
+    const [first] = await lightCards(db.orm)
+    const id = first!.id
+    const initial: SchedulerCard = { cardId: id, ...scheduler.newState(at(1)) }
+    const { state } = scheduler.review(initial, 3, at(1))
+    expect(state.scheduledDays).toBeCloseTo(10 / 1440, 6)
+    expect(state.scheduledDays).toBeGreaterThan(0)
+    expect(state.scheduledDays).toBeLessThan(1)
+    const set = Object.entries(pick(state)).map(
+      ([k, v]) => `${k.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`)} = ${v === null ? 'NULL' : typeof v === 'string' ? `'${v}'` : v}`,
+    )
+    await rows(db, `UPDATE cards SET ${set.join(', ')} WHERE id = '${id}'`)
+    const loaded = toCard((await getCard(db.orm, id))!)
+    expect(loaded.scheduledDays).toBeCloseTo(10 / 1440, 6)
+    expect(loaded.stability).toBeCloseTo(state.stability, 6)
+    expect(loaded.stabilityFast).toBeCloseTo(state.stabilityFast, 6)
+    expect(loaded.difficulty).toBeCloseTo(state.difficulty, 6)
   })
 })
 
 describe('stages and leeches', () => {
   const settled = { state: 2, s90: 5, successDays: 2, firstRating: 3 }
 
-  it('REQ-005 a card leaves acquisition at S90 3 with successes on 2 study days, or on a first Easy', () => {
+  it('REQ-005 REQ-6201 a card leaves acquisition at S90 3 only after successes on 2 study days', () => {
     expect(stageOf({ ...settled, state: 0 })).toBe('new')
     expect(stageOf(settled)).toBe('settled')
     expect(stageOf({ ...settled, s90: 2.9 })).toBe('acquisition')
     expect(stageOf({ ...settled, successDays: 1 })).toBe('acquisition')
-    expect(stageOf({ ...settled, successDays: 1, firstRating: 4 })).toBe('settled')
+    expect(stageOf({ ...settled, successDays: 1, firstRating: 4 })).toBe('acquisition')
   })
 
   it('REQ-007 a slip is not a successful recall', () => {
