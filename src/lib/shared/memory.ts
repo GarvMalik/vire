@@ -16,7 +16,11 @@ export type MemoryStats = {
   forecast: { day: StudyDay; count: number }[]
   /** Collections with the most lapses in the last 90 days, at most 8. `setId`: a contrast set that can be practised now. */
   weakest: { collectionId: string; kind: 'chapter' | 'deck'; title: string; track: Track; lapses: number; reviews: number; setId: string | null }[]
+  /** Study epoch summary for the Memory view (REQ-6304). */
+  epoch?: { id: number; count: number; lifetimeReviews: number; scope: 'current' | 'all' }
 }
+
+export const MemoryStatsInput = z.object({ scope: z.enum(['current', 'all']).default('current') }).optional()
 
 export const SimulateInput = z.object({ desiredRetention: z.number().min(0.75).max(0.96) })
 export type LoadSimulation = {
@@ -59,6 +63,7 @@ export const UseWeightsInput = z.object({ id: id.nullable(), moveDueDates: z.boo
 
 export interface MemoryApi {
   getMemoryStats(): Promise<Result<MemoryStats>>
+  getLifetimeMemoryStats(): Promise<Result<MemoryStats>>
   simulateLoad(args: { data: z.input<typeof SimulateInput> }): Promise<Result<LoadSimulation>>
   /** Works out every due date again with the saved retention. Only when the user asks. */
   moveDueDates(): Promise<Result<{ moved: number }>>

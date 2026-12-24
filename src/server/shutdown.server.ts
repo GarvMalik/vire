@@ -5,12 +5,21 @@
 type GateLike = { users: number; closed: Promise<void> | undefined; drained: (() => void) | undefined }
 const store = globalThis as typeof globalThis & {
   vireDb?: Promise<{ close(): Promise<void> }> | undefined
+  vireRecovery?: { close(): void } | null | undefined
   vireGate?: GateLike
   vireWatchingOutput?: boolean
 }
 
 /** Drains in-flight DB requests (bounded by `drainMs`), then checkpoints WAL and closes the client (REQ-6105). */
 export async function closeDb(drainMs = 1500): Promise<void> {
+  if (store.vireRecovery) {
+    try {
+      store.vireRecovery.close()
+    } catch {
+      // Best-effort scratch cleanup during shutdown.
+    }
+    store.vireRecovery = null
+  }
   const held = store.vireDb
   if (!held) return
   const gate = store.vireGate

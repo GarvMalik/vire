@@ -17,7 +17,9 @@ import { Devices } from './Devices'
 import { Exports } from './Exports'
 import { fieldsOf, readSettings } from './form'
 import { Import } from './Import'
+import { Profiles } from './Profiles'
 import { Retention } from './Retention'
+import { Snapshots } from './Snapshots'
 import { Weights } from './Weights'
 
 export function SettingsScreen() {
@@ -37,6 +39,7 @@ const SECTIONS = [
   ['study', 'Study'],
   ['memory-settings', 'Memory settings'],
   ['voices-section', 'Voices'],
+  ['profiles', 'Profiles'],
   ['export', 'Export'],
   ['import', 'Import'],
   ['backups', 'Backups'],
@@ -90,6 +93,9 @@ function Sections({ initial }: { initial: Settings }) {
         <Weights key={`weights ${imports}`} />
       </Section>
       <Voices />
+      <Section id="profiles" title="Profiles">
+        <Profiles onChanged={() => setImports((n) => n + 1)} />
+      </Section>
       <Section id="export" title="Export">
         <Exports />
       </Section>
@@ -97,6 +103,7 @@ function Sections({ initial }: { initial: Settings }) {
         <Import onImported={() => void imported()} />
       </Section>
       <Section id="backups" title="Backups">
+        <Snapshots version={imports} />
         <Backups version={imports} />
       </Section>
       <Section id="devices" title="Other devices">

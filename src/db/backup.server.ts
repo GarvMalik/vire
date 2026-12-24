@@ -52,14 +52,14 @@ async function isRicher(target: string, count: number): Promise<boolean> {
 }
 
 /** VACUUM INTO a temporary name, check the copy, then rename. Call with no write in progress. */
-export async function makeBackup(dir: string, what: BackupKind, now: number): Promise<string> {
+export async function makeBackup(dir: string, what: BackupKind, now: number, dbFile: string = join(dir, DB_FILE)): Promise<string> {
   const folder = backupsDir(dir)
   mkdirSync(folder, { recursive: true })
   // Left behind if the process was killed while copying. The caller holds the lock, so none is in use.
   for (const name of readdirSync(folder)) if (name.startsWith('.tmp-')) rmSync(join(folder, name), { force: true })
   const tmp = join(folder, `.tmp-${process.pid}-${stamp(now)}.db`)
   // A connection of its own: VACUUM refuses to run on one with an unfinished statement.
-  const client = connect(join(dir, DB_FILE))
+  const client = connect(dbFile)
   try {
     await client.execute({ sql: 'VACUUM INTO ?', args: [tmp] })
     const [copy, live] = [await inspect(tmp), await logStats(client)]
@@ -141,10 +141,9 @@ export function backupPath(dir: string, file: string): string {
 }
 
 /** How many reviews in the live database are not in the copy, whatever the clock said. Null if the live one cannot be read. */
-export async function reviewsNewerThan(dir: string, file: string): Promise<number | null> {
+export async function reviewsNewerThan(dir: string, file: string, liveFile: string = join(dir, DB_FILE)): Promise<number | null> {
   const source = backupPath(dir, file)
   await inspect(source)
-  const liveFile = join(dir, DB_FILE)
   if (!existsSync(liveFile)) return 0
   let live: Client | undefined
   try {

@@ -107,7 +107,7 @@ export function previewRestore(db: Db, input: z.input<typeof BackupInput>, _now:
     if (!parsed.success) return badInput()
     const found = await backupNamed(db, parsed.data.name)
     if (!found) return fail('not_found', 'That copy is not there.')
-    const newer = await reviewsNewerThan(db.dir, found.name)
+    const newer = await reviewsNewerThan(db.dir, found.name, db.dbFile)
     return newer === null ? fail('internal', 'The current database cannot be read, so newer reviews cannot be counted.') : ok({ newer })
   })
 }

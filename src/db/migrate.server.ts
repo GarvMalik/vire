@@ -11,6 +11,7 @@ import { DataError, explain, UntouchedError } from './errors.server'
 export const EXPECTED_TRIGGERS = [
   'review_logs_no_delete',
   'review_logs_no_update',
+  'review_logs_no_update_epoch',
   'review_logs_no_reinsert',
   'notes_search_insert',
   'notes_search_update',

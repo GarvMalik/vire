@@ -3,6 +3,7 @@ export type ErrorCode =
   | 'not_found'
   | 'stale_card' // changed since it was read; reload it
   | 'session_closed'
+  | 'conflict' // e.g. RECOVERY_MODE_READ_ONLY
   | 'invalid'
   | 'unavailable' // needs a key, a network or a local program that is missing
   | 'internal'

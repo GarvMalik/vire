@@ -190,6 +190,7 @@ export const ROW_SCHEMAS = {
       weights_id: id.nullable(),
       settings: jsonText(LogSettings),
       rolled_back_at: ms.nullable(),
+      epoch_id: z.number().int().min(1).default(1),
     })
     .refine(reviewedHasMemory, NO_MEMORY)
     .refine((l) => l.slip === 0 || l.rating === 2, 'is a slip that is not Hard'),
@@ -551,6 +552,13 @@ async function planVire(conn: Conn, source: string): Promise<Plan> {
         for (const name of SUPPLIED) await tx.run(sql`DELETE FROM ${sql.identifier(name)}`)
         for (const row of adding.settings) await tx.run(sql`DELETE FROM settings WHERE key = ${row.key}`)
         await tx.run(sql`DELETE FROM settings WHERE key = 'content'`)
+      }
+      // Ensure any referenced study_epochs exist before inserting imported review_logs.
+      const maxEpoch = Math.max(1, ...adding.review_logs.map((r) => Number(r.epoch_id ?? 1)))
+      for (let e = 1; e <= maxEpoch; e++) {
+        await tx.run(
+          sql`INSERT OR IGNORE INTO study_epochs (id, started_at, ended_at, reason, fsrs_version, desired_retention) VALUES (${e}, 0, ${e < maxEpoch ? 0 : null}, ${e === 1 ? 'initial' : 'imported'}, 'FSRS-7', 0.9)`,
+        )
       }
       await insertAll(tx, adding)
       const inserted: ImportedIds = {

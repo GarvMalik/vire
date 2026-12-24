@@ -203,24 +203,38 @@ export async function updateNote(conn: Conn, noteId: string, change: { lemma: st
 
 // ---- reviews ----
 
+/** The active study epoch id (latest open row in `study_epochs`, fallback 1). */
+export async function activeEpochId(conn: Conn): Promise<number> {
+  const row = await conn
+    .select({ id: t.studyEpochs.id })
+    .from(t.studyEpochs)
+    .where(isNull(t.studyEpochs.endedAt))
+    .orderBy(desc(t.studyEpochs.id))
+    .limit(1)
+    .get()
+  return row?.id ?? 1
+}
+
 export async function logByAttempt(conn: Conn, attemptId: string): Promise<LogRow | undefined> {
   return conn.select().from(t.reviewLogs).where(eq(t.reviewLogs.attemptId, attemptId)).get()
 }
 
-/** Cards graded on a study day, from rows that are not rolled back. */
+/** Cards graded on a study day in the active epoch, from rows that are not rolled back. */
 export async function gradedOn(conn: Conn, studyDay: string): Promise<{ cardId: string; noteId: string }[]> {
+  const epochId = await activeEpochId(conn)
   return conn.all(sql`
     SELECT DISTINCT l.card_id AS cardId, c.note_id AS noteId
     FROM review_logs l JOIN cards c ON c.id = l.card_id
-    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL
+    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.epoch_id = ${epochId}
   `)
 }
 
 export async function newIntroducedOn(conn: Conn, studyDay: string): Promise<Record<Track, number>> {
+  const epochId = await activeEpochId(conn)
   const rows = await conn.all<{ track: Track; n: number }>(sql`
     SELECT n.track, count(DISTINCT l.card_id) AS n
     FROM review_logs l JOIN cards c ON c.id = l.card_id JOIN notes n ON n.id = c.note_id
-    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.state = 0
+    WHERE l.study_day = ${studyDay} AND l.rolled_back_at IS NULL AND l.state = 0 AND l.epoch_id = ${epochId}
     GROUP BY n.track
   `)
   const out = { fi: 0, en: 0 }
@@ -228,12 +242,13 @@ export async function newIntroducedOn(conn: Conn, studyDay: string): Promise<Rec
   return out
 }
 
-/** Average cards reviewed on the days with any reviews, from `since` up to but not including `before`. */
+/** Average cards reviewed on the days with any reviews in the active epoch, from `since` up to `before`. */
 export async function usualDailyLoad(conn: Conn, since: string, before: string): Promise<number> {
+  const epochId = await activeEpochId(conn)
   const row = await conn.get<{ load: number | null }>(sql`
     SELECT avg(n) AS load FROM (
       SELECT count(DISTINCT card_id) AS n FROM review_logs
-      WHERE study_day >= ${since} AND study_day < ${before} AND rolled_back_at IS NULL
+      WHERE study_day >= ${since} AND study_day < ${before} AND rolled_back_at IS NULL AND epoch_id = ${epochId}
       GROUP BY study_day
     )
   `)
@@ -241,10 +256,11 @@ export async function usualDailyLoad(conn: Conn, since: string, before: string):
 }
 
 export async function recentDurations(conn: Conn): Promise<number[]> {
+  const epochId = await activeEpochId(conn)
   const rows = await conn
     .select({ ms: t.reviewLogs.durationMs })
     .from(t.reviewLogs)
-    .where(and(isNull(t.reviewLogs.rolledBackAt), sql`${t.reviewLogs.durationMs} > 0`))
+    .where(and(eq(t.reviewLogs.epochId, epochId), isNull(t.reviewLogs.rolledBackAt), sql`${t.reviewLogs.durationMs} > 0`))
     .orderBy(desc(t.reviewLogs.reviewedAt))
     .limit(200)
   return rows.map((r) => r.ms)
@@ -256,12 +272,13 @@ export async function recentDurations(conn: Conn): Promise<number[]> {
  */
 const saved = sql`${t.reviewLogs}.rowid`
 
-/** The card's reviews that are not rolled back, oldest first. */
+/** The card's active-epoch reviews that are not rolled back, oldest first. */
 export async function cardHistory(conn: Conn, cardId: string): Promise<LogRow[]> {
+  const epochId = await activeEpochId(conn)
   return conn
     .select()
     .from(t.reviewLogs)
-    .where(and(eq(t.reviewLogs.cardId, cardId), isNull(t.reviewLogs.rolledBackAt)))
+    .where(and(eq(t.reviewLogs.cardId, cardId), eq(t.reviewLogs.epochId, epochId), isNull(t.reviewLogs.rolledBackAt)))
     .orderBy(saved)
 }
 
@@ -308,6 +325,7 @@ export async function saveReview(conn: Conn, scheduler: Scheduler, input: NewRev
       state = { ...state, ...disperseSiblingDueAt(state.dueAt, state.scheduledDays, siblingDays, input.settings.maximumIntervalDays) }
     }
   }
+  const epochId = await activeEpochId(conn)
   await conn.insert(t.reviewLogs).values({
     id: uuidv7(),
     cardId: card.id,
@@ -324,6 +342,7 @@ export async function saveReview(conn: Conn, scheduler: Scheduler, input: NewRev
     answerText: input.answerText,
     weightsId: input.weightsId,
     settings: writeJson(LogSettings, input.settings),
+    epochId,
   })
   const misses = card.misses + (isMiss(card.state, grade, slip) ? 1 : 0)
   const leech = card.leechAt === null && isLeech({ misses, reformulatedAt: card.reformulatedAt, s90: scheduler.s90(state) })
@@ -396,10 +415,11 @@ export async function undoReview(conn: Conn, scheduler: Scheduler, card: CardRow
 }
 
 export async function newestCardLog(conn: Conn, cardId: string): Promise<string | undefined> {
+  const epochId = await activeEpochId(conn)
   const row = await conn
     .select({ id: t.reviewLogs.id })
     .from(t.reviewLogs)
-    .where(and(eq(t.reviewLogs.cardId, cardId), isNull(t.reviewLogs.rolledBackAt)))
+    .where(and(eq(t.reviewLogs.cardId, cardId), eq(t.reviewLogs.epochId, epochId), isNull(t.reviewLogs.rolledBackAt)))
     .orderBy(desc(saved))
     .limit(1)
     .get()
@@ -514,12 +534,13 @@ export async function drilledSets(conn: Conn): Promise<Set<string>> {
   return new Set(rows.map((r) => r.id))
 }
 
-/** The session of the card's newest grade that is not rolled back. */
+/** The session of the card's newest grade in the active epoch that is not rolled back. */
 export async function newestCardSession(conn: Conn, cardId: string): Promise<string | null> {
+  const epochId = await activeEpochId(conn)
   const row = await conn
     .select({ id: t.reviewLogs.sessionId })
     .from(t.reviewLogs)
-    .where(and(eq(t.reviewLogs.cardId, cardId), isNull(t.reviewLogs.rolledBackAt)))
+    .where(and(eq(t.reviewLogs.cardId, cardId), eq(t.reviewLogs.epochId, epochId), isNull(t.reviewLogs.rolledBackAt)))
     .orderBy(desc(saved))
     .limit(1)
     .get()

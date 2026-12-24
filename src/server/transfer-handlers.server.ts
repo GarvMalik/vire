@@ -26,7 +26,7 @@ export const restoreBackup = handle('restoreBackup', RestoreInput, ({ name, newe
   withDbAlone(async (db, now) => {
     const found = await transfer.backupNamed(db, name)
     if (!found) return fail('not_found', 'That copy is not there.')
-    const have = await reviewsNewerThan(db.dir, found.name)
+    const have = await reviewsNewerThan(db.dir, found.name, db.dbFile)
     if (have === null) return fail('internal', 'The current database cannot be read. Stop Vire and restore from the command line.')
     if (have !== newer) return fail('invalid', `There are now ${have} reviews newer than that copy, not ${newer}. Nothing was restored.`)
     try {

@@ -11,6 +11,9 @@ import { unchecked } from './server-fn.server'
 export const getMemoryStats = createServerFn({ method: 'GET' })
   .handler(handlers.getMemoryStats)
 
+export const getLifetimeMemoryStats = createServerFn({ method: 'GET' })
+  .handler(handlers.getLifetimeMemoryStats)
+
 export const getOptimiser = createServerFn({ method: 'GET' })
   .handler(handlers.getOptimiser)
 

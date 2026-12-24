@@ -366,11 +366,16 @@ describe('a Phase 2 database', () => {
         table.map((row) => Object.fromEntries(Object.keys(row).map((k) => [k, now.find((n) => n.id === row.id)?.[k]])))
       expect(only(before.cards, await kept('SELECT * FROM cards'))).toEqual(before.cards)
       expect(only(before.notes, await kept('SELECT * FROM notes'))).toEqual(before.notes)
-      expect(await kept('SELECT * FROM review_logs ORDER BY rowid')).toEqual(before.logs)
+      const afterLogs = await kept('SELECT * FROM review_logs ORDER BY rowid')
+      expect(afterLogs).toHaveLength(before.logs.length)
+      expect(only(before.logs, afterLogs)).toEqual(before.logs)
+      expect(afterLogs.every((l) => l.epoch_id === 1)).toBe(true)
       expect(only(before.sessions, await kept('SELECT * FROM sessions'))).toEqual(before.sessions)
       // 0003 adds one column to sessions, empty in every old row, and rebuilds nothing.
       expect(await kept('SELECT DISTINCT confusion_set_id FROM sessions')).toEqual([{ confusion_set_id: null }])
-      expect(await kept("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name")).toEqual(before.triggers)
+      const afterTriggers = await kept("SELECT name, sql FROM sqlite_master WHERE type = 'trigger' ORDER BY name")
+      for (const prev of before.triggers) expect(afterTriggers).toContainEqual(prev)
+      expect(afterTriggers.some((tr) => tr.name === 'review_logs_no_update_epoch')).toBe(true)
 
       const list = unwrap(await library.listCollections(db, null, at(1, 12)))
       expect(list.filter((c) => c.started).map((c) => c.title)).toContain('Mine')

@@ -47,7 +47,7 @@ export const StoredWeights = z.array(z.number()).length(WEIGHT_COUNT)
 
 // ---- statistics ----
 
-async function calibrationOutcomes(conn: repo.Conn): Promise<Outcome[]> {
+async function calibrationOutcomes(conn: repo.Conn, epochId: number | null): Promise<Outcome[]> {
   // The first review of each card on each study day, if the card was in the review state then.
   type Row = Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty' | 'lastReviewAt'> & {
     rating: number
@@ -55,11 +55,12 @@ async function calibrationOutcomes(conn: repo.Conn): Promise<Outcome[]> {
     reviewedAt: number
     weightsId: string | null
   }
+  const epochFilter = epochId === null ? sql`` : sql`AND epoch_id = ${epochId}`
   const rows = await repo.packed<Row>(
     conn,
     sql`SELECT json_group_array(json_array(state, stability, stability_fast, difficulty, last_review_at, rating, slip, reviewed_at, weights_id)) AS rows
         FROM review_logs
-        WHERE rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id, study_day)
+        WHERE rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL ${epochFilter} GROUP BY card_id, study_day)
           AND state = 2`,
     ['state', 'stability', 'stabilityFast', 'difficulty', 'lastReviewAt', 'rating', 'slip', 'reviewedAt', 'weightsId'],
   )
@@ -79,7 +80,8 @@ async function calibrationOutcomes(conn: repo.Conn): Promise<Outcome[]> {
   })
 }
 
-async function weakestCollections(conn: repo.Conn, now: number): Promise<MemoryStats['weakest']> {
+async function weakestCollections(conn: repo.Conn, now: number, epochId: number | null): Promise<MemoryStats['weakest']> {
+  const epochFilter = epochId === null ? sql`` : sql`AND l.epoch_id = ${epochId}`
   const rows = await conn.all<{ collectionId: string; kind: 'chapter' | 'deck'; title: string; track: Track; lapses: number; reviews: number }>(sql`
     SELECT col.id AS collectionId, col.kind, col.title, col.track,
            sum(l.state = 2 AND l.rating = 1) AS lapses, count(*) AS reviews
@@ -87,7 +89,7 @@ async function weakestCollections(conn: repo.Conn, now: number): Promise<MemoryS
     JOIN cards c ON c.id = l.card_id
     JOIN collection_notes cn ON cn.note_id = c.note_id
     JOIN collections col ON col.id = cn.collection_id
-    WHERE l.rolled_back_at IS NULL AND l.reviewed_at > ${now - LAPSE_DAYS * DAY_MS}
+    WHERE l.rolled_back_at IS NULL ${epochFilter} AND l.reviewed_at > ${now - LAPSE_DAYS * DAY_MS}
     GROUP BY col.id
     HAVING sum(l.state = 2 AND l.rating = 1) > 0
     ORDER BY lapses DESC, reviews, col.title, col.id
@@ -98,10 +100,14 @@ async function weakestCollections(conn: repo.Conn, now: number): Promise<MemoryS
   return rows.map((r) => ({ ...r, setId: offers.find((o) => o.chapterIds.includes(r.collectionId))?.setId ?? null }))
 }
 
-export function getMemoryStats(db: Db, _input: unknown, now: number): Promise<Result<MemoryStats>> {
+export function getMemoryStats(db: Db, input: unknown, now: number): Promise<Result<MemoryStats>> {
   return guard(async () => {
+    const scope: 'current' | 'all' =
+      typeof input === 'object' && input !== null && (input as { scope?: unknown }).scope === 'all' ? 'all' : 'current'
     const conn = db.orm
     const { scheduler } = await schedulerFor(conn)
+    const activeEpoch = await repo.activeEpochId(conn)
+    const epochFilter = scope === 'all' ? null : activeEpoch
     const cards = await repo.packed<Pick<SchedulerState, 'state' | 'stability' | 'stabilityFast' | 'difficulty' | 'dueAt'> & { track: Track }>(
       conn,
       sql`SELECT json_group_array(json_array(n.track, c.state, c.stability, c.stability_fast, c.difficulty, c.due_at)) AS rows
@@ -110,13 +116,19 @@ export function getMemoryStats(db: Db, _input: unknown, now: number): Promise<Re
       ['track', 'state', 'stability', 'stabilityFast', 'difficulty', 'dueAt'],
     )
     const rest = { scheduleStatus: 'review', lastReviewAt: null, reps: 0, lapses: 0, scheduledDays: 0, learningStep: 0 }
-    const count = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL`)
+    const count =
+      epochFilter === null
+        ? await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL`)
+        : await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${epochFilter}`)
+    const lifetime = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL`)
+    const epochCount = await conn.get<{ n: number }>(sql`SELECT count(*) AS n FROM study_epochs`)
     return ok({
       reviews: count?.n ?? 0,
-      calibration: calibration(await calibrationOutcomes(conn)),
+      calibration: calibration(await calibrationOutcomes(conn, epochFilter)),
       s90: s90Histogram(cards.map((c) => ({ track: c.track, s90: scheduler.s90({ ...rest, ...c }) }))),
       forecast: forecast(cards.map((c) => c.dueAt), now),
-      weakest: await weakestCollections(conn, now),
+      weakest: await weakestCollections(conn, now, epochFilter),
+      epoch: { id: activeEpoch, count: epochCount?.n ?? 1, lifetimeReviews: lifetime?.n ?? 0, scope },
     })
   })
 }
@@ -167,19 +179,20 @@ export function simulateLoad(db: Db, input: z.input<typeof SimulateInput>, now: 
  */
 export async function replayCards(conn: repo.Conn, moveDueDates: boolean, only?: readonly string[]): Promise<number> {
   const { scheduler } = await schedulerFor(conn)
+  const epochId = await repo.activeEpochId(conn)
   const chosen = only === undefined ? sql`` : sql`AND l.card_id IN (SELECT value FROM json_each(${JSON.stringify(only)}))`
   type Row = { cardId: string; rating: number; slip: number; reviewedAt: number; studyDay: string; dueAt: number }
   const rows = await repo.packed<Row>(
     conn,
     sql`SELECT json_group_array(json_array(l.card_id, l.rating, l.slip, l.reviewed_at, l.study_day, c.due_at) ORDER BY l.card_id, l.rowid) AS rows
-        FROM review_logs l JOIN cards c ON c.id = l.card_id WHERE l.rolled_back_at IS NULL ${chosen}`,
+        FROM review_logs l JOIN cards c ON c.id = l.card_id WHERE l.rolled_back_at IS NULL AND l.epoch_id = ${epochId} ${chosen}`,
     ['cardId', 'rating', 'slip', 'reviewedAt', 'studyDay', 'dueAt'],
   )
-  // Where each card started, read exactly, because it goes into what is written back.
+  // Where each card started in this epoch, read exactly, because it goes into what is written back.
   const firsts = await conn
     .select()
     .from(t.reviewLogs)
-    .where(sql`${t.reviewLogs}.rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id)`)
+    .where(sql`${t.reviewLogs}.rowid IN (SELECT min(rowid) FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${epochId} GROUP BY card_id)`)
   const initial = new Map(firsts.map((l) => [l.cardId, pick(l as SchedulerState)]))
 
   let moved = 0
@@ -215,19 +228,21 @@ export function moveDueDates(db: Db, _input: unknown, now: number): Promise<Resu
 // ---- personal weights ----
 
 async function trainingReviews(conn: repo.Conn): Promise<TrainingReview[]> {
+  const epochId = await repo.activeEpochId(conn)
   return repo.packed<TrainingReview>(
     conn,
-    sql`SELECT json_group_array(json_array(card_id, rating, reviewed_at, study_day, state) ORDER BY card_id, rowid) AS rows
-        FROM review_logs WHERE rolled_back_at IS NULL`,
-    ['cardId', 'rating', 'reviewedAt', 'studyDay', 'state'],
+    sql`SELECT json_group_array(json_array(card_id, rating, reviewed_at, study_day, state, epoch_id) ORDER BY card_id, rowid) AS rows
+        FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${epochId}`,
+    ['cardId', 'rating', 'reviewedAt', 'studyDay', 'state', 'epochId'],
   )
 }
 
-/** Usable reviews as REQ-013 defines them. */
+/** Usable reviews as REQ-013 defines them, scoped to the active epoch. */
 async function usableReviews(conn: repo.Conn): Promise<number> {
+  const epochId = await repo.activeEpochId(conn)
   const row = await conn.get<{ n: number }>(sql`
     SELECT coalesce(sum(n), 0) AS n FROM (
-      SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL GROUP BY card_id HAVING count(DISTINCT study_day) >= 2
+      SELECT count(*) AS n FROM review_logs WHERE rolled_back_at IS NULL AND epoch_id = ${epochId} GROUP BY card_id HAVING count(DISTINCT study_day) >= 2
     )
   `)
   return row?.n ?? 0

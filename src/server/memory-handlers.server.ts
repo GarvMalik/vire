@@ -11,6 +11,7 @@ import { withDb } from './db.server'
 import { handle, handleNoInput } from './server-fn.server'
 
 export const getMemoryStats = handleNoInput('getMemoryStats', () => withDb((db, now) => memory.getMemoryStats(db, null, now)))
+export const getLifetimeMemoryStats = handleNoInput('getLifetimeMemoryStats', () => withDb((db, now) => memory.getMemoryStats(db, { scope: 'all' }, now)))
 export const moveDueDates = handleNoInput('moveDueDates', () => withDb((db, now) => memory.moveDueDates(db, null, now)))
 export const getOptimiser = handleNoInput('getOptimiser', () => withDb((db, now) => memory.getOptimiser(db, null, now)))
 export const fitWeights = handleNoInput('fitWeights', () => withDb((db, now) => memory.fitWeights(db, null, now)))

@@ -9,10 +9,47 @@
  * `Result` failure and not as a thrown error.
  */
 import type { z } from 'zod'
+import { RecoveryReadOnlyError } from '~/db/recovery.server'
 import { fail, type Result } from '~/lib/shared/result'
+import { isRecoveryActive } from './db.server'
 import { placeOf } from './quiet-log.server'
 
 export const unchecked = <S extends z.ZodType>(input: z.input<S>): z.input<S> => input
+
+/** Server functions permitted while Recovery Mode read-only preview is active (REQ-6306). */
+const RECOVERY_ALLOWED_FNS = new Set([
+  'getToday',
+  'getSession',
+  'getSettings',
+  'listCollections',
+  'getChapter',
+  'getNote',
+  'listDoubtful',
+  'listConfusionSets',
+  'listOpen',
+  'listNotes',
+  'getMemoryStats',
+  'getLifetimeMemoryStats',
+  'getOptimiser',
+  'listLeeches',
+  'listSuspended',
+  'listBackups',
+  'listImportBatches',
+  'getAccess',
+  'listProfiles',
+  'listSnapshots',
+  'getRecoveryState',
+  'exitRecovery',
+  'promoteSnapshot',
+  'speak',
+])
+
+export function recoveryReadOnlyResponse(message = 'Recovery preview is read-only. Exit preview or promote this snapshot to make changes.'): Response {
+  return new Response(JSON.stringify({ ok: false, error: { code: 'RECOVERY_MODE_READ_ONLY', message } }), {
+    status: 409,
+    headers: { 'content-type': 'application/json; charset=utf-8' },
+  })
+}
 
 const safe = (value: unknown, pattern: RegExp, otherwise: string) =>
   typeof value === 'string' && pattern.test(value) ? value : otherwise
@@ -24,9 +61,14 @@ function log(fn: string, error: unknown, code: string) {
 }
 
 async function settle<T>(fn: string, run: () => Result<T> | Promise<Result<T>>): Promise<Result<T>> {
+  if (isRecoveryActive() && !RECOVERY_ALLOWED_FNS.has(fn)) {
+    throw recoveryReadOnlyResponse()
+  }
   try {
     return await run()
   } catch (error) {
+    if (error instanceof RecoveryReadOnlyError) throw recoveryReadOnlyResponse(error.message)
+    if (error instanceof Response) throw error
     // Database and system errors carry codes such as SQLITE_BUSY or ENOENT.
     log(fn, error, safe((error as { code?: unknown } | null)?.code, /^[A-Z][A-Z0-9_]{1,63}$/, 'internal'))
     return fail('internal', 'The server could not do that. Try again.')

@@ -1,6 +1,6 @@
 /** Opening the database: one folder, one instance, one write queue, checked before use. */
-import { existsSync, rmSync, statSync } from 'node:fs'
-import { join } from 'node:path'
+import { existsSync, mkdirSync, rmSync, statSync } from 'node:fs'
+import { dirname, join } from 'node:path'
 import type { Client } from '@libsql/client'
 import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
 import { backupPath, DB_FILE, hasCopies, hasDailyBackup, makeBackup, newestCopy, recoverRestore, restoreFiles, type BackupKind } from './backup.server'
@@ -9,6 +9,7 @@ import { modeFromEnv, resolveDataDir, type Mode } from './datadir.server'
 import { DataError, explain, restoreCommands, UntouchedError } from './errors.server'
 import { acquireLock } from './lock.server'
 import { configureConnection, connect, migrateAndCheck, migrationsFolder, pendingMigrations, rehearseMigration } from './migrate.server'
+import { DEFAULT_PROFILE_ID, PROFILES_FILE, reapSupersededGenerations, resolveActiveProfile, resolveProfileDbPath } from './profiles.server'
 
 export { DataError }
 
@@ -26,11 +27,23 @@ const isDamage = (error: unknown): boolean =>
   error instanceof Error && /SQLITE_(CORRUPT|NOTADB)/.test(`${(error as { code?: string }).code ?? ''} ${error.message}`)
 
 /** `contentDir` overrides the folder of supplied content, as VIRE_CONTENT_DIR does. */
-export type OpenOptions = { mode?: Mode; dir?: string; now?: number; contentDir?: string }
+export type OpenOptions = {
+  mode?: Mode
+  dir?: string
+  now?: number
+  contentDir?: string
+  profileId?: string
+  file?: string
+  seeded?: boolean
+}
 
 export type Db = {
   readonly mode: Mode
   readonly dir: string
+  readonly profileId: string
+  readonly dbFile: string
+  readonly seeded: boolean
+  readonly readOnly?: boolean
   readonly client: Client
   readonly orm: LibSQLDatabase
   /** Set if supplied content sync failed at startup so the interface can warn the learner (B7). */
@@ -54,33 +67,41 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   const release = acquireLock(dir)
   const folder = migrationsFolder()
 
-  const start = async (): Promise<Client> => {
+  const start = async (): Promise<{ client: Client; profileId: string; dbFile: string; seeded: boolean }> => {
     recoverRestore(dir)
     cleanScratch(dir)
-    const file = join(dir, DB_FILE)
-    const existed = existsSync(file) && statSync(file).size > 0
+    const hasProfiles = existsSync(join(dir, PROFILES_FILE))
+    const active = hasProfiles ? resolveActiveProfile(dir) : null
+    const profileId = options.profileId ?? active?.id ?? DEFAULT_PROFILE_ID
+    const dbFile = options.file ?? (active ? resolveProfileDbPath(dir, active) : join(dir, DB_FILE))
+    const seeded = options.seeded ?? active?.seeded ?? true
+    mkdirSync(dirname(dbFile), { recursive: true })
+    if (hasProfiles) reapSupersededGenerations(dir)
+
+    const isLegacyRoot = dbFile === join(dir, DB_FILE)
+    const existed = existsSync(dbFile) && statSync(dbFile).size > 0
     const missing = `There is no database in ${dir}, but there are copies of one. Vire will not start empty.`
     // Before connecting, which would create the file.
-    if (!existed && hasCopies(dir)) throw await withAdvice(missing, dir, mode)
+    if (isLegacyRoot && !existed && hasCopies(dir)) throw await withAdvice(missing, dir, mode)
     const damaged = `The database in ${dir} is damaged.`
     let client: Client | undefined
     try {
-      client = connect(file)
+      client = connect(dbFile)
       if (existed) {
         const check = (await client.execute('PRAGMA quick_check')).rows
         if (check.length !== 1 || check[0]?.quick_check !== 'ok') throw await withAdvice(damaged, dir, mode)
       }
       const { pending, hasData } = await pendingMigrations(client, folder)
-      if (!hasData && hasCopies(dir)) throw new DataError(missing)
+      if (isLegacyRoot && !hasData && hasCopies(dir)) throw new DataError(missing)
       await configureConnection(client)
       if (pending > 0 && hasData) {
         await rehearseMigration(client, dir, folder)
-        await makeBackup(dir, { kind: 'change', reason: 'migration' }, now)
+        await makeBackup(dir, { kind: 'change', reason: 'migration' }, now, dbFile)
       }
       await migrateAndCheck(client, folder)
-      if (!hasDailyBackup(dir, now)) await makeBackup(dir, { kind: 'daily' }, now)
-      await makeBackup(dir, { kind: 'start' }, now)
-      return client
+      if (!hasDailyBackup(dir, now)) await makeBackup(dir, { kind: 'daily' }, now, dbFile)
+      await makeBackup(dir, { kind: 'start' }, now, dbFile)
+      return { client, profileId, dbFile, seeded }
     } catch (caught) {
       client?.close()
       const error = explain(caught)
@@ -92,13 +113,15 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
     }
   }
 
-  let client: Client
+  let opened: { client: Client; profileId: string; dbFile: string; seeded: boolean }
   try {
-    client = await start()
+    opened = await start()
   } catch (error) {
     release()
     throw error
   }
+  let { client } = opened
+  const { profileId, dbFile, seeded } = opened
   let orm = drizzle(client)
   let tail: Promise<unknown> = Promise.resolve()
   let closed = false
@@ -106,7 +129,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   let unsaved = false
 
   const copy = async (what: BackupKind, at: number): Promise<string> => {
-    const path = await makeBackup(dir, what, at)
+    const path = await makeBackup(dir, what, at, dbFile)
     unsaved = false
     return path
   }
@@ -127,6 +150,9 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
   const db: Db = {
     mode,
     dir,
+    profileId,
+    dbFile,
+    seeded,
     get client() {
       return client
     },
@@ -159,7 +185,7 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
         try {
           await restoreFiles(dir, source, folder, at)
         } finally {
-          client = connect(join(dir, DB_FILE))
+          client = connect(dbFile)
           await configureConnection(client)
           orm = drizzle(client)
           unsaved = true
@@ -168,15 +194,17 @@ export async function openDatabase(options: OpenOptions = {}): Promise<Db> {
     close: (at = Date.now()) => (closing ??= shut(at)),
   }
 
-  try {
-    const report = await syncContent(db, now, options.contentDir)
-    if (report.status === 'failed' || report.broken.length > 0) {
-      contentSyncWarning = 'Some supplied course content could not be loaded at startup. Your existing study data is safe.'
+  if (seeded) {
+    try {
+      const report = await syncContent(db, now, options.contentDir)
+      if (report.status === 'failed' || report.broken.length > 0) {
+        contentSyncWarning = 'Some supplied course content could not be loaded at startup. Your existing study data is safe.'
+      }
+    } catch (error) {
+      // The sync is one transaction, so nothing is half done. Studying what is there beats not starting.
+      console.error('content: the supplied content could not be loaded:', error instanceof Error ? error.name : 'unknown error')
+      contentSyncWarning = 'Supplied course updates could not be loaded at startup. Your existing study data is safe.'
     }
-  } catch (error) {
-    // The sync is one transaction, so nothing is half done. Studying what is there beats not starting.
-    console.error('content: the supplied content could not be loaded:', error instanceof Error ? error.name : 'unknown error')
-    contentSyncWarning = 'Supplied course updates could not be loaded at startup. Your existing study data is safe.'
   }
   return db
 

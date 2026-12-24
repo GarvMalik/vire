@@ -13,6 +13,7 @@ import { studyApi } from '../study-client'
 import { applyTheme, followSystemTheme, toggleRail } from '../theme'
 import { BUTTON, Button } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
+import { RecoveryBanner, RecoveryProvider } from './RecoveryBanner'
 import { ApplySettings, HelpContext, SettingsContext } from './settings'
 
 /** A language has no picture of its own that is clear, so Finnish gets its two letters. */
@@ -62,11 +63,13 @@ export function AppShell({ children }: { children: ReactNode }) {
       }}
     >
       <HelpContext.Provider value={() => setHelp(true)}>
-        <KeyboardProvider singleKeys={settings.singleKeyShortcuts}>
-          <Frame onHelp={() => setHelp(true)}>{children}</Frame>
-          {help && <ShortcutsDialog singleKeys={settings.singleKeyShortcuts} onClose={() => setHelp(false)} />}
-          {signIn && <SignInDialog />}
-        </KeyboardProvider>
+        <RecoveryProvider>
+          <KeyboardProvider singleKeys={settings.singleKeyShortcuts}>
+            <Frame onHelp={() => setHelp(true)}>{children}</Frame>
+            {help && <ShortcutsDialog singleKeys={settings.singleKeyShortcuts} onClose={() => setHelp(false)} />}
+            {signIn && <SignInDialog />}
+          </KeyboardProvider>
+        </RecoveryProvider>
       </HelpContext.Provider>
      </ApplySettings.Provider>
     </SettingsContext.Provider>
@@ -168,6 +171,7 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
       </nav>
 
       <div className="flex min-w-0 flex-1 flex-col">
+        <RecoveryBanner />
         {!reviewing && (
           <header className="flex flex-wrap items-center justify-between border-b border-border px-5 py-2 lg:hidden">
             <span className="type-heading">Vire</span>

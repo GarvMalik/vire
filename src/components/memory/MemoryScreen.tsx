@@ -6,7 +6,7 @@ import { BringBack } from '../BringBack'
 import { memoryApi } from '../memory-client'
 import { Forms } from '../review/Forms'
 import { Page } from '../shell/Page'
-import { BUTTON } from '../ui/Button'
+import { BUTTON, Button } from '../ui/Button'
 import { NoteLink } from '../words/NoteList'
 import { leaveAt } from '../words/WordsScreen'
 import { Failed } from '../ui/Failed'
@@ -19,7 +19,8 @@ import { binTick, calibrationFigure, count, forecastFigure, plural, s90Figure, w
 const LINK = 'inline-flex min-h-target items-center type-ui underline underline-offset-4'
 
 export function MemoryScreen() {
-  const { state, retry } = useLoad('memory', () => memoryApi.getMemoryStats())
+  const [scope, setScope] = useState<'current' | 'all'>('current')
+  const { state, retry } = useLoad(`memory ${scope}`, () => (scope === 'all' ? memoryApi.getLifetimeMemoryStats() : memoryApi.getMemoryStats()))
   return (
     <Page
       title="Memory"
@@ -31,7 +32,28 @@ export function MemoryScreen() {
     >
       {state.status === 'loading' && <Skeleton />}
       {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
-      {state.status === 'ready' && <Figures stats={state.data} />}
+      {state.status === 'ready' && (
+        <>
+          {state.data.epoch && state.data.epoch.count > 1 && (
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-4 border-b border-border pb-4">
+              <p className="type-data text-ink-muted">
+                {scope === 'current'
+                  ? `Showing Epoch ${state.data.epoch.id} (${plural(state.data.reviews, 'review')}; ${plural(state.data.epoch.lifetimeReviews, 'lifetime review')}).`
+                  : `Showing all ${state.data.epoch.count} epochs (${plural(state.data.epoch.lifetimeReviews, 'lifetime review')}).`}
+              </p>
+              <div className="flex gap-3">
+                <Button variant={scope === 'current' ? 'primary' : 'secondary'} onClick={() => setScope('current')}>
+                  Current epoch
+                </Button>
+                <Button variant={scope === 'all' ? 'primary' : 'secondary'} onClick={() => setScope('all')}>
+                  All epochs (lifetime)
+                </Button>
+              </div>
+            </div>
+          )}
+          <Figures stats={state.data} />
+        </>
+      )}
     </Page>
   )
 }

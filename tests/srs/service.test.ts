@@ -104,7 +104,7 @@ describe('study service', () => {
     expect(await cardRow(db, id)).toEqual(before)
 
     const again = await grade(db, unwrap(await service.getSession(db, { sessionId: view.sessionId }, at(1))), 3, at(1))
-    await rows(db, `INSERT INTO review_logs SELECT 'z', card_id, NULL, 'z', rating, slip, state, schedule_status, stability, stability_fast, difficulty, due_at, last_review_at, reps, lapses, scheduled_days, learning_step, misses, leech_at, reviewed_at + 1, study_day, duration_ms, answer_text, weights_id, settings, NULL FROM review_logs WHERE card_id = '${id}' AND rolled_back_at IS NULL`)
+    await rows(db, `INSERT INTO review_logs SELECT 'z', card_id, NULL, 'z', rating, slip, state, schedule_status, stability, stability_fast, difficulty, due_at, last_review_at, reps, lapses, scheduled_days, learning_step, misses, leech_at, reviewed_at + 1, study_day, duration_ms, answer_text, weights_id, settings, NULL, epoch_id FROM review_logs WHERE card_id = '${id}' AND rolled_back_at IS NULL`)
     expect(await undo(db, again, at(1))).toMatchObject({ error: { code: 'stale_card' } })
   })
 

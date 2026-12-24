@@ -171,6 +171,18 @@ export const weightSets = sqliteTable(
   ],
 )
 
+/** Study epochs for non-destructive Memory-Only Resets (REQ-6304). */
+export const studyEpochs = sqliteTable('study_epochs', {
+  id: integer('id').primaryKey({ autoIncrement: true }),
+  startedAt: integer('started_at').notNull(),
+  endedAt: integer('ended_at'),
+  reason: text('reason').notNull(),
+  preResetSnapshotId: text('pre_reset_snapshot_id'),
+  fsrsVersion: text('fsrs_version').notNull().default('FSRS-7'),
+  fsrsWeightsJson: text('fsrs_weights_json'),
+  desiredRetention: real('desired_retention').notNull(),
+})
+
 /** Append-only: triggers refuse everything but setting or clearing `rolled_back_at`. */
 export const reviewLogs = sqliteTable(
   'review_logs',
@@ -202,6 +214,7 @@ export const reviewLogs = sqliteTable(
     weightsId: text('weights_id').references(() => weightSets.id),
     settings: text('settings').notNull(),
     rolledBackAt: integer('rolled_back_at'),
+    epochId: integer('epoch_id').notNull().default(1).references(() => studyEpochs.id),
   },
   (t) => [
     uniqueIndex('review_logs_attempt').on(t.attemptId),
@@ -209,6 +222,7 @@ export const reviewLogs = sqliteTable(
     index('review_logs_day').on(t.studyDay, t.rolledBackAt, t.cardId),
     index('review_logs_session').on(t.sessionId, t.reviewedAt),
     index('review_logs_time').on(t.reviewedAt),
+    index('review_logs_epoch').on(t.epochId, t.reviewedAt),
     check('review_logs_rating', sql`${t.rating} IN (1, 2, 3, 4)`),
     check('review_logs_slip', sql`${t.slip} IN (0, 1) AND (${t.slip} = 0 OR ${t.rating} = 2)`),
     check('review_logs_state', sql`${t.state} IN (0, 1, 2, 3)`),

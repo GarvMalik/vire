@@ -2,12 +2,10 @@
  * Export (REQ-014). Each export reads from one transaction on a connection of its own, so that it is
  * consistent and studying goes on meanwhile. It holds no keys and no file paths.
  */
-import { join } from 'node:path'
 import type { Transaction } from '@libsql/client'
 import { getTableColumns, getTableName, type Column } from 'drizzle-orm'
 import { CardAnswer, CardPrompt, type Example } from '../lib/shared/card'
 import type { ExportFormat } from '../lib/shared/transfer'
-import { DB_FILE } from './backup.server'
 import { NoteData, PackBody } from './json.server'
 import { OwnChapterBody } from './library-service.server'
 import { connect } from './migrate.server'
@@ -198,7 +196,7 @@ async function* anki(tx: Transaction): AsyncGenerator<string> {
 const WRITERS: Record<ExportFormat, (tx: Transaction) => AsyncGenerator<string>> = { json, markdown, csv, anki }
 
 export async function* exportAs(db: Db, format: ExportFormat): AsyncGenerator<string> {
-  const client = connect(join(db.dir, DB_FILE))
+  const client = connect(db.dbFile)
   try {
     const tx = await client.transaction('read')
     try {

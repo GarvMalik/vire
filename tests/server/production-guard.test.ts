@@ -21,12 +21,14 @@ const POSTS = [
   'recognise', 'enrich', 'accept', 'discard', 'speak',
   'simulateLoad', 'moveDueDates', 'fitWeights', 'acceptFit', 'useWeights', 'reformulate', 'suggestReformulation', 'setSuspended',
   'previewImport', 'runImport', 'undoImport', 'makeBackup', 'previewRestore', 'restoreBackup',
+  'createProfile', 'switchProfile', 'deleteProfile', 'createSnapshot', 'pinSnapshot', 'deleteSnapshot',
+  'memoryReset', 'cleanSeedReset', 'enterRecovery', 'exitRecovery', 'promoteSnapshot',
 ]
 const GETS = [
   'getToday', 'getSession', 'getSettings',
   'listCollections', 'getChapter', 'getNote', 'listDoubtful', 'listConfusionSets', 'listOpen',
-  'getMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
-  'getAccess',
+  'getMemoryStats', 'getLifetimeMemoryStats', 'getOptimiser', 'listLeeches', 'listSuspended', 'listBackups', 'listImportBatches',
+  'getAccess', 'listProfiles', 'listSnapshots', 'getRecoveryState',
 ]
 const DUMMY_KEY = 'sk-dummy-0123456789-KEY'
 

@@ -1,19 +1,41 @@
 /** The one database this process holds (architecture.md sections 1 and 3). */
 import { openDatabase, type Db } from '~/db/open.server'
+import { asReadOnlyDb, exitRecoveryPreview, type RecoveryHandle } from '~/db/recovery.server'
 import { seedStarter } from '~/db/starter.server'
 import { fail, ok, type Result } from '~/lib/shared/result'
 import { closeDb, exitWhenOutputIsLost } from './shutdown.server'
 
 export { closeDb }
 
+type RecoverySlot = RecoveryHandle & { close(): void }
+
 /** Kept on globalThis, because Vite re-evaluates modules in development and the lock is per process. */
-const store = globalThis as typeof globalThis & { vireDb?: Promise<Db> | undefined; vireSignals?: boolean }
+const store = globalThis as typeof globalThis & {
+  vireDb?: Promise<Db> | undefined
+  vireRecovery?: RecoverySlot | null | undefined
+  vireSignals?: boolean
+}
+
+export function activeRecovery(): RecoveryHandle | null {
+  return store.vireRecovery ?? null
+}
+
+export function isRecoveryActive(): boolean {
+  return store.vireRecovery != null
+}
+
+export function setRecoveryHandle(handle: RecoveryHandle | null): void {
+  if (store.vireRecovery && store.vireRecovery !== handle) {
+    exitRecoveryPreview(store.vireRecovery)
+  }
+  store.vireRecovery = handle ? Object.assign(handle, { close: () => exitRecoveryPreview(handle) }) : null
+}
 
 async function open(): Promise<Db> {
   const db = await openDatabase()
   try {
-    // Development and tests with no supplied content start with the starter notes. The real database never does.
-    await seedStarter(db, Date.now())
+    // Development and tests with no supplied content start with the starter notes. Blank profiles and live DBs never do.
+    if (db.seeded) await seedStarter(db, Date.now())
     return db
   } catch (error) {
     await db.close()
@@ -83,15 +105,31 @@ export async function useDatabase(): Promise<() => void> {
   }
 }
 
-/** The database for one piece of work. Never nest one inside another: a waiting restore would stop both. */
+/** The database for one piece of work. In Recovery Mode, serves the read-only scratch preview DB. */
 export async function withDb<T>(work: (db: Db, now: number) => Promise<Result<T>>): Promise<Result<T>> {
   const release = await useDatabase()
   try {
+    const preview = activeRecovery()
+    if (preview) return await work(asReadOnlyDb(preview), Date.now())
     const db = await studyDb()
     return db.ok ? await work(db.data, Date.now()) : db
   } finally {
     release()
   }
+}
+
+/**
+ * Closes the current live DB connection cleanly (checkpointing WAL and releasing the lock) and
+ * opens the currently active profile generation from profiles.json. Call only inside `withDbAlone`.
+ */
+export async function reopenActiveProfile(now: number): Promise<Result<Db>> {
+  const current = store.vireDb
+  store.vireDb = undefined
+  if (current) {
+    const db = await current.catch(() => undefined)
+    if (db) await db.close(now)
+  }
+  return studyDb()
 }
 
 /** For work that nothing else may overlap. */
