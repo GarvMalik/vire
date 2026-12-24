@@ -9,4 +9,13 @@ export function byDomain(all: CollectionSummary[]): { title: string; chapters: C
   return groups.filter((g) => g.chapters.length > 0)
 }
 
+/**
+ * The supplied chapter to look at next: the easiest that has not been opened, in the order of the
+ * course. A suggestion only, since every chapter is always open. Null when all have been started.
+ */
+export function nextChapter(all: readonly CollectionSummary[]): CollectionSummary | null {
+  const fresh = byDomain([...all]).flatMap((g) => g.chapters).filter((c) => c.key !== null && !c.started && c.seenAt === null && c.cefr !== null)
+  return fresh.reduce<CollectionSummary | null>((best, c) => (best === null || (c.cefr ?? '') < (best.cefr ?? '') ? c : best), null)
+}
+
 export const settledWords = ({ settled, total }: Pick<CollectionSummary, 'settled' | 'total'>) => `${settled} of ${total} settled`

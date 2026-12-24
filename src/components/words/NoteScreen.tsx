@@ -266,7 +266,13 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
         </div>
         {note.detail.picture && <Picture name={note.detail.picture} />}
       </div>
-      <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
+      {note.update && <Update note={note} onChange={onChange} />}
+
+      {/* With a newer version waiting, "Yours" above already shows this. */}
+      {!note.update && <Detail detail={note.detail} lang={note.track} lemma={note.lemma} play />}
+
+      {/* What the item says comes first, and what can be done with it after (R7.1.6). */}
+      <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2">
         <Doubt noteId={note.id} note={note} onSaved={onChange} />
         <Button variant="secondary" onClick={() => setEditingNote(true)}>
           Edit item
@@ -291,11 +297,6 @@ function Note({ note, onChange, onEdited, onDeleted }: { note: NoteView; onChang
           {actionError}
         </p>
       )}
-
-      {note.update && <Update note={note} onChange={onChange} />}
-
-      {/* With a newer version waiting, "Yours" above already shows this. */}
-      {!note.update && <Detail detail={note.detail} lang={note.track} lemma={note.lemma} play />}
 
       <Section title="Cards">
         <div className="mb-3 flex flex-wrap items-center gap-4">

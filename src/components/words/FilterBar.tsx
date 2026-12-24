@@ -1,13 +1,14 @@
-import { useId, useRef, type ReactNode } from 'react'
+import { ChevronDown } from 'lucide-react'
+import { useId, useRef, useState, type ReactNode } from 'react'
 import { Region } from '~/lib/shared/content'
 import { LEVELS, NO_FILTERS, RUDENESS, type Filters } from '~/lib/shared/library'
 import { Button } from '../ui/Button'
 import { Select } from '../ui/Field'
-import { isFiltered, REGION_NAMES, TIER_NAMES } from './filters'
+import { filterCount, REGION_NAMES, TIER_NAMES } from './filters'
 
 type Words = { fresh: string; usual: string }
 
-/** Level, progress and order above a long list, and below them how much fits (DESIGN.md 4.4). */
+/** Level, progress and order above a long list, and below them how much fits (DESIGN.md 4.4). On a phone they open with one button. */
 export function FilterBar({
   value,
   onChange,
@@ -23,14 +24,22 @@ export function FilterBar({
   children?: ReactNode
 }) {
   const group = useRef<HTMLDivElement>(null)
+  const [open, setOpen] = useState(false)
+  const id = useId()
+  const chosen = filterCount(value)
   const clear = () => {
     onChange(NO_FILTERS)
-    // The button goes away, and focus must not go with it.
-    group.current?.querySelector('select')?.focus()
+    // The button goes away, and focus must not go with it. A closed drop-down cannot take it.
+    const next = [...(group.current?.querySelectorAll<HTMLElement>('select, button[aria-expanded]') ?? [])].find((e) => e.offsetParent !== null)
+    next?.focus()
   }
   return (
-    <div ref={group} role="group" aria-label="Filters">
-      <div className="grid grid-cols-1 gap-x-3 gap-y-4 sm:grid-cols-3 sm:gap-x-4">
+    <div ref={group} role="group" aria-label="Filters" className="flex flex-wrap items-center gap-x-6">
+      <Button className="sm:hidden" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>
+        {chosen === 0 ? 'Filters' : `Filters, ${chosen} on`}
+        <ChevronDown size={18} strokeWidth={1.5} aria-hidden="true" className={open ? 'rotate-180' : ''} />
+      </Button>
+      <div id={id} className={`${open ? 'grid' : 'hidden'} my-3 w-full grid-cols-1 gap-x-3 gap-y-4 sm:my-0 sm:grid sm:grid-cols-3 sm:gap-x-4`}>
         <Choice label="Level" value={value.level ?? ''} onChange={(v) => onChange({ ...value, level: LEVELS.find((l) => l === v) ?? null })}>
           <option value="">All levels</option>
           {LEVELS.map((level) => (
@@ -45,7 +54,7 @@ export function FilterBar({
         </Choice>
         <Choice label="Order" value={value.order} onChange={(v) => onChange({ ...value, order: v === 'seen' ? v : 'usual' })}>
           <option value="usual">{words.usual}</option>
-          <option value="seen">Recently seen first</option>
+          <option value="seen">Recently seen</option>
         </Choice>
         {english && (
           <>
@@ -72,9 +81,9 @@ export function FilterBar({
           </>
         )}
       </div>
-      <div className="my-3 flex min-h-target flex-wrap items-center gap-x-6">
+      <div className="flex min-h-target flex-wrap items-center gap-x-6 sm:my-3 sm:w-full">
         {children}
-        {isFiltered(value) && <Button onClick={clear}>Show all</Button>}
+        {chosen > 0 && <Button onClick={clear}>Show all</Button>}
       </div>
     </div>
   )

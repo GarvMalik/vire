@@ -38,7 +38,7 @@ test('REQ-005 blocks of one chapter, then a contrast drill that names no chapter
   await expect(page.getByText('Saved.', { exact: true })).toBeVisible()
   for (const title of [ASPECT, VERBS]) {
     await page.goto(`${app.url}/finnish`)
-    await page.getByRole('link', { name: title }).press('Enter')
+    await page.getByRole('listitem').getByRole('link', { name: title }).press('Enter')
     await page.getByRole('button', { name: 'Start this chapter' }).press('Enter')
     await expect(page.getByText('Its new cards come up in Today.')).toBeVisible()
   }

@@ -3,7 +3,9 @@ import { BookText, Plus } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import type { TodayView } from '~/lib/shared/study'
 import { call } from '../call'
+import { NextChapter } from '../finnish/NextChapter'
 import { useShortcuts } from '../keys/KeyboardProvider'
+import { libraryApi } from '../library-client'
 import { LeechLine } from '../leeches/LeechLine'
 import { dayName, whenAt } from '../review/format'
 import { Page } from '../shell/Page'
@@ -11,6 +13,7 @@ import { studyApi } from '../study-client'
 import { BUTTON, Button } from '../ui/Button'
 import { Kbd } from '../ui/Kbd'
 import { Skeleton } from '../ui/Loading'
+import { useLoad } from '../useLoad'
 
 type State = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; today: TodayView; now: number }
 
@@ -67,6 +70,12 @@ export function TodayScreen() {
       {state.status === 'ready' && <Ready today={state.today} now={state.now} />}
     </Page>
   )
+}
+
+/** Not needed for study, so a failure to read it is not worth a message here. */
+function SuggestedChapter() {
+  const { state } = useLoad('collections', () => libraryApi.listCollections(), true)
+  return state.status === 'ready' ? <NextChapter collections={state.data} className="mt-4" /> : null
 }
 
 function Ready({ today, now }: { today: TodayView; now: number }) {
@@ -129,6 +138,8 @@ function Ready({ today, now }: { today: TodayView; now: number }) {
           Add something
         </Link>
       </div>
+
+      <SuggestedChapter />
 
       <LeechLine count={today.leeches} />
 

@@ -141,7 +141,7 @@ function Sections({ initial }: { initial: Settings }) {
               Theme
             </label>
             <Select id="theme" value={fields.theme} onChange={(e) => set({ theme: e.target.value })}>
-              <option value="system">Follow the system</option>
+              <option value="system">System</option>
               <option value="light">Light</option>
               <option value="dark">Dark</option>
             </Select>
@@ -257,9 +257,9 @@ function Voices({ fields, onChange }: { fields: SettingsFields; onChange: (part:
             Azure Finnish voice
           </label>
           <Select id="finnish-voice" value={fields.finnishVoice} onChange={(e) => onChange({ finnishVoice: e.target.value })}>
-            <option value="fi-FI-NooraNeural">Noora (fi-FI-NooraNeural)</option>
-            <option value="fi-FI-HarriNeural">Harri (fi-FI-HarriNeural)</option>
-            <option value="fi-FI-SelmaNeural">Selma (fi-FI-SelmaNeural)</option>
+            <option value="fi-FI-NooraNeural">Noora</option>
+            <option value="fi-FI-HarriNeural">Harri</option>
+            <option value="fi-FI-SelmaNeural">Selma</option>
           </Select>
           <p className="mt-1 type-data text-ink-muted">Used when an Azure Speech key is configured; local fallback stays automatic.</p>
         </div>
@@ -268,8 +268,8 @@ function Voices({ fields, onChange }: { fields: SettingsFields; onChange: (part:
             ElevenLabs model
           </label>
           <Select id="eleven-model" value={fields.elevenLabsModel} onChange={(e) => onChange({ elevenLabsModel: e.target.value })}>
-            <option value="eleven_flash_v2_5">Flash v2.5 (low latency)</option>
-            <option value="eleven_v4">Eleven v4 (expressive)</option>
+            <option value="eleven_flash_v2_5">Flash v2.5</option>
+            <option value="eleven_v4">Eleven v4</option>
           </Select>
           <p className="mt-1 type-data text-ink-muted">Used when an ElevenLabs key is configured without Azure.</p>
         </div>

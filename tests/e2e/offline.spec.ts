@@ -17,7 +17,7 @@ test('REQ-015 REQ-019 a day without network and keys: chapters, study, checking,
   try {
     // Supplied content, read and started.
     await gotoReady(page, `${app.url}/finnish`)
-    await page.getByRole('link', { name: 'Verbs that take the partitive' }).press('Enter')
+    await page.getByRole('listitem').getByRole('link', { name: 'Verbs that take the partitive' }).press('Enter')
     await expect(page.getByRole('heading', { level: 1, name: 'Verbs that take the partitive' })).toBeVisible()
     await page.getByRole('button', { name: 'Start this chapter' }).press('Enter')
     await expect(page.getByText('Its new cards come up in Today.')).toBeVisible()

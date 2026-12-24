@@ -193,16 +193,16 @@ function Frame({ children, onHelp }: { children: ReactNode; onHelp: () => void }
           </Dialog>
         )}
         {!reviewing && (
-          <nav aria-label="Main" className="sticky bottom-0 z-10 mt-auto border-t border-border bg-canvas pb-safe lg:hidden">
-            <ul className="grid grid-cols-5 px-1 sm:px-3">
+          <nav aria-label="Main" className="@container sticky bottom-0 z-10 mt-auto border-t border-border bg-canvas pb-safe lg:hidden">
+            <ul className="grid grid-cols-5 px-1 sm:px-3 cramped:grid-cols-3">
               {PLACES.map(({ to, label, icon }) => (
                 <li key={to} className="min-w-0">
                   <Link
                     to={to}
-                    className="flex min-h-target flex-col items-center justify-center gap-1 border-t-2 border-transparent px-1 py-2 text-center type-hint text-ink-muted sm:min-h-16 sm:type-ui current:border-fjord current:text-ink"
+                    className="flex min-h-target flex-col items-center justify-center gap-1 border-t-2 border-transparent px-1 py-2 text-center type-hint text-ink-muted cramped:py-1 sm:min-h-16 sm:type-ui current:border-fjord current:text-ink"
                   >
-                    {icon}
-                    <span className="max-w-full truncate">{label}</span>
+                    <span className="cramped:hidden">{icon}</span>
+                    <span>{label}</span>
                   </Link>
                 </li>
               ))}

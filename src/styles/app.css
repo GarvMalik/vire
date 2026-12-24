@@ -18,6 +18,8 @@
 @custom-variant current (&[aria-current='page']);
 /* The margin column of a reading page folds under its paragraph below 1200px. */
 @custom-variant margin (@media (width >= 75rem));
+/* A bar whose five places no longer fit side by side, because the text is enlarged. */
+@custom-variant cramped (@container (width < 19rem));
 @custom-variant single-off (&:where([data-single-keys='off'] *));
 
 @layer base {

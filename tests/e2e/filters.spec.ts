@@ -1,3 +1,4 @@
+import { cutChoices } from './choices'
 import { clean } from './clean'
 import { expect, gotoReady, PICKED, reveal, start, test, undoButton, type Card } from './helpers'
 
@@ -26,13 +27,13 @@ test('REQ-027 chapters by level and progress, kept on the way back, and shown ag
 
 test('REQ-027 what was studied last comes first, with the day', async ({ page, lived }) => {
   await gotoReady(page, `${lived.url}/finnish`)
-  await page.getByLabel('Order').selectOption('Recently seen first')
+  await page.getByLabel('Order').selectOption('Recently seen')
   await expect(page.getByRole('heading', { level: 2 })).toHaveText(['Recently seen first'])
   await expect(page.locator('#content li a').first()).toContainText(/seen (today|yesterday|\d+ days ago)/)
   await clean(page, 'chapters by when they were seen')
 
   await gotoReady(page, `${lived.url}/words`)
-  await page.getByLabel('Order').selectOption('Recently seen first')
+  await page.getByLabel('Order').selectOption('Recently seen')
   const list = page.getByRole('list', { name: 'Words' })
   await expect(list.getByRole('link').first()).toContainText(/seen (today|yesterday|\d+ days ago)/)
   await clean(page, 'words by when they were seen')
@@ -56,7 +57,7 @@ test('REQ-027 filters work with search, a pack and the pages of the list', async
   await expect(page.getByLabel('Level')).toHaveValue('')
   await page.getByRole('button', { name: 'Back to packs' }).click()
   await expect(status).toHaveText(all)
-  await page.getByLabel('Order').selectOption('Recently seen first')
+  await page.getByLabel('Order').selectOption('Recently seen')
   await expect(page.getByRole('list', { name: 'Words' }).getByRole('link').first()).toContainText('not seen yet')
   await gotoReady(page, `${course.url}/decks`)
   await page.getByLabel('Level').selectOption('C2')
@@ -84,7 +85,7 @@ test('R7.1.5 Decks filters by region and by what is safe at work', async ({ page
   await clean(page, 'decks by region')
 
   await page.getByRole('link', { name: /arvo/ }).click()
-  await expect(page.getByText('How common: Heard every day')).toBeVisible()
+  await expect(page.getByText('How common: Very common')).toBeVisible()
   await expect(page.getByText('In use: Here to stay (checked December 2026)')).toBeVisible()
   // Words is for Finnish, which has no such fields.
   await gotoReady(page, `${course.url}/words`)
@@ -149,7 +150,7 @@ test('REQ-027 QA5-20 QA5-25 "Show all" leaves focus on the filters, and a search
   await expect(page.getByLabel('Level')).toBeFocused()
   await expect(page.getByLabel('Order').locator('option').first()).toHaveText('A to Z')
   await page.getByRole('searchbox').fill('talo')
-  await expect(page.getByLabel('Order').locator('option').first()).toHaveText('Best match first')
+  await expect(page.getByLabel('Order').locator('option').first()).toHaveText('Best match')
 })
 
 test('REQ-027 QA5-24 a weak deck opened in another tab is shown there, and changes nothing here', async ({ page, lived }) => {
@@ -185,7 +186,8 @@ for (const [width, px] of [[320, 16], [390, 32]] as const)
     if (await page.getByRole('button', { name: 'Mark it' }).isVisible()) await page.getByRole('button', { name: 'Mark it' }).click()
     await expect(page.getByText('Marked as doubtful.')).toBeAttached()
     await gotoReady(page, `${lived.url}/words`)
-    await page.getByLabel('Order').selectOption('Recently seen first')
+    await page.getByRole('button', { name: 'Filters' }).click()
+    await page.getByLabel('Order').selectOption('Recently seen')
     await expect(row).toContainText('seen')
     const covered = await page.evaluate(() => {
       const out: string[] = []
@@ -198,14 +200,8 @@ for (const [width, px] of [[320, 16], [390, 32]] as const)
       return out
     })
     expect(covered).toEqual([])
-    if (px === 16) {
-      await page.getByLabel('Progress').selectOption('In progress')
-      const [text, room] = await page.getByLabel('Progress').evaluate((e: HTMLSelectElement) => {
-        const style = getComputedStyle(e)
-        const pen = document.createElement('canvas').getContext('2d')!
-        pen.font = style.font
-        return [pen.measureText('In progress').width, e.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)] as const
-      })
-      expect(room).toBeGreaterThanOrEqual(text)
-    }
+    // Whatever is chosen, in every drop-down of Decks, which has the most.
+    await gotoReady(page, `${lived.url}/decks`)
+    await page.getByRole('button', { name: 'Filters' }).click()
+    expect(await cutChoices(page)).toEqual([])
   })

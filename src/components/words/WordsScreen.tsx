@@ -16,6 +16,7 @@ import { useLoad } from '../useLoad'
 import { MakeCollection, OwnControls } from './Collections'
 import { FilterBar } from './FilterBar'
 import { isFiltered } from './filters'
+import { packGroups } from './groups'
 import { pageRange } from './format'
 import { NoteList } from './NoteList'
 
@@ -130,11 +131,16 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
           <h2 id="packs" className="border-b border-border-strong pb-2 type-heading">
             Packs
           </h2>
-          <ul>
-            {packs.map((p) => (
-              <Pack key={p.id} pack={p} shown={p.id === where.pack} onShow={() => show(p.id === where.pack ? null : p.id)} onChanged={collections.reload} />
-            ))}
-          </ul>
+          {packGroups(packs).map((group) => (
+            <div key={group.title ?? ''}>
+              {group.title && <h3 className="mt-6 type-ui text-ink-muted">{group.title}</h3>}
+              <ul>
+                {group.packs.map((p) => (
+                  <Pack key={p.id} pack={p} shown={p.id === where.pack} onShow={() => show(p.id === where.pack ? null : p.id)} onChanged={collections.reload} />
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
       )}
 
@@ -154,7 +160,7 @@ export function WordsScreen({ title, track, open = null }: { title: 'Words' | 'D
           value={where.filters}
           onChange={(filters) => setWhere((w) => ({ ...w, filters, offset: 0 }))}
           english={track === 'en' && pack?.key !== null}
-          words={{ fresh: 'Not seen yet', usual: where.query ? 'Best match first' : pack ? 'As in the pack' : 'A to Z' }}
+          words={{ fresh: 'Not seen yet', usual: where.query ? 'Best match' : pack ? 'Pack order' : 'A to Z' }}
         >
           <p role="status" className="type-data text-ink-muted">
             {list.state.status === 'ready' && (

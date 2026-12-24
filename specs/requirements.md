@@ -167,6 +167,7 @@ WHEN the user sets a level, a progress or an order on Finnish, Words or Decks, t
 - Filters work together with search and with a shown pack, and one button takes them all off.
 - On Decks there are three more: region, rudeness and how common an item is (R7.1.5). "Safe at work" leaves out what is mildly rude or worse, and items of the user's own, which nobody has judged. A deck of the user's own does not show the three.
 - A pack opens with its introduction and its first 50 items, never with all of them.
+- On a phone one button opens the drop-downs, and says how many are set when they are closed (R7.1.6). The first chapter, and the first word of an open pack, are then in view at 390px without scrolling.
 
 ### REQ-016 Hostile text (unwanted behaviour)
 IF captured or fetched text contains instructions aimed at a model, THEN the extraction service SHALL still treat it only as text to analyse.
@@ -330,5 +331,5 @@ Accounts, billing, social features, streaks and points, live voice tutoring, nat
 | REQ-030 to 033 | Phase 6.3 (as REQ-6301 to 6309), Phase 7.1 | unit `profiles`, `snapshots`, `recovery`, `reset`; e2e `v030-lifecycle.spec.ts` |
 | REQ-023 | T2.4, T5.1 | benchmark, e2e `speed.spec.ts` |
 | REQ-024 | T2.4 | unit |
-| REQ-027 | T5.5, Phase 7.1 | unit `filters`, e2e `filters.spec.ts` |
+| REQ-027 | T5.5, Phase 7.1 | unit `filters`, e2e `filters.spec.ts`, `phone.spec.ts` |
 | REQ-025 | T2.6, T5.1 | axe, key sequences, screenshots |

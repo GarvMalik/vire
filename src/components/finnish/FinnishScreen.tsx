@@ -9,6 +9,7 @@ import { useLoad } from '../useLoad'
 import { MakeCollection } from '../words/Collections'
 import { FilterBar } from '../words/FilterBar'
 import { fitting, seenWords } from '../words/filters'
+import { NextChapter } from './NextChapter'
 import { byDomain, settledWords } from './toc'
 
 /** What was chosen last, so that going back from a chapter returns to the same list. In memory only. */
@@ -35,9 +36,10 @@ export function FinnishScreen() {
       {state.status === 'loading' && <Skeleton />}
       {state.status === 'error' && <Failed message={state.message} onRetry={retry} />}
       {state.status === 'ready' && total === 0 && <p className="max-w-measure type-body text-ink-muted">There are no chapters yet.</p>}
+      {state.status === 'ready' && <NextChapter collections={state.data} className="mb-2" />}
       {total > 0 && (
         <div className="mb-6">
-          <FilterBar value={filters} onChange={setFilters} words={{ fresh: 'Not started', usual: 'As in the course' }}>
+          <FilterBar value={filters} onChange={setFilters} words={{ fresh: 'Not started', usual: 'Course order' }}>
             <p role="status" className="type-data text-ink-muted">
               {shown === 0 ? 'No chapter fits these filters.' : shown === total ? `${total} chapters` : `${shown} of ${total} chapters`}
             </p>
