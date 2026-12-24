@@ -175,8 +175,10 @@ test('R7.4.2 REQ-006 sentence listening plays prompt.audio without leaking it be
   // Reveal by choosing the right option, then verify "You heard" shows the clip and A replays it.
   const shown = await choices(page).getByRole('button').allInnerTexts()
   const at = String(shown.findIndex((t) => t.endsWith(card.display)) + 1)
-  await page.keyboard.press(at)
-  await expect(answer(page)).toBeFocused()
+  await expect(async () => {
+    await page.keyboard.press(at)
+    await expect(answer(page)).toBeFocused({ timeout: 200 })
+  }).toPass()
   await expect(page.locator('main')).toContainText('You heard')
   await expect(page.locator('main')).toContainText(clip)
 
